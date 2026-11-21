@@ -2,7 +2,7 @@
 <model ref="r:a1f9689b-c876-4199-b55d-ec3e97a5383c(com.symo.sysmlv2.baselan.sandbox._100_manually_written)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="14" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -195,10 +195,8 @@
         <child id="4117158836682288068" name="terminated" index="31rvRx" />
       </concept>
       <concept id="7243625513212498628" name="com.symo.sysmlv2.baselan.structure.SysMLv2AcceptActionUsage" flags="ng" index="34u_n2">
-        <property id="5477295978606527248" name="triggerKind" index="1yxW2W" />
         <child id="7243625513212498630" name="payload" index="34u_n0" />
         <child id="7243625513212498631" name="receiver" index="34u_n1" />
-        <child id="5477295978660083528" name="triggerExpression" index="1XHJj$" />
       </concept>
       <concept id="7243625513212498629" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionTriggerMembership" flags="ng" index="34u_n3">
         <child id="7243625513212498632" name="action" index="34u_ne" />
@@ -218,6 +216,10 @@
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
+      </concept>
+      <concept id="15429407122859739" name="com.symo.sysmlv2.baselan.structure.SysMLv2TriggerInvocationExpression" flags="ng" index="3a$voH">
+        <property id="15429407122859740" name="kind" index="3a$voE" />
+        <child id="15429407122859741" name="argument" index="3a$voF" />
       </concept>
       <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
         <property id="284754763133676347" name="expressionText" index="3bnkR9" />
@@ -4583,26 +4585,28 @@
           </node>
         </node>
         <node concept="34u_n2" id="4K3gUKLHqmT" role="66U86">
-          <property role="1yxW2W" value="64OSbxAUB1k/after" />
           <node concept="35c6Nh" id="4K3gUKLHqmU" role="34u_n0">
             <node concept="3xZtmk" id="4K3gUKLHqmW" role="35c6Nr">
               <property role="3xZtlB" value="mwptYtLWO0/inout" />
             </node>
-          </node>
-          <node concept="35c6Nh" id="4K3gUKLHqmV" role="34u_n1">
-            <node concept="3xZtmk" id="4K3gUKLHqmX" role="35c6Nr" />
-          </node>
-          <node concept="8d1xg" id="4K3gUKMJz05" role="1XHJj$">
-            <node concept="fooMJ" id="4K3gUKMJz07" role="8d1xI">
-              <node concept="AsIwX" id="4K3gUKMJz0b" role="fooMH">
-                <node concept="AsIwU" id="4K3gUKMJ$e7" role="AsIwY">
-                  <ref role="AsIwW" node="4K3gUKLHqmO" resolve="syncCall" />
-                </node>
-                <node concept="AsIwU" id="4K3gUKMJ$km" role="AsIwY">
-                  <ref role="AsIwW" node="4K3gUKLHqmP" resolve="timeout" />
+            <node concept="3a$voH" id="QOfrbHKa0" role="34b1dU">
+              <property role="3a$voE" value="64OSbxAUB1k/after" />
+              <node concept="8d1xg" id="4K3gUKMJz05" role="3a$voF">
+                <node concept="fooMJ" id="4K3gUKMJz07" role="8d1xI">
+                  <node concept="AsIwX" id="4K3gUKMJz0b" role="fooMH">
+                    <node concept="AsIwU" id="4K3gUKMJ$e7" role="AsIwY">
+                      <ref role="AsIwW" node="4K3gUKLHqmO" resolve="syncCall" />
+                    </node>
+                    <node concept="AsIwU" id="4K3gUKMJ$km" role="AsIwY">
+                      <ref role="AsIwW" node="4K3gUKLHqmP" resolve="timeout" />
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
+          </node>
+          <node concept="35c6Nh" id="4K3gUKLHqmV" role="34u_n1">
+            <node concept="3xZtmk" id="4K3gUKLHqmX" role="35c6Nr" />
           </node>
         </node>
         <node concept="34u_n2" id="4K3gUKLHqmY" role="66U86">

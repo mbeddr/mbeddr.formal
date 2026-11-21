@@ -2990,17 +2990,6 @@
     <node concept="PrWs8" id="3$z5ynTTrCk" role="PzmwI">
       <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
-    <node concept="1TJgyi" id="4K3gUKIx8cg" role="1TKVEl">
-      <property role="IQ2nx" value="5477295978606527248" />
-      <property role="TrG5h" value="triggerKind" />
-      <ref role="AX2Wp" node="44cY$czMfDX" resolve="SysMLv2TriggerKind" />
-    </node>
-    <node concept="1TJgyj" id="4K3gUKLHrt8" role="1TKVEi">
-      <property role="IQ2ns" value="5477295978660083528" />
-      <property role="20kJfa" value="triggerExpression" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
   </node>
   <node concept="1TIwiD" id="6i6xKqwZdb5">
     <property role="EcuMT" value="7243625513212498629" />
@@ -3563,6 +3552,28 @@
       <property role="3tVfz5" value="7004470403073208404" />
       <property role="TrG5h" value="after" />
       <property role="1L1pqM" value="after" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="QOfraDMrr">
+    <property role="EcuMT" value="15429407122859739" />
+    <property role="TrG5h" value="SysMLv2TriggerInvocationExpression" />
+    <property role="R4oN_" value="A time or change trigger expression: at, after or when with an argument (SysML 2.0 TriggerInvocationExpression, 8.3.17.2)." />
+    <property role="3GE5qa" value="expression" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="QOfraDMrs" role="1TKVEl">
+      <property role="IQ2nx" value="15429407122859740" />
+      <property role="TrG5h" value="kind" />
+      <ref role="AX2Wp" node="44cY$czMfDX" resolve="SysMLv2TriggerKind" />
+    </node>
+    <node concept="1TJgyj" id="QOfraDMrt" role="1TKVEi">
+      <property role="IQ2ns" value="15429407122859741" />
+      <property role="20kJfa" value="argument" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="QOfraDMru" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
 </model>

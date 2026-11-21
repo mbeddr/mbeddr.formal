@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="14" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin" version="6" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
@@ -150,7 +150,6 @@
         <property id="7267068243654035156" name="isStandard" index="31n9r4" />
       </concept>
       <concept id="7243625513212498628" name="com.symo.sysmlv2.baselan.structure.SysMLv2AcceptActionUsage" flags="ng" index="34u_n2">
-        <property id="5477295978606527248" name="triggerKind" index="1yxW2W" />
         <child id="7243625513212498630" name="payload" index="34u_n0" />
         <child id="7243625513212498631" name="receiver" index="34u_n1" />
       </concept>
@@ -5300,112 +5299,6 @@
       </node>
       <node concept="2HxZob" id="44cY$c$v3Sx" role="3cqZAp">
         <node concept="3iKlGA" id="44cY$c$v3Sy" role="3iKnsn">
-          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="44cY$cA3beV">
-    <property role="TrG5h" value="_275_Transitions_TypeTriggerKindAfterAccept" />
-    <property role="3YCmrE" value="typing after behind the accept keyword sets the trigger kind of the accept action" />
-    <node concept="1qefOq" id="44cY$cA3beW" role="25YQCW">
-      <node concept="2h0jOr" id="44cY$cA3beX" role="1qenE9">
-        <node concept="66U8J" id="44cY$cA3beY" role="2h0jOs">
-          <property role="TrG5h" value="Holder" />
-          <node concept="SPUEG" id="44cY$cA3beZ" role="66U86">
-            <property role="TrG5h" value="a" />
-          </node>
-          <node concept="SPUEG" id="44cY$cA3bf0" role="66U86">
-            <property role="TrG5h" value="b" />
-          </node>
-          <node concept="3oOLx2" id="44cY$cA3bf1" role="66U86">
-            <property role="TrG5h" value="move" />
-            <node concept="34u_n3" id="44cY$cA3bf2" role="3QFEA6">
-              <node concept="34u_n2" id="44cY$cA3bf3" role="34u_ne">
-                <node concept="35c6Nh" id="44cY$cA3bf4" role="34u_n0">
-                  <node concept="3xZtmk" id="44cY$cA3bf5" role="35c6Nr">
-                    <property role="3xZtlB" value="mwptYtLWO0/inout" />
-                  </node>
-                </node>
-                <node concept="35c6Nh" id="44cY$cA3bf7" role="34u_n1">
-                  <node concept="3xZtmk" id="44cY$cA3bf8" role="35c6Nr" />
-                </node>
-                <node concept="LIFWc" id="44cY$cA3bgB" role="lGtFl">
-                  <property role="LIFWd" value="Constant_besz9k_b0" />
-                  <property role="ZRATv" value="true" />
-                  <property role="OXtK3" value="true" />
-                  <property role="p6zMq" value="0" />
-                  <property role="p6zMs" value="0" />
-                </node>
-              </node>
-            </node>
-            <node concept="31b6dk" id="44cY$cA3bf9" role="31b6dK">
-              <node concept="3ldkbQ" id="44cY$cA3bfa" role="31b6dj">
-                <node concept="3wdj9f" id="44cY$cA3bfb" role="3nLW_h">
-                  <property role="3wdj9b" value="a" />
-                </node>
-              </node>
-            </node>
-            <node concept="31b6dl" id="44cY$cA3bfc" role="31b6dW">
-              <node concept="2uUmlD" id="44cY$cA3bfd" role="31b6dg">
-                <node concept="3wdj9f" id="44cY$cA3bfe" role="2uUmlA">
-                  <property role="3wdj9b" value="b" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="44cY$cA3bff" role="25YQFr">
-      <node concept="2h0jOr" id="44cY$cA3bfg" role="1qenE9">
-        <node concept="66U8J" id="44cY$cA3bfh" role="2h0jOs">
-          <property role="TrG5h" value="Holder" />
-          <node concept="SPUEG" id="44cY$cA3bfi" role="66U86">
-            <property role="TrG5h" value="a" />
-          </node>
-          <node concept="SPUEG" id="44cY$cA3bfj" role="66U86">
-            <property role="TrG5h" value="b" />
-          </node>
-          <node concept="3oOLx2" id="44cY$cA3bfk" role="66U86">
-            <property role="TrG5h" value="move" />
-            <node concept="34u_n3" id="44cY$cA3bfl" role="3QFEA6">
-              <node concept="34u_n2" id="44cY$cA3bfm" role="34u_ne">
-                <property role="1yxW2W" value="64OSbxAUB1k/after" />
-                <node concept="35c6Nh" id="44cY$cA3bfn" role="34u_n0">
-                  <node concept="3xZtmk" id="44cY$cA3bfo" role="35c6Nr">
-                    <property role="3xZtlB" value="mwptYtLWO0/inout" />
-                  </node>
-                </node>
-                <node concept="35c6Nh" id="44cY$cA3bfp" role="34u_n1">
-                  <node concept="3xZtmk" id="44cY$cA3bfq" role="35c6Nr" />
-                </node>
-              </node>
-            </node>
-            <node concept="31b6dk" id="44cY$cA3bfr" role="31b6dK">
-              <node concept="3ldkbQ" id="44cY$cA3bfs" role="31b6dj">
-                <node concept="3wdj9f" id="44cY$cA3bft" role="3nLW_h">
-                  <property role="3wdj9b" value="a" />
-                </node>
-              </node>
-            </node>
-            <node concept="31b6dl" id="44cY$cA3bfu" role="31b6dW">
-              <node concept="2uUmlD" id="44cY$cA3bfv" role="31b6dg">
-                <node concept="3wdj9f" id="44cY$cA3bfw" role="2uUmlA">
-                  <property role="3wdj9b" value="b" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="3clFbS" id="44cY$cA3bfx" role="LjaKd">
-      <node concept="2TK7Tu" id="44cY$cA3bfy" role="3cqZAp">
-        <property role="2TTd_B" value="after" />
-      </node>
-      <node concept="2HxZob" id="44cY$cA3bha" role="3cqZAp">
-        <node concept="3iKlGA" id="44cY$cA3bhb" role="3iKnsn">
           <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
       </node>
