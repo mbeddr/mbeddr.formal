@@ -12,6 +12,16 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `update_root_node_from_json` keeps the root id but gives every child a new id (2026-11-21)
+
+Rewriting a root from a printed (and edited) blueprint keeps the root's id, but all nodes below it get
+fresh ids; the `reference` fields in the blueprint are ignored. References inside the root are
+repointed by name (`fixReferences.repointed`). References whose target has no usable name are left
+dangling and reported as `stillBroken`, for example `ApplicableNodeReference` (to the rule's
+`applicableNode`) and `StaticMethodCall.baseMethodDeclaration` (to a method of a root rewritten the same
+way). Repair them with `update_node SET REFERENCE`, reading the new ids from a fresh `print_node`. Refs
+from other roots into the rewritten one (test `has error` annotations, callers) break the same way.
+
 ## A temporary model sees no accessory (library) models (2026-11-19)
 
 A model created with `TemporaryModels.getInstance().createEditable(false, TempModuleOptions.forDefaultModule())`
