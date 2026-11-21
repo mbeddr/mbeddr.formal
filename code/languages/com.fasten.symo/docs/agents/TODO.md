@@ -10,6 +10,10 @@ investigations specific to this project's own domain and generator pipeline).
 The entries further down are a chronological log; the counts in them are what was observed **at that
 time** and were not re-checked afterwards.
 
+**After the trigger-kind editor 2026-11-21** (see Gap 7): `Tests in 'baselan'` 420 tests, 0 failures
+(+1 `_275_Transitions_TypeTriggerKindAfterAccept`, mutation-checked: with the "after" action setting
+`at` it fails `triggerKind = at, expected: after`). Importer unchanged, so the counts below still hold.
+
 **After the enum change 2026-11-21** (`portionKind`/`triggerKind` as enums, see Gap 7):
 `Tests in 'baselan'` 419 tests, 0 failures (the 5 editor failures below are fixed: the portion-kind cell
 no longer takes the name, and the caret cells of `_090`/`_092`/`_120` now point at
@@ -1527,8 +1531,10 @@ discussion. Each item says which lesson is blocked or affected.
   re-set by hand, no migration. Editors: both cells show only when set; typing `snapshot`/`timeslice` in
   front of `part` sets the portion kind (`SysMLv2PartUsage_PortionKindContribution`, editor test
   `_093_Portion_TypeSnapshotOnPartUsage`); the accept editor order is now `accept <kind> <payload> <expr>
-  <receiver>`, matching the textgen. Still open: no menu to enter a trigger kind in the editor, and
-  `payload`/`triggerExpression` are not hidden depending on the kind.
+  <receiver>`, matching the textgen. Typing `when`/`at`/`after` behind the `accept` keyword sets the
+  trigger kind (named menu `SysMLv2AcceptActionUsage_TriggerKindMenu`, right side transform, attached to
+  the `accept` cell with "existing and"; editor test `_275_Transitions_TypeTriggerKindAfterAccept`).
+  `payload` is shown only without a kind and `triggerExpression` only with one, as in the textgen.
   **Added upstream 2026-11-20 (`4231603c`..`6317475e`, checked 2026-11-21 against the concepts and the
   importer tests, not yet taught in the tutorial):** the `for` action (`SysMLv2ForLoopUsage`); `send`
   action (`SysMLv2SendActionUsage`) and standalone `accept` (`SysMLv2AcceptActionUsage`); `terminate`
