@@ -28457,6 +28457,134 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="44cY$cBviIn" role="3cqZAp">
+          <node concept="1Wc70l" id="44cY$cBviIo" role="3clFbw">
+            <node concept="1Wc70l" id="44cY$cBviIp" role="3uHU7B">
+              <node concept="1Wc70l" id="44cY$cBviIq" role="3uHU7B">
+                <node concept="3y3z36" id="44cY$cBviIr" role="3uHU7B">
+                  <node concept="37vLTw" id="44cY$cBviIs" role="3uHU7B">
+                    <ref role="3cqZAo" node="fNDJb86qnx" resolve="cross" />
+                  </node>
+                  <node concept="10Nm6u" id="44cY$cBviIt" role="3uHU7w" />
+                </node>
+                <node concept="3clFbC" id="44cY$cBviIu" role="3uHU7w">
+                  <node concept="2OqwBi" id="44cY$cBviK9" role="3uHU7B">
+                    <node concept="37vLTw" id="44cY$cBviJh" role="2Oq$k0">
+                      <ref role="3cqZAo" node="fNDJb86qnx" resolve="cross" />
+                    </node>
+                    <node concept="liA8E" id="44cY$cBviKa" role="2OqNvi">
+                      <ref role="37wK5l" to="guqe:~SysMLv2Parser$OwnedCrossFeatureContext.featureDeclaration()" resolve="featureDeclaration" />
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="44cY$cBviIw" role="3uHU7w" />
+                </node>
+              </node>
+              <node concept="3clFbC" id="44cY$cBviIx" role="3uHU7w">
+                <node concept="2OqwBi" id="44cY$cBviKl" role="3uHU7B">
+                  <node concept="37vLTw" id="44cY$cBviJl" role="2Oq$k0">
+                    <ref role="3cqZAo" node="fNDJb86qnx" resolve="cross" />
+                  </node>
+                  <node concept="liA8E" id="44cY$cBviKm" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$OwnedCrossFeatureContext.usageDeclaration()" resolve="usageDeclaration" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="44cY$cBviIz" role="3uHU7w" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="44cY$cBviKK" role="3uHU7w">
+              <node concept="2YIFZM" id="44cY$cBviJx" role="2Oq$k0">
+                <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+                <ref role="37wK5l" node="fNDJb8ybuL" resolve="rawText" />
+                <node concept="2OqwBi" id="44cY$cBviLg" role="37wK5m">
+                  <node concept="37vLTw" id="44cY$cBviKW" role="2Oq$k0">
+                    <ref role="3cqZAo" node="fNDJb86qnx" resolve="cross" />
+                  </node>
+                  <node concept="liA8E" id="44cY$cBviLh" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$OwnedCrossFeatureContext.basicUsagePrefix()" resolve="basicUsagePrefix" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="44cY$cBviKL" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="44cY$cBviIC" role="3clFbx">
+            <node concept="3cpWs8" id="44cY$cBviIE" role="3cqZAp">
+              <node concept="3cpWsn" id="44cY$cBviID" role="3cpWs9">
+                <property role="TrG5h" value="bare" />
+                <node concept="3uibUv" id="44cY$cBviIF" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+                <node concept="2OqwBi" id="44cY$cBviJG" role="33vP2m">
+                  <node concept="Xjq3P" id="44cY$cBviIH" role="2Oq$k0" />
+                  <node concept="liA8E" id="44cY$cBviJH" role="2OqNvi">
+                    <ref role="37wK5l" node="fNDJb86qmS" resolve="importReparsedReferenceUsage" />
+                    <node concept="3cpWs3" id="44cY$cBviJI" role="37wK5m">
+                      <node concept="3cpWs3" id="44cY$cBviJJ" role="3uHU7B">
+                        <node concept="3cpWs3" id="44cY$cBviJK" role="3uHU7B">
+                          <node concept="Xl_RD" id="44cY$cBviJL" role="3uHU7B">
+                            <property role="Xl_RC" value="ref " />
+                          </node>
+                          <node concept="2YIFZM" id="44cY$cBviKO" role="3uHU7w">
+                            <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+                            <ref role="37wK5l" node="fNDJb8ybuL" resolve="rawText" />
+                            <node concept="2OqwBi" id="44cY$cBviLr" role="37wK5m">
+                              <node concept="37vLTw" id="44cY$cBviL0" role="2Oq$k0">
+                                <ref role="3cqZAo" node="fNDJb86qnu" resolve="ctx" />
+                              </node>
+                              <node concept="liA8E" id="44cY$cBviLs" role="2OqNvi">
+                                <ref role="37wK5l" to="guqe:~SysMLv2Parser$EndFeatureUsageContext.featureDeclaration()" resolve="featureDeclaration" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="44cY$cBviJO" role="3uHU7w">
+                          <property role="Xl_RC" value=" " />
+                        </node>
+                      </node>
+                      <node concept="2YIFZM" id="44cY$cBviKS" role="3uHU7w">
+                        <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+                        <ref role="37wK5l" node="fNDJb8ybuL" resolve="rawText" />
+                        <node concept="2OqwBi" id="44cY$cBviLA" role="37wK5m">
+                          <node concept="37vLTw" id="44cY$cBviL4" role="2Oq$k0">
+                            <ref role="3cqZAo" node="fNDJb86qnu" resolve="ctx" />
+                          </node>
+                          <node concept="liA8E" id="44cY$cBviLB" role="2OqNvi">
+                            <ref role="37wK5l" to="guqe:~SysMLv2Parser$EndFeatureUsageContext.usageCompletion()" resolve="usageCompletion" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="44cY$cBviIR" role="3cqZAp">
+              <node concept="2YIFZM" id="44cY$cBviJT" role="3clFbG">
+                <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                <ref role="37wK5l" node="3MUZSeG7bTb" resolve="markEnd" />
+                <node concept="37vLTw" id="44cY$cBviJU" role="37wK5m">
+                  <ref role="3cqZAo" node="44cY$cBviID" resolve="bare" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="44cY$cBviIU" role="3cqZAp">
+              <node concept="2YIFZM" id="44cY$cBviJX" role="3clFbG">
+                <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                <ref role="37wK5l" node="4K3gUKFdI6w" resolve="markImplicitRef" />
+                <node concept="37vLTw" id="44cY$cBviJY" role="37wK5m">
+                  <ref role="3cqZAo" node="44cY$cBviID" resolve="bare" />
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs6" id="44cY$cBviIX" role="3cqZAp">
+              <node concept="37vLTw" id="44cY$cBviIY" role="3cqZAk">
+                <ref role="3cqZAo" node="44cY$cBviID" resolve="bare" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbJ" id="fNDJb86qnB" role="3cqZAp">
           <node concept="22lmx$" id="fNDJb86qnC" role="3clFbw">
             <node concept="3clFbC" id="fNDJb86qnD" role="3uHU7B">

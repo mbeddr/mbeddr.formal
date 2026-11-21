@@ -7537,6 +7537,112 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="44cY$cBuy_E" role="1SL9yI">
+      <property role="TrG5h" value="testAllocationDefBareEnds" />
+      <node concept="3cqZAl" id="44cY$cBuy_F" role="3clF45" />
+      <node concept="3clFbS" id="44cY$cBuy_G" role="3clF47">
+        <node concept="3cpWs8" id="44cY$cBuy_H" role="3cqZAp">
+          <node concept="3cpWsn" id="44cY$cBuy_I" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="17QB3L" id="44cY$cBuy_J" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBuy_K" role="3cqZAp">
+          <node concept="37vLTI" id="44cY$cBuy_L" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBuy_M" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBuy_N" role="37vLTx">
+              <property role="Xl_RC" value="package Garage {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBuy_O" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBuy_P" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBuy_Q" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBuy_R" role="37vLTx">
+              <property role="Xl_RC" value="  allocation def FunctionToComponent {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBuy_S" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBuy_T" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBuy_U" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBuy_V" role="37vLTx">
+              <property role="Xl_RC" value="    end logical;\n    end physical;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBuy_W" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBuy_X" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBuy_Y" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBuy_Z" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBuyA0" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBuyA1" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBuyA2" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBuyA3" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="44cY$cBuyA4" role="3cqZAp">
+          <node concept="3cpWsn" id="44cY$cBuyA5" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="2YIFZM" id="44cY$cBuyA6" role="33vP2m">
+              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <node concept="37vLTw" id="44cY$cBuyA7" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="44cY$cBuyA8" role="37wK5m">
+                <property role="Xl_RC" value="TestAllocationDefBareEnds" />
+              </node>
+              <node concept="1jxXqW" id="44cY$cBuyA9" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="44cY$cBuyAa" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="1gVbGN" id="44cY$cBuyAb" role="3cqZAp">
+          <node concept="2OqwBi" id="44cY$cBuyAc" role="1gVkn0">
+            <node concept="2YIFZM" id="44cY$cBuyAd" role="2Oq$k0">
+              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <node concept="37vLTw" id="44cY$cBuyAe" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="44cY$cBuyAf" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBuyA5" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="44cY$cBuyAg" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="44cY$cBuyAh" role="1gVpfI">
+            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+            <node concept="37vLTw" id="44cY$cBuyAi" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBuy_I" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="44cY$cBuyAj" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBuyA5" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="3$z5ynYuhwA">
     <property role="TrG5h" value="_090_OccurrencesGapsTest" />
