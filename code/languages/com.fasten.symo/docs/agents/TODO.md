@@ -1789,3 +1789,9 @@ discussion. Each item says which lesson is blocked or affected.
   to b;` spelling).
 - **Orphaned run configurations** `_195_IndexedConnectorEndTest` and `_330_ConnectIndexCheck` (tests were
   deleted with the reverted index work) — removed 2026-11-16.
+- **State checks missing (found by the Lesson 6 fidelity audit, 2026-11-21).** (1) No check that a parallel
+  state has no transitions between its substates (spec `validateStateDefinitionParallelSubactions`).
+  (2) No check for more than one entry, do or exit action per state (`validateState*StateSubactionKind`).
+  (3) `SysMLv2TransitionUsage_Constraints` allows a transition only inside a state def/usage; the spec also
+  allows it in action def/usage (`decisionTransitions`). Whether scoping offers transition names as
+  transition targets is untested (the spec allows it, since a transition usage is an action usage).
