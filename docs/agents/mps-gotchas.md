@@ -12,6 +12,14 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Roots created from a console snippet keep unresolved qualified names until the reifier runs over the whole model (2026-11-21)
+
+When roots are created by importing SysML text from a console Java snippet (importer `main` solution), cross-root names such as
+`private import Recap::*;` or `Recap::Order` stay unresolved text if the target root did not exist at that moment or its package was
+renamed afterwards. `reload_all` does not fix it. Run `com.symo.sysmlv2.baselan.importer.main.SysMLv2TypeReifier.reifyEverything(model)`
+over the whole model once all roots exist. Related console facts: roots are deleted with `model.removeRootNode(r)` (`alter_nodes DELETE_NODES` is
+invalid for roots); importing the same text twice duplicates the roots; a `then` cannot follow a flow line in an action body, so write flows after `then done;`.
+
 ## `MPSNodeComparator` does not see a reference bound to a wrong target with the same name (2026-11-21)
 
 The node comparison from `de.itemis.mps.compare` (`MPSNodeComparator`, used by `AssertNodeEquals` and
