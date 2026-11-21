@@ -307,6 +307,7 @@
       <concept id="8974276187400348177" name="jetbrains.mps.lang.access.structure.ExecuteCommandStatement" flags="nn" index="1QHqEO" />
     </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <child id="8930763252717678425" name="types" index="8EhU5" />
@@ -364,6 +365,14 @@
         <child id="7140692429575677858" name="subsets" index="3wdj9c" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
+      <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
+      <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
+        <child id="6353433212932081537" name="types" index="SPUDp" />
+      </concept>
+      <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
+        <child id="6353433212885159902" name="content" index="66U86" />
+      </concept>
+      <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
@@ -22080,6 +22089,252 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="44cY$cBCDrt" role="1SL9yI">
+      <property role="TrG5h" value="testImportFlowThroughActionUsages" />
+      <node concept="3cqZAl" id="44cY$cBCDrv" role="3clF45" />
+      <node concept="3clFbS" id="44cY$cBCDrw" role="3clF47">
+        <node concept="3cpWs8" id="44cY$cBCDrx" role="3cqZAp">
+          <node concept="3cpWsn" id="44cY$cBCDry" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="44cY$cBCDrz" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDr$" role="3cqZAp">
+          <node concept="37vLTI" id="44cY$cBCDr_" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDrA" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDrB" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDrC" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDrD" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDrE" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDrF" role="37vLTx">
+              <property role="Xl_RC" value="  item def Parcel {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDrG" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDrH" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDrI" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDrJ" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDrK" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDrL" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDrM" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDrN" role="37vLTx">
+              <property role="Xl_RC" value="  action def PickUp {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDrO" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDrP" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDrQ" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDrR" role="37vLTx">
+              <property role="Xl_RC" value="    out item parcel : Parcel;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDrS" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDrT" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDrU" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDrV" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDrW" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDrX" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDrY" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDrZ" role="37vLTx">
+              <property role="Xl_RC" value="  action def Fly {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDs0" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDs1" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDs2" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDs3" role="37vLTx">
+              <property role="Xl_RC" value="    in item parcel : Parcel;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDs4" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDs5" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDs6" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDs7" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDs8" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDs9" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDsa" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDsb" role="37vLTx">
+              <property role="Xl_RC" value="  action def Deliver {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsc" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDsd" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDse" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDsf" role="37vLTx">
+              <property role="Xl_RC" value="    action pickUp : PickUp;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsg" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDsh" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDsi" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDsj" role="37vLTx">
+              <property role="Xl_RC" value="    action fly : Fly;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsk" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDsl" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDsm" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDsn" role="37vLTx">
+              <property role="Xl_RC" value="    flow from pickUp.parcel to fly.parcel;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDso" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDsp" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDsq" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDsr" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDss" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBCDst" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBCDsu" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBCDsv" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="44cY$cBCDsw" role="3cqZAp">
+          <node concept="3cpWsn" id="44cY$cBCDsx" role="3cpWs9">
+            <property role="TrG5h" value="tmp" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="tmp" />
+            <node concept="2YIFZM" id="44cY$cBCDsy" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
+              <node concept="37vLTw" id="44cY$cBCDsz" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBCDry" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="44cY$cBCDs$" role="37wK5m">
+                <property role="Xl_RC" value="ActionFlowFile" />
+              </node>
+              <node concept="1jxXqW" id="44cY$cBCDs_" role="37wK5m" />
+            </node>
+            <node concept="H_c77" id="44cY$cBCDsA" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsB" role="3cqZAp">
+          <node concept="2YIFZM" id="44cY$cBCDsC" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="6coPuU37$59" resolve="reifyItemDefinitionRefs" />
+            <node concept="37vLTw" id="44cY$cBCDsD" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBCDsx" resolve="tmp" />
+            </node>
+            <node concept="1jxXqW" id="44cY$cBCDsE" role="37wK5m" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsF" role="3cqZAp">
+          <node concept="2YIFZM" id="44cY$cBCDsG" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="7JKstLNm9oX" resolve="reifyPartDefinitionRefs" />
+            <node concept="37vLTw" id="44cY$cBCDsH" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBCDsx" resolve="tmp" />
+            </node>
+            <node concept="1jxXqW" id="44cY$cBCDsI" role="37wK5m" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsJ" role="3cqZAp">
+          <node concept="2YIFZM" id="44cY$cBCDsK" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="3MUZSeIijNZ" resolve="reifyFlowDefinitionRefs" />
+            <node concept="37vLTw" id="44cY$cBCDsL" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBCDsx" resolve="tmp" />
+            </node>
+            <node concept="1jxXqW" id="44cY$cBCDsM" role="37wK5m" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsN" role="3cqZAp">
+          <node concept="2YIFZM" id="44cY$cBCDsO" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="6coPuU3gCbX" resolve="reifyUsageRefs" />
+            <node concept="37vLTw" id="44cY$cBCDsP" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBCDsx" resolve="tmp" />
+            </node>
+            <node concept="1jxXqW" id="44cY$cBCDsQ" role="37wK5m" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsR" role="3cqZAp">
+          <node concept="2YIFZM" id="44cY$cBCDsS" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="3PUPjB2rug2" resolve="checkFirstRoot" />
+            <node concept="37vLTw" id="44cY$cBCDsT" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBCDsx" resolve="tmp" />
+            </node>
+            <node concept="3xONca" id="44cY$cBCDsU" role="37wK5m">
+              <ref role="3xOPvv" node="44cY$cBCDo8" resolve="action_flow_file" />
+            </node>
+            <node concept="1jxXqW" id="44cY$cBCDsV" role="37wK5m" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBCDsW" role="3cqZAp">
+          <node concept="2YIFZM" id="44cY$cBCDsX" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+            <node concept="37vLTw" id="44cY$cBCDsY" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBCDsx" resolve="tmp" />
+            </node>
+            <node concept="1jxXqW" id="44cY$cBCDsZ" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1LZb2c" id="5PKUUe1v7_j" role="1SL9yI">
       <property role="TrG5h" value="testRoundtripFlow" />
       <node concept="3cqZAl" id="5PKUUe1v7_l" role="3clF45" />
@@ -22525,6 +22780,95 @@
           <node concept="37vLTw" id="5PKUUe1v7C7" role="3tpDZA">
             <ref role="3cqZAo" node="5PKUUe1v7Bo" resolve="generateText" />
           </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="44cY$cBCDny" role="1SKRRt">
+      <node concept="2h0jOr" id="44cY$cBCDnz" role="1qenE9">
+        <property role="TrG5h" value="ActionFlowFile" />
+        <node concept="3Z9vzX" id="44cY$cBCDn$" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="3w00Z_" id="44cY$cBCDn_" role="3Z9vGx">
+            <property role="TrG5h" value="Parcel" />
+          </node>
+          <node concept="66U8D" id="44cY$cBCDnA" role="3Z9vGx">
+            <property role="TrG5h" value="PickUp" />
+            <node concept="3w00Zz" id="44cY$cBCDnB" role="66U86">
+              <property role="TrG5h" value="parcel" />
+              <node concept="3xZtmk" id="44cY$cBCDnC" role="3w00ZV">
+                <property role="3xZtlB" value="3th7jSwWnJl/out" />
+              </node>
+              <node concept="3w00Zy" id="44cY$cBCDnD" role="3w00ZT">
+                <node concept="AsIwX" id="44cY$cBCDnE" role="1MHwYB">
+                  <node concept="AsIwU" id="44cY$cBCDnF" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDn_" resolve="Parcel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="44cY$cBCDnG" role="3Z9vGx">
+            <property role="TrG5h" value="Fly" />
+            <node concept="3w00Zz" id="44cY$cBCDnH" role="66U86">
+              <property role="TrG5h" value="parcel" />
+              <node concept="3xZtmk" id="44cY$cBCDnI" role="3w00ZV" />
+              <node concept="3w00Zy" id="44cY$cBCDnJ" role="3w00ZT">
+                <node concept="AsIwX" id="44cY$cBCDnK" role="1MHwYB">
+                  <node concept="AsIwU" id="44cY$cBCDnL" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDn_" resolve="Parcel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="44cY$cBCDnM" role="3Z9vGx">
+            <property role="TrG5h" value="Deliver" />
+            <node concept="SPUEF" id="44cY$cBCDnN" role="66U86">
+              <property role="TrG5h" value="pickUp" />
+              <node concept="35c6Ng" id="44cY$cBCDnO" role="SPUDp">
+                <node concept="AsIwX" id="44cY$cBCDnQ" role="2_tBl3">
+                  <node concept="AsIwU" id="44cY$cBCDnR" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDnA" resolve="PickUp" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEF" id="44cY$cBCDnS" role="66U86">
+              <property role="TrG5h" value="fly" />
+              <node concept="35c6Ng" id="44cY$cBCDnT" role="SPUDp">
+                <node concept="AsIwX" id="44cY$cBCDnV" role="2_tBl3">
+                  <node concept="AsIwU" id="44cY$cBCDnW" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDnG" resolve="Fly" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2hSLRH" id="44cY$cBCDnX" role="66U86">
+              <node concept="2uUmlD" id="44cY$cBCDo2" role="2uUmly">
+                <node concept="3wdj9f" id="44cY$cBCDo3" role="2uUmlA">
+                  <property role="3wdj9b" value="pickUp" />
+                  <ref role="3wdj98" node="44cY$cBCDnN" resolve="pickUp" />
+                </node>
+                <node concept="3wdj9f" id="44cY$cBCDo4" role="2uUmlA">
+                  <property role="3wdj9b" value="parcel" />
+                  <ref role="3wdj98" node="44cY$cBCDnB" resolve="parcel" />
+                </node>
+              </node>
+              <node concept="2uUmlD" id="44cY$cBCDo5" role="2uUmlz">
+                <node concept="3wdj9f" id="44cY$cBCDo6" role="2uUmlA">
+                  <property role="3wdj9b" value="fly" />
+                  <ref role="3wdj98" node="44cY$cBCDnS" resolve="fly" />
+                </node>
+                <node concept="3wdj9f" id="44cY$cBCDo7" role="2uUmlA">
+                  <property role="3wdj9b" value="parcel" />
+                  <ref role="3wdj98" node="44cY$cBCDnH" resolve="parcel" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="44cY$cBCDo8" role="lGtFl">
+          <property role="TrG5h" value="action_flow_file" />
         </node>
       </node>
     </node>

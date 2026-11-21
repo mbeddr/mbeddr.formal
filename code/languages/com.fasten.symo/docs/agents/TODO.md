@@ -10,6 +10,9 @@ investigations specific to this project's own domain and generator pipeline).
 The entries further down are a chronological log; the counts in them are what was observed **at that
 time** and were not re-checked afterwards.
 
+**After Gap 4 re-check 2026-11-21:** `Tests in 'baselan'` 424 tests, 0 failures (+1 `_323_FlowThroughActionUsages`);
+`Tests in '_010_smoke_test@tests'` 455 tests, 0 failures (+1 `_250_FlowTest.testImportFlowThroughActionUsages`).
+
 **After Gap 12 2026-11-21:** `Tests in 'baselan'` 423 tests, 0 failures (+3 `_322_AllocationEndsCheck`).
 Importer and smoke counts unchanged.
 
@@ -1503,9 +1506,18 @@ discussion. Each item says which lesson is blocked or affected.
 - **Gap 1: expressions are uninterpreted text** (`SysMLv2PlainTextExpression`, `# m <= 2000 #`). Postponed
   by decision; lessons use the plain-text form. Affects requirement constraints, guards, triggers,
   calculations.
-- **Gap 4: feature chains through typed action usages do not resolve.** In `flow from pickUp.parcel to
-  fly.parcel` the second segment stays unresolved; the same chain through part usages works. Affects
-  Part D (interactions).
+- **Gap 4: feature chains through typed action usages do not resolve — NO LONGER REPRODUCES, re-checked
+  2026-11-21.** In `flow from pickUp.parcel to fly.parcel` the second segment stayed unresolved; the same
+  chain through part usages worked. Most likely fixed by later chain-scoping work (an action usage is an
+  `ISysMLv2Namespace`, so `SysMLv2ChainEnd.scopeOwnerAt` falls through to its `typeDefinition()` and its
+  `visibleMemberScope`). Now covered by two tests:
+  - `_323_FlowThroughActionUsages` (`_030_checking_rules`): a `ScopesTest` on `fly.cargo` asserts the scope
+    is exactly Fly's `cargo` plus the 20 members inherited from `Actions::Action`, so `PickUp::parcel` is
+    not visible there.
+  - `_250_FlowTest.testImportFlowThroughActionUsages` (importer smoke): imports the original snippet and
+    compares with a fixture whose chain segments are all bound. It fails when a segment is left unbound
+    (checked by mutation). It does not catch a segment bound to a wrong target with the same name (see
+    the gotcha on `checkFirstRoot`), which is why the scope test uses different feature names.
 - **Gap 5: the flow-direction check ignored port conjugation — FIXED 2026-11-15** (`01cfd26b`,
   `effectiveEndDirection()`; test `_031_FlowEndsConjugatedPorts`). Port compatibility on `connect` itself
   is checked (`dac75075`, `check_SysMLv2ConnectionUsage_portCompatibility`).

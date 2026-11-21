@@ -44,6 +44,10 @@
       <concept id="7835233914439520906" name="jetbrains.mps.lang.test.structure.AbstractNodeRuleCheckOperation" flags="ng" index="mZCkL">
         <child id="710597951278798299" name="expectedMessage" index="1DMPz9" />
       </concept>
+      <concept id="511191073233700873" name="jetbrains.mps.lang.test.structure.ScopesTest" flags="ng" index="2rqxmr">
+        <reference id="5449224527592117654" name="checkingReference" index="1BTHP0" />
+        <child id="3655334166513314307" name="nodes" index="3KTr4d" />
+      </concept>
       <concept id="7691029917083831655" name="jetbrains.mps.lang.test.structure.UnknownRuleReference" flags="ng" index="2u4KIi" />
       <concept id="7691029917083872157" name="jetbrains.mps.lang.test.structure.IRuleReference" flags="ngI" index="2u4UPC">
         <reference id="8333855927540250453" name="declaration" index="39XzEq" />
@@ -67,6 +71,9 @@
       </concept>
       <concept id="710597951278798236" name="jetbrains.mps.lang.test.structure.ExpectedMessageContainer" flags="ng" index="1DMPye">
         <property id="710597951278798237" name="text" index="1DMPyf" />
+      </concept>
+      <concept id="3655334166513314291" name="jetbrains.mps.lang.test.structure.ScopesExpectedNode" flags="ng" index="3KTrbX">
+        <reference id="4052780437578824735" name="ref" index="3AHY9a" />
       </concept>
       <concept id="1225978065297" name="jetbrains.mps.lang.test.structure.SimpleNodeTest" flags="ng" index="1LZb2c" />
     </language>
@@ -17824,6 +17831,166 @@
                   <node concept="1TM$A" id="44cY$cBAB$Z" role="7EUXB">
                     <node concept="2PYRI3" id="44cY$cBAB_0" role="3lydEf">
                       <ref role="39XzEq" to="6e71:44cY$cBABfD" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="44cY$cBCDmo">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_323_FlowThroughActionUsages" />
+    <node concept="1qefOq" id="44cY$cBCDmp" role="1SKRRt">
+      <node concept="2h0jOr" id="44cY$cBCDmq" role="1qenE9">
+        <property role="TrG5h" value="_323_FlowThroughActionUsages_file" />
+        <node concept="3Z9vzX" id="44cY$cBCDmr" role="2h0jOs">
+          <property role="TrG5h" value="g4" />
+          <node concept="3w00Z_" id="44cY$cBCDms" role="3Z9vGx">
+            <property role="TrG5h" value="Parcel" />
+            <node concept="3HG_t4" id="44cY$cBCDmt" role="3w00ZY">
+              <property role="3HG_t5" value="p" />
+            </node>
+          </node>
+          <node concept="66U8D" id="44cY$cBCDmu" role="3Z9vGx">
+            <property role="TrG5h" value="PickUp" />
+            <node concept="3w00Zz" id="44cY$cBCDmv" role="66U86">
+              <property role="TrG5h" value="parcel" />
+              <node concept="3xZtmk" id="44cY$cBCDmw" role="3w00ZV">
+                <property role="3xZtlB" value="3th7jSwWnJl/out" />
+              </node>
+              <node concept="3w00Zy" id="44cY$cBCDmx" role="3w00ZT">
+                <node concept="AsIwX" id="44cY$cBCDmy" role="1MHwYB">
+                  <node concept="AsIwU" id="44cY$cBCDmz" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDms" resolve="Parcel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="44cY$cBCDm$" role="3Z9vGx">
+            <property role="TrG5h" value="Fly" />
+            <node concept="3w00Zz" id="44cY$cBCDm_" role="66U86">
+              <property role="TrG5h" value="cargo" />
+              <node concept="3xZtmk" id="44cY$cBCDmA" role="3w00ZV" />
+              <node concept="3w00Zy" id="44cY$cBCDmB" role="3w00ZT">
+                <node concept="AsIwX" id="44cY$cBCDmC" role="1MHwYB">
+                  <node concept="AsIwU" id="44cY$cBCDmD" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDms" resolve="Parcel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="44cY$cBCDmE" role="3Z9vGx">
+            <property role="TrG5h" value="Deliver" />
+            <node concept="SPUEF" id="44cY$cBCDmF" role="66U86">
+              <property role="TrG5h" value="pickUp" />
+              <node concept="35c6Ng" id="44cY$cBCDmG" role="SPUDp">
+                <node concept="AsIwX" id="44cY$cBCDmI" role="2_tBl3">
+                  <node concept="AsIwU" id="44cY$cBCDmJ" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDmu" resolve="PickUp" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEF" id="44cY$cBCDmK" role="66U86">
+              <property role="TrG5h" value="fly" />
+              <node concept="35c6Ng" id="44cY$cBCDmL" role="SPUDp">
+                <node concept="AsIwX" id="44cY$cBCDmN" role="2_tBl3">
+                  <node concept="AsIwU" id="44cY$cBCDmO" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cBCDm$" resolve="Fly" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2hSLRH" id="44cY$cBCDmP" role="66U86">
+              <property role="TrG5h" value="handOver" />
+              <node concept="2uUmlD" id="44cY$cBCDmU" role="2uUmly">
+                <node concept="3wdj9f" id="44cY$cBCDmV" role="2uUmlA">
+                  <property role="3wdj9b" value="pickUp" />
+                  <ref role="3wdj98" node="44cY$cBCDmF" resolve="pickUp" />
+                </node>
+                <node concept="3wdj9f" id="44cY$cBCDmW" role="2uUmlA">
+                  <property role="3wdj9b" value="parcel" />
+                  <ref role="3wdj98" node="44cY$cBCDmv" resolve="parcel" />
+                </node>
+              </node>
+              <node concept="2uUmlD" id="44cY$cBCDmX" role="2uUmlz">
+                <node concept="3wdj9f" id="44cY$cBCDmY" role="2uUmlA">
+                  <property role="3wdj9b" value="fly" />
+                  <ref role="3wdj98" node="44cY$cBCDmK" resolve="fly" />
+                </node>
+                <node concept="3wdj9f" id="44cY$cBCDmZ" role="2uUmlA">
+                  <property role="3wdj9b" value="cargo" />
+                  <ref role="3wdj98" node="44cY$cBCDm_" resolve="cargo" />
+                  <node concept="2rqxmr" id="44cY$cBIaeo" role="lGtFl">
+                    <ref role="1BTHP0" node="44cY$cBCDm_" resolve="cargo" />
+                    <node concept="3KTrbX" id="44cY$cBIaep" role="3KTr4d">
+                      <ref role="3AHY9a" node="44cY$cBCDm_" resolve="cargo" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeq" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_ol" resolve="acceptSubactions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaer" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_oN" resolve="forks" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaes" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_ox" resolve="controls" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaet" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeu" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_oX" resolve="decisionTransitions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaev" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_pt" resolve="forLoops" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaew" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_nV" resolve="start" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaex" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_or" resolve="terminateSubactions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaey" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_nQ" resolve="self" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaez" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_p2" resolve="assignments" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIae$" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_o3" resolve="subactions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIae_" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_ph" resolve="loops" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeA" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_of" resolve="sendSubactions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeB" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_oJ" resolve="joins" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeC" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_oF" resolve="decisions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeD" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_pb" resolve="ifSubactions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeE" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_oA" resolve="merges" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeF" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_nT" resolve="incomingTransfers" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeG" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_oR" resolve="transitions" />
+                    </node>
+                    <node concept="3KTrbX" id="44cY$cBIaeH" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:4QEfSMD5_pn" resolve="whileLoops" />
                     </node>
                   </node>
                 </node>
