@@ -2791,7 +2791,7 @@
     <node concept="1TJgyi" id="3$z5ynMHEOZ" role="1TKVEl">
       <property role="IQ2nx" value="4117158836588424511" />
       <property role="TrG5h" value="portionKind" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+      <ref role="AX2Wp" node="44cY$czMfDQ" resolve="SysMLv2PortionKind" />
     </node>
     <node concept="1TJgyj" id="3$z5ynQZkHY" role="1TKVEi">
       <property role="IQ2ns" value="4117158836660161406" />
@@ -2988,7 +2988,7 @@
     <node concept="1TJgyi" id="4K3gUKIx8cg" role="1TKVEl">
       <property role="IQ2nx" value="5477295978606527248" />
       <property role="TrG5h" value="triggerKind" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+      <ref role="AX2Wp" node="44cY$czMfDX" resolve="SysMLv2TriggerKind" />
     </node>
     <node concept="1TJgyj" id="4K3gUKLHrt8" role="1TKVEi">
       <property role="IQ2ns" value="5477295978660083528" />
@@ -3525,6 +3525,39 @@
     </node>
     <node concept="PrWs8" id="4K3gUKPg0td" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+  </node>
+  <node concept="25R3W" id="44cY$czMfDQ">
+    <property role="3F6X1D" value="4687396478455970422" />
+    <property role="TrG5h" value="SysMLv2PortionKind" />
+    <node concept="25R33" id="44cY$czMfDS" role="25R1y">
+      <property role="3tVfz5" value="3215370112006096452" />
+      <property role="TrG5h" value="snapshot" />
+      <property role="1L1pqM" value="snapshot" />
+    </node>
+    <node concept="25R33" id="44cY$czMfDT" role="25R1y">
+      <property role="3tVfz5" value="5410691056457566104" />
+      <property role="TrG5h" value="timeslice" />
+      <property role="1L1pqM" value="timeslice" />
+    </node>
+  </node>
+  <node concept="25R3W" id="44cY$czMfDX">
+    <property role="3F6X1D" value="4687396478455970429" />
+    <property role="TrG5h" value="SysMLv2TriggerKind" />
+    <node concept="25R33" id="44cY$czMfDZ" role="25R1y">
+      <property role="3tVfz5" value="7003721274517057376" />
+      <property role="TrG5h" value="when" />
+      <property role="1L1pqM" value="when" />
+    </node>
+    <node concept="25R33" id="44cY$czMfE0" role="25R1y">
+      <property role="3tVfz5" value="8973128494742046051" />
+      <property role="TrG5h" value="at" />
+      <property role="1L1pqM" value="at" />
+    </node>
+    <node concept="25R33" id="44cY$czMfE1" role="25R1y">
+      <property role="3tVfz5" value="7004470403073208404" />
+      <property role="TrG5h" value="after" />
+      <property role="1L1pqM" value="after" />
     </node>
   </node>
 </model>

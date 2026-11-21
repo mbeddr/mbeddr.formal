@@ -15187,69 +15187,37 @@
             <node concept="10Nm6u" id="3$z5ynNcdwp" role="3uHU7w" />
           </node>
           <node concept="3clFbS" id="3$z5ynNcdwr" role="3clFbx">
-            <node concept="1DcWWT" id="3$z5ynNcdws" role="3cqZAp">
-              <node concept="2OqwBi" id="3$z5ynNcdOl" role="1DdaDG">
-                <node concept="2OqwBi" id="3$z5ynNcdM4" role="2Oq$k0">
-                  <node concept="37vLTw" id="3$z5ynNcdJH" role="2Oq$k0">
-                    <ref role="3cqZAo" node="3$z5ynNcdv_" resolve="usage" />
-                  </node>
-                  <node concept="liA8E" id="3$z5ynNcdM5" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="3$z5ynNcdOm" role="2OqNvi">
-                  <ref role="37wK5l" to="c17a:~SAbstractConcept.getProperties()" resolve="getProperties" />
-                </node>
-              </node>
-              <node concept="3cpWsn" id="3$z5ynNcdwE" role="1Duv9x">
-                <property role="TrG5h" value="p" />
-                <node concept="3uibUv" id="3$z5ynNcdwG" role="1tU5fm">
-                  <ref role="3uigEE" to="c17a:~SProperty" resolve="SProperty" />
-                </node>
-              </node>
-              <node concept="3clFbS" id="3$z5ynNcdwu" role="2LFqv$">
-                <node concept="3clFbJ" id="3$z5ynNcdwv" role="3cqZAp">
-                  <node concept="2OqwBi" id="3$z5ynNcdOH" role="3clFbw">
-                    <node concept="2OqwBi" id="3$z5ynNcdMn" role="2Oq$k0">
-                      <node concept="37vLTw" id="3$z5ynNcdJW" role="2Oq$k0">
-                        <ref role="3cqZAo" node="3$z5ynNcdwE" resolve="p" />
-                      </node>
-                      <node concept="liA8E" id="3$z5ynNcdMo" role="2OqNvi">
-                        <ref role="37wK5l" to="c17a:~SProperty.getName()" resolve="getName" />
-                      </node>
+            <node concept="3clFbF" id="44cY$czMfHm" role="3cqZAp">
+              <node concept="37vLTI" id="44cY$czMfHn" role="3clFbG">
+                <node concept="2OqwBi" id="44cY$czMfHo" role="37vLTJ">
+                  <node concept="1PxgMI" id="44cY$czMfHp" role="2Oq$k0">
+                    <node concept="37vLTw" id="44cY$czMfHq" role="1m5AlR">
+                      <ref role="3cqZAo" node="3$z5ynNcdv_" resolve="usage" />
                     </node>
-                    <node concept="liA8E" id="3$z5ynNcdOI" role="2OqNvi">
-                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-                      <node concept="Xl_RD" id="3$z5ynNcdOJ" role="37wK5m">
-                        <property role="Xl_RC" value="portionKind" />
-                      </node>
+                    <node concept="chp4Y" id="44cY$czShUD" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
                     </node>
                   </node>
-                  <node concept="3clFbS" id="3$z5ynNcdw$" role="3clFbx">
-                    <node concept="3clFbF" id="3$z5ynNcdw_" role="3cqZAp">
-                      <node concept="2OqwBi" id="3$z5ynNcdMy" role="3clFbG">
-                        <node concept="37vLTw" id="3$z5ynNcdK3" role="2Oq$k0">
-                          <ref role="3cqZAo" node="3$z5ynNcdv_" resolve="usage" />
+                  <node concept="3TrcHB" id="44cY$czMfHr" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:3$z5ynMHEOZ" resolve="portionKind" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="44cY$czMfHs" role="37vLTx">
+                  <node concept="1XH99k" id="44cY$czMfHt" role="2Oq$k0">
+                    <ref role="1XH99l" to="5rf1:44cY$czMfDQ" resolve="SysMLv2PortionKind" />
+                  </node>
+                  <node concept="2ViDtW" id="44cY$czMfHu" role="2OqNvi">
+                    <node concept="2OqwBi" id="3$z5ynNcdPB" role="2ViJBj">
+                      <node concept="2OqwBi" id="3$z5ynNcdPg" role="2Oq$k0">
+                        <node concept="37vLTw" id="3$z5ynNcdOX" role="2Oq$k0">
+                          <ref role="3cqZAo" node="3$z5ynNcdvB" resolve="prefix" />
                         </node>
-                        <node concept="liA8E" id="3$z5ynNcdMz" role="2OqNvi">
-                          <ref role="37wK5l" to="mhbf:~SNode.setProperty(org.jetbrains.mps.openapi.language.SProperty,java.lang.String)" resolve="setProperty" />
-                          <node concept="37vLTw" id="3$z5ynNcdM$" role="37wK5m">
-                            <ref role="3cqZAo" node="3$z5ynNcdwE" resolve="p" />
-                          </node>
-                          <node concept="2OqwBi" id="3$z5ynNcdPB" role="37wK5m">
-                            <node concept="2OqwBi" id="3$z5ynNcdPg" role="2Oq$k0">
-                              <node concept="37vLTw" id="3$z5ynNcdOX" role="2Oq$k0">
-                                <ref role="3cqZAo" node="3$z5ynNcdvB" resolve="prefix" />
-                              </node>
-                              <node concept="liA8E" id="3$z5ynNcdPh" role="2OqNvi">
-                                <ref role="37wK5l" to="guqe:~SysMLv2Parser$OccurrenceUsagePrefixContext.portionKind()" resolve="portionKind" />
-                              </node>
-                            </node>
-                            <node concept="liA8E" id="3$z5ynNcdPC" role="2OqNvi">
-                              <ref role="37wK5l" to="p3ir:~RuleContext.getText()" resolve="getText" />
-                            </node>
-                          </node>
+                        <node concept="liA8E" id="3$z5ynNcdPh" role="2OqNvi">
+                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$OccurrenceUsagePrefixContext.portionKind()" resolve="portionKind" />
                         </node>
+                      </node>
+                      <node concept="liA8E" id="3$z5ynNcdPC" role="2OqNvi">
+                        <ref role="37wK5l" to="p3ir:~RuleContext.getText()" resolve="getText" />
                       </node>
                     </node>
                   </node>
@@ -52382,49 +52350,61 @@
                 </node>
               </node>
             </node>
-            <node concept="3clFbF" id="4K3gUKJx3m7" role="3cqZAp">
-              <node concept="2YIFZM" id="4K3gUKJx3ut" role="3clFbG">
-                <ref role="1Pybhc" node="2JnY6EHHHBr" resolve="SysMLv2ImportBehavior" />
-                <ref role="37wK5l" node="3$z5ynSO1_S" resolve="setProp" />
-                <node concept="37vLTw" id="4K3gUKJx3uu" role="37wK5m">
-                  <ref role="3cqZAo" node="4K3gUKJx3m3" resolve="t" />
-                </node>
-                <node concept="Xl_RD" id="4K3gUKJx3uv" role="37wK5m">
-                  <property role="Xl_RC" value="triggerKind" />
-                </node>
-                <node concept="3K4zz7" id="4K3gUKJx3uw" role="37wK5m">
-                  <node concept="3y3z36" id="4K3gUKJx3ux" role="3K4Cdx">
-                    <node concept="2OqwBi" id="4K3gUKJx3xQ" role="3uHU7B">
-                      <node concept="37vLTw" id="4K3gUKJx3wf" role="2Oq$k0">
-                        <ref role="3cqZAo" node="4K3gUKJx3lX" resolve="te" />
-                      </node>
-                      <node concept="liA8E" id="4K3gUKJx3xR" role="2OqNvi">
-                        <ref role="37wK5l" to="guqe:~SysMLv2Parser$TriggerExpressionContext.WHEN()" resolve="WHEN" />
-                      </node>
+            <node concept="3clFbF" id="44cY$czMfIN" role="3cqZAp">
+              <node concept="37vLTI" id="44cY$czMfIO" role="3clFbG">
+                <node concept="2OqwBi" id="44cY$czMfIP" role="37vLTJ">
+                  <node concept="1PxgMI" id="44cY$czMfIQ" role="2Oq$k0">
+                    <node concept="37vLTw" id="44cY$czMfIR" role="1m5AlR">
+                      <ref role="3cqZAo" node="4K3gUKJx3m3" resolve="t" />
                     </node>
-                    <node concept="10Nm6u" id="4K3gUKJx3uz" role="3uHU7w" />
+                    <node concept="chp4Y" id="44cY$czShUC" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+                    </node>
                   </node>
-                  <node concept="Xl_RD" id="4K3gUKJx3u$" role="3K4E3e">
-                    <property role="Xl_RC" value="when" />
+                  <node concept="3TrcHB" id="44cY$czMfIS" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:4K3gUKIx8cg" resolve="triggerKind" />
                   </node>
-                  <node concept="1eOMI4" id="4K3gUKJx3u_" role="3K4GZi">
-                    <node concept="3K4zz7" id="4K3gUKJx3uA" role="1eOMHV">
-                      <node concept="3y3z36" id="4K3gUKJx3uB" role="3K4Cdx">
-                        <node concept="2OqwBi" id="4K3gUKJx3y2" role="3uHU7B">
-                          <node concept="37vLTw" id="4K3gUKJx3wj" role="2Oq$k0">
+                </node>
+                <node concept="2OqwBi" id="44cY$czMfIT" role="37vLTx">
+                  <node concept="1XH99k" id="44cY$czMfIU" role="2Oq$k0">
+                    <ref role="1XH99l" to="5rf1:44cY$czMfDX" resolve="SysMLv2TriggerKind" />
+                  </node>
+                  <node concept="2ViDtW" id="44cY$czMfIV" role="2OqNvi">
+                    <node concept="3K4zz7" id="4K3gUKJx3uw" role="2ViJBj">
+                      <node concept="3y3z36" id="4K3gUKJx3ux" role="3K4Cdx">
+                        <node concept="2OqwBi" id="4K3gUKJx3xQ" role="3uHU7B">
+                          <node concept="37vLTw" id="4K3gUKJx3wf" role="2Oq$k0">
                             <ref role="3cqZAo" node="4K3gUKJx3lX" resolve="te" />
                           </node>
-                          <node concept="liA8E" id="4K3gUKJx3y3" role="2OqNvi">
-                            <ref role="37wK5l" to="guqe:~SysMLv2Parser$TriggerExpressionContext.AT()" resolve="AT" />
+                          <node concept="liA8E" id="4K3gUKJx3xR" role="2OqNvi">
+                            <ref role="37wK5l" to="guqe:~SysMLv2Parser$TriggerExpressionContext.WHEN()" resolve="WHEN" />
                           </node>
                         </node>
-                        <node concept="10Nm6u" id="4K3gUKJx3uD" role="3uHU7w" />
+                        <node concept="10Nm6u" id="4K3gUKJx3uz" role="3uHU7w" />
                       </node>
-                      <node concept="Xl_RD" id="4K3gUKJx3uE" role="3K4E3e">
-                        <property role="Xl_RC" value="at" />
+                      <node concept="Xl_RD" id="4K3gUKJx3u$" role="3K4E3e">
+                        <property role="Xl_RC" value="when" />
                       </node>
-                      <node concept="Xl_RD" id="4K3gUKJx3uF" role="3K4GZi">
-                        <property role="Xl_RC" value="after" />
+                      <node concept="1eOMI4" id="4K3gUKJx3u_" role="3K4GZi">
+                        <node concept="3K4zz7" id="4K3gUKJx3uA" role="1eOMHV">
+                          <node concept="3y3z36" id="4K3gUKJx3uB" role="3K4Cdx">
+                            <node concept="2OqwBi" id="4K3gUKJx3y2" role="3uHU7B">
+                              <node concept="37vLTw" id="4K3gUKJx3wj" role="2Oq$k0">
+                                <ref role="3cqZAo" node="4K3gUKJx3lX" resolve="te" />
+                              </node>
+                              <node concept="liA8E" id="4K3gUKJx3y3" role="2OqNvi">
+                                <ref role="37wK5l" to="guqe:~SysMLv2Parser$TriggerExpressionContext.AT()" resolve="AT" />
+                              </node>
+                            </node>
+                            <node concept="10Nm6u" id="4K3gUKJx3uD" role="3uHU7w" />
+                          </node>
+                          <node concept="Xl_RD" id="4K3gUKJx3uE" role="3K4E3e">
+                            <property role="Xl_RC" value="at" />
+                          </node>
+                          <node concept="Xl_RD" id="4K3gUKJx3uF" role="3K4GZi">
+                            <property role="Xl_RC" value="after" />
+                          </node>
+                        </node>
                       </node>
                     </node>
                   </node>
