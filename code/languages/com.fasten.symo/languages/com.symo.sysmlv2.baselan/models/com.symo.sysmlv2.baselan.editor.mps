@@ -4926,10 +4926,7 @@
       </node>
       <node concept="3F0ifn" id="5wFVtxuhhKu" role="3EZMnx">
         <property role="3F0ifm" value="{" />
-        <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
-        <node concept="11L4FC" id="5wFVtxuhhKv" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
+        <ref role="1k5W1q" to="1ks0:7vLXn591F$s" resolve="LeftParensStyle" />
       </node>
       <node concept="3F2HdR" id="5wFVtxuhhKw" role="3EZMnx">
         <ref role="1NtTu8" to="5rf1:5wFVtxuc4Zu" resolve="content" />
@@ -4969,6 +4966,9 @@
       <node concept="3F0ifn" id="5wFVtxuhhKH" role="3EZMnx">
         <property role="3F0ifm" value="}" />
         <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
+        <node concept="pVoyu" id="QOfrjR$x4" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhKI" role="2iSdaV" />
     </node>
@@ -5955,10 +5955,7 @@
         <node concept="3EZMnI" id="5wFVtxyomFx" role="_tjki">
           <node concept="3F0ifn" id="5wFVtxyomFy" role="3EZMnx">
             <property role="3F0ifm" value="{" />
-            <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
-            <node concept="11L4FC" id="5wFVtxyomFz" role="3F10Kt">
-              <property role="VOm3f" value="true" />
-            </node>
+            <ref role="1k5W1q" to="1ks0:7vLXn591F$s" resolve="LeftParensStyle" />
           </node>
           <node concept="3F2HdR" id="5wFVtxyomF$" role="3EZMnx">
             <ref role="1NtTu8" to="5rf1:5wFVtxwZ4u2" resolve="content" />
@@ -5996,6 +5993,9 @@
           <node concept="3F0ifn" id="5wFVtxyomFO" role="3EZMnx">
             <property role="3F0ifm" value="}" />
             <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
+            <node concept="pVoyu" id="QOfrkkmvN" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
           </node>
           <node concept="l2Vlx" id="5wFVtxyomFP" role="2iSdaV" />
         </node>
