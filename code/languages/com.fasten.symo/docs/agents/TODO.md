@@ -12,7 +12,9 @@ time** and were not re-checked afterwards.
 
 **After the trigger-kind editor 2026-11-21** (see Gap 7): `Tests in 'baselan'` 420 tests, 0 failures
 (+1 `_275_Transitions_TypeTriggerKindAfterAccept`, mutation-checked: with the "after" action setting
-`at` it fails `triggerKind = at, expected: after`). Importer unchanged, so the counts below still hold.
+`at` it fails `triggerKind = at, expected: after`). `Tests in '_100_existing_files@tests'` 77 tests,
+0 failures (+1 `_110.testTransitionTimeAndChangeTriggers`). Smoke count below still holds (importer
+unchanged).
 
 **After the enum change 2026-11-21** (`portionKind`/`triggerKind` as enums, see Gap 7):
 `Tests in 'baselan'` 419 tests, 0 failures (the 5 editor failures below are fixed: the portion-kind cell
@@ -1519,10 +1521,15 @@ discussion. Each item says which lesson is blocked or affected.
   Round trip `_480.testAllocateForms` (mutation-checked: forcing `withKeyword` fails it). The obsolete
   `_230.testUnsupportedAllocationEndpointsAreRejectedExplicitly` is removed. Unblocks Part E Lesson 1.
   Not done: n-ary connector parts (also missing for `connect`).
-- **Gap 7: concepts not found.** Still open: requirement derivation; time and change triggers
-  (`after`/`at`/`when`) on a *transition*. The transition's `SysMLv2AcceptTrigger` has only `types`,
-  `multiplicity` and `via`. The standalone `SysMLv2AcceptActionUsage` has them as `triggerKind` +
-  `triggerExpression` (`_110.testAcceptAfterExpression`).
+- **Gap 7: concepts not found.** Still open: requirement derivation.
+  **Time and change triggers on a transition — work, test added 2026-11-21.** The note that the
+  transition's trigger was the deprecated `SysMLv2AcceptTrigger` (only `types`/`multiplicity`/`via`) was
+  stale: since 2026-11-13 a transition owns a `SysMLv2TransitionTriggerMembership` with a
+  `SysMLv2AcceptActionUsage`, so importer (`buildAcceptTrigger` → `buildAcceptPart`), textgen and editor
+  (incl. the trigger-kind menu below) are shared with the standalone accept. Round-trip test
+  `_110.testTransitionTimeAndChangeTriggers` (`after`/`at`/`when` on three transitions of a state def),
+  mutation-checked: with the importer mapping `at` to `after` it fails at `lockAt … accept after curfew`.
+  Standalone accept: `_110.testAcceptAfterExpression`.
   **Done 2026-11-21:** `triggerKind` is the nullable enum `SysMLv2TriggerKind` (when, at, after) and
   `portionKind` the nullable enum `SysMLv2PortionKind` (snapshot, timeslice), as in the standard. Textgen
   prints `.name`; the importer sets them with `enum/…/.from name(keyword)`. The free-string check

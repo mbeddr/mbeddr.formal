@@ -8507,6 +8507,112 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="44cY$cBtcTJ" role="1SL9yI">
+      <property role="TrG5h" value="testTransitionTimeAndChangeTriggers" />
+      <node concept="3cqZAl" id="44cY$cBtcTK" role="3clF45" />
+      <node concept="3clFbS" id="44cY$cBtcTL" role="3clF47">
+        <node concept="3cpWs8" id="44cY$cBtcTM" role="3cqZAp">
+          <node concept="3cpWsn" id="44cY$cBtcTN" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="17QB3L" id="44cY$cBtcTO" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBtcTP" role="3cqZAp">
+          <node concept="37vLTI" id="44cY$cBtcTQ" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBtcTR" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBtcTS" role="37vLTx">
+              <property role="Xl_RC" value="package Garage {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBtcTT" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBtcTU" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBtcTV" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBtcTW" role="37vLTx">
+              <property role="Xl_RC" value="  state def Door {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBtcTX" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBtcTY" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBtcTZ" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBtcU0" role="37vLTx">
+              <property role="Xl_RC" value="    state closed;\n    state open;\n    transition autoClose first open accept after closeDelay then closed;\n    transition lockAt first closed accept at curfew then closed;\n    transition reopen first closed accept when sensor.blocked then open;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBtcU1" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBtcU2" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBtcU3" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBtcU4" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="44cY$cBtcU5" role="3cqZAp">
+          <node concept="d57v9" id="44cY$cBtcU6" role="3clFbG">
+            <node concept="37vLTw" id="44cY$cBtcU7" role="37vLTJ">
+              <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cBtcU8" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="44cY$cBtcU9" role="3cqZAp">
+          <node concept="3cpWsn" id="44cY$cBtcUa" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="2YIFZM" id="44cY$cBtcUb" role="33vP2m">
+              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <node concept="37vLTw" id="44cY$cBtcUc" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="44cY$cBtcUd" role="37wK5m">
+                <property role="Xl_RC" value="TestTransitionTimeAndChangeTriggers" />
+              </node>
+              <node concept="1jxXqW" id="44cY$cBtcUe" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="44cY$cBtcUf" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="1gVbGN" id="44cY$cBtcUg" role="3cqZAp">
+          <node concept="2OqwBi" id="44cY$cBtcUh" role="1gVkn0">
+            <node concept="2YIFZM" id="44cY$cBtcUi" role="2Oq$k0">
+              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <node concept="37vLTw" id="44cY$cBtcUj" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="44cY$cBtcUk" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBtcUa" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="44cY$cBtcUl" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="44cY$cBtcUm" role="1gVpfI">
+            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+            <node concept="37vLTw" id="44cY$cBtcUn" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBtcTN" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="44cY$cBtcUo" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBtcUa" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1LZb2c" id="3$z5ynY_NOt" role="1SL9yI">
       <property role="TrG5h" value="testNamedAcceptWithPayloadAndVia" />
       <node concept="3cqZAl" id="3$z5ynY_NOv" role="3clF45" />
