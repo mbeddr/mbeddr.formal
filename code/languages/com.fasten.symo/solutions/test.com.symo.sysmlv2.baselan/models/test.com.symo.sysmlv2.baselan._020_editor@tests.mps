@@ -132,6 +132,7 @@
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="4117158836588424511" name="portionKind" index="3b_rGq" />
         <property id="4117158836588424507" name="isVariant" index="3b_rGu" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
@@ -1495,7 +1496,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2h0jOo" id="BOR0Mn0ASO" role="3w00ZY" />
           <node concept="LIFWc" id="BOR0Mn0ASP" role="lGtFl">
-            <property role="LIFWd" value="Constant_lnfqz3_d0a" />
+            <property role="LIFWd" value="Constant_lnfqz3_f0a" />
             <property role="ZRATv" value="false" />
             <property role="OXtK3" value="true" />
             <property role="p6zMq" value="0" />
@@ -1947,7 +1948,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2uUmlE" id="3MUZSeFZHnZ" role="3w00ZY">
             <node concept="LIFWc" id="3MUZSeFZHoa" role="lGtFl">
-              <property role="LIFWd" value="Constant_yj3wp4_a0a0q0a" />
+              <property role="LIFWd" value="Constant_yj3wp4_a0a0a71a0" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -3158,7 +3159,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2h0jOo" id="fNDJb0vKwT" role="3w00ZY" />
           <node concept="LIFWc" id="fNDJb0vKwU" role="lGtFl">
-            <property role="LIFWd" value="Constant_lnfqz3_d0a" />
+            <property role="LIFWd" value="Constant_lnfqz3_f0a" />
             <property role="LIFWa" value="0" />
             <property role="OXtK3" value="true" />
             <property role="p6zMq" value="0" />
@@ -5257,6 +5258,48 @@
       <node concept="2HxZob" id="3$z5ynXLue0" role="3cqZAp">
         <node concept="3iKlGA" id="3$z5ynXLue1" role="3iKnsn">
           <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Delete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="44cY$c$v3Sj">
+    <property role="TrG5h" value="_093_Portion_TypeSnapshotOnPartUsage" />
+    <property role="3YCmrE" value="typing snapshot in front of an unset part usage sets its portion kind" />
+    <node concept="1qefOq" id="44cY$c$v3Sk" role="25YQCW">
+      <node concept="2h0jOr" id="44cY$c$v3Sl" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="44cY$c$v3Sm" role="2h0jOs" />
+        <node concept="8GF0z" id="44cY$c$v3Sn" role="2h0jOs">
+          <property role="TrG5h" value="engine" />
+          <node concept="LIFWc" id="44cY$c$v3So" role="lGtFl">
+            <property role="LIFWd" value="Constant_bu76z7_l0a" />
+            <property role="LIFWa" value="0" />
+            <property role="OXtK3" value="true" />
+            <property role="p6zMq" value="0" />
+            <property role="p6zMs" value="0" />
+          </node>
+        </node>
+        <node concept="2h0jOo" id="44cY$c$v3Sp" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="44cY$c$v3Sq" role="25YQFr">
+      <node concept="2h0jOr" id="44cY$c$v3Sr" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="44cY$c$v3Ss" role="2h0jOs" />
+        <node concept="8GF0z" id="44cY$c$v3St" role="2h0jOs">
+          <property role="TrG5h" value="engine" />
+          <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+        </node>
+        <node concept="2h0jOo" id="44cY$c$v3Su" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="44cY$c$v3Sv" role="LjaKd">
+      <node concept="2TK7Tu" id="44cY$c$v3Sw" role="3cqZAp">
+        <property role="2TTd_B" value="snapshot" />
+      </node>
+      <node concept="2HxZob" id="44cY$c$v3Sx" role="3cqZAp">
+        <node concept="3iKlGA" id="44cY$c$v3Sy" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
       </node>
     </node>

@@ -5,12 +5,52 @@ per [ADR 0005](../../../../../docs/adr/0005-localize-project-specific-knowledge-
 general MPS/MCP-tool gotchas stay in the root `docs/agents/mps-gotchas.md`; this file is for
 investigations specific to this project's own domain and generator pipeline).
 
-## Current test status (2026-10-24) — read this before trusting a count below
+## Current test status (2026-11-21) — read this before trusting a count below
 
 The entries further down are a chronological log; the counts in them are what was observed **at that
-time** and were not re-checked afterwards. Note also that those older counts (e.g. "importer 61/61",
-"baselan 47/47") counted **test methods**, while the numbers below count **test classes**, so the two
-are not comparable. Current state:
+time** and were not re-checked afterwards.
+
+**After the enum change 2026-11-21** (`portionKind`/`triggerKind` as enums, see Gap 7):
+`Tests in 'baselan'` 419 tests, 0 failures (the 5 editor failures below are fixed: the portion-kind cell
+no longer takes the name, and the caret cells of `_090`/`_092`/`_120` now point at
+`Constant_lnfqz3_f0a` (`part def`) and `Constant_yj3wp4_a0a0a71a0` (`connect`); +1 new
+`_093_Portion_TypeSnapshotOnPartUsage`, mutation-checked: with the menu setting `timeslice` it fails
+`portionKind = timeslice, expected: snapshot`). `Tests in '_010_smoke_test@tests'` 454 tests,
+0 failures. `Tests in '_100_existing_files@tests'` 76 tests, 0 failures; `_050.testIndividualAndPortionUsage`
+and `_110.testAcceptAfterExpression` cover the importer's enum assignment (they failed with `null part`
+/ a missing `after` while the importer was stale — a language rebuild does not regenerate the importer,
+see gotchas). All three counts are after an importer MAKE. Tutorial: only the MCP-only
+`Empty enumeration property` on `visibility` (1135) and now also on `portionKind` (622) — the same
+accepted nullable-enum case; no other problems. The sandbox has the same message on `portionKind` and
+`triggerKind`.
+
+**Baseline 2026-11-21** (test methods, at `6317475e`, after a full rebuild of the language and importer):
+
+- `Tests in 'baselan'`: 418 tests, **5 failures**, all editor tests. They are caused by the editor changes
+  in `f9c6cd8e`..`6317475e`:
+  - `_010_Parts_EditPartUsageSimple` and `_010_Parts_EditPartUsageType`: the text typed after `part`
+    lands in `portionKind` (`portionKind = engine`, `name = null`). `portionKind` is a free `string`
+    property on every occurrence usage (`SysMLv2PartUsage`, `SysMLv2RequirementUsage`, …). Its editor
+    cell takes any text in front of the name. In the standard it is the enumeration `PortionKind`
+    (`snapshot`, `timeslice`), so the property should be an enum and its cell should not swallow the name.
+  - `_090_Metadata_PrefixOnPartDef`, `_092_Visibility_TypePrivateOnPartDef` ("No cell with id
+    `Constant_lnfqz3_d0a` found in Car") and `_120_Connections_PrefixMetadata` ("No cell with id
+    `Constant_yj3wp4_a0a0q0a`"): the caret cell is a generated constant-cell id that the editor change
+    renamed. The fixtures need a new caret cell.
+- `Tests in '_010_smoke_test@tests'` (importer): 454 tests, 0 failures. The 12 fewer than on 2026-11-19
+  (466) are rejection tests removed because the features are now imported: `_130` binding with typing,
+  conjugated second typing on a reference usage, matrix case 31, parallel state, transition `accept` and
+  `send` effects, terminate node in an action definition; `_481` message ends; `_501` accept `do`
+  action, assign `exit` action, entry transition, referenced entry action. `_330`'s
+  `testBareEnumeratedValuesNormalize` was renamed `testBareEnumeratedValuesRoundtrip`.
+- `Tests in '_100_existing_files@tests'` (importer, 13 classes): 76 tests, 0 failures.
+- Tutorial `com.symo.sysmlv2.tutorial` (19 models, 111 roots): no problems except the known MCP-only
+  `Empty enumeration property: 'visibility'` on members without a visibility. That one is accepted for
+  the nullable enum; MPS's own check is clean.
+- KerML: not re-run (unchanged by these commits).
+
+The older counts below (e.g. "importer 61/61", "baselan 47/47") counted **test methods**, while the
+2026-10-24 numbers count **test classes**, so the two are not comparable. State on 2026-10-24:
 
 - **SysML v2 importer** (`test.com.symo.sysmlv2.baselan.importer`): `_010_smoke_test@tests` holds **27
   roots** — **25 test classes** (`NodesTestCase`) and 2 helper classes (`TestUtils`,
@@ -26,8 +66,8 @@ are not comparable. Current state:
   (`test.com.symo.kerml.baselan` 102 tests / 45 classes, importer 79 / 8). Known flake: one early run of
   `_320_Multiplicity_TypeStandalone` failed once, then passed four times; a single red run of that class is not
   by itself a regression.
-- `Tests in '...'` suite configurations exist only when the user creates them in the IDE; the MCP tools
-  cannot create model-scoped suites (see root `mps-gotchas.md`).
+- `Tests in '...'` suite configurations: `mps_mcp_create_run_configuration` with `modelReference`
+  creates a live model-scoped suite (done for `_100_existing_files@tests` on 2026-11-21).
 
 ## Add checking rules for known `com.symo.plantuml` generated-syntax gaps
 
@@ -1475,10 +1515,28 @@ discussion. Each item says which lesson is blocked or affected.
   Round trip `_480.testAllocateForms` (mutation-checked: forcing `withKeyword` fails it). The obsolete
   `_230.testUnsupportedAllocationEndpointsAreRejectedExplicitly` is removed. Unblocks Part E Lesson 1.
   Not done: n-ary connector parts (also missing for `connect`).
-- **Gap 7: concepts not found.** Still open: the `for` action; `send` action and standalone `accept`;
-  `terminate`; `dependency`; `expose` and `filter` for views (Part G Lesson 3); variation and variants;
-  requirement derivation; individuals, snapshots and timeslices; time triggers `after`/`at`/`when` (not
-  verified).
+- **Gap 7: concepts not found.** Still open: requirement derivation; time and change triggers
+  (`after`/`at`/`when`) on a *transition*. The transition's `SysMLv2AcceptTrigger` has only `types`,
+  `multiplicity` and `via`. The standalone `SysMLv2AcceptActionUsage` has them as `triggerKind` +
+  `triggerExpression` (`_110.testAcceptAfterExpression`).
+  **Done 2026-11-21:** `triggerKind` is the nullable enum `SysMLv2TriggerKind` (when, at, after) and
+  `portionKind` the nullable enum `SysMLv2PortionKind` (snapshot, timeslice), as in the standard. Textgen
+  prints `.name`; the importer sets them with `enum/…/.from name(keyword)`. The free-string check
+  `check_SysMLv2Usage_portionKind` and `VariationPolicy.isInvalidPortionKind` were removed (the type
+  enforces it; no test used them). The 3 stored sandbox values (`_330` shot/early, `_380` accept) were
+  re-set by hand, no migration. Editors: both cells show only when set; typing `snapshot`/`timeslice` in
+  front of `part` sets the portion kind (`SysMLv2PartUsage_PortionKindContribution`, editor test
+  `_093_Portion_TypeSnapshotOnPartUsage`); the accept editor order is now `accept <kind> <payload> <expr>
+  <receiver>`, matching the textgen. Still open: no menu to enter a trigger kind in the editor, and
+  `payload`/`triggerExpression` are not hidden depending on the kind.
+  **Added upstream 2026-11-20 (`4231603c`..`6317475e`, checked 2026-11-21 against the concepts and the
+  importer tests, not yet taught in the tutorial):** the `for` action (`SysMLv2ForLoopUsage`); `send`
+  action (`SysMLv2SendActionUsage`) and standalone `accept` (`SysMLv2AcceptActionUsage`); `terminate`
+  (`SysMLv2TerminateNode`; no `_100` test names it, only its `_130` rejection test was removed); `dependency` (`SysMLv2Dependency`); `expose` and `filter` for views
+  (`SysMLv2Expose`, `SysMLv2ElementFilter`; Part G Lesson 3); variation and variants (`isVariation`,
+  `isVariant`); individuals, snapshots and timeslices (`isIndividual`, `portionKind`); plain
+  occurrence definitions and usages. The importer tests in `_100_existing_files` (76) cover them, and the
+  `_010_smoke_test` rejection tests for these features were removed.
   **Control nodes and `if` — FIXED 2026-11-19.**
   - Structure (virtual package `behavior`). The abstract `SysMLv2ControlNode` extends
     `SysMLv2PlainActionUsage`, like `SysMLv2WhileLoopUsage`. Its subconcepts are `SysMLv2MergeNode`,
