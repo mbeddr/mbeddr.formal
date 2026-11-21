@@ -11486,11 +11486,15 @@
     <property role="TrG5h" value="SysMLv2EntryTransition_Editor" />
     <ref role="1XX52x" to="5rf1:4K3gUKIx8AL" resolve="SysMLv2EntryTransition" />
     <node concept="3EZMnI" id="4K3gUKL6Qn9" role="2wV5jI">
-      <node concept="3F0ifn" id="4K3gUKL6Qna" role="3EZMnx">
-        <property role="3F0ifm" value="if" />
-      </node>
-      <node concept="3F1sOY" id="4K3gUKL6Qnb" role="3EZMnx">
-        <ref role="1NtTu8" to="5rf1:4K3gUKKAG5n" resolve="guard" />
+      <node concept="_tjkj" id="QOfra7OOe" role="3EZMnx">
+        <node concept="3EZMnI" id="QOfra7OOf" role="_tjki">
+          <node concept="3F0ifn" id="4K3gUKL6Qna" role="3EZMnx">
+            <property role="3F0ifm" value="if" />
+          </node>
+          <node concept="3F1sOY" id="4K3gUKL6Qnb" role="3EZMnx">
+            <ref role="1NtTu8" to="5rf1:4K3gUKKAG5n" resolve="guard" />
+          </node>
+        </node>
       </node>
       <node concept="3F0ifn" id="4K3gUKL6Qnc" role="3EZMnx">
         <property role="3F0ifm" value="then" />
