@@ -76,6 +76,9 @@
       <concept id="6718020819487620873" name="jetbrains.mps.lang.editor.structure.TransformationMenuReference_Named" flags="ng" index="A1WHu">
         <reference id="6718020819487620874" name="menu" index="A1WHt" />
       </concept>
+      <concept id="3473224453637651916" name="jetbrains.mps.lang.editor.structure.TransformationLocation_SideTransform_PlaceInCellHolder" flags="ng" index="CtIbL">
+        <property id="3473224453637651917" name="placeInCell" index="CtIbK" />
+      </concept>
       <concept id="1638911550608610798" name="jetbrains.mps.lang.editor.structure.QueryFunction_TransformationMenu_Execute" flags="ig" index="IWg2L" />
       <concept id="1638911550608610278" name="jetbrains.mps.lang.editor.structure.TransformationMenuPart_Action" flags="ng" index="IWgqT">
         <child id="1638911550608610281" name="executeFunction" index="IWgqQ" />
@@ -118,6 +121,9 @@
       <concept id="1182233249301" name="jetbrains.mps.lang.editor.structure.ConceptFunctionParameter_childNode" flags="nn" index="12_Ws6" />
       <concept id="8998492695583125082" name="jetbrains.mps.lang.editor.structure.SubstituteFeature_MatchingText" flags="ng" index="16NfWO">
         <child id="8998492695583129244" name="query" index="16NeZM" />
+      </concept>
+      <concept id="2896773699153795590" name="jetbrains.mps.lang.editor.structure.TransformationLocation_SideTransform" flags="ng" index="3cWJ9i">
+        <child id="3473224453637651919" name="placeInCell" index="CtIbM" />
       </concept>
       <concept id="7342352913006985483" name="jetbrains.mps.lang.editor.structure.SubstituteMenuPart_Action" flags="ng" index="3eGOop">
         <child id="8612453216082699922" name="substituteHandler" index="3aKz83" />
@@ -271,6 +277,9 @@
       <concept id="5083944728298846680" name="com.mbeddr.mpsutil.grammarcells.structure.OptionalCell" flags="ng" index="_tjkj">
         <child id="5083944728298846681" name="option" index="_tjki" />
       </concept>
+      <concept id="1820445511447775750" name="com.mbeddr.mpsutil.grammarcells.structure.CompositeTransformationMenuReference" flags="ng" index="NzKYa">
+        <child id="1820445511447775769" name="menu" index="NzKYl" />
+      </concept>
       <concept id="848437706375087728" name="com.mbeddr.mpsutil.grammarcells.structure.ICanHaveDescriptionText" flags="ngI" index="1djCvD">
         <child id="848437706375087729" name="descriptionText" index="1djCvC" />
       </concept>
@@ -303,6 +312,7 @@
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
+      <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
       <concept id="1172008320231" name="jetbrains.mps.lang.smodel.structure.Node_IsNotNullOperation" flags="nn" index="3x8VRR" />
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
@@ -9903,6 +9913,11 @@
       <node concept="3F0ifn" id="6i6xKqx2xQJ" role="3EZMnx">
         <property role="3F0ifm" value="accept" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+        <node concept="NzKYa" id="44cY$cA3afJ" role="3vIgyS">
+          <node concept="A1WHu" id="44cY$cA3afK" role="NzKYl">
+            <ref role="A1WHt" node="44cY$cA3ae1" resolve="SysMLv2AcceptActionUsage_TriggerKindMenu" />
+          </node>
+        </node>
       </node>
       <node concept="3F0A7n" id="44cY$c$v3Aa" role="3EZMnx">
         <property role="1O74Pk" value="true" />
@@ -9926,9 +9941,39 @@
       </node>
       <node concept="3F1sOY" id="6i6xKqx2xQK" role="3EZMnx">
         <ref role="1NtTu8" to="5rf1:6i6xKqwZdb6" resolve="payload" />
+        <node concept="pkWqt" id="44cY$cA3agm" role="pqm2j">
+          <node concept="3clFbS" id="44cY$cA3agn" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3ago" role="3cqZAp">
+              <node concept="2OqwBi" id="44cY$cA3agp" role="3clFbG">
+                <node concept="2OqwBi" id="44cY$cA3agq" role="2Oq$k0">
+                  <node concept="pncrf" id="44cY$cA3agr" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="44cY$cA3ags" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:4K3gUKIx8cg" resolve="triggerKind" />
+                  </node>
+                </node>
+                <node concept="3w_OXm" id="44cY$cA3agt" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3F1sOY" id="4K3gUKMdyZY" role="3EZMnx">
         <ref role="1NtTu8" to="5rf1:4K3gUKLHrt8" resolve="triggerExpression" />
+        <node concept="pkWqt" id="44cY$cA3agD" role="pqm2j">
+          <node concept="3clFbS" id="44cY$cA3agE" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3agF" role="3cqZAp">
+              <node concept="2OqwBi" id="44cY$cA3agG" role="3clFbG">
+                <node concept="2OqwBi" id="44cY$cA3agH" role="2Oq$k0">
+                  <node concept="pncrf" id="44cY$cA3agI" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="44cY$cA3agJ" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:4K3gUKIx8cg" resolve="triggerKind" />
+                  </node>
+                </node>
+                <node concept="3x8VRR" id="44cY$cA3agK" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3F1sOY" id="6i6xKqx2xQL" role="3EZMnx">
         <ref role="1NtTu8" to="5rf1:6i6xKqwZdb7" resolve="receiver" />
@@ -11585,6 +11630,111 @@
           </node>
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="3ICUPy" id="44cY$cA3ae1">
+    <property role="TrG5h" value="SysMLv2AcceptActionUsage_TriggerKindMenu" />
+    <property role="3GE5qa" value="state" />
+    <ref role="aqKnT" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+    <node concept="1Qtc8_" id="44cY$cA3ae2" role="IW6Ez">
+      <node concept="3cWJ9i" id="44cY$cA3ae3" role="1Qtc8$">
+        <node concept="CtIbL" id="44cY$cA3ae4" role="CtIbM">
+          <property role="CtIbK" value="30NnNOohrQL/RIGHT" />
+        </node>
+      </node>
+      <node concept="IWgqT" id="44cY$cA3ae5" role="1Qtc8A">
+        <node concept="1hCUdq" id="44cY$cA3ae6" role="1hCUd6">
+          <node concept="3clFbS" id="44cY$cA3ae7" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3ae8" role="3cqZAp">
+              <node concept="Xl_RD" id="44cY$cA3ae9" role="3clFbG">
+                <property role="Xl_RC" value="when" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="IWg2L" id="44cY$cA3aea" role="IWgqQ">
+          <node concept="3clFbS" id="44cY$cA3aeb" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3aec" role="3cqZAp">
+              <node concept="2OqwBi" id="44cY$cA3aed" role="3clFbG">
+                <node concept="2OqwBi" id="44cY$cA3aee" role="2Oq$k0">
+                  <node concept="7Obwk" id="44cY$cA3aef" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="44cY$cA3aeg" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:4K3gUKIx8cg" resolve="triggerKind" />
+                  </node>
+                </node>
+                <node concept="tyxLq" id="44cY$cA3aeh" role="2OqNvi">
+                  <node concept="21nZrQ" id="44cY$cA3aei" role="tz02z">
+                    <ref role="21nZrZ" to="5rf1:44cY$czMfDZ" resolve="when" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="IWgqT" id="44cY$cA3aej" role="1Qtc8A">
+        <node concept="1hCUdq" id="44cY$cA3aek" role="1hCUd6">
+          <node concept="3clFbS" id="44cY$cA3ael" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3aem" role="3cqZAp">
+              <node concept="Xl_RD" id="44cY$cA3aen" role="3clFbG">
+                <property role="Xl_RC" value="at" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="IWg2L" id="44cY$cA3aeo" role="IWgqQ">
+          <node concept="3clFbS" id="44cY$cA3aep" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3aeq" role="3cqZAp">
+              <node concept="2OqwBi" id="44cY$cA3aer" role="3clFbG">
+                <node concept="2OqwBi" id="44cY$cA3aes" role="2Oq$k0">
+                  <node concept="7Obwk" id="44cY$cA3aet" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="44cY$cA3aeu" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:4K3gUKIx8cg" resolve="triggerKind" />
+                  </node>
+                </node>
+                <node concept="tyxLq" id="44cY$cA3aev" role="2OqNvi">
+                  <node concept="21nZrQ" id="44cY$cA3aew" role="tz02z">
+                    <ref role="21nZrZ" to="5rf1:44cY$czMfE0" resolve="at" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="IWgqT" id="44cY$cA3aex" role="1Qtc8A">
+        <node concept="1hCUdq" id="44cY$cA3aey" role="1hCUd6">
+          <node concept="3clFbS" id="44cY$cA3aez" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3ae$" role="3cqZAp">
+              <node concept="Xl_RD" id="44cY$cA3ae_" role="3clFbG">
+                <property role="Xl_RC" value="after" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="IWg2L" id="44cY$cA3aeA" role="IWgqQ">
+          <node concept="3clFbS" id="44cY$cA3aeB" role="2VODD2">
+            <node concept="3clFbF" id="44cY$cA3aeC" role="3cqZAp">
+              <node concept="2OqwBi" id="44cY$cA3aeD" role="3clFbG">
+                <node concept="2OqwBi" id="44cY$cA3aeE" role="2Oq$k0">
+                  <node concept="7Obwk" id="44cY$cA3aeF" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="44cY$cA3aeG" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:4K3gUKIx8cg" resolve="triggerKind" />
+                  </node>
+                </node>
+                <node concept="tyxLq" id="44cY$cA3aeH" role="2OqNvi">
+                  <node concept="21nZrQ" id="44cY$cA3aeI" role="tz02z">
+                    <ref role="21nZrZ" to="5rf1:44cY$czMfE1" resolve="after" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="22hDWg" id="44cY$cA3aT8" role="22hAXT">
+      <property role="TrG5h" value="SysMLv2AcceptActionUsage_TriggerKindMenu" />
     </node>
   </node>
 </model>
