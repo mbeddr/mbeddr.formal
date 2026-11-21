@@ -2,7 +2,7 @@
 <model ref="r:6779f314-cbc2-4077-80aa-686871129d86(com.symo.sysmlv2.tutorial.lessons.Part_0_Overview._010_Table_of_Contents)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="14" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
   </languages>
   <imports />
   <registry>
@@ -42,7 +42,7 @@
       <property role="TrG5h" value="part_C" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3$" role="2h0jOs">
-      <property role="3HG_t5" value="Part D - System interactions&#10;&#10;Lesson 1: The system boundary: context and actors  [available]&#10;Lesson 2: What the system is used for: use cases  [available]&#10;Lesson 3: Describe the mission as actions  [available]&#10;Lesson 4: Order the actions: control flow  [available]&#10;Lesson 5: Pass things between actions: item flow  [available]&#10;Lesson 6: Operating modes: states and transitions  [available]&#10;Lesson 7: Reacting to events: triggers and effects" />
+      <property role="3HG_t5" value="Part D - System interactions&#10;&#10;Lesson 1: The system boundary: context and actors  [available]&#10;Lesson 2: What the system is used for: use cases  [available]&#10;Lesson 3: Describe the mission as actions  [available]&#10;Lesson 4: Order the actions: control flow  [available]&#10;Lesson 5: Pass things between actions: item flow  [available]&#10;Lesson 6: Operating modes: states and transitions  [available]&#10;Lesson 7: Reacting to events: triggers and effects  [available]" />
       <property role="TrG5h" value="part_D" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3_" role="2h0jOs">

@@ -1,0 +1,1115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model ref="r:1bf1db0a-f02d-4738-9ad1-c96d805eb558(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_07_Triggers_And_Effects)">
+  <persistence version="9" />
+  <languages>
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
+  </languages>
+  <imports>
+    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
+  </imports>
+  <registry>
+    <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
+      <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
+      <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
+        <child id="1962132711163231520" name="feature" index="8d1xI" />
+      </concept>
+      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
+        <child id="8930763252717678425" name="types" index="8EhU5" />
+      </concept>
+      <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
+      <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
+        <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD">
+        <child id="717440187291777386" name="chain" index="2uUmlA" />
+      </concept>
+      <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
+      </concept>
+      <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <reference id="8642959026948349261" name="target" index="AsIwW" />
+      </concept>
+      <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
+        <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
+      <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
+      <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
+        <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="6353433212932081538" name="content" index="SPUDq" />
+      </concept>
+      <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
+        <child id="6353433212885159902" name="content" index="66U86" />
+      </concept>
+      <concept id="7243625513291015250" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionSourceMembership" flags="ng" index="31b6dk">
+        <child id="7243625513291015253" name="reference" index="31b6dj" />
+      </concept>
+      <concept id="7243625513291015251" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionSuccession" flags="ng" index="31b6dl">
+        <child id="7243625513291015254" name="target" index="31b6dg" />
+      </concept>
+      <concept id="7243625513212498628" name="com.symo.sysmlv2.baselan.structure.SysMLv2AcceptActionUsage" flags="ng" index="34u_n2">
+        <child id="7243625513212498630" name="payload" index="34u_n0" />
+        <child id="7243625513212498631" name="receiver" index="34u_n1" />
+      </concept>
+      <concept id="7243625513212498629" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionTriggerMembership" flags="ng" index="34u_n3">
+        <child id="7243625513212498632" name="action" index="34u_ne" />
+      </concept>
+      <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
+      <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
+        <child id="284754763120096648" name="value" index="34b1dU" />
+        <child id="284754763101489703" name="types" index="35c6Nl" />
+        <child id="284754763101489705" name="direction" index="35c6Nr" />
+      </concept>
+      <concept id="7243625513254459054" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionGuardMembership" flags="ng" index="37YT6C">
+        <child id="7243625513254459055" name="expression" index="37YT6D" />
+      </concept>
+      <concept id="15429407122859739" name="com.symo.sysmlv2.baselan.structure.SysMLv2TriggerInvocationExpression" flags="ng" index="3a$voH">
+        <property id="15429407122859740" name="kind" index="3a$voE" />
+        <child id="15429407122859741" name="argument" index="3a$voF" />
+      </concept>
+      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
+        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
+      </concept>
+      <concept id="9009971474269510567" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainEnd" flags="ng" index="3ldkbQ">
+        <child id="8400219579968936546" name="chain" index="3nLW_h" />
+      </concept>
+      <concept id="9009971474229543187" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionUsage" flags="ng" index="3oOLx2">
+        <child id="7243625513291015286" name="sourceMembership" index="31b6dK" />
+        <child id="7243625513291015290" name="succession" index="31b6dW" />
+        <child id="6939350625132162854" name="transitionFeatures" index="3QFEA6" />
+      </concept>
+      <concept id="9009971474163998581" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateActionMember" flags="ng" index="3sYOo$">
+        <child id="9009971474163998585" name="action" index="3sYOoC" />
+      </concept>
+      <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB">
+        <child id="5477295978606528944" name="transitions" index="1yxWCs" />
+      </concept>
+      <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
+        <child id="7140692429574298128" name="content" index="3w00ZY" />
+      </concept>
+      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
+        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
+        <reference id="7140692429575677862" name="usage" index="3wdj98" />
+      </concept>
+      <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
+        <property id="7140692429570900105" name="kind" index="3xZtlB" />
+      </concept>
+      <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
+        <child id="5477295978641539419" name="target" index="1WAobR" />
+      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
+        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      </concept>
+      <concept id="6939350625132162848" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionEffectMembership" flags="ng" index="3QFEA0">
+        <child id="6939350625132162850" name="action" index="3QFEA2" />
+      </concept>
+      <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
+        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
+        <child id="8642959026948349267" name="importedName" index="AsIwy" />
+      </concept>
+      <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
+        <child id="4430087627523173912" name="content" index="3Z9vGx" />
+      </concept>
+    </language>
+    <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+        <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+  </registry>
+  <node concept="2h0jOr" id="QOfraDEQ7">
+    <property role="TrG5h" value="_010_lesson_scope" />
+    <node concept="3HG_t4" id="QOfraDEQ8" role="2h0jOs">
+      <property role="3HG_t5" value="Lesson 7 - Reacting to events: triggers and effects (about 30 minutes)&#10;&#10;Goal: say what makes the drone change its mode, and what it does on the way.&#10;You will learn:&#10;- accept ArmCommand - a transition that fires when the event ArmCommand arrives&#10;- if batteryOk - a guard: the transition is only possible while the condition holds&#10;- accept after 30 [s] - a time trigger: the transition fires after the given time in the source state&#10;- accept when altitude &lt; 1 - a change trigger: the transition fires when the condition becomes true&#10;- do action beep : Beep - an effect: what the drone does while it takes the transition&#10;- the order of events on a transition: leave the source state (exit action), run the effect, enter the target state (entry action)&#10;Known limitation: expressions such as batteryOk or altitude &lt; 1 are kept as text for now. The model checker therefore shows the warning &quot;guard result type or multiplicity cannot yet be verified&quot; on each guard. It is expected in this lesson.&#10;Roots in this model:&#10;_020_events_of_the_drone - the commands and signals the drone reacts to&#10;_030_accept_triggers - transitions fired by events&#10;_040_guards - conditions on transitions&#10;_050_time_and_change_triggers - after and when&#10;_060_effects - what the drone does while it takes a transition&#10;_070_exercise - your turn: the inspection drone reacts to events&#10;_080_exercise_solution - one possible solution&#10;Next lesson: see the curriculum." />
+      <property role="TrG5h" value="scope" />
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfraDEQ9">
+    <property role="TrG5h" value="_020_events_of_the_drone" />
+    <node concept="3Z9vzX" id="QOfraDEQa" role="2h0jOs">
+      <property role="TrG5h" value="DroneEvents" />
+      <node concept="3HG_t4" id="QOfraDEQb" role="3Z9vGx">
+        <property role="3HG_t5" value="A trigger names an event: something that arrives at the drone and that the drone reacts to. This tutorial calls it an event; strictly speaking it is an incoming message whose content is typed, usually by an item def, as for the things that flow in Lesson 5. The commands from the remote control and the warnings from the battery are the events of the drone. The state def DroneMode that uses them follows in the next roots." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQc" role="3Z9vGx">
+        <property role="TrG5h" value="ArmCommand" />
+        <node concept="3HG_t4" id="QOfraDEQd" role="3w00ZY">
+          <property role="3HG_t5" value="The pilot asks the drone to arm." />
+        </node>
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQe" role="3Z9vGx">
+        <property role="TrG5h" value="TakeOffCommand" />
+        <node concept="3HG_t4" id="QOfraDEQf" role="3w00ZY">
+          <property role="3HG_t5" value="The pilot asks the drone to take off." />
+        </node>
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQg" role="3Z9vGx">
+        <property role="TrG5h" value="LandCommand" />
+        <node concept="3HG_t4" id="QOfraDEQh" role="3w00ZY">
+          <property role="3HG_t5" value="The pilot asks the drone to land." />
+        </node>
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQi" role="3Z9vGx">
+        <property role="TrG5h" value="LowBattery" />
+        <node concept="3HG_t4" id="QOfraDEQj" role="3w00ZY">
+          <property role="3HG_t5" value="The battery monitor reports that the charge is low." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfraDEQk">
+    <property role="TrG5h" value="_030_accept_triggers" />
+    <node concept="3Z9vzX" id="QOfraDEQl" role="2h0jOs">
+      <property role="TrG5h" value="DroneAcceptTriggers" />
+      <node concept="3HG_t4" id="QOfraDEQm" role="3Z9vGx">
+        <property role="3HG_t5" value="accept followed by an event type is a trigger: the transition fires when an event of that type arrives while the source state is active. Without a trigger, a transition needs no event (Lesson 6). With triggers the drone no longer jumps around by itself: arm only happens on an ArmCommand, and a different command does not trigger this transition." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQn" role="3Z9vGx">
+        <property role="TrG5h" value="ArmCommand" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQo" role="3Z9vGx">
+        <property role="TrG5h" value="TakeOffCommand" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQp" role="3Z9vGx">
+        <property role="TrG5h" value="LandCommand" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEQq" role="3Z9vGx">
+        <property role="TrG5h" value="LowBattery" />
+      </node>
+      <node concept="66U8J" id="QOfraDEQr" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfraDEQs" role="66U86">
+          <property role="3HG_t5" value="The drone modes, now driven by events." />
+        </node>
+        <node concept="3sYOoB" id="QOfraDEQt" role="66U86">
+          <node concept="1yxWCt" id="QOfraDEQu" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfraDEQv" role="1WAobR">
+              <node concept="3wdj9f" id="QOfraDEQw" role="2uUmlA">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDEQx" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfraDEQx" role="66U86">
+          <property role="TrG5h" value="grounded" />
+        </node>
+        <node concept="SPUEG" id="QOfraDEQy" role="66U86">
+          <property role="TrG5h" value="armed" />
+        </node>
+        <node concept="SPUEG" id="QOfraDEQz" role="66U86">
+          <property role="TrG5h" value="flying" />
+        </node>
+        <node concept="SPUEG" id="QOfraDEQ$" role="66U86">
+          <property role="TrG5h" value="landing" />
+        </node>
+        <node concept="3oOLx2" id="QOfraDEQD" role="66U86">
+          <property role="TrG5h" value="arm" />
+          <node concept="31b6dk" id="QOfraDEQE" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEQ_" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEQA" role="3nLW_h">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDEQx" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEQH" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEQB" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEQC" role="2uUmlA">
+                <property role="3wdj9b" value="armed" />
+                <ref role="3wdj98" node="QOfraDEQy" resolve="armed" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEQR" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEQK" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEQL" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEQN" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDEQP" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDEQQ" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEXS" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDEQn" resolve="ArmCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEQM" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEQO" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDER1" role="66U86">
+          <property role="TrG5h" value="takeOff" />
+          <node concept="31b6dk" id="QOfraDER2" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEQX" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEQY" role="3nLW_h">
+                <property role="3wdj9b" value="armed" />
+                <ref role="3wdj98" node="QOfraDEQy" resolve="armed" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDER5" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEQZ" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDER0" role="2uUmlA">
+                <property role="3wdj9b" value="flying" />
+                <ref role="3wdj98" node="QOfraDEQz" resolve="flying" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDERf" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDER8" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDER9" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDERb" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDERd" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDERe" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEXT" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDEQo" resolve="TakeOffCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDERa" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDERc" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDERp" role="66U86">
+          <property role="TrG5h" value="land" />
+          <node concept="31b6dk" id="QOfraDERq" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDERl" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDERm" role="3nLW_h">
+                <property role="3wdj9b" value="flying" />
+                <ref role="3wdj98" node="QOfraDEQz" resolve="flying" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDERt" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDERn" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDERo" role="2uUmlA">
+                <property role="3wdj9b" value="landing" />
+                <ref role="3wdj98" node="QOfraDEQ$" resolve="landing" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDERB" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDERw" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDERx" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDERz" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDER_" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDERA" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEXU" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDEQp" resolve="LandCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDERy" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDER$" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDERL" role="66U86">
+          <property role="TrG5h" value="lowBattery" />
+          <node concept="31b6dk" id="QOfraDERM" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDERH" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDERI" role="3nLW_h">
+                <property role="3wdj9b" value="flying" />
+                <ref role="3wdj98" node="QOfraDEQz" resolve="flying" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDERP" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDERJ" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDERK" role="2uUmlA">
+                <property role="3wdj9b" value="landing" />
+                <ref role="3wdj98" node="QOfraDEQ$" resolve="landing" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDERZ" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDERS" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDERT" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDERV" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDERX" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDERY" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEXV" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDEQq" resolve="LowBattery" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDERU" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDERW" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfraDES5">
+    <property role="TrG5h" value="_040_guards" />
+    <node concept="3Z9vzX" id="QOfraDES6" role="2h0jOs">
+      <property role="TrG5h" value="DroneGuards" />
+      <node concept="3HG_t4" id="QOfraDES7" role="3Z9vGx">
+        <property role="3HG_t5" value="A guard is a condition after if. It is checked when the trigger event arrives, and the transition only fires if it holds. Here the drone takes off on a TakeOffCommand only when the battery is good enough. A guard can also stand alone, without a trigger: the transition then needs no event, only the condition (a simplification: the exact moment of the check is not covered here). The attribute batteryOk is a Boolean value of the state def. Note: the checker warns on each guard, see the lesson scope." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDES8" role="3Z9vGx">
+        <property role="TrG5h" value="ArmCommand" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDES9" role="3Z9vGx">
+        <property role="TrG5h" value="TakeOffCommand" />
+      </node>
+      <node concept="66U8J" id="QOfraDESa" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfraDESb" role="66U86">
+          <property role="3HG_t5" value="The drone modes with a guarded take-off." />
+        </node>
+        <node concept="8EhU9" id="QOfraDESc" role="66U86">
+          <property role="TrG5h" value="batteryOk" />
+          <node concept="8EhVB" id="QOfraDESd" role="8EhU5">
+            <node concept="AsIwX" id="QOfraDESe" role="2_tBl3">
+              <node concept="AsIwU" id="QOfraDEXW" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="QOfraDEXX" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3sYOoB" id="QOfraDESf" role="66U86">
+          <node concept="1yxWCt" id="QOfraDESg" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfraDESh" role="1WAobR">
+              <node concept="3wdj9f" id="QOfraDESi" role="2uUmlA">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDESj" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfraDESj" role="66U86">
+          <property role="TrG5h" value="grounded" />
+        </node>
+        <node concept="SPUEG" id="QOfraDESk" role="66U86">
+          <property role="TrG5h" value="armed" />
+        </node>
+        <node concept="SPUEG" id="QOfraDESl" role="66U86">
+          <property role="TrG5h" value="flying" />
+        </node>
+        <node concept="3oOLx2" id="QOfraDESq" role="66U86">
+          <property role="TrG5h" value="arm" />
+          <node concept="31b6dk" id="QOfraDESr" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDESm" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDESn" role="3nLW_h">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDESj" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDESu" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDESo" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDESp" role="2uUmlA">
+                <property role="3wdj9b" value="armed" />
+                <ref role="3wdj98" node="QOfraDESk" resolve="armed" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDESC" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDESx" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDESy" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDES$" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDESA" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDESB" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEXY" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDES8" resolve="ArmCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDESz" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDES_" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDESM" role="66U86">
+          <property role="TrG5h" value="takeOff" />
+          <node concept="31b6dk" id="QOfraDESN" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDESI" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDESJ" role="3nLW_h">
+                <property role="3wdj9b" value="armed" />
+                <ref role="3wdj98" node="QOfraDESk" resolve="armed" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDESQ" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDESK" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDESL" role="2uUmlA">
+                <property role="3wdj9b" value="flying" />
+                <ref role="3wdj98" node="QOfraDESl" resolve="flying" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDET0" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEST" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDESU" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDESW" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDESY" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDESZ" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEXZ" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDES9" resolve="TakeOffCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDESV" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDESX" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+          <node concept="37YT6C" id="QOfraDET8" role="3QFEA6">
+            <node concept="8d1xg" id="QOfraDET6" role="37YT6D">
+              <node concept="3wdj9f" id="QOfraDET7" role="8d1xI">
+                <property role="3wdj9b" value="batteryOk" />
+                <ref role="3wdj98" node="QOfraDESc" resolve="batteryOk" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfraDETa">
+    <property role="TrG5h" value="_050_time_and_change_triggers" />
+    <node concept="3Z9vzX" id="QOfraDETb" role="2h0jOs">
+      <property role="TrG5h" value="DroneTimeAndChangeTriggers" />
+      <node concept="3Z0THl" id="QOfraDETc" role="3Z9vGx">
+        <property role="3d8W_J" value="true" />
+        <node concept="AsIwX" id="QOfraDETd" role="AsIwy">
+          <node concept="AsIwU" id="QOfraDEY0" role="AsIwY">
+            <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="QOfraDETe" role="3Z9vGx">
+        <property role="3HG_t5" value="Not every reason to change the mode is a message. accept after 30 [s] is a time trigger: the transition fires when the drone has been in the source state for 30 seconds. accept when altitude &lt; 1 is a change trigger: the transition fires at the moment the condition becomes true. after counts from the moment the drone enters the source state; at (not used here) names an absolute point in time. when reacts to the change from false to true, not to a condition that is already true when the state is entered. Use after for time-outs and when for things the drone measures itself." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDETf" role="3Z9vGx">
+        <property role="TrG5h" value="ArmCommand" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDETg" role="3Z9vGx">
+        <property role="TrG5h" value="LandCommand" />
+      </node>
+      <node concept="66U8J" id="QOfraDETh" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfraDETi" role="66U86">
+          <property role="3HG_t5" value="The drone modes with a time-out and a measured touchdown." />
+        </node>
+        <node concept="8EhU9" id="QOfraDETj" role="66U86">
+          <property role="TrG5h" value="altitude" />
+          <node concept="8EhVB" id="QOfraDETk" role="8EhU5">
+            <node concept="AsIwX" id="QOfraDETl" role="2_tBl3">
+              <node concept="AsIwU" id="QOfraDEY1" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="QOfraDEY2" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3sYOoB" id="QOfraDETm" role="66U86">
+          <node concept="1yxWCt" id="QOfraDETn" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfraDETo" role="1WAobR">
+              <node concept="3wdj9f" id="QOfraDETp" role="2uUmlA">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDETq" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfraDETq" role="66U86">
+          <property role="TrG5h" value="grounded" />
+        </node>
+        <node concept="SPUEG" id="QOfraDETr" role="66U86">
+          <property role="TrG5h" value="armed" />
+        </node>
+        <node concept="SPUEG" id="QOfraDETs" role="66U86">
+          <property role="TrG5h" value="flying" />
+        </node>
+        <node concept="SPUEG" id="QOfraDETt" role="66U86">
+          <property role="TrG5h" value="landing" />
+        </node>
+        <node concept="3oOLx2" id="QOfraDETy" role="66U86">
+          <property role="TrG5h" value="arm" />
+          <node concept="31b6dk" id="QOfraDETz" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDETu" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDETv" role="3nLW_h">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDETq" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDETA" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDETw" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDETx" role="2uUmlA">
+                <property role="3wdj9b" value="armed" />
+                <ref role="3wdj98" node="QOfraDETr" resolve="armed" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDETK" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDETD" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDETE" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDETG" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDETI" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDETJ" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEY3" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDETf" resolve="ArmCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDETF" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDETH" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDETU" role="66U86">
+          <property role="TrG5h" value="disarm" />
+          <node concept="31b6dk" id="QOfraDETV" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDETQ" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDETR" role="3nLW_h">
+                <property role="3wdj9b" value="armed" />
+                <ref role="3wdj98" node="QOfraDETr" resolve="armed" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDETY" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDETS" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDETT" role="2uUmlA">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDETq" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEU7" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEU1" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEU2" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEU4" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="3a$voH" id="QOfrbHK9W" role="34b1dU">
+                  <property role="3a$voE" value="64OSbxAUB1k/after" />
+                  <node concept="3bnkR8" id="QOfraDEU6" role="3a$voF">
+                    <property role="3bnkR9" value="30 [s]" />
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEU3" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEU5" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDEUh" role="66U86">
+          <property role="TrG5h" value="land" />
+          <node concept="31b6dk" id="QOfraDEUi" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEUd" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEUe" role="3nLW_h">
+                <property role="3wdj9b" value="flying" />
+                <ref role="3wdj98" node="QOfraDETs" resolve="flying" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEUl" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEUf" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEUg" role="2uUmlA">
+                <property role="3wdj9b" value="landing" />
+                <ref role="3wdj98" node="QOfraDETt" resolve="landing" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEUv" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEUo" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEUp" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEUr" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDEUt" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDEUu" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEY4" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDETg" resolve="LandCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEUq" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEUs" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDEUD" role="66U86">
+          <property role="TrG5h" value="touchDown" />
+          <node concept="31b6dk" id="QOfraDEUE" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEU_" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEUA" role="3nLW_h">
+                <property role="3wdj9b" value="landing" />
+                <ref role="3wdj98" node="QOfraDETt" resolve="landing" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEUH" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEUB" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEUC" role="2uUmlA">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDETq" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEUQ" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEUK" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEUL" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEUN" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="3a$voH" id="QOfrbHK9X" role="34b1dU">
+                  <property role="3a$voE" value="64MdQhhrQXw/when" />
+                  <node concept="3bnkR8" id="QOfraDEUP" role="3a$voF">
+                    <property role="3bnkR9" value="altitude &lt; 1" />
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEUM" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEUO" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfraDEUW">
+    <property role="TrG5h" value="_060_effects" />
+    <node concept="3Z9vzX" id="QOfraDEUX" role="2h0jOs">
+      <property role="TrG5h" value="DroneEffects" />
+      <node concept="3HG_t4" id="QOfraDEUY" role="3Z9vGx">
+        <property role="3HG_t5" value="An effect is what the drone does while it takes the transition, written after do. It is an action used like in Lesson 3: with a name and an action def as type. The order on a transition is fixed: the drone leaves the source state (its exit action runs), then the effect runs, then the drone enters the target state (its entry action runs). Here the beep sounds after grounded is left (it has no exit action) and before the self test of armed starts." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEUZ" role="3Z9vGx">
+        <property role="TrG5h" value="ArmCommand" />
+      </node>
+      <node concept="66U8D" id="QOfraDEV0" role="3Z9vGx">
+        <property role="TrG5h" value="Beep" />
+        <node concept="3HG_t4" id="QOfraDEV1" role="66U86">
+          <property role="3HG_t5" value="Sounds the arming signal." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfraDEV2" role="3Z9vGx">
+        <property role="TrG5h" value="SelfTest" />
+        <node concept="3HG_t4" id="QOfraDEV3" role="66U86">
+          <property role="3HG_t5" value="Checks sensors and motors." />
+        </node>
+      </node>
+      <node concept="66U8J" id="QOfraDEV4" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfraDEV5" role="66U86">
+          <property role="3HG_t5" value="Arming beeps." />
+        </node>
+        <node concept="3sYOoB" id="QOfraDEV6" role="66U86">
+          <node concept="1yxWCt" id="QOfraDEV7" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfraDEV8" role="1WAobR">
+              <node concept="3wdj9f" id="QOfraDEV9" role="2uUmlA">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDEVa" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfraDEVa" role="66U86">
+          <property role="TrG5h" value="grounded" />
+        </node>
+        <node concept="SPUEG" id="QOfraDEVb" role="66U86">
+          <property role="TrG5h" value="armed" />
+          <node concept="3sYOoB" id="QOfraDEVc" role="SPUDq">
+            <node concept="SPUEF" id="QOfraDEVd" role="3sYOoC">
+              <property role="TrG5h" value="selfTest" />
+              <node concept="35c6Ng" id="QOfraDEVe" role="SPUDp">
+                <node concept="AsIwX" id="QOfraDEVf" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfraDEY5" role="AsIwY">
+                    <ref role="AsIwW" node="QOfraDEV2" resolve="SelfTest" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDEVk" role="66U86">
+          <property role="TrG5h" value="arm" />
+          <node concept="31b6dk" id="QOfraDEVl" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEVg" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEVh" role="3nLW_h">
+                <property role="3wdj9b" value="grounded" />
+                <ref role="3wdj98" node="QOfraDEVa" resolve="grounded" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEVo" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEVi" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEVj" role="2uUmlA">
+                <property role="3wdj9b" value="armed" />
+                <ref role="3wdj98" node="QOfraDEVb" resolve="armed" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEVy" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEVr" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEVs" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEVu" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDEVw" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDEVx" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEY6" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDEUZ" resolve="ArmCommand" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEVt" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEVv" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+          <node concept="3QFEA0" id="QOfraDEVF" role="3QFEA6">
+            <node concept="SPUEF" id="QOfraDEVC" role="3QFEA2">
+              <property role="TrG5h" value="beep" />
+              <node concept="35c6Ng" id="QOfraDEVD" role="SPUDp">
+                <node concept="AsIwX" id="QOfraDEVE" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfraDEY7" role="AsIwY">
+                    <ref role="AsIwW" node="QOfraDEV0" resolve="Beep" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfraDEVH">
+    <property role="TrG5h" value="_070_exercise" />
+    <node concept="3Z9vzX" id="QOfraDEVI" role="2h0jOs">
+      <property role="TrG5h" value="InspectionEventsExercise" />
+      <node concept="3HG_t4" id="QOfraDEVJ" role="3Z9vGx">
+        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection drone from Lesson 6, now driven by events. The events and the action def are given below. Complete the model:&#10;1. Write a state def InspectionMode with the states idle, outbound, photographing and returning. The drone starts in idle (entry; then idle;). Give the state def a Boolean attribute batteryOk.&#10;2. The drone leaves idle when it receives StartInspection, but only if batteryOk holds. It then enters outbound. Name the transition depart.&#10;3. The drone arrives at the site when it has been in outbound for 120 seconds. Name the transition arrive; it enters photographing.&#10;4. It leaves photographing when the event PhotoDone arrives and enters returning. The drone switches the camera off while it takes this transition: use the effect do action powerDown : PowerCamera. Name the transition finish.&#10;5. From returning, the drone lands in idle when the altitude drops below 1 metre. Add the attribute altitude (a plain Real number of metres) and name the transition land." />
+        <property role="TrG5h" value="task" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEVK" role="3Z9vGx">
+        <property role="TrG5h" value="StartInspection" />
+        <node concept="3HG_t4" id="QOfraDEVL" role="3w00ZY">
+          <property role="3HG_t5" value="The operator starts the inspection." />
+        </node>
+      </node>
+      <node concept="3w00Z_" id="QOfraDEVM" role="3Z9vGx">
+        <property role="TrG5h" value="PhotoDone" />
+        <node concept="3HG_t4" id="QOfraDEVN" role="3w00ZY">
+          <property role="3HG_t5" value="The camera reports that the photos are taken." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfraDEVO" role="3Z9vGx">
+        <property role="TrG5h" value="PowerCamera" />
+        <node concept="3HG_t4" id="QOfraDEVP" role="66U86">
+          <property role="3HG_t5" value="Switches the camera on or off." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfraDEVQ">
+    <property role="TrG5h" value="_080_exercise_solution" />
+    <node concept="3Z9vzX" id="QOfraDEVR" role="2h0jOs">
+      <property role="TrG5h" value="InspectionEventsSolution" />
+      <node concept="3Z0THl" id="QOfraDEVS" role="3Z9vGx">
+        <property role="3d8W_J" value="true" />
+        <node concept="AsIwX" id="QOfraDEVT" role="AsIwy">
+          <node concept="AsIwU" id="QOfraDEY8" role="AsIwY">
+            <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="QOfraDEVU" role="3Z9vGx">
+        <property role="3HG_t5" value="One possible solution. The start needs both a trigger and a guard. The arrival is a time trigger because nothing arrives to tell the drone it is there; the end of the photo session is an event. The effect on finish runs while the drone moves from photographing to returning. The landing is a change trigger on a measured value." />
+        <property role="TrG5h" value="solution" />
+      </node>
+      <node concept="3w00Z_" id="QOfraDEVV" role="3Z9vGx">
+        <property role="TrG5h" value="StartInspection" />
+        <node concept="3HG_t4" id="QOfraDEVW" role="3w00ZY">
+          <property role="3HG_t5" value="The operator starts the inspection." />
+        </node>
+      </node>
+      <node concept="3w00Z_" id="QOfraDEVX" role="3Z9vGx">
+        <property role="TrG5h" value="PhotoDone" />
+        <node concept="3HG_t4" id="QOfraDEVY" role="3w00ZY">
+          <property role="3HG_t5" value="The camera reports that the photos are taken." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfraDEVZ" role="3Z9vGx">
+        <property role="TrG5h" value="PowerCamera" />
+        <node concept="3HG_t4" id="QOfraDEW0" role="66U86">
+          <property role="3HG_t5" value="Switches the camera on or off." />
+        </node>
+      </node>
+      <node concept="66U8J" id="QOfraDEW1" role="3Z9vGx">
+        <property role="TrG5h" value="InspectionMode" />
+        <node concept="3HG_t4" id="QOfraDEW2" role="66U86">
+          <property role="3HG_t5" value="The modes of the inspection drone and what makes it change them." />
+        </node>
+        <node concept="8EhU9" id="QOfraDEW3" role="66U86">
+          <property role="TrG5h" value="batteryOk" />
+          <node concept="8EhVB" id="QOfraDEW4" role="8EhU5">
+            <node concept="AsIwX" id="QOfraDEW5" role="2_tBl3">
+              <node concept="AsIwU" id="QOfraDEY9" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="QOfraDEYa" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhU9" id="QOfraDEW6" role="66U86">
+          <property role="TrG5h" value="altitude" />
+          <node concept="8EhVB" id="QOfraDEW7" role="8EhU5">
+            <node concept="AsIwX" id="QOfraDEW8" role="2_tBl3">
+              <node concept="AsIwU" id="QOfraDEYb" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="QOfraDEYc" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3sYOoB" id="QOfraDEW9" role="66U86">
+          <node concept="1yxWCt" id="QOfraDEWa" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfraDEWb" role="1WAobR">
+              <node concept="3wdj9f" id="QOfraDEWc" role="2uUmlA">
+                <property role="3wdj9b" value="idle" />
+                <ref role="3wdj98" node="QOfraDEWd" resolve="idle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfraDEWd" role="66U86">
+          <property role="TrG5h" value="idle" />
+        </node>
+        <node concept="SPUEG" id="QOfraDEWe" role="66U86">
+          <property role="TrG5h" value="outbound" />
+        </node>
+        <node concept="SPUEG" id="QOfraDEWf" role="66U86">
+          <property role="TrG5h" value="photographing" />
+        </node>
+        <node concept="SPUEG" id="QOfraDEWg" role="66U86">
+          <property role="TrG5h" value="returning" />
+        </node>
+        <node concept="3oOLx2" id="QOfraDEWl" role="66U86">
+          <property role="TrG5h" value="depart" />
+          <node concept="31b6dk" id="QOfraDEWm" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEWh" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEWi" role="3nLW_h">
+                <property role="3wdj9b" value="idle" />
+                <ref role="3wdj98" node="QOfraDEWd" resolve="idle" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEWp" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEWj" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEWk" role="2uUmlA">
+                <property role="3wdj9b" value="outbound" />
+                <ref role="3wdj98" node="QOfraDEWe" resolve="outbound" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEWz" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEWs" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEWt" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEWv" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDEWx" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDEWy" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEYd" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDEVV" resolve="StartInspection" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEWu" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEWw" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+          <node concept="37YT6C" id="QOfraDEWF" role="3QFEA6">
+            <node concept="8d1xg" id="QOfraDEWD" role="37YT6D">
+              <node concept="3wdj9f" id="QOfraDEWE" role="8d1xI">
+                <property role="3wdj9b" value="batteryOk" />
+                <ref role="3wdj98" node="QOfraDEW3" resolve="batteryOk" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDEWL" role="66U86">
+          <property role="TrG5h" value="arrive" />
+          <node concept="31b6dk" id="QOfraDEWM" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEWH" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEWI" role="3nLW_h">
+                <property role="3wdj9b" value="outbound" />
+                <ref role="3wdj98" node="QOfraDEWe" resolve="outbound" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEWP" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEWJ" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEWK" role="2uUmlA">
+                <property role="3wdj9b" value="photographing" />
+                <ref role="3wdj98" node="QOfraDEWf" resolve="photographing" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEWY" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEWS" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEWT" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEWV" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="3a$voH" id="QOfrbHK9Y" role="34b1dU">
+                  <property role="3a$voE" value="64OSbxAUB1k/after" />
+                  <node concept="3bnkR8" id="QOfraDEWX" role="3a$voF">
+                    <property role="3bnkR9" value="120 [s]" />
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEWU" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEWW" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDEX8" role="66U86">
+          <property role="TrG5h" value="finish" />
+          <node concept="31b6dk" id="QOfraDEX9" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEX4" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEX5" role="3nLW_h">
+                <property role="3wdj9b" value="photographing" />
+                <ref role="3wdj98" node="QOfraDEWf" resolve="photographing" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEXc" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEX6" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEX7" role="2uUmlA">
+                <property role="3wdj9b" value="returning" />
+                <ref role="3wdj98" node="QOfraDEWg" resolve="returning" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEXm" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEXf" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEXg" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEXi" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="35c6Ng" id="QOfraDEXk" role="35c6Nl">
+                  <node concept="AsIwX" id="QOfraDEXl" role="2_tBl3">
+                    <node concept="AsIwU" id="QOfraDEYe" role="AsIwY">
+                      <ref role="AsIwW" node="QOfraDEVX" resolve="PhotoDone" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEXh" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEXj" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+          <node concept="3QFEA0" id="QOfraDEXv" role="3QFEA6">
+            <node concept="SPUEF" id="QOfraDEXs" role="3QFEA2">
+              <property role="TrG5h" value="powerDown" />
+              <node concept="35c6Ng" id="QOfraDEXt" role="SPUDp">
+                <node concept="AsIwX" id="QOfraDEXu" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfraDEYf" role="AsIwY">
+                    <ref role="AsIwW" node="QOfraDEVZ" resolve="PowerCamera" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfraDEX_" role="66U86">
+          <property role="TrG5h" value="land" />
+          <node concept="31b6dk" id="QOfraDEXA" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfraDEXx" role="31b6dj">
+              <node concept="3wdj9f" id="QOfraDEXy" role="3nLW_h">
+                <property role="3wdj9b" value="returning" />
+                <ref role="3wdj98" node="QOfraDEWg" resolve="returning" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfraDEXD" role="31b6dW">
+            <node concept="2uUmlD" id="QOfraDEXz" role="31b6dg">
+              <node concept="3wdj9f" id="QOfraDEX$" role="2uUmlA">
+                <property role="3wdj9b" value="idle" />
+                <ref role="3wdj98" node="QOfraDEWd" resolve="idle" />
+              </node>
+            </node>
+          </node>
+          <node concept="34u_n3" id="QOfraDEXM" role="3QFEA6">
+            <node concept="34u_n2" id="QOfraDEXG" role="34u_ne">
+              <node concept="35c6Nh" id="QOfraDEXH" role="34u_n0">
+                <node concept="3xZtmk" id="QOfraDEXJ" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="3a$voH" id="QOfrbHK9Z" role="34b1dU">
+                  <property role="3a$voE" value="64MdQhhrQXw/when" />
+                  <node concept="3bnkR8" id="QOfraDEXL" role="3a$voF">
+                    <property role="3bnkR9" value="altitude &lt; 1" />
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="QOfraDEXI" role="34u_n1">
+                <node concept="3xZtmk" id="QOfraDEXK" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</model>
+
