@@ -3777,6 +3777,11 @@
       <node concept="PMmxH" id="3MUZSeHPa10" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
+      <node concept="1kHk_G" id="44cY$cBRPnO" role="3EZMnx">
+        <property role="ZjSer" value="succession" />
+        <ref role="1NtTu8" to="5rf1:44cY$cBRPlm" resolve="isSuccession" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="3F0ifn" id="3MUZSeHPa11" role="3EZMnx">
         <property role="3F0ifm" value="flow" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />

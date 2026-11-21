@@ -1180,7 +1180,7 @@
     <property role="EcuMT" value="4376090928958005870" />
     <property role="TrG5h" value="SysMLv2FlowUsage" />
     <property role="34LRSv" value="flow" />
-    <property role="R4oN_" value="SysML v2 flow usage: flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    <property role="R4oN_" value="SysML v2 flow usage: [succession] flow [name] [: Type] [of Payload] from a.p to b.q;" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3MUZSeHmu9J" role="1TKVEi">
@@ -1231,6 +1231,11 @@
     <node concept="1TJgyi" id="3$z5ynWcVwr" role="1TKVEl">
       <property role="IQ2nx" value="4117158836747614235" />
       <property role="TrG5h" value="isAll" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="44cY$cBRPlm" role="1TKVEl">
+      <property role="IQ2nx" value="4687396478524544342" />
+      <property role="TrG5h" value="isSuccession" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
   </node>

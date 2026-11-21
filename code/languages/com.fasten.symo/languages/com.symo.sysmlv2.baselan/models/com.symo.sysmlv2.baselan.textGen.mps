@@ -6970,6 +6970,21 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="44cY$cBRPmu" role="3cqZAp">
+          <node concept="2OqwBi" id="44cY$cBRPmv" role="3clFbw">
+            <node concept="117lpO" id="44cY$cBRPmw" role="2Oq$k0" />
+            <node concept="3TrcHB" id="44cY$cBRPmx" role="2OqNvi">
+              <ref role="3TsBF5" to="5rf1:44cY$cBRPlm" resolve="isSuccession" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="44cY$cBRPmy" role="3clFbx">
+            <node concept="lc7rE" id="44cY$cBRPmz" role="3cqZAp">
+              <node concept="la8eA" id="44cY$cBRPm$" role="lcghm">
+                <property role="lacIc" value="succession " />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="lc7rE" id="3MUZSeHPa1$" role="3cqZAp">
           <node concept="la8eA" id="3MUZSeHPa1A" role="lcghm">
             <property role="lacIc" value="flow" />
