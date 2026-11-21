@@ -50,7 +50,7 @@
       <property role="TrG5h" value="part_E" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3A" role="2h0jOs">
-      <property role="3HG_t5" value="Part F - Analysis&#10;&#10;Lesson 1: Compute a value: a calculation  [available]&#10;Lesson 2: A mass or range budget  [available]&#10;Lesson 3: Compare two designs: analysis case" />
+      <property role="3HG_t5" value="Part F - Analysis&#10;&#10;Lesson 1: Compute a value: a calculation  [available]&#10;Lesson 2: A mass or range budget  [available]&#10;Lesson 3: Compare two designs: analysis case  [available]" />
       <property role="TrG5h" value="part_F" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3B" role="2h0jOs">
