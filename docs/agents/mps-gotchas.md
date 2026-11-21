@@ -12,6 +12,15 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `MPSNodeComparator` does not see a reference bound to a wrong target with the same name (2026-11-21)
+
+The node comparison from `de.itemis.mps.compare` (`MPSNodeComparator`, used by `AssertNodeEquals` and
+by the sysmlv2 importer tests' `TestUtils.checkFirstRoot`) fails when a reference is set on one side and
+missing on the other. It does **not** fail when both sides set the reference but to different targets with
+the same name. Example: a fixture whose `fly.parcel` segment points to `PickUp::parcel` instead of
+`Fly::parcel` still matches the imported model. To check *which* node a reference binds to, use a
+`ScopesTest` or a test whose candidate targets have different names.
+
 ## `update_root_node_from_json` keeps the root id but gives every child a new id (2026-11-21)
 
 Rewriting a root from a printed (and edited) blueprint keeps the root's id, but all nodes below it get
