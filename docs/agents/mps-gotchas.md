@@ -12,6 +12,20 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Cloning a behavior root through JSON keeps the old concept and name (2026-11-21)
+
+Copying `X_Behavior` via a print/insert blueprint to make `Y_Behavior` keeps the `concept` reference to X, the
+name, and every inner `SLinkAccess`/`RefConcept` reference to X. MAKE then fails with "Duplicate unit name
+X__BehaviorDescriptor" and the checker reports "out of search scope". After cloning, repoint the root's `concept`,
+rename it, and repoint each link and concept reference to the new concept.
+
+## `parse_java_and_insert` cannot parse smodel syntax; deleting via `update_node` (2026-11-21)
+
+The parser handles plain Java only (`node<>`, `:Concept`, `.role` do not parse); build smodel code as JSON
+blueprints, copying a similar existing block. Inline `parameters` are required; for class members or statements use
+`insert.mode` `child` with `parentRef`, `role` and `position`. `update_node` has no DELETE operation here:
+`SET CHILD` without `childJson` removes the child.
+
 ## A package named like a standard-library package hides your own members (2026-11-21)
 
 A tutorial package named `Requirements` imported with `private import Requirements::*;` made every member of it

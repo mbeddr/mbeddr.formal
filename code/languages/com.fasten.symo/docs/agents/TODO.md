@@ -1812,3 +1812,8 @@ discussion. Each item says which lesson is blocked or affected.
   `SysMLv2PlainActionUsage`, which ADR 0010 already documents (the keyword form declares a new action,
   `do run` owns a `SysMLv2PerformActionUsage`); the grammar calls both PerformActionUsage, so revisit only
   if the audit of the effect path flags it again.
+- **Calculation invocations (ADR 0025).** Missing: (A) native tests for `SysMLv2QualifiedCalcRef`
+  (importer shapes: simple, qualified, several arguments, nested, operator argument stays text; editor
+  action; textgen), (B) completion/substitute entry to type a call, (C) check that the callee is an
+  invocable calculation and that the argument count matches its parameters, (D) `_100_existing_files`
+  and native baselan suites were not rerun after the change.

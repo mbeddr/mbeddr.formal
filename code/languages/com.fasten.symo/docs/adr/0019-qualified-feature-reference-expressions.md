@@ -68,3 +68,9 @@ build successfully, with no pending migrations. All inspected expression-role
 consumers and new implementation/test roots check without source errors.
 `git diff --check` passes. Older importer witnesses retain their existing
 empty-enumeration diagnostics.
+
+## Addendum (2026-11-21): calls
+
+Superseded for invocations: `name(args)` and `A::b(args)` are now `SysMLv2QualifiedCalcRef`
+(see [ADR 0025](0025-calculation-invocations-as-qualified-calc-refs.md)). Operators and feature chains
+with calls inside still fall back to text.
