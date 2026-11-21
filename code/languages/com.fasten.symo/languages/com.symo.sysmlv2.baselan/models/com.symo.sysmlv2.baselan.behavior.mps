@@ -4163,8 +4163,24 @@
           <node concept="3cpWsn" id="dFZSsm6dXu" role="3cpWs9">
             <property role="TrG5h" value="flipped" />
             <node concept="10P_77" id="dFZSsm6dXv" role="1tU5fm" />
-            <node concept="3clFbT" id="dFZSsm6dXw" role="33vP2m">
-              <property role="3clFbU" value="false" />
+            <node concept="3clFbC" id="QOfr93nXm" role="33vP2m">
+              <node concept="37vLTw" id="QOfr93nXn" role="3uHU7B">
+                <ref role="3cqZAo" node="dFZSsm6dXj" resolve="lastRef" />
+              </node>
+              <node concept="2OqwBi" id="QOfr93nXo" role="3uHU7w">
+                <node concept="2OqwBi" id="QOfr93nXp" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfr93nXq" role="2Oq$k0">
+                    <node concept="13iPFW" id="QOfr93nXr" role="2Oq$k0" />
+                    <node concept="32TBzR" id="QOfr93nXs" role="2OqNvi" />
+                  </node>
+                  <node concept="v3k3i" id="QOfr93nXt" role="2OqNvi">
+                    <node concept="chp4Y" id="QOfr93nXu" role="v3oSu">
+                      <ref role="cht4Q" to="5rf1:6coPuU3buux" resolve="SysMLv2UsageRef" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="1uHKPH" id="QOfr93nXv" role="2OqNvi" />
+              </node>
             </node>
           </node>
         </node>

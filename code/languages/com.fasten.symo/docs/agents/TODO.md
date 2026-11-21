@@ -1382,6 +1382,11 @@ Not covered: `_020_AttributeValueLiteralCheck` uses `has constraints error` (con
 Each `error` statement also carries a named label annotation (`ReportErrorStatementAnnotation`): `flow_usage_source_end_direction_problem`, `flow_usage_target_end_direction_problem`, `flow_usage_source_end_payload_problem`, `flow_usage_target_end_payload_problem`, `interface_usage_source_end_not_port_problem`, `interface_usage_target_end_not_port_problem`. Convention: add the label to every new `error` statement.
 baselan 45/45.
 
+**Flow ends at the enclosing definition's own features (2026-11-21)**: `SysMLv2ChainEnd.effectiveEndDirection` now flips the direction of an end that is a single usage ref
+(the enclosing definition's own feature), as it already did for ends through conjugated ports. Inside the definition its own `in` item is a source and its own `out` item
+a target, so `flow from inp to stage.x` and `flow from stage.y to outp` are accepted and the reverse is reported. Test `_032_FlowEndsOwnFeatures`
+(mutation-checked: before the change the two good flows were flagged).
+
 **Checking helpers live in the typesystem aspect (2026-10-20)**: methods that only exist to *report errors* belong with the checking rules, not in
 concept behavior. They are static methods of plain classes in the typesystem model, the node being the first parameter `self`:
 `ConnectorEndHelper.endsAtNonPort` and `FlowUsageHelper.directionProblem / payloadProblem` (rules call e.g. `FlowUsageHelper.directionProblem(flowUsage, true)`).
