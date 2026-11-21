@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model ref="r:ec6342d4-f483-459a-a35f-b3bd92dcff25(com.symo.sysmlv2.tutorial.lessons.Part_G_Verification.Lesson_03_A_View_For_A_Stakeholder)">
+  <persistence version="9" />
+  <languages>
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
+  </languages>
+  <imports>
+    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+  </imports>
+  <registry>
+    <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
+      <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
+      <concept id="6353433212885159945" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConcernDefinition" flags="ng" index="66VRh" />
+      <concept id="6353433212885159939" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementDefinition" flags="ng" index="66VRr" />
+      <concept id="6353433212885159994" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewpointDefinition" flags="ng" index="66VRy" />
+      <concept id="6353433212885159988" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewDefinition" flags="ng" index="66VRG" />
+      <concept id="6353433212885159976" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseDefinition" flags="ng" index="66VRK" />
+      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
+      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
+        <child id="8930763252717678425" name="types" index="8EhU5" />
+      </concept>
+      <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
+      <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
+      <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
+        <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
+      </concept>
+      <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <reference id="8642959026948349261" name="target" index="AsIwW" />
+      </concept>
+      <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
+        <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="6353433212932081529" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseUsage" flags="ng" index="SPUEx" />
+      <concept id="6353433212932081531" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewpointUsage" flags="ng" index="SPUEz" />
+      <concept id="6353433212932081533" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintUsage" flags="ng" index="SPUE_">
+        <child id="6353433212932081546" name="result" index="SPUDi" />
+      </concept>
+      <concept id="6353433212932081525" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementUsage" flags="ng" index="SPUEH" />
+      <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
+        <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="6353433212932081538" name="content" index="SPUDq" />
+      </concept>
+      <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
+        <child id="6353433212885159902" name="content" index="66U86" />
+      </concept>
+      <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
+      <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
+        <child id="284754763101489703" name="types" index="35c6Nl" />
+      </concept>
+      <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
+        <property id="4527860999823451881" name="visibility" index="3815tZ" />
+      </concept>
+      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
+        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
+      </concept>
+      <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
+        <child id="8400219580107005970" name="satisfied" index="3v7bcx" />
+      </concept>
+      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
+        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
+      </concept>
+      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
+        <child id="8930763252716192330" name="content" index="8GFem" />
+        <child id="7140692429574298135" name="types" index="3w00ZT" />
+      </concept>
+      <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
+        <child id="7140692429574298128" name="content" index="3w00ZY" />
+      </concept>
+      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
+        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
+        <reference id="7140692429575677862" name="usage" index="3wdj98" />
+      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
+        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      </concept>
+      <concept id="8910126785829468666" name="com.symo.sysmlv2.baselan.structure.SysMLv2Expose" flags="ng" index="3IEtzw" />
+      <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
+        <child id="8910126785829468667" name="condition" index="3IEtzx" />
+      </concept>
+      <concept id="7406476705817406954" name="com.symo.sysmlv2.baselan.structure.SysMLv2FramedConcernUsage" flags="ng" index="3TIFES" />
+      <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET">
+        <child id="7406476705817406960" name="referenced" index="3TIFEy" />
+      </concept>
+      <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
+      <concept id="7406476705817406956" name="com.symo.sysmlv2.baselan.structure.SysMLv2StakeholderUsage" flags="ng" index="3TIFEY" />
+      <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
+        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
+        <child id="8642959026948349267" name="importedName" index="AsIwy" />
+      </concept>
+      <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
+        <child id="4430087627523173912" name="content" index="3Z9vGx" />
+      </concept>
+      <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
+    </language>
+    <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+        <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+  </registry>
+  <node concept="2h0jOr" id="QOfrm7MFk">
+    <property role="TrG5h" value="_010_lesson_scope" />
+    <node concept="3Z9vzX" id="QOfrm7MFl" role="2h0jOs">
+      <property role="TrG5h" value="LessonScope" />
+      <node concept="3HG_t4" id="QOfrm7MFm" role="3Z9vGx">
+        <property role="3HG_t5" value="Lesson 3 of Part G: a view for a stakeholder. A model holds everything: parts, requirements, verification cases. No stakeholder wants to read all of it. A view picks out the elements one stakeholder cares about. In this lesson you declare a viewpoint that names the stakeholder and the concern they have, define a view that exposes the model and keeps only the requirements, and use it for the certification authority. Then you do the same for a verification report on your own. Roots: _020_context, _030_viewpoint, _040_view, _050_exercise and _060_exercise_solution. Time: about 30 minutes." />
+        <property role="TrG5h" value="scope" />
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfrm7MFn">
+    <property role="TrG5h" value="_020_context" />
+    <node concept="3Z9vzX" id="QOfrm7MFo" role="2h0jOs">
+      <property role="TrG5h" value="DroneModel" />
+      <node concept="3Z0THl" id="QOfrm7MFp" role="3Z9vGx">
+        <property role="3d8W_J" value="true" />
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="QOfrm7MFq" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm7MGZ" role="AsIwY">
+            <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Z0THl" id="QOfrm7MFr" role="3Z9vGx">
+        <property role="3d8W_J" value="true" />
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="QOfrm7MFs" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm7MH0" role="AsIwY">
+            <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="QOfrm7MFt" role="3Z9vGx">
+        <property role="3HG_t5" value="The starting point: a drone model with parts, a requirement and a verification case, all in one package. The certification authority will only read the requirements." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3ZUotO" id="QOfrm7MFu" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+        <node concept="8EhU9" id="QOfrm7MFv" role="3w00ZY">
+          <property role="TrG5h" value="mass" />
+          <node concept="8EhVB" id="QOfrm7MFw" role="8EhU5">
+            <node concept="AsIwX" id="QOfrm7MFx" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MH1" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="QOfrm7MH2" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="QOfrm7MFy" role="3Z9vGx">
+        <property role="TrG5h" value="Battery" />
+        <node concept="8EhU9" id="QOfrm7MFz" role="3w00ZY">
+          <property role="TrG5h" value="maxFlightTime" />
+          <node concept="8EhVB" id="QOfrm7MF$" role="8EhU5">
+            <node concept="AsIwX" id="QOfrm7MF_" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MH3" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="QOfrm7MH4" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66VRr" id="QOfrm7MFA" role="3Z9vGx">
+        <property role="TrG5h" value="MaxMass" />
+        <node concept="38pZY" id="QOfrm7MFB" role="66U86">
+          <property role="TrG5h" value="drone" />
+          <node concept="35c6Ng" id="QOfrm7MFC" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm7MFD" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MH5" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MFu" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3TIFEV" id="QOfrm7MFE" role="66U86">
+          <node concept="3bnkR8" id="QOfrm7MFF" role="SPUDi">
+            <property role="3bnkR9" value="drone.mass &lt;= 2.5 [kg]" />
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEH" id="QOfrm7MFG" role="3Z9vGx">
+        <property role="TrG5h" value="maxMassReq" />
+        <node concept="35c6Ng" id="QOfrm7MFH" role="SPUDp">
+          <node concept="AsIwX" id="QOfrm7MFI" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm7MH6" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm7MFA" resolve="MaxMass" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66VRK" id="QOfrm7MFJ" role="3Z9vGx">
+        <property role="TrG5h" value="MassVerification" />
+        <node concept="38pZY" id="QOfrm7MFK" role="66U86">
+          <property role="TrG5h" value="testDrone" />
+          <node concept="35c6Ng" id="QOfrm7MFL" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm7MFM" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MH7" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MFu" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="38pZS" id="QOfrm7MFN" role="66U86">
+          <property role="TrG5h" value="massObjective" />
+          <node concept="3TIFET" id="QOfrm7MFO" role="SPUDq">
+            <node concept="3wdj9f" id="QOfrm7MFP" role="3TIFEy">
+              <property role="3wdj9b" value="maxMassReq" />
+              <ref role="3wdj98" node="QOfrm7MFG" resolve="maxMassReq" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfrm7MFQ">
+    <property role="TrG5h" value="_030_viewpoint" />
+    <node concept="3Z9vzX" id="QOfrm7MFR" role="2h0jOs">
+      <property role="TrG5h" value="Viewpoints" />
+      <node concept="3HG_t4" id="QOfrm7MFS" role="3Z9vGx">
+        <property role="3HG_t5" value="A viewpoint states who looks at the model and what they want to know. It does not select elements, that is the job of the view. A viewpoint definition can contain three things. The stakeholder is the person or role whose interest it is, declared with stakeholder and typed by a part definition. A concern is a topic the stakeholder cares about, a concern definition with a doc that says what the question is; the viewpoint takes it up with frame concern. Conditions on what a view must show can be added as require constraints. A doc comment describes the viewpoint in prose. CertificationViewpoint stands for the certification authority: its stakeholder is the authority, and it frames one concern, that every requirement is traceable. The usage certification at the end is what a view definition refers to with satisfy." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3ZUotO" id="QOfrm7MFT" role="3Z9vGx">
+        <property role="TrG5h" value="CertificationAuthority" />
+      </node>
+      <node concept="66VRh" id="QOfrm7MFU" role="3Z9vGx">
+        <property role="TrG5h" value="Traceability" />
+        <node concept="3HG_t4" id="QOfrm7MFV" role="66U86">
+          <property role="3HG_t5" value="Every requirement can be found and followed to the element that satisfies it." />
+        </node>
+      </node>
+      <node concept="66VRy" id="QOfrm7MFW" role="3Z9vGx">
+        <property role="TrG5h" value="CertificationViewpoint" />
+        <node concept="3HG_t4" id="QOfrm7MFX" role="66U86">
+          <property role="3HG_t5" value="The certification authority checks that the requirements are complete and traceable." />
+        </node>
+        <node concept="3TIFEY" id="QOfrm7MFY" role="66U86">
+          <property role="TrG5h" value="authority" />
+          <node concept="8CKM2" id="QOfrm7MFZ" role="3w00ZT">
+            <node concept="AsIwX" id="QOfrm7MG0" role="1MHwYB">
+              <node concept="AsIwU" id="QOfrm7MH8" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MFT" resolve="CertificationAuthority" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3TIFES" id="QOfrm7MG1" role="66U86">
+          <property role="TrG5h" value="traceable" />
+          <node concept="35c6Ng" id="QOfrm7MG2" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm7MG3" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MH9" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MFU" resolve="Traceability" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEz" id="QOfrm7MG4" role="3Z9vGx">
+        <property role="TrG5h" value="certification" />
+        <node concept="35c6Ng" id="QOfrm7MG5" role="SPUDp">
+          <node concept="AsIwX" id="QOfrm7MG6" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm7MHa" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm7MFW" resolve="CertificationViewpoint" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfrm7MG7">
+    <property role="TrG5h" value="_040_view" />
+    <node concept="3Z9vzX" id="QOfrm7MG8" role="2h0jOs">
+      <property role="TrG5h" value="Views" />
+      <node concept="3Z0THl" id="QOfrm7MG9" role="3Z9vGx">
+        <property role="3d8W_J" value="true" />
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="QOfrm7MGa" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm7MHb" role="AsIwY">
+            <ref role="AsIwW" node="QOfrm7MFo" resolve="DroneModel" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Z0THl" id="QOfrm7MGb" role="3Z9vGx">
+        <property role="3d8W_J" value="true" />
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="QOfrm7MGc" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm7MHc" role="AsIwY">
+            <ref role="AsIwW" node="QOfrm7MFR" resolve="Viewpoints" />
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="QOfrm7MGd" role="3Z9vGx">
+        <property role="3HG_t5" value="A view definition fixes the kind of view and a view usage fills it for one model. The usage certificationView exposes everything in DroneModel with expose DroneModel::*, which imports all members, and then keeps only the requirements with filter @SysML::RequirementUsage. The filter is a condition on the exposed elements: here it tests the metadata type, so parts and verification cases drop out and maxMassReq remains. The view does not copy anything. It is a lens on the model, so a change to a requirement shows up in the view at once. The view definition says satisfy certification: every view of this kind is made for the certification authority and answers its interest." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="66VRG" id="QOfrm7MGe" role="3Z9vGx">
+        <property role="TrG5h" value="RequirementsView" />
+        <node concept="3v7bcZ" id="QOfrm7MGf" role="3w00ZY">
+          <node concept="3wdj9f" id="QOfrm7MGg" role="3v7bcx">
+            <property role="3wdj9b" value="certification" />
+            <ref role="3wdj98" node="QOfrm7MG4" resolve="certification" />
+          </node>
+        </node>
+      </node>
+      <node concept="2cjfNH" id="QOfrm7MGh" role="3Z9vGx">
+        <property role="TrG5h" value="certificationView" />
+        <node concept="8CKM2" id="QOfrm7MGi" role="3w00ZT">
+          <node concept="AsIwX" id="QOfrm7MGj" role="1MHwYB">
+            <node concept="AsIwU" id="QOfrm7MHd" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm7MGe" resolve="RequirementsView" />
+            </node>
+          </node>
+        </node>
+        <node concept="3IEtzw" id="QOfrm7MGk" role="8GFem">
+          <property role="3d8W_J" value="true" />
+          <node concept="AsIwX" id="QOfrm7MGl" role="AsIwy">
+            <node concept="AsIwU" id="QOfrm7MHe" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm7MFo" resolve="DroneModel" />
+            </node>
+          </node>
+        </node>
+        <node concept="3IEtzz" id="QOfrm7MGm" role="8GFem">
+          <node concept="3bnkR8" id="QOfrm7MGn" role="3IEtzx">
+            <property role="3bnkR9" value="@SysML::RequirementUsage" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfrm7MGo">
+    <property role="TrG5h" value="_050_exercise" />
+    <node concept="3Z9vzX" id="QOfrm7MGp" role="2h0jOs">
+      <property role="TrG5h" value="VerificationReportExercise" />
+      <node concept="3HG_t4" id="QOfrm7MGq" role="3Z9vGx">
+        <property role="3HG_t5" value="Exercise: a view for the test engineer. The package below is given. 1. Declare a part definition TestEngineer and a concern definition Coverage with a doc that says every requirement has a verification case. Declare a viewpoint definition TestViewpoint with a doc that says the test engineer wants every verification case, the stakeholder engineer typed by TestEngineer, and the framed concern coverage typed by Coverage. Add a viewpoint usage test of it. 2. Define a view definition VerificationView that satisfies test. 3. Add a view usage testView of VerificationView that exposes VerificationReportExercise::* and keeps only verification cases with filter @SysML::VerificationCaseUsage." />
+        <property role="TrG5h" value="task" />
+      </node>
+      <node concept="3ZUotO" id="QOfrm7MGr" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+      </node>
+      <node concept="66VRK" id="QOfrm7MGs" role="3Z9vGx">
+        <property role="TrG5h" value="MassVerification" />
+        <node concept="38pZY" id="QOfrm7MGt" role="66U86">
+          <property role="TrG5h" value="testDrone" />
+          <node concept="35c6Ng" id="QOfrm7MGu" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm7MGv" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MHf" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MGr" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfrm7MGw">
+    <property role="TrG5h" value="_060_exercise_solution" />
+    <node concept="3Z9vzX" id="QOfrm7MGx" role="2h0jOs">
+      <property role="TrG5h" value="VerificationReportExerciseSolution" />
+      <node concept="3ZUotO" id="QOfrm7MGy" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+      </node>
+      <node concept="SPUEx" id="QOfrm7MGz" role="3Z9vGx">
+        <property role="TrG5h" value="massVerification" />
+        <node concept="38pZY" id="QOfrm7MG$" role="SPUDq">
+          <property role="TrG5h" value="testDrone" />
+          <node concept="35c6Ng" id="QOfrm7MG_" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm7MGA" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MHg" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MGy" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="QOfrm7MGB" role="3Z9vGx">
+        <property role="TrG5h" value="TestEngineer" />
+      </node>
+      <node concept="66VRh" id="QOfrm7MGC" role="3Z9vGx">
+        <property role="TrG5h" value="Coverage" />
+        <node concept="3HG_t4" id="QOfrm7MGD" role="66U86">
+          <property role="3HG_t5" value="Every requirement has a verification case." />
+        </node>
+      </node>
+      <node concept="66VRy" id="QOfrm7MGE" role="3Z9vGx">
+        <property role="TrG5h" value="TestViewpoint" />
+        <node concept="3HG_t4" id="QOfrm7MGF" role="66U86">
+          <property role="3HG_t5" value="The test engineer wants every verification case." />
+        </node>
+        <node concept="3TIFEY" id="QOfrm7MGG" role="66U86">
+          <property role="TrG5h" value="engineer" />
+          <node concept="8CKM2" id="QOfrm7MGH" role="3w00ZT">
+            <node concept="AsIwX" id="QOfrm7MGI" role="1MHwYB">
+              <node concept="AsIwU" id="QOfrm7MHh" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MGB" resolve="TestEngineer" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3TIFES" id="QOfrm7MGJ" role="66U86">
+          <property role="TrG5h" value="coverage" />
+          <node concept="35c6Ng" id="QOfrm7MGK" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm7MGL" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm7MHi" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MGC" resolve="Coverage" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEz" id="QOfrm7MGM" role="3Z9vGx">
+        <property role="TrG5h" value="test" />
+        <node concept="35c6Ng" id="QOfrm7MGN" role="SPUDp">
+          <node concept="AsIwX" id="QOfrm7MGO" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm7MHj" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm7MGE" resolve="TestViewpoint" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66VRG" id="QOfrm7MGP" role="3Z9vGx">
+        <property role="TrG5h" value="VerificationView" />
+        <node concept="3v7bcZ" id="QOfrm7MGQ" role="3w00ZY">
+          <node concept="3wdj9f" id="QOfrm7MGR" role="3v7bcx">
+            <property role="3wdj9b" value="test" />
+            <ref role="3wdj98" node="QOfrm7MGM" resolve="test" />
+          </node>
+        </node>
+      </node>
+      <node concept="2cjfNH" id="QOfrm7MGS" role="3Z9vGx">
+        <property role="TrG5h" value="testView" />
+        <node concept="8CKM2" id="QOfrm7MGT" role="3w00ZT">
+          <node concept="AsIwX" id="QOfrm7MGU" role="1MHwYB">
+            <node concept="AsIwU" id="QOfrm7MHk" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm7MGP" resolve="VerificationView" />
+            </node>
+          </node>
+        </node>
+        <node concept="3IEtzw" id="QOfrm7MGV" role="8GFem">
+          <property role="3d8W_J" value="true" />
+          <node concept="AsIwX" id="QOfrm7MGW" role="AsIwy">
+            <node concept="AsIwU" id="QOfrm7MHl" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm7MGx" resolve="VerificationReportExerciseSolution" />
+            </node>
+          </node>
+        </node>
+        <node concept="3IEtzz" id="QOfrm7MGX" role="8GFem">
+          <node concept="3bnkR8" id="QOfrm7MGY" role="3IEtzx">
+            <property role="3bnkR9" value="@SysML::VerificationCaseUsage" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</model>
+
