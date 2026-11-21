@@ -12,6 +12,17 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A child role redeclared in a subconcept has its own id; id-based code and migrations must use the one the editor uses (2026-11-21)
+
+`SysMLv2ReferenceUsage` declares its own `value` child, separate from the `value` it would inherit from
+`SysMLv2OccurrenceUsage`. A migration written with raw `MetaAdapterFactory.getContainmentLink` ids took the inherited
+link's id, so the moved nodes landed in a role the concept does not own. The model checker then reported
+"Child in the role SysMLv2OccurrenceUsage.value does not belong to the concept SysMLv2ReferenceUsage". The earlier
+`check_root_node_problems` run on the same roots had not shown it. Typed smodel code (`node.value`) resolves correctly;
+only hand-written ids go wrong. Read the id from `get_concept_details` on the concrete concept (`children[].featureId`),
+not from the first match of a name search. Repair already-wrong nodes with `alter_nodes MOVE_NODE_TO_PARENT` to the same
+parent with `role: "value"`. A rerun of the model check afterwards confirms it.
+
 ## Roots created from a console snippet keep unresolved qualified names until the reifier runs over the whole model (2026-11-21)
 
 When roots are created by importing SysML text from a console Java snippet (importer `main` solution), cross-root names such as

@@ -1568,9 +1568,10 @@ discussion. Each item says which lesson is blocked or affected.
   front of `part` sets the portion kind (`SysMLv2PartUsage_PortionKindContribution`, editor test
   `_093_Portion_TypeSnapshotOnPartUsage`); the accept editor order is now `accept <kind> <payload> <expr>
   <receiver>`, matching the textgen. Typing `when`/`at`/`after` behind the `accept` keyword sets the
-  trigger kind (named menu `SysMLv2AcceptActionUsage_TriggerKindMenu`, right side transform, attached to
+  trigger kind (superseded: named menu `SysMLv2AcceptActionUsage_TriggerKindMenu`, right side transform, attached to
   the `accept` cell with "existing and"; editor test `_275_Transitions_TypeTriggerKindAfterAccept`).
-  `payload` is shown only without a kind and `triggerExpression` only with one, as in the textgen.
+  (Later replaced by `SysMLv2TriggerInvocationExpression` in the payload `value`; the fields `triggerKind`
+  and `triggerExpression` no longer exist.)
   **Added upstream 2026-11-20 (`4231603c`..`6317475e`, checked 2026-11-21 against the concepts and the
   importer tests, not yet taught in the tutorial):** the `for` action (`SysMLv2ForLoopUsage`); `send`
   action (`SysMLv2SendActionUsage`) and standalone `accept` (`SysMLv2AcceptActionUsage`); `terminate`
@@ -1795,3 +1796,19 @@ discussion. Each item says which lesson is blocked or affected.
   (3) `SysMLv2TransitionUsage_Constraints` allows a transition only inside a state def/usage; the spec also
   allows it in action def/usage (`decisionTransitions`). Whether scoping offers transition names as
   transition targets is untested (the spec allows it, since a transition usage is an action usage).
+- **Guard check always warns (found building tutorial Lesson 7, 2026-11-21).** Every
+  `SysMLv2TransitionGuardMembership` gets "The guard result type or multiplicity cannot yet be verified",
+  even for a plain reference to a declared `ScalarValues::Boolean` attribute, because expressions are
+  uninterpreted text (see the KerML expressions-as-text decision). Lesson 7 `_040_guards` and
+  `_080_exercise_solution` therefore carry this one warning each (accepted by the user). Goes away when
+  real expressions arrive; until then the check could stay silent for a reference to a Boolean attribute.
+  `accept when <expr>` and `accept after <n> [s]` raise no such warning.
+- **Trigger and effect fidelity (Lesson 7 audit, 2026-11-21).** (A) Done 2026-11-21: the trigger is
+  a `SysMLv2TriggerInvocationExpression` in the payload `value`, as in the spec; the old
+  `triggerKind`/`triggerExpression` fields are removed (ADR 0011 addendum). (B) Trigger arguments are
+  never checked (`after` a duration, `at` an instant, `when` a Boolean). Deliberately no "cannot yet be
+  verified" warning like the guard one: it would put a warning on every time and change trigger in the
+  tutorial; add the check together with real expressions. (C) `do action beep : Beep` is a
+  `SysMLv2PlainActionUsage`, which ADR 0010 already documents (the keyword form declares a new action,
+  `do run` owns a `SysMLv2PerformActionUsage`); the grammar calls both PerformActionUsage, so revisit only
+  if the audit of the effect path flags it again.

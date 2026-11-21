@@ -108,3 +108,13 @@ Final validation in the running IDE: **171 checking, 64 scope/semantic, 47 edito
 and 320 importer tests pass (602 total)**. Manual maintenance utilities are excluded.
 All changed language aspects and importer source check without errors. Make
 succeeds with a ready runtime, and the migration checker reports nothing pending.
+
+## Addendum (2026-11-21): time and change triggers
+
+The "unsupported" sentence above is superseded. The importer now reads `accept after <expr>`,
+`accept at <expr>` and `accept when <expr>`. As in the spec, the payload parameter's `value` holds a
+`SysMLv2TriggerInvocationExpression` (property `kind`: `at`, `after` or `when`; mandatory child
+`argument`, still text while expressions are uninterpreted, finding 10). The first version stored the
+kind and argument directly on `SysMLv2AcceptActionUsage`; that was replaced by migration
+`TriggerInvocationAtPayload` (language version 15) and the old fields were removed. The argument types
+(`after` a duration, `at` an instant, `when` a Boolean) are not checked yet; see the project TODO.
