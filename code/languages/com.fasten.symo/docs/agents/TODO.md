@@ -13,7 +13,8 @@ time** and were not re-checked afterwards.
 **After the trigger-kind editor 2026-11-21** (see Gap 7): `Tests in 'baselan'` 420 tests, 0 failures
 (+1 `_275_Transitions_TypeTriggerKindAfterAccept`, mutation-checked: with the "after" action setting
 `at` it fails `triggerKind = at, expected: after`). `Tests in '_100_existing_files@tests'` 77 tests,
-0 failures (+1 `_110.testTransitionTimeAndChangeTriggers`). Smoke count below still holds (importer
+0 failures (+1 `_110.testTransitionTimeAndChangeTriggers`); 78/0 after Gap 11 (+1
+`_080.testAllocationDefBareEnds`). Smoke count below still holds (importer
 unchanged).
 
 **After the enum change 2026-11-21** (`portionKind`/`triggerKind` as enums, see Gap 7):
@@ -1577,16 +1578,27 @@ discussion. Each item says which lesson is blocked or affected.
   Covered by importer `_640_TransitionEffectContracts`, checking rules `_190_TransitionEffectContracts` /
   `_200_TransitionEffectDiagnostics`, editor `_260_Transitions_EditInlineEffect` (all green in the
   2026-11-21 runs). The tutorial's state-machine lessons can use inline effects.
-- **Gap 11: the importer rejects a bare end feature** (found 2026-11-18, Part E Lesson 1).
+- **Gap 11: the importer rejects a bare end feature — FIXED 2026-11-21** (found 2026-11-18, Part E Lesson 1).
   `allocation def X { end logical; end physical; }` fails with "Unsupported SysML v2 construct: end
   feature usage form"; `end action logical;` / `end part physical;` import fine (the lesson uses them).
   Only the importer was probed, not the editor.
+  **Re-checked 2026-11-21: still open.** New round-trip test `_080.testAllocationDefBareEnds`
+  (`allocation def FunctionToComponent { end logical; end physical; }`) fails with the same message, from
+  `SysMLv2ImportStructure.buildEndFeatureUsage` (the `ownedCrossFeature` has no `featureDeclaration` for a
+  bare `end x;`).
+  **Fix:** `buildEndFeatureUsage` handles an empty cross feature (no `featureDeclaration`, no
+  `usageDeclaration`, empty `basicUsagePrefix`) by reparsing `ref <featureDeclaration> <usageCompletion>`
+  as a reference usage marked end + implicit ref, like the other end forms. `_080.testAllocationDefBareEnds`
+  green (red before the fix); `_100` 78/0, smoke 454/0. The editor was not probed.
 - **Gap 12: allocation usage ends are not checked against the allocation def's ends** (found
   2026-11-18, Part E Lesson 1). `allocation a : FunctionToComponent allocate drone.gripper to
   deliver.release;` (a part on the `end action function`, an action on the `end part component`) reports
   nothing. Interface usages have this check (Gap 10, `check_SysMLv2InterfaceUsage_endsMatchDefinition`);
   connection usages do not either (see "Not a gap (checked)" below). The lesson does not claim a check.
-- **Gap 13: the `include` editor hides the name** (found 2026-11-18, planning Part D Lesson 2).
+  **Re-checked 2026-11-21: still open** (the typesystem has only `check_SysMLv2InterfaceUsage_endsMatchDefinition`
+  and `check_SysMLv2ConnectionUsage_portCompatibility`).
+- **Gap 13: the `include` editor hides the name — FIXED 2026-11-18** (found 2026-11-18, planning Part D
+  Lesson 2; re-checked 2026-11-21: the tutorial renders `include use case check : CheckFlightConditions ;`).
   `include use case approve : ApproveFlight;` imports with name `approve`, but the editor shows
   `include : ApproveFlight ;` (no name, no `use case` keyword). Blocks the `include` root of Part D Lesson 2.
   **Cause (2026-11-18):** systemic, nine editors. Grammar cells infer an `OptionalCell`'s show condition
@@ -1608,7 +1620,9 @@ discussion. Each item says which lesson is blocked or affected.
   - Editor test `_400_UseCases_EditIncludeName` (type into the name of a named include): green. Not
     mutation-checked: the mutation would be re-hiding `{name}`, an editor-model change whose
     language MAKE times out (see gotchas).
-- **Gap 14: use case editors show an empty result and miss a space** (found 2026-11-18). A use case
+- **Gap 14: use case editors show an empty result and miss a space — FIXED** (found 2026-11-18;
+  re-checked 2026-11-21: `_050_use_cases_in_context` renders `use case deliver : DeliverParcel {` with
+  the space and no result placeholder, so the "still open" note below is stale). A use case
   usage without a result shows a `<no result>` placeholder before `}`; `use case def X{` and
   `use case x : X{` have no space before `{`. Cosmetic, but visible in every use case lesson.
   **Partly done (2026-11-18):** `%result%` in `SysMLv2CalculationUsage_Body` is wrapped in
