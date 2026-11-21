@@ -10,6 +10,9 @@ investigations specific to this project's own domain and generator pipeline).
 The entries further down are a chronological log; the counts in them are what was observed **at that
 time** and were not re-checked afterwards.
 
+**After Gap 12 2026-11-21:** `Tests in 'baselan'` 423 tests, 0 failures (+3 `_322_AllocationEndsCheck`).
+Importer and smoke counts unchanged.
+
 **After the trigger-kind editor 2026-11-21** (see Gap 7): `Tests in 'baselan'` 420 tests, 0 failures
 (+1 `_275_Transitions_TypeTriggerKindAfterAccept`, mutation-checked: with the "after" action setting
 `at` it fails `triggerKind = at, expected: after`). `Tests in '_100_existing_files@tests'` 77 tests,
@@ -1590,13 +1593,18 @@ discussion. Each item says which lesson is blocked or affected.
   `usageDeclaration`, empty `basicUsagePrefix`) by reparsing `ref <featureDeclaration> <usageCompletion>`
   as a reference usage marked end + implicit ref, like the other end forms. `_080.testAllocationDefBareEnds`
   green (red before the fix); `_100` 78/0, smoke 454/0. The editor was not probed.
-- **Gap 12: allocation usage ends are not checked against the allocation def's ends** (found
+- **Gap 12: allocation usage ends are not checked against the allocation def's ends — FIXED 2026-11-21** (found
   2026-11-18, Part E Lesson 1). `allocation a : FunctionToComponent allocate drone.gripper to
   deliver.release;` (a part on the `end action function`, an action on the `end part component`) reports
   nothing. Interface usages have this check (Gap 10, `check_SysMLv2InterfaceUsage_endsMatchDefinition`);
   connection usages do not either (see "Not a gap (checked)" below). The lesson does not claim a check.
-  **Re-checked 2026-11-21: still open** (the typesystem has only `check_SysMLv2InterfaceUsage_endsMatchDefinition`
-  and `check_SysMLv2ConnectionUsage_portCompatibility`).
+  **Fix:** `check_SysMLv2AllocationUsage_endsMatchDefinition` (helper `AllocationUsageHelper.endProblem`,
+  virtual folder "connection") pairs source/target with the first/second `end` usage of the allocation
+  def. It reports `[allocation-end-kind]` when the end is an action (or part) but the allocated element
+  is not, and `[allocation-end-type]` when the element's type does not specialize the end's type. Test
+  `_322_AllocationEndsCheck` (valid allocation, swapped kinds, type mismatch), mutation-checked (action
+  kind and type check broken: 2 of 3 fail). Part E Lesson 1 stays clean. Connection usages still have no
+  end check against their definition (still open, see "Not a gap (checked)" below).
 - **Gap 13: the `include` editor hides the name — FIXED 2026-11-18** (found 2026-11-18, planning Part D
   Lesson 2; re-checked 2026-11-21: the tutorial renders `include use case check : CheckFlightConditions ;`).
   `include use case approve : ApproveFlight;` imports with name `approve`, but the editor shows
