@@ -10,6 +10,12 @@ investigations specific to this project's own domain and generator pipeline).
 The entries further down are a chronological log; the counts in them are what was observed **at that
 time** and were not re-checked afterwards.
 
+**After `succession flow` 2026-11-21:** `Tests in 'baselan'` models (`_010_scopes`, `_020_editor`, `_030_checking_rules`) 424 tests,
+0 failures; `Tests in '_010_smoke_test@tests'` 455 tests, 0 failures; `_100_existing_files` green. The new coverage is a
+`succession flow` line in `_250_FlowTest.testRoundtripFlow` (mutation-checked: without the importer's `isSuccession`
+flag statement it fails with the `succession ` prefix missing). The `Tests in 'baselan'` run configuration was lost
+when a run hung and MPS was restarted; use the `succ_baselan_all` configuration (the three baselan test models) instead.
+
 **After Gap 4 re-check 2026-11-21:** `Tests in 'baselan'` 424 tests, 0 failures (+1 `_323_FlowThroughActionUsages`);
 `Tests in '_010_smoke_test@tests'` 455 tests, 0 failures (+1 `_250_FlowTest.testImportFlowThroughActionUsages`).
 
@@ -1360,8 +1366,10 @@ payload are clean; `in` source, `out` target and a non-conforming payload carry 
 those three). Importer 61/61, Each `error` statement also carries a named label annotation (`ReportErrorStatementAnnotation`): `flow_usage_source_end_direction_problem`, `flow_usage_target_end_direction_problem`, `flow_usage_source_end_payload_problem`, `flow_usage_target_end_payload_problem`, `interface_usage_source_end_not_port_problem`, `interface_usage_target_end_not_port_problem`. Convention: add the label to every new `error` statement.
 baselan 45/45.
 Not done: payload multiplicity and named/typed payload features (`of weight : Mass[1]`), `flow all`, flows whose ends are ports (the checks read
-directions of item/port/attribute usages only, not the items inside a port type), `succession flow`, `message`, flow definition ends, KerML-level
+directions of item/port/attribute usages only, not the items inside a port type), `message`, flow definition ends, KerML-level
 `Flow`/`Interaction`, and the remaining items of the ADR's list of known deviations.
+`succession flow` was added 2026-11-21: boolean `isSuccession` on `SysMLv2FlowUsage` (keyword flag before `flow`, textgen prefix
+`succession `), importer `importFlowUsageParts` shared by `importFlowUsage` and `importSuccessionFlowUsage`.
 
 **Labeled checking-rule messages (2026-10-20)**: every `error` in a baselan `NonTypesystemRule` carries a label prefix
 `[<kind>-<what>]`, and each cause has its own `error` statement, which the checking-rule tests reference explicitly via

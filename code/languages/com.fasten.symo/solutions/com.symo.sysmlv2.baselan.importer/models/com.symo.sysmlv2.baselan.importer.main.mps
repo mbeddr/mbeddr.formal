@@ -2024,7 +2024,7 @@
               </node>
             </node>
             <node concept="liA8E" id="2JnY6EJ1TL7" role="2OqNvi">
-              <ref role="37wK5l" node="2JnY6EJ1TFp" resolve="importFlowUsage" />
+              <ref role="37wK5l" node="44cY$cBSyUj" resolve="importFlowUsage" />
               <node concept="37vLTw" id="2JnY6EJ1TL8" role="37wK5m">
                 <ref role="3cqZAo" node="2JnY6EJ1TFr" resolve="ctx" />
               </node>
@@ -3569,6 +3569,40 @@
       </node>
       <node concept="3Tm1VV" id="4K3gUKPhzxp" role="1B3o_S" />
       <node concept="3uibUv" id="4K3gUKPhzxq" role="3clF45">
+        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+      </node>
+    </node>
+    <node concept="3clFb_" id="44cY$cBTYh6" role="jymVt">
+      <property role="TrG5h" value="visitSuccessionFlowUsage" />
+      <node concept="2AHcQZ" id="44cY$cBTYh7" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="37vLTG" id="44cY$cBTYh8" role="3clF46">
+        <property role="TrG5h" value="ctx" />
+        <node concept="3uibUv" id="44cY$cBTYh9" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$SuccessionFlowUsageContext" resolve="SysMLv2Parser.SuccessionFlowUsageContext" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="44cY$cBTYha" role="3clF47">
+        <node concept="3cpWs6" id="44cY$cBTYhb" role="3cqZAp">
+          <node concept="2OqwBi" id="44cY$cBTYI_" role="3cqZAk">
+            <node concept="2OqwBi" id="44cY$cBTYhd" role="2Oq$k0">
+              <node concept="Xjq3P" id="44cY$cBTYhe" role="2Oq$k0" />
+              <node concept="2OwXpG" id="44cY$cBTYhf" role="2OqNvi">
+                <ref role="2Oxat5" node="2JnY6EIxVVU" resolve="connections" />
+              </node>
+            </node>
+            <node concept="liA8E" id="44cY$cBTYIA" role="2OqNvi">
+              <ref role="37wK5l" node="44cY$cBSyUw" resolve="importSuccessionFlowUsage" />
+              <node concept="37vLTw" id="44cY$cBTYIB" role="37wK5m">
+                <ref role="3cqZAo" node="44cY$cBTYh8" resolve="ctx" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="44cY$cBTYhh" role="1B3o_S" />
+      <node concept="3uibUv" id="44cY$cBTYhi" role="3clF45">
         <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
       </node>
     </node>
@@ -22787,6 +22821,48 @@
             </node>
           </node>
         </node>
+        <node concept="3cpWs8" id="44cY$cBUGe9" role="3cqZAp">
+          <node concept="3cpWsn" id="44cY$cBUGe8" role="3cpWs9">
+            <property role="TrG5h" value="successionFlowCtx" />
+            <node concept="3uibUv" id="44cY$cBUGea" role="1tU5fm">
+              <ref role="3uigEE" to="guqe:~SysMLv2Parser$SuccessionFlowUsageContext" resolve="SysMLv2Parser.SuccessionFlowUsageContext" />
+            </node>
+            <node concept="2OqwBi" id="44cY$cBUGmr" role="33vP2m">
+              <node concept="37vLTw" id="44cY$cBUGeS" role="2Oq$k0">
+                <ref role="3cqZAo" node="7JKstLNjlog" resolve="ctx" />
+              </node>
+              <node concept="liA8E" id="44cY$cBUGms" role="2OqNvi">
+                <ref role="37wK5l" to="guqe:~SysMLv2Parser$StructureUsageElementContext.successionFlowUsage()" resolve="successionFlowUsage" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="44cY$cBUGec" role="3cqZAp">
+          <node concept="3y3z36" id="44cY$cBUGed" role="3clFbw">
+            <node concept="37vLTw" id="44cY$cBUGee" role="3uHU7B">
+              <ref role="3cqZAo" node="44cY$cBUGe8" resolve="successionFlowCtx" />
+            </node>
+            <node concept="10Nm6u" id="44cY$cBUGef" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="44cY$cBUGeh" role="3clFbx">
+            <node concept="3cpWs6" id="44cY$cBUGei" role="3cqZAp">
+              <node concept="2OqwBi" id="44cY$cBUGmf" role="3cqZAk">
+                <node concept="2OqwBi" id="44cY$cBUGek" role="2Oq$k0">
+                  <node concept="Xjq3P" id="44cY$cBUGel" role="2Oq$k0" />
+                  <node concept="2OwXpG" id="44cY$cBUGem" role="2OqNvi">
+                    <ref role="2Oxat5" node="2JnY6EHHHkQ" resolve="context" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="44cY$cBUGmg" role="2OqNvi">
+                  <ref role="37wK5l" to="6xeh:~ParseTreeVisitor.visit(org.antlr.v4.runtime.tree.ParseTree)" resolve="visit" />
+                  <node concept="37vLTw" id="44cY$cBUGmh" role="37wK5m">
+                    <ref role="3cqZAo" node="44cY$cBUGe8" resolve="successionFlowCtx" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3cpWs8" id="3MUZSeGu5IE" role="3cqZAp">
           <node concept="3cpWsn" id="3MUZSeGu5ID" role="3cpWs9">
             <property role="TrG5h" value="interfaceUsageCtx" />
@@ -39721,28 +39797,17 @@
       <node concept="3Tm1VV" id="2JnY6EJ1TFo" role="1B3o_S" />
     </node>
     <node concept="3clFb_" id="2JnY6EJ1TFp" role="jymVt">
-      <property role="TrG5h" value="importFlowUsage" />
+      <property role="TrG5h" value="importFlowUsageParts" />
       <property role="2Lvdk3" value="importFlowUsage" />
       <node concept="3uibUv" id="2JnY6EJ1TFq" role="3clF45">
         <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-      </node>
-      <node concept="37vLTG" id="7PctyxTtV$_" role="3clF46">
-        <property role="TrG5h" value="ctx" />
-        <node concept="3uibUv" id="7PctyxTtV$B" role="1tU5fm">
-          <ref role="3uigEE" to="guqe:~SysMLv2Parser$FlowUsageContext" resolve="SysMLv2Parser.FlowUsageContext" />
-        </node>
       </node>
       <node concept="3clFbS" id="7PctyxTtV$C" role="3clF47">
         <node concept="3cpWs8" id="7PctyxTtV$D" role="3cqZAp">
           <node concept="3cpWsn" id="7PctyxTtV$G" role="3cpWs9">
             <property role="TrG5h" value="prefix" />
-            <node concept="2OqwBi" id="7PctyxTtV$I" role="33vP2m">
-              <node concept="37vLTw" id="7PctyxTtV$L" role="2Oq$k0">
-                <ref role="3cqZAo" node="7PctyxTtV$_" resolve="ctx" />
-              </node>
-              <node concept="liA8E" id="7PctyxTtV$M" role="2OqNvi">
-                <ref role="37wK5l" to="guqe:~SysMLv2Parser$FlowUsageContext.occurrenceUsagePrefix()" resolve="occurrenceUsagePrefix" />
-              </node>
+            <node concept="37vLTw" id="44cY$cBRPp4" role="33vP2m">
+              <ref role="3cqZAo" node="44cY$cBRPoq" resolve="usagePrefix" />
             </node>
             <node concept="3uibUv" id="7PctyxTtV$N" role="1tU5fm">
               <ref role="3uigEE" to="guqe:~SysMLv2Parser$OccurrenceUsagePrefixContext" resolve="SysMLv2Parser.OccurrenceUsagePrefixContext" />
@@ -39791,13 +39856,8 @@
         <node concept="3cpWs8" id="7PctyxTtV_j" role="3cqZAp">
           <node concept="3cpWsn" id="7PctyxTtV_m" role="3cpWs9">
             <property role="TrG5h" value="fd" />
-            <node concept="2OqwBi" id="7PctyxTtV_o" role="33vP2m">
-              <node concept="37vLTw" id="7PctyxTtV_r" role="2Oq$k0">
-                <ref role="3cqZAo" node="7PctyxTtV$_" resolve="ctx" />
-              </node>
-              <node concept="liA8E" id="7PctyxTtV_s" role="2OqNvi">
-                <ref role="37wK5l" to="guqe:~SysMLv2Parser$FlowUsageContext.flowDeclaration()" resolve="flowDeclaration" />
-              </node>
+            <node concept="37vLTw" id="44cY$cBRPpB" role="33vP2m">
+              <ref role="3cqZAo" node="44cY$cBRPos" resolve="flowDecl" />
             </node>
             <node concept="3uibUv" id="7PctyxTtV_t" role="1tU5fm">
               <ref role="3uigEE" to="guqe:~SysMLv2Parser$FlowDeclarationContext" resolve="SysMLv2Parser.FlowDeclarationContext" />
@@ -40658,13 +40718,8 @@
         </node>
         <node concept="1DcWWT" id="6r95Pau_ZKt" role="3cqZAp">
           <node concept="2OqwBi" id="6r95PauA0t5" role="1DdaDG">
-            <node concept="2OqwBi" id="6r95PauA0ed" role="2Oq$k0">
-              <node concept="37vLTw" id="6r95Pau_ZZs" role="2Oq$k0">
-                <ref role="3cqZAo" node="7PctyxTtV$_" resolve="ctx" />
-              </node>
-              <node concept="liA8E" id="6r95PauA0ee" role="2OqNvi">
-                <ref role="37wK5l" to="guqe:~SysMLv2Parser$FlowUsageContext.definitionBody()" resolve="definitionBody" />
-              </node>
+            <node concept="37vLTw" id="44cY$cBRPpC" role="2Oq$k0">
+              <ref role="3cqZAo" node="44cY$cBRPou" resolve="bodyCtx" />
             </node>
             <node concept="liA8E" id="6r95PauA0t6" role="2OqNvi">
               <ref role="37wK5l" to="guqe:~SysMLv2Parser$DefinitionBodyContext.definitionBodyItem()" resolve="definitionBodyItem" />
@@ -40738,6 +40793,21 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbF" id="44cY$cCwoub" role="3cqZAp">
+          <node concept="2YIFZM" id="44cY$cCwouj" role="3clFbG">
+            <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+            <ref role="37wK5l" node="6jBzJl_l$H8" resolve="applyFeatureFlag" />
+            <node concept="37vLTw" id="44cY$cCwouk" role="37wK5m">
+              <ref role="3cqZAo" node="7PctyxTtVFv" resolve="fusage" />
+            </node>
+            <node concept="Xl_RD" id="44cY$cCwoul" role="37wK5m">
+              <property role="Xl_RC" value="isSuccession" />
+            </node>
+            <node concept="37vLTw" id="44cY$cCwoum" role="37wK5m">
+              <ref role="3cqZAo" node="44cY$cBRPow" resolve="isSuccession" />
+            </node>
+          </node>
+        </node>
         <node concept="3cpWs6" id="7PctyxTtVGt" role="3cqZAp">
           <node concept="37vLTw" id="7PctyxTtVGu" role="3cqZAk">
             <ref role="3cqZAo" node="7PctyxTtVFv" resolve="fusage" />
@@ -40745,6 +40815,28 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="2JnY6EJ1TLf" role="1B3o_S" />
+      <node concept="37vLTG" id="44cY$cBRPoq" role="3clF46">
+        <property role="TrG5h" value="usagePrefix" />
+        <node concept="3uibUv" id="44cY$cBRPor" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$OccurrenceUsagePrefixContext" resolve="SysMLv2Parser.OccurrenceUsagePrefixContext" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="44cY$cBRPos" role="3clF46">
+        <property role="TrG5h" value="flowDecl" />
+        <node concept="3uibUv" id="44cY$cBRPot" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$FlowDeclarationContext" resolve="SysMLv2Parser.FlowDeclarationContext" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="44cY$cBRPou" role="3clF46">
+        <property role="TrG5h" value="bodyCtx" />
+        <node concept="3uibUv" id="44cY$cBRPov" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$DefinitionBodyContext" resolve="SysMLv2Parser.DefinitionBodyContext" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="44cY$cBRPow" role="3clF46">
+        <property role="TrG5h" value="isSuccession" />
+        <node concept="10P_77" id="44cY$cBRPox" role="1tU5fm" />
+      </node>
     </node>
     <node concept="3clFb_" id="2JnY6EJ1Upg" role="jymVt">
       <property role="TrG5h" value="importSuccessionAsUsage" />
@@ -41955,6 +42047,104 @@
       </node>
       <node concept="3Tm1VV" id="3$z5ynW8D5c" role="1B3o_S" />
       <node concept="3cqZAl" id="3$z5ynW8D5d" role="3clF45" />
+    </node>
+    <node concept="3clFb_" id="44cY$cBSyUj" role="jymVt">
+      <property role="TrG5h" value="importFlowUsage" />
+      <node concept="37vLTG" id="44cY$cBSyUk" role="3clF46">
+        <property role="TrG5h" value="ctx" />
+        <node concept="3uibUv" id="44cY$cBSyUl" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$FlowUsageContext" resolve="SysMLv2Parser.FlowUsageContext" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="44cY$cBSyUm" role="3clF47">
+        <node concept="3cpWs6" id="44cY$cBSyUn" role="3cqZAp">
+          <node concept="2OqwBi" id="44cY$cBSyV7" role="3cqZAk">
+            <node concept="Xjq3P" id="44cY$cBSyUp" role="2Oq$k0" />
+            <node concept="liA8E" id="44cY$cBSyV8" role="2OqNvi">
+              <ref role="37wK5l" node="2JnY6EJ1TFp" resolve="importFlowUsageParts" />
+              <node concept="2OqwBi" id="44cY$cBSyW4" role="37wK5m">
+                <node concept="37vLTw" id="44cY$cBSyVw" role="2Oq$k0">
+                  <ref role="3cqZAo" node="44cY$cBSyUk" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="44cY$cBSyW5" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$FlowUsageContext.occurrenceUsagePrefix()" resolve="occurrenceUsagePrefix" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="44cY$cBSyWf" role="37wK5m">
+                <node concept="37vLTw" id="44cY$cBSyV_" role="2Oq$k0">
+                  <ref role="3cqZAo" node="44cY$cBSyUk" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="44cY$cBSyWg" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$FlowUsageContext.flowDeclaration()" resolve="flowDeclaration" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="44cY$cBSyWq" role="37wK5m">
+                <node concept="37vLTw" id="44cY$cBSyVE" role="2Oq$k0">
+                  <ref role="3cqZAo" node="44cY$cBSyUk" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="44cY$cBSyWr" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$FlowUsageContext.definitionBody()" resolve="definitionBody" />
+                </node>
+              </node>
+              <node concept="3clFbT" id="44cY$cBSyVc" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="44cY$cBSyUu" role="1B3o_S" />
+      <node concept="3uibUv" id="44cY$cBSyUv" role="3clF45">
+        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+      </node>
+    </node>
+    <node concept="3clFb_" id="44cY$cBSyUw" role="jymVt">
+      <property role="TrG5h" value="importSuccessionFlowUsage" />
+      <node concept="37vLTG" id="44cY$cBSyUx" role="3clF46">
+        <property role="TrG5h" value="ctx" />
+        <node concept="3uibUv" id="44cY$cBSyUy" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$SuccessionFlowUsageContext" resolve="SysMLv2Parser.SuccessionFlowUsageContext" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="44cY$cBSyUz" role="3clF47">
+        <node concept="3cpWs6" id="44cY$cBSyU$" role="3cqZAp">
+          <node concept="2OqwBi" id="44cY$cBSyVn" role="3cqZAk">
+            <node concept="Xjq3P" id="44cY$cBSyUA" role="2Oq$k0" />
+            <node concept="liA8E" id="44cY$cBSyVo" role="2OqNvi">
+              <ref role="37wK5l" node="2JnY6EJ1TFp" resolve="importFlowUsageParts" />
+              <node concept="2OqwBi" id="44cY$cBSyW_" role="37wK5m">
+                <node concept="37vLTw" id="44cY$cBSyVJ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="44cY$cBSyUx" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="44cY$cBSyWA" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$SuccessionFlowUsageContext.occurrenceUsagePrefix()" resolve="occurrenceUsagePrefix" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="44cY$cBSyWK" role="37wK5m">
+                <node concept="37vLTw" id="44cY$cBSyVO" role="2Oq$k0">
+                  <ref role="3cqZAo" node="44cY$cBSyUx" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="44cY$cBSyWL" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$SuccessionFlowUsageContext.flowDeclaration()" resolve="flowDeclaration" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="44cY$cBSyWV" role="37wK5m">
+                <node concept="37vLTw" id="44cY$cBSyVT" role="2Oq$k0">
+                  <ref role="3cqZAo" node="44cY$cBSyUx" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="44cY$cBSyWW" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$SuccessionFlowUsageContext.definitionBody()" resolve="definitionBody" />
+                </node>
+              </node>
+              <node concept="3clFbT" id="44cY$cBSyVs" role="37wK5m">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="44cY$cBSyUF" role="1B3o_S" />
+      <node concept="3uibUv" id="44cY$cBSyUG" role="3clF45">
+        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+      </node>
     </node>
   </node>
   <node concept="312cEu" id="2JnY6EHHHBr">
