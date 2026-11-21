@@ -12,6 +12,16 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A package named like a standard-library package hides your own members (2026-11-21)
+
+A tutorial package named `Requirements` imported with `private import Requirements::*;` made every member of it
+unresolved ("Unresolved reference 'Drone'", `[usage-reference-unresolved]`), while the same text worked when the
+definitions sat in the importing package itself. The import resolved to the SysML standard library's own
+`Requirements` package, not to the local one. The importer reported "ok" and only `check_root_node_problems`
+showed it. Name local packages so that they cannot collide with library packages (`DroneRequirements`, not
+`Requirements`; the same applies to `Actions`, `Parts`, `Items` and similar). A missing member after an import is a
+reason to check the package name before suspecting the scope code.
+
 ## A child role redeclared in a subconcept has its own id; id-based code and migrations must use the one the editor uses (2026-11-21)
 
 `SysMLv2ReferenceUsage` declares its own `value` child, separate from the `value` it would inherit from
