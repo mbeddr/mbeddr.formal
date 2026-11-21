@@ -6959,5 +6959,87 @@
       <ref role="1YaFvo" to="5rf1:3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
     </node>
   </node>
+  <node concept="18kY7G" id="QOfrj7ADe">
+    <property role="TrG5h" value="check_SysMLv2FeatureReferenceExpression_chain" />
+    <property role="3GE5qa" value="references" />
+    <node concept="3clFbS" id="QOfrj7ADf" role="18ibNy">
+      <node concept="3clFbJ" id="QOfrj7ADg" role="3cqZAp">
+        <node concept="3y3z36" id="QOfrj7ADh" role="3clFbw">
+          <node concept="2YIFZM" id="QOfrj7ADi" role="3uHU7B">
+            <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+            <ref role="37wK5l" to="5wt7:QOfrj7kpk" resolve="chainUnresolvedLast" />
+            <node concept="1YBJjd" id="QOfrj7ADj" role="37wK5m">
+              <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
+            </node>
+          </node>
+          <node concept="10Nm6u" id="QOfrj7ADk" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="QOfrj7ADl" role="3clFbx">
+          <node concept="2MkqsV" id="QOfrj7ADm" role="3cqZAp">
+            <node concept="Xl_RD" id="QOfrj7ADn" role="2MkJ7o">
+              <property role="Xl_RC" value="[chain-target-unresolved] The last segment of the feature chain does not refer to a usage" />
+            </node>
+            <node concept="2YIFZM" id="QOfrj7ADo" role="1urrMF">
+              <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+              <ref role="37wK5l" to="5wt7:QOfrj7kpk" resolve="chainUnresolvedLast" />
+              <node concept="1YBJjd" id="QOfrj7ADp" role="37wK5m">
+                <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1DcWWT" id="QOfrj7ADq" role="3cqZAp">
+        <node concept="2YIFZM" id="QOfrj7ADs" role="1DdaDG">
+          <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+          <ref role="37wK5l" to="5wt7:QOfrj7kq4" resolve="chainUnresolvedEarlier" />
+          <node concept="1YBJjd" id="QOfrj7ADt" role="37wK5m">
+            <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
+          </node>
+        </node>
+        <node concept="3cpWsn" id="QOfrj7ADu" role="1Duv9x">
+          <property role="TrG5h" value="segment" />
+          <node concept="3Tqbb2" id="QOfrj7ADv" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="QOfrj7ADw" role="2LFqv$">
+          <node concept="2MkqsV" id="QOfrj7ADx" role="3cqZAp">
+            <node concept="Xl_RD" id="QOfrj7ADy" role="2MkJ7o">
+              <property role="Xl_RC" value="[chain-segment-unresolved] This segment does not refer to a usage, so the rest of the chain cannot be followed" />
+            </node>
+            <node concept="37vLTw" id="QOfrj7ADz" role="1urrMF">
+              <ref role="3cqZAo" node="QOfrj7ADu" resolve="segment" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1DcWWT" id="QOfrj7AD$" role="3cqZAp">
+        <node concept="2YIFZM" id="QOfrj7ADA" role="1DdaDG">
+          <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+          <ref role="37wK5l" to="5wt7:QOfrj7kr3" resolve="chainOutOfPath" />
+          <node concept="1YBJjd" id="QOfrj7ADB" role="37wK5m">
+            <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
+          </node>
+        </node>
+        <node concept="3cpWsn" id="QOfrj7ADC" role="1Duv9x">
+          <property role="TrG5h" value="segment" />
+          <node concept="3Tqbb2" id="QOfrj7ADD" role="1tU5fm" />
+        </node>
+        <node concept="3clFbS" id="QOfrj7ADE" role="2LFqv$">
+          <node concept="2MkqsV" id="QOfrj7ADF" role="3cqZAp">
+            <node concept="Xl_RD" id="QOfrj7ADG" role="2MkJ7o">
+              <property role="Xl_RC" value="[chain-segment-out-of-scope] This segment is not a member of the preceding segment in the chain" />
+            </node>
+            <node concept="37vLTw" id="QOfrj7ADH" role="1urrMF">
+              <ref role="3cqZAo" node="QOfrj7ADC" resolve="segment" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="QOfrj7ADI" role="1YuTPh">
+      <property role="TrG5h" value="chain" />
+      <ref role="1YaFvo" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+    </node>
+  </node>
 </model>
 

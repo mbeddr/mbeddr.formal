@@ -8,7 +8,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
@@ -49,6 +49,7 @@
     <import index="s5qy" ref="r:fa0be1d4-8a32-42b4-b9f5-39e9bc033e93(test.com.symo.sysmlv2.baselan.importer._990_Witness@tests)" />
     <import index="35tq" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.scope(MPS.Core/)" />
     <import index="c1f6" ref="r:759a6b4a-c288-458e-a4eb-10c372c70335(com.symo.sysmlv2.baselan.migration)" />
+    <import index="2k9e" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.adapter.structure(MPS.Core/)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
@@ -172,6 +173,9 @@
       <concept id="1225271283259" name="jetbrains.mps.baseLanguage.structure.NPEEqualsExpression" flags="nn" index="17R0WA" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
+      </concept>
+      <concept id="4269842503726207156" name="jetbrains.mps.baseLanguage.structure.LongLiteral" flags="nn" index="1adDum">
+        <property id="4269842503726207157" name="value" index="1adDun" />
       </concept>
       <concept id="1068580123132" name="jetbrains.mps.baseLanguage.structure.BaseMethodDeclaration" flags="ng" index="3clF44">
         <child id="1164879685961" name="throwsItem" index="Sfmx6" />
@@ -93150,28 +93154,31 @@
                   <node concept="1gVbGN" id="5PKUUe1vg8T" role="3cqZAp">
                     <node concept="2OqwBi" id="5PKUUe1vg8U" role="1gVkn0">
                       <node concept="2OqwBi" id="5PKUUe1vg8V" role="2Oq$k0">
-                        <node concept="2OqwBi" id="5PKUUe1vg8W" role="2Oq$k0">
-                          <node concept="1PxgMI" id="5PKUUe1vg8X" role="2Oq$k0">
-                            <node concept="2OqwBi" id="5PKUUe1vg8Y" role="1m5AlR">
-                              <node concept="1PxgMI" id="5PKUUe1vg8Z" role="2Oq$k0">
-                                <node concept="2GrUjf" id="5PKUUe1vg90" role="1m5AlR">
-                                  <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
+                        <node concept="2OqwBi" id="QOfrinmMA" role="2Oq$k0">
+                          <node concept="2OqwBi" id="QOfrinmMB" role="2Oq$k0">
+                            <node concept="1PxgMI" id="QOfrinmMC" role="2Oq$k0">
+                              <node concept="2OqwBi" id="QOfrinmMD" role="1m5AlR">
+                                <node concept="1PxgMI" id="QOfrinmME" role="2Oq$k0">
+                                  <node concept="2GrUjf" id="QOfrinmMF" role="1m5AlR">
+                                    <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
+                                  </node>
+                                  <node concept="chp4Y" id="QOfrinmMG" role="3oSUPX">
+                                    <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                  </node>
                                 </node>
-                                <node concept="chp4Y" id="5PKUUe1vg91" role="3oSUPX">
-                                  <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                <node concept="3TrEf2" id="QOfrinmMH" role="2OqNvi">
+                                  <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
                                 </node>
                               </node>
-                              <node concept="3TrEf2" id="5PKUUe1vg92" role="2OqNvi">
-                                <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                              <node concept="chp4Y" id="QOfrinmMI" role="3oSUPX">
+                                <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
                               </node>
                             </node>
-                            <node concept="chp4Y" id="5PKUUe1vg93" role="3oSUPX">
-                              <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                            <node concept="3Tsc0h" id="QOfrinmMJ" role="2OqNvi">
+                              <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                             </node>
                           </node>
-                          <node concept="3TrEf2" id="5PKUUe1vg94" role="2OqNvi">
-                            <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                          </node>
+                          <node concept="1uHKPH" id="QOfrinmMK" role="2OqNvi" />
                         </node>
                         <node concept="3zqWPK" id="5PKUUe1vg95" role="2OqNvi">
                           <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
@@ -93188,28 +93195,31 @@
                       <node concept="liA8E" id="5PKUUe1vg9a" role="2OqNvi">
                         <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
                         <node concept="2OqwBi" id="5PKUUe1vg9b" role="37wK5m">
-                          <node concept="2OqwBi" id="5PKUUe1vg9c" role="2Oq$k0">
-                            <node concept="1PxgMI" id="5PKUUe1vg9d" role="2Oq$k0">
-                              <node concept="2OqwBi" id="5PKUUe1vg9e" role="1m5AlR">
-                                <node concept="1PxgMI" id="5PKUUe1vg9f" role="2Oq$k0">
-                                  <node concept="2GrUjf" id="5PKUUe1vg9g" role="1m5AlR">
-                                    <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
+                          <node concept="2OqwBi" id="QOfrinmRg" role="2Oq$k0">
+                            <node concept="2OqwBi" id="QOfrinmRh" role="2Oq$k0">
+                              <node concept="1PxgMI" id="QOfrinmRi" role="2Oq$k0">
+                                <node concept="2OqwBi" id="QOfrinmRj" role="1m5AlR">
+                                  <node concept="1PxgMI" id="QOfrinmRk" role="2Oq$k0">
+                                    <node concept="2GrUjf" id="QOfrinmRl" role="1m5AlR">
+                                      <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
+                                    </node>
+                                    <node concept="chp4Y" id="QOfrinmRm" role="3oSUPX">
+                                      <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                    </node>
                                   </node>
-                                  <node concept="chp4Y" id="5PKUUe1vg9h" role="3oSUPX">
-                                    <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                  <node concept="3TrEf2" id="QOfrinmRn" role="2OqNvi">
+                                    <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
                                   </node>
                                 </node>
-                                <node concept="3TrEf2" id="5PKUUe1vg9i" role="2OqNvi">
-                                  <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                                <node concept="chp4Y" id="QOfrinmRo" role="3oSUPX">
+                                  <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
                                 </node>
                               </node>
-                              <node concept="chp4Y" id="5PKUUe1vg9j" role="3oSUPX">
-                                <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                              <node concept="3Tsc0h" id="QOfrinmRp" role="2OqNvi">
+                                <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                               </node>
                             </node>
-                            <node concept="3TrEf2" id="5PKUUe1vg9k" role="2OqNvi">
-                              <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                            </node>
+                            <node concept="1uHKPH" id="QOfrinmRq" role="2OqNvi" />
                           </node>
                           <node concept="3zqWPK" id="5PKUUe1vg9l" role="2OqNvi">
                             <ref role="37wK5l" to="5wt7:3Igz0sZP7pD" resolve="getEffectiveName" />
@@ -98000,7 +98010,7 @@
       </node>
     </node>
     <node concept="1LZb2c" id="5PKUUe1vhOQ" role="1SL9yI">
-      <property role="TrG5h" value="testFeatureChainRetainsExistingRepresentation" />
+      <property role="TrG5h" value="testFeatureChainImportsAsSegments" />
       <node concept="3cqZAl" id="5PKUUe1vhOS" role="3clF45" />
       <node concept="3clFbS" id="5PKUUe1vhOT" role="3clF47">
         <node concept="3cpWs8" id="5PKUUe1vhOU" role="3cqZAp">
@@ -98136,13 +98146,13 @@
                               <property role="Xl_RC" value="P" />
                             </node>
                             <node concept="3cmrfG" id="5PKUUe1vhPL" role="2XxRq1">
-                              <property role="3cmrfH" value="0" />
+                              <property role="3cmrfH" value="1" />
                             </node>
                             <node concept="3cmrfG" id="5PKUUe1vhPM" role="2XxRq1">
                               <property role="3cmrfH" value="0" />
                             </node>
                             <node concept="3cmrfG" id="5PKUUe1vhPN" role="2XxRq1">
-                              <property role="3cmrfH" value="1" />
+                              <property role="3cmrfH" value="0" />
                             </node>
                             <node concept="3cmrfG" id="5PKUUe1vhPO" role="2XxRq1">
                               <property role="3cmrfH" value="0" />
@@ -98220,6 +98230,232 @@
             </node>
             <node concept="37vLTw" id="5PKUUe1vhQa" role="37wK5m">
               <ref role="3cqZAo" node="5PKUUe1vhPW" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="QOfrglUUo" role="1SL9yI">
+      <property role="TrG5h" value="testSatisfyByChainResolvesEachSegment" />
+      <node concept="3cqZAl" id="QOfrglUUp" role="3clF45" />
+      <node concept="3clFbS" id="QOfrglUUq" role="3clF47">
+        <node concept="3cpWs8" id="QOfrglUUr" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglUUs" role="3cpWs9">
+            <property role="TrG5h" value="expected" />
+            <node concept="17QB3L" id="QOfrglUUt" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrglUUu" role="3cqZAp">
+          <node concept="37vLTI" id="QOfrglUUv" role="3clFbG">
+            <node concept="37vLTw" id="QOfrglUUw" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrglUUs" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrglUUx" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrglUUy" role="3cqZAp">
+          <node concept="d57v9" id="QOfrglUUz" role="3clFbG">
+            <node concept="37vLTw" id="QOfrglUU$" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrglUUs" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrglUU_" role="37vLTx">
+              <property role="Xl_RC" value="  part def Camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrglUUA" role="3cqZAp">
+          <node concept="d57v9" id="QOfrglUUB" role="3clFbG">
+            <node concept="37vLTw" id="QOfrglUUC" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrglUUs" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrglUUD" role="37vLTx">
+              <property role="Xl_RC" value="  part def Drone { part camera : Camera; }\n  requirement def Coverage;\n  part drone : Drone;\n  satisfy Coverage by drone.camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrglUUE" role="3cqZAp">
+          <node concept="d57v9" id="QOfrglUUF" role="3clFbG">
+            <node concept="37vLTw" id="QOfrglUUG" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrglUUs" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrglUUH" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglUUI" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglUUJ" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="37vLTw" id="QOfrglUUK" role="33vP2m">
+              <ref role="3cqZAo" node="QOfrglUUs" resolve="expected" />
+            </node>
+            <node concept="3uibUv" id="QOfrglUUL" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglUUM" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglUUN" role="3cpWs9">
+            <property role="TrG5h" value="project" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="project" />
+            <node concept="1jxXqW" id="QOfrglUUO" role="33vP2m" />
+            <node concept="3uibUv" id="QOfrglUUP" role="1tU5fm">
+              <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglUUQ" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglUUR" role="3cpWs9">
+            <property role="TrG5h" value="imported" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="imported" />
+            <node concept="2YIFZM" id="QOfrglUUS" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
+              <node concept="37vLTw" id="QOfrglUUT" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrglUUJ" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="QOfrglUUU" role="37wK5m">
+                <property role="Xl_RC" value="FeatureReference" />
+              </node>
+              <node concept="37vLTw" id="QOfrglUUV" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrglUUN" resolve="project" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrglUUW" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="QOfrglUUX" role="3cqZAp">
+          <node concept="3clFbS" id="QOfrglUUY" role="1zxBo7">
+            <node concept="3clFbF" id="QOfrglUUZ" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglUV0" role="3clFbG">
+                <node concept="2OqwBi" id="QOfrglUV1" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrglUV2" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrglUV3" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrglUUN" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="QOfrglUV4" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrglUV5" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrglUV6" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="1bVj0M" id="QOfrglUV7" role="37wK5m">
+                    <node concept="3clFbS" id="QOfrglUV8" role="1bW5cS">
+                      <node concept="3clFbF" id="QOfrglUV9" role="3cqZAp">
+                        <node concept="2OqwBi" id="QOfrglUVa" role="3clFbG">
+                          <node concept="2WthIp" id="QOfrglUVb" role="2Oq$k0">
+                            <ref role="32nkFo" node="1GUTkSjv4Eh" resolve="_173_FeatureReferenceExpressionsTest" />
+                          </node>
+                          <node concept="2XshWL" id="QOfrglUVc" role="2OqNvi">
+                            <ref role="2WH_rO" node="QOfrglHNw" resolve="checkSatisfyChain" />
+                            <node concept="37vLTw" id="QOfrglUVd" role="2XxRq1">
+                              <ref role="3cqZAo" node="QOfrglUUR" resolve="imported" />
+                            </node>
+                            <node concept="Xl_RD" id="QOfrglUVe" role="2XxRq1">
+                              <property role="Xl_RC" value="drone" />
+                            </node>
+                            <node concept="Xl_RD" id="QOfrglUVf" role="2XxRq1">
+                              <property role="Xl_RC" value="camera" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrglUVg" role="2XxRq1">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrglUVh" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrglUVi" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrglUVj" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="QOfrglUVk" role="1zxBo6">
+            <node concept="3clFbS" id="QOfrglUVl" role="1wplMD">
+              <node concept="3clFbF" id="QOfrglUVm" role="3cqZAp">
+                <node concept="2YIFZM" id="QOfrglUVn" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="QOfrglUVo" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrglUUR" resolve="imported" />
+                  </node>
+                  <node concept="37vLTw" id="QOfrglUVp" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrglUUN" resolve="project" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglUVq" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglUVr" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="generated" />
+            <node concept="2YIFZM" id="QOfrglUVs" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="QOfrglUVt" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrglUUJ" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="QOfrglUVu" role="37wK5m">
+                <property role="Xl_RC" value="FeatureReferenceRoundtrip" />
+              </node>
+              <node concept="37vLTw" id="QOfrglUVv" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrglUUN" resolve="project" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrglUVw" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrglUVx" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrglUVy" role="1gVkn0">
+            <node concept="2YIFZM" id="QOfrglUVz" role="2Oq$k0">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+              <node concept="37vLTw" id="QOfrglUV$" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrglUUJ" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="QOfrglUV_" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrglUVr" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="QOfrglUVA" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="QOfrglUVB" role="1gVpfI">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+            <node concept="37vLTw" id="QOfrglUVC" role="37wK5m">
+              <ref role="3cqZAo" node="QOfrglUUJ" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="QOfrglUVD" role="37wK5m">
+              <ref role="3cqZAo" node="QOfrglUVr" resolve="generated" />
             </node>
           </node>
         </node>
@@ -99127,18 +99363,21 @@
             <node concept="3clFbJ" id="5PKUUe1vhVC" role="3cqZAp">
               <node concept="2OqwBi" id="5PKUUe1vhVD" role="3clFbw">
                 <node concept="2OqwBi" id="5PKUUe1vhVE" role="2Oq$k0">
-                  <node concept="2OqwBi" id="5PKUUe1vhVF" role="2Oq$k0">
-                    <node concept="1PxgMI" id="5PKUUe1vhVG" role="2Oq$k0">
-                      <node concept="2GrUjf" id="5PKUUe1vhVH" role="1m5AlR">
-                        <ref role="2Gs0qQ" node="5PKUUe1vhVv" resolve="expression" />
+                  <node concept="2OqwBi" id="QOfrinmVp" role="2Oq$k0">
+                    <node concept="2OqwBi" id="QOfrinmVq" role="2Oq$k0">
+                      <node concept="1PxgMI" id="QOfrinmVr" role="2Oq$k0">
+                        <node concept="2GrUjf" id="QOfrinmVs" role="1m5AlR">
+                          <ref role="2Gs0qQ" node="5PKUUe1vhVv" resolve="expression" />
+                        </node>
+                        <node concept="chp4Y" id="QOfrinmVt" role="3oSUPX">
+                          <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                        </node>
                       </node>
-                      <node concept="chp4Y" id="5PKUUe1vhVI" role="3oSUPX">
-                        <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                      <node concept="3Tsc0h" id="QOfrinmVu" role="2OqNvi">
+                        <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                       </node>
                     </node>
-                    <node concept="3TrEf2" id="5PKUUe1vhVJ" role="2OqNvi">
-                      <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                    </node>
+                    <node concept="1uHKPH" id="QOfrinmVv" role="2OqNvi" />
                   </node>
                   <node concept="3zqWPK" id="5PKUUe1vhVK" role="2OqNvi">
                     <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
@@ -99154,18 +99393,21 @@
                     </node>
                     <node concept="3JPx81" id="5PKUUe1vhVQ" role="2OqNvi">
                       <node concept="2OqwBi" id="5PKUUe1vhVR" role="25WWJ7">
-                        <node concept="2OqwBi" id="5PKUUe1vhVS" role="2Oq$k0">
-                          <node concept="1PxgMI" id="5PKUUe1vhVT" role="2Oq$k0">
-                            <node concept="2GrUjf" id="5PKUUe1vhVU" role="1m5AlR">
-                              <ref role="2Gs0qQ" node="5PKUUe1vhVv" resolve="expression" />
+                        <node concept="2OqwBi" id="QOfrinmZx" role="2Oq$k0">
+                          <node concept="2OqwBi" id="QOfrinmZy" role="2Oq$k0">
+                            <node concept="1PxgMI" id="QOfrinmZz" role="2Oq$k0">
+                              <node concept="2GrUjf" id="QOfrinmZ$" role="1m5AlR">
+                                <ref role="2Gs0qQ" node="5PKUUe1vhVv" resolve="expression" />
+                              </node>
+                              <node concept="chp4Y" id="QOfrinmZ_" role="3oSUPX">
+                                <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                              </node>
                             </node>
-                            <node concept="chp4Y" id="5PKUUe1vhVV" role="3oSUPX">
-                              <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                            <node concept="3Tsc0h" id="QOfrinmZA" role="2OqNvi">
+                              <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                             </node>
                           </node>
-                          <node concept="3TrEf2" id="5PKUUe1vhVW" role="2OqNvi">
-                            <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                          </node>
+                          <node concept="1uHKPH" id="QOfrinmZB" role="2OqNvi" />
                         </node>
                         <node concept="3zqWPK" id="5PKUUe1vhVX" role="2OqNvi">
                           <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
@@ -99189,18 +99431,21 @@
             <node concept="3clFbJ" id="5PKUUe1vhW2" role="3cqZAp">
               <node concept="2OqwBi" id="5PKUUe1vhW3" role="3clFbw">
                 <node concept="2OqwBi" id="5PKUUe1vhW4" role="2Oq$k0">
-                  <node concept="2OqwBi" id="5PKUUe1vhW5" role="2Oq$k0">
-                    <node concept="1PxgMI" id="5PKUUe1vhW6" role="2Oq$k0">
-                      <node concept="2GrUjf" id="5PKUUe1vhW7" role="1m5AlR">
-                        <ref role="2Gs0qQ" node="5PKUUe1vhVv" resolve="expression" />
+                  <node concept="2OqwBi" id="QOfrinn3D" role="2Oq$k0">
+                    <node concept="2OqwBi" id="QOfrinn3E" role="2Oq$k0">
+                      <node concept="1PxgMI" id="QOfrinn3F" role="2Oq$k0">
+                        <node concept="2GrUjf" id="QOfrinn3G" role="1m5AlR">
+                          <ref role="2Gs0qQ" node="5PKUUe1vhVv" resolve="expression" />
+                        </node>
+                        <node concept="chp4Y" id="QOfrinn3H" role="3oSUPX">
+                          <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                        </node>
                       </node>
-                      <node concept="chp4Y" id="5PKUUe1vhW8" role="3oSUPX">
-                        <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                      <node concept="3Tsc0h" id="QOfrinn3I" role="2OqNvi">
+                        <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                       </node>
                     </node>
-                    <node concept="3TrEf2" id="5PKUUe1vhW9" role="2OqNvi">
-                      <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                    </node>
+                    <node concept="1uHKPH" id="QOfrinn3J" role="2OqNvi" />
                   </node>
                   <node concept="3zqWPK" id="5PKUUe1vhWa" role="2OqNvi">
                     <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
@@ -99289,6 +99534,1984 @@
         </node>
       </node>
       <node concept="3Tm6S6" id="5PKUUe1vhWL" role="1B3o_S" />
+    </node>
+    <node concept="2XrIbr" id="QOfrglHNw" role="1qtyYc">
+      <property role="TrG5h" value="checkSatisfyChain" />
+      <node concept="3cqZAl" id="QOfrglHNx" role="3clF45" />
+      <node concept="37vLTG" id="QOfrglHNy" role="3clF46">
+        <property role="TrG5h" value="model" />
+        <property role="2Lvdk3" value="model" />
+        <node concept="3uibUv" id="QOfrglHNz" role="1tU5fm">
+          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="QOfrglHN$" role="3clF46">
+        <property role="TrG5h" value="expectedName" />
+        <property role="2Lvdk3" value="expectedName" />
+        <node concept="3uibUv" id="QOfrglHN_" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="QOfrglHNA" role="3clF46">
+        <property role="TrG5h" value="expectedOwner" />
+        <property role="2Lvdk3" value="expectedOwner" />
+        <node concept="3uibUv" id="QOfrglHNB" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="QOfrglHNC" role="3clF46">
+        <property role="TrG5h" value="expectedBound" />
+        <property role="2Lvdk3" value="expectedBound" />
+        <node concept="10Oyi0" id="QOfrglHND" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="QOfrglHNE" role="3clF46">
+        <property role="TrG5h" value="expectedUnbound" />
+        <property role="2Lvdk3" value="expectedUnbound" />
+        <node concept="10Oyi0" id="QOfrglHNF" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="QOfrglHNG" role="3clF46">
+        <property role="TrG5h" value="expectedPlain" />
+        <property role="2Lvdk3" value="expectedPlain" />
+        <node concept="10Oyi0" id="QOfrglHNH" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="QOfrglHNI" role="3clF46">
+        <property role="TrG5h" value="expectedLiteral" />
+        <property role="2Lvdk3" value="expectedLiteral" />
+        <node concept="10Oyi0" id="QOfrglHNJ" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="QOfrglHWT" role="3clF47">
+        <node concept="3cpWs8" id="QOfrglHU6" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglHU5" role="3cpWs9">
+            <property role="TrG5h" value="satisfy" />
+            <node concept="3uibUv" id="QOfrglHU7" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+            <node concept="10Nm6u" id="QOfrglHU8" role="33vP2m" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglHUa" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglHU9" role="3cpWs9">
+            <property role="TrG5h" value="todo" />
+            <node concept="3uibUv" id="QOfrglHUb" role="1tU5fm">
+              <ref role="3uigEE" to="33ny:~List" resolve="List" />
+              <node concept="3uibUv" id="QOfrglHUc" role="11_B2D">
+                <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="QOfrglHXU" role="33vP2m">
+              <node concept="1pGfFk" id="QOfrglHXZ" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
+                <node concept="3uibUv" id="QOfrglHY0" role="1pMfVU">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="QOfrglHUf" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrglHZY" role="1DdaDG">
+            <node concept="37vLTw" id="QOfrglHY1" role="2Oq$k0">
+              <ref role="3cqZAo" node="QOfrglHNy" resolve="model" />
+            </node>
+            <node concept="liA8E" id="QOfrglHZZ" role="2OqNvi">
+              <ref role="37wK5l" to="mhbf:~SModel.getRootNodes()" resolve="getRootNodes" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="QOfrglHUl" role="1Duv9x">
+            <property role="TrG5h" value="r" />
+            <node concept="3uibUv" id="QOfrglHUn" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrglHUh" role="2LFqv$">
+            <node concept="3clFbF" id="QOfrglHUi" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglI2i" role="3clFbG">
+                <node concept="37vLTw" id="QOfrglHY3" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrglHU9" resolve="todo" />
+                </node>
+                <node concept="liA8E" id="QOfrglI2j" role="2OqNvi">
+                  <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                  <node concept="37vLTw" id="QOfrglI2k" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrglHUl" resolve="r" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglHUq" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglHUp" role="3cpWs9">
+            <property role="TrG5h" value="plain" />
+            <node concept="10Oyi0" id="QOfrglHUr" role="1tU5fm" />
+            <node concept="3cmrfG" id="QOfrglHUs" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="QOfrglHV8" role="3cqZAp">
+          <node concept="3fqX7Q" id="QOfrglHUt" role="2$JKZa">
+            <node concept="2OqwBi" id="QOfrglI4B" role="3fr31v">
+              <node concept="37vLTw" id="QOfrglHY6" role="2Oq$k0">
+                <ref role="3cqZAo" node="QOfrglHU9" resolve="todo" />
+              </node>
+              <node concept="liA8E" id="QOfrglI4C" role="2OqNvi">
+                <ref role="37wK5l" to="33ny:~List.isEmpty()" resolve="isEmpty" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrglHUw" role="2LFqv$">
+            <node concept="3cpWs8" id="QOfrglHUy" role="3cqZAp">
+              <node concept="3cpWsn" id="QOfrglHUx" role="3cpWs9">
+                <property role="TrG5h" value="n" />
+                <node concept="3uibUv" id="QOfrglHUz" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+                <node concept="2OqwBi" id="QOfrglI6V" role="33vP2m">
+                  <node concept="37vLTw" id="QOfrglHY8" role="2Oq$k0">
+                    <ref role="3cqZAo" node="QOfrglHU9" resolve="todo" />
+                  </node>
+                  <node concept="liA8E" id="QOfrglI6W" role="2OqNvi">
+                    <ref role="37wK5l" to="33ny:~List.remove(int)" resolve="remove" />
+                    <node concept="3cpWsd" id="QOfrglI6X" role="37wK5m">
+                      <node concept="2OqwBi" id="QOfrglIiH" role="3uHU7B">
+                        <node concept="37vLTw" id="QOfrglIdD" role="2Oq$k0">
+                          <ref role="3cqZAo" node="QOfrglHU9" resolve="todo" />
+                        </node>
+                        <node concept="liA8E" id="QOfrglIiI" role="2OqNvi">
+                          <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                        </node>
+                      </node>
+                      <node concept="3cmrfG" id="QOfrglI6Z" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="QOfrglHUD" role="3cqZAp">
+              <node concept="3cpWsn" id="QOfrglHUC" role="3cpWs9">
+                <property role="TrG5h" value="cn" />
+                <node concept="3uibUv" id="QOfrglHUE" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="2OqwBi" id="QOfrglIeK" role="33vP2m">
+                  <node concept="2OqwBi" id="QOfrglI7i" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrglHYl" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrglHUx" resolve="n" />
+                    </node>
+                    <node concept="liA8E" id="QOfrglI7j" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrglIeL" role="2OqNvi">
+                    <ref role="37wK5l" to="c17a:~SAbstractConcept.getName()" resolve="getName" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="QOfrglHUH" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglI7y" role="3clFbw">
+                <node concept="37vLTw" id="QOfrglHYn" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrglHUC" resolve="cn" />
+                </node>
+                <node concept="liA8E" id="QOfrglI7z" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="Xl_RD" id="QOfrglI7$" role="37wK5m">
+                    <property role="Xl_RC" value="SysMLv2SatisfyRequirementUsage" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrglHUL" role="3clFbx">
+                <node concept="3clFbF" id="QOfrglHUM" role="3cqZAp">
+                  <node concept="37vLTI" id="QOfrglHUN" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrglHUO" role="37vLTJ">
+                      <ref role="3cqZAo" node="QOfrglHU5" resolve="satisfy" />
+                    </node>
+                    <node concept="37vLTw" id="QOfrglHUP" role="37vLTx">
+                      <ref role="3cqZAo" node="QOfrglHUx" resolve="n" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="QOfrglHUQ" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglI7N" role="3clFbw">
+                <node concept="37vLTw" id="QOfrglHYq" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrglHUC" resolve="cn" />
+                </node>
+                <node concept="liA8E" id="QOfrglI7O" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="Xl_RD" id="QOfrglI7P" role="37wK5m">
+                    <property role="Xl_RC" value="SysMLv2PlainTextExpression" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrglHUU" role="3clFbx">
+                <node concept="3clFbF" id="QOfrglHUV" role="3cqZAp">
+                  <node concept="3uNrnE" id="QOfrglHUW" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrglHUX" role="2$L3a6">
+                      <ref role="3cqZAo" node="QOfrglHUp" resolve="plain" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1DcWWT" id="QOfrglHUY" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglI80" role="1DdaDG">
+                <node concept="37vLTw" id="QOfrglHYt" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrglHUx" resolve="n" />
+                </node>
+                <node concept="liA8E" id="QOfrglI81" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SNode.getChildren()" resolve="getChildren" />
+                </node>
+              </node>
+              <node concept="3cpWsn" id="QOfrglHV4" role="1Duv9x">
+                <property role="TrG5h" value="c" />
+                <node concept="3uibUv" id="QOfrglHV6" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrglHV0" role="2LFqv$">
+                <node concept="3clFbF" id="QOfrglHV1" role="3cqZAp">
+                  <node concept="2OqwBi" id="QOfrglIak" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrglHYv" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrglHU9" resolve="todo" />
+                    </node>
+                    <node concept="liA8E" id="QOfrglIal" role="2OqNvi">
+                      <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                      <node concept="37vLTw" id="QOfrglIam" role="37wK5m">
+                        <ref role="3cqZAo" node="QOfrglHV4" resolve="c" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrglHVc" role="3cqZAp">
+          <node concept="3y3z36" id="QOfrglHV9" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrglHVa" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrglHU5" resolve="satisfy" />
+            </node>
+            <node concept="10Nm6u" id="QOfrglHVb" role="3uHU7w" />
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrglHVg" role="3cqZAp">
+          <node concept="3clFbC" id="QOfrglHVd" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrglHVe" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrglHUp" resolve="plain" />
+            </node>
+            <node concept="37vLTw" id="QOfrglHVf" role="3uHU7w">
+              <ref role="3cqZAo" node="QOfrglHNG" resolve="expectedPlain" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglHVi" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglHVh" role="3cpWs9">
+            <property role="TrG5h" value="subject" />
+            <node concept="3uibUv" id="QOfrglHVj" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+            <node concept="10Nm6u" id="QOfrglHVk" role="33vP2m" />
+          </node>
+        </node>
+        <node concept="1DcWWT" id="QOfrglHVl" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrglIax" role="1DdaDG">
+            <node concept="37vLTw" id="QOfrglHYy" role="2Oq$k0">
+              <ref role="3cqZAo" node="QOfrglHU5" resolve="satisfy" />
+            </node>
+            <node concept="liA8E" id="QOfrglIay" role="2OqNvi">
+              <ref role="37wK5l" to="mhbf:~SNode.getChildren()" resolve="getChildren" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="QOfrglHVz" role="1Duv9x">
+            <property role="TrG5h" value="c" />
+            <node concept="3uibUv" id="QOfrglHV_" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrglHVn" role="2LFqv$">
+            <node concept="3clFbJ" id="QOfrglHVo" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglIje" role="3clFbw">
+                <node concept="2OqwBi" id="QOfrglIfb" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrglIaW" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrglHYO" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrglHVz" resolve="c" />
+                    </node>
+                    <node concept="liA8E" id="QOfrglIaX" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SNode.getContainmentLink()" resolve="getContainmentLink" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrglIfc" role="2OqNvi">
+                    <ref role="37wK5l" to="c17a:~SNamedElement.getName()" resolve="getName" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrglIjf" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="Xl_RD" id="QOfrglIjg" role="37wK5m">
+                    <property role="Xl_RC" value="subject" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrglHVu" role="3clFbx">
+                <node concept="3clFbF" id="QOfrglHVv" role="3cqZAp">
+                  <node concept="37vLTI" id="QOfrglHVw" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrglHVx" role="37vLTJ">
+                      <ref role="3cqZAo" node="QOfrglHVh" resolve="subject" />
+                    </node>
+                    <node concept="37vLTw" id="QOfrglHVy" role="37vLTx">
+                      <ref role="3cqZAo" node="QOfrglHVz" resolve="c" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrglHVE" role="3cqZAp">
+          <node concept="3y3z36" id="QOfrglHVB" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrglHVC" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrglHVh" resolve="subject" />
+            </node>
+            <node concept="10Nm6u" id="QOfrglHVD" role="3uHU7w" />
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrglHVJ" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrglIjN" role="1gVkn0">
+            <node concept="2OqwBi" id="QOfrglIfD" role="2Oq$k0">
+              <node concept="2OqwBi" id="QOfrglIbo" role="2Oq$k0">
+                <node concept="37vLTw" id="QOfrglHZ6" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrglHVh" resolve="subject" />
+                </node>
+                <node concept="liA8E" id="QOfrglIbp" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                </node>
+              </node>
+              <node concept="liA8E" id="QOfrglIfE" role="2OqNvi">
+                <ref role="37wK5l" to="c17a:~SAbstractConcept.getName()" resolve="getName" />
+              </node>
+            </node>
+            <node concept="liA8E" id="QOfrglIjO" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+              <node concept="Xl_RD" id="QOfrglIjP" role="37wK5m">
+                <property role="Xl_RC" value="SysMLv2FeatureReferenceExpression" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrglHVL" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrglHVK" role="3cpWs9">
+            <property role="TrG5h" value="tails" />
+            <node concept="10Oyi0" id="QOfrglHVM" role="1tU5fm" />
+            <node concept="3cmrfG" id="QOfrglHVN" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="QOfrglHVO" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrglIb$" role="1DdaDG">
+            <node concept="37vLTw" id="QOfrglHZ8" role="2Oq$k0">
+              <ref role="3cqZAo" node="QOfrglHVh" resolve="subject" />
+            </node>
+            <node concept="liA8E" id="QOfrglIb_" role="2OqNvi">
+              <ref role="37wK5l" to="mhbf:~SNode.getChildren()" resolve="getChildren" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="QOfrglHWL" role="1Duv9x">
+            <property role="TrG5h" value="c" />
+            <node concept="3uibUv" id="QOfrglHWN" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrglHVQ" role="2LFqv$">
+            <node concept="3cpWs8" id="QOfrglHVS" role="3cqZAp">
+              <node concept="3cpWsn" id="QOfrglHVR" role="3cpWs9">
+                <property role="TrG5h" value="role" />
+                <node concept="3uibUv" id="QOfrglHVT" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="2OqwBi" id="QOfrglIfW" role="33vP2m">
+                  <node concept="2OqwBi" id="QOfrglIbR" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrglHZi" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrglHWL" resolve="c" />
+                    </node>
+                    <node concept="liA8E" id="QOfrglIbS" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SNode.getContainmentLink()" resolve="getContainmentLink" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrglIfX" role="2OqNvi">
+                    <ref role="37wK5l" to="c17a:~SNamedElement.getName()" resolve="getName" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="QOfrglHVX" role="3cqZAp">
+              <node concept="3cpWsn" id="QOfrglHVW" role="3cpWs9">
+                <property role="TrG5h" value="expected" />
+                <node concept="3uibUv" id="QOfrglHVY" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="3K4zz7" id="QOfrglHW3" role="33vP2m">
+                  <node concept="3clFbC" id="QOfrinnC8" role="3K4Cdx">
+                    <node concept="2OqwBi" id="QOfrinnC9" role="3uHU7B">
+                      <node concept="37vLTw" id="QOfrinnCa" role="2Oq$k0">
+                        <ref role="3cqZAo" node="QOfrglHWL" resolve="c" />
+                      </node>
+                      <node concept="liA8E" id="QOfrinnCb" role="2OqNvi">
+                        <ref role="37wK5l" to="mhbf:~SNode.getNextSibling()" resolve="getNextSibling" />
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="QOfrinnCc" role="3uHU7w" />
+                  </node>
+                  <node concept="37vLTw" id="QOfriZVkW" role="3K4E3e">
+                    <ref role="3cqZAo" node="QOfrglHNA" resolve="expectedOwner" />
+                  </node>
+                  <node concept="37vLTw" id="QOfriZVkX" role="3K4GZi">
+                    <ref role="3cqZAo" node="QOfrglHN$" resolve="expectedName" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="QOfrglHW5" role="3cqZAp">
+              <node concept="3cpWsn" id="QOfrglHW4" role="3cpWs9">
+                <property role="TrG5h" value="target" />
+                <node concept="3uibUv" id="QOfrglHW6" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+                <node concept="10Nm6u" id="QOfrglHW7" role="33vP2m" />
+              </node>
+            </node>
+            <node concept="1DcWWT" id="QOfrglHW8" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglIcj" role="1DdaDG">
+                <node concept="37vLTw" id="QOfrglHZn" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrglHWL" resolve="c" />
+                </node>
+                <node concept="liA8E" id="QOfrglIck" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SNode.getReferences()" resolve="getReferences" />
+                </node>
+              </node>
+              <node concept="3cpWsn" id="QOfrglHWm" role="1Duv9x">
+                <property role="TrG5h" value="ref" />
+                <node concept="3uibUv" id="QOfrglHWo" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SReference" resolve="SReference" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrglHWa" role="2LFqv$">
+                <node concept="3clFbJ" id="QOfrglHWb" role="3cqZAp">
+                  <node concept="2OqwBi" id="QOfrglIkl" role="3clFbw">
+                    <node concept="2OqwBi" id="QOfrglIgn" role="2Oq$k0">
+                      <node concept="2OqwBi" id="QOfrglIcI" role="2Oq$k0">
+                        <node concept="37vLTw" id="QOfrglHZD" role="2Oq$k0">
+                          <ref role="3cqZAo" node="QOfrglHWm" resolve="ref" />
+                        </node>
+                        <node concept="liA8E" id="QOfrglIcJ" role="2OqNvi">
+                          <ref role="37wK5l" to="mhbf:~SReference.getLink()" resolve="getLink" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="QOfrglIgo" role="2OqNvi">
+                        <ref role="37wK5l" to="c17a:~SNamedElement.getName()" resolve="getName" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="QOfrglIkm" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="Xl_RD" id="QOfrglIkn" role="37wK5m">
+                        <property role="Xl_RC" value="usage" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="QOfrglHWh" role="3clFbx">
+                    <node concept="3clFbF" id="QOfrglHWi" role="3cqZAp">
+                      <node concept="37vLTI" id="QOfrglHWj" role="3clFbG">
+                        <node concept="37vLTw" id="QOfrglHWk" role="37vLTJ">
+                          <ref role="3cqZAo" node="QOfrglHW4" resolve="target" />
+                        </node>
+                        <node concept="2OqwBi" id="QOfrglIcT" role="37vLTx">
+                          <node concept="37vLTw" id="QOfrglHZF" role="2Oq$k0">
+                            <ref role="3cqZAo" node="QOfrglHWm" resolve="ref" />
+                          </node>
+                          <node concept="liA8E" id="QOfrglIcU" role="2OqNvi">
+                            <ref role="37wK5l" to="mhbf:~SReference.getTargetNode()" resolve="getTargetNode" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1gVbGN" id="QOfrglHWw" role="3cqZAp">
+              <node concept="3y3z36" id="QOfrglHWq" role="1gVkn0">
+                <node concept="37vLTw" id="QOfrglHWr" role="3uHU7B">
+                  <ref role="3cqZAo" node="QOfrglHW4" resolve="target" />
+                </node>
+                <node concept="10Nm6u" id="QOfrglHWs" role="3uHU7w" />
+              </node>
+              <node concept="3cpWs3" id="QOfrglHWt" role="1gVpfI">
+                <node concept="Xl_RD" id="QOfrglHWu" role="3uHU7B">
+                  <property role="Xl_RC" value="unresolved " />
+                </node>
+                <node concept="37vLTw" id="QOfrglHWv" role="3uHU7w">
+                  <ref role="3cqZAo" node="QOfrglHVR" resolve="role" />
+                </node>
+              </node>
+            </node>
+            <node concept="1gVbGN" id="QOfrglHWC" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrglId9" role="1gVkn0">
+                <node concept="37vLTw" id="QOfrglHZH" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrglHVW" resolve="expected" />
+                </node>
+                <node concept="liA8E" id="QOfrglIda" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="2OqwBi" id="QOfrglIky" role="37wK5m">
+                    <node concept="37vLTw" id="QOfrglIgp" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrglHW4" resolve="target" />
+                    </node>
+                    <node concept="liA8E" id="QOfrglIkz" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SNode.getName()" resolve="getName" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWs3" id="QOfrglHWz" role="1gVpfI">
+                <node concept="3cpWs3" id="QOfrglHW$" role="3uHU7B">
+                  <node concept="37vLTw" id="QOfrglHW_" role="3uHU7B">
+                    <ref role="3cqZAo" node="QOfrglHVR" resolve="role" />
+                  </node>
+                  <node concept="Xl_RD" id="QOfrglHWA" role="3uHU7w">
+                    <property role="Xl_RC" value=" -&gt; " />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="QOfrglIdm" role="3uHU7w">
+                  <node concept="37vLTw" id="QOfrglHZK" role="2Oq$k0">
+                    <ref role="3cqZAo" node="QOfrglHW4" resolve="target" />
+                  </node>
+                  <node concept="liA8E" id="QOfrglIdn" role="2OqNvi">
+                    <ref role="37wK5l" to="mhbf:~SNode.getName()" resolve="getName" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="QOfrglHWD" role="3cqZAp">
+              <node concept="3y3z36" id="QOfrinnCx" role="3clFbw">
+                <node concept="2OqwBi" id="QOfrinnCy" role="3uHU7B">
+                  <node concept="37vLTw" id="QOfrinnCz" role="2Oq$k0">
+                    <ref role="3cqZAo" node="QOfrglHWL" resolve="c" />
+                  </node>
+                  <node concept="liA8E" id="QOfrinnC$" role="2OqNvi">
+                    <ref role="37wK5l" to="mhbf:~SNode.getNextSibling()" resolve="getNextSibling" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="QOfrinnC_" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="QOfrglHWH" role="3clFbx">
+                <node concept="3clFbF" id="QOfrglHWI" role="3cqZAp">
+                  <node concept="3uNrnE" id="QOfrglHWJ" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrglHWK" role="2$L3a6">
+                      <ref role="3cqZAo" node="QOfrglHVK" resolve="tails" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrglHWS" role="3cqZAp">
+          <node concept="3clFbC" id="QOfrglHWP" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrglHWQ" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrglHVK" resolve="tails" />
+            </node>
+            <node concept="3cmrfG" id="QOfrglHWR" role="3uHU7w">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="QOfrglHPZ" role="1B3o_S" />
+    </node>
+    <node concept="2XrIbr" id="QOfrj8xwa" role="1qtyYc">
+      <property role="TrG5h" value="checkChainProblems" />
+      <node concept="3cqZAl" id="QOfrj8xwb" role="3clF45" />
+      <node concept="37vLTG" id="QOfrj8xwc" role="3clF46">
+        <property role="TrG5h" value="model" />
+        <property role="2Lvdk3" value="model" />
+        <node concept="3uibUv" id="QOfrj8xwd" role="1tU5fm">
+          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="QOfrj8xwe" role="3clF46">
+        <property role="TrG5h" value="expectedUnresolvedLast" />
+        <property role="2Lvdk3" value="expectedUnresolvedLast" />
+        <node concept="10Oyi0" id="QOfrj8xwf" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="QOfrj8xwg" role="3clF46">
+        <property role="TrG5h" value="expectedUnresolvedEarlier" />
+        <property role="2Lvdk3" value="expectedUnresolvedEarlier" />
+        <node concept="10Oyi0" id="QOfrj8xwh" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="QOfrj8xwi" role="3clF46">
+        <property role="TrG5h" value="expectedOutOfPath" />
+        <property role="2Lvdk3" value="expectedOutOfPath" />
+        <node concept="10Oyi0" id="QOfrj8xwj" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="QOfrj8xwk" role="3clF47">
+        <node concept="3cpWs8" id="QOfrj8xwl" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8xwm" role="3cpWs9">
+            <property role="TrG5h" value="unresolvedLast" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="unresolvedLast" />
+            <node concept="3cmrfG" id="QOfrj8xwn" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="10Oyi0" id="QOfrj8xwo" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8xwp" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8xwq" role="3cpWs9">
+            <property role="TrG5h" value="unresolvedEarlier" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="unresolvedEarlier" />
+            <node concept="3cmrfG" id="QOfrj8xwr" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="10Oyi0" id="QOfrj8xws" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8xwt" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8xwu" role="3cpWs9">
+            <property role="TrG5h" value="outOfPath" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="outOfPath" />
+            <node concept="3cmrfG" id="QOfrj8xwv" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="10Oyi0" id="QOfrj8xww" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8xwx" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8xwy" role="3cpWs9">
+            <property role="TrG5h" value="chains" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="chains" />
+            <node concept="3cmrfG" id="QOfrj8xwz" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="10Oyi0" id="QOfrj8xw$" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8xw_" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8xwA" role="3cpWs9">
+            <property role="TrG5h" value="todo" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="todo" />
+            <node concept="2ShNRf" id="QOfrj8xwB" role="33vP2m">
+              <node concept="1pGfFk" id="QOfrj8xwC" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
+                <node concept="3uibUv" id="QOfrj8xwD" role="1pMfVU">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrj8xwE" role="1tU5fm">
+              <ref role="3uigEE" to="33ny:~List" resolve="List" />
+              <node concept="3uibUv" id="QOfrj8xwF" role="11_B2D">
+                <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="QOfrj8xwG" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrj8xwI" role="1DdaDG">
+            <node concept="37vLTw" id="QOfrj8xwJ" role="2Oq$k0">
+              <ref role="3cqZAo" node="QOfrj8xwc" resolve="model" />
+            </node>
+            <node concept="liA8E" id="QOfrj8xwK" role="2OqNvi">
+              <ref role="37wK5l" to="mhbf:~SModel.getRootNodes()" resolve="getRootNodes" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="QOfrj8xwL" role="1Duv9x">
+            <property role="TrG5h" value="r" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="r" />
+            <node concept="3uibUv" id="QOfrj8xwM" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrj8xwN" role="2LFqv$">
+            <node concept="3clFbF" id="QOfrj8xwO" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8xwP" role="3clFbG">
+                <node concept="37vLTw" id="QOfrj8xwQ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrj8xwA" resolve="todo" />
+                </node>
+                <node concept="liA8E" id="QOfrj8xwR" role="2OqNvi">
+                  <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                  <node concept="37vLTw" id="QOfrj8xwS" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8xwL" resolve="r" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="QOfrj8xwT" role="3cqZAp">
+          <node concept="3fqX7Q" id="QOfrj8xwW" role="2$JKZa">
+            <node concept="2OqwBi" id="QOfrj8xwX" role="3fr31v">
+              <node concept="37vLTw" id="QOfrj8xwY" role="2Oq$k0">
+                <ref role="3cqZAo" node="QOfrj8xwA" resolve="todo" />
+              </node>
+              <node concept="liA8E" id="QOfrj8xwZ" role="2OqNvi">
+                <ref role="37wK5l" to="33ny:~List.isEmpty()" resolve="isEmpty" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrj8xx0" role="2LFqv$">
+            <node concept="3cpWs8" id="QOfrj8xx1" role="3cqZAp">
+              <node concept="3cpWsn" id="QOfrj8xx2" role="3cpWs9">
+                <property role="TrG5h" value="n" />
+                <property role="OYnhT" value="local variable" />
+                <property role="2Lvdk3" value="n" />
+                <node concept="2OqwBi" id="QOfrj8xx3" role="33vP2m">
+                  <node concept="37vLTw" id="QOfrj8xx4" role="2Oq$k0">
+                    <ref role="3cqZAo" node="QOfrj8xwA" resolve="todo" />
+                  </node>
+                  <node concept="liA8E" id="QOfrj8xx5" role="2OqNvi">
+                    <ref role="37wK5l" to="33ny:~List.remove(int)" resolve="remove" />
+                    <node concept="3cpWsd" id="QOfrj8xx6" role="37wK5m">
+                      <node concept="2OqwBi" id="QOfrj8xx7" role="3uHU7B">
+                        <node concept="37vLTw" id="QOfrj8xx8" role="2Oq$k0">
+                          <ref role="3cqZAo" node="QOfrj8xwA" resolve="todo" />
+                        </node>
+                        <node concept="liA8E" id="QOfrj8xx9" role="2OqNvi">
+                          <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                        </node>
+                      </node>
+                      <node concept="3cmrfG" id="QOfrj8xxa" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3uibUv" id="QOfrj8xxb" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="QOfrj8xxc" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8xxd" role="3clFbw">
+                <node concept="2OqwBi" id="QOfrj8xxe" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrj8xxf" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrj8xxg" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrj8xx2" resolve="n" />
+                    </node>
+                    <node concept="liA8E" id="QOfrj8xxh" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrj8xxi" role="2OqNvi">
+                    <ref role="37wK5l" to="c17a:~SAbstractConcept.getName()" resolve="getName" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrj8xxj" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="Xl_RD" id="QOfrj8xxk" role="37wK5m">
+                    <property role="Xl_RC" value="SysMLv2FeatureReferenceExpression" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrj8xxl" role="3clFbx">
+                <node concept="3clFbF" id="QOfrj8xxm" role="3cqZAp">
+                  <node concept="3uNrnE" id="QOfrj8xxn" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrj8xxo" role="2$L3a6">
+                      <ref role="3cqZAo" node="QOfrj8xwy" resolve="chains" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="QOfrj8xxp" role="3cqZAp">
+                  <node concept="3y3z36" id="QOfrj8xxq" role="3clFbw">
+                    <node concept="2YIFZM" id="QOfrj8xxr" role="3uHU7B">
+                      <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                      <ref role="37wK5l" to="5wt7:QOfrj7kpk" resolve="chainUnresolvedLast" />
+                      <node concept="37vLTw" id="QOfrj8xxs" role="37wK5m">
+                        <ref role="3cqZAo" node="QOfrj8xx2" resolve="n" />
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="QOfrj8xxt" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="QOfrj8xxu" role="3clFbx">
+                    <node concept="3clFbF" id="QOfrj8xxv" role="3cqZAp">
+                      <node concept="3uNrnE" id="QOfrj8xxw" role="3clFbG">
+                        <node concept="37vLTw" id="QOfrj8xxx" role="2$L3a6">
+                          <ref role="3cqZAo" node="QOfrj8xwm" resolve="unresolvedLast" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="QOfrj8xxy" role="3cqZAp">
+                  <node concept="d57v9" id="QOfrj8xxz" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrj8xx$" role="37vLTJ">
+                      <ref role="3cqZAo" node="QOfrj8xwq" resolve="unresolvedEarlier" />
+                    </node>
+                    <node concept="2OqwBi" id="QOfrj8xx_" role="37vLTx">
+                      <node concept="2YIFZM" id="QOfrj8xxA" role="2Oq$k0">
+                        <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                        <ref role="37wK5l" to="5wt7:QOfrj7kq4" resolve="chainUnresolvedEarlier" />
+                        <node concept="37vLTw" id="QOfrj8xxB" role="37wK5m">
+                          <ref role="3cqZAo" node="QOfrj8xx2" resolve="n" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="QOfrj8xxC" role="2OqNvi">
+                        <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="QOfrj8xxD" role="3cqZAp">
+                  <node concept="d57v9" id="QOfrj8xxE" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrj8xxF" role="37vLTJ">
+                      <ref role="3cqZAo" node="QOfrj8xwu" resolve="outOfPath" />
+                    </node>
+                    <node concept="2OqwBi" id="QOfrj8xxG" role="37vLTx">
+                      <node concept="2YIFZM" id="QOfrj8xxH" role="2Oq$k0">
+                        <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                        <ref role="37wK5l" to="5wt7:QOfrj7kr3" resolve="chainOutOfPath" />
+                        <node concept="37vLTw" id="QOfrj8xxI" role="37wK5m">
+                          <ref role="3cqZAo" node="QOfrj8xx2" resolve="n" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="QOfrj8xxJ" role="2OqNvi">
+                        <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1DcWWT" id="QOfrj8xxK" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8xxM" role="1DdaDG">
+                <node concept="37vLTw" id="QOfrj8xxN" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrj8xx2" resolve="n" />
+                </node>
+                <node concept="liA8E" id="QOfrj8xxO" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SNode.getChildren()" resolve="getChildren" />
+                </node>
+              </node>
+              <node concept="3cpWsn" id="QOfrj8xxP" role="1Duv9x">
+                <property role="TrG5h" value="c" />
+                <property role="OYnhT" value="local variable" />
+                <property role="2Lvdk3" value="c" />
+                <node concept="3uibUv" id="QOfrj8xxQ" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrj8xxR" role="2LFqv$">
+                <node concept="3clFbF" id="QOfrj8xxS" role="3cqZAp">
+                  <node concept="2OqwBi" id="QOfrj8xxT" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrj8xxU" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrj8xwA" resolve="todo" />
+                    </node>
+                    <node concept="liA8E" id="QOfrj8xxV" role="2OqNvi">
+                      <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                      <node concept="37vLTw" id="QOfrj8xxW" role="37wK5m">
+                        <ref role="3cqZAo" node="QOfrj8xxP" resolve="c" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrj8xxX" role="3cqZAp">
+          <node concept="3eOSWO" id="QOfrj8xxY" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrj8xxZ" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrj8xwy" resolve="chains" />
+            </node>
+            <node concept="3cmrfG" id="QOfrj8xy0" role="3uHU7w">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrj8xy1" role="3cqZAp">
+          <node concept="3clFbC" id="QOfrj8xy2" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrj8xy3" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrj8xwm" resolve="unresolvedLast" />
+            </node>
+            <node concept="37vLTw" id="QOfrj8xy4" role="3uHU7w">
+              <ref role="3cqZAo" node="QOfrj8xwe" resolve="expectedUnresolvedLast" />
+            </node>
+          </node>
+          <node concept="3cpWs3" id="QOfrj8xy5" role="1gVpfI">
+            <node concept="Xl_RD" id="QOfrj8xy6" role="3uHU7B">
+              <property role="Xl_RC" value="unresolved last " />
+            </node>
+            <node concept="37vLTw" id="QOfrj8xy7" role="3uHU7w">
+              <ref role="3cqZAo" node="QOfrj8xwm" resolve="unresolvedLast" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrj8xy8" role="3cqZAp">
+          <node concept="3clFbC" id="QOfrj8xy9" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrj8xya" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrj8xwq" resolve="unresolvedEarlier" />
+            </node>
+            <node concept="37vLTw" id="QOfrj8xyb" role="3uHU7w">
+              <ref role="3cqZAo" node="QOfrj8xwg" resolve="expectedUnresolvedEarlier" />
+            </node>
+          </node>
+          <node concept="3cpWs3" id="QOfrj8xyc" role="1gVpfI">
+            <node concept="Xl_RD" id="QOfrj8xyd" role="3uHU7B">
+              <property role="Xl_RC" value="unresolved earlier " />
+            </node>
+            <node concept="37vLTw" id="QOfrj8xye" role="3uHU7w">
+              <ref role="3cqZAo" node="QOfrj8xwq" resolve="unresolvedEarlier" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrj8xyf" role="3cqZAp">
+          <node concept="3clFbC" id="QOfrj8xyg" role="1gVkn0">
+            <node concept="37vLTw" id="QOfrj8xyh" role="3uHU7B">
+              <ref role="3cqZAo" node="QOfrj8xwu" resolve="outOfPath" />
+            </node>
+            <node concept="37vLTw" id="QOfrj8xyi" role="3uHU7w">
+              <ref role="3cqZAo" node="QOfrj8xwi" resolve="expectedOutOfPath" />
+            </node>
+          </node>
+          <node concept="3cpWs3" id="QOfrj8xyj" role="1gVpfI">
+            <node concept="Xl_RD" id="QOfrj8xyk" role="3uHU7B">
+              <property role="Xl_RC" value="out of path " />
+            </node>
+            <node concept="37vLTw" id="QOfrj8xyl" role="3uHU7w">
+              <ref role="3cqZAo" node="QOfrj8xwu" resolve="outOfPath" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="QOfrj8xym" role="1B3o_S" />
+    </node>
+    <node concept="2XrIbr" id="QOfrj8Pkf" role="1qtyYc">
+      <property role="TrG5h" value="repointLastSegmentToFirst" />
+      <node concept="3cqZAl" id="QOfrj8Pkg" role="3clF45" />
+      <node concept="37vLTG" id="QOfrj8Pkh" role="3clF46">
+        <property role="TrG5h" value="model" />
+        <property role="2Lvdk3" value="model" />
+        <node concept="3uibUv" id="QOfrj8Pki" role="1tU5fm">
+          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="QOfrj8Pkj" role="3clF47">
+        <node concept="3cpWs8" id="QOfrj8Pkk" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8Pkl" role="3cpWs9">
+            <property role="TrG5h" value="done" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="done" />
+            <node concept="3clFbT" id="QOfrj8Pkm" role="33vP2m" />
+            <node concept="10P_77" id="QOfrj8Pkn" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8Pko" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8Pkp" role="3cpWs9">
+            <property role="TrG5h" value="todo" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="todo" />
+            <node concept="2ShNRf" id="QOfrj8Pkq" role="33vP2m">
+              <node concept="1pGfFk" id="QOfrj8Pkr" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
+                <node concept="3uibUv" id="QOfrj8Pks" role="1pMfVU">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrj8Pkt" role="1tU5fm">
+              <ref role="3uigEE" to="33ny:~List" resolve="List" />
+              <node concept="3uibUv" id="QOfrj8Pku" role="11_B2D">
+                <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="QOfrj8Pkv" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrj8Pkx" role="1DdaDG">
+            <node concept="37vLTw" id="QOfrj8Pky" role="2Oq$k0">
+              <ref role="3cqZAo" node="QOfrj8Pkh" resolve="model" />
+            </node>
+            <node concept="liA8E" id="QOfrj8Pkz" role="2OqNvi">
+              <ref role="37wK5l" to="mhbf:~SModel.getRootNodes()" resolve="getRootNodes" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="QOfrj8Pk$" role="1Duv9x">
+            <property role="TrG5h" value="r" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="r" />
+            <node concept="3uibUv" id="QOfrj8Pk_" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrj8PkA" role="2LFqv$">
+            <node concept="3clFbF" id="QOfrj8PkB" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8PkC" role="3clFbG">
+                <node concept="37vLTw" id="QOfrj8PkD" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrj8Pkp" resolve="todo" />
+                </node>
+                <node concept="liA8E" id="QOfrj8PkE" role="2OqNvi">
+                  <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                  <node concept="37vLTw" id="QOfrj8PkF" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8Pk$" resolve="r" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="QOfrj8PkG" role="3cqZAp">
+          <node concept="3fqX7Q" id="QOfrj8PkJ" role="2$JKZa">
+            <node concept="2OqwBi" id="QOfrj8PkK" role="3fr31v">
+              <node concept="37vLTw" id="QOfrj8PkL" role="2Oq$k0">
+                <ref role="3cqZAo" node="QOfrj8Pkp" resolve="todo" />
+              </node>
+              <node concept="liA8E" id="QOfrj8PkM" role="2OqNvi">
+                <ref role="37wK5l" to="33ny:~List.isEmpty()" resolve="isEmpty" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="QOfrj8PkN" role="2LFqv$">
+            <node concept="3cpWs8" id="QOfrj8PkO" role="3cqZAp">
+              <node concept="3cpWsn" id="QOfrj8PkP" role="3cpWs9">
+                <property role="TrG5h" value="n" />
+                <property role="OYnhT" value="local variable" />
+                <property role="2Lvdk3" value="n" />
+                <node concept="2OqwBi" id="QOfrj8PkQ" role="33vP2m">
+                  <node concept="37vLTw" id="QOfrj8PkR" role="2Oq$k0">
+                    <ref role="3cqZAo" node="QOfrj8Pkp" resolve="todo" />
+                  </node>
+                  <node concept="liA8E" id="QOfrj8PkS" role="2OqNvi">
+                    <ref role="37wK5l" to="33ny:~List.remove(int)" resolve="remove" />
+                    <node concept="3cpWsd" id="QOfrj8PkT" role="37wK5m">
+                      <node concept="2OqwBi" id="QOfrj8PkU" role="3uHU7B">
+                        <node concept="37vLTw" id="QOfrj8PkV" role="2Oq$k0">
+                          <ref role="3cqZAo" node="QOfrj8Pkp" resolve="todo" />
+                        </node>
+                        <node concept="liA8E" id="QOfrj8PkW" role="2OqNvi">
+                          <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                        </node>
+                      </node>
+                      <node concept="3cmrfG" id="QOfrj8PkX" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3uibUv" id="QOfrj8PkY" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="QOfrj8PkZ" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8Pl0" role="3clFbw">
+                <node concept="2OqwBi" id="QOfrj8Pl1" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrj8Pl2" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrj8Pl3" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrj8PkP" resolve="n" />
+                    </node>
+                    <node concept="liA8E" id="QOfrj8Pl4" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrj8Pl5" role="2OqNvi">
+                    <ref role="37wK5l" to="c17a:~SAbstractConcept.getName()" resolve="getName" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrj8Pl6" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="Xl_RD" id="QOfrj8Pl7" role="37wK5m">
+                    <property role="Xl_RC" value="SysMLv2FeatureReferenceExpression" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrj8Pl8" role="3clFbx">
+                <node concept="3cpWs8" id="QOfrj8Pl9" role="3cqZAp">
+                  <node concept="3cpWsn" id="QOfrj8Pla" role="3cpWs9">
+                    <property role="TrG5h" value="segments" />
+                    <property role="OYnhT" value="local variable" />
+                    <property role="2Lvdk3" value="segments" />
+                    <node concept="2YIFZM" id="QOfrj8Plb" role="33vP2m">
+                      <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                      <ref role="37wK5l" to="5wt7:QOfrj7kol" resolve="chainSegments" />
+                      <node concept="37vLTw" id="QOfrj8Plc" role="37wK5m">
+                        <ref role="3cqZAo" node="QOfrj8PkP" resolve="n" />
+                      </node>
+                    </node>
+                    <node concept="3uibUv" id="QOfrj8Pld" role="1tU5fm">
+                      <ref role="3uigEE" to="33ny:~List" resolve="List" />
+                      <node concept="3uibUv" id="QOfrj8Ple" role="11_B2D">
+                        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="QOfrj8Plf" role="3cqZAp">
+                  <node concept="3eOSWO" id="QOfrj8Plg" role="3clFbw">
+                    <node concept="2OqwBi" id="QOfrj8Plh" role="3uHU7B">
+                      <node concept="37vLTw" id="QOfrj8Pli" role="2Oq$k0">
+                        <ref role="3cqZAo" node="QOfrj8Pla" resolve="segments" />
+                      </node>
+                      <node concept="liA8E" id="QOfrj8Plj" role="2OqNvi">
+                        <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                      </node>
+                    </node>
+                    <node concept="3cmrfG" id="QOfrj8Plk" role="3uHU7w">
+                      <property role="3cmrfH" value="1" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="QOfrj8Pll" role="3clFbx">
+                    <node concept="3cpWs8" id="QOfrj8Plm" role="3cqZAp">
+                      <node concept="3cpWsn" id="QOfrj8Pln" role="3cpWs9">
+                        <property role="TrG5h" value="first" />
+                        <property role="OYnhT" value="local variable" />
+                        <property role="2Lvdk3" value="first" />
+                        <node concept="2YIFZM" id="QOfrj8Plo" role="33vP2m">
+                          <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                          <ref role="37wK5l" to="5wt7:QOfrj7koO" resolve="segmentTarget" />
+                          <node concept="2OqwBi" id="QOfrj8Plp" role="37wK5m">
+                            <node concept="37vLTw" id="QOfrj8Plq" role="2Oq$k0">
+                              <ref role="3cqZAo" node="QOfrj8Pla" resolve="segments" />
+                            </node>
+                            <node concept="liA8E" id="QOfrj8Plr" role="2OqNvi">
+                              <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                              <node concept="3cmrfG" id="QOfrj8Pls" role="37wK5m">
+                                <property role="3cmrfH" value="0" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3uibUv" id="QOfrj8Plt" role="1tU5fm">
+                          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="QOfrj8Plu" role="3cqZAp">
+                      <node concept="2OqwBi" id="QOfrj8Plv" role="3clFbG">
+                        <node concept="2OqwBi" id="QOfrj8Plw" role="2Oq$k0">
+                          <node concept="37vLTw" id="QOfrj8Plx" role="2Oq$k0">
+                            <ref role="3cqZAo" node="QOfrj8Pla" resolve="segments" />
+                          </node>
+                          <node concept="liA8E" id="QOfrj8Ply" role="2OqNvi">
+                            <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                            <node concept="3cpWsd" id="QOfrj8Plz" role="37wK5m">
+                              <node concept="2OqwBi" id="QOfrj8Pl$" role="3uHU7B">
+                                <node concept="37vLTw" id="QOfrj8Pl_" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="QOfrj8Pla" resolve="segments" />
+                                </node>
+                                <node concept="liA8E" id="QOfrj8PlA" role="2OqNvi">
+                                  <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+                                </node>
+                              </node>
+                              <node concept="3cmrfG" id="QOfrj8PlB" role="3uHU7w">
+                                <property role="3cmrfH" value="1" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="QOfrj8PlC" role="2OqNvi">
+                          <ref role="37wK5l" to="mhbf:~SNode.setReferenceTarget(org.jetbrains.mps.openapi.language.SReferenceLink,org.jetbrains.mps.openapi.model.SNode)" resolve="setReferenceTarget" />
+                          <node concept="2YIFZM" id="QOfrj8PlD" role="37wK5m">
+                            <ref role="1Pybhc" to="2k9e:~MetaAdapterFactory" resolve="MetaAdapterFactory" />
+                            <ref role="37wK5l" to="2k9e:~MetaAdapterFactory.getReferenceLink(long,long,long,long,java.lang.String)" resolve="getReferenceLink" />
+                            <node concept="1adDum" id="QOfrj8PlE" role="37wK5m">
+                              <property role="1adDun" value="-2337273450457841020L" />
+                            </node>
+                            <node concept="1adDum" id="QOfrj8PlF" role="37wK5m">
+                              <property role="1adDun" value="-9097197958405538505L" />
+                            </node>
+                            <node concept="1adDum" id="QOfrj8PlG" role="37wK5m">
+                              <property role="1adDun" value="7140692429575677857L" />
+                            </node>
+                            <node concept="1adDum" id="QOfrj8PlH" role="37wK5m">
+                              <property role="1adDun" value="7140692429575677862L" />
+                            </node>
+                            <node concept="Xl_RD" id="QOfrj8PlI" role="37wK5m">
+                              <property role="Xl_RC" value="usage" />
+                            </node>
+                          </node>
+                          <node concept="37vLTw" id="QOfrj8PlJ" role="37wK5m">
+                            <ref role="3cqZAo" node="QOfrj8Pln" resolve="first" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="QOfrj8PlK" role="3cqZAp">
+                      <node concept="37vLTI" id="QOfrj8PlL" role="3clFbG">
+                        <node concept="37vLTw" id="QOfrj8PlM" role="37vLTJ">
+                          <ref role="3cqZAo" node="QOfrj8Pkl" resolve="done" />
+                        </node>
+                        <node concept="3clFbT" id="QOfrj8PlN" role="37vLTx">
+                          <property role="3clFbU" value="true" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1DcWWT" id="QOfrj8PlO" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8PlQ" role="1DdaDG">
+                <node concept="37vLTw" id="QOfrj8PlR" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrj8PkP" resolve="n" />
+                </node>
+                <node concept="liA8E" id="QOfrj8PlS" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SNode.getChildren()" resolve="getChildren" />
+                </node>
+              </node>
+              <node concept="3cpWsn" id="QOfrj8PlT" role="1Duv9x">
+                <property role="TrG5h" value="c" />
+                <property role="OYnhT" value="local variable" />
+                <property role="2Lvdk3" value="c" />
+                <node concept="3uibUv" id="QOfrj8PlU" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="QOfrj8PlV" role="2LFqv$">
+                <node concept="3clFbF" id="QOfrj8PlW" role="3cqZAp">
+                  <node concept="2OqwBi" id="QOfrj8PlX" role="3clFbG">
+                    <node concept="37vLTw" id="QOfrj8PlY" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrj8Pkp" resolve="todo" />
+                    </node>
+                    <node concept="liA8E" id="QOfrj8PlZ" role="2OqNvi">
+                      <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                      <node concept="37vLTw" id="QOfrj8Pm0" role="37wK5m">
+                        <ref role="3cqZAo" node="QOfrj8PlT" resolve="c" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="QOfrj8Pm1" role="3cqZAp">
+          <node concept="37vLTw" id="QOfrj8Pm2" role="1gVkn0">
+            <ref role="3cqZAo" node="QOfrj8Pkl" resolve="done" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="QOfrj8Pm3" role="1B3o_S" />
+    </node>
+    <node concept="1LZb2c" id="QOfrj8PTv" role="1SL9yI">
+      <property role="TrG5h" value="testChainChecksAcceptResolvedChain" />
+      <node concept="3cqZAl" id="QOfrj8PTx" role="3clF45" />
+      <node concept="3clFbS" id="QOfrj8PTy" role="3clF47">
+        <node concept="3cpWs8" id="QOfrj8PTz" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PT$" role="3cpWs9">
+            <property role="TrG5h" value="expected" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="expected" />
+            <node concept="17QB3L" id="QOfrj8PT_" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PTA" role="3cqZAp">
+          <node concept="37vLTI" id="QOfrj8PTB" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PTC" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PT$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PTD" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PTE" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8PTF" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PTG" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PT$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PTH" role="37vLTx">
+              <property role="Xl_RC" value="  part def Camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PTI" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8PTJ" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PTK" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PT$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PTL" role="37vLTx">
+              <property role="Xl_RC" value="  part def Drone { part camera : Camera; }\n  requirement def Coverage;\n  part drone : Drone;\n  satisfy Coverage by drone.camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PTM" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8PTN" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PTO" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PT$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PTP" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8PTQ" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PTR" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="37vLTw" id="QOfrj8PTS" role="33vP2m">
+              <ref role="3cqZAo" node="QOfrj8PT$" resolve="expected" />
+            </node>
+            <node concept="3uibUv" id="QOfrj8PTT" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8PTU" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PTV" role="3cpWs9">
+            <property role="TrG5h" value="project" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="project" />
+            <node concept="1jxXqW" id="QOfrj8PTW" role="33vP2m" />
+            <node concept="3uibUv" id="QOfrj8PTX" role="1tU5fm">
+              <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8PTY" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PTZ" role="3cpWs9">
+            <property role="TrG5h" value="imported" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="imported" />
+            <node concept="2YIFZM" id="QOfrj8PU0" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
+              <node concept="37vLTw" id="QOfrj8PU1" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrj8PTR" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="QOfrj8PU2" role="37wK5m">
+                <property role="Xl_RC" value="FeatureReference" />
+              </node>
+              <node concept="37vLTw" id="QOfrj8PU3" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrj8PTV" resolve="project" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrj8PU4" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="QOfrj8PU5" role="3cqZAp">
+          <node concept="3clFbS" id="QOfrj8PU6" role="1zxBo7">
+            <node concept="3clFbF" id="QOfrj8PU7" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8PU8" role="3clFbG">
+                <node concept="2OqwBi" id="QOfrj8PU9" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrj8PUa" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrj8PUb" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrj8PTV" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="QOfrj8PUc" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrj8PUd" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrj8PUe" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="1bVj0M" id="QOfrj8PUf" role="37wK5m">
+                    <node concept="3clFbS" id="QOfrj8PUi" role="1bW5cS">
+                      <node concept="3clFbF" id="QOfrj8PUj" role="3cqZAp">
+                        <node concept="2OqwBi" id="QOfrj8PUk" role="3clFbG">
+                          <node concept="2WthIp" id="QOfrj8PUl" role="2Oq$k0">
+                            <ref role="32nkFo" node="1GUTkSjv4Eh" resolve="_173_FeatureReferenceExpressionsTest" />
+                          </node>
+                          <node concept="2XshWL" id="QOfrj8PUm" role="2OqNvi">
+                            <ref role="2WH_rO" node="QOfrj8xwa" resolve="checkChainProblems" />
+                            <node concept="37vLTw" id="QOfrj8PUn" role="2XxRq1">
+                              <ref role="3cqZAo" node="QOfrj8PTZ" resolve="imported" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8PUo" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8PUp" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8PUq" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="QOfrj8PUr" role="1zxBo6">
+            <node concept="3clFbS" id="QOfrj8PUs" role="1wplMD">
+              <node concept="3clFbF" id="QOfrj8PUt" role="3cqZAp">
+                <node concept="2YIFZM" id="QOfrj8PUu" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="QOfrj8PUv" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8PTZ" resolve="imported" />
+                  </node>
+                  <node concept="37vLTw" id="QOfrj8PUw" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8PTV" resolve="project" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="QOfrj8PXL" role="1SL9yI">
+      <property role="TrG5h" value="testChainChecksRejectUnresolvedLastSegment" />
+      <node concept="3cqZAl" id="QOfrj8PXN" role="3clF45" />
+      <node concept="3clFbS" id="QOfrj8PXO" role="3clF47">
+        <node concept="3cpWs8" id="QOfrj8PXP" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PXQ" role="3cpWs9">
+            <property role="TrG5h" value="expected" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="expected" />
+            <node concept="17QB3L" id="QOfrj8PXR" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PXS" role="3cqZAp">
+          <node concept="37vLTI" id="QOfrj8PXT" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PXU" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PXQ" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PXV" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PXW" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8PXX" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PXY" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PXQ" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PXZ" role="37vLTx">
+              <property role="Xl_RC" value="  part def Camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PY0" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8PY1" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PY2" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PXQ" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PY3" role="37vLTx">
+              <property role="Xl_RC" value="  part def Drone { part camera : Camera; }\n  requirement def Coverage;\n  part drone : Drone;\n  satisfy Coverage by drone.missing;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8PY4" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8PY5" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8PY6" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8PXQ" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8PY7" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8PY8" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PY9" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="37vLTw" id="QOfrj8PYa" role="33vP2m">
+              <ref role="3cqZAo" node="QOfrj8PXQ" resolve="expected" />
+            </node>
+            <node concept="3uibUv" id="QOfrj8PYb" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8PYc" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PYd" role="3cpWs9">
+            <property role="TrG5h" value="project" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="project" />
+            <node concept="1jxXqW" id="QOfrj8PYe" role="33vP2m" />
+            <node concept="3uibUv" id="QOfrj8PYf" role="1tU5fm">
+              <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8PYg" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8PYh" role="3cpWs9">
+            <property role="TrG5h" value="imported" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="imported" />
+            <node concept="2YIFZM" id="QOfrj8PYi" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
+              <node concept="37vLTw" id="QOfrj8PYj" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrj8PY9" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="QOfrj8PYk" role="37wK5m">
+                <property role="Xl_RC" value="FeatureReference" />
+              </node>
+              <node concept="37vLTw" id="QOfrj8PYl" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrj8PYd" resolve="project" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrj8PYm" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="QOfrj8PYn" role="3cqZAp">
+          <node concept="3clFbS" id="QOfrj8PYo" role="1zxBo7">
+            <node concept="3clFbF" id="QOfrj8PYp" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8PYq" role="3clFbG">
+                <node concept="2OqwBi" id="QOfrj8PYr" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrj8PYs" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrj8PYt" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrj8PYd" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="QOfrj8PYu" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrj8PYv" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrj8PYw" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="1bVj0M" id="QOfrj8PYx" role="37wK5m">
+                    <node concept="3clFbS" id="QOfrj8PY$" role="1bW5cS">
+                      <node concept="3clFbF" id="QOfrj8PY_" role="3cqZAp">
+                        <node concept="2OqwBi" id="QOfrj8PYA" role="3clFbG">
+                          <node concept="2WthIp" id="QOfrj8PYB" role="2Oq$k0">
+                            <ref role="32nkFo" node="1GUTkSjv4Eh" resolve="_173_FeatureReferenceExpressionsTest" />
+                          </node>
+                          <node concept="2XshWL" id="QOfrj8PYC" role="2OqNvi">
+                            <ref role="2WH_rO" node="QOfrj8xwa" resolve="checkChainProblems" />
+                            <node concept="37vLTw" id="QOfrj8PYD" role="2XxRq1">
+                              <ref role="3cqZAo" node="QOfrj8PYh" resolve="imported" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8PYE" role="2XxRq1">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8PYF" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8PYG" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="QOfrj8PYH" role="1zxBo6">
+            <node concept="3clFbS" id="QOfrj8PYI" role="1wplMD">
+              <node concept="3clFbF" id="QOfrj8PYJ" role="3cqZAp">
+                <node concept="2YIFZM" id="QOfrj8PYK" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="QOfrj8PYL" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8PYh" resolve="imported" />
+                  </node>
+                  <node concept="37vLTw" id="QOfrj8PYM" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8PYd" resolve="project" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="QOfrj8Q1v" role="1SL9yI">
+      <property role="TrG5h" value="testChainChecksRejectUnresolvedEarlierSegment" />
+      <node concept="3cqZAl" id="QOfrj8Q1x" role="3clF45" />
+      <node concept="3clFbS" id="QOfrj8Q1y" role="3clF47">
+        <node concept="3cpWs8" id="QOfrj8Q1z" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8Q1$" role="3cpWs9">
+            <property role="TrG5h" value="expected" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="expected" />
+            <node concept="17QB3L" id="QOfrj8Q1_" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8Q1A" role="3cqZAp">
+          <node concept="37vLTI" id="QOfrj8Q1B" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8Q1C" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8Q1$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8Q1D" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8Q1E" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8Q1F" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8Q1G" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8Q1$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8Q1H" role="37vLTx">
+              <property role="Xl_RC" value="  part def Camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8Q1I" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8Q1J" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8Q1K" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8Q1$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8Q1L" role="37vLTx">
+              <property role="Xl_RC" value="  part def Drone { part camera : Camera; }\n  requirement def Coverage;\n  part drone : Drone;\n  satisfy Coverage by missing.camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrj8Q1M" role="3cqZAp">
+          <node concept="d57v9" id="QOfrj8Q1N" role="3clFbG">
+            <node concept="37vLTw" id="QOfrj8Q1O" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrj8Q1$" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrj8Q1P" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8Q1Q" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8Q1R" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="37vLTw" id="QOfrj8Q1S" role="33vP2m">
+              <ref role="3cqZAo" node="QOfrj8Q1$" resolve="expected" />
+            </node>
+            <node concept="3uibUv" id="QOfrj8Q1T" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8Q1U" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8Q1V" role="3cpWs9">
+            <property role="TrG5h" value="project" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="project" />
+            <node concept="1jxXqW" id="QOfrj8Q1W" role="33vP2m" />
+            <node concept="3uibUv" id="QOfrj8Q1X" role="1tU5fm">
+              <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrj8Q1Y" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrj8Q1Z" role="3cpWs9">
+            <property role="TrG5h" value="imported" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="imported" />
+            <node concept="2YIFZM" id="QOfrj8Q20" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
+              <node concept="37vLTw" id="QOfrj8Q21" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrj8Q1R" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="QOfrj8Q22" role="37wK5m">
+                <property role="Xl_RC" value="FeatureReference" />
+              </node>
+              <node concept="37vLTw" id="QOfrj8Q23" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrj8Q1V" resolve="project" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrj8Q24" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="QOfrj8Q25" role="3cqZAp">
+          <node concept="3clFbS" id="QOfrj8Q26" role="1zxBo7">
+            <node concept="3clFbF" id="QOfrj8Q27" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrj8Q28" role="3clFbG">
+                <node concept="2OqwBi" id="QOfrj8Q29" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrj8Q2a" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrj8Q2b" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrj8Q1V" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="QOfrj8Q2c" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrj8Q2d" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrj8Q2e" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="1bVj0M" id="QOfrj8Q2f" role="37wK5m">
+                    <node concept="3clFbS" id="QOfrj8Q2i" role="1bW5cS">
+                      <node concept="3clFbF" id="QOfrj8Q2j" role="3cqZAp">
+                        <node concept="2OqwBi" id="QOfrj8Q2k" role="3clFbG">
+                          <node concept="2WthIp" id="QOfrj8Q2l" role="2Oq$k0">
+                            <ref role="32nkFo" node="1GUTkSjv4Eh" resolve="_173_FeatureReferenceExpressionsTest" />
+                          </node>
+                          <node concept="2XshWL" id="QOfrj8Q2m" role="2OqNvi">
+                            <ref role="2WH_rO" node="QOfrj8xwa" resolve="checkChainProblems" />
+                            <node concept="37vLTw" id="QOfrj8Q2n" role="2XxRq1">
+                              <ref role="3cqZAo" node="QOfrj8Q1Z" resolve="imported" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8Q2o" role="2XxRq1">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8Q2p" role="2XxRq1">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrj8Q2q" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="QOfrj8Q2r" role="1zxBo6">
+            <node concept="3clFbS" id="QOfrj8Q2s" role="1wplMD">
+              <node concept="3clFbF" id="QOfrj8Q2t" role="3cqZAp">
+                <node concept="2YIFZM" id="QOfrj8Q2u" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="QOfrj8Q2v" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8Q1Z" resolve="imported" />
+                  </node>
+                  <node concept="37vLTw" id="QOfrj8Q2w" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrj8Q1V" resolve="project" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="QOfrjKd05" role="1SL9yI">
+      <property role="TrG5h" value="testChainChecksRejectSegmentOutsidePrecedingScope" />
+      <node concept="3cqZAl" id="QOfrjKd07" role="3clF45" />
+      <node concept="3clFbS" id="QOfrjKd08" role="3clF47">
+        <node concept="3cpWs8" id="QOfrjKd09" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrjKd0a" role="3cpWs9">
+            <property role="TrG5h" value="expected" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="expected" />
+            <node concept="17QB3L" id="QOfrjKd0b" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrjKd0c" role="3cqZAp">
+          <node concept="37vLTI" id="QOfrjKd0d" role="3clFbG">
+            <node concept="37vLTw" id="QOfrjKd0e" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrjKd0a" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrjKd0f" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrjKd0g" role="3cqZAp">
+          <node concept="d57v9" id="QOfrjKd0h" role="3clFbG">
+            <node concept="37vLTw" id="QOfrjKd0i" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrjKd0a" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrjKd0j" role="37vLTx">
+              <property role="Xl_RC" value="  part def Camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrjKd0k" role="3cqZAp">
+          <node concept="d57v9" id="QOfrjKd0l" role="3clFbG">
+            <node concept="37vLTw" id="QOfrjKd0m" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrjKd0a" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrjKd0n" role="37vLTx">
+              <property role="Xl_RC" value="  part def Drone { part camera : Camera; }\n  requirement def Coverage;\n  part drone : Drone;\n  satisfy Coverage by drone.camera;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrjKd0o" role="3cqZAp">
+          <node concept="d57v9" id="QOfrjKd0p" role="3clFbG">
+            <node concept="37vLTw" id="QOfrjKd0q" role="37vLTJ">
+              <ref role="3cqZAo" node="QOfrjKd0a" resolve="expected" />
+            </node>
+            <node concept="Xl_RD" id="QOfrjKd0r" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrjKd0s" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrjKd0t" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="37vLTw" id="QOfrjKd0u" role="33vP2m">
+              <ref role="3cqZAo" node="QOfrjKd0a" resolve="expected" />
+            </node>
+            <node concept="3uibUv" id="QOfrjKd0v" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrjKd0w" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrjKd0x" role="3cpWs9">
+            <property role="TrG5h" value="project" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="project" />
+            <node concept="1jxXqW" id="QOfrjKd0y" role="33vP2m" />
+            <node concept="3uibUv" id="QOfrjKd0z" role="1tU5fm">
+              <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="QOfrjKd0$" role="3cqZAp">
+          <node concept="3cpWsn" id="QOfrjKd0_" role="3cpWs9">
+            <property role="TrG5h" value="imported" />
+            <property role="3TUv4t" value="true" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="imported" />
+            <node concept="2YIFZM" id="QOfrjKd0A" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
+              <node concept="37vLTw" id="QOfrjKd0B" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrjKd0t" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="QOfrjKd0C" role="37wK5m">
+                <property role="Xl_RC" value="FeatureReference" />
+              </node>
+              <node concept="37vLTw" id="QOfrjKd0D" role="37wK5m">
+                <ref role="3cqZAo" node="QOfrjKd0x" resolve="project" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="QOfrjKd0E" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="QOfrjKd0F" role="3cqZAp">
+          <node concept="2OqwBi" id="QOfrjKd0G" role="3clFbG">
+            <node concept="2OqwBi" id="QOfrjKd0H" role="2Oq$k0">
+              <node concept="2OqwBi" id="QOfrjKd0I" role="2Oq$k0">
+                <node concept="37vLTw" id="QOfrjKd0J" role="2Oq$k0">
+                  <ref role="3cqZAo" node="QOfrjKd0x" resolve="project" />
+                </node>
+                <node concept="liA8E" id="QOfrjKd0K" role="2OqNvi">
+                  <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                </node>
+              </node>
+              <node concept="liA8E" id="QOfrjKd0L" role="2OqNvi">
+                <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+              </node>
+            </node>
+            <node concept="liA8E" id="QOfrjKd0M" role="2OqNvi">
+              <ref role="37wK5l" to="lui2:~ModelAccess.runWriteAction(java.lang.Runnable)" resolve="runWriteAction" />
+              <node concept="1bVj0M" id="QOfrjKd0N" role="37wK5m">
+                <node concept="3clFbS" id="QOfrjKd0Q" role="1bW5cS">
+                  <node concept="3clFbF" id="QOfrjKd0R" role="3cqZAp">
+                    <node concept="2OqwBi" id="QOfrjKd0S" role="3clFbG">
+                      <node concept="2WthIp" id="QOfrjKd0T" role="2Oq$k0">
+                        <ref role="32nkFo" node="1GUTkSjv4Eh" resolve="_173_FeatureReferenceExpressionsTest" />
+                      </node>
+                      <node concept="2XshWL" id="QOfrjKd0U" role="2OqNvi">
+                        <ref role="2WH_rO" node="QOfrj8Pkf" resolve="repointLastSegmentToFirst" />
+                        <node concept="37vLTw" id="QOfrjKd0V" role="2XxRq1">
+                          <ref role="3cqZAo" node="QOfrjKd0_" resolve="imported" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="QOfrjKd0W" role="3cqZAp">
+          <node concept="3clFbS" id="QOfrjKd0X" role="1zxBo7">
+            <node concept="3clFbF" id="QOfrjKd0Y" role="3cqZAp">
+              <node concept="2OqwBi" id="QOfrjKd0Z" role="3clFbG">
+                <node concept="2OqwBi" id="QOfrjKd10" role="2Oq$k0">
+                  <node concept="2OqwBi" id="QOfrjKd11" role="2Oq$k0">
+                    <node concept="37vLTw" id="QOfrjKd12" role="2Oq$k0">
+                      <ref role="3cqZAo" node="QOfrjKd0x" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="QOfrjKd13" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="QOfrjKd14" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="QOfrjKd15" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="1bVj0M" id="QOfrjKd16" role="37wK5m">
+                    <node concept="3clFbS" id="QOfrjKd19" role="1bW5cS">
+                      <node concept="3clFbF" id="QOfrjKd1a" role="3cqZAp">
+                        <node concept="2OqwBi" id="QOfrjKd1b" role="3clFbG">
+                          <node concept="2WthIp" id="QOfrjKd1c" role="2Oq$k0">
+                            <ref role="32nkFo" node="1GUTkSjv4Eh" resolve="_173_FeatureReferenceExpressionsTest" />
+                          </node>
+                          <node concept="2XshWL" id="QOfrjKd1d" role="2OqNvi">
+                            <ref role="2WH_rO" node="QOfrj8xwa" resolve="checkChainProblems" />
+                            <node concept="37vLTw" id="QOfrjKd1e" role="2XxRq1">
+                              <ref role="3cqZAo" node="QOfrjKd0_" resolve="imported" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrjKd1f" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrjKd1g" role="2XxRq1">
+                              <property role="3cmrfH" value="0" />
+                            </node>
+                            <node concept="3cmrfG" id="QOfrjKd1h" role="2XxRq1">
+                              <property role="3cmrfH" value="1" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="QOfrjKd1i" role="1zxBo6">
+            <node concept="3clFbS" id="QOfrjKd1j" role="1wplMD">
+              <node concept="3clFbF" id="QOfrjKd1k" role="3cqZAp">
+                <node concept="2YIFZM" id="QOfrjKd1l" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="QOfrjKd1m" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrjKd0_" resolve="imported" />
+                  </node>
+                  <node concept="37vLTw" id="QOfrjKd1n" role="37wK5m">
+                    <ref role="3cqZAo" node="QOfrjKd0x" resolve="project" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="1lH9Xt" id="1GUTkSlz$w5">
@@ -104636,18 +106859,21 @@
                 <node concept="3clFbS" id="5PKUUe1vkJ_" role="2LFqv$">
                   <node concept="1gVbGN" id="5PKUUe1vkJA" role="3cqZAp">
                     <node concept="2OqwBi" id="5PKUUe1vkJB" role="1gVkn0">
-                      <node concept="2OqwBi" id="5PKUUe1vkJC" role="2Oq$k0">
-                        <node concept="1PxgMI" id="5PKUUe1vkJD" role="2Oq$k0">
-                          <node concept="2GrUjf" id="5PKUUe1vkJE" role="1m5AlR">
-                            <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                      <node concept="2OqwBi" id="QOfrinn7r" role="2Oq$k0">
+                        <node concept="2OqwBi" id="QOfrinn7s" role="2Oq$k0">
+                          <node concept="1PxgMI" id="QOfrinn7t" role="2Oq$k0">
+                            <node concept="2GrUjf" id="QOfrinn7u" role="1m5AlR">
+                              <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                            </node>
+                            <node concept="chp4Y" id="QOfrinn7v" role="3oSUPX">
+                              <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                            </node>
                           </node>
-                          <node concept="chp4Y" id="5PKUUe1vkJF" role="3oSUPX">
-                            <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                          <node concept="3Tsc0h" id="QOfrinn7w" role="2OqNvi">
+                            <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                           </node>
                         </node>
-                        <node concept="3TrEf2" id="5PKUUe1vkJG" role="2OqNvi">
-                          <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                        </node>
+                        <node concept="1uHKPH" id="QOfrinn7x" role="2OqNvi" />
                       </node>
                       <node concept="1mIQ4w" id="5PKUUe1vkJH" role="2OqNvi">
                         <node concept="chp4Y" id="5PKUUe1vkJI" role="cj9EA">
@@ -104663,18 +106889,21 @@
                           <node concept="1PxgMI" id="5PKUUe1vkJN" role="2Oq$k0">
                             <node concept="2OqwBi" id="5PKUUe1vkJO" role="1m5AlR">
                               <node concept="1PxgMI" id="5PKUUe1vkJP" role="2Oq$k0">
-                                <node concept="2OqwBi" id="5PKUUe1vkJQ" role="1m5AlR">
-                                  <node concept="1PxgMI" id="5PKUUe1vkJR" role="2Oq$k0">
-                                    <node concept="2GrUjf" id="5PKUUe1vkJS" role="1m5AlR">
-                                      <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                                <node concept="2OqwBi" id="QOfrinnbz" role="1m5AlR">
+                                  <node concept="2OqwBi" id="QOfrinnb$" role="2Oq$k0">
+                                    <node concept="1PxgMI" id="QOfrinnb_" role="2Oq$k0">
+                                      <node concept="2GrUjf" id="QOfrinnbA" role="1m5AlR">
+                                        <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                                      </node>
+                                      <node concept="chp4Y" id="QOfrinnbB" role="3oSUPX">
+                                        <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                                      </node>
                                     </node>
-                                    <node concept="chp4Y" id="5PKUUe1vkJT" role="3oSUPX">
-                                      <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                                    <node concept="3Tsc0h" id="QOfrinnbC" role="2OqNvi">
+                                      <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                                     </node>
                                   </node>
-                                  <node concept="3TrEf2" id="5PKUUe1vkJU" role="2OqNvi">
-                                    <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                                  </node>
+                                  <node concept="1uHKPH" id="QOfrinnbD" role="2OqNvi" />
                                 </node>
                                 <node concept="chp4Y" id="5PKUUe1vkJV" role="3oSUPX">
                                   <ref role="cht4Q" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
@@ -104711,18 +106940,21 @@
                         <node concept="1gVbGN" id="5PKUUe1vkK7" role="3cqZAp">
                           <node concept="2OqwBi" id="5PKUUe1vkK8" role="1gVkn0">
                             <node concept="2OqwBi" id="5PKUUe1vkK9" role="2Oq$k0">
-                              <node concept="2OqwBi" id="5PKUUe1vkKa" role="2Oq$k0">
-                                <node concept="1PxgMI" id="5PKUUe1vkKb" role="2Oq$k0">
-                                  <node concept="2GrUjf" id="5PKUUe1vkKc" role="1m5AlR">
-                                    <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                              <node concept="2OqwBi" id="QOfrinnfF" role="2Oq$k0">
+                                <node concept="2OqwBi" id="QOfrinnfG" role="2Oq$k0">
+                                  <node concept="1PxgMI" id="QOfrinnfH" role="2Oq$k0">
+                                    <node concept="2GrUjf" id="QOfrinnfI" role="1m5AlR">
+                                      <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                                    </node>
+                                    <node concept="chp4Y" id="QOfrinnfJ" role="3oSUPX">
+                                      <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                                    </node>
                                   </node>
-                                  <node concept="chp4Y" id="5PKUUe1vkKd" role="3oSUPX">
-                                    <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                                  <node concept="3Tsc0h" id="QOfrinnfK" role="2OqNvi">
+                                    <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                                   </node>
                                 </node>
-                                <node concept="3TrEf2" id="5PKUUe1vkKe" role="2OqNvi">
-                                  <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                                </node>
+                                <node concept="1uHKPH" id="QOfrinnfL" role="2OqNvi" />
                               </node>
                               <node concept="3zqWPK" id="5PKUUe1vkKf" role="2OqNvi">
                                 <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
@@ -104741,18 +106973,21 @@
                           </node>
                           <node concept="3JPx81" id="5PKUUe1vkKl" role="2OqNvi">
                             <node concept="2OqwBi" id="5PKUUe1vkKm" role="25WWJ7">
-                              <node concept="2OqwBi" id="5PKUUe1vkKn" role="2Oq$k0">
-                                <node concept="1PxgMI" id="5PKUUe1vkKo" role="2Oq$k0">
-                                  <node concept="2GrUjf" id="5PKUUe1vkKp" role="1m5AlR">
-                                    <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                              <node concept="2OqwBi" id="QOfrinnjN" role="2Oq$k0">
+                                <node concept="2OqwBi" id="QOfrinnjO" role="2Oq$k0">
+                                  <node concept="1PxgMI" id="QOfrinnjP" role="2Oq$k0">
+                                    <node concept="2GrUjf" id="QOfrinnjQ" role="1m5AlR">
+                                      <ref role="2Gs0qQ" node="5PKUUe1vkJt" resolve="expression" />
+                                    </node>
+                                    <node concept="chp4Y" id="QOfrinnjR" role="3oSUPX">
+                                      <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                                    </node>
                                   </node>
-                                  <node concept="chp4Y" id="5PKUUe1vkKq" role="3oSUPX">
-                                    <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+                                  <node concept="3Tsc0h" id="QOfrinnjS" role="2OqNvi">
+                                    <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                                   </node>
                                 </node>
-                                <node concept="3TrEf2" id="5PKUUe1vkKr" role="2OqNvi">
-                                  <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
-                                </node>
+                                <node concept="1uHKPH" id="QOfrinnjT" role="2OqNvi" />
                               </node>
                               <node concept="3zqWPK" id="5PKUUe1vkKs" role="2OqNvi">
                                 <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />

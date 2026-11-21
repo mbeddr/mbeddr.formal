@@ -2,7 +2,7 @@
 <model ref="r:1bf1db0a-f02d-4738-9ad1-c96d805eb558(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_07_Triggers_And_Effects)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
@@ -12,7 +12,7 @@
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="1962132711163231520" name="feature" index="8d1xI" />
+        <child id="15429407234804233" name="segments" index="3hppFZ" />
       </concept>
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <child id="8930763252717678425" name="types" index="8EhU5" />
@@ -489,7 +489,7 @@
           </node>
           <node concept="37YT6C" id="QOfraDET8" role="3QFEA6">
             <node concept="8d1xg" id="QOfraDET6" role="37YT6D">
-              <node concept="3wdj9f" id="QOfraDET7" role="8d1xI">
+              <node concept="3wdj9f" id="QOfraDET7" role="3hppFZ">
                 <property role="3wdj9b" value="batteryOk" />
                 <ref role="3wdj98" node="QOfraDESc" resolve="batteryOk" />
               </node>
@@ -719,7 +719,7 @@
     <node concept="3Z9vzX" id="QOfraDEUX" role="2h0jOs">
       <property role="TrG5h" value="DroneEffects" />
       <node concept="3HG_t4" id="QOfraDEUY" role="3Z9vGx">
-        <property role="3HG_t5" value="An effect is what the drone does while it takes the transition, written after do. It is an action used like in Lesson 3: with a name and an action def as type. The order on a transition is fixed: the drone leaves the source state (its exit action runs), then the effect runs, then the drone enters the target state (its entry action runs). Here the beep sounds after grounded is left (it has no exit action) and before the self test of armed starts." />
+        <property role="3HG_t5" value="An effect is what the drone does while it takes the transition, written after do. It is an action used like in Lesson 3: with a name and an action def as type. When the transition fires, the drone leaves the source state (its exit action runs) and then the effect runs; the target state's entry action runs after that. Here the beep sounds after grounded is left (it has no exit action) and before the self test of armed starts." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3w00Z_" id="QOfraDEUZ" role="3Z9vGx">
@@ -977,7 +977,7 @@
           </node>
           <node concept="37YT6C" id="QOfraDEWF" role="3QFEA6">
             <node concept="8d1xg" id="QOfraDEWD" role="37YT6D">
-              <node concept="3wdj9f" id="QOfraDEWE" role="8d1xI">
+              <node concept="3wdj9f" id="QOfraDEWE" role="3hppFZ">
                 <property role="3wdj9b" value="batteryOk" />
                 <ref role="3wdj98" node="QOfraDEW3" resolve="batteryOk" />
               </node>

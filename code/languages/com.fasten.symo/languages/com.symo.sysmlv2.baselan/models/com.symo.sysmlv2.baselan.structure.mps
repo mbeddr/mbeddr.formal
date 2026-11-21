@@ -2431,7 +2431,7 @@
       <property role="IQ2ns" value="8400219580107005971" />
       <property role="20kJfa" value="subject" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+      <ref role="20lvS9" node="1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
     </node>
     <node concept="PrWs8" id="3Igz0sRBrVI" role="PzmwI">
       <ref role="PrY4T" node="3Igz0sRBrHa" resolve="ISysMLv2AssertConstraintUsage" />
@@ -3067,15 +3067,15 @@
     <node concept="t5JxF" id="1GUTkSj3JOv" role="lGtFl">
       <property role="t5JxN" value="An expression that evaluates the referenced usage. Reuses SysMLv2UsageRef scoping and reification. Initial importer support covers one unqualified feature name." />
     </node>
-    <node concept="1TJgyj" id="1GUTkSj3JOw" role="1TKVEi">
-      <property role="IQ2ns" value="1962132711163231520" />
-      <property role="20kJfa" value="feature" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
-    </node>
     <node concept="PrWs8" id="1GUTkSj3JOx" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="QOfrhkOC9" role="1TKVEi">
+      <property role="IQ2ns" value="15429407234804233" />
+      <property role="20kJfa" value="segments" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
     </node>
   </node>
   <node concept="1TIwiD" id="1GUTkSkmQBx">

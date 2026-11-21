@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
@@ -201,7 +201,7 @@
       <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="6353433212885159970" name="com.symo.sysmlv2.baselan.structure.SysMLv2AnalysisCaseDefinition" flags="ng" index="66VRU" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="1962132711163231520" name="feature" index="8d1xI" />
+        <child id="15429407234804233" name="segments" index="3hppFZ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -15407,7 +15407,7 @@
             <property role="TrG5h" value="validValue" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="8d1xg" id="1GUTkSlCxx0" role="2gbwqI">
-              <node concept="fooMJ" id="1GUTkSlCxx2" role="8d1xI">
+              <node concept="fooMJ" id="1GUTkSlCxx2" role="3hppFZ">
                 <node concept="AsIwX" id="1GUTkSlCxx5" role="fooMH">
                   <node concept="AsIwU" id="1GUTkSlCxx6" role="AsIwY">
                     <ref role="AsIwW" node="1GUTkSlCxwV" resolve="Values" />
@@ -15423,7 +15423,7 @@
             <property role="TrG5h" value="invalidValue" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="8d1xg" id="1GUTkSlCxx9" role="2gbwqI">
-              <node concept="fooMJ" id="1GUTkSlCxxb" role="8d1xI">
+              <node concept="fooMJ" id="1GUTkSlCxxb" role="3hppFZ">
                 <node concept="AsIwX" id="1GUTkSlCxxe" role="fooMH">
                   <node concept="AsIwU" id="1GUTkSlCxxf" role="AsIwY">
                     <ref role="AsIwW" node="1GUTkSlCxwV" resolve="Values" />

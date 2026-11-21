@@ -9971,8 +9971,21 @@
     <property role="TrG5h" value="SysMLv2FeatureReferenceExpression_Editor" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1XX52x" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
-    <node concept="3F1sOY" id="1GUTkSj3QmI" role="2wV5jI">
-      <ref role="1NtTu8" to="5rf1:1GUTkSj3JOw" resolve="feature" />
+    <node concept="3EZMnI" id="QOfrfHtTL" role="2wV5jI">
+      <node concept="l2Vlx" id="QOfrfHtTN" role="2iSdaV" />
+      <node concept="3F2HdR" id="QOfrfHtVR" role="3EZMnx">
+        <property role="2czwfO" value="." />
+        <ref role="1NtTu8" to="5rf1:QOfrhkOC9" resolve="segments" />
+        <node concept="l2Vlx" id="QOfrfHtVT" role="2czzBx" />
+        <node concept="tppnM" id="QOfrfHtVU" role="sWeuL">
+          <node concept="11L4FC" id="QOfrfHtVV" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="11LMrY" id="QOfrfHtVW" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="3p36aQ" id="1GUTkSjQGay">
@@ -10002,16 +10015,18 @@
             </node>
           </node>
           <node concept="3clFbF" id="1GUTkSjQGaH" role="3cqZAp">
-            <node concept="37vLTI" id="1GUTkSjQGaI" role="3clFbG">
-              <node concept="2OqwBi" id="1GUTkSjQGaJ" role="37vLTJ">
-                <node concept="37vLTw" id="1GUTkSjQGaK" role="2Oq$k0">
+            <node concept="2OqwBi" id="QOfrimz73" role="3clFbG">
+              <node concept="2OqwBi" id="QOfrimz74" role="2Oq$k0">
+                <node concept="37vLTw" id="QOfrimz75" role="2Oq$k0">
                   <ref role="3cqZAo" node="1GUTkSjQGaC" resolve="expression" />
                 </node>
-                <node concept="3TrEf2" id="1GUTkSjQGaL" role="2OqNvi">
-                  <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
+                <node concept="3Tsc0h" id="QOfrimz76" role="2OqNvi">
+                  <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
                 </node>
               </node>
-              <node concept="3N4pyC" id="1GUTkSjQGaM" role="37vLTx" />
+              <node concept="TSZUe" id="QOfrimz77" role="2OqNvi">
+                <node concept="3N4pyC" id="QOfrimz78" role="25WWJ7" />
+              </node>
             </node>
           </node>
           <node concept="3cpWs6" id="1GUTkSjQGaN" role="3cqZAp">

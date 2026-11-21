@@ -2,7 +2,7 @@
 <model ref="r:a1f9689b-c876-4199-b55d-ec3e97a5383c(com.symo.sysmlv2.baselan.sandbox._100_manually_written)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="15" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -42,7 +42,7 @@
       <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="6353433212885159970" name="com.symo.sysmlv2.baselan.structure.SysMLv2AnalysisCaseDefinition" flags="ng" index="66VRU" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="1962132711163231520" name="feature" index="8d1xI" />
+        <child id="15429407234804233" name="segments" index="3hppFZ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -4260,7 +4260,7 @@
           </node>
         </node>
         <node concept="8d1xg" id="3$z5ynXinXi" role="7Qp9p">
-          <node concept="3wdj9f" id="3$z5ynXinXj" role="8d1xI">
+          <node concept="3wdj9f" id="3$z5ynXinXj" role="3hppFZ">
             <property role="3wdj9b" value="defaultWire" />
             <ref role="3wdj98" node="3$z5ynXinWO" resolve="defaultWire" />
           </node>
@@ -4592,7 +4592,7 @@
             <node concept="3a$voH" id="QOfrbHKa0" role="34b1dU">
               <property role="3a$voE" value="64OSbxAUB1k/after" />
               <node concept="8d1xg" id="4K3gUKMJz05" role="3a$voF">
-                <node concept="fooMJ" id="4K3gUKMJz07" role="8d1xI">
+                <node concept="fooMJ" id="4K3gUKMJz07" role="3hppFZ">
                   <node concept="AsIwX" id="4K3gUKMJz0b" role="fooMH">
                     <node concept="AsIwU" id="4K3gUKMJ$e7" role="AsIwY">
                       <ref role="AsIwW" node="4K3gUKLHqmO" resolve="syncCall" />

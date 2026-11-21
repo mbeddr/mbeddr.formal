@@ -27479,13 +27479,15 @@
     <property role="3GE5qa" value="expressions" />
     <ref role="WuzLi" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
     <node concept="11bSqf" id="1GUTkSj3QxE" role="11c4hB">
-      <node concept="3clFbS" id="1GUTkSj3QxF" role="2VODD2">
-        <node concept="lc7rE" id="1GUTkSj3QxG" role="3cqZAp">
-          <node concept="l9hG8" id="1GUTkSj3QxH" role="lcghm">
-            <node concept="2OqwBi" id="1GUTkSj3QxI" role="lb14g">
-              <node concept="117lpO" id="1GUTkSj3QxJ" role="2Oq$k0" />
-              <node concept="3TrEf2" id="1GUTkSj3QxK" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:1GUTkSj3JOw" resolve="feature" />
+      <node concept="3clFbS" id="QOfrfHtWy" role="2VODD2">
+        <node concept="lc7rE" id="QOfrimz9t" role="3cqZAp">
+          <node concept="l9S2W" id="QOfrimz9u" role="lcghm">
+            <property role="lbP0B" value="." />
+            <property role="XA4eZ" value="true" />
+            <node concept="2OqwBi" id="QOfrimz9v" role="lbANJ">
+              <node concept="117lpO" id="QOfrimz9w" role="2Oq$k0" />
+              <node concept="3Tsc0h" id="QOfrimz9x" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
               </node>
             </node>
           </node>
