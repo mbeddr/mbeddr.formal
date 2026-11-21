@@ -1570,8 +1570,13 @@ discussion. Each item says which lesson is blocked or affected.
   - Target successions after control nodes (`fork f; then a;`) are supported since Gap 18, and the guarded
     forms after `decide` (`if g then x;`, `else x;`) since Gap 19.
   - No editor test: these editors have no hand-written logic.
-- **Gap 8: a transition `effect` accepts only a `DefinitionRef`.** An effect action cannot be written
-  inline. Affects the state-machine lessons.
+- **Gap 8: a transition `effect` accepts only a `DefinitionRef` — FIXED (stale entry, checked
+  2026-11-21).** Fixed by `d337774f` (2026-11-13): a transition owns a `SysMLv2TransitionEffectMembership`
+  (`do`) whose `action` is a full `SysMLv2ActionUsage`, so effects can be written inline: perform/plain
+  action with body (`do action execute : Work { … }`, `do run { … }`), `send`, `accept`, assign.
+  Covered by importer `_640_TransitionEffectContracts`, checking rules `_190_TransitionEffectContracts` /
+  `_200_TransitionEffectDiagnostics`, editor `_260_Transitions_EditInlineEffect` (all green in the
+  2026-11-21 runs). The tutorial's state-machine lessons can use inline effects.
 - **Gap 11: the importer rejects a bare end feature** (found 2026-11-18, Part E Lesson 1).
   `allocation def X { end logical; end physical; }` fails with "Unsupported SysML v2 construct: end
   feature usage form"; `end action logical;` / `end part physical;` import fine (the lesson uses them).
