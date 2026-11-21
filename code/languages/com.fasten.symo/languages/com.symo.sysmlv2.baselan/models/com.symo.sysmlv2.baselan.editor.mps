@@ -11611,5 +11611,41 @@
       <node concept="l2Vlx" id="QOfrbaMya" role="2iSdaV" />
     </node>
   </node>
+  <node concept="24kQdi" id="QOfrkQjRK">
+    <property role="TrG5h" value="SysMLv2QualifiedCalcRef_Editor" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1XX52x" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+    <node concept="3EZMnI" id="QOfrkQjRL" role="2wV5jI">
+      <node concept="l2Vlx" id="QOfrkQjRM" role="2iSdaV" />
+      <node concept="3F1sOY" id="QOfrkQjRN" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:QOfrkleBs" resolve="qualifiedName" />
+      </node>
+      <node concept="3F0ifn" id="QOfrkQjRO" role="3EZMnx">
+        <property role="3F0ifm" value="(" />
+        <node concept="11L4FC" id="QOfrkQjRP" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F2HdR" id="QOfrkQjRQ" role="3EZMnx">
+        <property role="2czwfO" value="," />
+        <ref role="1NtTu8" to="5rf1:QOfrkleBt" resolve="arguments" />
+        <node concept="l2Vlx" id="QOfrkQjRS" role="2czzBx" />
+        <node concept="tppnM" id="QOfrkQjRT" role="sWeuL">
+          <node concept="11L4FC" id="QOfrkQjRU" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="11LMrY" id="QOfrkQjRV" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+        </node>
+      </node>
+      <node concept="3F0ifn" id="QOfrkQjRW" role="3EZMnx">
+        <property role="3F0ifm" value=")" />
+        <node concept="11L4FC" id="QOfrkQjRX" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

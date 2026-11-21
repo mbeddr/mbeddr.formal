@@ -1612,6 +1612,9 @@
     <node concept="PrWs8" id="3Igz0sQh4mP" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
     </node>
+    <node concept="PrWs8" id="QOfrkleCG" role="PzmwI">
+      <ref role="PrY4T" node="QOfrkleBr" resolve="ISysMLv2InvocableCalculation" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxsPPNz">
     <property role="EcuMT" value="6353433212862553315" />
@@ -1924,6 +1927,9 @@
     </node>
     <node concept="PrWs8" id="34Y23q9TWAH" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCr" resolve="ISysMLv2SemanticExpression" />
+    </node>
+    <node concept="PrWs8" id="QOfrkleCK" role="PzmwI">
+      <ref role="PrY4T" node="QOfrkleBr" resolve="ISysMLv2InvocableCalculation" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tX">
@@ -3575,6 +3581,36 @@
     <node concept="PrWs8" id="QOfraDMru" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+  </node>
+  <node concept="1TIwiD" id="QOfrkleBq">
+    <property role="EcuMT" value="15429407285242330" />
+    <property role="TrG5h" value="SysMLv2QualifiedCalcRef" />
+    <property role="R4oN_" value="Invocation expression: a qualified reference to a calculation followed by actual argument expressions, name(arg, ...)" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="QOfrkleBs" role="1TKVEi">
+      <property role="IQ2ns" value="15429407285242332" />
+      <property role="20kJfa" value="qualifiedName" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+    </node>
+    <node concept="1TJgyj" id="QOfrkleBt" role="1TKVEi">
+      <property role="IQ2ns" value="15429407285242333" />
+      <property role="20kJfa" value="arguments" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="QOfrkleBu" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="QOfrkleBr">
+    <property role="EcuMT" value="15429407285242331" />
+    <property role="TrG5h" value="ISysMLv2InvocableCalculation" />
+    <property role="R4oN_" value="A calculation definition or usage that an invocation expression may name (KerML InvocationExpression instantiates a Function; SysML adds calculation usages)." />
+    <property role="3GE5qa" value="expressions" />
   </node>
 </model>
 

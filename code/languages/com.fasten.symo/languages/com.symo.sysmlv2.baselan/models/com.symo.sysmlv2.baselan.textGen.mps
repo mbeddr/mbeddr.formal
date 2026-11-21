@@ -30088,5 +30088,40 @@
       </node>
     </node>
   </node>
+  <node concept="WtQ9Q" id="QOfrkQjSA">
+    <property role="TrG5h" value="SysMLv2QualifiedCalcRef_TextGen" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="WuzLi" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+    <node concept="11bSqf" id="QOfrkQjSB" role="11c4hB">
+      <node concept="3clFbS" id="QOfrkQjSC" role="2VODD2">
+        <node concept="lc7rE" id="QOfrkQjSD" role="3cqZAp">
+          <node concept="l9hG8" id="QOfrkQjSE" role="lcghm">
+            <node concept="2OqwBi" id="QOfrkQjSF" role="lb14g">
+              <node concept="117lpO" id="QOfrkQjSG" role="2Oq$k0" />
+              <node concept="3TrEf2" id="QOfrkQjSH" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:QOfrkleBs" resolve="qualifiedName" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="QOfrkQjSI" role="lcghm">
+            <property role="lacIc" value="(" />
+          </node>
+          <node concept="l9S2W" id="QOfrkQjSJ" role="lcghm">
+            <property role="lbP0B" value=", " />
+            <property role="XA4eZ" value="true" />
+            <node concept="2OqwBi" id="QOfrkQjSK" role="lbANJ">
+              <node concept="117lpO" id="QOfrkQjSL" role="2Oq$k0" />
+              <node concept="3Tsc0h" id="QOfrkQjSM" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:QOfrkleBt" resolve="arguments" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="QOfrkQjSN" role="lcghm">
+            <property role="lacIc" value=")" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

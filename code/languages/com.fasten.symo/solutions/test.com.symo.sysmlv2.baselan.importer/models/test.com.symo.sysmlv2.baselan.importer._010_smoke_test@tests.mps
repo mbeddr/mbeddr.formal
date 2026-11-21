@@ -91950,7 +91950,7 @@
       </node>
     </node>
     <node concept="1LZb2c" id="5PKUUe1vg1_" role="1SL9yI">
-      <property role="TrG5h" value="testInvocationExpression" />
+      <property role="TrG5h" value="testOperatorOverInvocationExpression" />
       <node concept="3cqZAl" id="5PKUUe1vg1B" role="3clF45" />
       <node concept="3clFbS" id="5PKUUe1vg1C" role="3clF47">
         <node concept="3cpWs8" id="5PKUUe1vg1D" role="3cqZAp">
@@ -92025,7 +92025,7 @@
               <ref role="3cqZAo" node="5PKUUe1vg1E" resolve="expected" />
             </node>
             <node concept="Xl_RD" id="5PKUUe1vg27" role="37vLTx">
-              <property role="Xl_RC" value="    value = choose(\&quot;a b\&quot;, 2);\n" />
+              <property role="Xl_RC" value="    value = choose(\&quot;a b\&quot;, 2) + 1;\n" />
             </node>
           </node>
         </node>
@@ -92130,7 +92130,7 @@
                               <ref role="3cqZAo" node="5PKUUe1vg2p" resolve="imported" />
                             </node>
                             <node concept="Xl_RD" id="5PKUUe1vg2M" role="2XxRq1">
-                              <property role="Xl_RC" value="choose(\&quot;a b\&quot;, 2)" />
+                              <property role="Xl_RC" value="choose(\&quot;a b\&quot;, 2) + 1" />
                             </node>
                             <node concept="35c_gC" id="5PKUUe1vg2N" role="2XxRq1">
                               <ref role="35c_gD" to="5rf1:fNDJb8FIGU" resolve="SysMLv2PlainTextExpression" />
@@ -98688,7 +98688,7 @@
       </node>
     </node>
     <node concept="1LZb2c" id="5PKUUe1vhRw" role="1SL9yI">
-      <property role="TrG5h" value="testInvocationRetainsExistingRepresentation" />
+      <property role="TrG5h" value="testOperatorOverInvocationRetainsText" />
       <node concept="3cqZAl" id="5PKUUe1vhRy" role="3clF45" />
       <node concept="3clFbS" id="5PKUUe1vhRz" role="3clF47">
         <node concept="3cpWs8" id="5PKUUe1vhR$" role="3cqZAp">
@@ -98723,7 +98723,7 @@
               <ref role="3cqZAo" node="5PKUUe1vhR_" resolve="expected" />
             </node>
             <node concept="Xl_RD" id="5PKUUe1vhRM" role="37vLTx">
-              <property role="Xl_RC" value="  attribute computed = sourceValue();\n" />
+              <property role="Xl_RC" value="  attribute computed = sourceValue() + 1;\n" />
             </node>
           </node>
         </node>
@@ -106434,7 +106434,7 @@
       </node>
     </node>
     <node concept="1LZb2c" id="5PKUUe1vkGO" role="1SL9yI">
-      <property role="TrG5h" value="testInvocationRemainsText" />
+      <property role="TrG5h" value="testOperatorOverInvocationRemainsText" />
       <node concept="3cqZAl" id="5PKUUe1vkGQ" role="3clF45" />
       <node concept="3clFbS" id="5PKUUe1vkGR" role="3clF47">
         <node concept="3cpWs8" id="5PKUUe1vkGS" role="3cqZAp">
@@ -106459,7 +106459,7 @@
               <ref role="3cqZAo" node="5PKUUe1vkGT" resolve="expected" />
             </node>
             <node concept="Xl_RD" id="5PKUUe1vkH2" role="37vLTx">
-              <property role="Xl_RC" value="package Client { attribute computed = Values::sourceValue(); }\n" />
+              <property role="Xl_RC" value="package Client { attribute computed = Values::sourceValue() + 1; }\n" />
             </node>
           </node>
         </node>
