@@ -5375,12 +5375,12 @@
   </node>
   <node concept="LiM7Y" id="1ajCtJ5tXt2">
     <property role="TrG5h" value="_106_CalcRef_EnterQualifiedText" />
-    <property role="3YCmrE" value="resolving the text Calcs::F of a call's callee turns it into two resolved segments (the first one as a namespace)" />
+    <property role="3YCmrE" value="Enter a namespace-qualified calculation call after = using namespace completion, ::, and callee completion." />
     <node concept="1qefOq" id="1ajCtJ5tXt3" role="25YQCW">
       <node concept="2h0jOr" id="1ajCtJ5tXt4" role="1qenE9">
         <property role="TrG5h" value="demo" />
         <node concept="3Z9vzX" id="1ajCtJ5tXt5" role="2h0jOs">
-          <property role="TrG5h" value="Calcs" />
+          <property role="TrG5h" value="Calcs_106_Enter" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="4Zb4U" id="1ajCtJ5tXt6" role="3Z9vGx">
             <property role="TrG5h" value="F" />
@@ -5388,11 +5388,11 @@
           </node>
         </node>
         <node concept="3Z9vzX" id="1ajCtJ5tXt7" role="2h0jOs">
-          <property role="TrG5h" value="Use" />
+          <property role="TrG5h" value="Use_106_Enter" />
           <node concept="8EhU9" id="1ajCtJ5tXt8" role="3Z9vGx">
             <property role="TrG5h" value="a" />
-            <node concept="1_WVX6" id="1ajCtJ5u0vU" role="2gbwqI">
-              <node concept="LIFWc" id="1ajCtJ5u0xj" role="lGtFl">
+            <node concept="1_WVX6" id="6IlUFiufo9L" role="2gbwqI">
+              <node concept="LIFWc" id="6IlUFiufocA" role="lGtFl">
                 <property role="ZRATv" value="true" />
                 <property role="OXtK3" value="true" />
                 <property role="p6zMq" value="0" />
@@ -5408,7 +5408,7 @@
       <node concept="2h0jOr" id="1ajCtJ5tXtd" role="1qenE9">
         <property role="TrG5h" value="demo" />
         <node concept="3Z9vzX" id="1ajCtJ5tXte" role="2h0jOs">
-          <property role="TrG5h" value="Calcs" />
+          <property role="TrG5h" value="Calcs_106_Enter" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="4Zb4U" id="1ajCtJ5tXtf" role="3Z9vGx">
             <property role="TrG5h" value="F" />
@@ -5416,24 +5416,125 @@
           </node>
         </node>
         <node concept="3Z9vzX" id="1ajCtJ5tXtg" role="2h0jOs">
-          <property role="TrG5h" value="Use" />
+          <property role="TrG5h" value="Use_106_Enter" />
           <node concept="8EhU9" id="1ajCtJ5tXth" role="3Z9vGx">
             <property role="TrG5h" value="a" />
             <node concept="3koz$G" id="1ajCtJ5tXti" role="2gbwqI">
               <node concept="AsIwX" id="1ajCtJ5tXtj" role="3koz$E">
                 <node concept="AsIwU" id="1ajCtJ5tXtk" role="AsIwY">
-                  <ref role="AsIwW" node="1ajCtJ5tXte" resolve="Calcs" />
+                  <ref role="AsIwW" node="1ajCtJ5tXte" resolve="Calcs_106_Enter" />
                 </node>
-                <node concept="AsIwU" id="1ajCtJ5VUUK" role="AsIwY" />
+                <node concept="AsIwU" id="6IlUFiwg8aL" role="AsIwY">
+                  <ref role="AsIwW" node="1ajCtJ5tXtf" resolve="F" />
+                </node>
               </node>
             </node>
           </node>
         </node>
       </node>
     </node>
-    <node concept="3clFbS" id="1ajCtJ5tXtm" role="LjaKd">
-      <node concept="2TK7Tu" id="1ajCtJ5u0D5" role="3cqZAp">
-        <property role="2TTd_B" value="Calcs ::" />
+    <node concept="3clFbS" id="6IlUFiwKbUg" role="LjaKd">
+      <node concept="2TK7Tu" id="6IlUFiwKbUh" role="3cqZAp">
+        <property role="2TTd_B" value="Calcs_106_Enter" />
+      </node>
+      <node concept="2HxZob" id="6IlUFiwKbUi" role="3cqZAp">
+        <node concept="1iFQzN" id="6IlUFiwKbUj" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="6IlUFiwKbUk" role="3cqZAp">
+        <node concept="pLAjd" id="6IlUFiwKbUl" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+          <property role="3hacHL" value="5SFo3Mf0QpD/replace_all" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="6IlUFiwKbUm" role="3cqZAp">
+        <node concept="pLAjd" id="6IlUFiwKbUn" role="yd6KS">
+          <property role="pLAjf" value="VK_TAB" />
+          <property role="3hacHL" value="5SFo3Mf0QpD/replace_all" />
+        </node>
+      </node>
+      <node concept="2TK7Tu" id="6IlUFiwKbUo" role="3cqZAp">
+        <property role="2TTd_B" value="F" />
+      </node>
+      <node concept="2HxZob" id="6IlUFiwKbUp" role="3cqZAp">
+        <node concept="1iFQzN" id="6IlUFiwKbUq" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="6IlUFiwKbUr" role="3cqZAp">
+        <node concept="pLAjd" id="6IlUFiwKbUs" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+          <property role="3hacHL" value="5SFo3Mf0QpD/replace_all" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="4WRUqFfV$Ab">
+    <property role="TrG5h" value="_106_CalcRef_EnterDirectReferenceText" />
+    <property role="3YCmrE" value="Enter a namespace-qualified calculation call after = using namespace completion, ::, and callee completion." />
+    <node concept="1qefOq" id="4WRUqFfV$Ac" role="25YQCW">
+      <node concept="2h0jOr" id="4WRUqFfV$Ad" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="4WRUqFfV$Ae" role="2h0jOs">
+          <property role="TrG5h" value="Calcs_106_Enter" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="4Zb4U" id="4WRUqFfV$Af" role="3Z9vGx">
+            <property role="TrG5h" value="F" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          </node>
+          <node concept="8EhU9" id="4WRUqFfV$Ah" role="3Z9vGx">
+            <property role="TrG5h" value="a" />
+            <node concept="1_WVX6" id="4WRUqFfV$Ai" role="2gbwqI">
+              <node concept="LIFWc" id="4WRUqFfV$Aj" role="lGtFl">
+                <property role="ZRATv" value="true" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+                <property role="LIFWd" value="property_value" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="4WRUqFfV$Ak" role="25YQFr">
+      <node concept="2h0jOr" id="4WRUqFfV$Al" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="4WRUqFfV$Am" role="2h0jOs">
+          <property role="TrG5h" value="Calcs_106_Enter" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="4Zb4U" id="4WRUqFfV$An" role="3Z9vGx">
+            <property role="TrG5h" value="F" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          </node>
+          <node concept="8EhU9" id="4WRUqFfV_0c" role="3Z9vGx">
+            <property role="TrG5h" value="a" />
+            <node concept="3koz$G" id="4WRUqFfV_3y" role="2gbwqI">
+              <node concept="AsIwX" id="4WRUqFfV_3_" role="3koz$E">
+                <node concept="AsIwU" id="4WRUqFfV_3w" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfV$An" resolve="F" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="4WRUqFfV$Au" role="LjaKd">
+      <node concept="2TK7Tu" id="4WRUqFfV$Av" role="3cqZAp">
+        <property role="2TTd_B" value="F" />
+      </node>
+      <node concept="2HxZob" id="4WRUqFfV$Aw" role="3cqZAp">
+        <node concept="1iFQzN" id="4WRUqFfV$Ax" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="4WRUqFfV$AD" role="3cqZAp">
+        <node concept="pLAjd" id="4WRUqFfV$AE" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+          <property role="3hacHL" value="5SFo3Mf0QpD/replace_all" />
+        </node>
       </node>
     </node>
   </node>
