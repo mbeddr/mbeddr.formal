@@ -78,6 +78,7 @@
       </concept>
     </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="6353433212862553314" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationDefinition" flags="ng" index="4Zb4U" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
       <concept id="6353433212885160000" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingDefinition" flags="ng" index="66VQo" />
@@ -172,6 +173,9 @@
       <concept id="7267068243734581638" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Type" flags="ngI" index="3eyS6m">
         <property id="4117158836588424503" name="isVariation" index="3b_rGi" />
         <property id="7267068243734581640" name="isAbstract" index="3eyS6o" />
+      </concept>
+      <concept id="15429407285242330" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedCalcRef" flags="ng" index="3koz$G">
+        <child id="15429407285242332" name="qualifiedName" index="3koz$E" />
       </concept>
       <concept id="9009971474269510567" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainEnd" flags="ng" index="3ldkbQ">
         <child id="8400219579968936546" name="chain" index="3nLW_h" />
@@ -5301,6 +5305,135 @@
         <node concept="3iKlGA" id="44cY$c$v3Sy" role="3iKnsn">
           <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="QOfrp2NZR">
+    <property role="TrG5h" value="_106_CalcRef_ResolveQualifiedText" />
+    <property role="3YCmrE" value="resolving the text Calcs::F of a call's callee turns it into two resolved segments (the first one as a namespace)" />
+    <node concept="1qefOq" id="QOfrp2NZS" role="25YQCW">
+      <node concept="2h0jOr" id="QOfrp2NZT" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="QOfrp2NZU" role="2h0jOs">
+          <property role="TrG5h" value="Calcs" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="4Zb4U" id="QOfrp2NZV" role="3Z9vGx">
+            <property role="TrG5h" value="F" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="QOfrp2NZW" role="2h0jOs">
+          <property role="TrG5h" value="Use" />
+          <node concept="8EhU9" id="QOfrp2NZX" role="3Z9vGx">
+            <property role="TrG5h" value="a" />
+            <node concept="3koz$G" id="QOfrp2NZY" role="2gbwqI">
+              <node concept="AsIwX" id="QOfrp2O01" role="3koz$E">
+                <property role="AsIwZ" value="Calcs::F" />
+                <node concept="LIFWc" id="QOfrp2O02" role="lGtFl">
+                  <property role="LIFWd" value="property_text" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="QOfrp2O03" role="25YQFr">
+      <node concept="2h0jOr" id="QOfrp2O04" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="QOfrp2O05" role="2h0jOs">
+          <property role="TrG5h" value="Calcs" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="4Zb4U" id="QOfrp2O06" role="3Z9vGx">
+            <property role="TrG5h" value="F" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="QOfrp2O07" role="2h0jOs">
+          <property role="TrG5h" value="Use" />
+          <node concept="8EhU9" id="QOfrp2O08" role="3Z9vGx">
+            <property role="TrG5h" value="a" />
+            <node concept="3koz$G" id="QOfrp2O09" role="2gbwqI">
+              <node concept="AsIwX" id="QOfrp2O0c" role="3koz$E">
+                <node concept="AsIwU" id="QOfrp2O0M" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrp2O05" resolve="Calcs" />
+                </node>
+                <node concept="AsIwU" id="QOfrp2O1n" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrp2O06" resolve="F" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="QOfrp2O0d" role="LjaKd">
+      <node concept="1MFPAf" id="QOfrp2O2w" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:7vLXn5jHBgS" resolve="ResolveQualifiedNameText" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="1ajCtJ5tXt2">
+    <property role="TrG5h" value="_106_CalcRef_EnterQualifiedText" />
+    <property role="3YCmrE" value="resolving the text Calcs::F of a call's callee turns it into two resolved segments (the first one as a namespace)" />
+    <node concept="1qefOq" id="1ajCtJ5tXt3" role="25YQCW">
+      <node concept="2h0jOr" id="1ajCtJ5tXt4" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="1ajCtJ5tXt5" role="2h0jOs">
+          <property role="TrG5h" value="Calcs" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="4Zb4U" id="1ajCtJ5tXt6" role="3Z9vGx">
+            <property role="TrG5h" value="F" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="1ajCtJ5tXt7" role="2h0jOs">
+          <property role="TrG5h" value="Use" />
+          <node concept="8EhU9" id="1ajCtJ5tXt8" role="3Z9vGx">
+            <property role="TrG5h" value="a" />
+            <node concept="1_WVX6" id="1ajCtJ5u0vU" role="2gbwqI">
+              <node concept="LIFWc" id="1ajCtJ5u0xj" role="lGtFl">
+                <property role="ZRATv" value="true" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+                <property role="LIFWd" value="property_value" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="1ajCtJ5tXtc" role="25YQFr">
+      <node concept="2h0jOr" id="1ajCtJ5tXtd" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="1ajCtJ5tXte" role="2h0jOs">
+          <property role="TrG5h" value="Calcs" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="4Zb4U" id="1ajCtJ5tXtf" role="3Z9vGx">
+            <property role="TrG5h" value="F" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="1ajCtJ5tXtg" role="2h0jOs">
+          <property role="TrG5h" value="Use" />
+          <node concept="8EhU9" id="1ajCtJ5tXth" role="3Z9vGx">
+            <property role="TrG5h" value="a" />
+            <node concept="3koz$G" id="1ajCtJ5tXti" role="2gbwqI">
+              <node concept="AsIwX" id="1ajCtJ5tXtj" role="3koz$E">
+                <node concept="AsIwU" id="1ajCtJ5tXtk" role="AsIwY">
+                  <ref role="AsIwW" node="1ajCtJ5tXte" resolve="Calcs" />
+                </node>
+                <node concept="AsIwU" id="1ajCtJ5VUUK" role="AsIwY" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="1ajCtJ5tXtm" role="LjaKd">
+      <node concept="2TK7Tu" id="1ajCtJ5u0D5" role="3cqZAp">
+        <property role="2TTd_B" value="Calcs ::" />
       </node>
     </node>
   </node>

@@ -290,6 +290,9 @@
       <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
         <property id="284754763133676347" name="expressionText" index="3bnkR9" />
       </concept>
+      <concept id="15429407285242330" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedCalcRef" flags="ng" index="3koz$G">
+        <child id="15429407285242332" name="qualifiedName" index="3koz$E" />
+      </concept>
       <concept id="9009971474163998581" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateActionMember" flags="ng" index="3sYOo$">
         <child id="9009971474163998585" name="action" index="3sYOoC" />
       </concept>
@@ -38897,6 +38900,45 @@
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="1_WVX6" id="7IB8hEmVJRp" role="3IEtzx">
               <property role="1_WVXG" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="QOfrp2TXP">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_040_QualifiedCalleeScope" />
+    <node concept="1qefOq" id="QOfrp2TXQ" role="1SKRRt">
+      <node concept="2h0jOr" id="QOfrp2TXR" role="1qenE9">
+        <property role="TrG5h" value="_040_QualifiedCalleeScope_file" />
+        <node concept="3Z9vzX" id="QOfrp2TXS" role="2h0jOs">
+          <property role="TrG5h" value="Calcs" />
+          <node concept="4Zb4U" id="QOfrp2TXT" role="3Z9vGx">
+            <property role="TrG5h" value="F" />
+          </node>
+          <node concept="3ZUotO" id="QOfrp2TXU" role="3Z9vGx">
+            <property role="TrG5h" value="NotCallable" />
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="QOfrp2TXV" role="2h0jOs">
+          <property role="TrG5h" value="Use" />
+          <node concept="8EhU9" id="QOfrp2TY3" role="3Z9vGx">
+            <property role="TrG5h" value="prefix" />
+            <node concept="3koz$G" id="QOfrp2TY4" role="2gbwqI">
+              <node concept="AsIwX" id="QOfrp2TY7" role="3koz$E">
+                <node concept="AsIwU" id="QOfrp2TY8" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrp2TXS" resolve="Calcs" />
+                </node>
+                <node concept="AsIwU" id="QOfrp2TY9" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrp2TXT" resolve="F" />
+                  <node concept="2rqxmr" id="QOfrp2TYa" role="lGtFl">
+                    <node concept="3KTrbX" id="QOfrp2TZj" role="3KTr4d">
+                      <ref role="3AHY9a" node="QOfrp2TXT" resolve="F" />
+                    </node>
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>
