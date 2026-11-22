@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_H_Capstone.Lesson_01_Add_A_New_Payload)">
+<model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
@@ -121,7 +121,7 @@
     <node concept="3Z9vzX" id="QOfrm8z8h" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrm8z8i" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 1 of Part H, the capstone: add a new payload to the drone, from requirement to architecture. The earlier parts taught one idea each. Here you use several of them together on one small change: the customer wants a camera on the survey drone. You start from the requirement, give the camera a part definition, put it into the drone, connect it to the avionics, and say which part satisfies the requirement. Then you do the same for a gimbal on your own. Roots: _020_starting_point, _030_camera_requirement, _040_camera_architecture, _050_satisfy_the_requirement, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
+        <property role="3HG_t5" value="Lesson 1 of Part I, the capstone: add a new payload to the drone, from requirement to architecture. The earlier parts taught one idea each. Here you use several of them together on one small change: the customer wants a camera on the survey drone. You start from the requirement, give the camera a part definition, put it into the drone, connect it to the avionics, and say which part satisfies the requirement. Then you do the same for a gimbal on your own. Roots: _020_starting_point, _030_camera_requirement, _040_camera_architecture, _050_satisfy_the_requirement, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
         <property role="TrG5h" value="scope" />
       </node>
     </node>

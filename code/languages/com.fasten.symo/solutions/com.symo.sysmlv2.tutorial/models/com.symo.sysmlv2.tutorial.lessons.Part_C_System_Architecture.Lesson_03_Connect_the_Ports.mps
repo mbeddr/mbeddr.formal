@@ -42,8 +42,12 @@
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
+      </concept>
+      <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
+        <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
       <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
         <property id="284754763133676347" name="expressionText" index="3bnkR9" />
@@ -92,7 +96,7 @@
   <node concept="2h0jOr" id="dFZSsh_dDi">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="dFZSsh_dDj" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 3 - Connect the ports (about 30 minutes)&#10;Goal: say which part talks to which, by joining the ports that lesson 2 gave them.&#10;You will learn:&#10;- connect: joins two ports, read as 'from ... to ...'; the connection lives in the part that contains both ends&#10;- reaching a port: a path of names, one per level, for example drone.flightController.telemetryOut&#10;- what fits together: the same port def, one end plain and the other conjugated&#10;- a named connection with its own type: a connection def, and a connection usage that is typed by it&#10;- one of several: a part or port that exists several times is picked by giving the chosen one a name of its own: ref part latch1 : Latch = latches#(1);&#10;Roots in this model:&#10;_020_telemetry_link - the drone reports to the ground station through one connection&#10;_030_named_links - the same link, with a name and a connection def&#10;_040_pick_one - the two latches of the payload bay, each with its own connection&#10;_050_exercise - your turn: the weight sensor&#10;_060_exercise_solution - one possible solution&#10;Next lesson: flows of items between ports." />
+      <property role="3HG_t5" value="Lesson 3 - Connect the ports (about 30 minutes)&#10;Goal: say which part talks to which, by joining the ports that lesson 2 gave them.&#10;You will learn:&#10;- ordered collections: multiplicity specifies how many, while ordered establishes the positions used by #(1), #(2), ...&#10;- connect: joins two ports, read as 'from ... to ...'; the connection lives in the part that contains both ends&#10;- reaching a port: a path of names, one per level, for example drone.flightController.telemetryOut&#10;- what fits together: the same port def, one end plain and the other conjugated&#10;- a named connection with its own type: a connection def, and a connection usage that is typed by it&#10;- one of several: a part or port that exists several times is picked by giving the chosen one a name of its own: ref part latch1 : Latch = latches#(1);&#10;Roots in this model:&#10;_020_telemetry_link - the drone reports to the ground station through one connection&#10;_030_named_links - the same link, with a name and a connection def&#10;_040_pick_one - the two latches of the payload bay, each with its own connection&#10;_050_exercise - your turn: select and connect two ordered weight sensors&#10;_060_exercise_solution - one possible solution&#10;The exercise supplies WeightLink and its supporting definitions to keep the read-and-practice lesson within about 30 minutes. Positional selection and explicit named roles are compared in the review.&#10;&#10;Next lesson: flows of items between ports." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -437,7 +441,7 @@
     <node concept="3Z9vzX" id="dFZSsh_dFs" role="2h0jOs">
       <property role="TrG5h" value="PickOne" />
       <node concept="3HG_t4" id="dFZSsh_dFt" role="3Z9vGx">
-        <property role="3HG_t5" value="The payload bay holds two latches; the flight controller has one release port for each. A connection joins single ports, so each connection must say which latch and which port. In SysML v2 you do that by giving the chosen element a name of its own: a reference usage, written ref, whose value picks the element by its position - #(1) is the first. The connection then uses that name. Positions start at 1." />
+        <property role="3HG_t5" value="The payload bay holds two latches; the flight controller has one release port for each. A connection joins single ports, so each connection must say which latch and which port. In SysML v2 you do that by giving the chosen element a name of its own: a reference usage, written ref, whose value picks the element by its position - #(1) is the first. The connection then uses that name. Positions start at 1. The latches and releaseOut port collections are explicitly ordered. Multiplicity alone says how many, not their order. An index identifies a position in that ordering; it is not a permanent physical identity if the ordering changes. When left and right are engineering roles, separate named part usages can express those roles directly without positional selection." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dFu" role="3Z9vGx">
@@ -483,6 +487,7 @@
         <property role="TrG5h" value="PayloadBay" />
         <node concept="8GF0z" id="dFZSsh_dFJ" role="3w00ZY">
           <property role="TrG5h" value="latches" />
+          <property role="4JrGu" value="true" />
           <node concept="8CKM2" id="dFZSsh_dFK" role="3w00ZT">
             <node concept="AsIwX" id="dFZSsh_dFL" role="1MHwYB">
               <node concept="AsIwU" id="dFZSsh_dFM" role="AsIwY">
@@ -504,6 +509,7 @@
         <node concept="3xZtmn" id="dFZSsh_dFQ" role="3w00ZY">
           <property role="TrG5h" value="releaseOut" />
           <property role="3xZtlG" value="true" />
+          <property role="4JrGu" value="true" />
           <node concept="3xZtmm" id="dFZSsh_dFR" role="3xZtlF">
             <node concept="AsIwX" id="dFZSsh_dFT" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dFU" role="AsIwY">
@@ -645,7 +651,7 @@
     <node concept="3Z9vzX" id="dFZSsh_dGM" role="2h0jOs">
       <property role="TrG5h" value="WeightLinkExercise" />
       <node concept="3HG_t4" id="dFZSsh_dGN" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The definitions below are given. Complete the Drone:&#10;1. Connect the weight sensor to the flight controller. Mind the path: the sensor lives inside the payload bay.&#10;2. Make it a named link: add a connection def WeightLink with a plain and a conjugated end port, and type the connection with it.&#10;Think about which end is plain and which one is conjugated." />
+        <property role="3HG_t5" value="Exercise (about 10 minutes). The payload bay has two weightSensors, and the controller has two weightIn ports. The item, port and WeightLink connection definitions are supplied.&#10;1. Declare both collections ordered so positional selection is intentional.&#10;2. Inside Drone, add reference parts sensor1 and sensor2 typed by WeightSensor, with values payloadBay.weightSensors#(1) and payloadBay.weightSensors#(2).&#10;3. Add reference ports input1 and input2 typed by the conjugate of WeightPort, selecting flightController.weightIn#(1) and #(2).&#10;4. Add named connections firstWeightLink and secondWeightLink, typed by the supplied WeightLink. Connect each sensor reference's weightOut port to the corresponding input reference.&#10;5. Explain what an index means here and why declaring multiplicity two alone does not establish an ordering. When would explicit leftSensor and rightSensor roles be clearer?&#10;&#10;Review: ordering selects positions; the references identify the selected existing elements, and the connections relate their ports." />
         <property role="TrG5h" value="task" />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dGO" role="3Z9vGx">
@@ -692,13 +698,17 @@
       <node concept="3ZUotO" id="dFZSsh_dH4" role="3Z9vGx">
         <property role="TrG5h" value="PayloadBay" />
         <node concept="8GF0z" id="dFZSsh_dH5" role="3w00ZY">
-          <property role="TrG5h" value="weightSensor" />
+          <property role="TrG5h" value="weightSensors" />
           <node concept="8CKM2" id="dFZSsh_dH6" role="3w00ZT">
             <node concept="AsIwX" id="dFZSsh_dH7" role="1MHwYB">
               <node concept="AsIwU" id="dFZSsh_dH8" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dGX" resolve="WeightSensor" />
               </node>
             </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfWH7C" role="3w00ZS">
+            <property role="8EhVr" value="2" />
+            <property role="8EhVk" value="2" />
           </node>
         </node>
       </node>
@@ -716,6 +726,10 @@
                 <ref role="AsIwW" node="dFZSsh_dGQ" resolve="WeightPort" />
               </node>
             </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfWH7D" role="3xZtlE">
+            <property role="8EhVr" value="2" />
+            <property role="8EhVk" value="2" />
           </node>
         </node>
       </node>
@@ -744,6 +758,36 @@
         </node>
         <node concept="2h0jOo" id="dFZSsh_dHq" role="3w00ZY" />
       </node>
+      <node concept="2uUmlJ" id="4WRUqFfWH7E" role="3Z9vGx">
+        <property role="TrG5h" value="WeightLink" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="3xZtmn" id="4WRUqFfWH7F" role="3w00ZY">
+          <property role="3xZtlG" value="false" />
+          <property role="2uUgYw" value="true" />
+          <property role="TrG5h" value="sender" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3xZtmm" id="4WRUqFfWH7G" role="3xZtlF">
+            <node concept="AsIwX" id="4WRUqFfWH7I" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWH7J" role="AsIwY">
+                <ref role="AsIwW" node="dFZSsh_dGQ" resolve="WeightPort" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xZtmn" id="4WRUqFfWH7K" role="3w00ZY">
+          <property role="3xZtlG" value="true" />
+          <property role="2uUgYw" value="true" />
+          <property role="TrG5h" value="receiver" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3xZtmm" id="4WRUqFfWH7L" role="3xZtlF">
+            <node concept="AsIwX" id="4WRUqFfWH7N" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWH7O" role="AsIwY">
+                <ref role="AsIwW" node="dFZSsh_dGQ" resolve="WeightPort" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="2h0jOr" id="dFZSsh_dHr">
@@ -751,7 +795,7 @@
     <node concept="3Z9vzX" id="dFZSsh_dHs" role="2h0jOs">
       <property role="TrG5h" value="WeightLinkSolution" />
       <node concept="3HG_t4" id="dFZSsh_dHt" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The sensor gives out, so its port is the plain one and the controller's is the conjugate. The connection reaches the sensor through the payload bay. WeightLink has the same two ends as the ports it joins." />
+        <property role="3HG_t5" value="One possible solution. weightSensors and weightIn are ordered collections of two elements, with positions starting at one. The typed references select the existing sensors and controller inputs; they do not add sensors or ports. The first and second WeightLink instances connect matching positions. WeightLink is supplied so the exercise concentrates on selection and wiring. If left and right are design roles that must survive reordering, model those roles explicitly instead of relying on an index." />
         <property role="TrG5h" value="note" />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dHu" role="3Z9vGx">
@@ -798,13 +842,18 @@
       <node concept="3ZUotO" id="dFZSsh_dHI" role="3Z9vGx">
         <property role="TrG5h" value="PayloadBay" />
         <node concept="8GF0z" id="dFZSsh_dHJ" role="3w00ZY">
-          <property role="TrG5h" value="weightSensor" />
+          <property role="TrG5h" value="weightSensors" />
+          <property role="4JrGu" value="true" />
           <node concept="8CKM2" id="dFZSsh_dHK" role="3w00ZT">
             <node concept="AsIwX" id="dFZSsh_dHL" role="1MHwYB">
               <node concept="AsIwU" id="dFZSsh_dHM" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dHB" resolve="WeightSensor" />
               </node>
             </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfWH7P" role="3w00ZS">
+            <property role="8EhVr" value="2" />
+            <property role="8EhVk" value="2" />
           </node>
         </node>
       </node>
@@ -816,12 +865,17 @@
         <node concept="3xZtmn" id="dFZSsh_dHP" role="3w00ZY">
           <property role="TrG5h" value="weightIn" />
           <property role="3xZtlG" value="true" />
+          <property role="4JrGu" value="true" />
           <node concept="3xZtmm" id="dFZSsh_dHQ" role="3xZtlF">
             <node concept="AsIwX" id="dFZSsh_dHS" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dHT" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dHw" resolve="WeightPort" />
               </node>
             </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfWH7Q" role="3xZtlE">
+            <property role="8EhVr" value="2" />
+            <property role="8EhVk" value="2" />
           </node>
         </node>
       </node>
@@ -877,31 +931,85 @@
             </node>
           </node>
         </node>
+        <node concept="8GF0z" id="4WRUqFfWH8n" role="3w00ZY">
+          <property role="35c6MN" value="true" />
+          <property role="TrG5h" value="sensor1" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfWH8o" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfWH8p" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfWH8q" role="AsIwY">
+                <ref role="AsIwW" node="dFZSsh_dHB" resolve="WeightSensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWH8r" role="7Qp9p">
+            <property role="3bnkR9" value="payloadBay.weightSensors#(1)" />
+          </node>
+        </node>
+        <node concept="3xZtmn" id="4WRUqFfWH8s" role="3w00ZY">
+          <property role="35c6MN" value="true" />
+          <property role="3xZtlG" value="true" />
+          <property role="TrG5h" value="input1" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3xZtmm" id="4WRUqFfWH8t" role="3xZtlF">
+            <node concept="AsIwX" id="4WRUqFfWH8v" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWH8w" role="AsIwY">
+                <ref role="AsIwW" node="dFZSsh_dHw" resolve="WeightPort" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWH8x" role="7Qp9p">
+            <property role="3bnkR9" value="flightController.weightIn#(1)" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfWH8y" role="3w00ZY">
+          <property role="35c6MN" value="true" />
+          <property role="TrG5h" value="sensor2" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfWH8z" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfWH8$" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfWH8_" role="AsIwY">
+                <ref role="AsIwW" node="dFZSsh_dHB" resolve="WeightSensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWH8A" role="7Qp9p">
+            <property role="3bnkR9" value="payloadBay.weightSensors#(2)" />
+          </node>
+        </node>
+        <node concept="3xZtmn" id="4WRUqFfWH8B" role="3w00ZY">
+          <property role="35c6MN" value="true" />
+          <property role="3xZtlG" value="true" />
+          <property role="TrG5h" value="input2" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3xZtmm" id="4WRUqFfWH8C" role="3xZtlF">
+            <node concept="AsIwX" id="4WRUqFfWH8E" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWH8F" role="AsIwY">
+                <ref role="AsIwW" node="dFZSsh_dHw" resolve="WeightPort" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWH8G" role="7Qp9p">
+            <property role="3bnkR9" value="flightController.weightIn#(2)" />
+          </node>
+        </node>
         <node concept="2uUmlE" id="dFZSsh_dIg" role="3w00ZY">
-          <property role="TrG5h" value="weightLink" />
+          <property role="TrG5h" value="firstWeightLink" />
           <property role="2uUmlw" value="true" />
-          <node concept="2uUmlD" id="dFZSsh_dIl" role="2uUmly">
-            <node concept="3wdj9f" id="dFZSsh_dIm" role="2uUmlA">
-              <property role="3wdj9b" value="payloadBay" />
-              <ref role="3wdj98" node="dFZSsh_dIc" resolve="payloadBay" />
+          <node concept="2uUmlD" id="4WRUqFfWH8H" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWH8I" role="2uUmlA">
+              <property role="3wdj9b" value="sensor1" />
+              <ref role="3wdj98" node="4WRUqFfWH8n" resolve="sensor1" />
             </node>
-            <node concept="3wdj9f" id="dFZSsh_dIn" role="2uUmlA">
-              <property role="3wdj9b" value="weightSensor" />
-              <ref role="3wdj98" node="dFZSsh_dHJ" resolve="weightSensor" />
-            </node>
-            <node concept="3wdj9f" id="dFZSsh_dIo" role="2uUmlA">
+            <node concept="3wdj9f" id="4WRUqFfWH8J" role="2uUmlA">
               <property role="3wdj9b" value="weightOut" />
               <ref role="3wdj98" node="dFZSsh_dHD" resolve="weightOut" />
             </node>
           </node>
-          <node concept="2uUmlD" id="dFZSsh_dIp" role="2uUmlz">
-            <node concept="3wdj9f" id="dFZSsh_dIq" role="2uUmlA">
-              <property role="3wdj9b" value="flightController" />
-              <ref role="3wdj98" node="dFZSsh_dI8" resolve="flightController" />
-            </node>
-            <node concept="3wdj9f" id="dFZSsh_dIr" role="2uUmlA">
-              <property role="3wdj9b" value="weightIn" />
-              <ref role="3wdj98" node="dFZSsh_dHP" resolve="weightIn" />
+          <node concept="2uUmlD" id="4WRUqFfWH8K" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWH8L" role="2uUmlA">
+              <property role="3wdj9b" value="input1" />
+              <ref role="3wdj98" node="4WRUqFfWH8s" resolve="input1" />
             </node>
           </node>
           <node concept="2uUmlC" id="dFZSsh_dIs" role="3w00ZT">
@@ -909,6 +1017,34 @@
               <node concept="AsIwU" id="dFZSsh_dIu" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dHU" resolve="WeightLink" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2uUmlE" id="4WRUqFfWH8M" role="3w00ZY">
+          <property role="TrG5h" value="secondWeightLink" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="2uUmlw" value="true" />
+          <node concept="2uUmlC" id="4WRUqFfWH8R" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfWH8S" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfWH8T" role="AsIwY">
+                <ref role="AsIwW" node="dFZSsh_dHU" resolve="WeightLink" />
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWH8U" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWH8V" role="2uUmlA">
+              <property role="3wdj9b" value="sensor2" />
+              <ref role="3wdj98" node="4WRUqFfWH8y" resolve="sensor2" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWH8W" role="2uUmlA">
+              <property role="3wdj9b" value="weightOut" />
+              <ref role="3wdj98" node="dFZSsh_dHD" resolve="weightOut" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWH8X" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWH8Y" role="2uUmlA">
+              <property role="3wdj9b" value="input2" />
+              <ref role="3wdj98" node="4WRUqFfWH8B" resolve="input2" />
             </node>
           </node>
         </node>

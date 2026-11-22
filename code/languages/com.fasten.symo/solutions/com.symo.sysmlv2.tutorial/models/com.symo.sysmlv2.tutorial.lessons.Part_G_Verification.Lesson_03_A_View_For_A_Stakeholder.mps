@@ -107,7 +107,7 @@
     <node concept="3Z9vzX" id="QOfrm7MFl" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrm7MFm" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 3 of Part G: a view for a stakeholder. A model holds everything: parts, requirements, verification cases. No stakeholder wants to read all of it. A view picks out the elements one stakeholder cares about. In this lesson you declare a viewpoint that names the stakeholder and the concern they have, define a view that exposes the model and keeps only the requirements, and use it for the certification authority. Then you do the same for a verification report on your own. Roots: _020_context, _030_viewpoint, _040_view, _050_exercise and _060_exercise_solution. Time: about 30 minutes." />
+        <property role="3HG_t5" value="Lesson 3 of Part G: a view for a stakeholder. A model holds everything: parts, requirements, verification cases. No stakeholder wants to read all of it. A view picks out the elements one stakeholder cares about. In this lesson you declare a viewpoint that names the stakeholder and the concern they have, define a view that exposes the model and keeps only the requirements, and use it for the certification authority. Then you do the same for a verification report on your own. Roots: _020_context, _030_viewpoint, _040_view, _050_exercise and _060_exercise_solution. Time: about 30 minutes.&#10;&#10;Next lesson: Part H, define permitted alternatives and assemble a valid configuration." />
         <property role="TrG5h" value="scope" />
       </node>
     </node>

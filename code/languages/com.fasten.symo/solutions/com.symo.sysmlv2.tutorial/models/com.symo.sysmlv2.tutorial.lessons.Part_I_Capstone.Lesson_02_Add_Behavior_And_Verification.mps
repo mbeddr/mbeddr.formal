@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:bd92b617-a3e0-4186-9caf-10002013d0d9(com.symo.sysmlv2.tutorial.lessons.Part_H_Capstone.Lesson_02_Add_Behavior_And_Verification)">
+<model ref="r:bd92b617-a3e0-4186-9caf-10002013d0d9(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_02_Add_Behavior_And_Verification)">
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
@@ -126,7 +126,7 @@
     <node concept="3Z9vzX" id="QOfrm8GL9" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrm8GLa" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 2 of Part H, the capstone: add the behavior and the verification of the camera. Lesson 1 gave the survey drone a camera: a requirement, a part, a port and a satisfy. A part that only exists is not yet a part that does something, and a requirement that is only satisfied is not yet checked. In this lesson the camera gets a function, taking a picture, which it performs, and the camera mass requirement gets a verification case that weighs the camera and produces a verdict. Then the campaign puts everything together: the claim, the evidence and the behavior of the drone in one place. After that you do the same for the gimbal on your own. Roots: _020_context, _030_camera_behavior, _040_camera_verification, _050_campaign, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
+        <property role="3HG_t5" value="Lesson 2 of Part I, the capstone: add the behavior and the verification of the camera. Lesson 1 gave the survey drone a camera: a requirement, a part, a port and a satisfy. A part that only exists is not yet a part that does something, and a requirement that is only satisfied is not yet checked. In this lesson the camera gets a function, taking a picture, which it performs, and the camera mass requirement gets a verification case that weighs the camera and produces a verdict. Then the campaign puts everything together: the claim, the evidence and the behavior of the drone in one place. After that you do the same for the gimbal on your own. Roots: _020_context, _030_camera_behavior, _040_camera_verification, _050_campaign, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
         <property role="TrG5h" value="scope" />
       </node>
     </node>

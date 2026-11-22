@@ -23,7 +23,7 @@
   <node concept="2h0jOr" id="7vLXn591F3u">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7vLXn591F3v" role="2h0jOs">
-      <property role="3HG_t5" value="SysML v2 in practice - a tutorial for systems engineers&#10;&#10;Audience: systems engineers with medium experience in SysML v1 who want to learn how to model with SysML v2.&#10;&#10;How it is organised:&#10;- The tutorial is organised by engineering task (requirements, architecture, interactions, ...), not by language feature.&#10;- Each lesson takes about 30 minutes to read and to do its exercise.&#10;- Each lesson is one model with the roots: _010_lesson_scope, the content, an exercise and its solution.&#10;- One running example grows through all lessons: a delivery drone.&#10;- Every lesson model is self-contained.&#10;&#10;The tutorial is structured into parts, with lessons numbered consecutively within each part. Follow the order in _020_curriculum. The curriculum contains 32 lessons, about 16 hours of core study; optional extension material is outside that time budget. The table of contents is in _020_curriculum." />
+      <property role="3HG_t5" value="SysML v2 in practice - a tutorial for systems engineers&#10;&#10;Audience: systems engineers with medium experience in SysML v1 who want to learn how to model with SysML v2.&#10;&#10;How it is organised:&#10;- The tutorial is organised by engineering task (requirements, architecture, interactions, ...), not by language feature.&#10;- Each lesson takes about 30 minutes to read and to do its exercise.&#10;- Each lesson is one model with the roots: _010_lesson_scope, the content, an exercise and its solution.&#10;- One running example grows through all lessons: a delivery drone.&#10;- Every lesson model is self-contained.&#10;&#10;The tutorial is structured into parts, with lessons numbered consecutively within each part. Follow the order in _020_curriculum. The curriculum contains 36 lessons, about 18 hours of core study; optional extension material is outside that time budget. The table of contents is in _020_curriculum.&#10;&#10;Part H brings design variability and configuration choices together across the preceding engineering concerns. Part I concludes with the capstone. Each new lesson includes its own exercise and solution." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -38,11 +38,11 @@
       <property role="TrG5h" value="part_B" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3z" role="2h0jOs">
-      <property role="3HG_t5" value="Part C - System architecture&#10;&#10;Lesson 1: Decompose the system: owned parts and references  [available]&#10;Lesson 2: Give parts ports  [available]&#10;Lesson 3: Connect the ports  [available]&#10;Lesson 4: Define the interface: what flows across  [available]&#10;Lesson 5: Variants of a component: specialization  [available]&#10;Lesson 6: Adapt a part: redefinition  [available]&#10;Lesson 7: Describe subsets of a collection: typing, subsetting and redefinition  [available]&#10;Lesson 8: Organize a larger model: packages and libraries  [available]" />
+      <property role="3HG_t5" value="Part C - System architecture&#10;&#10;Lesson 1: Decompose the system: owned parts and references  [available]&#10;Lesson 2: Give parts ports  [available]&#10;Lesson 3: Connect the ports  [available]&#10;Lesson 4: Define the interface: what flows across  [available]&#10;Lesson 5: Variants of a component: specialization  [available]&#10;Lesson 6: Adapt a part: redefinition  [available]&#10;Lesson 7: Describe subsets of a collection: typing, subsetting and redefinition  [available]&#10;Lesson 8: Organize a larger model: packages and libraries  [available]&#10;Lesson 9: Connect the system boundary to its internals: port bindings and external connections  [available]" />
       <property role="TrG5h" value="part_C" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3$" role="2h0jOs">
-      <property role="3HG_t5" value="Part D - System interactions&#10;&#10;Lesson 1: The system boundary: context and actors  [available]&#10;Lesson 2: What the system is used for: use cases  [available]&#10;Lesson 3: Describe the mission as actions  [available]&#10;Lesson 4: Order the actions: control flow  [available]&#10;Lesson 5: Pass things between actions: item flow  [available]&#10;Lesson 6: Operating modes: states and transitions  [available]&#10;Lesson 7: Reacting to events: triggers and effects  [available]&#10;Lesson 8: Send a command and receive a response: send, accept and interfaces  [available]" />
+      <property role="3HG_t5" value="Part D - System interactions&#10;&#10;Lesson 1: The system boundary: context and actors  [available]&#10;Lesson 2: What the system is used for: use cases  [available]&#10;Lesson 3: Describe the mission as actions  [available]&#10;Lesson 4: Order the actions: control flow  [available]&#10;Lesson 5: Pass things between actions: item flow  [available]&#10;Lesson 6: Operating modes: states and transitions  [available]&#10;Lesson 7: Reacting to events: triggers and effects  [available]&#10;Lesson 8: Send a command and receive a response: send, accept and interfaces  [available]&#10;Lesson 9: Update properties during behavior: initialization and assignment  [available]" />
       <property role="TrG5h" value="part_D" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3_" role="2h0jOs">
@@ -57,9 +57,13 @@
       <property role="3HG_t5" value="Part G - Verification and communication&#10;&#10;Lesson 1: Define how a requirement is verified  [available]&#10;Lesson 2: A verification case end to end  [available]&#10;Lesson 3: A view for a stakeholder  [available]" />
       <property role="TrG5h" value="part_G" />
     </node>
-    <node concept="3HG_t4" id="7vLXn591F3C" role="2h0jOs">
-      <property role="3HG_t5" value="Part H - Capstone&#10;&#10;Lesson 1: Add a new payload: from requirement to architecture  [available]&#10;Lesson 2: Add its behavior and verification  [available]" />
+    <node concept="3HG_t4" id="4WRUqFfWH9Z" role="2h0jOs">
+      <property role="3HG_t5" value="Part H - Variability and system configurations&#10;&#10;Model permitted design alternatives and select compatible configurations across architecture, behavior and analysis. Revisions, baselines and approval workflows are explained as surrounding configuration-management practice.&#10;&#10;Lesson 1: Define permitted alternatives: variation definitions, variant usages and variation points  [available]&#10;Lesson 2: Assemble a valid configuration: selections, compatibility and mass consequences  [available]" />
       <property role="TrG5h" value="part_H" />
+    </node>
+    <node concept="3HG_t4" id="7vLXn591F3C" role="2h0jOs">
+      <property role="3HG_t5" value="Part I - Capstone&#10;&#10;Lesson 1: Add a new payload: from requirement to architecture  [available]&#10;Lesson 2: Add its behavior and verification  [available]" />
+      <property role="TrG5h" value="part_I" />
     </node>
   </node>
 </model>
