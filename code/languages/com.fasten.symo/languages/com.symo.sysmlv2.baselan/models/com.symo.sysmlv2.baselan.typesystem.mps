@@ -7041,5 +7041,67 @@
       <ref role="1YaFvo" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
     </node>
   </node>
+  <node concept="18kY7G" id="4WRUqFfXGd6">
+    <property role="TrG5h" value="check_SysMLv2MetadataUsage_applicability" />
+    <property role="3GE5qa" value="metadata" />
+    <node concept="1YaCAy" id="4WRUqFfXGd7" role="1YuTPh">
+      <property role="TrG5h" value="annotation" />
+      <ref role="1YaFvo" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    </node>
+    <node concept="3clFbS" id="4WRUqFfXGd8" role="18ibNy">
+      <node concept="3clFbJ" id="4WRUqFfXGdc" role="3cqZAp">
+        <node concept="3fqX7Q" id="4WRUqFfXGdd" role="3clFbw">
+          <node concept="2YIFZM" id="4WRUqFfXGde" role="3fr31v">
+            <ref role="1Pybhc" to="5wt7:4WRUqFfWQM5" resolve="MetadataApplicability" />
+            <ref role="37wK5l" to="5wt7:4WRUqFfXr1p" resolve="validAnnotation" />
+            <node concept="1YBJjd" id="4WRUqFfXGdf" role="37wK5m">
+              <ref role="1YBMHb" node="4WRUqFfXGd7" resolve="annotation" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="4WRUqFfXGdg" role="3clFbx">
+          <node concept="2MkqsV" id="4WRUqFfXGdh" role="3cqZAp">
+            <node concept="Xl_RD" id="4WRUqFfXGdi" role="2MkJ7o">
+              <property role="Xl_RC" value="[metadata-applicability] The annotated element does not satisfy this metadata definition's annotatedElement restrictions" />
+            </node>
+            <node concept="1YBJjd" id="4WRUqFfXGdj" role="1urrMF">
+              <ref role="1YBMHb" node="4WRUqFfXGd7" resolve="annotation" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="18kY7G" id="4WRUqFfXGdp">
+    <property role="TrG5h" value="check_SysMLv2PrefixMetadata_applicability" />
+    <property role="3GE5qa" value="metadata" />
+    <node concept="1YaCAy" id="4WRUqFfXGdq" role="1YuTPh">
+      <property role="TrG5h" value="annotation" />
+      <ref role="1YaFvo" to="5rf1:5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+    </node>
+    <node concept="3clFbS" id="4WRUqFfXGdr" role="18ibNy">
+      <node concept="3clFbJ" id="4WRUqFfXGdv" role="3cqZAp">
+        <node concept="3fqX7Q" id="4WRUqFfXGdw" role="3clFbw">
+          <node concept="2YIFZM" id="4WRUqFfXGdx" role="3fr31v">
+            <ref role="1Pybhc" to="5wt7:4WRUqFfWQM5" resolve="MetadataApplicability" />
+            <ref role="37wK5l" to="5wt7:4WRUqFfXr1p" resolve="validAnnotation" />
+            <node concept="1YBJjd" id="4WRUqFfXGdy" role="37wK5m">
+              <ref role="1YBMHb" node="4WRUqFfXGdq" resolve="annotation" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="4WRUqFfXGdz" role="3clFbx">
+          <node concept="2MkqsV" id="4WRUqFfXGd$" role="3cqZAp">
+            <node concept="Xl_RD" id="4WRUqFfXGd_" role="2MkJ7o">
+              <property role="Xl_RC" value="[metadata-applicability] The annotated element does not satisfy this metadata definition's annotatedElement restrictions" />
+            </node>
+            <node concept="1YBJjd" id="4WRUqFfXGdA" role="1urrMF">
+              <ref role="1YBMHb" node="4WRUqFfXGdq" resolve="annotation" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

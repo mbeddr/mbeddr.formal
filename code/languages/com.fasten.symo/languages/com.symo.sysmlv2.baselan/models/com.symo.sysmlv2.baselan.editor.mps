@@ -73,6 +73,7 @@
       <concept id="8478191136883534237" name="jetbrains.mps.lang.editor.structure.IExtensibleSubstituteMenuPart" flags="ngI" index="upBLQ">
         <child id="8478191136883534238" name="features" index="upBLP" />
       </concept>
+      <concept id="1177335944525" name="jetbrains.mps.lang.editor.structure.QueryFunction_SubstituteMenu_SubstituteString" flags="in" index="uGdhv" />
       <concept id="1080736578640" name="jetbrains.mps.lang.editor.structure.BaseEditorComponent" flags="ig" index="2wURMF">
         <child id="1080736633877" name="cellModel" index="2wV5jI" />
       </concept>
@@ -125,6 +126,9 @@
       </concept>
       <concept id="7342352913006985483" name="jetbrains.mps.lang.editor.structure.SubstituteMenuPart_Action" flags="ng" index="3eGOop">
         <child id="8612453216082699922" name="substituteHandler" index="3aKz83" />
+      </concept>
+      <concept id="414384289274424754" name="jetbrains.mps.lang.editor.structure.SubstituteMenuPart_AddConcept" flags="ng" index="3ft5Ry">
+        <reference id="697754674827630451" name="concept" index="4PJHt" />
       </concept>
       <concept id="5692353713941573329" name="jetbrains.mps.lang.editor.structure.QueryFunction_TransformationMenu_ActionLabelText" flags="ig" index="1hCUdq" />
       <concept id="1088013125922" name="jetbrains.mps.lang.editor.structure.CellModel_RefCell" flags="sg" stub="730538219795941030" index="1iCGBv">
@@ -8824,7 +8828,7 @@
                 <node concept="3clFbF" id="5wFVtxyolkf" role="3cqZAp">
                   <node concept="2pJPEk" id="5wFVtxyolkh" role="3clFbG">
                     <node concept="2pJPED" id="5wFVtxyolkj" role="2pJPEn">
-                      <ref role="2pJxaS" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                      <ref role="2pJxaS" to="5rf1:3DMRBeFsYdF" resolve="SysMLv2EmptyLine" />
                     </node>
                   </node>
                 </node>
@@ -11804,6 +11808,67 @@
       </node>
     </node>
     <node concept="2VfDsV" id="6IlUFiuJKO6" role="3ft7WO" />
+  </node>
+  <node concept="3p36aQ" id="5GrCtd8v0Yh">
+    <property role="TrG5h" value="SysMLv2MetadataUsage_SubstituteMenu" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="aqKnT" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    <node concept="3ft5Ry" id="5GrCtd8v0Yi" role="3ft7WO">
+      <ref role="4PJHt" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    </node>
+    <node concept="3eGOop" id="5GrCtd8v0Yj" role="3ft7WO">
+      <ref role="3EoQqy" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+      <node concept="ucgPf" id="5GrCtd8v0Yk" role="3aKz83">
+        <node concept="3clFbS" id="5GrCtd8v0Yl" role="2VODD2">
+          <node concept="3cpWs8" id="5GrCtd8v0Ym" role="3cqZAp">
+            <node concept="3cpWsn" id="5GrCtd8v0Yn" role="3cpWs9">
+              <property role="TrG5h" value="annotation" />
+              <node concept="2ShNRf" id="5GrCtd8v0Yo" role="33vP2m">
+                <node concept="3zrR0B" id="5GrCtd8v0Yp" role="2ShVmc">
+                  <node concept="3Tqbb2" id="5GrCtd8v0Yq" role="3zrR0E">
+                    <ref role="ehGHo" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3Tqbb2" id="5GrCtd8v0Yr" role="1tU5fm">
+                <ref role="ehGHo" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="5GrCtd8v0Ys" role="3cqZAp">
+            <node concept="37vLTI" id="5GrCtd8v0Yt" role="3clFbG">
+              <node concept="2OqwBi" id="5GrCtd8v0Yu" role="37vLTJ">
+                <node concept="37vLTw" id="5GrCtd8v0Yv" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5GrCtd8v0Yn" resolve="annotation" />
+                </node>
+                <node concept="3TrcHB" id="5GrCtd8v0Yw" role="2OqNvi">
+                  <ref role="3TsBF5" to="5rf1:5oZmK$NNeho" resolve="atSign" />
+                </node>
+              </node>
+              <node concept="3clFbT" id="5GrCtd8v0Yx" role="37vLTx">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="3cpWs6" id="5GrCtd8v0Yy" role="3cqZAp">
+            <node concept="37vLTw" id="5GrCtd8v0Yz" role="3cqZAk">
+              <ref role="3cqZAo" node="5GrCtd8v0Yn" resolve="annotation" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="16NfWO" id="5GrCtd8v0Y$" role="upBLP">
+        <node concept="uGdhv" id="5GrCtd8v0Y_" role="16NeZM">
+          <node concept="3clFbS" id="5GrCtd8v0YA" role="2VODD2">
+            <node concept="3cpWs6" id="5GrCtd8v0YB" role="3cqZAp">
+              <node concept="Xl_RD" id="5GrCtd8v0YC" role="3cqZAk">
+                <property role="Xl_RC" value="@" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
 </model>
 
