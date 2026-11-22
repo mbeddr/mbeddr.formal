@@ -1812,8 +1812,30 @@ discussion. Each item says which lesson is blocked or affected.
   `SysMLv2PlainActionUsage`, which ADR 0010 already documents (the keyword form declares a new action,
   `do run` owns a `SysMLv2PerformActionUsage`); the grammar calls both PerformActionUsage, so revisit only
   if the audit of the effect path flags it again.
-- **Calculation invocations (ADR 0025).** Missing: (A) native tests for `SysMLv2QualifiedCalcRef`
-  (importer shapes: simple, qualified, several arguments, nested, operator argument stays text; editor
-  action; textgen), (B) completion/substitute entry to type a call, (C) check that the callee is an
-  invocable calculation and that the argument count matches its parameters, (D) `_100_existing_files`
-  and native baselan suites were not rerun after the change.
+- **Calculation invocations (ADR 0025).** Importer tests exist (`_175_CalcRefExpressionsTest`: no
+  arguments, one, two, nested, operator argument and operator over a call stay text). Missing: (A)
+  editor-action and textgen tests for `SysMLv2QualifiedCalcRef`, (B) completion/substitute entry to type
+  a call, (C) check that the callee is an invocable calculation and that the argument count matches its
+  parameters.
+  **(E) Fixed:** a qualified callee (`Calcs::F(1)`) used to stay text. `SysMLv2QualifiedName.resolveText`
+  adds and resolves one segment at a time, so each segment was the last child while it was resolved and
+  `getScope` gave it `lastSegmentKind()` (invocable calculation) instead of namespace. Now `getScope`
+  also asks `UsageReferencePolicy.hasPendingParts` (text has more parts than segments yet) before treating a
+  segment as last. Covered by `_175.testQualifiedInvocationWithArgument`; `_010_smoke_test` (467),
+  `_100_existing_files` (78) and `succ_baselan_all` (140) pass.
+  Extra tests for (E): `_175.testScopeOfFirstSegmentWhilePartsPending` (mutation-checked: fails if
+  `hasPendingParts` always returns false) and the scope test `_040_QualifiedCalleeScope` (last-segment
+  scope contains only the invocable calculation; the first-segment scope is not asserted there because an
+  exact-set `ScopesTest` would have to list the whole standard library). `_040` is not in the
+  `succ_baselan_all` run configuration; it runs through its own configuration of the same name.
+  **Open:** editor test `_106_CalcRef_ResolveQualifiedText` (invoke intention `ResolveQualifiedNameText` on
+  the callee text `Calcs::F`) FAILS in the test process (text stays, 0 segments), although applying the same
+  intention to the same node in the IDE (`mps_mcp_apply_intention`) resolves it to two segments. Cause
+  unknown; it is not the visibility of Calcs/F. Fix or delete the root.
+  **Open (B):** editor test `_106_CalcRef_EnterQualifiedText` (type `Calcs ::` into an empty attribute value)
+  fails because `SysMLv2QualifiedCalcRef` has no substitute entry, so the literal expression stays. A wrap
+  menu copied from `SysMLv2FeatureReferenceExpression_SubstituteMenu` (wrapping the default menu of
+  `SysMLv2QualifiedNameSegment`) made `_300_Expressions_ReplaceLiteralWithFeatureReference` fail: both wrap
+  menus offer the same typed name, so substitution is ambiguous. The entry needs a disambiguating design
+  (e.g. offer only invocable calculations, or a dedicated trigger). The part was removed again; the empty
+  root `SysMLv2QualifiedCalcRef_SubstituteMenu` is left in the editor model and should be deleted.
