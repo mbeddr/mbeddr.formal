@@ -7,6 +7,9 @@
   <imports />
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
+        <child id="15429407234804233" name="segments" index="3hppFZ" />
+      </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
         <property id="8930763252717678344" name="upper" index="8EhVk" />
@@ -17,11 +20,20 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="4376090928965370542" name="com.symo.sysmlv2.baselan.structure.SysMLv2OccurrenceUsage" flags="ng" index="2hsbOH">
+        <child id="7270937307996101804" name="value" index="7Qp9p" />
+      </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
         <reference id="8642959026948349261" name="target" index="AsIwW" />
       </concept>
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="284754763101489729" name="isReference" index="35c6MN" />
+      </concept>
+      <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
+        <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
       <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
@@ -33,6 +45,10 @@
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
+      </concept>
+      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
+        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
+        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -51,7 +67,7 @@
   <node concept="2h0jOr" id="dFZSseEfO1">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="dFZSseEfO2" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 1 - Decompose the system into subsystems (about 30 minutes)&#10;Goal: describe what the drone is made of, level by level, so that every subsystem can be designed by its own team.&#10;You will learn:&#10;- decomposition: a part def owns part usages, each of them is one component of the system&#10;- the whole and its parts: a part usage inside a part def says 'this system contains such a part'&#10;- how many: several identical parts are one part usage with a multiplicity, for example six propulsion units&#10;- levels: a part's own type can again own parts; the tree goes as deep as the design needs&#10;- inline parts: a component that nobody else reuses is declared inside its owner, without a part def of its own&#10;Roots in this model:&#10;_020_drone_structure - the drone, its subsystems and one more level below the propulsion&#10;_030_inline_parts - the payload bay, whose components are declared inline&#10;_040_exercise - your turn: decompose the ground station&#10;_050_exercise_solution - one possible solution&#10;Next lesson: giving parts ports." />
+      <property role="3HG_t5" value="Lesson 1 - Decompose the system: owned parts and references (about 30 minutes)&#10;&#10;Goal: describe what a system contains and distinguish those owned components from existing things it refers to.&#10;&#10;You will learn:&#10;- decomposition: part usages describe owned components, with another level inside a propulsion unit&#10;- inline parts: a component used only here can be declared directly inside its owner&#10;- ref part: a non-composite reference to an existing part&#10;- identity: the ground station and two pilots can refer to one aircraft, and two aircraft can refer to one charger; using the same type alone does not establish identity&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the combined exercise and 5 minutes for review. Multiplicity is recalled from A2. Some starter components are supplied to keep the exercise focused.&#10;&#10;Roots in this model:&#10;_020_drone_structure - the drone and its subsystems, including motor and propeller inside a propulsion unit&#10;_030_inline_parts - a payload bay with inline components&#10;_030_reference_an_existing_drone - the ground station, primary pilot and backup pilot all reference one aircraft&#10;_040_exercise - decompose the ground station, assign both pilots to the active drone and let two drones reference one depot-owned charger&#10;_050_exercise_solution - one possible solution&#10;&#10;Adding storage to the computer and antennas to the radio is optional, outside the core time box.&#10;&#10;Review: what does the system contain, what does it refer to, and why does sharing a type not imply sharing the same thing?&#10;&#10;Next lesson: C2, give parts ports." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -60,7 +76,7 @@
     <node concept="3Z9vzX" id="dFZSseEfOw" role="2h0jOs">
       <property role="TrG5h" value="DroneStructure" />
       <node concept="3HG_t4" id="dFZSseEfOx" role="3Z9vGx">
-        <property role="3HG_t5" value="Read the model from the bottom: Drone is made of an airframe, a battery, a flight controller, a payload bay and six propulsion units. A PropulsionUnit is again made of a motor and a propeller. Each part def is designed once; the part usages inside Drone say how often and where it is used." />
+        <property role="3HG_t5" value="Read the model from the bottom: Drone contains an airframe, a battery, a flight controller, a payload bay and six propulsion units. Each propulsion unit contains its motor and propeller. These plain part usages describe composition: the component belongs to its containing part. A part definition can be reused, but each composed usage describes components of its own containing system. The reference example in _030_reference_an_existing_drone points to an existing aircraft instead of composing another one." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3ZUotO" id="dFZSseEfOy" role="3Z9vGx">
@@ -219,7 +235,7 @@
     <node concept="3Z9vzX" id="dFZSseEfPq" role="2h0jOs">
       <property role="TrG5h" value="GroundStationExercise" />
       <node concept="3HG_t4" id="dFZSseEfPr" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The drone is operated from a ground station. Complete the model:&#10;1. Give GroundStation four direct subsystems: a controlPanel, a radio, a computer and a powerSupply.&#10;2. The computer is the only part of the ground station with a display and a storage unit: declare them inline inside the computer.&#10;3. The station has two radio antennas: model them as parts of Radio, with a part def Antenna.&#10;Use a part def for every subsystem that another team could reuse." />
+        <property role="3HG_t5" value="Exercise (about 10 minutes). Complete one operating context: an active drone, a reserve drone, a ground station, two pilots and a depot with one shared charger. The definitions and context parts are given. Radio and powerSupply are already composed into GroundStation so you can focus on the remaining decomposition and references.&#10;&#10;1. Add owned controlPanel and computer parts to GroundStation, using the supplied definitions. Give Computer an inline display.&#10;2. Inside the station usage, add ref part supervisedDrone : DroneStructure::Drone = drone. Inside primaryPilot and backupPilot, add ref part assignedDrone of the same type, also bound to drone. Follow _030_reference_an_existing_drone.&#10;3. Inside each of drone and reserveDrone, add ref part charger : Charger [0..1] = depot.sharedCharger. Both aircraft must refer to the same depot-owned charger.&#10;4. Explain the result: how many aircraft and chargers are owned by the context and its depot? Why do the station and pilot roles not add aircraft? What would change if each aircraft instead composed a plain charger part?&#10;&#10;Review: identify an owned component, an inline component and two different roles referring to the same thing.&#10;&#10;Optional, outside the time box: add inline storage to Computer and two antennas to Radio using the supplied Antenna definition." />
         <property role="TrG5h" value="task" />
       </node>
       <node concept="3ZUotO" id="dFZSseEfPs" role="3Z9vGx">
@@ -241,6 +257,136 @@
       <node concept="3ZUotO" id="dFZSseEfPy" role="3Z9vGx">
         <property role="TrG5h" value="GroundStation" />
         <node concept="2h0jOo" id="dFZSseEfPz" role="3w00ZY" />
+        <node concept="8GF0z" id="4WRUqFfVIcb" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="radio" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIcc" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIcd" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIce" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfPv" resolve="Radio" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIcf" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="powerSupply" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIcg" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIch" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIci" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfPu" resolve="PowerSupply" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVGXJ" role="3Z9vGx">
+        <property role="TrG5h" value="OperatingContext" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVGXK" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="drone" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVGXL" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVGXM" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVGXN" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfVGXO" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVGXP" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="station" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVGXQ" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVGXR" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVGXS" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfPy" resolve="GroundStation" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIbU" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="reserveDrone" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIbV" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIbW" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIbX" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfVIbY" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIbZ" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="depot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIc0" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIc1" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIc2" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIbP" resolve="Depot" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIc3" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="primaryPilot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIc4" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIc5" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIc6" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIbN" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIc7" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="backupPilot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIc8" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIc9" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIca" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIbN" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVIbO" role="3Z9vGx">
+        <property role="TrG5h" value="Charger" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVIbN" role="3Z9vGx">
+        <property role="TrG5h" value="Operator" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVIbP" role="3Z9vGx">
+        <property role="TrG5h" value="Depot" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVIbQ" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="sharedCharger" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIbR" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIbS" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIbT" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIbO" resolve="Charger" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
     </node>
   </node>
@@ -249,7 +395,7 @@
     <node concept="3Z9vzX" id="dFZSseEfQ1" role="2h0jOs">
       <property role="TrG5h" value="GroundStationSolution" />
       <node concept="3HG_t4" id="dFZSseEfQ2" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. Antenna is a part def because it is reused; display and storage exist only inside the computer, so they are declared inline." />
+        <property role="3HG_t5" value="One possible solution. GroundStation owns controlPanel, radio, computer and powerSupply, and Computer.display is inline. OperatingContext owns two aircraft: drone and reserveDrone. The station and both pilots all reference drone, so their roles introduce no additional aircraft. Depot owns one sharedCharger; both aircraft reference that charger. The charger references have multiplicity 0..1, and each bound value here selects the one depot-owned charger. Sharing a type describes a common kind; binding the references to the same existing part establishes shared identity. Radio.antennas and Computer.storage show the optional decomposition additions." />
         <property role="TrG5h" value="note" />
       </node>
       <node concept="3ZUotO" id="dFZSseEfQ3" role="3Z9vGx">
@@ -330,6 +476,368 @@
             </node>
           </node>
         </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVGXT" role="3Z9vGx">
+        <property role="TrG5h" value="OperatingContext" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVGXU" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="drone" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVGXV" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVGXW" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVGXX" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfVGXY" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVIdx" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="charger" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVIdy" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVIdz" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVId$" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVIcO" resolve="Charger" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVId_" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVIdA" role="3hppFZ">
+                <property role="3wdj9b" value="depot" />
+                <ref role="3wdj98" node="4WRUqFfVId7" resolve="depot" />
+              </node>
+              <node concept="3wdj9f" id="4WRUqFfVIdB" role="3hppFZ">
+                <property role="3wdj9b" value="sharedCharger" />
+                <ref role="3wdj98" node="4WRUqFfVIcQ" resolve="sharedCharger" />
+              </node>
+            </node>
+            <node concept="8EhVq" id="4WRUqFfVIdC" role="3w00ZS">
+              <property role="8EhVr" value="0" />
+              <property role="8EhVk" value="1" />
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVGXZ" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="station" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVGY0" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVGY1" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVGY2" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfQg" resolve="GroundStation" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVGY3" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="supervisedDrone" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVGY4" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVGY5" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVGY6" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVGY7" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVGY8" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVGY9" role="3hppFZ">
+                <property role="3wdj9b" value="drone" />
+                <ref role="3wdj98" node="4WRUqFfVGXU" resolve="drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIcU" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="reserveDrone" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIcV" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIcW" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIcX" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfVIcY" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVIcZ" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="charger" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVId0" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVId1" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVId2" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVIcO" resolve="Charger" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVId3" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVId4" role="3hppFZ">
+                <property role="3wdj9b" value="depot" />
+                <ref role="3wdj98" to=":^" resolve="depot" />
+              </node>
+              <node concept="3wdj9f" id="4WRUqFfVId5" role="3hppFZ">
+                <property role="3wdj9b" value="sharedCharger" />
+                <ref role="3wdj98" to=":^" resolve="sharedCharger" />
+              </node>
+            </node>
+            <node concept="8EhVq" id="4WRUqFfVId6" role="3w00ZS">
+              <property role="8EhVr" value="0" />
+              <property role="8EhVk" value="1" />
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVId7" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="depot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVId8" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVId9" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIda" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIcP" resolve="Depot" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIdb" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="primaryPilot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIdc" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIdd" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIde" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIcN" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVIdf" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="assignedDrone" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVIdg" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVIdh" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVIdi" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVIdj" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVIdk" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVIdl" role="3hppFZ">
+                <property role="3wdj9b" value="drone" />
+                <ref role="3wdj98" node="4WRUqFfVGXU" resolve="drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIdm" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="backupPilot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIdn" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIdo" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIdp" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIcN" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVIdq" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="assignedDrone" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVIdr" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVIds" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVIdt" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVIdu" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVIdv" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVIdw" role="3hppFZ">
+                <property role="3wdj9b" value="drone" />
+                <ref role="3wdj98" node="4WRUqFfVGXU" resolve="drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVIcN" role="3Z9vGx">
+        <property role="TrG5h" value="Operator" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVIcO" role="3Z9vGx">
+        <property role="TrG5h" value="Charger" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVIcP" role="3Z9vGx">
+        <property role="TrG5h" value="Depot" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVIcQ" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="sharedCharger" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIcR" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIcS" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIcT" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIcO" resolve="Charger" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="4WRUqFfVGXp">
+    <property role="TrG5h" value="_030_reference_an_existing_drone" />
+    <node concept="3Z9vzX" id="4WRUqFfVGXq" role="2h0jOs">
+      <property role="TrG5h" value="DroneReferences" />
+      <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      <node concept="3HG_t4" id="4WRUqFfVGXr" role="3Z9vGx">
+        <property role="3HG_t5" value="The operating context owns one drone, a ground station and two operators. The drone has the structure defined in DroneStructure; a qualified name reuses that definition from _020. The station supervises the drone, and primaryPilot and backupPilot are both assigned to that same aircraft. Each ref part role is declared inside its containing usage and bound with = drone to the aircraft already owned by the context. These three references do not add any aircraft." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVGXs" role="3Z9vGx">
+        <property role="TrG5h" value="GroundStation" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVIbs" role="3Z9vGx">
+        <property role="TrG5h" value="Operator" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVGXt" role="3Z9vGx">
+        <property role="TrG5h" value="OperatingContext" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVGXu" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="drone" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVGXv" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVGXw" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVGXx" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfVGXy" role="AsIwY">
+                <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVGXz" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="station" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVGX$" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVGX_" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVGXA" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGXs" resolve="GroundStation" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVGXB" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="supervisedDrone" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVGXC" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVGXD" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVGXE" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVGXF" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVGXG" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVGXH" role="3hppFZ">
+                <property role="3wdj9b" value="drone" />
+                <ref role="3wdj98" node="4WRUqFfVGXu" resolve="drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIbt" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="primaryPilot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIbu" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIbv" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIbw" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIbs" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVIbx" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="assignedDrone" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVIby" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVIbz" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVIb$" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVIb_" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVIbA" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVIbB" role="3hppFZ">
+                <property role="3wdj9b" value="drone" />
+                <ref role="3wdj98" node="4WRUqFfVGXu" resolve="drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVIbC" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="backupPilot" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVIbD" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVIbE" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVIbF" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVIbs" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="4WRUqFfVIbG" role="8GFem">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="assignedDrone" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="8CKM2" id="4WRUqFfVIbH" role="3w00ZT">
+              <node concept="AsIwX" id="4WRUqFfVIbI" role="1MHwYB">
+                <node concept="AsIwU" id="4WRUqFfVIbJ" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOw" resolve="DroneStructure" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVIbK" role="AsIwY">
+                  <ref role="AsIwW" node="dFZSseEfOU" resolve="Drone" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfVIbL" role="7Qp9p">
+              <node concept="3wdj9f" id="4WRUqFfVIbM" role="3hppFZ">
+                <property role="3wdj9b" value="drone" />
+                <ref role="3wdj98" node="4WRUqFfVGXu" resolve="drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="4WRUqFfVGXI" role="3Z9vGx">
+        <property role="3HG_t5" value="drone, station.supervisedDrone, primaryPilot.assignedDrone and backupPilot.assignedDrone all denote the same aircraft, with the same battery and propulsion units. DroneStructure::Drone specifies the kind; = drone identifies the existing aircraft. Using the same type alone does not establish identity. The context composes the drone, station and operators; the reference roles identify things outside their containing parts. A reference alone does not create a communication link or send commands; ports and connections follow in the next lessons." />
+        <property role="TrG5h" value="review" />
       </node>
     </node>
   </node>

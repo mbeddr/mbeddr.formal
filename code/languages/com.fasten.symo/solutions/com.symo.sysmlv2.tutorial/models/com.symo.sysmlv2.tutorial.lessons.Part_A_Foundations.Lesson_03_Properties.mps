@@ -9,6 +9,11 @@
   </imports>
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
+      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
+      <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
+        <child id="15429407234804233" name="segments" index="3hppFZ" />
+      </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
@@ -24,6 +29,9 @@
         <child id="8930763252717678371" name="content" index="8EhVZ" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
@@ -76,7 +84,7 @@
   <node concept="2h0jOr" id="7vLXn5aNGFc">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7vLXn5aNGLx" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 3 - Properties: attributes with values and units (about 30 minutes)&#10;Goal: describe a part by its measurable properties, such as mass and flight time, using the SysML v2 system library.&#10;You will learn:&#10;- the system library: ready-made packages that ship with SysML v2 - ISQ (kinds of quantity such as MassValue, LengthValue, DurationValue; declared in its sub-package ISQBase and made available through ISQ) and SI (units such as kg, m, min)&#10;- attribute usage: a property of a part, for example attribute mass : ISQBase::MassValue = 2.5 [kg]&#10;- default value: default = 30 [min] is a starting value that may be changed later&#10;- attribute def: your own kind of value, for things the library does not offer, built from library attributes&#10;Roots in this model:&#10;_020_system_library - a short tour of the library and how to import it&#10;_030_drone_properties - Battery and Drone with properties, and a new attribute def&#10;_040_exercise - your turn: properties for a hexacopter&#10;_050_exercise_solution - one possible solution&#10;Next lesson: stating a requirement." />
+      <property role="3HG_t5" value="Lesson 3 - Properties: quantities and enumerated choices (about 30 minutes)&#10;&#10;Goal: give parts measurable properties and describe a choice from a fixed set of values.&#10;&#10;You will learn:&#10;- library quantity kinds from ISQ and units from SI, for example MassValue and kg&#10;- attribute values with = and overridable defaults with default =&#10;- enum def for a fixed vocabulary, enum members, and values such as PayloadKind::camera&#10;- an enumerated attribute describes a choice; a behavioral state describes activity and transitions (Part D)&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the quantity and enumeration models, 10 minutes for the exercise, 5 minutes for review.&#10;&#10;Roots in this model:&#10;_020_system_library - quantity kinds, units and imports&#10;_030_drone_properties - no value, bound value and default value; CargoBayDimensions is optional reading&#10;_035_choose_a_payload - define and use an enumeration&#10;_040_exercise - your turn: quantities and a payload choice for a hexacopter&#10;_050_exercise_solution - one possible solution&#10;&#10;For the first pass, read Battery and Drone in _030; the structured CargoBayDimensions attribute definition is optional extension material and is outside the time box. A default = is a default binding, not an imperative initialization; initialization and state changes are separate language mechanisms.&#10;&#10;Next lesson: B1, stating a requirement." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -85,8 +93,9 @@
     <node concept="3Z9vzX" id="7vLXn5baoTJ" role="2h0jOs">
       <property role="TrG5h" value="SystemLibraryTour" />
       <node concept="3Z0THl" id="7vLXn5baoTK" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="7vLXn5l0cUQ" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cUR" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
@@ -94,8 +103,9 @@
         </node>
       </node>
       <node concept="3Z0THl" id="7vLXn5baoTM" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="7vLXn5l0cUS" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cUT" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
@@ -136,8 +146,9 @@
     <node concept="3Z9vzX" id="7vLXn5baoTb" role="2h0jOs">
       <property role="TrG5h" value="DroneProperties" />
       <node concept="3Z0THl" id="7vLXn5baoTc" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="7vLXn5l0cUU" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cUV" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
@@ -145,8 +156,9 @@
         </node>
       </node>
       <node concept="3Z0THl" id="7vLXn5baoTe" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="7vLXn5l0cUW" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cUX" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
@@ -155,13 +167,13 @@
       </node>
       <node concept="2h0jOo" id="7vLXn5bapGc" role="3Z9vGx" />
       <node concept="3HG_t4" id="7vLXn5baoTg" role="3Z9vGx">
-        <property role="3HG_t5" value="Compare the three ways to give a property: no value (just the kind), a fixed value with =, a default value with default =. The cargo bay needs a kind of value that the library does not offer, so it gets its own attribute def made from library attributes." />
+        <property role="3HG_t5" value="Compare no value (only a kind), a bound value with =, and an overridable default with default =. Focus on Battery and the mass and maxFlightTime of Drone. Optional extension: CargoBayDimensions shows a structured attribute definition built from three library quantity kinds; cargoBay uses it. You can skip that definition on the first pass to leave time for enumerations in _035_choose_a_payload." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="8EhVW" id="7vLXn5baoTh" role="3Z9vGx">
         <property role="TrG5h" value="CargoBayDimensions" />
         <node concept="3HG_t4" id="7vLXn5baoTi" role="8EhVZ">
-          <property role="3HG_t5" value="Our own attribute def. It is built from library kinds of value: three lengths." />
+          <property role="3HG_t5" value="Optional extension outside the 30-minute core: our own attribute definition built from three library lengths." />
           <property role="TrG5h" value="dimsDoc" />
         </node>
         <node concept="8EhU9" id="7vLXn5baoTj" role="8EhVZ">
@@ -315,8 +327,9 @@
     <node concept="3Z9vzX" id="7vLXn5aNGLJ" role="2h0jOs">
       <property role="TrG5h" value="HexacopterExercise" />
       <node concept="3Z0THl" id="7vLXn5aNGLK" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="7vLXn5l0cUY" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cUZ" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
@@ -324,8 +337,9 @@
         </node>
       </node>
       <node concept="3Z0THl" id="7vLXn5aNGLM" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="7vLXn5l0cV0" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cV1" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
@@ -333,12 +347,44 @@
         </node>
       </node>
       <node concept="3HG_t4" id="7vLXn5aNGLO" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). Complete the model, using kinds of value from ISQ and units from SI:&#10;1. Give Propeller a diameter of 0.25 m and a mass of 0.012 kg.&#10;2. Give Hexacopter a mass of 3.4 kg and a default maxFlightTime of 25 min.&#10;3. Give Hexacopter six propellers (multiplicity from lesson 2).&#10;4. The hexacopter also needs a payload capacity of 1.2 kg. Find a suitable kind of value in ISQ." />
+        <property role="3HG_t5" value="Exercise (about 10 minutes). Propeller is completed as a reference example so there is time for one measured property and one enumerated choice. Complete Hexacopter:&#10;1. Give it a mass of 3.4 kg and a default maxFlightTime of 25 min. Give it six propellers.&#10;2. Add a payloadCapacity of 1.2 kg, choosing a suitable quantity kind from ISQ.&#10;3. In HexacopterExercise declare enum def PayloadKind with the values parcel and camera. Give Hexacopter an attribute payloadKind typed by PayloadKind and default it to PayloadKind::parcel.&#10;4. Explain why payloadKind is an enumeration, while flying and landing are better modeled as behavioral states when transitions and actions matter.&#10;Review: identify a quantity kind, a unit, an enumeration definition and an enumerated value in your model." />
         <property role="TrG5h" value="task" />
       </node>
       <node concept="3ZUotO" id="7vLXn5aNGLP" role="3Z9vGx">
         <property role="TrG5h" value="Propeller" />
         <node concept="2h0jOo" id="7vLXn5aNGLQ" role="3w00ZY" />
+        <node concept="8EhU9" id="4WRUqFfVGjb" role="3w00ZY">
+          <property role="TrG5h" value="diameter" />
+          <node concept="8EhVB" id="4WRUqFfVGjc" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfVGje" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGjf" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfVGjg" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJ1" resolve="LengthValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfVGjh" role="2gbwqI">
+            <property role="3bnkR9" value="0.25 [m]" />
+          </node>
+        </node>
+        <node concept="8EhU9" id="4WRUqFfVGji" role="3w00ZY">
+          <property role="TrG5h" value="mass" />
+          <node concept="8EhVB" id="4WRUqFfVGjj" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfVGjl" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGjm" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfVGjn" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfVGjo" role="2gbwqI">
+            <property role="3bnkR9" value="0.012 [kg]" />
+          </node>
+        </node>
       </node>
       <node concept="3ZUotO" id="7vLXn5aNGLR" role="3Z9vGx">
         <property role="TrG5h" value="Hexacopter" />
@@ -351,9 +397,9 @@
     <node concept="3Z9vzX" id="7vLXn5baoU8" role="2h0jOs">
       <property role="TrG5h" value="HexacopterSolution" />
       <node concept="3Z0THl" id="7vLXn5baoU9" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="false" />
+        <property role="3d8W_J" value="true" />
         <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="7vLXn5l0cV2" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cV3" role="AsIwY">
@@ -362,8 +408,9 @@
         </node>
       </node>
       <node concept="3Z0THl" id="7vLXn5baoUb" role="3Z9vGx">
-        <property role="3d8W_D" value="true" />
+        <property role="3d8W_D" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="7vLXn5l0cV4" role="AsIwy">
           <node concept="AsIwU" id="7vLXn5l0cV5" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
@@ -371,7 +418,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="7vLXn5baoUd" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. MassValue also serves for capacity: it is a mass the drone can carry." />
+        <property role="3HG_t5" value="One possible solution. MassValue also serves for payload capacity: capacity is a mass the drone can carry. PayloadKind restricts the design choice to parcel or camera, and payloadKind defaults to parcel. This value alone says nothing about the sequence of operating modes; Part D introduces states and transitions." />
         <property role="TrG5h" value="note" />
       </node>
       <node concept="3ZUotO" id="7vLXn5baoUe" role="3Z9vGx">
@@ -474,6 +521,125 @@
             <property role="8EhVk" value="6" />
           </node>
         </node>
+        <node concept="8EhU9" id="4WRUqFfVGjs" role="3w00ZY">
+          <property role="4kQGg" value="true" />
+          <property role="TrG5h" value="payloadKind" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfVGjt" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfVGjv" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGjw" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGjp" resolve="PayloadKind" />
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="4WRUqFfVGjx" role="2gbwqI">
+            <node concept="fooMJ" id="4WRUqFfVGjy" role="3hppFZ">
+              <node concept="AsIwX" id="4WRUqFfVGjA" role="fooMH">
+                <node concept="AsIwU" id="4WRUqFfVGjB" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVGjp" resolve="PayloadKind" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVGjC" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVGjq" resolve="parcel" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="0AGBL" id="4WRUqFfVGjp" role="3Z9vGx">
+        <property role="TrG5h" value="PayloadKind" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="0AGBM" id="4WRUqFfVGjq" role="8EhVZ">
+          <property role="TrG5h" value="parcel" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        </node>
+        <node concept="0AGBM" id="4WRUqFfVGjr" role="8EhVZ">
+          <property role="TrG5h" value="camera" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="4WRUqFfVGiC">
+    <property role="TrG5h" value="_035_choose_a_payload" />
+    <node concept="3Z9vzX" id="4WRUqFfVGiD" role="2h0jOs">
+      <property role="TrG5h" value="PayloadChoices" />
+      <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      <node concept="3HG_t4" id="4WRUqFfVGiE" role="3Z9vGx">
+        <property role="3HG_t5" value="A payload kind has a fixed set of allowed values, so define an enumeration rather than using strings such as &quot;camera&quot;. enum def PayloadKind declares the kind; parcel and camera are its enumerated values. A value is qualified by the definition: PayloadKind::camera. This follows the definition/usage idea from A1. A quantity measures how much; an enumeration selects one value from a vocabulary. Neither introduces a new physical part." />
+        <property role="TrG5h" value="note" />
+      </node>
+      <node concept="0AGBL" id="4WRUqFfVGiF" role="3Z9vGx">
+        <property role="TrG5h" value="PayloadKind" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="0AGBM" id="4WRUqFfVGiG" role="8EhVZ">
+          <property role="TrG5h" value="parcel" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        </node>
+        <node concept="0AGBM" id="4WRUqFfVGiH" role="8EhVZ">
+          <property role="TrG5h" value="camera" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVGiI" role="3Z9vGx">
+        <property role="TrG5h" value="DeliveryDrone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8EhU9" id="4WRUqFfVGiJ" role="3w00ZY">
+          <property role="4kQGg" value="true" />
+          <property role="TrG5h" value="payloadKind" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfVGiK" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfVGiM" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGiN" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGiF" resolve="PayloadKind" />
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="4WRUqFfVGiO" role="2gbwqI">
+            <node concept="fooMJ" id="4WRUqFfVGiP" role="3hppFZ">
+              <node concept="AsIwX" id="4WRUqFfVGiT" role="fooMH">
+                <node concept="AsIwU" id="4WRUqFfVGiU" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVGiF" resolve="PayloadKind" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVGiV" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVGiG" resolve="parcel" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVGiW" role="3Z9vGx">
+        <property role="TrG5h" value="InspectionDrone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8EhU9" id="4WRUqFfVGiX" role="3w00ZY">
+          <property role="4kQGg" value="false" />
+          <property role="TrG5h" value="payloadKind" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfVGiY" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfVGj0" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGj1" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGiF" resolve="PayloadKind" />
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="4WRUqFfVGj2" role="2gbwqI">
+            <node concept="fooMJ" id="4WRUqFfVGj3" role="3hppFZ">
+              <node concept="AsIwX" id="4WRUqFfVGj7" role="fooMH">
+                <node concept="AsIwU" id="4WRUqFfVGj8" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVGiF" resolve="PayloadKind" />
+                </node>
+                <node concept="AsIwU" id="4WRUqFfVGj9" role="AsIwY">
+                  <ref role="AsIwW" node="4WRUqFfVGiH" resolve="camera" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="4WRUqFfVGja" role="3Z9vGx">
+        <property role="3HG_t5" value="DeliveryDrone defaults to parcel; InspectionDrone binds its payloadKind to camera. In a later requirement or decision you can compare this property with PayloadKind::camera. This classifies a design choice. It does not describe switching between operating modes, entry actions or transitions: those are behavioral states in D6. Review: why would the string &quot;camrea&quot; be harder to detect than selecting a value from PayloadKind?" />
+        <property role="TrG5h" value="reviewNote" />
       </node>
     </node>
   </node>

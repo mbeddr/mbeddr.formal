@@ -5,7 +5,7 @@
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
   </languages>
   <imports>
-    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
+    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
   </imports>
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
@@ -16,13 +16,22 @@
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
+        <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
         <child id="8930763252717678425" name="types" index="8EhU5" />
         <child id="4376090928945101101" name="value" index="2gbwqI" />
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="4376090928952104928" name="com.symo.sysmlv2.baselan.structure.SysMLv2BindingUsage" flags="ng" index="2ghixz" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
+        <child id="717440187291777390" name="source" index="2uUmly" />
+        <child id="717440187291777391" name="target" index="2uUmlz" />
+      </concept>
+      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD">
+        <child id="717440187291777386" name="chain" index="2uUmlA" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -36,7 +45,6 @@
       <concept id="6353433212932081532" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationUsage" flags="ng" index="SPUE$" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
         <child id="6353433212932081537" name="types" index="SPUDp" />
-        <child id="6353433212932081538" name="content" index="SPUDq" />
       </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159902" name="content" index="66U86" />
@@ -94,7 +102,7 @@
   <node concept="2h0jOr" id="QOfrlWa8D">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="QOfrlWa8E" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 1 - Compute a value: a calculation (about 30 minutes)&#10;Goal: write down how a value is derived from other values once, so that every part and every analysis computes it in the same way.&#10;You will learn:&#10;- calc def: a named computation with in parameters (the inputs), a return parameter (the result) with the expression that computes it&#10;- the expression after = on the return parameter says how the result follows from the inputs&#10;- invoking a calculation: TotalMass(a, b, c) used as the value of an attribute&#10;- calc: a calculation usage inside a part, with its inputs bound to values of that part&#10;- a calculation can use another calculation in the expression of its return parameter&#10;- the calculation states the rule; evaluating it is a later step&#10;Roots in this model:&#10;_020_drone_masses - a drone and the masses it is built from&#10;_030_calculation - the calculation definition TotalMass&#10;_040_using_calculation - invoke it as an attribute value, and use a calc usage&#10;_050_nested_calculation - a calculation that uses another calculation&#10;_060_exercise - your turn: the flight range of the drone&#10;_070_exercise_solution - one possible solution&#10;Next lesson: see the curriculum." />
+      <property role="3HG_t5" value="Lesson 1 - Compute a value and bind its inputs (about 30 minutes)&#10;&#10;Goal: define reusable engineering calculations, combine them through nested calls, and connect their inputs to a design.&#10;&#10;You will learn:&#10;- calc def with typed in parameters and a return value&#10;- a nested calculation: LoadedMass reuses TotalMass and adds cargo mass&#10;- direct invocation and a named calc usage as two forms of applying the same rule&#10;- explicit bind statements that equate design properties with calculation inputs, and the shorter parameter-value form using =&#10;- referring to the result of the named calculation usage&#10;&#10;Time box: 5 minutes for the engineering problem, 10 minutes for the connected mass example, 10 minutes for one exercise covering nesting and binding, and 5 minutes for review. Quantity kinds and units are recalled from A3.&#10;&#10;Roots in this model:&#10;_020_drone_masses - component masses and the carried parcel&#10;_030_calculation - the reusable TotalMass definition&#10;_040_nested_calculation - LoadedMass calls TotalMass&#10;_050_using_calculation - direct invocation and explicit input bindings for LoadedMass&#10;_060_exercise - finish a nested range calculation and bind its inputs&#10;_070_exercise_solution - one possible solution&#10;&#10;Arithmetic expressions are represented as text in this implementation. Use the worked numbers for a manual check; this lesson does not run an evaluator.&#10;&#10;Next lesson: F2, apply a mass budget and bind constraint inputs." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -121,7 +129,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWa8L" role="3Z9vGx">
-        <property role="3HG_t5" value="The starting point: a drone that is built from an airframe, a battery and a payload. Every part has a mass, but nothing yet says how the mass of the whole drone follows from the masses of its parts. That rule is what a calculation expresses." />
+        <property role="3HG_t5" value="The drone contains an airframe, a battery and payload hardware. Their masses are 1.2 kg, 0.6 kg and 0.5 kg. The payload part is the empty hardware, not the carried parcel. Drone.cargoMass records the parcel separately as 0.4 kg. TotalMass will add the three component masses; LoadedMass will reuse that calculation and include the parcel. This separates a reusable rule from the properties of the design that supplies its inputs." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3ZUotO" id="QOfrlWa8M" role="3Z9vGx">
@@ -211,6 +219,24 @@
                 <ref role="AsIwW" node="QOfrlWa8W" resolve="Payload" />
               </node>
             </node>
+          </node>
+        </node>
+        <node concept="8EhU9" id="4WRUqFfWi9n" role="3w00ZY">
+          <property role="4kQGg" value="false" />
+          <property role="TrG5h" value="cargoMass" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfWi9o" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfWi9q" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWi9r" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWi9s" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWi9t" role="2gbwqI">
+            <property role="3bnkR9" value="0.4 [kg]" />
           </node>
         </node>
       </node>
@@ -309,7 +335,7 @@
     </node>
   </node>
   <node concept="2h0jOr" id="QOfrlWa9z">
-    <property role="TrG5h" value="_040_using_calculation" />
+    <property role="TrG5h" value="_050_using_calculation" />
     <node concept="3Z9vzX" id="QOfrlWa9$" role="2h0jOs">
       <property role="TrG5h" value="UsingCalculation" />
       <node concept="3Z0THl" id="QOfrlWa9_" role="3Z9vGx">
@@ -349,7 +375,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWa9H" role="3Z9vGx">
-        <property role="3HG_t5" value="Two ways to use a calculation. First, invoke it: TotalMass(...) is an expression whose value is the return value, so it can be the value of an attribute. Second, a calc usage: it is typed by the calculation definition and owned by a part, and its inputs are bound to values of that part. The invocation is the short form for a result you need once; the calc usage gives the computation a name that other parts of the model can refer to. Its result is the return parameter total inherited from TotalMass, read as massCalculation.total." />
+        <property role="3HG_t5" value="Two forms apply the same nested rule. DroneWithMass invokes LoadedMass directly as the value of takeOffMass. DroneWithCalculation gives the computation a name, massCalculation, and uses explicit bind statements to equate each design property with an input. Its result is massCalculation.loaded. Both forms give 2.7 kg for this example.&#10;&#10;bind airframe.mass = massCalculation.airframeMass states equality of the values, with compatible types and multiplicities. It has no transfer direction or execution order. The parameter-value shorthand in a calculation body, such as in airframeMass = airframe.mass, expresses the corresponding input binding more compactly. An item flow instead describes a transfer.&#10;&#10;The calculation states the rule; the bindings identify its inputs. Arithmetic expressions are kept as text in this implementation, so review the small numbers by hand rather than expecting the editor to evaluate them." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3ZUotO" id="QOfrlWa9I" role="3Z9vGx">
@@ -373,40 +399,49 @@
               </node>
             </node>
           </node>
-          <node concept="3koz$G" id="QOfrlWa9O" role="2gbwqI">
-            <node concept="AsIwX" id="QOfrlWa9R" role="3koz$E">
-              <node concept="AsIwU" id="QOfrlWace" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlWa9i" resolve="TotalMass" />
+          <node concept="3koz$G" id="4WRUqFfWi9u" role="2gbwqI">
+            <node concept="AsIwX" id="4WRUqFfWi9x" role="3koz$E">
+              <node concept="AsIwU" id="4WRUqFfWi9y" role="AsIwY">
+                <ref role="AsIwW" node="QOfrlWaat" resolve="NestedCalculation" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWi9z" role="AsIwY">
+                <ref role="AsIwW" node="QOfrlWaa_" resolve="LoadedMass" />
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrlWa9S" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWa9T" role="3hppFZ">
+            <node concept="8d1xg" id="4WRUqFfWi9$" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWi9_" role="3hppFZ">
                 <property role="3wdj9b" value="airframe" />
                 <ref role="3wdj98" node="QOfrlWa92" resolve="airframe" />
               </node>
-              <node concept="3wdj9f" id="QOfrlWa9U" role="3hppFZ">
+              <node concept="3wdj9f" id="4WRUqFfWi9A" role="3hppFZ">
                 <property role="3wdj9b" value="mass" />
                 <ref role="3wdj98" node="QOfrlWa8N" resolve="mass" />
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrlWa9V" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWa9W" role="3hppFZ">
+            <node concept="8d1xg" id="4WRUqFfWi9B" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWi9C" role="3hppFZ">
                 <property role="3wdj9b" value="battery" />
                 <ref role="3wdj98" node="QOfrlWa95" resolve="battery" />
               </node>
-              <node concept="3wdj9f" id="QOfrlWa9X" role="3hppFZ">
+              <node concept="3wdj9f" id="4WRUqFfWi9D" role="3hppFZ">
                 <property role="3wdj9b" value="mass" />
                 <ref role="3wdj98" node="QOfrlWa8S" resolve="mass" />
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrlWa9Y" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWa9Z" role="3hppFZ">
+            <node concept="8d1xg" id="4WRUqFfWi9E" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWi9F" role="3hppFZ">
                 <property role="3wdj9b" value="payload" />
                 <ref role="3wdj98" node="QOfrlWa98" resolve="payload" />
               </node>
-              <node concept="3wdj9f" id="QOfrlWaa0" role="3hppFZ">
+              <node concept="3wdj9f" id="4WRUqFfWi9G" role="3hppFZ">
                 <property role="3wdj9b" value="mass" />
                 <ref role="3wdj98" node="QOfrlWa8X" resolve="mass" />
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfWi9H" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWi9I" role="3hppFZ">
+                <property role="3wdj9b" value="cargoMass" />
+                <ref role="3wdj98" node="4WRUqFfWi9n" resolve="cargoMass" />
               </node>
             </node>
           </node>
@@ -423,56 +458,102 @@
         </node>
         <node concept="SPUE$" id="QOfrlWaa4" role="3w00ZY">
           <property role="TrG5h" value="massCalculation" />
-          <node concept="35c6Ng" id="QOfrlWaa5" role="SPUDp">
-            <node concept="AsIwX" id="QOfrlWaa6" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlWacg" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlWa9i" resolve="TotalMass" />
+          <node concept="35c6Ng" id="4WRUqFfWi9J" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWi9L" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWi9M" role="AsIwY">
+                <ref role="AsIwW" node="QOfrlWaat" resolve="NestedCalculation" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWi9N" role="AsIwY">
+                <ref role="AsIwW" node="QOfrlWaa_" resolve="LoadedMass" />
               </node>
             </node>
           </node>
-          <node concept="35c6Nh" id="QOfrlWaa7" role="SPUDq">
-            <property role="TrG5h" value="airframeMass" />
-            <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlWaa8" role="35c6Nr" />
-            <node concept="8d1xg" id="QOfrlWaa9" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlWaaa" role="3hppFZ">
-                <property role="3wdj9b" value="airframe" />
-                <ref role="3wdj98" node="QOfrlWa92" resolve="airframe" />
-              </node>
-              <node concept="3wdj9f" id="QOfrlWaab" role="3hppFZ">
-                <property role="3wdj9b" value="mass" />
-                <ref role="3wdj98" node="QOfrlWa8N" resolve="mass" />
-              </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWi9O" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWi9T" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWi9U" role="2uUmlA">
+              <property role="3wdj9b" value="airframe" />
+              <ref role="3wdj98" node="QOfrlWa92" resolve="airframe" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWi9V" role="2uUmlA">
+              <property role="3wdj9b" value="mass" />
+              <ref role="3wdj98" node="QOfrlWa8N" resolve="mass" />
             </node>
           </node>
-          <node concept="35c6Nh" id="QOfrlWaac" role="SPUDq">
-            <property role="TrG5h" value="batteryMass" />
-            <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlWaad" role="35c6Nr" />
-            <node concept="8d1xg" id="QOfrlWaae" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlWaaf" role="3hppFZ">
-                <property role="3wdj9b" value="battery" />
-                <ref role="3wdj98" node="QOfrlWa95" resolve="battery" />
-              </node>
-              <node concept="3wdj9f" id="QOfrlWaag" role="3hppFZ">
-                <property role="3wdj9b" value="mass" />
-                <ref role="3wdj98" node="QOfrlWa8S" resolve="mass" />
-              </node>
+          <node concept="2uUmlD" id="4WRUqFfWi9W" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWi9X" role="2uUmlA">
+              <property role="3wdj9b" value="massCalculation" />
+              <ref role="3wdj98" node="QOfrlWaa4" resolve="massCalculation" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWi9Y" role="2uUmlA">
+              <property role="3wdj9b" value="airframeMass" />
+              <ref role="3wdj98" node="QOfrlWaaA" resolve="airframeMass" />
             </node>
           </node>
-          <node concept="35c6Nh" id="QOfrlWaah" role="SPUDq">
-            <property role="TrG5h" value="payloadMass" />
-            <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlWaai" role="35c6Nr" />
-            <node concept="8d1xg" id="QOfrlWaaj" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlWaak" role="3hppFZ">
-                <property role="3wdj9b" value="payload" />
-                <ref role="3wdj98" node="QOfrlWa98" resolve="payload" />
-              </node>
-              <node concept="3wdj9f" id="QOfrlWaal" role="3hppFZ">
-                <property role="3wdj9b" value="mass" />
-                <ref role="3wdj98" node="QOfrlWa8X" resolve="mass" />
-              </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWi9Z" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWia4" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWia5" role="2uUmlA">
+              <property role="3wdj9b" value="battery" />
+              <ref role="3wdj98" node="QOfrlWa95" resolve="battery" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWia6" role="2uUmlA">
+              <property role="3wdj9b" value="mass" />
+              <ref role="3wdj98" node="QOfrlWa8S" resolve="mass" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWia7" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWia8" role="2uUmlA">
+              <property role="3wdj9b" value="massCalculation" />
+              <ref role="3wdj98" node="QOfrlWaa4" resolve="massCalculation" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWia9" role="2uUmlA">
+              <property role="3wdj9b" value="batteryMass" />
+              <ref role="3wdj98" node="QOfrlWaaE" resolve="batteryMass" />
+            </node>
+          </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWiaa" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWiaf" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWiag" role="2uUmlA">
+              <property role="3wdj9b" value="payload" />
+              <ref role="3wdj98" node="QOfrlWa98" resolve="payload" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWiah" role="2uUmlA">
+              <property role="3wdj9b" value="mass" />
+              <ref role="3wdj98" node="QOfrlWa8X" resolve="mass" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWiai" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWiaj" role="2uUmlA">
+              <property role="3wdj9b" value="massCalculation" />
+              <ref role="3wdj98" node="QOfrlWaa4" resolve="massCalculation" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWiak" role="2uUmlA">
+              <property role="3wdj9b" value="payloadMass" />
+              <ref role="3wdj98" node="QOfrlWaaI" resolve="payloadMass" />
+            </node>
+          </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWial" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWiaq" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWiar" role="2uUmlA">
+              <property role="3wdj9b" value="cargoMass" />
+              <ref role="3wdj98" node="4WRUqFfWi9n" resolve="cargoMass" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWias" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWiat" role="2uUmlA">
+              <property role="3wdj9b" value="massCalculation" />
+              <ref role="3wdj98" node="QOfrlWaa4" resolve="massCalculation" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWiau" role="2uUmlA">
+              <property role="3wdj9b" value="cargoMass" />
+              <ref role="3wdj98" node="QOfrlWaaM" resolve="cargoMass" />
             </node>
           </node>
         </node>
@@ -488,14 +569,14 @@
               </node>
             </node>
           </node>
-          <node concept="8d1xg" id="QOfrlWaap" role="2gbwqI">
-            <node concept="3wdj9f" id="QOfrlWaaq" role="3hppFZ">
+          <node concept="8d1xg" id="4WRUqFfWiav" role="2gbwqI">
+            <node concept="3wdj9f" id="4WRUqFfWiaw" role="3hppFZ">
               <property role="3wdj9b" value="massCalculation" />
               <ref role="3wdj98" node="QOfrlWaa4" resolve="massCalculation" />
             </node>
-            <node concept="3wdj9f" id="QOfrlWaar" role="3hppFZ">
-              <property role="3wdj9b" value="total" />
-              <ref role="3wdj98" node="QOfrlWa9v" resolve="total" />
+            <node concept="3wdj9f" id="4WRUqFfWiax" role="3hppFZ">
+              <property role="3wdj9b" value="loaded" />
+              <ref role="3wdj98" node="QOfrlWaaQ" resolve="loaded" />
             </node>
           </node>
         </node>
@@ -503,7 +584,7 @@
     </node>
   </node>
   <node concept="2h0jOr" id="QOfrlWaas">
-    <property role="TrG5h" value="_050_nested_calculation" />
+    <property role="TrG5h" value="_040_nested_calculation" />
     <node concept="3Z9vzX" id="QOfrlWaat" role="2h0jOs">
       <property role="TrG5h" value="NestedCalculation" />
       <node concept="3Z0THl" id="QOfrlWaau" role="3Z9vGx">
@@ -534,7 +615,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWaa$" role="3Z9vGx">
-        <property role="3HG_t5" value="A calculation can call another calculation in the expression of its return parameter. LoadedMass adds the mass of the cargo carried to the mass of the drone. The sum of the parts is not repeated: TotalMass is invoked instead. If the rule for the total changes, it changes in one place." />
+        <property role="3HG_t5" value="LoadedMass calls TotalMass in its return expression and adds cargoMass. This is a nested calculation: the existing component-mass rule is reused instead of writing the sum again. The four inputs keep LoadedMass independent of any particular drone. With the values in _020, TotalMass gives 2.3 kg and LoadedMass gives 2.7 kg. Keep these two rules together as you follow the direct invocation and the named calculation usage in _050_using_calculation." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="4Zb4U" id="QOfrlWaa_" role="3Z9vGx">
@@ -623,7 +704,7 @@
     <node concept="3Z9vzX" id="QOfrlWaaV" role="2h0jOs">
       <property role="TrG5h" value="CalculationExercise" />
       <node concept="3HG_t4" id="QOfrlWaaW" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). A drone flies at a constant cruise speed. Its range is the distance it covers in its maximum flight time.&#10;1. Write the calculation definition FlightRange with two in parameters, speed and flightTime, and a return parameter range. Its value is speed * flightTime.&#10;2. Give the drone an attribute range whose value is FlightRange invoked with its own cruiseSpeed and maxFlightTime.&#10;Use ISQSpaceTime::SpeedValue, ISQBase::DurationValue and ISQBase::LengthValue as the types." />
+        <property role="3HG_t5" value="Exercise (about 10 minutes). Plan the range available after keeping a five-minute time reserve. FlightRange is supplied, as are the inputs and usableTime property of MissionRange. The drone properties are also supplied so you can focus on nesting and binding.&#10;&#10;1. Complete the return value of MissionRange by invoking FlightRange with speed and usableTime. Read its supplied usableTime expression: flightTime - reserveTime.&#10;2. Inside Drone, add a calc usage rangeCalculation typed by MissionRange.&#10;3. Use three explicit bind statements: cruiseSpeed = rangeCalculation.speed, maxFlightTime = rangeCalculation.flightTime, and reserveTime = rangeCalculation.reserveTime.&#10;4. Add an attribute range typed by ISQBase::LengthValue whose value is rangeCalculation.range.&#10;5. Check the numbers by hand: speed is 15 m/s, flight time 1500 s and reserve time 300 s. Explain where the nested call is, what each binding equates, and why the range differs from using all 1500 seconds.&#10;&#10;Review: identify a calculation definition, a nested invocation, a named calculation usage, an explicit binding and its result. All five belong to the core exercise." />
         <property role="TrG5h" value="task" />
       </node>
       <node concept="3Z0THl" id="QOfrlWaaX" role="3Z9vGx">
@@ -641,6 +722,143 @@
         <node concept="AsIwX" id="QOfrlWab0" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWacx" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+          </node>
+        </node>
+      </node>
+      <node concept="4Zb4U" id="4WRUqFfWiay" role="3Z9vGx">
+        <property role="TrG5h" value="FlightRange" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="35c6Nh" id="4WRUqFfWiaz" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="speed" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWia$" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWiaA" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWiaB" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5z$U" resolve="ISQSpaceTime" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWiaC" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5zGs" resolve="SpeedValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWiaD" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWiaE" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="flightTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWiaF" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWiaH" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWiaI" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWiaJ" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWiaK" role="35c6Nr" />
+        </node>
+        <node concept="4Zb4V" id="4WRUqFfWiaL" role="66U86">
+          <property role="TrG5h" value="range" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWiaM" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWiaO" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWiaP" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWiaQ" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJ1" resolve="LengthValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWiaR" role="34b1dU">
+            <property role="3bnkR9" value="speed * flightTime" />
+          </node>
+        </node>
+      </node>
+      <node concept="4Zb4U" id="4WRUqFfWiaS" role="3Z9vGx">
+        <property role="TrG5h" value="MissionRange" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="35c6Nh" id="4WRUqFfWiaT" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="speed" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWiaU" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWiaW" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWiaX" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5z$U" resolve="ISQSpaceTime" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWiaY" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5zGs" resolve="SpeedValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWiaZ" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWib0" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="flightTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWib1" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWib3" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWib4" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWib5" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWib6" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWib7" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="reserveTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWib8" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWiba" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibb" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibc" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWibd" role="35c6Nr" />
+        </node>
+        <node concept="8EhU9" id="4WRUqFfWibe" role="66U86">
+          <property role="4kQGg" value="false" />
+          <property role="TrG5h" value="usableTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfWibf" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfWibh" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibi" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibj" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWibk" role="2gbwqI">
+            <property role="3bnkR9" value="flightTime - reserveTime" />
+          </node>
+        </node>
+        <node concept="4Zb4V" id="4WRUqFfWibl" role="66U86">
+          <property role="TrG5h" value="range" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWibm" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWibo" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibp" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibq" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJ1" resolve="LengthValue" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -678,6 +896,24 @@
             <property role="3bnkR9" value="1500 [s]" />
           </node>
         </node>
+        <node concept="8EhU9" id="4WRUqFfWibr" role="3w00ZY">
+          <property role="4kQGg" value="false" />
+          <property role="TrG5h" value="reserveTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfWibs" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfWibu" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibv" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibw" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWibx" role="2gbwqI">
+            <property role="3bnkR9" value="300 [s]" />
+          </node>
+        </node>
       </node>
     </node>
   </node>
@@ -686,7 +922,7 @@
     <node concept="3Z9vzX" id="QOfrlWabb" role="2h0jOs">
       <property role="TrG5h" value="CalculationSolution" />
       <node concept="3HG_t4" id="QOfrlWabc" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. FlightRange is a calculation definition: the two inputs are in parameters, the distance is the return parameter and the rule is the expression after =. The drone invokes it with its own attributes as arguments, so the range is always derived from the speed and the flight time and cannot disagree with them." />
+        <property role="3HG_t5" value="One possible solution. FlightRange is the reusable distance rule. MissionRange first derives usableTime from flightTime minus reserveTime, then invokes FlightRange(speed, usableTime) in its return value. The named rangeCalculation uses MissionRange; its three inputs are equated to the drone properties by explicit bindings, and range reads rangeCalculation.range. The usable time is 1500 s - 300 s = 1200 s, so the mission range is 15 m/s * 1200 s = 18000 m, or 18 km. Nested calculation and input binding are both part of this exercise; no evaluator is run here." />
         <property role="TrG5h" value="solution" />
       </node>
       <node concept="3Z0THl" id="QOfrlWabd" role="3Z9vGx">
@@ -756,6 +992,109 @@
           </node>
         </node>
       </node>
+      <node concept="4Zb4U" id="4WRUqFfWiby" role="3Z9vGx">
+        <property role="TrG5h" value="MissionRange" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="35c6Nh" id="4WRUqFfWibz" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="speed" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWib$" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWibA" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibB" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5z$U" resolve="ISQSpaceTime" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibC" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5zGs" resolve="SpeedValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWibD" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWibE" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="flightTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWibF" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWibH" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibI" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibJ" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWibK" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWibL" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="reserveTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWibM" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWibO" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibP" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibQ" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWibR" role="35c6Nr" />
+        </node>
+        <node concept="8EhU9" id="4WRUqFfWibS" role="66U86">
+          <property role="4kQGg" value="false" />
+          <property role="TrG5h" value="usableTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfWibT" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfWibV" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWibW" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWibX" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWibY" role="2gbwqI">
+            <property role="3bnkR9" value="flightTime - reserveTime" />
+          </node>
+        </node>
+        <node concept="4Zb4V" id="4WRUqFfWibZ" role="66U86">
+          <property role="TrG5h" value="range" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWic0" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWic2" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWic3" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWic4" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJ1" resolve="LengthValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3koz$G" id="4WRUqFfWic5" role="34b1dU">
+            <node concept="AsIwX" id="4WRUqFfWic8" role="3koz$E">
+              <node concept="AsIwU" id="4WRUqFfWic9" role="AsIwY">
+                <ref role="AsIwW" node="QOfrlWabh" resolve="FlightRange" />
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfWica" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWicb" role="3hppFZ">
+                <property role="3wdj9b" value="speed" />
+                <ref role="3wdj98" node="4WRUqFfWibz" resolve="speed" />
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfWicc" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWicd" role="3hppFZ">
+                <property role="3wdj9b" value="usableTime" />
+                <ref role="3wdj98" node="4WRUqFfWibS" resolve="usableTime" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
       <node concept="3ZUotO" id="QOfrlWabu" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="8EhU9" id="QOfrlWabv" role="3w00ZY">
@@ -790,6 +1129,92 @@
             <property role="3bnkR9" value="1500 [s]" />
           </node>
         </node>
+        <node concept="8EhU9" id="4WRUqFfWice" role="3w00ZY">
+          <property role="4kQGg" value="false" />
+          <property role="TrG5h" value="reserveTime" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfWicf" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfWich" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWici" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWicj" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWick" role="2gbwqI">
+            <property role="3bnkR9" value="300 [s]" />
+          </node>
+        </node>
+        <node concept="SPUE$" id="4WRUqFfWicl" role="3w00ZY">
+          <property role="TrG5h" value="rangeCalculation" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWicm" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWico" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWicp" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfWiby" resolve="MissionRange" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWicq" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWicv" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWicw" role="2uUmlA">
+              <property role="3wdj9b" value="cruiseSpeed" />
+              <ref role="3wdj98" node="QOfrlWabv" resolve="cruiseSpeed" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWicx" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWicy" role="2uUmlA">
+              <property role="3wdj9b" value="rangeCalculation" />
+              <ref role="3wdj98" node="4WRUqFfWicl" resolve="rangeCalculation" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWicz" role="2uUmlA">
+              <property role="3wdj9b" value="speed" />
+              <ref role="3wdj98" node="4WRUqFfWibz" resolve="speed" />
+            </node>
+          </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWic$" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWicD" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWicE" role="2uUmlA">
+              <property role="3wdj9b" value="maxFlightTime" />
+              <ref role="3wdj98" node="QOfrlWabz" resolve="maxFlightTime" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWicF" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWicG" role="2uUmlA">
+              <property role="3wdj9b" value="rangeCalculation" />
+              <ref role="3wdj98" node="4WRUqFfWicl" resolve="rangeCalculation" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWicH" role="2uUmlA">
+              <property role="3wdj9b" value="flightTime" />
+              <ref role="3wdj98" node="4WRUqFfWibE" resolve="flightTime" />
+            </node>
+          </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWicI" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWicN" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWicO" role="2uUmlA">
+              <property role="3wdj9b" value="reserveTime" />
+              <ref role="3wdj98" node="4WRUqFfWice" resolve="reserveTime" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWicP" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWicQ" role="2uUmlA">
+              <property role="3wdj9b" value="rangeCalculation" />
+              <ref role="3wdj98" node="4WRUqFfWicl" resolve="rangeCalculation" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWicR" role="2uUmlA">
+              <property role="3wdj9b" value="reserveTime" />
+              <ref role="3wdj98" node="4WRUqFfWibL" resolve="reserveTime" />
+            </node>
+          </node>
+        </node>
         <node concept="8EhU9" id="QOfrlWabB" role="3w00ZY">
           <property role="TrG5h" value="range" />
           <node concept="8EhVB" id="QOfrlWabC" role="8EhU5">
@@ -802,23 +1227,14 @@
               </node>
             </node>
           </node>
-          <node concept="3koz$G" id="QOfrlWabE" role="2gbwqI">
-            <node concept="AsIwX" id="QOfrlWabH" role="3koz$E">
-              <node concept="AsIwU" id="QOfrlWacO" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlWabh" resolve="FlightRange" />
-              </node>
+          <node concept="8d1xg" id="4WRUqFfWicS" role="2gbwqI">
+            <node concept="3wdj9f" id="4WRUqFfWicT" role="3hppFZ">
+              <property role="3wdj9b" value="rangeCalculation" />
+              <ref role="3wdj98" node="4WRUqFfWicl" resolve="rangeCalculation" />
             </node>
-            <node concept="8d1xg" id="QOfrlWabI" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWabJ" role="3hppFZ">
-                <property role="3wdj9b" value="cruiseSpeed" />
-                <ref role="3wdj98" node="QOfrlWabv" resolve="cruiseSpeed" />
-              </node>
-            </node>
-            <node concept="8d1xg" id="QOfrlWabK" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWabL" role="3hppFZ">
-                <property role="3wdj9b" value="maxFlightTime" />
-                <ref role="3wdj98" node="QOfrlWabz" resolve="maxFlightTime" />
-              </node>
+            <node concept="3wdj9f" id="4WRUqFfWicU" role="3hppFZ">
+              <property role="3wdj9b" value="range" />
+              <ref role="3wdj98" node="4WRUqFfWibZ" resolve="range" />
             </node>
           </node>
         </node>

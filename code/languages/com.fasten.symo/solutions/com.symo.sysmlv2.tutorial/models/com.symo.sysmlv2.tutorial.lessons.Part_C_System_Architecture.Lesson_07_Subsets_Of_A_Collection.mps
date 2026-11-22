@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model ref="r:d541d1a3-718b-402a-b7d3-8dd259d07a3c(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_07_Subsets_Of_A_Collection)">
+  <persistence version="9" />
+  <languages>
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
+  </languages>
+  <imports>
+    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+  </imports>
+  <registry>
+    <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
+      <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
+        <property id="8930763252717678344" name="upper" index="8EhVk" />
+        <property id="8930763252717678343" name="lower" index="8EhVr" />
+      </concept>
+      <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
+        <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <reference id="8642959026948349261" name="target" index="AsIwW" />
+      </concept>
+      <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
+        <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="284754763101489729" name="isReference" index="35c6MN" />
+        <child id="7140692429575677858" name="subsets" index="3wdj9c" />
+        <child id="7140692429575677859" name="redefines" index="3wdj9d" />
+      </concept>
+      <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
+        <property id="4527860999823451881" name="visibility" index="3815tZ" />
+      </concept>
+      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
+        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
+      </concept>
+      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
+        <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
+        <child id="7140692429574298135" name="types" index="3w00ZT" />
+      </concept>
+      <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
+        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
+        <child id="7140692429574298128" name="content" index="3w00ZY" />
+      </concept>
+      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
+        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
+        <reference id="7140692429575677862" name="usage" index="3wdj98" />
+      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
+        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      </concept>
+      <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
+        <child id="4430087627523173912" name="content" index="3Z9vGx" />
+      </concept>
+      <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
+    </language>
+    <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+        <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+  </registry>
+  <node concept="2h0jOr" id="4WRUqFfVFRh">
+    <property role="TrG5h" value="_010_lesson_scope" />
+    <node concept="3HG_t4" id="4WRUqFfVFRi" role="2h0jOs">
+      <property role="3HG_t5" value="Lesson 7 - Describe subsets of a collection (about 30 minutes)&#10;&#10;Goal: describe engineering roles within one collection without duplicating its members.&#10;&#10;Before you start: C5 specialization and C6 redefinition. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- type a usage with :&#10;- subset another usage with :&gt; (subsets)&#10;- distinguish definition specialization from usage subsetting&#10;- redefine an inherited collection with :&gt;&gt; and a narrower multiplicity&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_sensor_roles - a collection and two subsets of its sensors&#10;_030_specialize_the_collection - type, subset and redefinition compared&#10;_040_exercise - your turn: propulsion roles&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: C8, organize a larger model." />
+      <property role="TrG5h" value="scope" />
+    </node>
+  </node>
+  <node concept="2h0jOr" id="4WRUqFfVFRj">
+    <property role="TrG5h" value="_020_sensor_roles" />
+    <node concept="3Z9vzX" id="4WRUqFfVFRk" role="2h0jOs">
+      <property role="TrG5h" value="DroneSensorSubsets" />
+      <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      <node concept="3HG_t4" id="4WRUqFfVFRl" role="3Z9vGx">
+        <property role="3HG_t5" value="Every navigation sensor and every payload sensor belongs to sensors. : NavigationSensor gives a role its type; :&gt; sensors says that its values are also values of the larger role. The subsets do not add another copy of each sensor. The model does not say that these two subsets exhaust sensors or are disjoint. Here their unrelated role names do not imply either property; add constraints if the design needs them." />
+        <property role="TrG5h" value="note" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRm" role="3Z9vGx">
+        <property role="TrG5h" value="Sensor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRn" role="3Z9vGx">
+        <property role="TrG5h" value="NavigationSensor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFRo" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFRp" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFRq" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFRm" resolve="Sensor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRr" role="3Z9vGx">
+        <property role="TrG5h" value="PayloadSensor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFRs" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFRt" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFRu" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFRm" resolve="Sensor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRv" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVFRw" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="sensors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFRx" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFRy" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFRz" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRm" resolve="Sensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFR$" role="3w00ZS">
+            <property role="8EhVr" value="0" />
+            <property role="8EhVk" value="*" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVFR_" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="navigationSensors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFRA" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFRB" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFRC" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRn" resolve="NavigationSensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFRD" role="3w00ZS">
+            <property role="8EhVr" value="2" />
+            <property role="8EhVk" value="2" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFRE" role="3wdj9c">
+            <property role="3wdj9b" value="sensors" />
+            <ref role="3wdj98" node="4WRUqFfVFRw" resolve="sensors" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVFRF" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="payloadSensors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFRG" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFRH" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFRI" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRr" resolve="PayloadSensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFRJ" role="3w00ZS">
+            <property role="8EhVr" value="1" />
+            <property role="8EhVk" value="1" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFRK" role="3wdj9c">
+            <property role="3wdj9b" value="sensors" />
+            <ref role="3wdj98" node="4WRUqFfVFRw" resolve="sensors" />
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="4WRUqFfVFRL" role="3Z9vGx">
+        <property role="3HG_t5" value="Read part navigationSensors : NavigationSensor [2] :&gt; sensors as two navigation sensors that are members of sensors. By contrast, two unrelated part usages with the same type do not establish membership in the same collection. This is a useful v2 way to describe a whole collection and the engineering roles of its members." />
+        <property role="TrG5h" value="reviewNote" />
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="4WRUqFfVFRM">
+    <property role="TrG5h" value="_030_specialize_the_collection" />
+    <node concept="3Z9vzX" id="4WRUqFfVFRN" role="2h0jOs">
+      <property role="TrG5h" value="SensorSpecialization" />
+      <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      <node concept="3HG_t4" id="4WRUqFfVFRO" role="3Z9vGx">
+        <property role="3HG_t5" value="The same :&gt; symbol has two jobs: on a definition it specializes a kind; on a usage it subsets another usage. NavigationSensor :&gt; Sensor is about types. navigationSensors :&gt; sensors is about values of roles. :&gt;&gt; is a redefinition: it specializes an inherited role in place. SurveyDrone narrows the inherited sensors multiplicity to three; it does not declare a second independent collection." />
+        <property role="TrG5h" value="note" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRP" role="3Z9vGx">
+        <property role="TrG5h" value="Sensor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRQ" role="3Z9vGx">
+        <property role="TrG5h" value="NavigationSensor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFRR" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFRS" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFRT" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFRP" resolve="Sensor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRU" role="3Z9vGx">
+        <property role="TrG5h" value="PayloadSensor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFRV" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFRW" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFRX" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFRP" resolve="Sensor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFRY" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVFRZ" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="sensors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFS0" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFS1" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFS2" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRP" resolve="Sensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFS3" role="3w00ZS">
+            <property role="8EhVr" value="0" />
+            <property role="8EhVk" value="*" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVFS4" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="navigationSensors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFS5" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFS6" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFS7" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRQ" resolve="NavigationSensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFS8" role="3w00ZS">
+            <property role="8EhVr" value="2" />
+            <property role="8EhVk" value="2" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFS9" role="3wdj9c">
+            <property role="3wdj9b" value="sensors" />
+            <ref role="3wdj98" node="4WRUqFfVFRZ" resolve="sensors" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVFSa" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="payloadSensors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFSb" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFSc" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFSd" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRU" resolve="PayloadSensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFSe" role="3w00ZS">
+            <property role="8EhVr" value="1" />
+            <property role="8EhVk" value="1" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFSf" role="3wdj9c">
+            <property role="3wdj9b" value="sensors" />
+            <ref role="3wdj98" node="4WRUqFfVFRZ" resolve="sensors" />
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSg" role="3Z9vGx">
+        <property role="TrG5h" value="SurveyDrone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVFSh" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="sensors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFSi" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFSj" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFSk" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRP" resolve="Sensor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFSl" role="3w00ZS">
+            <property role="8EhVr" value="3" />
+            <property role="8EhVk" value="3" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFSm" role="3wdj9d">
+            <property role="3wdj9b" value="sensors" />
+            <ref role="3wdj98" node="4WRUqFfVFRZ" resolve="sensors" />
+          </node>
+        </node>
+        <node concept="8CKM2" id="4WRUqFfVFSn" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFSo" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFSp" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFRY" resolve="Drone" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3HG_t4" id="4WRUqFfVFSq" role="3Z9vGx">
+        <property role="3HG_t5" value="Review: which line declares a kind, which one selects members, and which one narrows an inherited role? Multiplicities constrain the values of each role. A subset cannot contain a value outside its superset; its type and multiplicity must be compatible. A cardinality of three alone does not state that named subsets are disjoint." />
+        <property role="TrG5h" value="reviewNote" />
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="4WRUqFfVFSr">
+    <property role="TrG5h" value="_040_exercise" />
+    <node concept="3Z9vzX" id="4WRUqFfVFSs" role="2h0jOs">
+      <property role="TrG5h" value="MotorSubsetsExercise" />
+      <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      <node concept="3HG_t4" id="4WRUqFfVFSt" role="3Z9vGx">
+        <property role="3HG_t5" value="Exercise (10 minutes). A cargo aircraft has lifting motors and a cruise motor. The motor types and a general motors collection are given.&#10;1. Add liftMotors typed by LiftMotor with multiplicity four, subsetting motors.&#10;2. Add cruiseMotor typed by CruiseMotor with multiplicity one, also subsetting motors.&#10;3. Add a part def FiveMotorDrone that specializes CargoDrone and redefines motors to multiplicity five.&#10;4. Explain why the model does not describe ten motors, and why defining LiftMotor as a kind of Motor would not by itself establish the subset.&#10;Review: identify one example each of :, :&gt; on a usage, :&gt; on a definition, and :&gt;&gt;." />
+        <property role="TrG5h" value="task" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSu" role="3Z9vGx">
+        <property role="TrG5h" value="Motor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSv" role="3Z9vGx">
+        <property role="TrG5h" value="LiftMotor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFSw" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFSx" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFSy" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFSu" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSz" role="3Z9vGx">
+        <property role="TrG5h" value="CruiseMotor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFS$" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFS_" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFSA" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFSu" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSB" role="3Z9vGx">
+        <property role="TrG5h" value="CargoDrone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVFSC" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="motors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFSD" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFSE" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFSF" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSu" resolve="Motor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFSG" role="3w00ZS">
+            <property role="8EhVr" value="0" />
+            <property role="8EhVk" value="*" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="4WRUqFfVFSH">
+    <property role="TrG5h" value="_050_exercise_solution" />
+    <node concept="3Z9vzX" id="4WRUqFfVFSI" role="2h0jOs">
+      <property role="TrG5h" value="MotorSubsetsSolution" />
+      <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      <node concept="3HG_t4" id="4WRUqFfVFSJ" role="3Z9vGx">
+        <property role="3HG_t5" value="One possible solution. Members of the named subsets are members of motors, not additional composed motors. The model does not require the two subsets to be disjoint or exhaustive. Redefinition restricts the inherited collection; specialization of LiftMotor restricts a kind, not a role." />
+        <property role="TrG5h" value="answer" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSK" role="3Z9vGx">
+        <property role="TrG5h" value="Motor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSL" role="3Z9vGx">
+        <property role="TrG5h" value="LiftMotor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFSM" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFSN" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFSO" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFSK" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFSP" role="3Z9vGx">
+        <property role="TrG5h" value="CruiseMotor" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8CKM2" id="4WRUqFfVFSQ" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFSR" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFSS" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFSK" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFST" role="3Z9vGx">
+        <property role="TrG5h" value="CargoDrone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVFSU" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="motors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFSV" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFSW" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFSX" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSK" resolve="Motor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFSY" role="3w00ZS">
+            <property role="8EhVr" value="0" />
+            <property role="8EhVk" value="*" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVFSZ" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="liftMotors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFT0" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFT1" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFT2" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSL" resolve="LiftMotor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFT3" role="3w00ZS">
+            <property role="8EhVr" value="4" />
+            <property role="8EhVk" value="4" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFT4" role="3wdj9c">
+            <property role="3wdj9b" value="motors" />
+            <ref role="3wdj98" node="4WRUqFfVFSU" resolve="motors" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4WRUqFfVFT5" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="cruiseMotor" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFT6" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFT7" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFT8" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSP" resolve="CruiseMotor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFT9" role="3w00ZS">
+            <property role="8EhVr" value="1" />
+            <property role="8EhVk" value="1" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFTa" role="3wdj9c">
+            <property role="3wdj9b" value="motors" />
+            <ref role="3wdj98" node="4WRUqFfVFSU" resolve="motors" />
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="4WRUqFfVFTb" role="3Z9vGx">
+        <property role="TrG5h" value="FiveMotorDrone" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="8GF0z" id="4WRUqFfVFTc" role="3w00ZY">
+          <property role="35c6MN" value="false" />
+          <property role="TrG5h" value="motors" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8CKM2" id="4WRUqFfVFTd" role="3w00ZT">
+            <node concept="AsIwX" id="4WRUqFfVFTe" role="1MHwYB">
+              <node concept="AsIwU" id="4WRUqFfVFTf" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSK" resolve="Motor" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="4WRUqFfVFTg" role="3w00ZS">
+            <property role="8EhVr" value="5" />
+            <property role="8EhVk" value="5" />
+          </node>
+          <node concept="3wdj9f" id="4WRUqFfVFTh" role="3wdj9d">
+            <property role="3wdj9b" value="motors" />
+            <ref role="3wdj98" node="4WRUqFfVFSU" resolve="motors" />
+          </node>
+        </node>
+        <node concept="8CKM2" id="4WRUqFfVFTi" role="3w00Zx">
+          <node concept="AsIwX" id="4WRUqFfVFTj" role="1MHwYB">
+            <node concept="AsIwU" id="4WRUqFfVFTk" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfVFST" resolve="CargoDrone" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</model>

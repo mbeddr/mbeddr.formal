@@ -23,14 +23,14 @@
   <node concept="2h0jOr" id="7vLXn591F3u">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7vLXn591F3v" role="2h0jOs">
-      <property role="3HG_t5" value="SysML v2 in practice - a tutorial for systems engineers&#10;&#10;Audience: systems engineers with medium modeling experience who want to learn how to model with SysML v2.&#10;&#10;How it is organised:&#10;- The tutorial is organised by engineering task (requirements, architecture, interactions, ...), not by language feature.&#10;- Each lesson takes about 30 minutes to read and to do its exercise.&#10;- Each lesson is one model with the roots: _010_lesson_scope, the content, an exercise and its solution.&#10;- One running example grows through all lessons: a delivery drone.&#10;- Every lesson model is self-contained.&#10;&#10;The tutorial is structured in different parts. Lessons are numbered 1, 2, 3 ... inside each part. The table of contents is in _020_curriculum." />
+      <property role="3HG_t5" value="SysML v2 in practice - a tutorial for systems engineers&#10;&#10;Audience: systems engineers with medium experience in SysML v1 who want to learn how to model with SysML v2.&#10;&#10;How it is organised:&#10;- The tutorial is organised by engineering task (requirements, architecture, interactions, ...), not by language feature.&#10;- Each lesson takes about 30 minutes to read and to do its exercise.&#10;- Each lesson is one model with the roots: _010_lesson_scope, the content, an exercise and its solution.&#10;- One running example grows through all lessons: a delivery drone.&#10;- Every lesson model is self-contained.&#10;&#10;The tutorial is structured into parts, with lessons numbered consecutively within each part. Follow the order in _020_curriculum. The curriculum contains 32 lessons, about 16 hours of core study; optional extension material is outside that time budget. The table of contents is in _020_curriculum." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
   <node concept="2h0jOr" id="7vLXn591F3w">
     <property role="TrG5h" value="_020_curriculum" />
     <node concept="3HG_t4" id="7vLXn591F3x" role="2h0jOs">
-      <property role="3HG_t5" value="Part A - Foundations&#10;&#10;Lesson 1: Definitions and usages  [available]&#10;Lesson 2: Several of a kind: multiplicity and a concrete drone  [available]&#10;Lesson 3: Properties: attributes with values and units  [available]" />
+      <property role="3HG_t5" value="Part A - Foundations&#10;&#10;Lesson 1: Definitions and usages  [available]&#10;Lesson 2: Several of a kind: multiplicity and a concrete drone  [available]&#10;Lesson 3: Properties: quantities, units and enumerated choices  [available]" />
       <property role="TrG5h" value="part_A" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3y" role="2h0jOs">
@@ -38,11 +38,11 @@
       <property role="TrG5h" value="part_B" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3z" role="2h0jOs">
-      <property role="3HG_t5" value="Part C - System architecture&#10;&#10;Lesson 1: Decompose the system into subsystems  [available]&#10;Lesson 2: Give parts ports  [available]&#10;Lesson 3: Connect the ports  [available]&#10;Lesson 4: Define the interface: what flows across  [available]&#10;Lesson 5: Variants of a component: specialization  [available]&#10;Lesson 6: Adapt a part: redefinition  [available]&#10;Lesson 7: Organize a larger model: packages and libraries  [available]" />
+      <property role="3HG_t5" value="Part C - System architecture&#10;&#10;Lesson 1: Decompose the system: owned parts and references  [available]&#10;Lesson 2: Give parts ports  [available]&#10;Lesson 3: Connect the ports  [available]&#10;Lesson 4: Define the interface: what flows across  [available]&#10;Lesson 5: Variants of a component: specialization  [available]&#10;Lesson 6: Adapt a part: redefinition  [available]&#10;Lesson 7: Describe subsets of a collection: typing, subsetting and redefinition  [available]&#10;Lesson 8: Organize a larger model: packages and libraries  [available]" />
       <property role="TrG5h" value="part_C" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3$" role="2h0jOs">
-      <property role="3HG_t5" value="Part D - System interactions&#10;&#10;Lesson 1: The system boundary: context and actors  [available]&#10;Lesson 2: What the system is used for: use cases  [available]&#10;Lesson 3: Describe the mission as actions  [available]&#10;Lesson 4: Order the actions: control flow  [available]&#10;Lesson 5: Pass things between actions: item flow  [available]&#10;Lesson 6: Operating modes: states and transitions  [available]&#10;Lesson 7: Reacting to events: triggers and effects  [available]" />
+      <property role="3HG_t5" value="Part D - System interactions&#10;&#10;Lesson 1: The system boundary: context and actors  [available]&#10;Lesson 2: What the system is used for: use cases  [available]&#10;Lesson 3: Describe the mission as actions  [available]&#10;Lesson 4: Order the actions: control flow  [available]&#10;Lesson 5: Pass things between actions: item flow  [available]&#10;Lesson 6: Operating modes: states and transitions  [available]&#10;Lesson 7: Reacting to events: triggers and effects  [available]&#10;Lesson 8: Send a command and receive a response: send, accept and interfaces  [available]" />
       <property role="TrG5h" value="part_D" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3_" role="2h0jOs">
@@ -50,7 +50,7 @@
       <property role="TrG5h" value="part_E" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3A" role="2h0jOs">
-      <property role="3HG_t5" value="Part F - Analysis&#10;&#10;Lesson 1: Compute a value: a calculation  [available]&#10;Lesson 2: A mass or range budget  [available]&#10;Lesson 3: Compare two designs: analysis case  [available]" />
+      <property role="3HG_t5" value="Part F - Analysis&#10;&#10;Lesson 1: Compute a value and bind its inputs: calculations, nested calls and bindings  [available]&#10;Lesson 2: A mass or range budget  [available]&#10;Lesson 3: Compare two designs: analysis case  [available]" />
       <property role="TrG5h" value="part_F" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3B" role="2h0jOs">

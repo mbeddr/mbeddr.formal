@@ -5,7 +5,7 @@
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
   </languages>
   <imports>
-    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
+    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
   </imports>
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
@@ -19,13 +19,22 @@
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
+        <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
         <child id="8930763252717678425" name="types" index="8EhU5" />
         <child id="4376090928945101101" name="value" index="2gbwqI" />
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="4376090928952104928" name="com.symo.sysmlv2.baselan.structure.SysMLv2BindingUsage" flags="ng" index="2ghixz" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
+        <child id="717440187291777390" name="source" index="2uUmly" />
+        <child id="717440187291777391" name="target" index="2uUmlz" />
+      </concept>
+      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD">
+        <child id="717440187291777386" name="chain" index="2uUmlA" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -99,7 +108,7 @@
     <node concept="3Z9vzX" id="QOfrlWmcS" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrlWmcT" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 2 of Part F: a mass budget. In Lesson 1 a calculation produced a value, the take-off mass of the drone. A value alone does not say whether the design is acceptable. A budget does: it is a limit, and a constraint says that a value stays within it. In this lesson you write a constraint definition, MassBudget, that compares a mass with a limit, and you assert it for a drone, so that the model states what has to hold. Then you do the same for a range budget on your own. Roots: _020_drone_mass the starting point from Lesson 1, _030_budget_rule the constraint definition, _040_assert_budget asserting it for a drone, _050_one_rule_two_budgets the same rule with other limits, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
+        <property role="3HG_t5" value="Lesson 2 - Apply a mass budget (about 30 minutes)&#10;&#10;Goal: state whether a computed design value stays within an engineering budget. F1 taught calculations, nesting and input binding; here the same binding mechanism connects design properties to constraint inputs.&#10;&#10;You will learn:&#10;- a reusable constraint definition with typed inputs and a Boolean rule&#10;- an asserted constraint usage that states the rule must hold&#10;- explicit bind statements linking the design value and its budget to the constraint inputs&#10;- the equivalent parameter-value shorthand, and reusing the rule with different limits&#10;&#10;Time box: 5 minutes for the budget problem, 10 minutes for the worked model, 10 minutes for a range-budget exercise and 5 minutes for review.&#10;&#10;Roots:&#10;_020_drone_mass - the loaded-mass calculation from F1, repeated here&#10;_030_budget_rule - the reusable MassBudget constraint&#10;_040_assert_budget - assert the budget and explicitly bind its inputs&#10;_050_one_rule_two_budgets - reuse the rule with two limits and the binding shorthand&#10;_060_exercise - assert and bind a range budget&#10;_070_exercise_solution - one possible solution&#10;&#10;The arithmetic and Boolean expressions are represented as text. Compare the small numbers by hand; the assertion does not run a solver.&#10;&#10;Next lesson: F3, compare two designs." />
         <property role="TrG5h" value="scope" />
       </node>
     </node>
@@ -127,7 +136,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmd0" role="3Z9vGx">
-        <property role="3HG_t5" value="The starting point, taken over from Lesson 1: a drone built from an airframe, a battery and a payload, the calculation TotalMass, and the drone attribute takeOffMass that uses it. takeOffMass is the value we want to keep within a budget." />
+        <property role="3HG_t5" value="The self-contained starting point repeats the mass example from F1: airframe, battery and empty payload hardware, plus a carried parcel recorded as cargoMass. TotalMass adds the component masses and LoadedMass reuses it to include the parcel. DroneWithMass invokes LoadedMass, giving takeOffMass of 2.7 kg. This is the value that the budget will constrain." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3ZUotO" id="QOfrlWmd1" role="3Z9vGx">
@@ -219,6 +228,24 @@
             </node>
           </node>
         </node>
+        <node concept="8EhU9" id="4WRUqFfWidr" role="3w00ZY">
+          <property role="4kQGg" value="false" />
+          <property role="TrG5h" value="cargoMass" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVB" id="4WRUqFfWids" role="8EhU5">
+            <node concept="AsIwX" id="4WRUqFfWidu" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWidv" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWidw" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWidx" role="2gbwqI">
+            <property role="3bnkR9" value="0.4 [kg]" />
+          </node>
+        </node>
       </node>
       <node concept="4Zb4U" id="QOfrlWmdq" role="3Z9vGx">
         <property role="TrG5h" value="TotalMass" />
@@ -284,6 +311,91 @@
           </node>
         </node>
       </node>
+      <node concept="4Zb4U" id="4WRUqFfWidy" role="3Z9vGx">
+        <property role="TrG5h" value="LoadedMass" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="35c6Nh" id="4WRUqFfWidz" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="airframeMass" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWid$" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWidA" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWidB" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWidC" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWidD" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWidE" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="batteryMass" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWidF" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWidH" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWidI" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWidJ" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWidK" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWidL" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="payloadMass" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWidM" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWidO" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWidP" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWidQ" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWidR" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="4WRUqFfWidS" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="cargoMass" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWidT" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWidV" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWidW" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWidX" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="4WRUqFfWidY" role="35c6Nr" />
+        </node>
+        <node concept="4Zb4V" id="4WRUqFfWidZ" role="66U86">
+          <property role="TrG5h" value="loaded" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="35c6Ng" id="4WRUqFfWie0" role="35c6Nl">
+            <node concept="AsIwX" id="4WRUqFfWie2" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWie3" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="4WRUqFfWie4" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3bnkR8" id="4WRUqFfWie5" role="34b1dU">
+            <property role="3bnkR9" value="TotalMass(airframeMass, batteryMass, payloadMass) + cargoMass" />
+          </node>
+        </node>
+      </node>
       <node concept="3ZUotO" id="QOfrlWmdF" role="3Z9vGx">
         <property role="TrG5h" value="DroneWithMass" />
         <node concept="8CKM2" id="QOfrlWmdG" role="3w00Zx">
@@ -305,40 +417,46 @@
               </node>
             </node>
           </node>
-          <node concept="3koz$G" id="QOfrlWmdL" role="2gbwqI">
-            <node concept="AsIwX" id="QOfrlWmdO" role="3koz$E">
-              <node concept="AsIwU" id="QOfrlWmhu" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlWmdq" resolve="TotalMass" />
+          <node concept="3koz$G" id="4WRUqFfWie6" role="2gbwqI">
+            <node concept="AsIwX" id="4WRUqFfWie9" role="3koz$E">
+              <node concept="AsIwU" id="4WRUqFfWiea" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfWidy" resolve="LoadedMass" />
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrlWmdP" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWmdQ" role="3hppFZ">
+            <node concept="8d1xg" id="4WRUqFfWieb" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWiec" role="3hppFZ">
                 <property role="3wdj9b" value="airframe" />
                 <ref role="3wdj98" node="QOfrlWmdh" resolve="airframe" />
               </node>
-              <node concept="3wdj9f" id="QOfrlWmdR" role="3hppFZ">
+              <node concept="3wdj9f" id="4WRUqFfWied" role="3hppFZ">
                 <property role="3wdj9b" value="mass" />
                 <ref role="3wdj98" node="QOfrlWmd2" resolve="mass" />
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrlWmdS" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWmdT" role="3hppFZ">
+            <node concept="8d1xg" id="4WRUqFfWiee" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWief" role="3hppFZ">
                 <property role="3wdj9b" value="battery" />
                 <ref role="3wdj98" node="QOfrlWmdk" resolve="battery" />
               </node>
-              <node concept="3wdj9f" id="QOfrlWmdU" role="3hppFZ">
+              <node concept="3wdj9f" id="4WRUqFfWieg" role="3hppFZ">
                 <property role="3wdj9b" value="mass" />
                 <ref role="3wdj98" node="QOfrlWmd7" resolve="mass" />
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrlWmdV" role="3koz$F">
-              <node concept="3wdj9f" id="QOfrlWmdW" role="3hppFZ">
+            <node concept="8d1xg" id="4WRUqFfWieh" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWiei" role="3hppFZ">
                 <property role="3wdj9b" value="payload" />
                 <ref role="3wdj98" node="QOfrlWmdn" resolve="payload" />
               </node>
-              <node concept="3wdj9f" id="QOfrlWmdX" role="3hppFZ">
+              <node concept="3wdj9f" id="4WRUqFfWiej" role="3hppFZ">
                 <property role="3wdj9b" value="mass" />
                 <ref role="3wdj98" node="QOfrlWmdc" resolve="mass" />
+              </node>
+            </node>
+            <node concept="8d1xg" id="4WRUqFfWiek" role="3koz$F">
+              <node concept="3wdj9f" id="4WRUqFfWiel" role="3hppFZ">
+                <property role="3wdj9b" value="cargoMass" />
+                <ref role="3wdj98" node="4WRUqFfWidr" resolve="cargoMass" />
               </node>
             </node>
           </node>
@@ -451,7 +569,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmep" role="3Z9vGx">
-        <property role="3HG_t5" value="A constraint usage applies the rule. Here it is typed by MassBudget and owned by the drone, and its inputs are bound to values of the drone: the take-off mass from the calculation, and a limit that is an attribute of the drone. The keyword assert states that the constraint must hold for every such drone. A constraint without assert only describes the rule; with assert the model claims that it is true." />
+        <property role="3HG_t5" value="massWithinBudget is an asserted usage of MassBudget. The explicit bind statements connect the design values to its inputs: takeOffMass equals massWithinBudget.totalMass, and massLimit equals massWithinBudget.limit. This is the same equality mechanism used for calculation inputs in F1. An item flow would describe transfer instead.&#10;&#10;assert states that the rule must hold; declaring a constraint without assert only describes the rule. By hand, the 2.7 kg loaded drone is within its 3.0 kg limit. A 2.5 kg limit would violate the asserted rule. The model records the condition; this lesson does not run a solver." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3ZUotO" id="QOfrlWmeq" role="3Z9vGx">
@@ -476,7 +594,7 @@
             </node>
           </node>
           <node concept="3bnkR8" id="QOfrlWmew" role="2gbwqI">
-            <property role="3bnkR9" value="2.5 [kg]" />
+            <property role="3bnkR9" value="3.0 [kg]" />
           </node>
         </node>
         <node concept="SPUEA" id="QOfrlWmex" role="3w00ZY">
@@ -488,26 +606,42 @@
               </node>
             </node>
           </node>
-          <node concept="35c6Nh" id="QOfrlWme$" role="SPUDq">
-            <property role="TrG5h" value="totalMass" />
-            <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlWme_" role="35c6Nr" />
-            <node concept="8d1xg" id="QOfrlWmeA" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlWmeB" role="3hppFZ">
-                <property role="3wdj9b" value="takeOffMass" />
-                <ref role="3wdj98" node="QOfrlWmdI" resolve="takeOffMass" />
-              </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWiem" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWier" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWies" role="2uUmlA">
+              <property role="3wdj9b" value="takeOffMass" />
+              <ref role="3wdj98" node="QOfrlWmdI" resolve="takeOffMass" />
             </node>
           </node>
-          <node concept="35c6Nh" id="QOfrlWmeC" role="SPUDq">
-            <property role="TrG5h" value="limit" />
-            <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlWmeD" role="35c6Nr" />
-            <node concept="8d1xg" id="QOfrlWmeE" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlWmeF" role="3hppFZ">
-                <property role="3wdj9b" value="massLimit" />
-                <ref role="3wdj98" node="QOfrlWmet" resolve="massLimit" />
-              </node>
+          <node concept="2uUmlD" id="4WRUqFfWiet" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWieu" role="2uUmlA">
+              <property role="3wdj9b" value="massWithinBudget" />
+              <ref role="3wdj98" node="QOfrlWmex" resolve="massWithinBudget" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWiev" role="2uUmlA">
+              <property role="3wdj9b" value="totalMass" />
+              <ref role="3wdj98" node="QOfrlWme6" resolve="totalMass" />
+            </node>
+          </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWiew" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWie_" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWieA" role="2uUmlA">
+              <property role="3wdj9b" value="massLimit" />
+              <ref role="3wdj98" node="QOfrlWmet" resolve="massLimit" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWieB" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWieC" role="2uUmlA">
+              <property role="3wdj9b" value="massWithinBudget" />
+              <ref role="3wdj98" node="QOfrlWmex" resolve="massWithinBudget" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWieD" role="2uUmlA">
+              <property role="3wdj9b" value="limit" />
+              <ref role="3wdj98" node="QOfrlWmea" resolve="limit" />
             </node>
           </node>
         </node>
@@ -555,7 +689,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmeQ" role="3Z9vGx">
-        <property role="3HG_t5" value="The rule is separate from the limit, so one constraint definition serves several designs. A light survey drone has a tight budget and a heavy lift drone a generous one; both assert the same MassBudget with their own limit. Only the bound values differ." />
+        <property role="3HG_t5" value="One MassBudget rule serves two designs with different limits: 3.0 kg for the survey design and 4 kg for the heavy-lift design. Both use the same 2.7 kg starting model here so the effect of the different budgets is easy to compare. These usages show the parameter-value shorthand: in totalMass = takeOffMass and in limit = massLimit. They bind the same inputs as the explicit bind statements in _040_assert_budget. The rule is reused; the limit is supplied by each design." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3ZUotO" id="QOfrlWmeR" role="3Z9vGx">
@@ -580,7 +714,7 @@
             </node>
           </node>
           <node concept="3bnkR8" id="QOfrlWmeX" role="2gbwqI">
-            <property role="3bnkR9" value="2.5 [kg]" />
+            <property role="3bnkR9" value="3.0 [kg]" />
           </node>
         </node>
         <node concept="SPUEA" id="QOfrlWmeY" role="3w00ZY">
@@ -699,7 +833,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmfx" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: a range budget. The drone below already computes its range with the calculation FlightRange (Lesson 1). Its customer needs at least 20 km. Write a constraint definition RangeBudget with two inputs, achievedRange and requiredRange, that holds when achievedRange is not less than requiredRange. Then add an assert constraint to SurveyDrone that is typed by RangeBudget and binds achievedRange to the drone's range and requiredRange to its attribute minimumRange." />
+        <property role="3HG_t5" value="Exercise (about 10 minutes): apply a range budget. The supplied drone computes its range with FlightRange; its customer needs at least 20 km.&#10;1. Define RangeBudget with inputs achievedRange and requiredRange, holding when achievedRange &gt;= requiredRange.&#10;2. Add an asserted constraint usage rangeWithinBudget to SurveyDrone, typed by RangeBudget.&#10;3. Use explicit bind statements to equate range with rangeWithinBudget.achievedRange, and minimumRange with rangeWithinBudget.requiredRange.&#10;4. Check the numbers by hand and explain the difference between the rule, its assertion and the bindings that supply its inputs. This example uses the full supplied flight time; unlike the reserve-range exercise in F1, it does not subtract a time reserve." />
         <property role="TrG5h" value="task" />
       </node>
       <node concept="4Zb4U" id="QOfrlWmfy" role="3Z9vGx">
@@ -859,7 +993,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmgd" role="3Z9vGx">
-        <property role="3HG_t5" value="Solution. The rule compares a range with a minimum, so the comparison is the other way round than for mass: a range budget is a lower bound. The usage binds the rule's inputs to the drone's own values." />
+        <property role="3HG_t5" value="Solution. RangeBudget compares a range with a minimum, so its inequality is reversed relative to the mass budget. The explicit bindings equate range with rangeWithinBudget.achievedRange and minimumRange with rangeWithinBudget.requiredRange. At 15 m/s for the full 1500 s, the range is 22.5 km, meeting the 20 km minimum. The assertion states what must hold; the bindings supply the inputs. The values are checked by hand, not by executing a solver." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="4Zb4U" id="QOfrlWmge" role="3Z9vGx">
@@ -1038,26 +1172,42 @@
               </node>
             </node>
           </node>
-          <node concept="35c6Nh" id="QOfrlWmh0" role="SPUDq">
-            <property role="TrG5h" value="achievedRange" />
-            <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlWmh1" role="35c6Nr" />
-            <node concept="8d1xg" id="QOfrlWmh2" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlWmh3" role="3hppFZ">
-                <property role="3wdj9b" value="range" />
-                <ref role="3wdj98" node="QOfrlWmgI" resolve="range" />
-              </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWieE" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWieJ" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWieK" role="2uUmlA">
+              <property role="3wdj9b" value="range" />
+              <ref role="3wdj98" node="QOfrlWmgI" resolve="range" />
             </node>
           </node>
-          <node concept="35c6Nh" id="QOfrlWmh4" role="SPUDq">
-            <property role="TrG5h" value="requiredRange" />
-            <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlWmh5" role="35c6Nr" />
-            <node concept="8d1xg" id="QOfrlWmh6" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlWmh7" role="3hppFZ">
-                <property role="3wdj9b" value="minimumRange" />
-                <ref role="3wdj98" node="QOfrlWmgT" resolve="minimumRange" />
-              </node>
+          <node concept="2uUmlD" id="4WRUqFfWieL" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWieM" role="2uUmlA">
+              <property role="3wdj9b" value="rangeWithinBudget" />
+              <ref role="3wdj98" node="QOfrlWmgX" resolve="rangeWithinBudget" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWieN" role="2uUmlA">
+              <property role="3wdj9b" value="achievedRange" />
+              <ref role="3wdj98" node="QOfrlWmgs" resolve="achievedRange" />
+            </node>
+          </node>
+        </node>
+        <node concept="2ghixz" id="4WRUqFfWieO" role="3w00ZY">
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="2uUmlD" id="4WRUqFfWieT" role="2uUmly">
+            <node concept="3wdj9f" id="4WRUqFfWieU" role="2uUmlA">
+              <property role="3wdj9b" value="minimumRange" />
+              <ref role="3wdj98" node="QOfrlWmgT" resolve="minimumRange" />
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4WRUqFfWieV" role="2uUmlz">
+            <node concept="3wdj9f" id="4WRUqFfWieW" role="2uUmlA">
+              <property role="3wdj9b" value="rangeWithinBudget" />
+              <ref role="3wdj98" node="QOfrlWmgX" resolve="rangeWithinBudget" />
+            </node>
+            <node concept="3wdj9f" id="4WRUqFfWieX" role="2uUmlA">
+              <property role="3wdj9b" value="requiredRange" />
+              <ref role="3wdj98" node="QOfrlWmgw" resolve="requiredRange" />
             </node>
           </node>
         </node>
