@@ -9919,6 +9919,7 @@
         <node concept="3EZMnI" id="4K3gUKHWxwV" role="_tjki">
           <node concept="3F0ifn" id="4K3gUKHWxwW" role="3EZMnx">
             <property role="3F0ifm" value="action" />
+            <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
           </node>
           <node concept="3F0A7n" id="4K3gUKHWxNS" role="3EZMnx">
             <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
