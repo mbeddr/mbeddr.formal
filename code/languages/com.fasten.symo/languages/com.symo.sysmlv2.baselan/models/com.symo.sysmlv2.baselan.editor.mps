@@ -278,6 +278,9 @@
         <property id="5304871968609388228" name="inverted" index="2UvnoQ" />
         <property id="7617962380315063287" name="flagText" index="ZjSer" />
       </concept>
+      <concept id="7363578995839435357" name="com.mbeddr.mpsutil.grammarcells.structure.WrapperCell" flags="ng" index="1kIj98">
+        <child id="7363578995839435358" name="wrapped" index="1kIj9b" />
+      </concept>
     </language>
     <language id="3a13115c-633c-4c5c-bbcc-75c4219e9555" name="jetbrains.mps.lang.quotation">
       <concept id="5455284157993863837" name="jetbrains.mps.lang.quotation.structure.NodeBuilder" flags="nn" index="2pJPEk">
@@ -8421,11 +8424,12 @@
           </node>
         </node>
       </node>
-      <node concept="3F2HdR" id="7vLXn5iZAGE" role="3EZMnx">
-        <property role="2czwfO" value="::" />
-        <property role="Q2I2d" value="g$1Qtxb/punctuation" />
-        <ref role="1NtTu8" to="5rf1:7vLXn5hwLPf" resolve="segments" />
-        <node concept="l2Vlx" id="7vLXn5iZAGJ" role="2czzBx" />
+      <node concept="1kIj98" id="1ajCtJ5VVAy" role="3EZMnx">
+        <node concept="3F2HdR" id="1ajCtJ5VVL9" role="1kIj9b">
+          <property role="2czwfO" value="::" />
+          <property role="Q2I2d" value="g$1Qtxb/punctuation" />
+          <ref role="1NtTu8" to="5rf1:7vLXn5hwLPf" resolve="segments" />
+        </node>
       </node>
     </node>
     <node concept="3EZMnI" id="2hQSMJDom9A" role="6VMZX">
@@ -11617,8 +11621,10 @@
     <ref role="1XX52x" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
     <node concept="3EZMnI" id="QOfrkQjRL" role="2wV5jI">
       <node concept="l2Vlx" id="QOfrkQjRM" role="2iSdaV" />
-      <node concept="3F1sOY" id="QOfrkQjRN" role="3EZMnx">
-        <ref role="1NtTu8" to="5rf1:QOfrkleBs" resolve="qualifiedName" />
+      <node concept="1kIj98" id="1ajCtJ5u_Kp" role="3EZMnx">
+        <node concept="3F1sOY" id="1ajCtJ5u_NZ" role="1kIj9b">
+          <ref role="1NtTu8" to="5rf1:QOfrkleBs" resolve="qualifiedName" />
+        </node>
       </node>
       <node concept="3F0ifn" id="QOfrkQjRO" role="3EZMnx">
         <property role="3F0ifm" value="(" />
