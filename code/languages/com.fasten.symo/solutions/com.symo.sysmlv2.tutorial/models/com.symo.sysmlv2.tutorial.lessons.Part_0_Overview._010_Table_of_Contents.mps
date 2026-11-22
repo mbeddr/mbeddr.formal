@@ -58,7 +58,7 @@
       <property role="TrG5h" value="part_G" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3C" role="2h0jOs">
-      <property role="3HG_t5" value="Part H - Capstone&#10;&#10;Lesson 1: Add a new payload: from requirement to architecture  [available]&#10;Lesson 2: Add its behavior and verification" />
+      <property role="3HG_t5" value="Part H - Capstone&#10;&#10;Lesson 1: Add a new payload: from requirement to architecture  [available]&#10;Lesson 2: Add its behavior and verification  [available]" />
       <property role="TrG5h" value="part_H" />
     </node>
   </node>

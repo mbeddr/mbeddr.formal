@@ -112,211 +112,211 @@
       </concept>
     </language>
   </registry>
-  <node concept="2h0jOr" id="QOfrlVYeK">
+  <node concept="2h0jOr" id="QOfrm8SSE">
     <property role="TrG5h" value="_010_lesson_scope" />
-    <node concept="3Z9vzX" id="QOfrlVYeL" role="2h0jOs">
+    <node concept="3Z9vzX" id="QOfrm8SSF" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
-      <node concept="3HG_t4" id="QOfrlVYeM" role="3Z9vGx">
+      <node concept="3HG_t4" id="QOfrm8SSG" role="3Z9vGx">
         <property role="3HG_t5" value="Lesson 2 of Part G: a verification case end to end. In Lesson 1 a verification case only named the requirement it checks. A complete case also says how the check is carried out and what it delivers: steps that produce a measurement, and a verdict, pass or fail, computed from the measurement. In this lesson you extend the mass verification with a weighing step and a verdict, run it for the prototype, and put the claim and the evidence side by side: the prototype satisfies the requirement, and the verification case is the evidence. Then you do the same for the flight time on your own. Roots: _020_context, _030_case_definition, _040_claim_and_evidence, _050_exercise and _060_exercise_solution. Time: about 30 minutes." />
         <property role="TrG5h" value="scope" />
       </node>
     </node>
   </node>
-  <node concept="2h0jOr" id="QOfrlVYeN">
+  <node concept="2h0jOr" id="QOfrm8SSH">
     <property role="TrG5h" value="_020_context" />
-    <node concept="3Z9vzX" id="QOfrlVYeO" role="2h0jOs">
+    <node concept="3Z9vzX" id="QOfrm8SSI" role="2h0jOs">
       <property role="TrG5h" value="Context" />
-      <node concept="3Z0THl" id="QOfrlVYeP" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SSJ" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYeQ" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYh_" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SSK" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVv" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYeR" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SSL" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYeS" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhA" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SSM" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVw" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
         </node>
       </node>
-      <node concept="3HG_t4" id="QOfrlVYeT" role="3Z9vGx">
+      <node concept="3HG_t4" id="QOfrm8SSN" role="3Z9vGx">
         <property role="3HG_t5" value="The starting point, as in Part E and Lesson 1: a drone with a mass, a maximum-mass requirement, and the survey design with a concrete mass. The requirement usage maxMassReq is what has to be satisfied and verified." />
         <property role="TrG5h" value="intro" />
       </node>
-      <node concept="3ZUotO" id="QOfrlVYeU" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8SSO" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
-        <node concept="8EhU9" id="QOfrlVYeV" role="3w00ZY">
+        <node concept="8EhU9" id="QOfrm8SSP" role="3w00ZY">
           <property role="TrG5h" value="mass" />
-          <node concept="8EhVB" id="QOfrlVYeW" role="8EhU5">
-            <node concept="AsIwX" id="QOfrlVYeX" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYhB" role="AsIwY">
+          <node concept="8EhVB" id="QOfrm8SSQ" role="8EhU5">
+            <node concept="AsIwX" id="QOfrm8SSR" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SVx" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
               </node>
-              <node concept="AsIwU" id="QOfrlVYhC" role="AsIwY">
+              <node concept="AsIwU" id="QOfrm8SVy" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="66VRr" id="QOfrlVYeY" role="3Z9vGx">
+      <node concept="66VRr" id="QOfrm8SSS" role="3Z9vGx">
         <property role="TrG5h" value="MaxMass" />
-        <node concept="38pZY" id="QOfrlVYeZ" role="66U86">
+        <node concept="38pZY" id="QOfrm8SST" role="66U86">
           <property role="TrG5h" value="drone" />
-          <node concept="35c6Ng" id="QOfrlVYf0" role="35c6Nl">
-            <node concept="AsIwX" id="QOfrlVYf1" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYhD" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYeU" resolve="Drone" />
+          <node concept="35c6Ng" id="QOfrm8SSU" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm8SSV" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SVz" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SSO" resolve="Drone" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3TIFEV" id="QOfrlVYf2" role="66U86">
-          <node concept="3bnkR8" id="QOfrlVYf3" role="SPUDi">
+        <node concept="3TIFEV" id="QOfrm8SSW" role="66U86">
+          <node concept="3bnkR8" id="QOfrm8SSX" role="SPUDi">
             <property role="3bnkR9" value="drone.mass &lt;= 2.5 [kg]" />
           </node>
         </node>
       </node>
-      <node concept="SPUEH" id="QOfrlVYf4" role="3Z9vGx">
+      <node concept="SPUEH" id="QOfrm8SSY" role="3Z9vGx">
         <property role="TrG5h" value="maxMassReq" />
-        <node concept="35c6Ng" id="QOfrlVYf5" role="SPUDp">
-          <node concept="AsIwX" id="QOfrlVYf6" role="2_tBl3">
-            <node concept="AsIwU" id="QOfrlVYhE" role="AsIwY">
-              <ref role="AsIwW" node="QOfrlVYeY" resolve="MaxMass" />
+        <node concept="35c6Ng" id="QOfrm8SSZ" role="SPUDp">
+          <node concept="AsIwX" id="QOfrm8ST0" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8SV$" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8SSS" resolve="MaxMass" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3ZUotO" id="QOfrlVYf7" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8ST1" role="3Z9vGx">
         <property role="TrG5h" value="SurveyDrone" />
-        <node concept="8CKM2" id="QOfrlVYf8" role="3w00Zx">
-          <node concept="AsIwX" id="QOfrlVYf9" role="1MHwYB">
-            <node concept="AsIwU" id="QOfrlVYhF" role="AsIwY">
-              <ref role="AsIwW" node="QOfrlVYeU" resolve="Drone" />
+        <node concept="8CKM2" id="QOfrm8ST2" role="3w00Zx">
+          <node concept="AsIwX" id="QOfrm8ST3" role="1MHwYB">
+            <node concept="AsIwU" id="QOfrm8SV_" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8SSO" resolve="Drone" />
             </node>
           </node>
         </node>
-        <node concept="8EhU9" id="QOfrlVYfa" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrlVYfb" role="3wdj9d">
+        <node concept="8EhU9" id="QOfrm8ST4" role="3w00ZY">
+          <node concept="3wdj9f" id="QOfrm8ST5" role="3wdj9d">
             <property role="3wdj9b" value="mass" />
-            <ref role="3wdj98" node="QOfrlVYeV" resolve="mass" />
+            <ref role="3wdj98" node="QOfrm8SSP" resolve="mass" />
           </node>
-          <node concept="3bnkR8" id="QOfrlVYfc" role="2gbwqI">
+          <node concept="3bnkR8" id="QOfrm8ST6" role="2gbwqI">
             <property role="3bnkR9" value="2.3 [kg]" />
           </node>
         </node>
       </node>
     </node>
   </node>
-  <node concept="2h0jOr" id="QOfrlVYfd">
+  <node concept="2h0jOr" id="QOfrm8ST7">
     <property role="TrG5h" value="_030_case_definition" />
-    <node concept="3Z9vzX" id="QOfrlVYfe" role="2h0jOs">
+    <node concept="3Z9vzX" id="QOfrm8ST8" role="2h0jOs">
       <property role="TrG5h" value="CaseDefinition" />
-      <node concept="3Z0THl" id="QOfrlVYff" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8ST9" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfg" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhG" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8STa" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVA" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYfh" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8STb" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfi" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhH" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8STc" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVB" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYfj" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8STd" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfk" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhI" role="AsIwY">
-            <ref role="AsIwW" node="QOfrlVYeO" resolve="Context" />
+        <node concept="AsIwX" id="QOfrm8STe" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVC" role="AsIwY">
+            <ref role="AsIwW" node="QOfrm8SSI" resolve="Context" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYfl" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8STf" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfm" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhJ" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8STg" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVD" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
           </node>
         </node>
       </node>
-      <node concept="3HG_t4" id="QOfrlVYfn" role="3Z9vGx">
-        <property role="3HG_t5" value="A complete verification case definition has three parts. The objective names the requirement with verify. The steps say how the check is done: the action weigh puts the drone on a scale and delivers the measured mass as its out parameter. The return parameter is the verdict, a pass or a fail, computed from the measurement. PassIf is a calculation from the standard library package VerificationCases: it turns a Boolean into a VerdictKind, so the verdict is pass when the measured mass is within the limit and fail otherwise. The expression after = is still plain text in the tool, so the call to PassIf is not checked yet. The definition works for any drone, it does not know the prototype." />
+      <node concept="3HG_t4" id="QOfrm8STh" role="3Z9vGx">
+        <property role="3HG_t5" value="A complete verification case definition has three parts. The objective names the requirement with verify. The steps say how the check is done: the action weigh puts the drone on a scale and delivers the measured mass as its out parameter. The return parameter is the verdict, a pass or a fail, computed from the measurement. PassIf is a calculation from the standard library package VerificationCases: it turns a Boolean into a VerdictKind, so the verdict is pass when the measured mass is within the limit and fail otherwise. The call to PassIf is a reference to that calculation, so the tool checks that it exists. Its argument, the comparison, is still plain text and is not checked yet. The definition works for any drone, it does not know the prototype." />
         <property role="TrG5h" value="intro" />
       </node>
-      <node concept="66VRK" id="QOfrlVYfo" role="3Z9vGx">
+      <node concept="66VRK" id="QOfrm8STi" role="3Z9vGx">
         <property role="TrG5h" value="MassVerification" />
-        <node concept="38pZY" id="QOfrlVYfp" role="66U86">
+        <node concept="38pZY" id="QOfrm8STj" role="66U86">
           <property role="TrG5h" value="testDrone" />
-          <node concept="35c6Ng" id="QOfrlVYfq" role="35c6Nl">
-            <node concept="AsIwX" id="QOfrlVYfr" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYhK" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYeU" resolve="Drone" />
+          <node concept="35c6Ng" id="QOfrm8STk" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm8STl" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SVE" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SSO" resolve="Drone" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="38pZS" id="QOfrlVYfs" role="66U86">
+        <node concept="38pZS" id="QOfrm8STm" role="66U86">
           <property role="TrG5h" value="massObjective" />
-          <node concept="3TIFET" id="QOfrlVYft" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrlVYfu" role="3TIFEy">
+          <node concept="3TIFET" id="QOfrm8STn" role="SPUDq">
+            <node concept="3wdj9f" id="QOfrm8STo" role="3TIFEy">
               <property role="3wdj9b" value="maxMassReq" />
-              <ref role="3wdj98" node="QOfrlVYf4" resolve="maxMassReq" />
+              <ref role="3wdj98" node="QOfrm8SSY" resolve="maxMassReq" />
             </node>
           </node>
         </node>
-        <node concept="SPUEF" id="QOfrlVYfv" role="66U86">
+        <node concept="SPUEF" id="QOfrm8STp" role="66U86">
           <property role="TrG5h" value="weigh" />
-          <node concept="35c6Nh" id="QOfrlVYfw" role="SPUDq">
+          <node concept="35c6Nh" id="QOfrm8STq" role="SPUDq">
             <property role="TrG5h" value="measuredMass" />
             <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlVYfx" role="35c6Nr">
+            <node concept="3xZtmk" id="QOfrm8STr" role="35c6Nr">
               <property role="3xZtlB" value="3th7jSwWnJl/out" />
             </node>
-            <node concept="35c6Ng" id="QOfrlVYfy" role="35c6Nl">
-              <node concept="AsIwX" id="QOfrlVYfz" role="2_tBl3">
-                <node concept="AsIwU" id="QOfrlVYhL" role="AsIwY">
+            <node concept="35c6Ng" id="QOfrm8STs" role="35c6Nl">
+              <node concept="AsIwX" id="QOfrm8STt" role="2_tBl3">
+                <node concept="AsIwU" id="QOfrm8SVF" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
                 </node>
-                <node concept="AsIwU" id="QOfrlVYhM" role="AsIwY">
+                <node concept="AsIwU" id="QOfrm8SVG" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5wJZ" resolve="MassValue" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="4Zb4V" id="QOfrlVYf$" role="66U86">
+        <node concept="4Zb4V" id="QOfrm8STu" role="66U86">
           <property role="TrG5h" value="verdict" />
-          <node concept="35c6Ng" id="QOfrlVYf_" role="35c6Nl">
-            <node concept="AsIwX" id="QOfrlVYfA" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYhN" role="AsIwY">
+          <node concept="35c6Ng" id="QOfrm8STv" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm8STw" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SVH" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
               </node>
-              <node concept="AsIwU" id="QOfrlVYhO" role="AsIwY">
+              <node concept="AsIwU" id="QOfrm8SVI" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5A3i" resolve="VerdictKind" />
               </node>
             </node>
           </node>
-          <node concept="3koz$G" id="QOfrlVYfB" role="34b1dU">
-            <node concept="AsIwX" id="QOfrlVYfE" role="3koz$E">
-              <node concept="AsIwU" id="QOfrlVYhP" role="AsIwY">
+          <node concept="3koz$G" id="QOfrm8STx" role="34b1dU">
+            <node concept="AsIwX" id="QOfrm8ST$" role="3koz$E">
+              <node concept="AsIwU" id="QOfrm8SVJ" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5A3o" resolve="PassIf" />
               </node>
             </node>
-            <node concept="3bnkR8" id="QOfrlVYfF" role="3koz$F">
+            <node concept="3bnkR8" id="QOfrm8ST_" role="3koz$F">
               <property role="3bnkR9" value="weigh.measuredMass &lt;= 2.5 [kg]" />
             </node>
           </node>
@@ -324,92 +324,92 @@
       </node>
     </node>
   </node>
-  <node concept="2h0jOr" id="QOfrlVYfG">
+  <node concept="2h0jOr" id="QOfrm8STA">
     <property role="TrG5h" value="_040_claim_and_evidence" />
-    <node concept="3Z9vzX" id="QOfrlVYfH" role="2h0jOs">
+    <node concept="3Z9vzX" id="QOfrm8STB" role="2h0jOs">
       <property role="TrG5h" value="ClaimAndEvidence" />
-      <node concept="3Z0THl" id="QOfrlVYfI" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8STC" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfJ" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhQ" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8STD" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVK" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYfK" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8STE" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfL" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhR" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8STF" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVL" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYfM" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8STG" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfN" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhS" role="AsIwY">
-            <ref role="AsIwW" node="QOfrlVYeO" resolve="Context" />
+        <node concept="AsIwX" id="QOfrm8STH" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVM" role="AsIwY">
+            <ref role="AsIwW" node="QOfrm8SSI" resolve="Context" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYfO" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8STI" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYfP" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhT" role="AsIwY">
-            <ref role="AsIwW" node="QOfrlVYfe" resolve="CaseDefinition" />
+        <node concept="AsIwX" id="QOfrm8STJ" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVN" role="AsIwY">
+            <ref role="AsIwW" node="QOfrm8ST8" resolve="CaseDefinition" />
           </node>
         </node>
       </node>
-      <node concept="3HG_t4" id="QOfrlVYfQ" role="3Z9vGx">
+      <node concept="3HG_t4" id="QOfrm8STK" role="3Z9vGx">
         <property role="3HG_t5" value="The claim and the evidence in one place. The part satisfy says that the prototype meets maxMassReq: this is the claim of the design. The verification usage runs MassVerification for the prototype: this is the evidence that will support or refute the claim. The verdict of the run is available as massCheck.verdict, for instance to be reported. Claim and evidence refer to the same requirement and to the same part, which is what makes the model traceable." />
         <property role="TrG5h" value="intro" />
       </node>
-      <node concept="3ZUotO" id="QOfrlVYfR" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8STL" role="3Z9vGx">
         <property role="TrG5h" value="Campaign" />
-        <node concept="8GF0z" id="QOfrlVYfS" role="3w00ZY">
+        <node concept="8GF0z" id="QOfrm8STM" role="3w00ZY">
           <property role="TrG5h" value="prototype" />
-          <node concept="8CKM2" id="QOfrlVYfT" role="3w00ZT">
-            <node concept="AsIwX" id="QOfrlVYfU" role="1MHwYB">
-              <node concept="AsIwU" id="QOfrlVYhU" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYf7" resolve="SurveyDrone" />
+          <node concept="8CKM2" id="QOfrm8STN" role="3w00ZT">
+            <node concept="AsIwX" id="QOfrm8STO" role="1MHwYB">
+              <node concept="AsIwU" id="QOfrm8SVO" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8ST1" resolve="SurveyDrone" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3v7bcZ" id="QOfrlVYfV" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrlVYfW" role="3v7bcx">
+        <node concept="3v7bcZ" id="QOfrm8STP" role="3w00ZY">
+          <node concept="3wdj9f" id="QOfrm8STQ" role="3v7bcx">
             <property role="3wdj9b" value="maxMassReq" />
-            <ref role="3wdj98" node="QOfrlVYf4" resolve="maxMassReq" />
+            <ref role="3wdj98" node="QOfrm8SSY" resolve="maxMassReq" />
           </node>
-          <node concept="8d1xg" id="QOfrlVYfX" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrlVYfY" role="3hppFZ">
+          <node concept="8d1xg" id="QOfrm8STR" role="3v7bcw">
+            <node concept="3wdj9f" id="QOfrm8STS" role="3hppFZ">
               <property role="3wdj9b" value="prototype" />
-              <ref role="3wdj98" node="QOfrlVYfS" resolve="prototype" />
+              <ref role="3wdj98" node="QOfrm8STM" resolve="prototype" />
             </node>
           </node>
         </node>
-        <node concept="SPUEx" id="QOfrlVYfZ" role="3w00ZY">
+        <node concept="SPUEx" id="QOfrm8STT" role="3w00ZY">
           <property role="TrG5h" value="massCheck" />
-          <node concept="35c6Ng" id="QOfrlVYg0" role="SPUDp">
-            <node concept="AsIwX" id="QOfrlVYg1" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYhV" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYfo" resolve="MassVerification" />
+          <node concept="35c6Ng" id="QOfrm8STU" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8STV" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SVP" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8STi" resolve="MassVerification" />
               </node>
             </node>
           </node>
-          <node concept="38pZY" id="QOfrlVYg2" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrlVYg3" role="3wdj9d">
+          <node concept="38pZY" id="QOfrm8STW" role="SPUDq">
+            <node concept="3wdj9f" id="QOfrm8STX" role="3wdj9d">
               <property role="3wdj9b" value="testDrone" />
-              <ref role="3wdj98" node="QOfrlVYfp" resolve="testDrone" />
+              <ref role="3wdj98" node="QOfrm8STj" resolve="testDrone" />
             </node>
-            <node concept="8d1xg" id="QOfrlVYg4" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlVYg5" role="3hppFZ">
+            <node concept="8d1xg" id="QOfrm8STY" role="34b1dU">
+              <node concept="3wdj9f" id="QOfrm8STZ" role="3hppFZ">
                 <property role="3wdj9b" value="prototype" />
-                <ref role="3wdj98" node="QOfrlVYfS" resolve="prototype" />
+                <ref role="3wdj98" node="QOfrm8STM" resolve="prototype" />
               </node>
             </node>
           </node>
@@ -417,112 +417,112 @@
       </node>
     </node>
   </node>
-  <node concept="2h0jOr" id="QOfrlVYg6">
+  <node concept="2h0jOr" id="QOfrm8SU0">
     <property role="TrG5h" value="_050_exercise" />
-    <node concept="3Z9vzX" id="QOfrlVYg7" role="2h0jOs">
+    <node concept="3Z9vzX" id="QOfrm8SU1" role="2h0jOs">
       <property role="TrG5h" value="FlightTimeCaseExercise" />
-      <node concept="3Z0THl" id="QOfrlVYg8" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SU2" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYg9" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhW" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SU3" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVQ" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYga" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SU4" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYgb" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhX" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SU5" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVR" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYgc" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SU6" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYgd" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYhY" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SU7" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVS" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
           </node>
         </node>
       </node>
-      <node concept="3HG_t4" id="QOfrlVYge" role="3Z9vGx">
+      <node concept="3HG_t4" id="QOfrm8SU8" role="3Z9vGx">
         <property role="3HG_t5" value="Exercise: a flight-time case end to end. The drone, the requirement minFlightTimeReq and the survey design are given. 1. Write a verification case definition FlightTimeVerification with the subject testDrone (typed by Drone), the objective flightTimeObjective that verifies minFlightTimeReq, an action fly with the out parameter measuredTime typed by ISQBase::DurationValue, and the return parameter verdict of type VerificationCases::VerdictKind, computed as PassIf(fly.measuredTime &gt;= 1200 [s]). 2. In Campaign, state that the prototype satisfies minFlightTimeReq, and add a verification usage flightTimeCheck for the prototype." />
         <property role="TrG5h" value="task" />
       </node>
-      <node concept="3ZUotO" id="QOfrlVYgf" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8SU9" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
-        <node concept="8EhU9" id="QOfrlVYgg" role="3w00ZY">
+        <node concept="8EhU9" id="QOfrm8SUa" role="3w00ZY">
           <property role="TrG5h" value="maxFlightTime" />
-          <node concept="8EhVB" id="QOfrlVYgh" role="8EhU5">
-            <node concept="AsIwX" id="QOfrlVYgi" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYhZ" role="AsIwY">
+          <node concept="8EhVB" id="QOfrm8SUb" role="8EhU5">
+            <node concept="AsIwX" id="QOfrm8SUc" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SVT" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
               </node>
-              <node concept="AsIwU" id="QOfrlVYi0" role="AsIwY">
+              <node concept="AsIwU" id="QOfrm8SVU" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="66VRr" id="QOfrlVYgj" role="3Z9vGx">
+      <node concept="66VRr" id="QOfrm8SUd" role="3Z9vGx">
         <property role="TrG5h" value="MinFlightTime" />
-        <node concept="38pZY" id="QOfrlVYgk" role="66U86">
+        <node concept="38pZY" id="QOfrm8SUe" role="66U86">
           <property role="TrG5h" value="drone" />
-          <node concept="35c6Ng" id="QOfrlVYgl" role="35c6Nl">
-            <node concept="AsIwX" id="QOfrlVYgm" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYi1" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYgf" resolve="Drone" />
+          <node concept="35c6Ng" id="QOfrm8SUf" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm8SUg" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SVV" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SU9" resolve="Drone" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3TIFEV" id="QOfrlVYgn" role="66U86">
-          <node concept="3bnkR8" id="QOfrlVYgo" role="SPUDi">
+        <node concept="3TIFEV" id="QOfrm8SUh" role="66U86">
+          <node concept="3bnkR8" id="QOfrm8SUi" role="SPUDi">
             <property role="3bnkR9" value="drone.maxFlightTime &gt;= 1200 [s]" />
           </node>
         </node>
       </node>
-      <node concept="SPUEH" id="QOfrlVYgp" role="3Z9vGx">
+      <node concept="SPUEH" id="QOfrm8SUj" role="3Z9vGx">
         <property role="TrG5h" value="minFlightTimeReq" />
-        <node concept="35c6Ng" id="QOfrlVYgq" role="SPUDp">
-          <node concept="AsIwX" id="QOfrlVYgr" role="2_tBl3">
-            <node concept="AsIwU" id="QOfrlVYi2" role="AsIwY">
-              <ref role="AsIwW" node="QOfrlVYgj" resolve="MinFlightTime" />
+        <node concept="35c6Ng" id="QOfrm8SUk" role="SPUDp">
+          <node concept="AsIwX" id="QOfrm8SUl" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8SVW" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8SUd" resolve="MinFlightTime" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3ZUotO" id="QOfrlVYgs" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8SUm" role="3Z9vGx">
         <property role="TrG5h" value="SurveyDrone" />
-        <node concept="8CKM2" id="QOfrlVYgt" role="3w00Zx">
-          <node concept="AsIwX" id="QOfrlVYgu" role="1MHwYB">
-            <node concept="AsIwU" id="QOfrlVYi3" role="AsIwY">
-              <ref role="AsIwW" node="QOfrlVYgf" resolve="Drone" />
+        <node concept="8CKM2" id="QOfrm8SUn" role="3w00Zx">
+          <node concept="AsIwX" id="QOfrm8SUo" role="1MHwYB">
+            <node concept="AsIwU" id="QOfrm8SVX" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8SU9" resolve="Drone" />
             </node>
           </node>
         </node>
-        <node concept="8EhU9" id="QOfrlVYgv" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrlVYgw" role="3wdj9d">
+        <node concept="8EhU9" id="QOfrm8SUp" role="3w00ZY">
+          <node concept="3wdj9f" id="QOfrm8SUq" role="3wdj9d">
             <property role="3wdj9b" value="maxFlightTime" />
-            <ref role="3wdj98" node="QOfrlVYgg" resolve="maxFlightTime" />
+            <ref role="3wdj98" node="QOfrm8SUa" resolve="maxFlightTime" />
           </node>
-          <node concept="3bnkR8" id="QOfrlVYgx" role="2gbwqI">
+          <node concept="3bnkR8" id="QOfrm8SUr" role="2gbwqI">
             <property role="3bnkR9" value="1500 [s]" />
           </node>
         </node>
       </node>
-      <node concept="3ZUotO" id="QOfrlVYgy" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8SUs" role="3Z9vGx">
         <property role="TrG5h" value="Campaign" />
-        <node concept="8GF0z" id="QOfrlVYgz" role="3w00ZY">
+        <node concept="8GF0z" id="QOfrm8SUt" role="3w00ZY">
           <property role="TrG5h" value="prototype" />
-          <node concept="8CKM2" id="QOfrlVYg$" role="3w00ZT">
-            <node concept="AsIwX" id="QOfrlVYg_" role="1MHwYB">
-              <node concept="AsIwU" id="QOfrlVYi4" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYgs" resolve="SurveyDrone" />
+          <node concept="8CKM2" id="QOfrm8SUu" role="3w00ZT">
+            <node concept="AsIwX" id="QOfrm8SUv" role="1MHwYB">
+              <node concept="AsIwU" id="QOfrm8SVY" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUm" resolve="SurveyDrone" />
               </node>
             </node>
           </node>
@@ -530,211 +530,211 @@
       </node>
     </node>
   </node>
-  <node concept="2h0jOr" id="QOfrlVYgA">
+  <node concept="2h0jOr" id="QOfrm8SUw">
     <property role="TrG5h" value="_060_exercise_solution" />
-    <node concept="3Z9vzX" id="QOfrlVYgB" role="2h0jOs">
+    <node concept="3Z9vzX" id="QOfrm8SUx" role="2h0jOs">
       <property role="TrG5h" value="FlightTimeCaseSolution" />
-      <node concept="3Z0THl" id="QOfrlVYgC" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SUy" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYgD" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYi5" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SUz" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SVZ" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYgE" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SU$" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYgF" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYi6" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SU_" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SW0" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
         </node>
       </node>
-      <node concept="3Z0THl" id="QOfrlVYgG" role="3Z9vGx">
+      <node concept="3Z0THl" id="QOfrm8SUA" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="AsIwX" id="QOfrlVYgH" role="AsIwy">
-          <node concept="AsIwU" id="QOfrlVYi7" role="AsIwY">
+        <node concept="AsIwX" id="QOfrm8SUB" role="AsIwy">
+          <node concept="AsIwU" id="QOfrm8SW1" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
           </node>
         </node>
       </node>
-      <node concept="3HG_t4" id="QOfrlVYgI" role="3Z9vGx">
+      <node concept="3HG_t4" id="QOfrm8SUC" role="3Z9vGx">
         <property role="3HG_t5" value="Solution. The case has the same three parts as MassVerification: objective, step, verdict. Campaign holds the claim, satisfy, and the evidence, the verification usage." />
         <property role="TrG5h" value="intro" />
       </node>
-      <node concept="3ZUotO" id="QOfrlVYgJ" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8SUD" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
-        <node concept="8EhU9" id="QOfrlVYgK" role="3w00ZY">
+        <node concept="8EhU9" id="QOfrm8SUE" role="3w00ZY">
           <property role="TrG5h" value="maxFlightTime" />
-          <node concept="8EhVB" id="QOfrlVYgL" role="8EhU5">
-            <node concept="AsIwX" id="QOfrlVYgM" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYi8" role="AsIwY">
+          <node concept="8EhVB" id="QOfrm8SUF" role="8EhU5">
+            <node concept="AsIwX" id="QOfrm8SUG" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SW2" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
               </node>
-              <node concept="AsIwU" id="QOfrlVYi9" role="AsIwY">
+              <node concept="AsIwU" id="QOfrm8SW3" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="66VRr" id="QOfrlVYgN" role="3Z9vGx">
+      <node concept="66VRr" id="QOfrm8SUH" role="3Z9vGx">
         <property role="TrG5h" value="MinFlightTime" />
-        <node concept="38pZY" id="QOfrlVYgO" role="66U86">
+        <node concept="38pZY" id="QOfrm8SUI" role="66U86">
           <property role="TrG5h" value="drone" />
-          <node concept="35c6Ng" id="QOfrlVYgP" role="35c6Nl">
-            <node concept="AsIwX" id="QOfrlVYgQ" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYia" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYgJ" resolve="Drone" />
+          <node concept="35c6Ng" id="QOfrm8SUJ" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm8SUK" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SW4" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUD" resolve="Drone" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3TIFEV" id="QOfrlVYgR" role="66U86">
-          <node concept="3bnkR8" id="QOfrlVYgS" role="SPUDi">
+        <node concept="3TIFEV" id="QOfrm8SUL" role="66U86">
+          <node concept="3bnkR8" id="QOfrm8SUM" role="SPUDi">
             <property role="3bnkR9" value="drone.maxFlightTime &gt;= 1200 [s]" />
           </node>
         </node>
       </node>
-      <node concept="SPUEH" id="QOfrlVYgT" role="3Z9vGx">
+      <node concept="SPUEH" id="QOfrm8SUN" role="3Z9vGx">
         <property role="TrG5h" value="minFlightTimeReq" />
-        <node concept="35c6Ng" id="QOfrlVYgU" role="SPUDp">
-          <node concept="AsIwX" id="QOfrlVYgV" role="2_tBl3">
-            <node concept="AsIwU" id="QOfrlVYib" role="AsIwY">
-              <ref role="AsIwW" node="QOfrlVYgN" resolve="MinFlightTime" />
+        <node concept="35c6Ng" id="QOfrm8SUO" role="SPUDp">
+          <node concept="AsIwX" id="QOfrm8SUP" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8SW5" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8SUH" resolve="MinFlightTime" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3ZUotO" id="QOfrlVYgW" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8SUQ" role="3Z9vGx">
         <property role="TrG5h" value="SurveyDrone" />
-        <node concept="8CKM2" id="QOfrlVYgX" role="3w00Zx">
-          <node concept="AsIwX" id="QOfrlVYgY" role="1MHwYB">
-            <node concept="AsIwU" id="QOfrlVYic" role="AsIwY">
-              <ref role="AsIwW" node="QOfrlVYgJ" resolve="Drone" />
+        <node concept="8CKM2" id="QOfrm8SUR" role="3w00Zx">
+          <node concept="AsIwX" id="QOfrm8SUS" role="1MHwYB">
+            <node concept="AsIwU" id="QOfrm8SW6" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8SUD" resolve="Drone" />
             </node>
           </node>
         </node>
-        <node concept="8EhU9" id="QOfrlVYgZ" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrlVYh0" role="3wdj9d">
+        <node concept="8EhU9" id="QOfrm8SUT" role="3w00ZY">
+          <node concept="3wdj9f" id="QOfrm8SUU" role="3wdj9d">
             <property role="3wdj9b" value="maxFlightTime" />
-            <ref role="3wdj98" node="QOfrlVYgK" resolve="maxFlightTime" />
+            <ref role="3wdj98" node="QOfrm8SUE" resolve="maxFlightTime" />
           </node>
-          <node concept="3bnkR8" id="QOfrlVYh1" role="2gbwqI">
+          <node concept="3bnkR8" id="QOfrm8SUV" role="2gbwqI">
             <property role="3bnkR9" value="1500 [s]" />
           </node>
         </node>
       </node>
-      <node concept="66VRK" id="QOfrlVYh2" role="3Z9vGx">
+      <node concept="66VRK" id="QOfrm8SUW" role="3Z9vGx">
         <property role="TrG5h" value="FlightTimeVerification" />
-        <node concept="38pZY" id="QOfrlVYh3" role="66U86">
+        <node concept="38pZY" id="QOfrm8SUX" role="66U86">
           <property role="TrG5h" value="testDrone" />
-          <node concept="35c6Ng" id="QOfrlVYh4" role="35c6Nl">
-            <node concept="AsIwX" id="QOfrlVYh5" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYid" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYgJ" resolve="Drone" />
+          <node concept="35c6Ng" id="QOfrm8SUY" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm8SUZ" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SW7" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUD" resolve="Drone" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="38pZS" id="QOfrlVYh6" role="66U86">
+        <node concept="38pZS" id="QOfrm8SV0" role="66U86">
           <property role="TrG5h" value="flightTimeObjective" />
-          <node concept="3TIFET" id="QOfrlVYh7" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrlVYh8" role="3TIFEy">
+          <node concept="3TIFET" id="QOfrm8SV1" role="SPUDq">
+            <node concept="3wdj9f" id="QOfrm8SV2" role="3TIFEy">
               <property role="3wdj9b" value="minFlightTimeReq" />
-              <ref role="3wdj98" node="QOfrlVYgT" resolve="minFlightTimeReq" />
+              <ref role="3wdj98" node="QOfrm8SUN" resolve="minFlightTimeReq" />
             </node>
           </node>
         </node>
-        <node concept="SPUEF" id="QOfrlVYh9" role="66U86">
+        <node concept="SPUEF" id="QOfrm8SV3" role="66U86">
           <property role="TrG5h" value="fly" />
-          <node concept="35c6Nh" id="QOfrlVYha" role="SPUDq">
+          <node concept="35c6Nh" id="QOfrm8SV4" role="SPUDq">
             <property role="TrG5h" value="measuredTime" />
             <property role="1Bdp3X" value="true" />
-            <node concept="3xZtmk" id="QOfrlVYhb" role="35c6Nr">
+            <node concept="3xZtmk" id="QOfrm8SV5" role="35c6Nr">
               <property role="3xZtlB" value="3th7jSwWnJl/out" />
             </node>
-            <node concept="35c6Ng" id="QOfrlVYhc" role="35c6Nl">
-              <node concept="AsIwX" id="QOfrlVYhd" role="2_tBl3">
-                <node concept="AsIwU" id="QOfrlVYie" role="AsIwY">
+            <node concept="35c6Ng" id="QOfrm8SV6" role="35c6Nl">
+              <node concept="AsIwX" id="QOfrm8SV7" role="2_tBl3">
+                <node concept="AsIwU" id="QOfrm8SW8" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
                 </node>
-                <node concept="AsIwU" id="QOfrlVYif" role="AsIwY">
+                <node concept="AsIwU" id="QOfrm8SW9" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
                 </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="4Zb4V" id="QOfrlVYhe" role="66U86">
+        <node concept="4Zb4V" id="QOfrm8SV8" role="66U86">
           <property role="TrG5h" value="verdict" />
-          <node concept="35c6Ng" id="QOfrlVYhf" role="35c6Nl">
-            <node concept="AsIwX" id="QOfrlVYhg" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYig" role="AsIwY">
+          <node concept="35c6Ng" id="QOfrm8SV9" role="35c6Nl">
+            <node concept="AsIwX" id="QOfrm8SVa" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SWa" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
               </node>
-              <node concept="AsIwU" id="QOfrlVYih" role="AsIwY">
+              <node concept="AsIwU" id="QOfrm8SWb" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5A3i" resolve="VerdictKind" />
               </node>
             </node>
           </node>
-          <node concept="3koz$G" id="QOfrlVYhh" role="34b1dU">
-            <node concept="AsIwX" id="QOfrlVYhk" role="3koz$E">
-              <node concept="AsIwU" id="QOfrlVYii" role="AsIwY">
+          <node concept="3koz$G" id="QOfrm8SVb" role="34b1dU">
+            <node concept="AsIwX" id="QOfrm8SVe" role="3koz$E">
+              <node concept="AsIwU" id="QOfrm8SWc" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5A3o" resolve="PassIf" />
               </node>
             </node>
-            <node concept="3bnkR8" id="QOfrlVYhl" role="3koz$F">
+            <node concept="3bnkR8" id="QOfrm8SVf" role="3koz$F">
               <property role="3bnkR9" value="fly.measuredTime &gt;= 1200 [s]" />
             </node>
           </node>
         </node>
       </node>
-      <node concept="3ZUotO" id="QOfrlVYhm" role="3Z9vGx">
+      <node concept="3ZUotO" id="QOfrm8SVg" role="3Z9vGx">
         <property role="TrG5h" value="Campaign" />
-        <node concept="8GF0z" id="QOfrlVYhn" role="3w00ZY">
+        <node concept="8GF0z" id="QOfrm8SVh" role="3w00ZY">
           <property role="TrG5h" value="prototype" />
-          <node concept="8CKM2" id="QOfrlVYho" role="3w00ZT">
-            <node concept="AsIwX" id="QOfrlVYhp" role="1MHwYB">
-              <node concept="AsIwU" id="QOfrlVYij" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYgW" resolve="SurveyDrone" />
+          <node concept="8CKM2" id="QOfrm8SVi" role="3w00ZT">
+            <node concept="AsIwX" id="QOfrm8SVj" role="1MHwYB">
+              <node concept="AsIwU" id="QOfrm8SWd" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUQ" resolve="SurveyDrone" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="3v7bcZ" id="QOfrlVYhq" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrlVYhr" role="3v7bcx">
+        <node concept="3v7bcZ" id="QOfrm8SVk" role="3w00ZY">
+          <node concept="3wdj9f" id="QOfrm8SVl" role="3v7bcx">
             <property role="3wdj9b" value="minFlightTimeReq" />
-            <ref role="3wdj98" node="QOfrlVYgT" resolve="minFlightTimeReq" />
+            <ref role="3wdj98" node="QOfrm8SUN" resolve="minFlightTimeReq" />
           </node>
-          <node concept="8d1xg" id="QOfrlVYhs" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrlVYht" role="3hppFZ">
+          <node concept="8d1xg" id="QOfrm8SVm" role="3v7bcw">
+            <node concept="3wdj9f" id="QOfrm8SVn" role="3hppFZ">
               <property role="3wdj9b" value="prototype" />
-              <ref role="3wdj98" node="QOfrlVYhn" resolve="prototype" />
+              <ref role="3wdj98" node="QOfrm8SVh" resolve="prototype" />
             </node>
           </node>
         </node>
-        <node concept="SPUEx" id="QOfrlVYhu" role="3w00ZY">
+        <node concept="SPUEx" id="QOfrm8SVo" role="3w00ZY">
           <property role="TrG5h" value="flightTimeCheck" />
-          <node concept="35c6Ng" id="QOfrlVYhv" role="SPUDp">
-            <node concept="AsIwX" id="QOfrlVYhw" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrlVYik" role="AsIwY">
-                <ref role="AsIwW" node="QOfrlVYh2" resolve="FlightTimeVerification" />
+          <node concept="35c6Ng" id="QOfrm8SVp" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8SVq" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8SWe" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUW" resolve="FlightTimeVerification" />
               </node>
             </node>
           </node>
-          <node concept="38pZY" id="QOfrlVYhx" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrlVYhy" role="3wdj9d">
+          <node concept="38pZY" id="QOfrm8SVr" role="SPUDq">
+            <node concept="3wdj9f" id="QOfrm8SVs" role="3wdj9d">
               <property role="3wdj9b" value="testDrone" />
-              <ref role="3wdj98" node="QOfrlVYh3" resolve="testDrone" />
+              <ref role="3wdj98" node="QOfrm8SUX" resolve="testDrone" />
             </node>
-            <node concept="8d1xg" id="QOfrlVYhz" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrlVYh$" role="3hppFZ">
+            <node concept="8d1xg" id="QOfrm8SVt" role="34b1dU">
+              <node concept="3wdj9f" id="QOfrm8SVu" role="3hppFZ">
                 <property role="3wdj9b" value="prototype" />
-                <ref role="3wdj98" node="QOfrlVYhn" resolve="prototype" />
+                <ref role="3wdj98" node="QOfrm8SVh" resolve="prototype" />
               </node>
             </node>
           </node>
