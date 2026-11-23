@@ -24,6 +24,9 @@
       <concept id="4292084407509826378" name="com.symo.sysmlv2.baselan.structure.ISysMLv2AssertConstraintUsage" flags="ngI" index="c3jtd">
         <property id="6353433212932081547" name="isNegated" index="SPUDj" />
       </concept>
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -455,9 +458,12 @@
             </node>
           </node>
           <node concept="8EhU9" id="QOfrfCNQC" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrfCNQD" role="3wdj9d">
-              <property role="3wdj9b" value="massLimit" />
-              <ref role="3wdj98" node="QOfrfCNPw" resolve="massLimit" />
+            <node concept="fooMJ" id="1WalqIQBMjr" role="3wdj9d">
+              <node concept="AsIwX" id="1WalqIQBMjv" role="fooMH">
+                <node concept="AsIwU" id="1WalqIQBMjw" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNPw" resolve="massLimit" />
+                </node>
+              </node>
             </node>
             <node concept="3bnkR8" id="QOfrfCNQE" role="2gbwqI">
               <property role="3bnkR9" value="4 [kg]" />

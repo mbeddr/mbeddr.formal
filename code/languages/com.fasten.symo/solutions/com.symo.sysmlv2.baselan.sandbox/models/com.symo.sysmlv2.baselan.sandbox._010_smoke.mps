@@ -21,6 +21,9 @@
         <child id="7140692429570186950" name="specializes" index="3xKGGC" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -49,10 +52,6 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
@@ -433,15 +432,21 @@
         </node>
       </node>
       <node concept="8GF0z" id="6coPuU3hCau" role="3w00ZY">
-        <node concept="3wdj9f" id="6coPuU3hCav" role="3wdj9d">
-          <property role="3wdj9b" value="wheels" />
-          <ref role="3wdj98" node="6coPuU3hCan" resolve="wheels" />
+        <node concept="fooMJ" id="1WalqIQBRtF" role="3wdj9d">
+          <node concept="AsIwX" id="1WalqIQBRtJ" role="fooMH">
+            <node concept="AsIwU" id="1WalqIQBRtK" role="AsIwY">
+              <ref role="AsIwW" node="6coPuU3hCan" resolve="wheels" />
+            </node>
+          </node>
         </node>
       </node>
       <node concept="8EhU9" id="6coPuU3hCaw" role="3w00ZY">
-        <node concept="3wdj9f" id="6coPuU3hCax" role="3wdj9d">
-          <property role="3wdj9b" value="mass" />
-          <ref role="3wdj98" node="6coPuU3hCaq" resolve="mass" />
+        <node concept="fooMJ" id="1WalqIQBRt_" role="3wdj9d">
+          <node concept="AsIwX" id="1WalqIQBRtD" role="fooMH">
+            <node concept="AsIwU" id="1WalqIQBRtE" role="AsIwY">
+              <ref role="AsIwW" node="6coPuU3hCaq" resolve="mass" />
+            </node>
+          </node>
         </node>
       </node>
       <node concept="8GF0z" id="6coPuU3hCay" role="3w00ZY">
@@ -457,20 +462,29 @@
           <property role="8EhVr" value="2" />
           <property role="8EhVk" value="2" />
         </node>
-        <node concept="3wdj9f" id="6coPuU3hCaz" role="3wdj9c">
-          <property role="3wdj9b" value="wheels" />
-          <ref role="3wdj98" node="6coPuU3hCau" />
+        <node concept="fooMJ" id="1WalqIQBIus" role="3wdj9c">
+          <node concept="AsIwX" id="1WalqIQBIuw" role="fooMH">
+            <node concept="AsIwU" id="1WalqIQBIux" role="AsIwY">
+              <ref role="AsIwW" node="6coPuU3hCau" />
+            </node>
+          </node>
         </node>
       </node>
       <node concept="8GF0z" id="6coPuU3hCaA" role="3w00ZY">
         <property role="TrG5h" value="spare" />
-        <node concept="3wdj9f" id="6coPuU3hCaB" role="3wdj9c">
-          <property role="3wdj9b" value="wheels" />
-          <ref role="3wdj98" node="6coPuU3hCau" />
+        <node concept="fooMJ" id="1WalqIQBIuy" role="3wdj9c">
+          <node concept="AsIwX" id="1WalqIQBIuA" role="fooMH">
+            <node concept="AsIwU" id="1WalqIQBIuB" role="AsIwY">
+              <ref role="AsIwW" node="6coPuU3hCau" />
+            </node>
+          </node>
         </node>
-        <node concept="3wdj9f" id="6coPuU3hCaC" role="3wdj9c">
-          <property role="3wdj9b" value="frontWheels" />
-          <ref role="3wdj98" node="6coPuU3hCay" resolve="frontWheels" />
+        <node concept="fooMJ" id="1WalqIQBIuC" role="3wdj9c">
+          <node concept="AsIwX" id="1WalqIQBIuG" role="fooMH">
+            <node concept="AsIwU" id="1WalqIQBIuH" role="AsIwY">
+              <ref role="AsIwW" node="6coPuU3hCay" resolve="frontWheels" />
+            </node>
+          </node>
         </node>
       </node>
     </node>

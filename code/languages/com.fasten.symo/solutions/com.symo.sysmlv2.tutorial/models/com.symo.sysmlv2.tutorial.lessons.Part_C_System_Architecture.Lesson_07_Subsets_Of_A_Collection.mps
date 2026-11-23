@@ -15,6 +15,9 @@
         <property id="8930763252717678343" name="lower" index="8EhVr" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -42,10 +45,6 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -137,9 +136,12 @@
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFRE" role="3wdj9c">
-            <property role="3wdj9b" value="sensors" />
-            <ref role="3wdj98" node="4WRUqFfVFRw" resolve="sensors" />
+          <node concept="fooMJ" id="1WalqIQBItA" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBItE" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBItF" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRw" resolve="sensors" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8GF0z" id="4WRUqFfVFRF" role="3w00ZY">
@@ -157,9 +159,12 @@
             <property role="8EhVr" value="1" />
             <property role="8EhVk" value="1" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFRK" role="3wdj9c">
-            <property role="3wdj9b" value="sensors" />
-            <ref role="3wdj98" node="4WRUqFfVFRw" resolve="sensors" />
+          <node concept="fooMJ" id="1WalqIQBItG" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBItK" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBItL" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRw" resolve="sensors" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -238,9 +243,12 @@
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFS9" role="3wdj9c">
-            <property role="3wdj9b" value="sensors" />
-            <ref role="3wdj98" node="4WRUqFfVFRZ" resolve="sensors" />
+          <node concept="fooMJ" id="1WalqIQBItM" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBItQ" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBItR" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRZ" resolve="sensors" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8GF0z" id="4WRUqFfVFSa" role="3w00ZY">
@@ -258,9 +266,12 @@
             <property role="8EhVr" value="1" />
             <property role="8EhVk" value="1" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFSf" role="3wdj9c">
-            <property role="3wdj9b" value="sensors" />
-            <ref role="3wdj98" node="4WRUqFfVFRZ" resolve="sensors" />
+          <node concept="fooMJ" id="1WalqIQBItS" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBItW" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBItX" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRZ" resolve="sensors" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -282,9 +293,12 @@
             <property role="8EhVr" value="3" />
             <property role="8EhVk" value="3" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFSm" role="3wdj9d">
-            <property role="3wdj9b" value="sensors" />
-            <ref role="3wdj98" node="4WRUqFfVFRZ" resolve="sensors" />
+          <node concept="fooMJ" id="1WalqIQBRt1" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBRt5" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBRt6" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFRZ" resolve="sensors" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8CKM2" id="4WRUqFfVFSn" role="3w00Zx">
@@ -427,9 +441,12 @@
             <property role="8EhVr" value="4" />
             <property role="8EhVk" value="4" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFT4" role="3wdj9c">
-            <property role="3wdj9b" value="motors" />
-            <ref role="3wdj98" node="4WRUqFfVFSU" resolve="motors" />
+          <node concept="fooMJ" id="1WalqIQBItY" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBIu2" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBIu3" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSU" resolve="motors" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8GF0z" id="4WRUqFfVFT5" role="3w00ZY">
@@ -447,9 +464,12 @@
             <property role="8EhVr" value="1" />
             <property role="8EhVk" value="1" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFTa" role="3wdj9c">
-            <property role="3wdj9b" value="motors" />
-            <ref role="3wdj98" node="4WRUqFfVFSU" resolve="motors" />
+          <node concept="fooMJ" id="1WalqIQBIu4" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBIu8" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBIu9" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSU" resolve="motors" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -471,9 +491,12 @@
             <property role="8EhVr" value="5" />
             <property role="8EhVk" value="5" />
           </node>
-          <node concept="3wdj9f" id="4WRUqFfVFTh" role="3wdj9d">
-            <property role="3wdj9b" value="motors" />
-            <ref role="3wdj98" node="4WRUqFfVFSU" resolve="motors" />
+          <node concept="fooMJ" id="1WalqIQBRt7" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBRtb" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBRtc" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVFSU" resolve="motors" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8CKM2" id="4WRUqFfVFTi" role="3w00Zx">
@@ -487,3 +510,4 @@
     </node>
   </node>
 </model>
+

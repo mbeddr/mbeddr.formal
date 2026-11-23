@@ -21,6 +21,9 @@
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -340,9 +343,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8z9d" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8z9e" role="3wdj9d">
-            <property role="3wdj9b" value="mass" />
-            <ref role="3wdj98" node="QOfrm8z8N" resolve="mass" />
+          <node concept="fooMJ" id="1WalqIQBMdT" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMdX" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMdY" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8z8N" resolve="mass" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8z9f" role="2gbwqI">
             <property role="3bnkR9" value="0.35 [kg]" />
@@ -686,9 +692,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8zaN" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8zaO" role="3wdj9d">
-            <property role="3wdj9b" value="mass" />
-            <ref role="3wdj98" node="QOfrm8za$" resolve="mass" />
+          <node concept="fooMJ" id="1WalqIQBMdZ" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMe3" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMe4" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8za$" resolve="mass" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8zaP" role="2gbwqI">
             <property role="3bnkR9" value="0.18 [kg]" />

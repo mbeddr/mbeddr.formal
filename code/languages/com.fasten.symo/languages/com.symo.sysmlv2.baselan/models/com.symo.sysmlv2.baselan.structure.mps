@@ -2746,14 +2746,14 @@
       <property role="20kJfa" value="subsets" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="6coPuU3buux" resolve="SysMLv2UsageRef" />
+      <ref role="20lvS9" node="1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
     </node>
     <node concept="1TJgyj" id="6coPuU3buuz" role="1TKVEi">
       <property role="IQ2ns" value="7140692429575677859" />
       <property role="20kJfa" value="redefines" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="6coPuU3buux" resolve="SysMLv2UsageRef" />
+      <ref role="20lvS9" node="1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
     </node>
     <node concept="1TJgyj" id="7ij$Ne$bej0" role="1TKVEi">
       <property role="IQ2ns" value="8400219579983127744" />
@@ -2809,7 +2809,7 @@
       <property role="20kJfa" value="references" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="6coPuU3buux" resolve="SysMLv2UsageRef" />
+      <ref role="20lvS9" node="1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
     </node>
   </node>
   <node concept="PlHQZ" id="3Igz0sRBrH8">

@@ -4334,7 +4334,7 @@
         <node concept="3cpWsn" id="6p3MfvoNsUs" role="1Duv9x">
           <property role="TrG5h" value="ref" />
           <node concept="3Tqbb2" id="6p3MfvoNsUt" role="1tU5fm">
-            <ref role="ehGHo" to="5rf1:6coPuU3buux" resolve="SysMLv2UsageRef" />
+            <ref role="ehGHo" to="5rf1:1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
           </node>
         </node>
         <node concept="3clFbS" id="6p3MfvoNsUu" role="2LFqv$">
@@ -4352,8 +4352,8 @@
                   <node concept="37vLTw" id="6p3MfvoNsU_" role="2Oq$k0">
                     <ref role="3cqZAo" node="6p3MfvoNsUs" resolve="ref" />
                   </node>
-                  <node concept="3TrEf2" id="6p3MfvoNsUA" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:6coPuU3buuA" resolve="usage" />
+                  <node concept="3zqWPK" id="1WalqIPwsQv" role="2OqNvi">
+                    <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
                   </node>
                 </node>
               </node>
@@ -4402,8 +4402,8 @@
                       <node concept="37vLTw" id="6p3MfvoNsUV" role="2Oq$k0">
                         <ref role="3cqZAo" node="6p3MfvoNsUs" resolve="ref" />
                       </node>
-                      <node concept="3TrEf2" id="6p3MfvoNsUW" role="2OqNvi">
-                        <ref role="3Tt5mk" to="5rf1:6coPuU3buuA" resolve="usage" />
+                      <node concept="3zqWPK" id="1WalqIPwsRr" role="2OqNvi">
+                        <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
                       </node>
                     </node>
                   </node>

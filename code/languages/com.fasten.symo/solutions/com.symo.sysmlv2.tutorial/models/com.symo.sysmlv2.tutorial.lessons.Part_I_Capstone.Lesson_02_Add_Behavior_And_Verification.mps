@@ -25,6 +25,9 @@
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -231,9 +234,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8GLC" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8GLD" role="3wdj9d">
-            <property role="3wdj9b" value="mass" />
-            <ref role="3wdj98" node="QOfrm8GLp" resolve="mass" />
+          <node concept="fooMJ" id="1WalqIQBMiX" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMj1" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMj2" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8GLp" resolve="mass" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8GLE" role="2gbwqI">
             <property role="3bnkR9" value="0.35 [kg]" />
@@ -518,9 +524,12 @@
             </node>
           </node>
           <node concept="38pZY" id="QOfrm8GMU" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrm8GMV" role="3wdj9d">
-              <property role="3wdj9b" value="testCamera" />
-              <ref role="3wdj98" node="QOfrm8GMe" resolve="testCamera" />
+            <node concept="fooMJ" id="1WalqIQBMjf" role="3wdj9d">
+              <node concept="AsIwX" id="1WalqIQBMjj" role="fooMH">
+                <node concept="AsIwU" id="1WalqIQBMjk" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8GMe" resolve="testCamera" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="QOfrm8GMW" role="34b1dU">
               <node concept="3wdj9f" id="QOfrm8GMX" role="3hppFZ">
@@ -629,9 +638,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8GNp" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8GNq" role="3wdj9d">
-            <property role="3wdj9b" value="mass" />
-            <ref role="3wdj98" node="QOfrm8GNa" resolve="mass" />
+          <node concept="fooMJ" id="1WalqIQBMj3" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMj7" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMj8" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8GNa" resolve="mass" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8GNr" role="2gbwqI">
             <property role="3bnkR9" value="0.18 [kg]" />
@@ -728,9 +740,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8GNP" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8GNQ" role="3wdj9d">
-            <property role="3wdj9b" value="mass" />
-            <ref role="3wdj98" node="QOfrm8GNA" resolve="mass" />
+          <node concept="fooMJ" id="1WalqIQBMj9" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMjd" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMje" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8GNA" resolve="mass" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8GNR" role="2gbwqI">
             <property role="3bnkR9" value="0.18 [kg]" />
@@ -871,9 +886,12 @@
             </node>
           </node>
           <node concept="38pZY" id="QOfrm8GOy" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrm8GOz" role="3wdj9d">
-              <property role="3wdj9b" value="testGimbal" />
-              <ref role="3wdj98" node="QOfrm8GO4" resolve="testGimbal" />
+            <node concept="fooMJ" id="1WalqIQBMjl" role="3wdj9d">
+              <node concept="AsIwX" id="1WalqIQBMjp" role="fooMH">
+                <node concept="AsIwU" id="1WalqIQBMjq" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8GO4" resolve="testGimbal" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="QOfrm8GO$" role="34b1dU">
               <node concept="3wdj9f" id="QOfrm8GO_" role="3hppFZ">

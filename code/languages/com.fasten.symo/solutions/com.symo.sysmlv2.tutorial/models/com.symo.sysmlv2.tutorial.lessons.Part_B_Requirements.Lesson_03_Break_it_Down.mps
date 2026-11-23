@@ -16,6 +16,9 @@
         <child id="4376090928945101101" name="value" index="2gbwqI" />
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
@@ -58,10 +61,6 @@
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -499,17 +498,23 @@
           </node>
         </node>
         <node concept="SPUEH" id="1GUTkSopKvm" role="SPUDq">
-          <node concept="3wdj9f" id="1GUTkSopKvn" role="3wdj9d">
-            <property role="3wdj9b" value="flightTime" />
-            <ref role="3wdj98" node="1GUTkSopKv6" resolve="flightTime" />
+          <node concept="fooMJ" id="1WalqIQBMeJ" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMeN" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMeO" role="AsIwY">
+                <ref role="AsIwW" node="1GUTkSopKv6" resolve="flightTime" />
+              </node>
+            </node>
           </node>
           <node concept="8EhU9" id="1GUTkSopKvo" role="SPUDq">
             <node concept="3bnkR8" id="1GUTkSopKvp" role="2gbwqI">
               <property role="3bnkR9" value="30 [min]" />
             </node>
-            <node concept="3wdj9f" id="1GUTkSopKvq" role="3wdj9d">
-              <property role="3wdj9b" value="minTime" />
-              <ref role="3wdj98" node="1GUTkSopKuA" resolve="minTime" />
+            <node concept="fooMJ" id="1WalqIQBMeP" role="3wdj9d">
+              <node concept="AsIwX" id="1WalqIQBMeT" role="fooMH">
+                <node concept="AsIwU" id="1WalqIQBMeU" role="AsIwY">
+                  <ref role="AsIwW" node="1GUTkSopKuA" resolve="minTime" />
+                </node>
+              </node>
             </node>
           </node>
         </node>

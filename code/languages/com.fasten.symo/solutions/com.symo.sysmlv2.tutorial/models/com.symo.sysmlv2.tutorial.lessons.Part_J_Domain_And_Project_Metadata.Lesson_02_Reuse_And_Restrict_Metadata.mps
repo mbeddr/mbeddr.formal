@@ -213,9 +213,12 @@
               </node>
             </node>
           </node>
-          <node concept="3wdj9f" id="5GrCtd940mM" role="3wdj9c">
-            <property role="3wdj9b" value="annotatedElement" />
-            <ref role="3wdj98" to="l681:4WRUqFfWQnz" resolve="annotatedElement" />
+          <node concept="fooMJ" id="1WalqIQBIuI" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBIuM" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBIuN" role="AsIwY">
+                <ref role="AsIwW" to="l681:4WRUqFfWQnz" resolve="annotatedElement" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="35c6Nh" id="5GrCtd940mN" role="3w00ZY">
@@ -232,9 +235,12 @@
               </node>
             </node>
           </node>
-          <node concept="3wdj9f" id="5GrCtd940mT" role="3wdj9c">
-            <property role="3wdj9b" value="annotatedElement" />
-            <ref role="3wdj98" to="l681:4WRUqFfWQnz" resolve="annotatedElement" />
+          <node concept="fooMJ" id="1WalqIQBIuO" role="3wdj9c">
+            <node concept="AsIwX" id="1WalqIQBIuS" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBIuT" role="AsIwY">
+                <ref role="AsIwW" to="l681:4WRUqFfWQnz" resolve="annotatedElement" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8EhU9" id="5GrCtd940mU" role="3w00ZY">

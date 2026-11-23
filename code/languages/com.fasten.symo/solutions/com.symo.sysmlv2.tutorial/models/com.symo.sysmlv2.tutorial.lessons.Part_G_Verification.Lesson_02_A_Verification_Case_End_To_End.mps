@@ -24,6 +24,9 @@
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -202,9 +205,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8ST4" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8ST5" role="3wdj9d">
-            <property role="3wdj9b" value="mass" />
-            <ref role="3wdj98" node="QOfrm8SSP" resolve="mass" />
+          <node concept="fooMJ" id="1WalqIQBMeh" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMel" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMem" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SSP" resolve="mass" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8ST6" role="2gbwqI">
             <property role="3bnkR9" value="2.3 [kg]" />
@@ -402,9 +408,12 @@
             </node>
           </node>
           <node concept="38pZY" id="QOfrm8STW" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrm8STX" role="3wdj9d">
-              <property role="3wdj9b" value="testDrone" />
-              <ref role="3wdj98" node="QOfrm8STj" resolve="testDrone" />
+            <node concept="fooMJ" id="1WalqIQBMez" role="3wdj9d">
+              <node concept="AsIwX" id="1WalqIQBMeB" role="fooMH">
+                <node concept="AsIwU" id="1WalqIQBMeC" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8STj" resolve="testDrone" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="QOfrm8STY" role="34b1dU">
               <node concept="3wdj9f" id="QOfrm8STZ" role="3hppFZ">
@@ -506,9 +515,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8SUp" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8SUq" role="3wdj9d">
-            <property role="3wdj9b" value="maxFlightTime" />
-            <ref role="3wdj98" node="QOfrm8SUa" resolve="maxFlightTime" />
+          <node concept="fooMJ" id="1WalqIQBMen" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMer" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMes" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUa" resolve="maxFlightTime" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8SUr" role="2gbwqI">
             <property role="3bnkR9" value="1500 [s]" />
@@ -619,9 +631,12 @@
           </node>
         </node>
         <node concept="8EhU9" id="QOfrm8SUT" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8SUU" role="3wdj9d">
-            <property role="3wdj9b" value="maxFlightTime" />
-            <ref role="3wdj98" node="QOfrm8SUE" resolve="maxFlightTime" />
+          <node concept="fooMJ" id="1WalqIQBMet" role="3wdj9d">
+            <node concept="AsIwX" id="1WalqIQBMex" role="fooMH">
+              <node concept="AsIwU" id="1WalqIQBMey" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUE" resolve="maxFlightTime" />
+              </node>
+            </node>
           </node>
           <node concept="3bnkR8" id="QOfrm8SUV" role="2gbwqI">
             <property role="3bnkR9" value="1500 [s]" />
@@ -727,9 +742,12 @@
             </node>
           </node>
           <node concept="38pZY" id="QOfrm8SVr" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrm8SVs" role="3wdj9d">
-              <property role="3wdj9b" value="testDrone" />
-              <ref role="3wdj98" node="QOfrm8SUX" resolve="testDrone" />
+            <node concept="fooMJ" id="1WalqIQBMeD" role="3wdj9d">
+              <node concept="AsIwX" id="1WalqIQBMeH" role="fooMH">
+                <node concept="AsIwU" id="1WalqIQBMeI" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8SUX" resolve="testDrone" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="QOfrm8SVt" role="34b1dU">
               <node concept="3wdj9f" id="QOfrm8SVu" role="3hppFZ">
