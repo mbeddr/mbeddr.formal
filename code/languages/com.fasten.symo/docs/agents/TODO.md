@@ -1839,3 +1839,16 @@ discussion. Each item says which lesson is blocked or affected.
   menus offer the same typed name, so substitution is ambiguous. The entry needs a disambiguating design
   (e.g. offer only invocable calculations, or a dedicated trigger). The part was removed again; the empty
   root `SysMLv2QualifiedCalcRef_SubstituteMenu` is left in the editor model and should be deleted.
+
+## Qualified usage refs in usage slots (ADR 0029)
+
+* Done: `subsets`, `redefines`, `references` and `SysMLv2MetadataValue.feature` hold
+  `SysMLv2QualifiedUsageRef`; importer, tutorial lessons and tests migrated. Suites pass: importer
+  (491), scope (126), checking (276).
+* Open: other slots that still use `SysMLv2UsageRef` (bind, satisfy, ...) were not migrated.
+* Open: editor suite has two failures. `_106_CalcRef_ResolveQualifiedText` is ADR 0026.
+  `_300_Expressions_ReplaceLiteralWithFeatureReference` ("Node: FeatureReferenceCompletion") was
+  not compared with an untouched baseline; check it before attributing it to ADR 0026.
+* Open: one `TestNodeAnnotation` lost in `_030_checking_rules@tests` by the slot migration.
+* Open: unrelated error in `SysMLv2QualifiedCalcRef_Behavior` reported by the model checker.
+* Open: mutation-checked tests for `:>> Base::x`, `:> Lib::x` and `::>`.

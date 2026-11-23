@@ -12,6 +12,23 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Data migrations drop test annotations and can make tests vacuous (2026-11-23)
+
+`node.replace with new(...)` and `update_node SET CHILD` create a new node and drop its
+`smodelAttribute` children. In `@tests` models these are the `ScopesTest`, `has error`
+(`NodeErrorCheckOperation`) and `TestNodeAnnotation` annotations, so a migration that swaps a node
+silently removes the assertion while the suite stays green. After a migration, count the
+annotations before and after (compare with `git show HEAD:<model file>` into the scratchpad, never
+edit the file) and mutation-check at least one test.
+
+A structure link that is widened or narrowed (`alter_structure UPDATE_CONCEPT_CHILD`) is only
+accepted by `update_node` blueprints after a MAKE of the language. Without it the call fails with
+"Expected concept(s): ...". Widen, MAKE, migrate, narrow, MAKE.
+
+A concept that is used in several roles (e.g. a qualified reference used as a slot value and as a
+segment of an expression) needs behavior guarded by `parent.parent` checks. Otherwise a change for
+one use changes the other.
+
 ## Interface behavior methods need concrete implementations (2026-11-23)
 
 A virtual static behavior method declared on an interface concept is generated as abstract,
