@@ -1851,7 +1851,14 @@ discussion. Each item says which lesson is blocked or affected.
   Ten of them sit in migrated usage slots outside the library (all in `sandbox._100_manually_written`:
   `plain`, `links`, `messages`, `flows`, `base`, `base1`, `base2`, `other`); the model checker reports no
   error for them. Not converted: the library stays text-only by design (ADR 0029, decision 4).
-* Open: other slots that still use `SysMLv2UsageRef` (bind, satisfy, ...) were not migrated.
+* Open (decided 2026-11-24: postponed): the remaining `SysMLv2UsageRef` slots (`performed`, `exhibited`,
+  `included`, `satisfied`, `referenced` x3, `SysMLv2ConnectorEnd.chain`, `SysMLv2FeatureChainEnd.chain`) hold
+  dotted feature chains (`a.b.c`) as one sibling ref per feature (`UsageReferencePolicy.appendChain`;
+  scoping through `prev-sibling` in `rawScope`/`requiredKind`/`chainOutOfPath`/`performedAction`). A QUR
+  holds `::` names only, so it cannot express them. Migration needs a design: either `.` segment
+  separators in `SysMLv2QualifiedName` (mixed `Pkg::a.b`), or keeping `UsageRef` as the chain-segment
+  concept. The target-role kind checks of `UsageReferencePolicy` would be rebuilt for QUR. Until
+  decided, `SysMLv2UsageRef` is not deprecated.
 * Open: editor suite has two failures, **both predate the slot migration**. `_106_CalcRef_ResolveQualifiedText`
   is ADR 0026. `_300_Expressions_ReplaceLiteralWithFeatureReference` ("Node: FeatureReferenceCompletion",
   `SysMLv2LiteralExpression` instead of `SysMLv2FeatureReferenceExpression`) fails with the identical

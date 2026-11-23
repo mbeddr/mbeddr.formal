@@ -32,4 +32,5 @@ reference cannot express that, so such text could not be entered or imported.
   `has error` annotations of the tests. They had to be restored by hand (see the gotchas file).
 * Tests that were green could become vacuous after the migration; the checking tests for `_323` now
   carry rule references and were mutation-checked.
-* Open: `SysMLv2UsageRef` in the remaining slots, see the project TODO.
+* Open: `SysMLv2UsageRef` stays in the target-role and `chain` slots because they hold dotted feature
+  chains, which a `::` qualified name cannot express; see the project TODO.
