@@ -1089,7 +1089,7 @@
     <property role="EcuMT" value="4376090928945101095" />
     <property role="TrG5h" value="ISysMLv2Expression" />
     <property role="R4oN_" value="SysML v2 expression (currently only literals)" />
-    <property role="3GE5qa" value="expression" />
+    <property role="3GE5qa" value="expressions" />
     <node concept="PrWs8" id="34Y23q9TWAD" role="PrDN$">
       <ref role="PrY4T" node="34Y23q8cBCr" resolve="ISysMLv2SemanticExpression" />
     </node>
@@ -1546,7 +1546,7 @@
     <property role="EcuMT" value="284754763133676346" />
     <property role="TrG5h" value="SysMLv2PlainTextExpression" />
     <property role="R4oN_" value="arbitrary SysML v2 expression kept as uninterpreted source text (e.g. 10.0 [N * m])" />
-    <property role="3GE5qa" value="expression" />
+    <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="fNDJb8FIGV" role="1TKVEl">
       <property role="IQ2nx" value="284754763133676347" />
@@ -3564,7 +3564,7 @@
     <property role="EcuMT" value="15429407122859739" />
     <property role="TrG5h" value="SysMLv2TriggerInvocationExpression" />
     <property role="R4oN_" value="A time or change trigger expression: at, after or when with an argument (SysML 2.0 TriggerInvocationExpression, 8.3.17.2)." />
-    <property role="3GE5qa" value="expression" />
+    <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="QOfraDMrs" role="1TKVEl">
       <property role="IQ2nx" value="15429407122859740" />
@@ -3611,6 +3611,163 @@
     <property role="TrG5h" value="ISysMLv2InvocableCalculation" />
     <property role="R4oN_" value="A calculation definition or usage that an invocation expression may name (KerML InvocationExpression instantiates a Function; SysML adds calculation usages)." />
     <property role="3GE5qa" value="expressions" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtd94rIn">
+    <property role="EcuMT" value="6565018810658700183" />
+    <property role="TrG5h" value="SysMLv2BinaryExpression" />
+    <property role="R4oN_" value="Boolean or scalar comparison expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <property role="R5$K7" value="true" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="5GrCtd94rIr" role="1TKVEi">
+      <property role="IQ2ns" value="6565018810658700187" />
+      <property role="20kJfa" value="left" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="5GrCtd94rIs" role="1TKVEi">
+      <property role="IQ2ns" value="6565018810658700188" />
+      <property role="20kJfa" value="right" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="5GrCtd94rIt" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5GrCtd94rIo">
+    <property role="EcuMT" value="6565018810658700184" />
+    <property role="TrG5h" value="SysMLv2NotExpression" />
+    <property role="34LRSv" value="not" />
+    <property role="R4oN_" value="Boolean negation" />
+    <property role="3GE5qa" value="expressions.unary" />
+    <ref role="1TJDcQ" node="5GrCtdc7bDC" resolve="SysMLv2UnaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtd94rIp">
+    <property role="EcuMT" value="6565018810658700185" />
+    <property role="TrG5h" value="SysMLv2MetadataAccessExpression" />
+    <property role="34LRSv" value="@" />
+    <property role="R4oN_" value="Test metadata applicable to a filtered element" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="5GrCtd94rIw" role="1TKVEi">
+      <property role="IQ2ns" value="6565018810658700192" />
+      <property role="20kJfa" value="metadataType" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5oZmK$NNehc" resolve="SysMLv2MetadataDefinitionRef" />
+    </node>
+    <node concept="PrWs8" id="5GrCtd94rIx" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhkv">
+    <property role="EcuMT" value="6565018810687231263" />
+    <property role="TrG5h" value="SysMLv2AndExpression" />
+    <property role="34LRSv" value="and" />
+    <property role="R4oN_" value="Binary and expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhkw">
+    <property role="EcuMT" value="6565018810687231264" />
+    <property role="TrG5h" value="SysMLv2OrExpression" />
+    <property role="34LRSv" value="or" />
+    <property role="R4oN_" value="Binary or expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhkx">
+    <property role="EcuMT" value="6565018810687231265" />
+    <property role="TrG5h" value="SysMLv2BooleanAndExpression" />
+    <property role="34LRSv" value="&amp;" />
+    <property role="R4oN_" value="Binary &amp; expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhky">
+    <property role="EcuMT" value="6565018810687231266" />
+    <property role="TrG5h" value="SysMLv2BooleanOrExpression" />
+    <property role="34LRSv" value="|" />
+    <property role="R4oN_" value="Binary | expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhkz">
+    <property role="EcuMT" value="6565018810687231267" />
+    <property role="TrG5h" value="SysMLv2EqualsExpression" />
+    <property role="34LRSv" value="==" />
+    <property role="R4oN_" value="Binary == expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhk$">
+    <property role="EcuMT" value="6565018810687231268" />
+    <property role="TrG5h" value="SysMLv2NotEqualsExpression" />
+    <property role="34LRSv" value="!=" />
+    <property role="R4oN_" value="Binary != expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhk_">
+    <property role="EcuMT" value="6565018810687231269" />
+    <property role="TrG5h" value="SysMLv2LessThanExpression" />
+    <property role="34LRSv" value="&lt;" />
+    <property role="R4oN_" value="Binary &lt; expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhkA">
+    <property role="EcuMT" value="6565018810687231270" />
+    <property role="TrG5h" value="SysMLv2LessThanOrEqualExpression" />
+    <property role="34LRSv" value="&lt;=" />
+    <property role="R4oN_" value="Binary &lt;= expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhkB">
+    <property role="EcuMT" value="6565018810687231271" />
+    <property role="TrG5h" value="SysMLv2GreaterThanExpression" />
+    <property role="34LRSv" value="&gt;" />
+    <property role="R4oN_" value="Binary &gt; expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdaLhkC">
+    <property role="EcuMT" value="6565018810687231272" />
+    <property role="TrG5h" value="SysMLv2GreaterThanOrEqualExpression" />
+    <property role="34LRSv" value="&gt;=" />
+    <property role="R4oN_" value="Binary &gt;= expression" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="5GrCtdc7bDC">
+    <property role="EcuMT" value="6565018810709752424" />
+    <property role="TrG5h" value="SysMLv2UnaryExpression" />
+    <property role="R4oN_" value="Abstract unary expression with one operand" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="expressions.unary" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="5GrCtdc7bDD" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="5GrCtd94rIu" role="1TKVEi">
+      <property role="IQ2ns" value="6565018810658700190" />
+      <property role="20kJfa" value="operand" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5GrCtdcKoL7">
+    <property role="EcuMT" value="6565018810720554055" />
+    <property role="3GE5qa" value="expressions.unary" />
+    <property role="TrG5h" value="SysMLv2ParensExpression" />
+    <property role="34LRSv" value="(" />
+    <property role="R4oN_" value="parens" />
+    <ref role="1TJDcQ" node="5GrCtdc7bDC" resolve="SysMLv2UnaryExpression" />
   </node>
 </model>
 

@@ -128,6 +128,7 @@
       <concept id="1145552977093" name="jetbrains.mps.baseLanguage.structure.GenericNewExpression" flags="nn" index="2ShNRf">
         <child id="1145553007750" name="creator" index="2ShVmc" />
       </concept>
+      <concept id="1070462154015" name="jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" flags="ig" index="Wx3nA" />
       <concept id="1070475926800" name="jetbrains.mps.baseLanguage.structure.StringLiteral" flags="nn" index="Xl_RD">
         <property id="1070475926801" name="value" index="Xl_RC" />
       </concept>
@@ -156,6 +157,7 @@
         <child id="1070534934092" name="expression" index="10QFUP" />
       </concept>
       <concept id="1068390468198" name="jetbrains.mps.baseLanguage.structure.ClassConcept" flags="ig" index="312cEu">
+        <property id="4980874121082273661" name="isStatic" index="3n5e7y" />
         <child id="1070462273904" name="staticMethod" index="WxwA9" />
       </concept>
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
@@ -111208,6 +111210,4128 @@
             <node concept="37vLTw" id="5GrCtd92JxP" role="37wK5m">
               <ref role="3cqZAo" node="5GrCtd92JxB" resolve="generated" />
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="312cEu" id="5GrCtda9g_R">
+    <property role="TrG5h" value="MetadataFilterAssertions" />
+    <property role="3n5e7y" value="true" />
+    <property role="jj94n" value="MetadataFilterAssertions" />
+    <node concept="Wx3nA" id="5GrCtda9ngs" role="jymVt">
+      <property role="3TUv4t" value="true" />
+      <property role="TrG5h" value="C_SysMLv2PartDefinition" />
+      <node concept="35c_gC" id="5GrCtda9ngu" role="33vP2m">
+        <ref role="35c_gD" to="5rf1:3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+      </node>
+      <node concept="3uibUv" id="5GrCtda9ngv" role="1tU5fm">
+        <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
+      </node>
+      <node concept="3Tm6S6" id="5GrCtda9ngw" role="1B3o_S" />
+    </node>
+    <node concept="2YIFZL" id="5GrCtda9ngx" role="jymVt">
+      <property role="TrG5h" value="named" />
+      <node concept="3uibUv" id="5GrCtda9ng$" role="3clF45">
+        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+      </node>
+      <node concept="37vLTG" id="5GrCtda9ng_" role="3clF46">
+        <property role="TrG5h" value="model" />
+        <node concept="3uibUv" id="5GrCtda9ngA" role="1tU5fm">
+          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5GrCtda9ngB" role="3clF46">
+        <property role="TrG5h" value="name" />
+        <node concept="3uibUv" id="5GrCtda9ngC" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5GrCtda9ngD" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9ngE" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9ngF" role="3cpWs9">
+            <property role="TrG5h" value="nodes" />
+            <node concept="2ShNRf" id="5GrCtda9ngG" role="33vP2m">
+              <node concept="1pGfFk" id="5GrCtda9ngH" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
+                <node concept="3uibUv" id="5GrCtda9ngI" role="1pMfVU">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+            </node>
+            <node concept="3uibUv" id="5GrCtda9ngJ" role="1tU5fm">
+              <ref role="3uigEE" to="33ny:~List" resolve="List" />
+              <node concept="3uibUv" id="5GrCtda9ngK" role="11_B2D">
+                <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="5GrCtda9ngL" role="3cqZAp">
+          <node concept="2OqwBi" id="5GrCtda9ngN" role="1DdaDG">
+            <node concept="37vLTw" id="5GrCtda9ngO" role="2Oq$k0">
+              <ref role="3cqZAo" node="5GrCtda9ng_" resolve="model" />
+            </node>
+            <node concept="liA8E" id="5GrCtda9ngP" role="2OqNvi">
+              <ref role="37wK5l" to="mhbf:~SModel.getRootNodes()" resolve="getRootNodes" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="5GrCtda9ngQ" role="1Duv9x">
+            <property role="TrG5h" value="root" />
+            <node concept="3uibUv" id="5GrCtda9ngR" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5GrCtda9ngS" role="2LFqv$">
+            <node concept="3clFbF" id="5GrCtda9ngT" role="3cqZAp">
+              <node concept="2OqwBi" id="5GrCtda9ngU" role="3clFbG">
+                <node concept="37vLTw" id="5GrCtda9ngV" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5GrCtda9ngF" resolve="nodes" />
+                </node>
+                <node concept="liA8E" id="5GrCtda9ngW" role="2OqNvi">
+                  <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                  <node concept="37vLTw" id="5GrCtda9ngX" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtda9ngQ" resolve="root" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Dw8fO" id="5GrCtda9ngY" role="3cqZAp">
+          <node concept="3eOVzh" id="5GrCtda9nh0" role="1Dwp0S">
+            <node concept="37vLTw" id="5GrCtda9nh1" role="3uHU7B">
+              <ref role="3cqZAo" node="5GrCtda9nh7" resolve="i" />
+            </node>
+            <node concept="2OqwBi" id="5GrCtda9nh2" role="3uHU7w">
+              <node concept="37vLTw" id="5GrCtda9nh3" role="2Oq$k0">
+                <ref role="3cqZAo" node="5GrCtda9ngF" resolve="nodes" />
+              </node>
+              <node concept="liA8E" id="5GrCtda9nh4" role="2OqNvi">
+                <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
+              </node>
+            </node>
+          </node>
+          <node concept="3uNrnE" id="5GrCtda9nh5" role="1Dwrff">
+            <node concept="37vLTw" id="5GrCtda9nh6" role="2$L3a6">
+              <ref role="3cqZAo" node="5GrCtda9nh7" resolve="i" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="5GrCtda9nh7" role="1Duv9x">
+            <property role="TrG5h" value="i" />
+            <node concept="3cmrfG" id="5GrCtda9nh8" role="33vP2m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="10Oyi0" id="5GrCtda9nh9" role="1tU5fm" />
+          </node>
+          <node concept="3clFbS" id="5GrCtda9nha" role="2LFqv$">
+            <node concept="3cpWs8" id="5GrCtda9nhb" role="3cqZAp">
+              <node concept="3cpWsn" id="5GrCtda9nhc" role="3cpWs9">
+                <property role="TrG5h" value="node" />
+                <node concept="2OqwBi" id="5GrCtda9nhd" role="33vP2m">
+                  <node concept="37vLTw" id="5GrCtda9nhe" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5GrCtda9ngF" resolve="nodes" />
+                  </node>
+                  <node concept="liA8E" id="5GrCtda9nhf" role="2OqNvi">
+                    <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                    <node concept="37vLTw" id="5GrCtda9nhg" role="37wK5m">
+                      <ref role="3cqZAo" node="5GrCtda9nh7" resolve="i" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3uibUv" id="5GrCtda9nhh" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="5GrCtda9nhi" role="3cqZAp">
+              <node concept="2OqwBi" id="5GrCtda9nhj" role="3clFbw">
+                <node concept="37vLTw" id="5GrCtda9nhk" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5GrCtda9ngB" resolve="name" />
+                </node>
+                <node concept="liA8E" id="5GrCtda9nhl" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="2YIFZM" id="5GrCtda9nhm" role="37wK5m">
+                    <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+                    <ref role="37wK5l" to="5wt7:6i6xKqEboOf" resolve="memberName" />
+                    <node concept="37vLTw" id="5GrCtda9nhn" role="37wK5m">
+                      <ref role="3cqZAo" node="5GrCtda9nhc" resolve="node" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="5GrCtda9nho" role="3clFbx">
+                <node concept="3cpWs6" id="5GrCtda9nhp" role="3cqZAp">
+                  <node concept="37vLTw" id="5GrCtda9nhq" role="3cqZAk">
+                    <ref role="3cqZAo" node="5GrCtda9nhc" resolve="node" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1DcWWT" id="5GrCtda9nhr" role="3cqZAp">
+              <node concept="2OqwBi" id="5GrCtda9nht" role="1DdaDG">
+                <node concept="37vLTw" id="5GrCtda9nhu" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5GrCtda9nhc" resolve="node" />
+                </node>
+                <node concept="liA8E" id="5GrCtda9nhv" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SNode.getChildren()" resolve="getChildren" />
+                </node>
+              </node>
+              <node concept="3cpWsn" id="5GrCtda9nhw" role="1Duv9x">
+                <property role="TrG5h" value="child" />
+                <node concept="3uibUv" id="5GrCtda9nhx" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="5GrCtda9nhy" role="2LFqv$">
+                <node concept="3clFbF" id="5GrCtda9nhz" role="3cqZAp">
+                  <node concept="2OqwBi" id="5GrCtda9nh$" role="3clFbG">
+                    <node concept="37vLTw" id="5GrCtda9nh_" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5GrCtda9ngF" resolve="nodes" />
+                    </node>
+                    <node concept="liA8E" id="5GrCtda9nhA" role="2OqNvi">
+                      <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                      <node concept="37vLTw" id="5GrCtda9nhB" role="37wK5m">
+                        <ref role="3cqZAo" node="5GrCtda9nhw" resolve="child" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="YS8fn" id="5GrCtda9nhC" role="3cqZAp">
+          <node concept="2ShNRf" id="5GrCtda9nhD" role="YScLw">
+            <node concept="1pGfFk" id="5GrCtda9nhE" role="2ShVmc">
+              <property role="373rjd" value="true" />
+              <ref role="37wK5l" to="wyt6:~AssertionError.&lt;init&gt;(java.lang.Object)" resolve="AssertionError" />
+              <node concept="3cpWs3" id="5GrCtda9nhF" role="37wK5m">
+                <node concept="Xl_RD" id="5GrCtda9nhG" role="3uHU7B">
+                  <property role="Xl_RC" value="Missing fixture node: " />
+                </node>
+                <node concept="37vLTw" id="5GrCtda9nhH" role="3uHU7w">
+                  <ref role="3cqZAo" node="5GrCtda9ngB" resolve="name" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="5GrCtda9nhI" role="1B3o_S" />
+    </node>
+    <node concept="2YIFZL" id="5GrCtda9nhJ" role="jymVt">
+      <property role="TrG5h" value="verify" />
+      <node concept="3cqZAl" id="5GrCtda9nhM" role="3clF45" />
+      <node concept="37vLTG" id="5GrCtda9nhN" role="3clF46">
+        <property role="TrG5h" value="content" />
+        <node concept="3uibUv" id="5GrCtda9nhO" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5GrCtda9nhP" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="owner" />
+        <node concept="3uibUv" id="5GrCtda9nhQ" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5GrCtda9nhR" role="3clF46">
+        <property role="3TUv4t" value="true" />
+        <property role="TrG5h" value="expected" />
+        <node concept="3uibUv" id="5GrCtda9nhS" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5GrCtda9nhT" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="5GrCtda9nhU" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5GrCtda9nhV" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9nhW" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9nhX" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="model" />
+            <node concept="2YIFZM" id="5GrCtda9nhY" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="44cY$cy0Icv" resolve="parseFileIntoSysMLModel" />
+              <node concept="37vLTw" id="5GrCtda9nhZ" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9nhN" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="5GrCtda9ni0" role="37wK5m">
+                <property role="Xl_RC" value="MetadataFilterSemantics" />
+              </node>
+              <node concept="37vLTw" id="5GrCtda9ni1" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9nhT" resolve="project" />
+              </node>
+            </node>
+            <node concept="3uibUv" id="5GrCtda9ni2" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="5GrCtda9ni3" role="3cqZAp">
+          <node concept="3clFbS" id="5GrCtda9ni4" role="1zxBo7">
+            <node concept="3clFbF" id="5GrCtda9ni5" role="3cqZAp">
+              <node concept="2OqwBi" id="5GrCtda9ni6" role="3clFbG">
+                <node concept="2OqwBi" id="5GrCtda9ni7" role="2Oq$k0">
+                  <node concept="2OqwBi" id="5GrCtda9ni8" role="2Oq$k0">
+                    <node concept="37vLTw" id="5GrCtda9ni9" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5GrCtda9nhT" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="5GrCtda9nia" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="5GrCtda9nib" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="5GrCtda9nic" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="2ShNRf" id="5GrCtda9nid" role="37wK5m">
+                    <node concept="YeOm9" id="5GrCtda9nie" role="2ShVmc">
+                      <node concept="1Y3b0j" id="5GrCtda9nif" role="YeSDq">
+                        <property role="2bfB8j" value="true" />
+                        <property role="373rjd" value="true" />
+                        <property role="3n5e7y" value="true" />
+                        <property role="jj94n" value="Anonymous in verify() in MetadataFilterAssertions" />
+                        <property role="TrG5h" value="Runnable$anonymous" />
+                        <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                        <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                        <node concept="3Tm1VV" id="5GrCtda9nig" role="1B3o_S" />
+                        <node concept="3clFb_" id="5GrCtda9nih" role="jymVt">
+                          <property role="TrG5h" value="run" />
+                          <node concept="3cqZAl" id="5GrCtda9nik" role="3clF45" />
+                          <node concept="3clFbS" id="5GrCtda9nil" role="3clF47">
+                            <node concept="3cpWs8" id="5GrCtda9nim" role="3cqZAp">
+                              <node concept="3cpWsn" id="5GrCtda9nin" role="3cpWs9">
+                                <property role="TrG5h" value="namespace" />
+                                <node concept="1rXfSq" id="5GrCtda9nio" role="33vP2m">
+                                  <ref role="37wK5l" node="5GrCtda9ngx" resolve="named" />
+                                  <node concept="37vLTw" id="5GrCtda9nip" role="37wK5m">
+                                    <ref role="3cqZAo" node="5GrCtda9nhX" resolve="model" />
+                                  </node>
+                                  <node concept="37vLTw" id="5GrCtda9niq" role="37wK5m">
+                                    <ref role="3cqZAo" node="5GrCtda9nhP" resolve="owner" />
+                                  </node>
+                                </node>
+                                <node concept="3uibUv" id="5GrCtda9nir" role="1tU5fm">
+                                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3cpWs8" id="5GrCtda9nis" role="3cqZAp">
+                              <node concept="3cpWsn" id="5GrCtda9nit" role="3cpWs9">
+                                <property role="TrG5h" value="names" />
+                                <node concept="2ShNRf" id="5GrCtda9niu" role="33vP2m">
+                                  <node concept="1pGfFk" id="5GrCtda9niv" role="2ShVmc">
+                                    <property role="373rjd" value="true" />
+                                    <ref role="37wK5l" to="33ny:~TreeSet.&lt;init&gt;()" resolve="TreeSet" />
+                                    <node concept="3uibUv" id="5GrCtda9niw" role="1pMfVU">
+                                      <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                                    </node>
+                                  </node>
+                                </node>
+                                <node concept="3uibUv" id="5GrCtda9nix" role="1tU5fm">
+                                  <ref role="3uigEE" to="33ny:~Set" resolve="Set" />
+                                  <node concept="3uibUv" id="5GrCtda9niy" role="11_B2D">
+                                    <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="1DcWWT" id="5GrCtda9niz" role="3cqZAp">
+                              <node concept="2YIFZM" id="5GrCtda9ni_" role="1DdaDG">
+                                <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+                                <ref role="37wK5l" to="5wt7:6i6xKqGIL0X" resolve="importedMembers" />
+                                <node concept="37vLTw" id="5GrCtda9niA" role="37wK5m">
+                                  <ref role="3cqZAo" node="5GrCtda9nin" resolve="namespace" />
+                                </node>
+                                <node concept="10Nm6u" id="5GrCtda9niB" role="37wK5m" />
+                                <node concept="3clFbT" id="5GrCtda9niC" role="37wK5m" />
+                              </node>
+                              <node concept="3cpWsn" id="5GrCtda9niD" role="1Duv9x">
+                                <property role="TrG5h" value="node" />
+                                <node concept="3uibUv" id="5GrCtda9niE" role="1tU5fm">
+                                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="5GrCtda9niF" role="2LFqv$">
+                                <node concept="3clFbJ" id="5GrCtda9niG" role="3cqZAp">
+                                  <node concept="2OqwBi" id="5GrCtda9niH" role="3clFbw">
+                                    <node concept="2OqwBi" id="5GrCtda9niI" role="2Oq$k0">
+                                      <node concept="37vLTw" id="5GrCtda9niJ" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="5GrCtda9niD" resolve="node" />
+                                      </node>
+                                      <node concept="liA8E" id="5GrCtda9niK" role="2OqNvi">
+                                        <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                                      </node>
+                                    </node>
+                                    <node concept="liA8E" id="5GrCtda9niL" role="2OqNvi">
+                                      <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
+                                      <node concept="10M0yZ" id="5GrCtda9niM" role="37wK5m">
+                                        <ref role="1PxDUh" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+                                        <ref role="3cqZAo" node="5GrCtda9ngs" resolve="C_SysMLv2PartDefinition" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbS" id="5GrCtda9niN" role="3clFbx">
+                                    <node concept="3clFbF" id="5GrCtda9niO" role="3cqZAp">
+                                      <node concept="2OqwBi" id="5GrCtda9niP" role="3clFbG">
+                                        <node concept="37vLTw" id="5GrCtda9niQ" role="2Oq$k0">
+                                          <ref role="3cqZAo" node="5GrCtda9nit" resolve="names" />
+                                        </node>
+                                        <node concept="liA8E" id="5GrCtda9niR" role="2OqNvi">
+                                          <ref role="37wK5l" to="33ny:~Set.add(java.lang.Object)" resolve="add" />
+                                          <node concept="2YIFZM" id="5GrCtda9niS" role="37wK5m">
+                                            <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+                                            <ref role="37wK5l" to="5wt7:6i6xKqEboOf" resolve="memberName" />
+                                            <node concept="37vLTw" id="5GrCtda9niT" role="37wK5m">
+                                              <ref role="3cqZAo" node="5GrCtda9niD" resolve="node" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3cpWs8" id="5GrCtda9niU" role="3cqZAp">
+                              <node concept="3cpWsn" id="5GrCtda9niV" role="3cpWs9">
+                                <property role="TrG5h" value="actual" />
+                                <node concept="2OqwBi" id="5GrCtda9niW" role="33vP2m">
+                                  <node concept="37vLTw" id="5GrCtda9niX" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="5GrCtda9nit" resolve="names" />
+                                  </node>
+                                  <node concept="liA8E" id="5GrCtda9niY" role="2OqNvi">
+                                    <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
+                                  </node>
+                                </node>
+                                <node concept="3uibUv" id="5GrCtda9niZ" role="1tU5fm">
+                                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbJ" id="5GrCtda9nj0" role="3cqZAp">
+                              <node concept="3fqX7Q" id="5GrCtda9nj1" role="3clFbw">
+                                <node concept="2OqwBi" id="5GrCtda9nj2" role="3fr31v">
+                                  <node concept="37vLTw" id="5GrCtda9nj3" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="5GrCtda9nhR" resolve="expected" />
+                                  </node>
+                                  <node concept="liA8E" id="5GrCtda9nj4" role="2OqNvi">
+                                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                                    <node concept="37vLTw" id="5GrCtda9nj5" role="37wK5m">
+                                      <ref role="3cqZAo" node="5GrCtda9niV" resolve="actual" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="5GrCtda9nj6" role="3clFbx">
+                                <node concept="YS8fn" id="5GrCtda9nj7" role="3cqZAp">
+                                  <node concept="2ShNRf" id="5GrCtda9nj8" role="YScLw">
+                                    <node concept="1pGfFk" id="5GrCtda9nj9" role="2ShVmc">
+                                      <property role="373rjd" value="true" />
+                                      <ref role="37wK5l" to="wyt6:~AssertionError.&lt;init&gt;(java.lang.Object)" resolve="AssertionError" />
+                                      <node concept="3cpWs3" id="5GrCtda9nja" role="37wK5m">
+                                        <node concept="3cpWs3" id="5GrCtda9njb" role="3uHU7B">
+                                          <node concept="3cpWs3" id="5GrCtda9njc" role="3uHU7B">
+                                            <node concept="3cpWs3" id="5GrCtda9njd" role="3uHU7B">
+                                              <node concept="37vLTw" id="5GrCtda9nje" role="3uHU7B">
+                                                <ref role="3cqZAo" node="5GrCtda9nhP" resolve="owner" />
+                                              </node>
+                                              <node concept="Xl_RD" id="5GrCtda9njf" role="3uHU7w">
+                                                <property role="Xl_RC" value=": expected " />
+                                              </node>
+                                            </node>
+                                            <node concept="37vLTw" id="5GrCtda9njg" role="3uHU7w">
+                                              <ref role="3cqZAo" node="5GrCtda9nhR" resolve="expected" />
+                                            </node>
+                                          </node>
+                                          <node concept="Xl_RD" id="5GrCtda9njh" role="3uHU7w">
+                                            <property role="Xl_RC" value=", got " />
+                                          </node>
+                                        </node>
+                                        <node concept="37vLTw" id="5GrCtda9nji" role="3uHU7w">
+                                          <ref role="3cqZAo" node="5GrCtda9niV" resolve="actual" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3Tm1VV" id="5GrCtda9njj" role="1B3o_S" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="5GrCtda9njk" role="1zxBo6">
+            <node concept="3clFbS" id="5GrCtda9njl" role="1wplMD">
+              <node concept="3clFbF" id="5GrCtda9njm" role="3cqZAp">
+                <node concept="2YIFZM" id="5GrCtda9njn" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="5GrCtda9njo" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtda9nhX" resolve="model" />
+                  </node>
+                  <node concept="37vLTw" id="5GrCtda9njp" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtda9nhT" resolve="project" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtda9njq" role="1B3o_S" />
+    </node>
+    <node concept="3Tm1VV" id="5GrCtda9njr" role="1B3o_S" />
+    <node concept="2YIFZL" id="5GrCtdbizcG" role="jymVt">
+      <property role="TrG5h" value="verifyExternalAbout" />
+      <node concept="37vLTG" id="5GrCtdbizcH" role="3clF46">
+        <property role="TrG5h" value="content" />
+        <node concept="3uibUv" id="5GrCtdbizcI" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5GrCtdbizcJ" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <property role="3TUv4t" value="true" />
+        <node concept="3uibUv" id="5GrCtdbizcK" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5GrCtdbizcL" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtdbizcN" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtdbizcM" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="model" />
+            <node concept="3uibUv" id="5GrCtdbizcO" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+            <node concept="2YIFZM" id="5GrCtdbizjI" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="44cY$cy0Icv" resolve="parseFileIntoSysMLModel" />
+              <node concept="37vLTw" id="5GrCtdbizjJ" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtdbizcH" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="5GrCtdbizjK" role="37wK5m">
+                <property role="Xl_RC" value="MetadataExternalTarget" />
+              </node>
+              <node concept="37vLTw" id="5GrCtdbizjL" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtdbizcJ" resolve="project" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5GrCtdbizcU" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtdbizcT" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="external" />
+            <node concept="3uibUv" id="5GrCtdbizcV" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+            <node concept="2YIFZM" id="5GrCtdbizjO" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="44cY$cy0Icv" resolve="parseFileIntoSysMLModel" />
+              <node concept="Xl_RD" id="5GrCtdbizjP" role="37wK5m">
+                <property role="Xl_RC" value="package Notes;" />
+              </node>
+              <node concept="Xl_RD" id="5GrCtdbizjQ" role="37wK5m">
+                <property role="Xl_RC" value="MetadataExternalAnnotation" />
+              </node>
+              <node concept="37vLTw" id="5GrCtdbizjR" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtdbizcJ" resolve="project" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="5GrCtdbizeF" role="3cqZAp">
+          <node concept="1wplmZ" id="5GrCtdbizeG" role="1zxBo6">
+            <node concept="3clFbS" id="5GrCtdbizey" role="1wplMD">
+              <node concept="3clFbF" id="5GrCtdbizez" role="3cqZAp">
+                <node concept="2YIFZM" id="5GrCtdbizjU" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="5GrCtdbizjV" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtdbizcT" resolve="external" />
+                  </node>
+                  <node concept="37vLTw" id="5GrCtdbizjW" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtdbizcJ" resolve="project" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbF" id="5GrCtdbizeB" role="3cqZAp">
+                <node concept="2YIFZM" id="5GrCtdbizjZ" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="5GrCtdbizk0" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtdbizcM" resolve="model" />
+                  </node>
+                  <node concept="37vLTw" id="5GrCtdbizk1" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtdbizcJ" resolve="project" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="5GrCtdbizd1" role="1zxBo7">
+            <node concept="3clFbF" id="5GrCtdbizd2" role="3cqZAp">
+              <node concept="2OqwBi" id="5GrCtdbizwg" role="3clFbG">
+                <node concept="2YIFZM" id="5GrCtdbizkc" role="2Oq$k0">
+                  <ref role="1Pybhc" to="bd8o:~ApplicationManager" resolve="ApplicationManager" />
+                  <ref role="37wK5l" to="bd8o:~ApplicationManager.getApplication()" resolve="getApplication" />
+                </node>
+                <node concept="liA8E" id="5GrCtdbizwh" role="2OqNvi">
+                  <ref role="37wK5l" to="bd8o:~Application.invokeAndWait(java.lang.Runnable)" resolve="invokeAndWait" />
+                  <node concept="2ShNRf" id="5GrCtdbizwi" role="37wK5m">
+                    <node concept="YeOm9" id="5GrCtdbizwj" role="2ShVmc">
+                      <node concept="1Y3b0j" id="5GrCtdbizwk" role="YeSDq">
+                        <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                        <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                        <node concept="3clFb_" id="5GrCtdbizwl" role="jymVt">
+                          <property role="TrG5h" value="run" />
+                          <node concept="3clFbS" id="5GrCtdbizwm" role="3clF47">
+                            <node concept="3clFbF" id="5GrCtdbizwn" role="3cqZAp">
+                              <node concept="2OqwBi" id="5GrCtdbizHZ" role="3clFbG">
+                                <node concept="2OqwBi" id="5GrCtdbizCT" role="2Oq$k0">
+                                  <node concept="2OqwBi" id="5GrCtdbiz$G" role="2Oq$k0">
+                                    <node concept="37vLTw" id="5GrCtdbizwr" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="5GrCtdbizcJ" resolve="project" />
+                                    </node>
+                                    <node concept="liA8E" id="5GrCtdbiz$H" role="2OqNvi">
+                                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="5GrCtdbizCU" role="2OqNvi">
+                                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                                  </node>
+                                </node>
+                                <node concept="liA8E" id="5GrCtdbizI0" role="2OqNvi">
+                                  <ref role="37wK5l" to="lui2:~ModelAccess.executeCommand(java.lang.Runnable)" resolve="executeCommand" />
+                                  <node concept="2ShNRf" id="5GrCtdbizI1" role="37wK5m">
+                                    <node concept="YeOm9" id="5GrCtdbizI2" role="2ShVmc">
+                                      <node concept="1Y3b0j" id="5GrCtdbizI3" role="YeSDq">
+                                        <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                                        <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                                        <node concept="3clFb_" id="5GrCtdbizI4" role="jymVt">
+                                          <property role="TrG5h" value="run" />
+                                          <node concept="3clFbS" id="5GrCtdbizI5" role="3clF47">
+                                            <node concept="3cpWs8" id="5GrCtdbizI6" role="3cqZAp">
+                                              <node concept="3cpWsn" id="5GrCtdbizI7" role="3cpWs9">
+                                                <property role="TrG5h" value="annotation" />
+                                                <node concept="3uibUv" id="5GrCtdbizI8" role="1tU5fm">
+                                                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                                                </node>
+                                                <node concept="1rXfSq" id="5GrCtdbizI9" role="33vP2m">
+                                                  <ref role="37wK5l" node="5GrCtda9ngx" resolve="named" />
+                                                  <node concept="37vLTw" id="5GrCtdbizIa" role="37wK5m">
+                                                    <ref role="3cqZAo" node="5GrCtdbizcM" resolve="model" />
+                                                  </node>
+                                                  <node concept="Xl_RD" id="5GrCtdbizIb" role="37wK5m">
+                                                    <property role="Xl_RC" value="externalNote" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                            <node concept="3cpWs8" id="5GrCtdbizIc" role="3cqZAp">
+                                              <node concept="3cpWsn" id="5GrCtdbizId" role="3cpWs9">
+                                                <property role="TrG5h" value="link" />
+                                                <node concept="3uibUv" id="5GrCtdbizIe" role="1tU5fm">
+                                                  <ref role="3uigEE" to="c17a:~SContainmentLink" resolve="SContainmentLink" />
+                                                </node>
+                                                <node concept="2OqwBi" id="5GrCtdbizIf" role="33vP2m">
+                                                  <node concept="37vLTw" id="5GrCtdbizIg" role="2Oq$k0">
+                                                    <ref role="3cqZAo" node="5GrCtdbizI7" resolve="annotation" />
+                                                  </node>
+                                                  <node concept="liA8E" id="5GrCtdbizIh" role="2OqNvi">
+                                                    <ref role="37wK5l" to="mhbf:~SNode.getContainmentLink()" resolve="getContainmentLink" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                            <node concept="3clFbF" id="5GrCtdbizIi" role="3cqZAp">
+                                              <node concept="2OqwBi" id="5GrCtdbizIj" role="3clFbG">
+                                                <node concept="2OqwBi" id="5GrCtdbizIk" role="2Oq$k0">
+                                                  <node concept="37vLTw" id="5GrCtdbizIl" role="2Oq$k0">
+                                                    <ref role="3cqZAo" node="5GrCtdbizI7" resolve="annotation" />
+                                                  </node>
+                                                  <node concept="liA8E" id="5GrCtdbizIm" role="2OqNvi">
+                                                    <ref role="37wK5l" to="mhbf:~SNode.getParent()" resolve="getParent" />
+                                                  </node>
+                                                </node>
+                                                <node concept="liA8E" id="5GrCtdbizIn" role="2OqNvi">
+                                                  <ref role="37wK5l" to="mhbf:~SNode.removeChild(org.jetbrains.mps.openapi.model.SNode)" resolve="removeChild" />
+                                                  <node concept="37vLTw" id="5GrCtdbizIo" role="37wK5m">
+                                                    <ref role="3cqZAo" node="5GrCtdbizI7" resolve="annotation" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                            <node concept="3clFbF" id="5GrCtdbizIp" role="3cqZAp">
+                                              <node concept="2OqwBi" id="5GrCtdbizIq" role="3clFbG">
+                                                <node concept="2ShNRf" id="5GrCtdbizIr" role="2Oq$k0">
+                                                  <node concept="1pGfFk" id="5GrCtdbizIs" role="2ShVmc">
+                                                    <ref role="37wK5l" to="w1kc:~ModelImports.&lt;init&gt;(org.jetbrains.mps.openapi.model.SModel)" resolve="ModelImports" />
+                                                    <node concept="37vLTw" id="5GrCtdbizIt" role="37wK5m">
+                                                      <ref role="3cqZAo" node="5GrCtdbizcT" resolve="external" />
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                                <node concept="liA8E" id="5GrCtdbizIu" role="2OqNvi">
+                                                  <ref role="37wK5l" to="w1kc:~ModelImports.addModelImport(org.jetbrains.mps.openapi.model.SModelReference)" resolve="addModelImport" />
+                                                  <node concept="2OqwBi" id="5GrCtdbizIv" role="37wK5m">
+                                                    <node concept="37vLTw" id="5GrCtdbizIw" role="2Oq$k0">
+                                                      <ref role="3cqZAo" node="5GrCtdbizcM" resolve="model" />
+                                                    </node>
+                                                    <node concept="liA8E" id="5GrCtdbizIx" role="2OqNvi">
+                                                      <ref role="37wK5l" to="mhbf:~SModel.getReference()" resolve="getReference" />
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                            <node concept="3clFbF" id="5GrCtdbizIy" role="3cqZAp">
+                                              <node concept="2OqwBi" id="5GrCtdbizIz" role="3clFbG">
+                                                <node concept="1rXfSq" id="5GrCtdbizI$" role="2Oq$k0">
+                                                  <ref role="37wK5l" node="5GrCtda9ngx" resolve="named" />
+                                                  <node concept="37vLTw" id="5GrCtdbizI_" role="37wK5m">
+                                                    <ref role="3cqZAo" node="5GrCtdbizcT" resolve="external" />
+                                                  </node>
+                                                  <node concept="Xl_RD" id="5GrCtdbizIA" role="37wK5m">
+                                                    <property role="Xl_RC" value="Notes" />
+                                                  </node>
+                                                </node>
+                                                <node concept="liA8E" id="5GrCtdbizIB" role="2OqNvi">
+                                                  <ref role="37wK5l" to="mhbf:~SNode.addChild(org.jetbrains.mps.openapi.language.SContainmentLink,org.jetbrains.mps.openapi.model.SNode)" resolve="addChild" />
+                                                  <node concept="37vLTw" id="5GrCtdbizIC" role="37wK5m">
+                                                    <ref role="3cqZAo" node="5GrCtdbizId" resolve="link" />
+                                                  </node>
+                                                  <node concept="37vLTw" id="5GrCtdbizID" role="37wK5m">
+                                                    <ref role="3cqZAo" node="5GrCtdbizI7" resolve="annotation" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node concept="3Tm1VV" id="5GrCtdbizIE" role="1B3o_S" />
+                                          <node concept="3cqZAl" id="5GrCtdbizIF" role="3clF45" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3Tm1VV" id="5GrCtdbizx2" role="1B3o_S" />
+                          <node concept="3cqZAl" id="5GrCtdbizx3" role="3clF45" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5GrCtdbizdL" role="3cqZAp">
+              <node concept="2OqwBi" id="5GrCtdbizFV" role="3clFbG">
+                <node concept="2OqwBi" id="5GrCtdbiz_O" role="2Oq$k0">
+                  <node concept="2OqwBi" id="5GrCtdbizxz" role="2Oq$k0">
+                    <node concept="37vLTw" id="5GrCtdbizm9" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5GrCtdbizcJ" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="5GrCtdbizx$" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="5GrCtdbiz_P" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="5GrCtdbizFW" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="2ShNRf" id="5GrCtdbizFX" role="37wK5m">
+                    <node concept="YeOm9" id="5GrCtdbizFY" role="2ShVmc">
+                      <node concept="1Y3b0j" id="5GrCtdbizFZ" role="YeSDq">
+                        <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                        <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                        <node concept="3clFb_" id="5GrCtdbizG0" role="jymVt">
+                          <property role="TrG5h" value="run" />
+                          <node concept="3clFbS" id="5GrCtdbizG1" role="3clF47">
+                            <node concept="3cpWs8" id="5GrCtdbizG2" role="3cqZAp">
+                              <node concept="3cpWsn" id="5GrCtdbizG3" role="3cpWs9">
+                                <property role="TrG5h" value="names" />
+                                <node concept="3uibUv" id="5GrCtdbizG4" role="1tU5fm">
+                                  <ref role="3uigEE" to="33ny:~Set" resolve="Set" />
+                                  <node concept="3uibUv" id="5GrCtdbizG5" role="11_B2D">
+                                    <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                                  </node>
+                                </node>
+                                <node concept="2ShNRf" id="5GrCtdbizG6" role="33vP2m">
+                                  <node concept="1pGfFk" id="5GrCtdbizG7" role="2ShVmc">
+                                    <property role="373rjd" value="true" />
+                                    <ref role="37wK5l" to="33ny:~TreeSet.&lt;init&gt;()" resolve="TreeSet" />
+                                    <node concept="3uibUv" id="5GrCtdbizG8" role="1pMfVU">
+                                      <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="1DcWWT" id="5GrCtdbizG9" role="3cqZAp">
+                              <node concept="2YIFZM" id="5GrCtdbizGa" role="1DdaDG">
+                                <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+                                <ref role="37wK5l" to="5wt7:6i6xKqGIL0X" resolve="importedMembers" />
+                                <node concept="1rXfSq" id="5GrCtdbizGb" role="37wK5m">
+                                  <ref role="37wK5l" node="5GrCtda9ngx" resolve="named" />
+                                  <node concept="37vLTw" id="5GrCtdbizGc" role="37wK5m">
+                                    <ref role="3cqZAo" node="5GrCtdbizcM" resolve="model" />
+                                  </node>
+                                  <node concept="Xl_RD" id="5GrCtdbizGd" role="37wK5m">
+                                    <property role="Xl_RC" value="Selected" />
+                                  </node>
+                                </node>
+                                <node concept="10Nm6u" id="5GrCtdbizGe" role="37wK5m" />
+                                <node concept="3clFbT" id="5GrCtdbizGf" role="37wK5m" />
+                              </node>
+                              <node concept="3cpWsn" id="5GrCtdbizGg" role="1Duv9x">
+                                <property role="TrG5h" value="node" />
+                                <node concept="3uibUv" id="5GrCtdbizGh" role="1tU5fm">
+                                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="5GrCtdbizGi" role="2LFqv$">
+                                <node concept="3clFbJ" id="5GrCtdbizGj" role="3cqZAp">
+                                  <node concept="2OqwBi" id="5GrCtdbizGk" role="3clFbw">
+                                    <node concept="2OqwBi" id="5GrCtdbizGl" role="2Oq$k0">
+                                      <node concept="37vLTw" id="5GrCtdbizGm" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="5GrCtdbizGg" resolve="node" />
+                                      </node>
+                                      <node concept="liA8E" id="5GrCtdbizGn" role="2OqNvi">
+                                        <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                                      </node>
+                                    </node>
+                                    <node concept="liA8E" id="5GrCtdbizGo" role="2OqNvi">
+                                      <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
+                                      <node concept="10M0yZ" id="5GrCtdbizGp" role="37wK5m">
+                                        <ref role="1PxDUh" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+                                        <ref role="3cqZAo" node="5GrCtda9ngs" resolve="C_SysMLv2PartDefinition" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbS" id="5GrCtdbizGq" role="3clFbx">
+                                    <node concept="3clFbF" id="5GrCtdbizGr" role="3cqZAp">
+                                      <node concept="2OqwBi" id="5GrCtdbizGs" role="3clFbG">
+                                        <node concept="37vLTw" id="5GrCtdbizGt" role="2Oq$k0">
+                                          <ref role="3cqZAo" node="5GrCtdbizG3" resolve="names" />
+                                        </node>
+                                        <node concept="liA8E" id="5GrCtdbizGu" role="2OqNvi">
+                                          <ref role="37wK5l" to="33ny:~Set.add(java.lang.Object)" resolve="add" />
+                                          <node concept="2YIFZM" id="5GrCtdbizGv" role="37wK5m">
+                                            <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+                                            <ref role="37wK5l" to="5wt7:6i6xKqEboOf" resolve="memberName" />
+                                            <node concept="37vLTw" id="5GrCtdbizGw" role="37wK5m">
+                                              <ref role="3cqZAo" node="5GrCtdbizGg" resolve="node" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbJ" id="5GrCtdbizGx" role="3cqZAp">
+                              <node concept="3fqX7Q" id="5GrCtdbizGy" role="3clFbw">
+                                <node concept="2OqwBi" id="5GrCtdbizGz" role="3fr31v">
+                                  <node concept="Xl_RD" id="5GrCtdbizG$" role="2Oq$k0">
+                                    <property role="Xl_RC" value="[target]" />
+                                  </node>
+                                  <node concept="liA8E" id="5GrCtdbizG_" role="2OqNvi">
+                                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                                    <node concept="2OqwBi" id="5GrCtdbizGA" role="37wK5m">
+                                      <node concept="37vLTw" id="5GrCtdbizGB" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="5GrCtdbizG3" resolve="names" />
+                                      </node>
+                                      <node concept="liA8E" id="5GrCtdbizGC" role="2OqNvi">
+                                        <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="5GrCtdbizGD" role="3clFbx">
+                                <node concept="YS8fn" id="5GrCtdbizGE" role="3cqZAp">
+                                  <node concept="2ShNRf" id="5GrCtdbizGF" role="YScLw">
+                                    <node concept="1pGfFk" id="5GrCtdbizGG" role="2ShVmc">
+                                      <ref role="37wK5l" to="wyt6:~AssertionError.&lt;init&gt;(java.lang.Object)" resolve="AssertionError" />
+                                      <node concept="3cpWs3" id="5GrCtdbizGH" role="37wK5m">
+                                        <node concept="Xl_RD" id="5GrCtdbizGI" role="3uHU7B">
+                                          <property role="Xl_RC" value="External about annotation: " />
+                                        </node>
+                                        <node concept="37vLTw" id="5GrCtdbizGJ" role="3uHU7w">
+                                          <ref role="3cqZAo" node="5GrCtdbizG3" resolve="names" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3Tm1VV" id="5GrCtdbizGK" role="1B3o_S" />
+                          <node concept="3cqZAl" id="5GrCtdbizGL" role="3clF45" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtdbizeH" role="1B3o_S" />
+      <node concept="3cqZAl" id="5GrCtdbizeI" role="3clF45" />
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="5GrCtda9s_o">
+    <property role="3DII0k" value="2hh8MJdVwqT/none" />
+    <property role="TrG5h" value="_174_MetadataFilterImport" />
+    <node concept="1LZb2c" id="5GrCtda9s_p" role="1SL9yI">
+      <property role="TrG5h" value="testPredicatesInCanonicalOrder" />
+      <node concept="3cqZAl" id="5GrCtda9s_r" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9s_s" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9s_t" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9s_u" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9s_v" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9s_w" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9s_x" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9s_y" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9s_z" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9s_$" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9s__" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9s_A" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9s_B" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review { attribute approved : ScalarValues::Boolean = false; attribute level : ScalarValues::Real = 0; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9s_C" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9s_D" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9s_E" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9s_F" role="37vLTx">
+              <property role="Xl_RC" value=" part def Accepted { @Review { approved = true; level = 2; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9s_G" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9s_H" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9s_I" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9s_J" role="37vLTx">
+              <property role="Xl_RC" value=" package Selected { public import P::Accepted[((@P::Review and P::Review::approved) and (P::Review::level &gt; 1))]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9s_K" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9s_L" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9s_M" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9s_N" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5GrCtda9s_O" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9s_P" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="2YIFZM" id="5GrCtda9s_Q" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="5GrCtda9s_R" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="5GrCtda9s_S" role="37wK5m">
+                <property role="Xl_RC" value="MetadataApplicabilityRoundtrip" />
+              </node>
+              <node concept="1jxXqW" id="5GrCtda9s_T" role="37wK5m" />
+            </node>
+            <node concept="3uibUv" id="5GrCtda9s_U" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="5GrCtda9s_V" role="3cqZAp">
+          <node concept="2OqwBi" id="5GrCtda9s_W" role="1gVkn0">
+            <node concept="2YIFZM" id="5GrCtda9s_X" role="2Oq$k0">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+              <node concept="37vLTw" id="5GrCtda9s_Y" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="5GrCtda9s_Z" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9s_P" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="5GrCtda9sA0" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="5GrCtda9sA1" role="1gVpfI">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+            <node concept="37vLTw" id="5GrCtda9sA2" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9s_u" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="5GrCtda9sA3" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9s_P" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9sA4" role="1SL9yI">
+      <property role="TrG5h" value="testNotGroupingAndScalarComparisons" />
+      <node concept="3cqZAl" id="5GrCtda9sA6" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9sA7" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9sA8" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9sA9" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9sAa" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9sAb" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9sAc" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9sAd" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9sA9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9sAe" role="37vLTx">
+              <property role="Xl_RC" value="package P { metadata def Review { attribute approved : ScalarValues::Boolean; attribute level : ScalarValues::Real; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9sAf" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9sAg" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9sAh" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9sA9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9sAi" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { public import P::*[(not (@P::Review) or ((P::Review::level &lt;= 3) and (P::Review::approved != false)))]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9sAj" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9sAk" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9sAl" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9sA9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9sAm" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5GrCtda9sAn" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9sAo" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="2YIFZM" id="5GrCtda9sAp" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="5GrCtda9sAq" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9sA9" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="5GrCtda9sAr" role="37wK5m">
+                <property role="Xl_RC" value="MetadataApplicabilityRoundtrip" />
+              </node>
+              <node concept="1jxXqW" id="5GrCtda9sAs" role="37wK5m" />
+            </node>
+            <node concept="3uibUv" id="5GrCtda9sAt" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="5GrCtda9sAu" role="3cqZAp">
+          <node concept="2OqwBi" id="5GrCtda9sAv" role="1gVkn0">
+            <node concept="2YIFZM" id="5GrCtda9sAw" role="2Oq$k0">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+              <node concept="37vLTw" id="5GrCtda9sAx" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9sA9" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="5GrCtda9sAy" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9sAo" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="5GrCtda9sAz" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="5GrCtda9sA$" role="1gVpfI">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+            <node concept="37vLTw" id="5GrCtda9sA_" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9sA9" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="5GrCtda9sAA" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9sAo" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9sAB" role="1SL9yI">
+      <property role="TrG5h" value="testPackageAndViewFilters" />
+      <node concept="3cqZAl" id="5GrCtda9sAD" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9sAE" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9sAF" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9sAG" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9sAH" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9sAI" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9sAJ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9sAK" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9sAG" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9sAL" role="37vLTx">
+              <property role="Xl_RC" value="package P { metadata def Review; package Source { part def Drone { @Review; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9sAM" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9sAN" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9sAO" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9sAG" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9sAP" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { public import Source::*; filter @P::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9sAQ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9sAR" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9sAS" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9sAG" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9sAT" role="37vLTx">
+              <property role="Xl_RC" value="view selection { expose Source::*[@P::Review]; filter not (false); }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9sAU" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9sAV" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9sAW" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9sAG" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9sAX" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5GrCtda9sAY" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9sAZ" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="2YIFZM" id="5GrCtda9sB0" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="5GrCtda9sB1" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9sAG" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="5GrCtda9sB2" role="37wK5m">
+                <property role="Xl_RC" value="MetadataApplicabilityRoundtrip" />
+              </node>
+              <node concept="1jxXqW" id="5GrCtda9sB3" role="37wK5m" />
+            </node>
+            <node concept="3uibUv" id="5GrCtda9sB4" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="5GrCtda9sB5" role="3cqZAp">
+          <node concept="2OqwBi" id="5GrCtda9sB6" role="1gVkn0">
+            <node concept="2YIFZM" id="5GrCtda9sB7" role="2Oq$k0">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+              <node concept="37vLTw" id="5GrCtda9sB8" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9sAG" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="5GrCtda9sB9" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtda9sAZ" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="5GrCtda9sBa" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="5GrCtda9sBb" role="1gVpfI">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+            <node concept="37vLTw" id="5GrCtda9sBc" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9sAG" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="5GrCtda9sBd" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9sAZ" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtdbPMD8" role="1SL9yI">
+      <property role="TrG5h" value="testEveryConcreteBinaryOperation" />
+      <node concept="3cqZAl" id="5GrCtdbPMDa" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtdbPMDb" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtdbPMDc" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtdbPMDd" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtdbPMDe" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbPMDf" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtdbPMDg" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbPMDh" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbPMDd" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbPMDi" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbPMDj" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtdbPMDk" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbPMDl" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbPMDd" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbPMDm" role="37vLTx">
+              <property role="Xl_RC" value=" package Source { part def Drone; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbPMDn" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtdbPMDo" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbPMDp" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbPMDd" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbPMDq" role="37vLTx">
+              <property role="Xl_RC" value=" package Selected { public import Source::*[((((((((true &amp; false) or (true | false)) and (1 &lt; 2)) or (1 &lt;= 2)) and (2 &gt; 1)) or (2 &gt;= 1)) and (1 == 1)) or (1 != 2))]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbPMDr" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtdbPMDs" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbPMDt" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbPMDd" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbPMDu" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5GrCtdbPMDv" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtdbPMDw" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="2YIFZM" id="5GrCtdbPMDx" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="5GrCtdbPMDy" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtdbPMDd" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="5GrCtdbPMDz" role="37wK5m">
+                <property role="Xl_RC" value="MetadataApplicabilityRoundtrip" />
+              </node>
+              <node concept="1jxXqW" id="5GrCtdbPMD$" role="37wK5m" />
+            </node>
+            <node concept="3uibUv" id="5GrCtdbPMD_" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="5GrCtdbPMDA" role="3cqZAp">
+          <node concept="2OqwBi" id="5GrCtdbPMDB" role="1gVkn0">
+            <node concept="2YIFZM" id="5GrCtdbPMDC" role="2Oq$k0">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+              <node concept="37vLTw" id="5GrCtdbPMDD" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtdbPMDd" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="5GrCtdbPMDE" role="37wK5m">
+                <ref role="3cqZAo" node="5GrCtdbPMDw" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="5GrCtdbPMDF" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="5GrCtdbPMDG" role="1gVpfI">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="6PmNqjRPlGY" resolve="tokenDifference" />
+            <node concept="37vLTw" id="5GrCtdbPMDH" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtdbPMDd" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="5GrCtdbPMDI" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtdbPMDw" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="5GrCtda9tz5">
+    <property role="3DII0k" value="2hh8MJdVwqT/none" />
+    <property role="TrG5h" value="_175_MetadataFilterSemantics" />
+    <node concept="1LZb2c" id="5GrCtda9tz6" role="1SL9yI">
+      <property role="TrG5h" value="testMetadataValuesAndSpecialization" />
+      <node concept="3cqZAl" id="5GrCtda9tz8" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tz9" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tza" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tzb" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tzc" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzd" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tze" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzf" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzg" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzh" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzi" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzj" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzk" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzl" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzm" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzn" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzo" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzp" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzq" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzr" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzs" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzt" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzu" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzv" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzw" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzx" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzy" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzz" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tz$" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tz_" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzA" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzB" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzC" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzD" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzE" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzF" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzG" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzH" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzI" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzJ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzK" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzL" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzM" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzN" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzO" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzP" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzQ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzR" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzS" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzT" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzU" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzV" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tzW" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tzX" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tzY" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tzZ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$0" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$1" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$2" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$3" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$4" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$5" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$6" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$7" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$8" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$9" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$a" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$b" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$c" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$d" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$e" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$f" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$g" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$h" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$i" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$j" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$k" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$l" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$m" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$n" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$o" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$p" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$q" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$r" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$s" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { private import ReviewLibrary::**; public import Design::*[@Review and approved and level &gt; 1]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$t" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9t$u" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9t$v" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tzb" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$w" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$x" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget, good]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9t$y" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9t$z" role="1SL9yI">
+      <property role="TrG5h" value="testPackageFilter" />
+      <node concept="3cqZAl" id="5GrCtda9t$_" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9t$A" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9t$B" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9t$C" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9t$D" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$E" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9t$F" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$G" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$H" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$I" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$J" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$K" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$L" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$M" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$N" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$O" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$P" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$Q" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$R" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$S" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$T" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$U" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$V" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t$W" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t$X" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t$Y" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t$Z" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_0" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_1" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_2" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_3" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_4" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_5" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_6" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_7" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_8" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_9" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_a" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_b" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_c" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_d" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_e" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_f" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_g" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_h" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_i" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_j" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_k" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_l" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_m" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_n" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_o" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_p" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_q" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_r" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_s" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_t" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_u" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_v" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_w" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_x" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_y" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_z" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_$" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t__" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_A" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_B" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_C" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_D" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_E" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_F" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_G" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_H" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_I" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_J" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_K" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_L" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_M" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_N" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_O" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_P" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_Q" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9t_R" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9t_S" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_T" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { public import Design::*; filter @ReviewLibrary::Review and ReviewLibrary::Review::approved and ReviewLibrary::Review::level &gt;= 2; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9t_U" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9t_V" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9t_W" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9t$C" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_X" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9t_Y" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget, good]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9t_Z" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tA0" role="1SL9yI">
+      <property role="TrG5h" value="testNegation" />
+      <node concept="3cqZAl" id="5GrCtda9tA2" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tA3" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tA4" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tA5" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tA6" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tA7" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tA8" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tA9" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAa" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAb" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAc" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAd" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAe" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAf" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAg" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAh" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAi" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAj" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAk" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAl" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAm" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAn" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAo" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAp" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAq" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAr" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAs" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAt" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAu" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAv" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAw" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAx" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAy" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAz" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tA$" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tA_" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAA" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAB" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAC" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAD" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAE" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAF" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAG" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAH" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAI" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAJ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAK" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAL" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAM" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAN" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAO" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAP" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAQ" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAR" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAS" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAT" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAU" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAV" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tAW" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tAX" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tAY" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tAZ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tB0" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tB1" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tB2" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tB3" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tB4" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tB5" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tB6" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tB7" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tB8" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tB9" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBa" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBb" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBc" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBd" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBe" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBf" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBg" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBh" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBi" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBj" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBk" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBl" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBm" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { public import Design::*[not @ReviewLibrary::Review]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBn" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tBo" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tBp" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tA5" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBq" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBr" role="37wK5m">
+              <property role="Xl_RC" value="[unreviewed]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tBs" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tBt" role="1SL9yI">
+      <property role="TrG5h" value="testStringValue" />
+      <node concept="3cqZAl" id="5GrCtda9tBv" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tBw" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tBx" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tBy" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tBz" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tB$" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tB_" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBA" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBB" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBC" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBD" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBE" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBF" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBG" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBH" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBI" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBJ" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBK" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBL" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBM" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBN" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBO" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBP" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBQ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBR" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBS" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBT" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBU" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBV" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tBW" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tBX" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tBY" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tBZ" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tC0" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tC1" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tC2" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tC3" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tC4" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tC5" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tC6" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tC7" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tC8" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tC9" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCa" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCb" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCc" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCd" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCe" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCf" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCg" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCh" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCi" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCj" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCk" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCl" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCm" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCn" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCo" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCp" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCq" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCr" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCs" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCt" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCu" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCv" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCw" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCx" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCy" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCz" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tC$" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tC_" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCA" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCB" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCC" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCD" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCE" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCF" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCG" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCH" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCI" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCJ" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCK" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tCL" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tCM" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCN" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { private import ReviewLibrary::**; public import Design::*[@Review and owner == \&quot;Alice\&quot;]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tCO" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tCP" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tCQ" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tBy" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCR" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tCS" role="37wK5m">
+              <property role="Xl_RC" value="[good]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tCT" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tCU" role="1SL9yI">
+      <property role="TrG5h" value="testEnumerationValue" />
+      <node concept="3cqZAl" id="5GrCtda9tCW" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tCX" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tCY" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tCZ" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tD0" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tD1" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tD2" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tD3" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tD4" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tD5" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tD6" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tD7" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tD8" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tD9" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDa" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDb" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDc" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDd" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDe" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDf" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDg" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDh" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDi" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDj" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDk" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDl" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDm" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDn" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDo" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDp" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDq" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDr" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDs" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDt" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDu" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDv" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDw" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDx" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDy" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDz" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tD$" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tD_" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDA" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDB" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDC" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDD" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDE" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDF" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDG" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDH" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDI" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDJ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDK" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDL" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDM" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDN" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDO" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDP" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDQ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDR" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDS" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDT" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDU" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDV" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tDW" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tDX" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tDY" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tDZ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tE0" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tE1" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tE2" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tE3" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tE4" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tE5" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tE6" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tE7" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tE8" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tE9" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEa" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEb" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEc" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEd" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEe" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEf" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEg" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { private import ReviewLibrary::**; public import Design::*[@Review and status == State::released]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEh" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tEi" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tEj" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tCZ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEk" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEl" role="37wK5m">
+              <property role="Xl_RC" value="[good]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tEm" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tEn" role="1SL9yI">
+      <property role="TrG5h" value="testDeclaredDefaults" />
+      <node concept="3cqZAl" id="5GrCtda9tEp" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tEq" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tEr" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tEs" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tEt" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEu" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tEv" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEw" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEx" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEy" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEz" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tE$" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tE_" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEA" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEB" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEC" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tED" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEE" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEF" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEG" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEH" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEI" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEJ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEK" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEL" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEM" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEN" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEO" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEP" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEQ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tER" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tES" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tET" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEU" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEV" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tEW" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tEX" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tEY" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tEZ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tF0" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tF1" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tF2" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tF3" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tF4" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tF5" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tF6" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tF7" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tF8" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tF9" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFa" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFb" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFc" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFd" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFe" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFf" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFg" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFh" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFi" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFj" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFk" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFl" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFm" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFn" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFo" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFp" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFq" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFr" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFs" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFt" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFu" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFv" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFw" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFx" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFy" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFz" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tF$" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tF_" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFA" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFB" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFC" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFD" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFE" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tFF" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFG" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFH" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { private import ReviewLibrary::**; public import Design::*[@Review and not approved and level == 0]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFI" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tFJ" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tFK" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tEs" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFL" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFM" role="37wK5m">
+              <property role="Xl_RC" value="[rejected]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tFN" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tFO" role="1SL9yI">
+      <property role="TrG5h" value="testAliasedType" />
+      <node concept="3cqZAl" id="5GrCtda9tFQ" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tFR" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tFS" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tFT" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tFU" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFV" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tFW" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tFX" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tFY" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tFZ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tG0" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tG1" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tG2" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tG3" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tG4" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tG5" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tG6" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tG7" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tG8" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tG9" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGa" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGb" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGc" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGd" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGe" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGf" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGg" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGh" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGi" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGj" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGk" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGl" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGm" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGn" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGo" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGp" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGq" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGr" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGs" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGt" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGu" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGv" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGw" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGx" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGy" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGz" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tG$" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tG_" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGA" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGB" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGC" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGD" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGE" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGF" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGG" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGH" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGI" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGJ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGK" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGL" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGM" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGN" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGO" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGP" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGQ" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGR" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGS" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGT" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGU" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGV" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tGW" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tGX" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tGY" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tGZ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tH0" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tH1" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tH2" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tH3" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tH4" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tH5" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tH6" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tH7" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tH8" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tH9" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHa" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { public import Design::*[@ReviewLibrary::Approval]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHb" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tHc" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tHd" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tFT" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHe" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHf" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget, good, rejected]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tHg" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tHh" role="1SL9yI">
+      <property role="TrG5h" value="testViewExpose" />
+      <node concept="3cqZAl" id="5GrCtda9tHj" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tHk" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tHl" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tHm" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tHn" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHo" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tHp" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHq" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHr" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHs" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHt" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHu" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHv" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHw" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHx" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHy" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHz" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tH$" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tH_" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHA" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHB" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHC" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHD" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHE" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHF" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHG" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHH" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHI" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHJ" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHK" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHL" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHM" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHN" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHO" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHP" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHQ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHR" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHS" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHT" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHU" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHV" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tHW" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tHX" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tHY" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tHZ" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tI0" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tI1" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tI2" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tI3" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tI4" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tI5" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tI6" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tI7" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tI8" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tI9" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIa" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIb" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIc" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tId" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIe" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIf" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIg" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tIh" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIi" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIj" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIk" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tIl" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIm" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIn" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIo" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tIp" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIq" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIr" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIs" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tIt" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIu" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIv" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIw" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tIx" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIy" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIz" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tI$" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tI_" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIA" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIB" role="37vLTx">
+              <property role="Xl_RC" value="view Selected { private import ReviewLibrary::**; expose Design::*[@Review and approved and level &gt;= 3]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIC" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tID" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tIE" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tHm" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIF" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIG" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tIH" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tII" role="1SL9yI">
+      <property role="TrG5h" value="testOrAndGrouping" />
+      <node concept="3cqZAl" id="5GrCtda9tIK" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tIL" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tIM" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tIN" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tIO" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIP" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tIQ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIR" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIS" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIT" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tIU" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIV" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tIW" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tIX" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tIY" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tIZ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJ0" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJ1" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJ2" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJ3" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJ4" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJ5" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJ6" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJ7" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJ8" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJ9" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJa" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJb" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJc" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJd" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJe" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJf" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJg" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJh" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJi" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJj" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJk" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJl" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJm" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJn" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJo" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJp" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJq" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJr" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJs" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJt" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJu" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJv" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJw" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJx" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJy" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJz" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJ$" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJ_" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJA" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJB" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJC" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJD" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJE" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJF" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJG" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJH" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJI" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJJ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJK" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJL" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJM" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJN" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJO" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJP" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJQ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJR" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJS" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJT" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJU" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJV" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tJW" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tJX" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tJY" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tJZ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tK0" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tK1" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tK2" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tK3" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tK4" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { private import ReviewLibrary::**; public import Design::*[@Review and (owner == \&quot;Alice\&quot; or level == 3)]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tK5" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tK6" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tK7" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tIN" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tK8" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tK9" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget, good]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tKa" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tKb" role="1SL9yI">
+      <property role="TrG5h" value="testMissingMetadataFailsClosed" />
+      <node concept="3cqZAl" id="5GrCtda9tKd" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tKe" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tKf" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tKg" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tKh" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKi" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tKj" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKk" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKl" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKm" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKn" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKo" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKp" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKq" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKr" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKs" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKt" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKu" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKv" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKw" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKx" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKy" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKz" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tK$" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tK_" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKA" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKB" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKC" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKD" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKE" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKF" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKG" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKH" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKI" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKJ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKK" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKL" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKM" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKN" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKO" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKP" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKQ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKR" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKS" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKT" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKU" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKV" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tKW" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tKX" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tKY" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tKZ" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tL0" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tL1" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tL2" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tL3" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tL4" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tL5" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tL6" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tL7" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tL8" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tL9" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLa" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLb" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLc" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLd" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLe" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLf" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLg" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLh" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLi" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLj" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLk" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLl" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLm" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLn" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLo" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLp" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLq" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLr" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLs" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLt" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLu" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLv" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLw" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLx" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { private import ReviewLibrary::**; public import Design::*[approved]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLy" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tLz" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tL$" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tKg" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tL_" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLA" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget, good]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tLB" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tLC" role="1SL9yI">
+      <property role="TrG5h" value="testReflectiveMetadata" />
+      <node concept="3cqZAl" id="5GrCtda9tLE" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tLF" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tLG" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tLH" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tLI" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLJ" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tLK" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLL" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLM" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLN" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLO" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLP" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLQ" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLR" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLS" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLT" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLU" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLV" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tLW" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tLX" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tLY" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tLZ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tM0" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tM1" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tM2" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tM3" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tM4" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tM5" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tM6" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tM7" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tM8" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tM9" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMa" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMb" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMc" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMd" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMe" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMf" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMg" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMh" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMi" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMj" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMk" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMl" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMm" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMn" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMo" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMp" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMq" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMr" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMs" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMt" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMu" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMv" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMw" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMx" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMy" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMz" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tM$" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tM_" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMA" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMB" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMC" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMD" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tME" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMF" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMG" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMH" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMI" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMJ" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMK" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tML" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMM" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMN" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMO" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMP" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMQ" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMR" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMS" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMT" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMU" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMV" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tMW" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tMX" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tMY" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { public import Design::*[@SysML::PartDefinition]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tMZ" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tN0" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tN1" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tLH" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tN2" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tN3" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget, good, rejected, unreviewed]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tN4" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtda9tN5" role="1SL9yI">
+      <property role="TrG5h" value="testAboutThroughAlias" />
+      <node concept="3cqZAl" id="5GrCtda9tN7" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtda9tN8" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtda9tN9" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtda9tNa" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtda9tNb" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNc" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtda9tNd" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNe" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNf" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNg" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNh" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNi" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNj" role="37vLTx">
+              <property role="Xl_RC" value=" enum def State { enum pending; enum released; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNk" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNl" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNm" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNn" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def Review {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNo" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNp" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNq" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNr" role="37vLTx">
+              <property role="Xl_RC" value="  attribute approved : ScalarValues::Boolean = false;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNs" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNt" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNu" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNv" role="37vLTx">
+              <property role="Xl_RC" value="  attribute level : ScalarValues::Real = 0;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNw" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNx" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNy" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNz" role="37vLTx">
+              <property role="Xl_RC" value="  attribute owner : ScalarValues::String = \&quot;nobody\&quot;;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tN$" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tN_" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNA" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNB" role="37vLTx">
+              <property role="Xl_RC" value="  attribute status : State = State::pending;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNC" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tND" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNE" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNF" role="37vLTx">
+              <property role="Xl_RC" value=" }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNG" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNH" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNI" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNJ" role="37vLTx">
+              <property role="Xl_RC" value=" metadata def SignedReview :&gt; Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNK" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNL" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNM" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNN" role="37vLTx">
+              <property role="Xl_RC" value=" alias Approval for Review;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNO" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNP" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNQ" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNR" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNS" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNT" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNU" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNV" role="37vLTx">
+              <property role="Xl_RC" value="package Design {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tNW" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tNX" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tNY" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tNZ" role="37vLTx">
+              <property role="Xl_RC" value=" part def good { @ReviewLibrary::SignedReview { approved = true; level = 2; owner = \&quot;Alice\&quot;; status = ReviewLibrary::State::released; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tO0" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tO1" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tO2" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tO3" role="37vLTx">
+              <property role="Xl_RC" value=" part def aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tO4" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tO5" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tO6" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tO7" role="37vLTx">
+              <property role="Xl_RC" value=" metadata ReviewLibrary::Review about aboutTarget { approved = true; level = 3; owner = \&quot;Bob\&quot;; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tO8" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tO9" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tOa" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tOb" role="37vLTx">
+              <property role="Xl_RC" value=" part def rejected { @ReviewLibrary::Review; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tOc" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tOd" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tOe" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tOf" role="37vLTx">
+              <property role="Xl_RC" value=" part def unreviewed;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tOg" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tOh" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tOi" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tOj" role="37vLTx">
+              <property role="Xl_RC" value=" alias targetAlias for aboutTarget;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tOk" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tOl" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tOm" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tOn" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tOo" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtda9tOp" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtda9tOq" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tOr" role="37vLTx">
+              <property role="Xl_RC" value="metadata ReviewLibrary::SignedReview about Design::targetAlias { approved = true; level = 3; owner = \&quot;Bob\&quot;; } package Selected { public import Design::*[@ReviewLibrary::SignedReview]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtda9tOs" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtda9tOt" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtda9nhJ" resolve="verify" />
+            <node concept="37vLTw" id="5GrCtda9tOu" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtda9tNa" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tOv" role="37wK5m">
+              <property role="Xl_RC" value="Selected" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtda9tOw" role="37wK5m">
+              <property role="Xl_RC" value="[aboutTarget, good]" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtda9tOx" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5GrCtdbiOHj" role="1SL9yI">
+      <property role="TrG5h" value="testExternalAboutAnnotation" />
+      <node concept="3cqZAl" id="5GrCtdbiOHl" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtdbiOHm" role="3clF47">
+        <node concept="3cpWs8" id="5GrCtdbiOHn" role="3cqZAp">
+          <node concept="3cpWsn" id="5GrCtdbiOHo" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5GrCtdbiOHp" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbiOHq" role="3cqZAp">
+          <node concept="37vLTI" id="5GrCtdbiOHr" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbiOHs" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbiOHo" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbiOHt" role="37vLTx">
+              <property role="Xl_RC" value="package ReviewLibrary { metadata def Review { attribute approved : ScalarValues::Boolean = true; } }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbiOHu" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtdbiOHv" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbiOHw" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbiOHo" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbiOHx" role="37vLTx">
+              <property role="Xl_RC" value="package Design { part def target; alias drone for target; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbiOHy" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtdbiOHz" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbiOH$" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbiOHo" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbiOH_" role="37vLTx">
+              <property role="Xl_RC" value="metadata externalNote : ReviewLibrary::Review about Design::drone;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbiOHA" role="3cqZAp">
+          <node concept="d57v9" id="5GrCtdbiOHB" role="3clFbG">
+            <node concept="37vLTw" id="5GrCtdbiOHC" role="37vLTJ">
+              <ref role="3cqZAo" node="5GrCtdbiOHo" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5GrCtdbiOHD" role="37vLTx">
+              <property role="Xl_RC" value="package Selected { public import Design::*[@ReviewLibrary::Review and ReviewLibrary::Review::approved]; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5GrCtdbiOHE" role="3cqZAp">
+          <node concept="2YIFZM" id="5GrCtdbiOHF" role="3clFbG">
+            <ref role="1Pybhc" node="5GrCtda9g_R" resolve="MetadataFilterAssertions" />
+            <ref role="37wK5l" node="5GrCtdbizcG" resolve="verifyExternalAbout" />
+            <node concept="37vLTw" id="5GrCtdbiOHG" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtdbiOHo" resolve="content" />
+            </node>
+            <node concept="1jxXqW" id="5GrCtdbiOHH" role="37wK5m" />
           </node>
         </node>
       </node>

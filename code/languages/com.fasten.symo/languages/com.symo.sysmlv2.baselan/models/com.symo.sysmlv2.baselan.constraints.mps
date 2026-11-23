@@ -327,7 +327,7 @@
   </node>
   <node concept="1M2fIO" id="3MUZSeGUQhS">
     <property role="TrG5h" value="ISysMLv2Expression_Constraints" />
-    <property role="3GE5qa" value="expression" />
+    <property role="3GE5qa" value="expressions" />
     <ref role="1M2myG" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     <ref role="1MND4H" to="5rf1:5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
   </node>

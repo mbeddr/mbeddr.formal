@@ -76,6 +76,7 @@
       <concept id="1068498886292" name="jetbrains.mps.baseLanguage.structure.ParameterDeclaration" flags="ir" index="37vLTG" />
       <concept id="1068498886294" name="jetbrains.mps.baseLanguage.structure.AssignmentExpression" flags="nn" index="37vLTI" />
       <concept id="1225271177708" name="jetbrains.mps.baseLanguage.structure.StringType" flags="in" index="17QB3L" />
+      <concept id="1225271221393" name="jetbrains.mps.baseLanguage.structure.NPENotEqualsExpression" flags="nn" index="17QLQc" />
       <concept id="1225271283259" name="jetbrains.mps.baseLanguage.structure.NPEEqualsExpression" flags="nn" index="17R0WA" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
@@ -7097,6 +7098,47 @@
             </node>
             <node concept="1YBJjd" id="4WRUqFfXGdA" role="1urrMF">
               <ref role="1YBMHb" node="4WRUqFfXGdq" resolve="annotation" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="18kY7G" id="5GrCtd9CQY3">
+    <property role="TrG5h" value="check_metadata_filter_predicate" />
+    <property role="3GE5qa" value="expressions" />
+    <node concept="1YaCAy" id="5GrCtd9CQY4" role="1YuTPh">
+      <property role="TrG5h" value="expression" />
+      <ref role="1YaFvo" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="3clFbS" id="5GrCtd9CQY5" role="18ibNy">
+      <node concept="3cpWs8" id="5GrCtd9CQY9" role="3cqZAp">
+        <node concept="3cpWsn" id="5GrCtd9CQYa" role="3cpWs9">
+          <property role="TrG5h" value="problem" />
+          <node concept="17QB3L" id="5GrCtd9CQYb" role="1tU5fm" />
+          <node concept="2YIFZM" id="5GrCtd9CQYc" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:5GrCtd9$uG0" resolve="MetadataFilters" />
+            <ref role="37wK5l" to="5wt7:5GrCtd9_xYw" resolve="problem" />
+            <node concept="1YBJjd" id="5GrCtd9CQYd" role="37wK5m">
+              <ref role="1YBMHb" node="5GrCtd9CQY4" resolve="expression" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbJ" id="5GrCtd9CQYj" role="3cqZAp">
+        <node concept="17QLQc" id="5GrCtd9CQYk" role="3clFbw">
+          <node concept="37vLTw" id="5GrCtd9CQYl" role="3uHU7B">
+            <ref role="3cqZAo" node="5GrCtd9CQYa" resolve="problem" />
+          </node>
+          <node concept="10Nm6u" id="5GrCtd9CQYm" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="5GrCtd9CQYn" role="3clFbx">
+          <node concept="2MkqsV" id="5GrCtd9CQYo" role="3cqZAp">
+            <node concept="37vLTw" id="5GrCtd9CQYp" role="2MkJ7o">
+              <ref role="3cqZAo" node="5GrCtd9CQYa" resolve="problem" />
+            </node>
+            <node concept="1YBJjd" id="5GrCtd9CQYq" role="1urrMF">
+              <ref role="1YBMHb" node="5GrCtd9CQY4" resolve="expression" />
             </node>
           </node>
         </node>
