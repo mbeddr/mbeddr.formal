@@ -1846,9 +1846,11 @@ discussion. Each item says which lesson is blocked or affected.
   `SysMLv2QualifiedUsageRef`; importer, tutorial lessons and tests migrated. Suites pass: importer
   (491), scope (126), checking (276).
 * Open: other slots that still use `SysMLv2UsageRef` (bind, satisfy, ...) were not migrated.
-* Open: editor suite has two failures. `_106_CalcRef_ResolveQualifiedText` is ADR 0026.
-  `_300_Expressions_ReplaceLiteralWithFeatureReference` ("Node: FeatureReferenceCompletion") was
-  not compared with an untouched baseline; check it before attributing it to ADR 0026.
-* Open: one `TestNodeAnnotation` lost in `_030_checking_rules@tests` by the slot migration.
+* Open: editor suite has two failures, **both predate the slot migration**. `_106_CalcRef_ResolveQualifiedText`
+  is ADR 0026. `_300_Expressions_ReplaceLiteralWithFeatureReference` ("Node: FeatureReferenceCompletion",
+  `SysMLv2LiteralExpression` instead of `SysMLv2FeatureReferenceExpression`) fails with the identical
+  message in the recorded runs of 2026-11-22 (before the metadata, grammar-cell and migration commits) and
+  in every later run; no passing run is recorded. It is therefore not caused by ADR 0029. Cause unknown;
+  the first suspect is the removal of the wrap menu experiment of ADR 0026, the next the default
+  substitute menu for `ISysMLv2FeatureRef` wrapped by `SysMLv2FeatureReferenceExpression_SubstituteMenu`.
 * Open: unrelated error in `SysMLv2QualifiedCalcRef_Behavior` reported by the model checker.
-* Open: mutation-checked tests for `:>> Base::x`, `:> Lib::x` and `::>`.
