@@ -2389,10 +2389,7 @@
       </node>
       <node concept="3F0ifn" id="5oZmK$NNfCV" role="3EZMnx">
         <property role="3F0ifm" value="{" />
-        <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
-        <node concept="11L4FC" id="5oZmK$NNfCW" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
+        <ref role="1k5W1q" to="1ks0:7vLXn591F$s" resolve="LeftParensStyle" />
       </node>
       <node concept="3F2HdR" id="5oZmK$NNfCX" role="3EZMnx">
         <ref role="1NtTu8" to="5rf1:6coPuU36dCg" resolve="content" />
