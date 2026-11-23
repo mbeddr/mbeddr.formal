@@ -27119,6 +27119,21 @@
     <node concept="13hLZK" id="1GUTkSj3Qmo" role="13h7CW">
       <node concept="3clFbS" id="1GUTkSj3Qmp" role="2VODD2" />
     </node>
+    <node concept="13i0hz" id="2xxphwjGT3n" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="2xxphwjGT3p" role="3clF45" />
+      <node concept="3clFbS" id="2xxphwjGT3q" role="3clF47">
+        <node concept="3cpWs6" id="2xxphwjGT3r" role="3cqZAp">
+          <node concept="3cmrfG" id="2xxphwjGT3s" role="3cqZAk">
+            <property role="3cmrfH" value="10000" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2xxphwjGT3t" role="1B3o_S" />
+    </node>
   </node>
   <node concept="13h7C7" id="1GUTkSkJ_qO">
     <property role="3GE5qa" value="references" />
@@ -43275,6 +43290,471 @@
         <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
       </node>
       <node concept="3Tm6S6" id="5GrCtdaLofh" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnvYn">
+    <property role="TrG5h" value="ISysMLv2Expression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    <node concept="13hLZK" id="5GrCtddnvYo" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnvYp" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnvYq" role="13h7CS">
+      <property role="13i0iv" value="true" />
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnvYs" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnvYt" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnvYu" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnvYv" role="3cqZAk">
+            <property role="3cmrfH" value="0" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnvYw" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnwik">
+    <property role="TrG5h" value="SysMLv2UnaryExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdc7bDC" resolve="SysMLv2UnaryExpression" />
+    <node concept="13hLZK" id="5GrCtddnwil" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnwim" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnwin" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnwip" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnwiq" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnwir" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnwis" role="3cqZAk">
+            <property role="3cmrfH" value="3000" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnwit" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnwjo">
+    <property role="TrG5h" value="SysMLv2AndExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhkv" resolve="SysMLv2AndExpression" />
+    <node concept="13hLZK" id="5GrCtddnwjp" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnwjq" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnwjr" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnwjt" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnwju" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnwjv" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnwjw" role="3cqZAk">
+            <property role="3cmrfH" value="600" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnwjx" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnwEP">
+    <property role="TrG5h" value="SysMLv2BooleanAndExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhkx" resolve="SysMLv2BooleanAndExpression" />
+    <node concept="13hLZK" id="5GrCtddnwEQ" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnwER" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnwES" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnwEU" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnwEV" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnwEW" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnwEX" role="3cqZAk">
+            <property role="3cmrfH" value="600" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnwEY" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnxds">
+    <property role="TrG5h" value="SysMLv2OrExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhkw" resolve="SysMLv2OrExpression" />
+    <node concept="13hLZK" id="5GrCtddnxdt" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnxdu" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnxdv" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnxdx" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnxdy" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnxdz" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnxd$" role="3cqZAk">
+            <property role="3cmrfH" value="500" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnxd_" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnxew">
+    <property role="TrG5h" value="SysMLv2BooleanOrExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhky" resolve="SysMLv2BooleanOrExpression" />
+    <node concept="13hLZK" id="5GrCtddnxex" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnxey" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnxez" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnxe_" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnxeA" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnxeB" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnxeC" role="3cqZAk">
+            <property role="3cmrfH" value="500" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnxeD" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnxsY">
+    <property role="TrG5h" value="SysMLv2EqualsExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhkz" resolve="SysMLv2EqualsExpression" />
+    <node concept="13hLZK" id="5GrCtddnxsZ" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnxt0" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnxt1" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnxt3" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnxt4" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnxt5" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnxt6" role="3cqZAk">
+            <property role="3cmrfH" value="915" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnxt7" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnxZ_">
+    <property role="TrG5h" value="SysMLv2NotEqualsExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhk$" resolve="SysMLv2NotEqualsExpression" />
+    <node concept="13hLZK" id="5GrCtddnxZA" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnxZB" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnxZC" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnxZE" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnxZF" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnxZG" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnxZH" role="3cqZAk">
+            <property role="3cmrfH" value="915" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnxZI" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnye3">
+    <property role="TrG5h" value="SysMLv2LessThanExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhk_" resolve="SysMLv2LessThanExpression" />
+    <node concept="13hLZK" id="5GrCtddnye4" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnye5" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnye6" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnye8" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnye9" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnyea" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnyeb" role="3cqZAk">
+            <property role="3cmrfH" value="925" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnyec" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnyf7">
+    <property role="TrG5h" value="SysMLv2LessThanOrEqualExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhkA" resolve="SysMLv2LessThanOrEqualExpression" />
+    <node concept="13hLZK" id="5GrCtddnyf8" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnyf9" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnyfa" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnyfc" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnyfd" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnyfe" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnyff" role="3cqZAk">
+            <property role="3cmrfH" value="925" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnyfg" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="5GrCtddnyLI">
+    <property role="TrG5h" value="SysMLv2GreaterThanExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhkB" resolve="SysMLv2GreaterThanExpression" />
+    <node concept="13hLZK" id="5GrCtddnyLJ" role="13h7CW">
+      <node concept="3clFbS" id="5GrCtddnyLK" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="5GrCtddnyLL" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="5GrCtddnyLN" role="3clF45" />
+      <node concept="3clFbS" id="5GrCtddnyLO" role="3clF47">
+        <node concept="3cpWs6" id="5GrCtddnyLP" role="3cqZAp">
+          <node concept="3cmrfG" id="5GrCtddnyLQ" role="3cqZAk">
+            <property role="3cmrfH" value="925" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5GrCtddnyLR" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="2xxphwj5nj8">
+    <property role="TrG5h" value="SysMLv2GreaterThanOrEqualExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdaLhkC" resolve="SysMLv2GreaterThanOrEqualExpression" />
+    <node concept="13hLZK" id="2xxphwj5nj9" role="13h7CW">
+      <node concept="3clFbS" id="2xxphwj5nja" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="2xxphwj5njb" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="2xxphwj5njd" role="3clF45" />
+      <node concept="3clFbS" id="2xxphwj5nje" role="3clF47">
+        <node concept="3cpWs6" id="2xxphwj5njf" role="3cqZAp">
+          <node concept="3cmrfG" id="2xxphwj5njg" role="3cqZAk">
+            <property role="3cmrfH" value="925" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2xxphwj5njh" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="2xxphwj5nN9">
+    <property role="TrG5h" value="SysMLv2ParensExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtdcKoL7" resolve="SysMLv2ParensExpression" />
+    <node concept="13hLZK" id="2xxphwj5nNa" role="13h7CW">
+      <node concept="3clFbS" id="2xxphwj5nNb" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="2xxphwj5nNc" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="2xxphwj5nNe" role="3clF45" />
+      <node concept="3clFbS" id="2xxphwj5nNf" role="3clF47">
+        <node concept="3cpWs6" id="2xxphwj5nNg" role="3cqZAp">
+          <node concept="3cmrfG" id="2xxphwj5nNh" role="3cqZAk">
+            <property role="3cmrfH" value="10000" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2xxphwj5nNi" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="2xxphwj5nOH">
+    <property role="TrG5h" value="SysMLv2BinaryExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+    <node concept="13hLZK" id="2xxphwj5nOI" role="13h7CW">
+      <node concept="3clFbS" id="2xxphwj5nOJ" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="2xxphwj5nOK" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="TrG5h" value="requiresParensAroundArgument" />
+      <node concept="10P_77" id="2xxphwj5nOM" role="3clF45" />
+      <node concept="37vLTG" id="2xxphwj5nON" role="3clF46">
+        <property role="TrG5h" value="argument" />
+        <node concept="3Tqbb2" id="2xxphwj5nOO" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="2xxphwj5nOP" role="3clF47">
+        <node concept="3clFbJ" id="2xxphwj5nOQ" role="3cqZAp">
+          <node concept="2OqwBi" id="2xxphwj5nOR" role="3clFbw">
+            <node concept="37vLTw" id="2xxphwj5nOS" role="2Oq$k0">
+              <ref role="3cqZAo" node="2xxphwj5nON" resolve="argument" />
+            </node>
+            <node concept="1mIQ4w" id="2xxphwj5nOT" role="2OqNvi">
+              <node concept="chp4Y" id="2xxphwj5nOU" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2xxphwj5nOV" role="3clFbx">
+            <node concept="3cpWs6" id="2xxphwj5nOW" role="3cqZAp">
+              <node concept="22lmx$" id="2xxphwj5nOX" role="3cqZAk">
+                <node concept="3eOVzh" id="2xxphwj5nOY" role="3uHU7B">
+                  <node concept="2OqwBi" id="2xxphwj5nOZ" role="3uHU7B">
+                    <node concept="2OqwBi" id="2xxphwj5nP0" role="2Oq$k0">
+                      <node concept="1PxgMI" id="2xxphwj5nP1" role="2Oq$k0">
+                        <node concept="37vLTw" id="2xxphwj5nP2" role="1m5AlR">
+                          <ref role="3cqZAo" node="2xxphwj5nON" resolve="argument" />
+                        </node>
+                        <node concept="chp4Y" id="2xxphwj5nP3" role="3oSUPX">
+                          <ref role="cht4Q" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+                        </node>
+                      </node>
+                      <node concept="2yIwOk" id="2xxphwj5nP4" role="2OqNvi" />
+                    </node>
+                    <node concept="3zqWPK" id="2xxphwj5nP5" role="2OqNvi">
+                      <ref role="37wK5l" node="5GrCtddnvYq" resolve="getPriolevel" />
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="2xxphwj5nP6" role="3uHU7w">
+                    <node concept="2OqwBi" id="2xxphwj5nP7" role="2Oq$k0">
+                      <node concept="1PxgMI" id="2xxphwj5nP8" role="2Oq$k0">
+                        <node concept="13iPFW" id="2xxphwj5nP9" role="1m5AlR" />
+                        <node concept="chp4Y" id="2xxphwj5nPa" role="3oSUPX">
+                          <ref role="cht4Q" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+                        </node>
+                      </node>
+                      <node concept="2yIwOk" id="2xxphwj5nPb" role="2OqNvi" />
+                    </node>
+                    <node concept="3zqWPK" id="2xxphwj5nPc" role="2OqNvi">
+                      <ref role="37wK5l" node="5GrCtddnvYq" resolve="getPriolevel" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="1Wc70l" id="2xxphwj5nPd" role="3uHU7w">
+                  <node concept="3clFbC" id="2xxphwj5nPe" role="3uHU7B">
+                    <node concept="2OqwBi" id="2xxphwj5nPf" role="3uHU7B">
+                      <node concept="2OqwBi" id="2xxphwj5nPg" role="2Oq$k0">
+                        <node concept="1PxgMI" id="2xxphwj5nPh" role="2Oq$k0">
+                          <node concept="37vLTw" id="2xxphwj5nPi" role="1m5AlR">
+                            <ref role="3cqZAo" node="2xxphwj5nON" resolve="argument" />
+                          </node>
+                          <node concept="chp4Y" id="2xxphwj5nPj" role="3oSUPX">
+                            <ref role="cht4Q" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+                          </node>
+                        </node>
+                        <node concept="2yIwOk" id="2xxphwj5nPk" role="2OqNvi" />
+                      </node>
+                      <node concept="3zqWPK" id="2xxphwj5nPl" role="2OqNvi">
+                        <ref role="37wK5l" node="5GrCtddnvYq" resolve="getPriolevel" />
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="2xxphwj5nPm" role="3uHU7w">
+                      <node concept="2OqwBi" id="2xxphwj5nPn" role="2Oq$k0">
+                        <node concept="1PxgMI" id="2xxphwj5nPo" role="2Oq$k0">
+                          <node concept="13iPFW" id="2xxphwj5nPp" role="1m5AlR" />
+                          <node concept="chp4Y" id="2xxphwj5nPq" role="3oSUPX">
+                            <ref role="cht4Q" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+                          </node>
+                        </node>
+                        <node concept="2yIwOk" id="2xxphwj5nPr" role="2OqNvi" />
+                      </node>
+                      <node concept="3zqWPK" id="2xxphwj5nPs" role="2OqNvi">
+                        <ref role="37wK5l" node="5GrCtddnvYq" resolve="getPriolevel" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="17R0WA" id="2xxphwj5nPt" role="3uHU7w">
+                    <node concept="37vLTw" id="2xxphwj5nPu" role="3uHU7B">
+                      <ref role="3cqZAo" node="2xxphwj5nON" resolve="argument" />
+                    </node>
+                    <node concept="2OqwBi" id="2xxphwj5nPv" role="3uHU7w">
+                      <node concept="13iPFW" id="2xxphwj5nPw" role="2Oq$k0" />
+                      <node concept="3TrEf2" id="2xxphwj5nPx" role="2OqNvi">
+                        <ref role="3Tt5mk" to="5rf1:5GrCtd94rIs" resolve="right" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2xxphwj5nPy" role="3cqZAp">
+          <node concept="3clFbT" id="2xxphwj5nPz" role="3cqZAk">
+            <property role="3clFbU" value="false" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2xxphwj5nP$" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="2xxphwjGT1K">
+    <property role="TrG5h" value="SysMLv2LiteralExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+    <node concept="13hLZK" id="2xxphwjGT1L" role="13h7CW">
+      <node concept="3clFbS" id="2xxphwjGT1M" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="2xxphwjGT1N" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="2xxphwjGT1P" role="3clF45" />
+      <node concept="3clFbS" id="2xxphwjGT1Q" role="3clF47">
+        <node concept="3cpWs6" id="2xxphwjGT1R" role="3cqZAp">
+          <node concept="3cmrfG" id="2xxphwjGT1S" role="3cqZAk">
+            <property role="3cmrfH" value="10000" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2xxphwjGT1T" role="1B3o_S" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="2xxphwjGT4n">
+    <property role="TrG5h" value="SysMLv2MetadataAccessExpression_Behavior" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="13h7C2" to="5rf1:5GrCtd94rIp" resolve="SysMLv2MetadataAccessExpression" />
+    <node concept="13hLZK" id="2xxphwjGT4o" role="13h7CW">
+      <node concept="3clFbS" id="2xxphwjGT4p" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="2xxphwjGT4q" role="13h7CS">
+      <property role="13i0it" value="true" />
+      <property role="2Ki8OM" value="true" />
+      <property role="TrG5h" value="getPriolevel" />
+      <ref role="13i0hy" node="5GrCtddnvYq" resolve="getPriolevel" />
+      <node concept="10Oyi0" id="2xxphwjGT4s" role="3clF45" />
+      <node concept="3clFbS" id="2xxphwjGT4t" role="3clF47">
+        <node concept="3cpWs6" id="2xxphwjGT4u" role="3cqZAp">
+          <node concept="3cmrfG" id="2xxphwjGT4v" role="3cqZAk">
+            <property role="3cmrfH" value="10000" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="2xxphwjGT4w" role="1B3o_S" />
     </node>
   </node>
 </model>

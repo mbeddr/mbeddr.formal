@@ -39,6 +39,20 @@ parentheses are redundant, but this keeps grouping unambiguous. Restrict the
 importer change to filter conditions; other expression import paths retain their
 existing behavior.
 
+Use grammar cells for infix entry and operator replacement in expression editors,
+following `com.mbeddr.formal.base.expressions`. Declare operator precedence through
+virtual static behavior methods: disjunction, conjunction, equality, ordered
+comparisons, and unary operations, in increasing strength. Binary rules associate
+to the left and obtain their operator text from the concrete concept alias.
+Explicit parentheses remain a grammar boundary; display parentheses around binary
+operands where the existing tree requires them. Literal tokenization preserves
+quoted strings, escapes, signed numbers, and exponents while separating operators.
+
+Known limitation: typing a weaker operator after an existing operand can leave
+the newly completed subtree under its original parent. Operator replacement
+rebalances complete trees correctly; automatic rebalancing after completion of
+every newly entered operand remains unfinished.
+
 Use one evaluator for package filters, filtered imports, view filters, and expose
 filters. Support Boolean `and`, `or`, `&`, `|`, and `not`; scalar `==` and `!=`;
 and numeric `<`, `<=`, `>`, and `>=`. Compare numbers using `BigDecimal`, strings
@@ -71,6 +85,9 @@ check selected namespace members for metadata values, specialization, aliases,
 explicit `about` targets, defaults, grouping, filtered imports, and view exposure.
 Native checker fixtures exercise invalid predicates. Editor tests exercise
 metadata type completion and creation of conjunction and negation expressions.
+Three further editor tests cover infix entry, moving disjunction above conjunction,
+and moving equality below conjunction. They drive typing and compare the resulting
+ASTs, including both directions of tree rotation.
 
 Validation passes: 491 importer tests (including 17 dedicated J3 cases), 276
 checking tests, 126 scope tests, and three editor tests. The editor tests run in

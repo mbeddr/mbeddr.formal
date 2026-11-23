@@ -12,6 +12,20 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Interface behavior methods need concrete implementations (2026-11-23)
+
+A virtual static behavior method declared on an interface concept is generated as abstract,
+even when its model contains a body. Implement it on each concrete concept or an abstract
+class ancestor. Otherwise grammar-cell priority queries can throw
+`BHMethodImplementationIsNotFoundException` while typing, leaving the expression unchanged.
+Source checks and MAKE alone do not catch a missing runtime implementation.
+
+Grammar-cell literal splitting and operator replacement take different paths.
+Test typing a weaker operator followed by its operand; operator-replacement tests
+alone do not cover this path. `WrapperCell.postprocessNodeSubstitute` runs inside
+`createNode`, before attachment, and does not run when a parser creates the literal
+during splitting. It is therefore not a general hook for completed operands.
+
 ## Cloning a behavior root through JSON keeps the old concept and name (2026-11-21)
 
 Copying `X_Behavior` via a print/insert blueprint to make `Y_Behavior` keeps the `concept` reference to X, the
