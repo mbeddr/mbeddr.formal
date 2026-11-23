@@ -67,10 +67,6 @@
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
-      </concept>
       <concept id="6214786105876472907" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinition" flags="ng" index="1_WVX2" />
       <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
         <property id="6214786105876472920" name="atSign" index="1_WVXh" />
@@ -297,18 +293,24 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940nc" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940nd" role="1_WVXF">
-              <property role="3wdj9b" value="reviewer" />
-              <ref role="3wdj98" node="5GrCtd940mn" resolve="reviewer" />
+            <node concept="fooMJ" id="1WalqITDyM1" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyM5" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBoX" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mn" resolve="reviewer" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940ne" role="1_WVXE">
               <property role="1_WVXG" value="&quot;Mira&quot;" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940nf" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940ng" role="1_WVXF">
-              <property role="3wdj9b" value="status" />
-              <ref role="3wdj98" node="5GrCtd940mt" resolve="status" />
+            <node concept="fooMJ" id="1WalqITDyM6" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMa" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBrI" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mt" resolve="status" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940nh" role="1_WVXE">
               <node concept="fooMJ" id="5GrCtd940ni" role="3hppFZ">
@@ -324,18 +326,24 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940np" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940nq" role="1_WVXF">
-              <property role="3wdj9b" value="safetyRelevant" />
-              <ref role="3wdj98" node="5GrCtd940my" resolve="safetyRelevant" />
+            <node concept="fooMJ" id="1WalqITDyMb" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMf" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBuv" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940my" resolve="safetyRelevant" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940nr" role="1_WVXE">
               <property role="1_WVXG" value="true" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940ns" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940nt" role="1_WVXF">
-              <property role="3wdj9b" value="evidenceId" />
-              <ref role="3wdj98" node="5GrCtd940mU" resolve="evidenceId" />
+            <node concept="fooMJ" id="1WalqITDyMg" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMk" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBBU" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mU" resolve="evidenceId" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940nu" role="1_WVXE">
               <property role="1_WVXG" value="&quot;RV-17&quot;" />
@@ -357,18 +365,24 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940n$" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940n_" role="1_WVXF">
-              <property role="3wdj9b" value="reviewer" />
-              <ref role="3wdj98" node="5GrCtd940mn" resolve="reviewer" />
+            <node concept="fooMJ" id="1WalqITDyMl" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMp" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBEF" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mn" resolve="reviewer" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940nA" role="1_WVXE">
               <property role="1_WVXG" value="&quot;Alex&quot;" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940nB" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940nC" role="1_WVXF">
-              <property role="3wdj9b" value="status" />
-              <ref role="3wdj98" node="5GrCtd940mt" resolve="status" />
+            <node concept="fooMJ" id="1WalqITDyMq" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMu" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBHs" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mt" resolve="status" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940nD" role="1_WVXE">
               <node concept="fooMJ" id="5GrCtd940nE" role="3hppFZ">
@@ -384,18 +398,24 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940nL" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940nM" role="1_WVXF">
-              <property role="3wdj9b" value="safetyRelevant" />
-              <ref role="3wdj98" node="5GrCtd940my" resolve="safetyRelevant" />
+            <node concept="fooMJ" id="1WalqITDyMv" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMz" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBKI" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940my" resolve="safetyRelevant" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940nN" role="1_WVXE">
               <property role="1_WVXG" value="true" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940nO" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940nP" role="1_WVXF">
-              <property role="3wdj9b" value="evidenceId" />
-              <ref role="3wdj98" node="5GrCtd940mU" resolve="evidenceId" />
+            <node concept="fooMJ" id="1WalqITDyM$" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMC" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBNv" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mU" resolve="evidenceId" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940nQ" role="1_WVXE">
               <property role="1_WVXG" value="&quot;RV-18&quot;" />
@@ -417,18 +437,24 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940nW" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940nX" role="1_WVXF">
-              <property role="3wdj9b" value="reviewer" />
-              <ref role="3wdj98" node="5GrCtd940mn" resolve="reviewer" />
+            <node concept="fooMJ" id="1WalqITDyMD" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMH" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBWp" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mn" resolve="reviewer" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940nY" role="1_WVXE">
               <property role="1_WVXG" value="&quot;Mira&quot;" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940nZ" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940o0" role="1_WVXF">
-              <property role="3wdj9b" value="status" />
-              <ref role="3wdj98" node="5GrCtd940mt" resolve="status" />
+            <node concept="fooMJ" id="1WalqITDyMI" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMM" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDBZa" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mt" resolve="status" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940o1" role="1_WVXE">
               <node concept="fooMJ" id="5GrCtd940o2" role="3hppFZ">
@@ -444,9 +470,12 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940o9" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940oa" role="1_WVXF">
-              <property role="3wdj9b" value="safetyRelevant" />
-              <ref role="3wdj98" node="5GrCtd940my" resolve="safetyRelevant" />
+            <node concept="fooMJ" id="1WalqITDyMN" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMR" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDC2s" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940my" resolve="safetyRelevant" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940ob" role="1_WVXE">
               <property role="1_WVXG" value="true" />
@@ -568,18 +597,24 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940oL" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940oM" role="1_WVXF">
-              <property role="3wdj9b" value="reviewer" />
-              <ref role="3wdj98" node="5GrCtd940mn" resolve="reviewer" />
+            <node concept="fooMJ" id="1WalqITDyMS" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyMW" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDC5d" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mn" resolve="reviewer" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940oN" role="1_WVXE">
               <property role="1_WVXG" value="&quot;Alex&quot;" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940oO" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940oP" role="1_WVXF">
-              <property role="3wdj9b" value="status" />
-              <ref role="3wdj98" node="5GrCtd940mt" resolve="status" />
+            <node concept="fooMJ" id="1WalqITDyMX" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyN1" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDC7Y" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mt" resolve="status" />
+                </node>
+              </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940oQ" role="1_WVXE">
               <node concept="fooMJ" id="5GrCtd940oR" role="3hppFZ">
@@ -595,27 +630,36 @@
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940oY" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940oZ" role="1_WVXF">
-              <property role="3wdj9b" value="safetyRelevant" />
-              <ref role="3wdj98" node="5GrCtd940my" resolve="safetyRelevant" />
+            <node concept="fooMJ" id="1WalqITDyN2" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyN6" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDChp" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940my" resolve="safetyRelevant" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940p0" role="1_WVXE">
               <property role="1_WVXG" value="true" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940p1" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940p2" role="1_WVXF">
-              <property role="3wdj9b" value="evidenceId" />
-              <ref role="3wdj98" node="5GrCtd940mU" resolve="evidenceId" />
+            <node concept="fooMJ" id="1WalqITDyN7" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyNb" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDCka" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940mU" resolve="evidenceId" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940p3" role="1_WVXE">
               <property role="1_WVXG" value="&quot;RV-42&quot;" />
             </node>
           </node>
           <node concept="1_WVX7" id="5GrCtd940p4" role="1_WVXi">
-            <node concept="3wdj9f" id="5GrCtd940p5" role="1_WVXF">
-              <property role="3wdj9b" value="issueId" />
-              <ref role="3wdj98" node="5GrCtd940oA" resolve="issueId" />
+            <node concept="fooMJ" id="1WalqITDyNc" role="1_WVXF">
+              <node concept="AsIwX" id="1WalqITDyNg" role="fooMH">
+                <node concept="AsIwU" id="1WalqITDCmV" role="AsIwY">
+                  <ref role="AsIwW" node="5GrCtd940oA" resolve="issueId" />
+                </node>
+              </node>
             </node>
             <node concept="1_WVX6" id="5GrCtd940p6" role="1_WVXE">
               <property role="1_WVXG" value="&quot;CMD-42&quot;" />
@@ -643,18 +687,24 @@
           </node>
         </node>
         <node concept="1_WVX7" id="5GrCtd940pd" role="1_WVXi">
-          <node concept="3wdj9f" id="5GrCtd940pe" role="1_WVXF">
-            <property role="3wdj9b" value="reviewer" />
-            <ref role="3wdj98" node="5GrCtd940mn" resolve="reviewer" />
+          <node concept="fooMJ" id="1WalqITDyNh" role="1_WVXF">
+            <node concept="AsIwX" id="1WalqITDyNl" role="fooMH">
+              <node concept="AsIwU" id="1WalqITDCpG" role="AsIwY">
+                <ref role="AsIwW" node="5GrCtd940mn" resolve="reviewer" />
+              </node>
+            </node>
           </node>
           <node concept="1_WVX6" id="5GrCtd940pf" role="1_WVXE">
             <property role="1_WVXG" value="&quot;Mira&quot;" />
           </node>
         </node>
         <node concept="1_WVX7" id="5GrCtd940pg" role="1_WVXi">
-          <node concept="3wdj9f" id="5GrCtd940ph" role="1_WVXF">
-            <property role="3wdj9b" value="status" />
-            <ref role="3wdj98" node="5GrCtd940mt" resolve="status" />
+          <node concept="fooMJ" id="1WalqITDyNm" role="1_WVXF">
+            <node concept="AsIwX" id="1WalqITDyNq" role="fooMH">
+              <node concept="AsIwU" id="1WalqITDCsY" role="AsIwY">
+                <ref role="AsIwW" node="5GrCtd940mt" resolve="status" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="5GrCtd940pi" role="1_WVXE">
             <node concept="fooMJ" id="5GrCtd940pj" role="3hppFZ">
@@ -670,27 +720,36 @@
           </node>
         </node>
         <node concept="1_WVX7" id="5GrCtd940pq" role="1_WVXi">
-          <node concept="3wdj9f" id="5GrCtd940pr" role="1_WVXF">
-            <property role="3wdj9b" value="safetyRelevant" />
-            <ref role="3wdj98" node="5GrCtd940my" resolve="safetyRelevant" />
+          <node concept="fooMJ" id="1WalqITDyNr" role="1_WVXF">
+            <node concept="AsIwX" id="1WalqITDyNv" role="fooMH">
+              <node concept="AsIwU" id="1WalqITDC_S" role="AsIwY">
+                <ref role="AsIwW" node="5GrCtd940my" resolve="safetyRelevant" />
+              </node>
+            </node>
           </node>
           <node concept="1_WVX6" id="5GrCtd940ps" role="1_WVXE">
             <property role="1_WVXG" value="true" />
           </node>
         </node>
         <node concept="1_WVX7" id="5GrCtd940pt" role="1_WVXi">
-          <node concept="3wdj9f" id="5GrCtd940pu" role="1_WVXF">
-            <property role="3wdj9b" value="evidenceId" />
-            <ref role="3wdj98" node="5GrCtd940mU" resolve="evidenceId" />
+          <node concept="fooMJ" id="1WalqITDyNw" role="1_WVXF">
+            <node concept="AsIwX" id="1WalqITDyN$" role="fooMH">
+              <node concept="AsIwU" id="1WalqITDCCD" role="AsIwY">
+                <ref role="AsIwW" node="5GrCtd940mU" resolve="evidenceId" />
+              </node>
+            </node>
           </node>
           <node concept="1_WVX6" id="5GrCtd940pv" role="1_WVXE">
             <property role="1_WVXG" value="&quot;RV-43&quot;" />
           </node>
         </node>
         <node concept="1_WVX7" id="5GrCtd940pw" role="1_WVXi">
-          <node concept="3wdj9f" id="5GrCtd940px" role="1_WVXF">
-            <property role="3wdj9b" value="issueId" />
-            <ref role="3wdj98" node="5GrCtd940oA" resolve="issueId" />
+          <node concept="fooMJ" id="1WalqITDyN_" role="1_WVXF">
+            <node concept="AsIwX" id="1WalqITDyND" role="fooMH">
+              <node concept="AsIwU" id="1WalqITDCFV" role="AsIwY">
+                <ref role="AsIwW" node="5GrCtd940oA" resolve="issueId" />
+              </node>
+            </node>
           </node>
           <node concept="1_WVX6" id="5GrCtd940py" role="1_WVXE">
             <property role="1_WVXG" value="&quot;CMD-43&quot;" />

@@ -931,8 +931,7 @@
       <property role="IQ2ns" value="6214786105876472930" />
       <property role="20kJfa" value="feature" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="6coPuU3buux" resolve="SysMLv2UsageRef" />
+      <ref role="20lvS9" node="1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
     </node>
     <node concept="1TJgyj" id="5oZmK$NNehz" role="1TKVEi">
       <property role="IQ2ns" value="6214786105876472931" />
