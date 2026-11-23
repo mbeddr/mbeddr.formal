@@ -1845,6 +1845,12 @@ discussion. Each item says which lesson is blocked or affected.
 * Done: `subsets`, `redefines`, `references` and `SysMLv2MetadataValue.feature` hold
   `SysMLv2QualifiedUsageRef`; importer, tutorial lessons and tests migrated. Suites pass: importer
   (491), scope (126), checking (276).
+* Checked: text-only qualified names (text set, no segments) left after the migration: 3820 in all
+  saved models. 3774 are in `system_model_library` (importer output of the standard library stubs: usage
+  slots, types, imports), the rest are in the sandbox, importer smoke and editor/scope/checking tests.
+  Ten of them sit in migrated usage slots outside the library (all in `sandbox._100_manually_written`:
+  `plain`, `links`, `messages`, `flows`, `base`, `base1`, `base2`, `other`); the model checker reports no
+  error for them. Not converted: the library stays text-only by design (ADR 0029, decision 4).
 * Open: other slots that still use `SysMLv2UsageRef` (bind, satisfy, ...) were not migrated.
 * Open: editor suite has two failures, **both predate the slot migration**. `_106_CalcRef_ResolveQualifiedText`
   is ADR 0026. `_300_Expressions_ReplaceLiteralWithFeatureReference` ("Node: FeatureReferenceCompletion",
