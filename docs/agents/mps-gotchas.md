@@ -12,6 +12,26 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `getNextSibling()` counts attributes; use the smodel `next-sibling` (2026-11-23)
+
+The raw SNode call `node/.getNextSibling()` returns the next child of the parent in *any* role,
+including `smodelAttribute` children. Test labels (`TestNodeAnnotation`), `has error` and
+`ScopesTest` annotations hung on a parent therefore make "the last child of a role" look like it
+has a next sibling. In `SysMLv2QualifiedName.getScope` this turned the last-segment kind
+restriction off as soon as the qualified name carried a label, and the ScopesTests of the last
+segment failed with an extra `Base` in the scope. Use the smodel `node.next-sibling` /
+`prev-sibling` (role-aware) in model code that has to run on annotated test nodes.
+
+## A custom `getScope` on a usage hides the lexical scope from a qualified first segment (2026-11-23)
+
+`ISysMLv2Usage.getScope` answers the `redefines` link with only the inheritable members of the owner.
+A single-segment `:>> x` is fine, but the first segment of `:>> QLib::Base::x` must find `QLib`,
+which is lexical. The union with the enclosing scope lives in `SysMLv2QualifiedName.getScope`
+(non-last segments of a `redefines` slot only). When a scope provider restricts a link, check
+what a qualified name in that link needs for its first segment. ScopesTests cannot show this
+(the standard library is always in scope, so exact-set assertions on a first segment are
+impossible); use an imperative `SimpleNodeTest` that asserts `contains` (see `_340`).
+
 ## Data migrations drop test annotations and can make tests vacuous (2026-11-23)
 
 `node.replace with new(...)` and `update_node SET CHILD` create a new node and drop its
