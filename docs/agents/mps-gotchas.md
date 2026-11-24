@@ -12,6 +12,28 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Editor tests load `before` and `result` as separate roots of one model (2026-11-24)
+
+In an `EditorTestCase` run the `before` and `result` test nodes end up as two root nodes of the same
+temporary model. When both are a file root (`SysMLv2File`) with a file-level package of the same name,
+`SysMLv2File.localMembers` merges the content of all file roots, so the package exists twice and a
+qualified-name first segment (`Calcs::F`) resolves to nothing: `scope.resolve` returns null for a
+duplicated name and `invoke intention ResolveQualifiedNameText` silently does nothing, although the same
+intention works in the IDE (there the fixture is not a model root). Nest the fixture in a package that is
+referenced lexically (`package Use { package Calcs {...} ... }`) so the inner declaration shadows the
+duplicates.
+
+## Two wrap substitute menus on the same default menu make completion ambiguous (2026-11-24)
+
+`SysMLv2FeatureReferenceExpression_SubstituteMenu` and `SysMLv2QualifiedCalcRef_SubstituteMenu` both wrap the
+default menu of a qualified-name segment / feature ref, so a typed name that matches in both (`sourceValue`)
+offers two entries and `invoke action Complete` does not pick either. A wrap menu cannot reject a wrapped
+item, but its `can substitute` feature can switch the whole part off. The calc menu uses it with
+`NamespaceInheritance.offersCalleeNamed`: the part is only offered when a visible package/definition or
+invocable calculation matches the typed text (usages are excluded). In the editor model plain Java names such
+as `Scope` or `SNode` do not resolve through `parse_java_and_insert`; fully qualified names
+(`jetbrains.mps.scope.Scope`) do, and concept arguments can be passed as `SAbstractConcept` parameters.
+
 ## `getNextSibling()` counts attributes; use the smodel `next-sibling` (2026-11-23)
 
 The raw SNode call `node/.getNextSibling()` returns the next child of the parent in *any* role,

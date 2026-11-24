@@ -1828,17 +1828,13 @@ discussion. Each item says which lesson is blocked or affected.
   scope contains only the invocable calculation; the first-segment scope is not asserted there because an
   exact-set `ScopesTest` would have to list the whole standard library). `_040` is not in the
   `succ_baselan_all` run configuration; it runs through its own configuration of the same name.
-  **Open:** editor test `_106_CalcRef_ResolveQualifiedText` (invoke intention `ResolveQualifiedNameText` on
-  the callee text `Calcs::F`) FAILS in the test process (text stays, 0 segments), although applying the same
-  intention to the same node in the IDE (`mps_mcp_apply_intention`) resolves it to two segments. Cause
-  unknown; it is not the visibility of Calcs/F. Fix or delete the root.
-  **Open (B):** editor test `_106_CalcRef_EnterQualifiedText` (type `Calcs ::` into an empty attribute value)
-  fails because `SysMLv2QualifiedCalcRef` has no substitute entry, so the literal expression stays. A wrap
-  menu copied from `SysMLv2FeatureReferenceExpression_SubstituteMenu` (wrapping the default menu of
-  `SysMLv2QualifiedNameSegment`) made `_300_Expressions_ReplaceLiteralWithFeatureReference` fail: both wrap
-  menus offer the same typed name, so substitution is ambiguous. The entry needs a disambiguating design
-  (e.g. offer only invocable calculations, or a dedicated trigger). The part was removed again; the empty
-  root `SysMLv2QualifiedCalcRef_SubstituteMenu` is left in the editor model and should be deleted.
+  **Resolved (2026-11-24):** `_106_CalcRef_ResolveQualifiedText` failed because the editor-test model holds
+  `before` and `result` as two file roots, so the file-level `Calcs` existed twice and the first segment did
+  not resolve; the fixture now nests `Calcs` in `Use` (see the gotchas file). `_106_CalcRef_EnterQualifiedText`
+  passes: `SysMLv2QualifiedCalcRef_SubstituteMenu` wraps the default menu of `SysMLv2QualifiedNameSegment`;
+  its `can substitute` feature (`NamespaceInheritance.offersCalleeNamed`) offers the part only when a visible
+  package, definition or invocable calculation matches the typed text, so it no longer collides with the
+  feature-reference wrap menu (`_300_Expressions_ReplaceLiteralWithFeatureReference` passes again).
 
 ## Qualified usage refs in usage slots (ADR 0029)
 
@@ -1859,11 +1855,9 @@ discussion. Each item says which lesson is blocked or affected.
   separators in `SysMLv2QualifiedName` (mixed `Pkg::a.b`), or keeping `UsageRef` as the chain-segment
   concept. The target-role kind checks of `UsageReferencePolicy` would be rebuilt for QUR. Until
   decided, `SysMLv2UsageRef` is not deprecated.
-* Open: editor suite has two failures, **both predate the slot migration**. `_106_CalcRef_ResolveQualifiedText`
-  is ADR 0026. `_300_Expressions_ReplaceLiteralWithFeatureReference` ("Node: FeatureReferenceCompletion",
-  `SysMLv2LiteralExpression` instead of `SysMLv2FeatureReferenceExpression`) fails with the identical
-  message in the recorded runs of 2026-11-22 (before the metadata, grammar-cell and migration commits) and
-  in every later run; no passing run is recorded. It is therefore not caused by ADR 0029. Cause unknown;
-  the first suspect is the removal of the wrap menu experiment of ADR 0026, the next the default
-  substitute menu for `ISysMLv2FeatureRef` wrapped by `SysMLv2FeatureReferenceExpression_SubstituteMenu`.
-* Open: unrelated error in `SysMLv2QualifiedCalcRef_Behavior` reported by the model checker.
+* Resolved (2026-11-24): the editor suite is green (76 tests). `_106_CalcRef_ResolveQualifiedText` was a
+  duplicate-roots fixture problem, `_300_Expressions_ReplaceLiteralWithFeatureReference` was ambiguous
+  completion between the two wrap menus (see ADR 0026 section above and the gotchas file). Mutation
+  check: with an unconditional `return true` in `can substitute` `_300` fails, with the wrap part removed
+  the two `_106` entry tests fail. The model-checker error in `SysMLv2QualifiedCalcRef_Behavior` was the
+  missing `getPriolevel` and is fixed.
