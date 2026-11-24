@@ -12,6 +12,21 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Grammar parsing must accept the empty literal created for a required operand (2026-11-24)
+
+MPS fills a required expression link with its default concrete literal before the
+user enters its value. Grammar cells immediately reparse the enclosing expression
+when wrapping an operand with an infix operator. `PropertySymbol` consults property
+validation during that parse: rejecting the empty literal makes the reparse fail,
+so a weaker operator stays under its original parent. Allow an empty property for
+editing and report the missing value through a separate checking rule. Test actual
+operator insertion and the final caret, as well as replacement of existing operators.
+
+The bundled grammar-cell `TokenizerFunction` advertises `Parameter_node`, but its
+generator emits an undeclared `node` variable. The working tokenizer parameters are
+the strings before and after the caret. Rebalancing through that node parameter is
+therefore not a usable workaround in this dependency version.
+
 ## Editor tests load `before` and `result` as separate roots of one model (2026-11-24)
 
 In an `EditorTestCase` run the `before` and `result` test nodes end up as two root nodes of the same

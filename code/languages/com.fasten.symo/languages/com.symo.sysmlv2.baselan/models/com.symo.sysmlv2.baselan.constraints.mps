@@ -340,10 +340,17 @@
       <node concept="QB0g5" id="3MUZSeGXk_k" role="QCWH9">
         <node concept="3clFbS" id="3MUZSeGXk_m" role="2VODD2">
           <node concept="3clFbF" id="3MUZSeGXk_n" role="3cqZAp">
-            <node concept="2YIFZM" id="6i6xKq$8VXA" role="3clFbG">
-              <ref role="1Pybhc" to="5wt7:6i6xKq$8VVC" resolve="LiteralExpressions" />
-              <ref role="37wK5l" to="5wt7:6i6xKq$8VVE" resolve="isSupportedLiteralToken" />
-              <node concept="1Wqviy" id="6i6xKq$8VXB" role="37wK5m" />
+            <node concept="22lmx$" id="1WalqJ4pA1X" role="3clFbG">
+              <node concept="2YIFZM" id="1WalqJ4pA1Y" role="3uHU7B">
+                <ref role="1Pybhc" to="5wt7:6i6xKq$8VVC" resolve="LiteralExpressions" />
+                <ref role="37wK5l" to="5wt7:1WalqJ4p_VX" resolve="isEmptyLiteralToken" />
+                <node concept="1Wqviy" id="1WalqJ4pA1Z" role="37wK5m" />
+              </node>
+              <node concept="2YIFZM" id="1WalqJ4pA20" role="3uHU7w">
+                <ref role="1Pybhc" to="5wt7:6i6xKq$8VVC" resolve="LiteralExpressions" />
+                <ref role="37wK5l" to="5wt7:6i6xKq$8VVE" resolve="isSupportedLiteralToken" />
+                <node concept="1Wqviy" id="1WalqJ4pA21" role="37wK5m" />
+              </node>
             </node>
           </node>
         </node>

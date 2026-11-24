@@ -7145,5 +7145,39 @@
       </node>
     </node>
   </node>
+  <node concept="18kY7G" id="1WalqJ4pA29">
+    <property role="TrG5h" value="check_literal_value_is_present" />
+    <property role="3GE5qa" value="expressions" />
+    <node concept="1YaCAy" id="1WalqJ4pA2a" role="1YuTPh">
+      <property role="TrG5h" value="literal" />
+      <ref role="1YaFvo" to="5rf1:5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+    </node>
+    <node concept="3clFbS" id="1WalqJ4pA2b" role="18ibNy">
+      <node concept="3clFbJ" id="1WalqJ4pA2c" role="3cqZAp">
+        <node concept="2YIFZM" id="1WalqJ4pA2d" role="3clFbw">
+          <ref role="1Pybhc" to="5wt7:6i6xKq$8VVC" resolve="LiteralExpressions" />
+          <ref role="37wK5l" to="5wt7:1WalqJ4p_VX" resolve="isEmptyLiteralToken" />
+          <node concept="2OqwBi" id="1WalqJ4pA2e" role="37wK5m">
+            <node concept="1YBJjd" id="1WalqJ4pA2f" role="2Oq$k0">
+              <ref role="1YBMHb" node="1WalqJ4pA2a" resolve="literal" />
+            </node>
+            <node concept="3TrcHB" id="1WalqJ4pA2g" role="2OqNvi">
+              <ref role="3TsBF5" to="5rf1:5oZmK$NNeh_" resolve="value" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="1WalqJ4pA2h" role="3clFbx">
+          <node concept="2MkqsV" id="1WalqJ4pA2i" role="3cqZAp">
+            <node concept="Xl_RD" id="1WalqJ4pA2j" role="2MkJ7o">
+              <property role="Xl_RC" value="Enter a literal value" />
+            </node>
+            <node concept="1YBJjd" id="1WalqJ4pA2k" role="1urrMF">
+              <ref role="1YBMHb" node="1WalqJ4pA2a" resolve="literal" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

@@ -48,10 +48,15 @@ Explicit parentheses remain a grammar boundary; display parentheses around binar
 operands where the existing tree requires them. Literal tokenization preserves
 quoted strings, escapes, signed numbers, and exponents while separating operators.
 
-Known limitation: typing a weaker operator after an existing operand can leave
-the newly completed subtree under its original parent. Operator replacement
-rebalances complete trees correctly; automatic rebalancing after completion of
-every newly entered operand remains unfinished.
+Allow an empty literal property while an operand is being entered. MPS creates
+that literal automatically for the required operand link; the grammar parser must
+accept it to rebalance immediately when inserting an operator. A separate checking
+rule reports literals left empty, so incomplete models remain erroneous. No
+deferred editor callbacks are needed.
+
+Parenthesized filter expressions delegate evaluation and scalar-kind checking to
+their operand. Their explicit grammar boundary preserves grouping during editing,
+including beneath `not`.
 
 Use one evaluator for package filters, filtered imports, view filters, and expose
 filters. Support Boolean `and`, `or`, `&`, `|`, and `not`; scalar `==` and `!=`;
@@ -85,13 +90,17 @@ check selected namespace members for metadata values, specialization, aliases,
 explicit `about` targets, defaults, grouping, filtered imports, and view exposure.
 Native checker fixtures exercise invalid predicates. Editor tests exercise
 metadata type completion and creation of conjunction and negation expressions.
-Three further editor tests cover infix entry, moving disjunction above conjunction,
-and moving equality below conjunction. They drive typing and compare the resulting
-ASTs, including both directions of tree rotation.
+Six expression editor tests cover infix entry, moving disjunction above conjunction,
+moving equality below conjunction, explicit parentheses, and unary `not`. Insertion
+tests assert the final caret position as well as the resulting AST. Native checking
+tests cover empty literals, grouped scalar-filter rejection, and Boolean evaluation
+cases where parentheses change the result.
 
-Validation passes: 491 importer tests (including 17 dedicated J3 cases), 276
-checking tests, 126 scope tests, and three editor tests. The editor tests run in
-an isolated MPS process to avoid disposed-project listeners in the working IDE.
+The original importer increment passed 491 tests, including 17 dedicated J3 cases.
+The expression-editing follow-up passes 285 checking tests, 133 scope tests, and
+nine editor tests (six expression cases and three existing metadata cases). The
+editor tests run in an isolated MPS process to avoid disposed-project listeners
+in the working IDE.
 
 ## Sources
 

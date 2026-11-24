@@ -136,6 +136,7 @@
       <concept id="6565018810709752424" name="com.symo.sysmlv2.baselan.structure.SysMLv2UnaryExpression" flags="ng" index="n1LIV">
         <child id="6565018810658700190" name="operand" index="i2xDd" />
       </concept>
+      <concept id="6565018810720554055" name="com.symo.sysmlv2.baselan.structure.SysMLv2ParensExpression" flags="ng" index="nQyQk" />
       <concept id="717440187291777380" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinitionRef" flags="ng" index="2uUmlC" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD">
         <child id="717440187291777386" name="chain" index="2uUmlA" />
@@ -6363,6 +6364,14 @@
                 </node>
                 <node concept="1_WVX6" id="2xxphwkVVZf" role="i2xDf">
                   <property role="1_WVXG" value="true" />
+                  <node concept="LIFWc" id="1WalqJ4r_dF" role="lGtFl">
+                    <property role="LIFWd" value="property_value" />
+                    <property role="OXtK3" value="true" />
+                    <property role="p6zMq" value="4" />
+                    <property role="p6zMs" value="4" />
+                    <property role="LIFWa" value="4" />
+                    <property role="ZRATv" value="true" />
+                  </node>
                 </node>
               </node>
             </node>
@@ -6378,7 +6387,7 @@
   </node>
   <node concept="LiM7Y" id="2xxphwjBkjw">
     <property role="TrG5h" value="_611_Expressions_OrMovesAboveAnd" />
-    <property role="3YCmrE" value="Replace the nested and operator with or and verify that or rotates above its enclosing and expression." />
+    <property role="3YCmrE" value="Type a weaker operator after an existing operand, verify the rotation, and keep the caret at the end of the completed operand." />
     <node concept="1qefOq" id="2xxphwjBkjx" role="25YQCW">
       <node concept="2h0jOr" id="2xxphwjBkjy" role="1qenE9">
         <property role="TrG5h" value="ExpressionGrammar" />
@@ -6387,23 +6396,19 @@
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3IEtzz" id="2xxphwjBkj$" role="3Z9vGx">
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
-            <node concept="hRFjc" id="2xxphwncpio" role="3IEtzx">
-              <node concept="1_WVX6" id="2xxphwncpip" role="i2xD8">
+            <node concept="hRFjc" id="1WalqJ4r_dx" role="3IEtzx">
+              <node concept="1_WVX6" id="1WalqJ4r_dy" role="i2xD8">
                 <property role="1_WVXG" value="true" />
               </node>
-              <node concept="hRFjc" id="2xxphwncpiq" role="i2xDf">
-                <node concept="1_WVX6" id="2xxphwncpir" role="i2xD8">
-                  <property role="1_WVXG" value="false" />
-                </node>
-                <node concept="1_WVX6" id="2xxphwncpis" role="i2xDf">
-                  <property role="1_WVXG" value="true" />
-                </node>
-                <node concept="LIFWc" id="2xxphwncpit" role="lGtFl">
-                  <property role="LIFWd" value="Constant_vipzn9_a0a3a" />
+              <node concept="1_WVX6" id="1WalqJ4r_dz" role="i2xDf">
+                <property role="1_WVXG" value="false" />
+                <node concept="LIFWc" id="1WalqJ4r_d$" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
                   <property role="OXtK3" value="true" />
-                  <property role="p6zMq" value="0" />
-                  <property role="p6zMs" value="3" />
-                  <property role="LIFWa" value="0" />
+                  <property role="p6zMq" value="5" />
+                  <property role="p6zMs" value="5" />
+                  <property role="LIFWa" value="5" />
+                  <property role="ZRATv" value="true" />
                 </node>
               </node>
             </node>
@@ -6419,17 +6424,25 @@
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3IEtzz" id="2xxphwjBkjG" role="3Z9vGx">
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
-            <node concept="hRFjN" id="2xxphwkXAt0" role="3IEtzx">
-              <node concept="hRFjc" id="2xxphwkXAt1" role="i2xD8">
-                <node concept="1_WVX6" id="2xxphwkXAt2" role="i2xD8">
+            <node concept="hRFjN" id="1WalqJ4r_d_" role="3IEtzx">
+              <node concept="hRFjc" id="1WalqJ4r_dA" role="i2xD8">
+                <node concept="1_WVX6" id="1WalqJ4r_dB" role="i2xD8">
                   <property role="1_WVXG" value="true" />
                 </node>
-                <node concept="1_WVX6" id="2xxphwkXAt3" role="i2xDf">
+                <node concept="1_WVX6" id="1WalqJ4r_dC" role="i2xDf">
                   <property role="1_WVXG" value="false" />
                 </node>
               </node>
-              <node concept="1_WVX6" id="2xxphwkXAt4" role="i2xDf">
+              <node concept="1_WVX6" id="1WalqJ4r_dD" role="i2xDf">
                 <property role="1_WVXG" value="true" />
+                <node concept="LIFWc" id="1WalqJ4r_dE" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="4" />
+                  <property role="p6zMs" value="4" />
+                  <property role="LIFWa" value="4" />
+                  <property role="ZRATv" value="true" />
+                </node>
               </node>
             </node>
           </node>
@@ -6438,7 +6451,7 @@
     </node>
     <node concept="3clFbS" id="2xxphwkXAt5" role="LjaKd">
       <node concept="2TK7Tu" id="2xxphwkXAt6" role="3cqZAp">
-        <property role="2TTd_B" value="or" />
+        <property role="2TTd_B" value=" or true" />
       </node>
     </node>
   </node>
@@ -6505,6 +6518,232 @@
     <node concept="3clFbS" id="2xxphwkXAtk" role="LjaKd">
       <node concept="2TK7Tu" id="2xxphwkXAtl" role="3cqZAp">
         <property role="2TTd_B" value="==" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="1WalqJ4r_dG">
+    <property role="TrG5h" value="_613_Expressions_ParenthesesKeepRotationInsideGroup" />
+    <property role="3YCmrE" value="Type an infix operator and operand; verify grouping, precedence, and the final caret position." />
+    <node concept="1qefOq" id="1WalqJ4r_dH" role="25YQCW">
+      <node concept="2h0jOr" id="1WalqJ4r_dI" role="1qenE9">
+        <property role="TrG5h" value="ExpressionGrammar" />
+        <node concept="3Z9vzX" id="1WalqJ4r_dJ" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3IEtzz" id="1WalqJ4r_dK" role="3Z9vGx">
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="hRFjc" id="1WalqJ4r_dL" role="3IEtzx">
+              <node concept="1_WVX6" id="1WalqJ4r_dM" role="i2xD8">
+                <property role="1_WVXG" value="false" />
+              </node>
+              <node concept="nQyQk" id="1WalqJ4r_dN" role="i2xDf">
+                <node concept="hRFjc" id="1WalqJ4r_dO" role="i2xDd">
+                  <node concept="1_WVX6" id="1WalqJ4r_dP" role="i2xD8">
+                    <property role="1_WVXG" value="true" />
+                  </node>
+                  <node concept="1_WVX6" id="1WalqJ4r_dQ" role="i2xDf">
+                    <property role="1_WVXG" value="false" />
+                    <node concept="LIFWc" id="1WalqJ4r_dR" role="lGtFl">
+                      <property role="LIFWd" value="property_value" />
+                      <property role="OXtK3" value="true" />
+                      <property role="p6zMq" value="5" />
+                      <property role="p6zMs" value="5" />
+                      <property role="LIFWa" value="5" />
+                      <property role="ZRATv" value="true" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="1WalqJ4r_dS" role="25YQFr">
+      <node concept="2h0jOr" id="1WalqJ4r_dT" role="1qenE9">
+        <property role="TrG5h" value="ExpressionGrammar" />
+        <node concept="3Z9vzX" id="1WalqJ4r_dU" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3IEtzz" id="1WalqJ4r_dV" role="3Z9vGx">
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="hRFjc" id="1WalqJ4r_dW" role="3IEtzx">
+              <node concept="1_WVX6" id="1WalqJ4r_dX" role="i2xD8">
+                <property role="1_WVXG" value="false" />
+              </node>
+              <node concept="nQyQk" id="1WalqJ4r_dY" role="i2xDf">
+                <node concept="hRFjN" id="1WalqJ4r_dZ" role="i2xDd">
+                  <node concept="hRFjc" id="1WalqJ4r_e0" role="i2xD8">
+                    <node concept="1_WVX6" id="1WalqJ4r_e1" role="i2xD8">
+                      <property role="1_WVXG" value="true" />
+                    </node>
+                    <node concept="1_WVX6" id="1WalqJ4r_e2" role="i2xDf">
+                      <property role="1_WVXG" value="false" />
+                    </node>
+                  </node>
+                  <node concept="1_WVX6" id="1WalqJ4r_e3" role="i2xDf">
+                    <property role="1_WVXG" value="true" />
+                    <node concept="LIFWc" id="1WalqJ4r_e4" role="lGtFl">
+                      <property role="LIFWd" value="property_value" />
+                      <property role="OXtK3" value="true" />
+                      <property role="p6zMq" value="4" />
+                      <property role="p6zMs" value="4" />
+                      <property role="LIFWa" value="4" />
+                      <property role="ZRATv" value="true" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="1WalqJ4r_e5" role="LjaKd">
+      <node concept="2TK7Tu" id="1WalqJ4r_e6" role="3cqZAp">
+        <property role="2TTd_B" value=" or true" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="1WalqJ4r_e7">
+    <property role="TrG5h" value="_614_Expressions_NotBindsMoreStronglyThanAnd" />
+    <property role="3YCmrE" value="Type an infix operator and operand; verify grouping, precedence, and the final caret position." />
+    <node concept="1qefOq" id="1WalqJ4r_e8" role="25YQCW">
+      <node concept="2h0jOr" id="1WalqJ4r_e9" role="1qenE9">
+        <property role="TrG5h" value="ExpressionGrammar" />
+        <node concept="3Z9vzX" id="1WalqJ4r_ea" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3IEtzz" id="1WalqJ4r_eb" role="3Z9vGx">
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="i2xDb" id="1WalqJ4r_ec" role="3IEtzx">
+              <node concept="1_WVX6" id="1WalqJ4r_ed" role="i2xDd">
+                <property role="1_WVXG" value="true" />
+                <node concept="LIFWc" id="1WalqJ4r_ee" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="4" />
+                  <property role="p6zMs" value="4" />
+                  <property role="LIFWa" value="4" />
+                  <property role="ZRATv" value="true" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="1WalqJ4r_ef" role="25YQFr">
+      <node concept="2h0jOr" id="1WalqJ4r_eg" role="1qenE9">
+        <property role="TrG5h" value="ExpressionGrammar" />
+        <node concept="3Z9vzX" id="1WalqJ4r_eh" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3IEtzz" id="1WalqJ4r_ei" role="3Z9vGx">
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="hRFjc" id="1WalqJ4r_ej" role="3IEtzx">
+              <node concept="i2xDb" id="1WalqJ4r_ek" role="i2xD8">
+                <node concept="1_WVX6" id="1WalqJ4r_el" role="i2xDd">
+                  <property role="1_WVXG" value="true" />
+                </node>
+              </node>
+              <node concept="1_WVX6" id="1WalqJ4r_em" role="i2xDf">
+                <property role="1_WVXG" value="false" />
+                <node concept="LIFWc" id="1WalqJ4r_en" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="5" />
+                  <property role="p6zMs" value="5" />
+                  <property role="LIFWa" value="5" />
+                  <property role="ZRATv" value="true" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="1WalqJ4r_eo" role="LjaKd">
+      <node concept="2TK7Tu" id="1WalqJ4r_ep" role="3cqZAp">
+        <property role="2TTd_B" value=" and false" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="1WalqJ4r_eq">
+    <property role="TrG5h" value="_615_Expressions_NotPreservesParenthesizedOperand" />
+    <property role="3YCmrE" value="Type an infix operator and operand; verify grouping, precedence, and the final caret position." />
+    <node concept="1qefOq" id="1WalqJ4r_er" role="25YQCW">
+      <node concept="2h0jOr" id="1WalqJ4r_es" role="1qenE9">
+        <property role="TrG5h" value="ExpressionGrammar" />
+        <node concept="3Z9vzX" id="1WalqJ4r_et" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3IEtzz" id="1WalqJ4r_eu" role="3Z9vGx">
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="i2xDb" id="1WalqJ4r_ev" role="3IEtzx">
+              <node concept="nQyQk" id="1WalqJ4r_ew" role="i2xDd">
+                <node concept="hRFjc" id="1WalqJ4r_ex" role="i2xDd">
+                  <node concept="1_WVX6" id="1WalqJ4r_ey" role="i2xD8">
+                    <property role="1_WVXG" value="true" />
+                  </node>
+                  <node concept="1_WVX6" id="1WalqJ4r_ez" role="i2xDf">
+                    <property role="1_WVXG" value="false" />
+                    <node concept="LIFWc" id="1WalqJ4r_e$" role="lGtFl">
+                      <property role="LIFWd" value="property_value" />
+                      <property role="OXtK3" value="true" />
+                      <property role="p6zMq" value="5" />
+                      <property role="p6zMs" value="5" />
+                      <property role="LIFWa" value="5" />
+                      <property role="ZRATv" value="true" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="1WalqJ4r_e_" role="25YQFr">
+      <node concept="2h0jOr" id="1WalqJ4r_eA" role="1qenE9">
+        <property role="TrG5h" value="ExpressionGrammar" />
+        <node concept="3Z9vzX" id="1WalqJ4r_eB" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="3IEtzz" id="1WalqJ4r_eC" role="3Z9vGx">
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="i2xDb" id="1WalqJ4r_eD" role="3IEtzx">
+              <node concept="nQyQk" id="1WalqJ4r_eE" role="i2xDd">
+                <node concept="hRFjN" id="1WalqJ4r_eF" role="i2xDd">
+                  <node concept="hRFjc" id="1WalqJ4r_eG" role="i2xD8">
+                    <node concept="1_WVX6" id="1WalqJ4r_eH" role="i2xD8">
+                      <property role="1_WVXG" value="true" />
+                    </node>
+                    <node concept="1_WVX6" id="1WalqJ4r_eI" role="i2xDf">
+                      <property role="1_WVXG" value="false" />
+                    </node>
+                  </node>
+                  <node concept="1_WVX6" id="1WalqJ4r_eJ" role="i2xDf">
+                    <property role="1_WVXG" value="true" />
+                    <node concept="LIFWc" id="1WalqJ4r_eK" role="lGtFl">
+                      <property role="LIFWd" value="property_value" />
+                      <property role="OXtK3" value="true" />
+                      <property role="p6zMq" value="4" />
+                      <property role="p6zMs" value="4" />
+                      <property role="LIFWa" value="4" />
+                      <property role="ZRATv" value="true" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="1WalqJ4r_eL" role="LjaKd">
+      <node concept="2TK7Tu" id="1WalqJ4r_eM" role="3cqZAp">
+        <property role="2TTd_B" value=" or true" />
       </node>
     </node>
   </node>
