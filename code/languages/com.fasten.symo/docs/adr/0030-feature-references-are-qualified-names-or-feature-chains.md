@@ -26,7 +26,7 @@ ADR 0029 implemented only half of this union. Today:
 | Slots | Holds | Cannot express |
 |---|---|---|
 | `subsets`, `redefines`, `references`, metadata feature | `SysMLv2QualifiedUsageRef` (QN, `::`) | a chain (`:> a.b`) |
-| `performed`, `exhibited`, `included`, `satisfied`, `referenced` x3, `SysMLv2ConnectorEnd.chain`, `SysMLv2FeatureChainEnd.chain` | sibling `SysMLv2UsageRef`s (single names, `.` is an editor separator) | qualification (`perform Lib::a.b`) |
+| `performed`, `exhibited`, `included`, `satisfied`, `referenced` x3, `SysMLv2ConnectorEnd.chain`, `SysMLv2FeatureChainEnd.chain`, `SysMLv2FeatureReferenceExpression.segments` (expression chains; phase 1 survey, 2026-11-27) | sibling `SysMLv2UsageRef`s (single names, `.` is an editor separator) | qualification (`perform Lib::a.b`) |
 
 Keeping `SysMLv2UsageRef` for the second group (the postponed option B) leaves two reference models,
 neither of which covers the standard's slots.
