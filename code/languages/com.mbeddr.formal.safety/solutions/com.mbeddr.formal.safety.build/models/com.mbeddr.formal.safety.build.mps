@@ -634,6 +634,20 @@
               </node>
             </node>
           </node>
+          <node concept="2HvfSZ" id="7Ru_IKCKeUH" role="39821P">
+            <node concept="398BVA" id="7Ru_IKCKeZz" role="2HvfZ0">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="7Ru_IKCKf3O" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7Ru_IKCKf6b" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="7Ru_IKCKfb0" role="2Ry0An">
+                    <property role="2Ry0Am" value="lib" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
         </node>
       </node>
       <node concept="m$_wl" id="7he_lUumQum" role="39821P">
@@ -738,6 +752,9 @@
       <node concept="m$f5U" id="1k6eCQnF0I9" role="m$_yh">
         <ref role="m$f5T" node="1k6eCQnESS5" resolve="fasten.symo" />
       </node>
+      <node concept="m$_yC" id="7Ru_IKCrpl3" role="m$_yJ">
+        <ref role="m$_y1" to="ffeo:4k71ibbKLe8" resolve="jetbrains.mps.core" />
+      </node>
       <node concept="m$_yC" id="1k6eCQnF0Ux" role="m$_yJ">
         <ref role="m$_y1" to="k3fp:6hyv0iVPlE4" resolve="com.mpsbasics" />
       </node>
@@ -749,6 +766,9 @@
       <property role="m$_wk" value="com.mbeddr.formal.base" />
       <node concept="m$_yC" id="1uyUeTt3RyR" role="m$_yJ">
         <ref role="m$_y1" to="ffeo:4k71ibbKLe8" resolve="jetbrains.mps.core" />
+      </node>
+      <node concept="m$_yC" id="7Ru_IKCJIpl" role="m$_yJ">
+        <ref role="m$_y1" to="ffeo:1diEraJ0skp" resolve="jetbrains.mps.kotlin" />
       </node>
       <node concept="m$_yC" id="1uyUeTt3RyS" role="m$_yJ">
         <ref role="m$_y1" to="90a9:29so9Vb$6Tj" resolve="de.slisson.mps.tables" />
@@ -1550,6 +1570,430 @@
                   </node>
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtD" id="5Zik4DTUkc$" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="com.symo.kerml.baselan" />
+        <property role="3LESm3" value="d9b9b270-2a43-41e3-8b8d-5dcf532d0435" />
+        <node concept="398BVA" id="5Zik4DTUkkj" role="3LF7KH">
+          <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+          <node concept="2Ry0Ak" id="5Zik4DTUkkk" role="iGT6I">
+            <property role="2Ry0Am" value="languages" />
+            <node concept="2Ry0Ak" id="5Zik4DTUkua" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.kerml.baselan" />
+              <node concept="2Ry0Ak" id="5Zik4DTUk_t" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.kerml.baselan.mpl" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUkEA" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUkEB" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUkEC" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUkED" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUkEE" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUkEF" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUkEG" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUkEH" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUkEI" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUkEJ" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:4lJSf3LkfPw" resolve="com.mpsbasics.core" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="5Zik4DTUkEV" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="5Zik4DTUkEW" role="1HemKq">
+            <node concept="398BVA" id="5Zik4DTUkEK" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUkEL" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="5Zik4DTUkEM" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.kerml.baselan" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUkEN" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="5Zik4DTUkEX" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="5Zik4DTUlaG" role="3bR31x">
+          <node concept="3LXTmp" id="5Zik4DTUlaH" role="3rtmxm">
+            <node concept="398BVA" id="5Zik4DTUlaI" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUlaJ" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="5Zik4DTUlaK" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.kerml.baselan" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="5Zik4DTUlaM" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtD" id="5Zik4DTUfhJ" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan" />
+        <property role="3LESm3" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+        <node concept="398BVA" id="5Zik4DTUfmK" role="3LF7KH">
+          <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+          <node concept="2Ry0Ak" id="5Zik4DTUfmL" role="iGT6I">
+            <property role="2Ry0Am" value="languages" />
+            <node concept="2Ry0Ak" id="5Zik4DTUfmM" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+              <node concept="2Ry0Ak" id="5Zik4DTUfzh" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.mpl" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfC_" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfCA" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfCB" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfCC" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfCD" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfCE" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfCF" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfCG" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIZ" resolve="MPS.Editor" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfCH" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfCI" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfCJ" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfCK" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfCL" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfCM" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:4lJSf3LkfPw" resolve="com.mpsbasics.core" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="5Zik4DTUfCY" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="5Zik4DTUfCZ" role="1HemKq">
+            <node concept="398BVA" id="5Zik4DTUfCN" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUfCO" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="5Zik4DTUfCP" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUfCQ" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="5Zik4DTUfD0" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1yeLz9" id="5Zik4DTUfD1" role="1TViLv">
+          <property role="TrG5h" value="com.symo.sysmlv2.baselan.generator" />
+          <property role="3LESm3" value="9296eddd-4448-429b-95ac-3fe02a33cfd4" />
+          <node concept="1BupzO" id="5Zik4DTUfDf" role="3bR31x">
+            <property role="3ZfqAx" value="generator/templates" />
+            <property role="1Hdu6h" value="true" />
+            <property role="1HemKv" value="true" />
+            <node concept="3LXTmp" id="5Zik4DTUfDg" role="1HemKq">
+              <node concept="398BVA" id="5Zik4DTUfD2" role="3LXTmr">
+                <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+                <node concept="2Ry0Ak" id="5Zik4DTUfD3" role="iGT6I">
+                  <property role="2Ry0Am" value="languages" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUfD4" role="2Ry0An">
+                    <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+                    <node concept="2Ry0Ak" id="5Zik4DTUfD5" role="2Ry0An">
+                      <property role="2Ry0Am" value="generator" />
+                      <node concept="2Ry0Ak" id="5Zik4DTUfD6" role="2Ry0An">
+                        <property role="2Ry0Am" value="templates" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3qWCbU" id="5Zik4DTUfDh" role="3LXTna">
+                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUlg6" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUlg7" role="1SiIV1">
+            <ref role="3bR37D" node="5Zik4DTUkc$" resolve="com.symo.kerml.baselan" />
+          </node>
+        </node>
+        <node concept="3rtmxn" id="5Zik4DTUlJh" role="3bR31x">
+          <node concept="3LXTmp" id="5Zik4DTUlJi" role="3rtmxm">
+            <node concept="398BVA" id="5Zik4DTUlJj" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUlJk" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="5Zik4DTUlJl" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="5Zik4DTUlJn" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="5Zik4DTUeD6" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan.importer" />
+        <property role="3LESm3" value="e62ef9c8-3912-4804-90f3-0907cb700273" />
+        <node concept="398BVA" id="5Zik4DTUeI7" role="3LF7KH">
+          <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+          <node concept="2Ry0Ak" id="5Zik4DTUeI8" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="5Zik4DTUeP6" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+              <node concept="2Ry0Ak" id="5Zik4DTUf9x" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfDi" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfDj" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfDk" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfDl" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfDm" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfDn" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:uqqfP8JWSl" resolve="MPS.IDEA.Modules" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfDo" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfDp" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfDB" role="3bR37C">
+          <node concept="1BurEX" id="5Zik4DTUfDC" role="1SiIV1">
+            <node concept="398BVA" id="5Zik4DTUfDq" role="1BurEY">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUfDr" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="5Zik4DTUfDs" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUfDt" role="2Ry0An">
+                    <property role="2Ry0Am" value="lib" />
+                    <node concept="2Ry0Ak" id="5Zik4DTUfDu" role="2Ry0An">
+                      <property role="2Ry0Am" value="antlr4-runtime-4.13.2.jar" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfDQ" role="3bR37C">
+          <node concept="1BurEX" id="5Zik4DTUfDR" role="1SiIV1">
+            <node concept="398BVA" id="5Zik4DTUfDD" role="1BurEY">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUfDE" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="5Zik4DTUfDF" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUfDG" role="2Ry0An">
+                    <property role="2Ry0Am" value="lib" />
+                    <node concept="2Ry0Ak" id="5Zik4DTUfDH" role="2Ry0An">
+                      <property role="2Ry0Am" value="sysmlv2-grammar.jar" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="5Zik4DTUfE3" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="5Zik4DTUfE4" role="1HemKq">
+            <node concept="398BVA" id="5Zik4DTUfDS" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUfDT" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="5Zik4DTUfDU" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUfDV" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="5Zik4DTUfE5" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUgcK" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUgcL" role="1SiIV1">
+            <ref role="3bR37D" node="5Zik4DTUfhJ" resolve="com.symo.sysmlv2.baselan" />
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="5Zik4DTUeZp" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan.persistence" />
+        <property role="3LESm3" value="7f353a5a-1a6d-48d2-973a-bd5757ae6962" />
+        <node concept="398BVA" id="5Zik4DTUeZq" role="3LF7KH">
+          <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+          <node concept="2Ry0Ak" id="5Zik4DTUeZr" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="5Zik4DTUeZs" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence" />
+              <node concept="2Ry0Ak" id="5Zik4DTUeZt" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfE6" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfE7" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfE8" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfE9" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfEa" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfEb" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1ia2VB5guYy" resolve="MPS.IDEA" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfEc" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfEd" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:44LXwdzyvTi" resolve="Annotations" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfEe" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfEf" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUfEg" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUfEh" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="5Zik4DTUfEt" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="5Zik4DTUfEu" role="1HemKq">
+            <node concept="398BVA" id="5Zik4DTUfEi" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUfEj" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="5Zik4DTUfEk" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUfEl" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="5Zik4DTUfEv" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUgdn" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUgdo" role="1SiIV1">
+            <ref role="3bR37D" node="5Zik4DTUeD6" resolve="com.symo.sysmlv2.baselan.importer" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Zik4DTUgdp" role="3bR37C">
+          <node concept="3bR9La" id="5Zik4DTUgdq" role="1SiIV1">
+            <ref role="3bR37D" node="5Zik4DTUfhJ" resolve="com.symo.sysmlv2.baselan" />
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="5Zik4DTUe6Q" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin" />
+        <property role="3LESm3" value="3738c01b-4d0c-47f0-a59e-6fa89be47f21" />
+        <node concept="398BVA" id="5Zik4DTUef5" role="3LF7KH">
+          <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+          <node concept="2Ry0Ak" id="5Zik4DTUef6" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="5Zik4DTUef7" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin" />
+              <node concept="2Ry0Ak" id="5Zik4DTUeuf" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="5Zik4DTUfEF" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="5Zik4DTUfEG" role="1HemKq">
+            <node concept="398BVA" id="5Zik4DTUfEw" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="5Zik4DTUfEx" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="5Zik4DTUfEy" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin" />
+                  <node concept="2Ry0Ak" id="5Zik4DTUfEz" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="5Zik4DTUfEH" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
         </node>
@@ -15923,6 +16367,56 @@
             <property role="3MwjfP" value="plugins" />
           </node>
         </node>
+        <node concept="2HvfSZ" id="7Ru_IKDCQFu" role="39821P">
+          <node concept="398BVA" id="7Ru_IKDCQFv" role="2HvfZ0">
+            <ref role="398BVh" node="wUJmWCxY0o" resolve="mps_home" />
+            <node concept="2Ry0Ak" id="7Ru_IKDCQFw" role="iGT6I">
+              <property role="2Ry0Am" value="plugins" />
+            </node>
+          </node>
+          <node concept="3qWCbU" id="7Ru_IKDCQFx" role="2HvfZ1">
+            <property role="3qWCbO" value="copyright/**,grazie/**,json/**,markdown/**,mcpserver/**,platform-images/**,properties/**,tasks/**,terminal/**,vcs-git-commit-modal/**" />
+          </node>
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZ0" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:468Ez68GAKw" resolve="mps-repository" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZA" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:42kMDMFt6RQ" resolve="mps-memtool" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZB" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:35y4BF72i$D" resolve="mps-execution-languages" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZC" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:cOLqWIvF0f" resolve="mps-build-ui" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZD" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:1JaUSFUm4H1" resolve="mps-context-actions" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZE" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:35y4BF72kxA" resolve="mps-execution-configurations" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZF" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:6WtY9M1bDOQ" resolve="mps-java" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZH" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:25y4WSoTpV5" resolve="jetpad" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZI" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:6OJi9XVRqKB" resolve="mps-project-migrations" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZK" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:X5qzrNTLMv" resolve="mcp-tools" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZL" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:1nTn8MoO6pf" resolve="mps-ant-make" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIDZM" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:1KlmwaFzuoK" resolve="java" />
+        </node>
+        <node concept="3_I8Xc" id="7Ru_IKDIE0X" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:4GrD5cc9OR9" resolve="mps-navbar" />
+        </node>
       </node>
       <node concept="398223" id="2ShgyheeHf6" role="39821P">
         <node concept="3_J27D" id="2ShgyheeHf8" role="Nbhlr">
@@ -18779,7 +19273,7 @@
                         <node concept="2Ry0Ak" id="5mv1DnJJOCp" role="2Ry0An">
                           <property role="2Ry0Am" value="MacOS" />
                           <node concept="2Ry0Ak" id="5mv1DnJJOCq" role="2Ry0An">
-                            <property role="2Ry0Am" value="mps" />
+                            <property role="2Ry0Am" value="mps-aarch64" />
                           </node>
                         </node>
                       </node>
@@ -19765,317 +20259,1244 @@
     <node concept="3b7kt6" id="nwXZr_8lfj" role="10PD9s" />
   </node>
   <node concept="26EafH" id="nwXZr$UPFw">
-    <property role="26FY9R" value="jetbrains.mps.Launcher" />
     <property role="TrG5h" value="fastenScripts" />
+    <property role="26FY9R" value="jetbrains.mps.Launcher" />
     <ref role="1_kbm$" node="42jqVeFkUtq" resolve="FASTEN 2025.1" />
-    <node concept="26EafG" id="nwXZr$UPFx" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg68" role="26Ea7d">
       <property role="26EafJ" value="lib/annotations.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFy" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg69" role="26Ea7d">
+      <property role="26EafJ" value="lib/app-backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6a" role="26Ea7d">
       <property role="26EafJ" value="lib/app.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFz" role="26Ea7d">
-      <property role="26EafJ" value="lib/bouncy-castle.jar" />
-    </node>
-    <node concept="26EafG" id="nwXZr$UPF$" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6b" role="26Ea7d">
       <property role="26EafJ" value="lib/branding.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPF_" role="26Ea7d">
-      <property role="26EafJ" value="lib/byte-buddy-agent.jar" />
-    </node>
-    <node concept="26EafG" id="nwXZr$UPFA" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6c" role="26Ea7d">
       <property role="26EafJ" value="lib/eclipse.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFB" role="26Ea7d">
-      <property role="26EafJ" value="lib/error-prone-annotations.jar" />
-    </node>
-    <node concept="26EafG" id="nwXZr$UPFC" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6d" role="26Ea7d">
       <property role="26EafJ" value="lib/external-system-rt.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFD" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6e" role="26Ea7d">
       <property role="26EafJ" value="lib/externalProcess-rt.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFE" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6f" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.andel.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6g" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.bifurcan.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6h" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.fastutil.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6i" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.kernel.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6j" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.multiplatform.shims.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6k" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.reporting.api.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6l" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.reporting.shared.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6m" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.rhizomedb.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6n" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.rhizomedb.transactor.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6o" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.rhizomedb.transactor.rebase.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6p" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.rpc.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6q" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.rpc.server.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6r" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.util.codepoints.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6s" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.util.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6t" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.util.logging.api.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6u" role="26Ea7d">
+      <property role="26EafJ" value="lib/fleet.util.serialization.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6v" role="26Ea7d">
       <property role="26EafJ" value="lib/forms_rt.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFF" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6w" role="26Ea7d">
       <property role="26EafJ" value="lib/groovy.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFG" role="26Ea7d">
-      <property role="26EafJ" value="lib/grpc.jar" />
+    <node concept="26EafG" id="7Ru_IKDtg6x" role="26Ea7d">
+      <property role="26EafJ" value="lib/hamcrest.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFH" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6y" role="26Ea7d">
       <property role="26EafJ" value="lib/idea_rt.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFI" role="26Ea7d">
-      <property role="26EafJ" value="lib/intellij-coverage-agent-1.0.723.jar" />
+    <node concept="26EafG" id="7Ru_IKDtg6z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.emojipicker.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFJ" role="26Ea7d">
-      <property role="26EafJ" value="lib/intellij-test-discovery.jar" />
+    <node concept="26EafG" id="7Ru_IKDtg6$" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.grid.core.impl.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFK" role="26Ea7d">
-      <property role="26EafJ" value="lib/java-impl.jar" />
+    <node concept="26EafG" id="7Ru_IKDtg6_" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.grid.csv.core.impl.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFL" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtg6A" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.grid.impl.ide.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6B" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.grid.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6C" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.grid.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6D" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.grid.types.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6E" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.ide.startup.importSettings.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6F" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.java.aetherDependencyResolver.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6G" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.aalto.xml.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6H" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.asm.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6I" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.asm.tools.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6J" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.automaton.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6K" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.batik.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6L" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.blockmap.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6M" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.bouncy.castle.pgp.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6N" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.bouncy.castle.provider.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6O" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.caffeine.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6P" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.cglib.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6Q" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.classgraph.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6R" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.cli.parser.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6S" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.coil.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6T" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.cli.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6U" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.codec.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6V" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.compress.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6W" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.imaging.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6X" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.io.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6Y" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.lang3.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg6Z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.logging.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg70" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.commons.text.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg71" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.compose.foundation.desktop.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg72" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.compose.runtime.desktop.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg73" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.fastutil.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg74" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.grpc.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg75" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.grpc.netty.shaded.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg76" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.gson.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg77" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.guava.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg78" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.hash4j.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg79" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.hdr.histogram.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7a" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.http.client.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7b" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.icu4j.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7c" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.imgscalr.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7d" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ini4j.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7e" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ion.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7f" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jackson.databind.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7g" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jackson.dataformat.yaml.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7h" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jackson.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7i" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jackson.jr.objects.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7j" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jackson.module.kotlin.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7k" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.java.websocket.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7l" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.javax.activation.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7m" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.javax.annotation.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7n" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jaxen.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7o" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jbr.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7p" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jcef.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7q" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jcip.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7r" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jediterm.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7s" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jediterm.ui.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7t" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jettison.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7u" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jgoodies.common.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7v" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jgoodies.forms.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7w" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jsonpath.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7x" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jsoup.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7y" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jspecify.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jsvg.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7$" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jvm.native.trusted.roots.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7_" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.jzlib.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7A" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlin.reflect.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7B" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.collections.immutable.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7C" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.coroutines.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7D" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.coroutines.debug.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7E" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.coroutines.guava.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7F" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.coroutines.slf4j.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7G" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.datetime.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7H" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.document.store.mvstore.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7I" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.html.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7J" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.io.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7K" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.serialization.cbor.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7L" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.serialization.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7M" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.serialization.json.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7N" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kotlinx.serialization.protobuf.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7O" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.kryo5.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7P" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ktor.client.cio.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7Q" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ktor.client.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7R" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ktor.io.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7S" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ktor.network.tls.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7T" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ktor.server.cio.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7U" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.ktor.utils.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7V" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.lucene.common.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7W" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.lz4.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7X" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.markdown.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7Y" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.maven.resolver.provider.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg7Z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.microba.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg80" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.miglayout.swing.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg81" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.mvstore.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg82" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.netty.buffer.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg83" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.netty.codec.compression.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg84" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.netty.codec.http.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg85" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.netty.handler.proxy.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg86" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.opencsv.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg87" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.opentelemetry.exporter.sender.jdk.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg88" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.opentelemetry.sdk.autoconfigure.spi.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg89" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.oro.matcher.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8a" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.plexus.utils.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8b" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.protobuf.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8c" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.proxy.vole.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8d" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.pty4j.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8e" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.rd.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8f" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.rd.framework.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8g" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.rd.swing.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8h" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.rd.text.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8i" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.rhino.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8j" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.skiko.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8k" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.snakeyaml.engine.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8l" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.snakeyaml.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8m" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.sshj.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8n" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.stream.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8o" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.swingx.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8p" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.velocity.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8q" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.winp.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8r" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.xerces.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8s" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.xml.rpc.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8t" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.xstream.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8u" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.xtext.xbase.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8v" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.libraries.xz.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8w" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.analysis.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8x" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.analysis.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8y" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.bookmarks.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8$" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.bookmarks.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8_" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.buildView.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8A" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.buildView.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8B" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.buildView.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8C" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.builtInServer.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8D" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.builtInServer.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8E" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.clouds.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8F" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.collaborationTools.auth.base.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8G" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.collaborationTools.auth.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8H" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.collaborationTools.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8I" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.completion.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8J" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.completion.common.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8K" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.completion.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8L" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.compose.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8M" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.compose.markdown.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8N" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.core.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8O" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8P" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.core.ui.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8Q" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.credentialStore.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8R" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.credentialStore.ui.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8S" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.debugger.impl.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8T" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.debugger.impl.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8U" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.debugger.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8V" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.debugger.impl.rpc.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8W" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.debugger.impl.shared.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8X" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.debugger.impl.ui.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8Y" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.debugger.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg8Z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.diagnostic.freezeAnalyzer.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg90" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.diagnostic.freezes.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg91" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.diagnostic.telemetry.agent.extension.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg92" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.diff.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg93" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.diff.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg94" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.duplicates.analysis.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg95" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.editor.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg96" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.editor.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg97" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.editor.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg98" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.eel.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg99" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.eel.tcp.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9a" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.dashboard.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9b" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.dashboard.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9c" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.dashboard.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9d" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.impl.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9e" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.impl.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9f" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.serviceView.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9g" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.serviceView.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9h" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.execution.serviceView.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9i" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.externalProcessAuthHelper.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9j" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.externalSystem.dependencyUpdater.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9k" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.externalSystem.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9l" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.externalSystem.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9m" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.find.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9n" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.find.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9o" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9p" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.ide.concurrency.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9q" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.ide.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9r" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.ide.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9s" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.ide.impl.wsl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9t" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.ide.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9u" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.inline.completion.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9v" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.inspect.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9w" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.foundation.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9x" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.ideLafBridge.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9y" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.markdown.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.markdown.extensions.autolink.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9$" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.markdown.extensions.gfmAlerts.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9_" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.markdown.extensions.gfmStrikethrough.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9A" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.markdown.extensions.gfmTables.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9B" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.markdown.extensions.images.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9C" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.markdown.ideLafBridgeStyling.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9D" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.jewel.ui.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9E" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.kernel.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9F" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.kernel.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9G" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.kernel.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9H" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lang.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9I" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lang.impl.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9J" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lang.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9K" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lang.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9L" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.langInjection.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9M" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.langInjection.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9N" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.locking.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9O" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lvcs.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9P" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.managed.cache.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9Q" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.managed.cache.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9R" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.ml.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9S" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.monolith.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9T" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.navbar.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9U" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.navbar.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9V" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.navbar.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9W" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.navbar.monolith.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9X" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.pluginManager.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9Y" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.pluginManager.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtg9Z" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.pluginManager.shared.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga0" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.polySymbols.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga1" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.polySymbols.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga2" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.progress.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga3" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.project.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga4" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.projectFrame.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga5" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.projectModel.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga6" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.projectModel.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga7" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.recentFiles.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga8" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.recentFiles.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga9" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.recentFiles.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaa" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.rpc.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgab" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.rpc.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgac" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.rpc.topics.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgad" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.rpc.topics.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgae" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.rpc.topics.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaf" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.scopes.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgag" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.scopes.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgah" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.scriptDebugger.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgai" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.scriptDebugger.protocolReaderRuntime.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaj" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.scriptDebugger.ui.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgak" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.searchEverywhere.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgal" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.searchEverywhere.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgam" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.searchEverywhere.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgan" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.settings.local.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgao" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.smRunner.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgap" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.smRunner.vcs.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaq" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.structuralSearch.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgar" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.tasks.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgas" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.tasks.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgat" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.tips.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgau" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.todo.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgav" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.todo.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaw" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.util.ex.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgax" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.util.ui.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgay" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaz" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.dvcs.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga$" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.dvcs.impl.shared.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtga_" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.dvcs.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaA" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.impl.exec.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaB" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.impl.frontend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaC" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaD" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.impl.lang.actions.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaE" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.impl.lang.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaF" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.impl.shared.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaG" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaH" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.log.graph.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaI" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.log.graph.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaJ" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.log.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaK" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.log.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaL" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.vcs.shared.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaM" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.warmup.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaN" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.welcomeScreen.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaO" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.welcomeScreen.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaP" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.regexp.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaQ" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.relaxng.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaR" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.settingsSync.core.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaS" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.analysis.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaT" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.analysis.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaU" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.dom.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaV" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.dom.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaW" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.emmet.backend.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaX" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.emmet.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaY" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgaZ" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.langInjection.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb0" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.langInjection.xpath.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb1" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.parser.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb2" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.psi.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb3" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.psi.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb4" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.structureView.impl.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb5" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.structureView.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb6" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.syntax.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb7" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.xml.ui.common.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgb8" role="26Ea7d">
       <property role="26EafJ" value="lib/javac2.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFM" role="26Ea7d">
-      <property role="26EafJ" value="lib/jetbrains-annotations.jar" />
+    <node concept="26EafG" id="7Ru_IKDtgb9" role="26Ea7d">
+      <property role="26EafJ" value="lib/javax.activation.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFN" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgba" role="26Ea7d">
+      <property role="26EafJ" value="lib/javax.annotation-api.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgbb" role="26Ea7d">
+      <property role="26EafJ" value="lib/jaxb-api.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgbc" role="26Ea7d">
+      <property role="26EafJ" value="lib/jaxb-runtime.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgbd" role="26Ea7d">
       <property role="26EafJ" value="lib/jps-model.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFO" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbe" role="26Ea7d">
       <property role="26EafJ" value="lib/junit4.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFP" role="26Ea7d">
-      <property role="26EafJ" value="lib/kotlin-compiler-client-embeddable-1.9.0.jar" />
+    <node concept="26EafG" id="7Ru_IKDtgbf" role="26Ea7d">
+      <property role="26EafJ" value="lib/kotlin-compiler-client-embeddable-2.3.0.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFQ" role="26Ea7d">
-      <property role="26EafJ" value="lib/kotlinx-metadata-jvm-0.7.0.jar" />
+    <node concept="26EafG" id="7Ru_IKDtgbg" role="26Ea7d">
+      <property role="26EafJ" value="lib/kotlin-metadata-jvm-2.3.0-mps.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFR" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbh" role="26Ea7d">
+      <property role="26EafJ" value="lib/kotlinx-metadata-klib-2.3.0-mps.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgbi" role="26Ea7d">
       <property role="26EafJ" value="lib/lib.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFS" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbj" role="26Ea7d">
+      <property role="26EafJ" value="lib/maven-resolver-provider.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgbk" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-annotations.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFT" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbl" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-behavior-api.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFU" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbm" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-behavior-runtime.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFV" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbn" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-boot-util.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFW" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbo" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-boot.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFX" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbp" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-closures.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFY" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbq" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-collections.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPFZ" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbr" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-constraints-runtime.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG0" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbs" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-context.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG1" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbt" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-core.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG2" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbu" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-editor-api.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG3" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbv" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-editor-runtime.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG4" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbw" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-editor.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG5" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbx" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-environment.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG6" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgby" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-feedback-api.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG7" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbz" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-generator.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG8" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgb$" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-icons.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPG9" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgb_" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-messages-api.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGa" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbA" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-messages-for-legacy-constraints.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGb" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbB" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-messages-for-rules.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGc" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbC" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-messages-for-structure.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGd" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbD" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-openapi.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGe" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbE" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-persistence.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGf" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbF" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-platform.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGg" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbG" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-problem.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGh" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbH" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-project-check.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGi" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbI" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-references.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGj" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbJ" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-resources.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGk" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbK" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-resources_en.jar" />
     </node>
-    <node concept="26EafG" id="5mv1DnK6GdF" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbL" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-scripts-rt.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGl" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbM" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-test.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGm" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbN" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-textgen.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGn" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbO" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-tips.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGo" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbP" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-tuples.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGp" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbQ" role="26Ea7d">
       <property role="26EafJ" value="lib/mps-workbench.jar" />
     </node>
-    <node concept="26EafG" id="5mv1DnJXBBd" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbR" role="26Ea7d">
+      <property role="26EafJ" value="lib/nio-fs.jar" />
+    </node>
+    <node concept="26EafG" id="7Ru_IKDtgbS" role="26Ea7d">
       <property role="26EafJ" value="lib/opentelemetry.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGq" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbT" role="26Ea7d">
       <property role="26EafJ" value="lib/platform-loader.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGr" role="26Ea7d">
-      <property role="26EafJ" value="lib/protobuf.jar" />
+    <node concept="26EafG" id="7Ru_IKDtgbU" role="26Ea7d">
+      <property role="26EafJ" value="lib/rd-gen.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGs" role="26Ea7d">
-      <property role="26EafJ" value="lib/pty4j.jar" />
-    </node>
-    <node concept="26EafG" id="nwXZr$UPGt" role="26Ea7d">
-      <property role="26EafJ" value="lib/rd.jar" />
-    </node>
-    <node concept="26EafG" id="nwXZr$UPGu" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbV" role="26Ea7d">
       <property role="26EafJ" value="lib/stats.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGv" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbW" role="26Ea7d">
       <property role="26EafJ" value="lib/testFramework.jar" />
     </node>
-    <node concept="26EafG" id="5mv1DnK29Us" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbX" role="26Ea7d">
       <property role="26EafJ" value="lib/trove.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGw" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbY" role="26Ea7d">
       <property role="26EafJ" value="lib/util-8.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGx" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgbZ" role="26Ea7d">
       <property role="26EafJ" value="lib/util.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGy" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgc0" role="26Ea7d">
       <property role="26EafJ" value="lib/util_rt.jar" />
     </node>
-    <node concept="26EafG" id="nwXZr$UPGz" role="26Ea7d">
+    <node concept="26EafG" id="7Ru_IKDtgc1" role="26Ea7d">
       <property role="26EafJ" value="lib/ant/lib/ant.jar" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPG$" role="2hID6k">
-      <property role="2eq24a" value="true" />
-      <property role="26Ea6C" value="Common IntelliJ Platform options:" />
+    <node concept="26EafG" id="7Ru_IKDtgc2" role="26Ea7d">
+      <property role="26EafJ" value="lib/boot-macos.jar" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPG_" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgc4" role="2hID6k">
+      <property role="26Ea6C" value="Common IntelliJ Platform options:" />
+      <property role="2eq24a" value="true" />
+    </node>
+    <node concept="26Ea6D" id="7Ru_IKDtgc5" role="2hID6k">
       <property role="26Ea6C" value="-Xms256m" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGA" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgc6" role="2hID6k">
       <property role="26Ea6C" value="-Xmx2048m" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGB" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgc7" role="2hID6k">
       <property role="26Ea6C" value="-XX:ReservedCodeCacheSize=512m" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGC" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgc8" role="2hID6k">
       <property role="26Ea6C" value="-XX:+UseG1GC" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGD" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgc9" role="2hID6k">
       <property role="26Ea6C" value="-XX:SoftRefLRUPolicyMSPerMB=50" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGE" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgca" role="2hID6k">
       <property role="26Ea6C" value="-XX:CICompilerCount=2" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGF" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcb" role="2hID6k">
       <property role="26Ea6C" value="-XX:+HeapDumpOnOutOfMemoryError" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGG" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcc" role="2hID6k">
       <property role="26Ea6C" value="-XX:-OmitStackTraceInFastThrow" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGH" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcd" role="2hID6k">
       <property role="26Ea6C" value="-XX:+IgnoreUnrecognizedVMOptions" />
     </node>
-    <node concept="26Ea6D" id="7keNUOquxtw" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgce" role="2hID6k">
       <property role="26Ea6C" value="-XX:+UseStringDeduplication" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGI" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcf" role="2hID6k">
       <property role="26Ea6C" value="-ea" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGJ" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcg" role="2hID6k">
       <property role="26Ea6C" value="-Djava.system.class.loader=com.intellij.util.lang.PathClassLoader" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGK" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgch" role="2hID6k">
       <property role="26Ea6C" value="-Dsun.io.useCanonCaches=false" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGL" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgci" role="2hID6k">
       <property role="26Ea6C" value="-Dsun.java2d.metal=true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGM" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcj" role="2hID6k">
       <property role="26Ea6C" value="-Djdk.http.auth.tunneling.disabledSchemes=&quot;&quot;" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGN" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgck" role="2hID6k">
       <property role="26Ea6C" value="-Djdk.attach.allowAttachSelf=true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGO" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcl" role="2hID6k">
       <property role="26Ea6C" value="-Djdk.module.illegalAccess.silent=true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGP" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcm" role="2hID6k">
       <property role="26Ea6C" value="-Dkotlinx.coroutines.debug=off" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGQ" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcn" role="2hID6k">
       <property role="26Ea6C" value="-Dsun.tools.attach.tmp.only=true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGR" role="2hID6k">
-      <property role="2eq24a" value="true" />
+    <node concept="26Ea6D" id="7Ru_IKDtgco" role="2hID6k">
       <property role="26Ea6C" value="Additional MPS options:" />
+      <property role="2eq24a" value="true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGS" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcp" role="2hID6k">
       <property role="26Ea6C" value="-client" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGT" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcq" role="2hID6k">
       <property role="26Ea6C" value="-Dfile.encoding=UTF-8" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGU" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcr" role="2hID6k">
       <property role="26Ea6C" value="-Dapple.awt.graphics.UseQuartz=true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGV" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcs" role="2hID6k">
       <property role="26Ea6C" value="-Dide.mac.message.dialogs.as.sheets=false" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGW" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgct" role="2hID6k">
       <property role="26Ea6C" value="-Didea.invalidate.caches.invalidates.vfs=true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGX" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcu" role="2hID6k">
       <property role="26Ea6C" value="-Didea.trust.disabled=false" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGY" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcv" role="2hID6k">
       <property role="26Ea6C" value="-Dfreeze.reporter.enabled=false" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPGZ" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcw" role="2hID6k">
       <property role="26Ea6C" value="-Didea.indices.psi.dependent.default=false" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPH0" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcx" role="2hID6k">
       <property role="26Ea6C" value="-Dide.experimental.ui=true" />
     </node>
-    <node concept="26Ea6D" id="1nTIWE5rLUC" role="2hID6k">
+    <node concept="26Ea6D" id="7Ru_IKDtgcy" role="2hID6k">
       <property role="26Ea6C" value="-Didea.disable.collect.statistics=true" />
     </node>
-    <node concept="26Ea6D" id="nwXZr$UPH1" role="2hID6k">
-      <property role="2eq24a" value="true" />
+    <node concept="26Ea6D" id="7Ru_IKDtgcz" role="2hID6k">
       <property role="26Ea6C" value="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5071" />
+      <property role="2eq24a" value="true" />
     </node>
     <node concept="26Ea6D" id="nwXZr$UPH2" role="26FZ21">
       <property role="2eq24a" value="true" />
