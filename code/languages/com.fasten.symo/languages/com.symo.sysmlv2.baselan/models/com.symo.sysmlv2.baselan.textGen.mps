@@ -30260,5 +30260,26 @@
       </node>
     </node>
   </node>
+  <node concept="WtQ9Q" id="7Ay_afoRHxS">
+    <property role="TrG5h" value="SysMLv2FeatureChain_TextGen" />
+    <property role="3GE5qa" value="references" />
+    <ref role="WuzLi" to="5rf1:7Ay_afo3Vj2" resolve="SysMLv2FeatureChain" />
+    <node concept="11bSqf" id="7Ay_afoRHxT" role="11c4hB">
+      <node concept="3clFbS" id="7Ay_afoRHxU" role="2VODD2">
+        <node concept="lc7rE" id="7Ay_afoRHxV" role="3cqZAp">
+          <node concept="l9S2W" id="7Ay_afoRHxW" role="lcghm">
+            <property role="lbP0B" value="." />
+            <property role="XA4eZ" value="true" />
+            <node concept="2OqwBi" id="7Ay_afoRHxX" role="lbANJ">
+              <node concept="117lpO" id="7Ay_afoRHxY" role="2Oq$k0" />
+              <node concept="3Tsc0h" id="7Ay_afoRHxZ" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:7Ay_afo3Vj3" resolve="elements" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
