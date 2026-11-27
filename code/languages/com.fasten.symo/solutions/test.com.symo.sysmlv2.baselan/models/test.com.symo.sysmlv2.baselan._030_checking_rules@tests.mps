@@ -267,6 +267,9 @@
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
       </concept>
       <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
+      <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
+        <child id="8764731256241894595" name="elements" index="2xFi1w" />
+      </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -20000,6 +20003,123 @@
             <node concept="3xONca" id="1WalqJ4r_$V" role="37wK5m">
               <ref role="3xOPvv" node="1WalqJ4r_oB" resolve="candidate" />
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="7Ay_afo9QmI">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_360_FeatureChainChecking" />
+    <node concept="1qefOq" id="7Ay_afo9QmJ" role="1SKRRt">
+      <node concept="2h0jOr" id="7Ay_afo9QmK" role="1qenE9">
+        <property role="TrG5h" value="_360_FeatureChainChecking_file" />
+        <node concept="3Z9vzX" id="7Ay_afo9QmL" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="3ZUotO" id="7Ay_afo9QmM" role="3Z9vGx">
+            <property role="TrG5h" value="Wheel" />
+            <node concept="8GF0z" id="7Ay_afo9QmN" role="3w00ZY">
+              <property role="TrG5h" value="sensor" />
+            </node>
+            <node concept="8GF0z" id="7Ay_afo9QmO" role="3w00ZY">
+              <property role="TrG5h" value="hub" />
+            </node>
+          </node>
+          <node concept="3ZUotO" id="7Ay_afo9QmP" role="3Z9vGx">
+            <property role="TrG5h" value="Vehicle" />
+            <node concept="8GF0z" id="7Ay_afo9QmQ" role="3w00ZY">
+              <property role="TrG5h" value="wheel" />
+              <node concept="8CKM2" id="7Ay_afo9QmR" role="3w00ZT">
+                <node concept="AsIwX" id="7Ay_afo9QmS" role="1MHwYB">
+                  <node concept="AsIwU" id="7Ay_afo9QmT" role="AsIwY">
+                    <ref role="AsIwW" node="7Ay_afo9QmM" resolve="Wheel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="7Ay_afo9QmU" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+            <node concept="8CKM2" id="7Ay_afo9QmV" role="3w00ZT">
+              <node concept="AsIwX" id="7Ay_afo9QmW" role="1MHwYB">
+                <node concept="AsIwU" id="7Ay_afo9QmX" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afo9QmP" resolve="Vehicle" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="7Ay_afo9QmY" role="3Z9vGx">
+            <property role="TrG5h" value="okProbe" />
+            <node concept="8d1xg" id="7Ay_afo9QmZ" role="2gbwqI">
+              <node concept="2xFi1x" id="7Ay_afo9Qn0" role="3hppFZ">
+                <node concept="AsIwX" id="7Ay_afo9Qn1" role="2xFi1w">
+                  <node concept="AsIwU" id="7Ay_afo9Qn2" role="AsIwY">
+                    <ref role="AsIwW" node="7Ay_afo9QmU" resolve="car" />
+                  </node>
+                </node>
+                <node concept="AsIwX" id="7Ay_afo9Qn3" role="2xFi1w">
+                  <node concept="AsIwU" id="7Ay_afo9Qn4" role="AsIwY">
+                    <ref role="AsIwW" node="7Ay_afo9QmQ" resolve="wheel" />
+                  </node>
+                </node>
+                <node concept="AsIwX" id="7Ay_afo9Qn5" role="2xFi1w">
+                  <node concept="AsIwU" id="7Ay_afo9Qn6" role="AsIwY">
+                    <ref role="AsIwW" node="7Ay_afo9QmN" resolve="sensor" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="7Ay_afo9Qn7" role="3Z9vGx">
+            <property role="TrG5h" value="shortProbe" />
+            <node concept="8d1xg" id="7Ay_afo9Qn8" role="2gbwqI">
+              <node concept="2xFi1x" id="7Ay_afo9Qn9" role="3hppFZ">
+                <node concept="AsIwX" id="7Ay_afo9Qna" role="2xFi1w">
+                  <node concept="AsIwU" id="7Ay_afo9Qnb" role="AsIwY">
+                    <ref role="AsIwW" node="7Ay_afo9QmU" resolve="car" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="7Ay_afo9Qnc" role="lGtFl">
+                  <node concept="1TM$A" id="7Ay_afo9Qnd" role="7EUXB">
+                    <node concept="2PYRI3" id="7Ay_afo9Qne" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:7Ay_afo5AUl" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="7Ay_afo9Qnp" role="3Z9vGx">
+            <property role="TrG5h" value="textProbe" />
+            <node concept="8d1xg" id="7Ay_afo9Qnq" role="2gbwqI">
+              <node concept="2xFi1x" id="7Ay_afo9Qnr" role="3hppFZ">
+                <node concept="AsIwX" id="7Ay_afo9Qns" role="2xFi1w">
+                  <property role="AsIwZ" value="ghost" />
+                  <node concept="7CXmI" id="7Ay_afo9Qnt" role="lGtFl">
+                    <node concept="29bkU" id="7Ay_afo9Qnu" role="7EUXB">
+                      <node concept="2PQEqo" id="7Ay_afo9Qnv" role="3lydCh">
+                        <ref role="39XzEq" to="6e71:7Ay_afo5AUW" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="AsIwX" id="7Ay_afo9Qnw" role="2xFi1w">
+                  <property role="AsIwZ" value="sensor" />
+                </node>
+                <node concept="7CXmI" id="7Ay_afo9Qnx" role="lGtFl">
+                  <node concept="29bkU" id="7Ay_afo9Qny" role="7EUXB">
+                    <node concept="2PQEqo" id="7Ay_afo9Qnz" role="3lydCh">
+                      <ref role="39XzEq" to="6e71:3Igz0t2yZLL" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="7CXmI" id="7Ay_afo9Qn$" role="lGtFl">
+          <node concept="7OXhh" id="7Ay_afo9Qn_" role="7EUXB">
+            <property role="GvXf4" value="true" />
           </node>
         </node>
       </node>

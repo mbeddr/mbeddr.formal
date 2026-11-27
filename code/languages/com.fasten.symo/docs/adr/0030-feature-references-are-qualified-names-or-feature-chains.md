@@ -136,7 +136,21 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
    four `ISysMLv2Ref` methods as `return null` stubs, to be filled in phase 3.
 3. **Scoping and checking.** Chain resolution (decision 3) in behavior/constraints, with `ScopesTest`
    cases (first element lexical, later elements in the previous type's features, qualified elements,
-   wrong kind) and checking tests; mutation-check each.
+   wrong kind) and checking tests; mutation-check each. Done 2026-11-27 (uncommitted until cross-check):
+   * `SysMLv2QualifiedName.getScope`: the first segment of a later chain element takes the previous
+     element's last segment as context (empty scope if that is missing or unresolved), then reuses the
+     existing member-scope tail; `lastSegmentKind` is `SysMLv2Usage` for every element of a chain.
+   * `SysMLv2FeatureChain_Behavior`: name, target, namespace text and `qualifiedNameNode` come from the
+     last element.
+   * Checking: `check_SysMLv2FeatureChain_arity` (< 2 elements is an error), `check_SysMLv2FeatureChain_elements`
+     (non-last elements: plain text is a warning); the last element is covered by the existing
+     `check_SysMLv2Ref_resolves`. A "non-usage element" error was dropped: the usage-kind scope already
+     hides non-usages, so it was unreachable from the editor and could not be tested.
+   * Tests: `_350_FeatureChainScope` (scopes, mutation-checked), `_360_FeatureChainChecking` (arity, plain
+     text; both rules mutation-checked). Chains are tested inside `SysMLv2FeatureReferenceExpression.segments`,
+     the only slot that accepts them before phase 6.
+   * Not covered yet: public-only memberships (private members), qualified later elements (`a.B::c`),
+     unresolved intermediate element (empty scope).
 4. **Editor and intention.** Segment-wise chain editor, `ResolveQualifiedNameText` for chains; editor tests
    only for hand-written logic.
 5. **Importer.** Text-only chains from the importer, round trip, importer tests.
