@@ -3780,5 +3780,22 @@
     <property role="R4oN_" value="parens" />
     <ref role="1TJDcQ" node="5GrCtdc7bDC" resolve="SysMLv2UnaryExpression" />
   </node>
+  <node concept="1TIwiD" id="7Ay_afo3Vj2">
+    <property role="EcuMT" value="8764731256241894594" />
+    <property role="TrG5h" value="SysMLv2FeatureChain" />
+    <property role="R4oN_" value="SysML v2 FeatureChain (7.6.6): two or more qualified names separated by '.'; the first resolves lexically, each later one in the previous feature's context" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="7Ay_afo3Vj3" role="1TKVEi">
+      <property role="IQ2ns" value="8764731256241894595" />
+      <property role="20kJfa" value="elements" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+    </node>
+    <node concept="PrWs8" id="7Ay_afo3Vj4" role="PzmwI">
+      <ref role="PrY4T" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+    </node>
+  </node>
 </model>
 
