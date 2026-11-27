@@ -1847,6 +1847,21 @@ discussion. Each item says which lesson is blocked or affected.
   Ten of them sit in migrated usage slots outside the library (all in `sandbox._100_manually_written`:
   `plain`, `links`, `messages`, `flows`, `base`, `base1`, `base2`, `other`); the model checker reports no
   error for them. Not converted: the library stays text-only by design (ADR 0029, decision 4).
+* Resolved (2026-11-27): the ten sandbox names were dangling (never declared, or declared as siblings
+  where `redefines` only sees inherited members), so `ResolveQualifiedNameText` failed silently. Fixed by
+  adding base definitions to the sandbox (`_270`: `Base`; `_140`: `MachineBase`, `Machine` specializes
+  it) and resolving all ten. `i3 :> base` in `_270` now subsets `base1` (an interface cannot subset a
+  flow).
+* Fixed (2026-11-27): `subsets` in a bodied usage (`ISysMLv2BodiedUsage`, e.g. connection usage) could not
+  see inherited members: `chain :> links` with `links` inherited from a part def was "out of search
+  scope", although `redefines` and the flow/interface usages worked. Cause: `ISysMLv2Usage.getScope`
+  sent that slot to the owner's scope only. It now uses the new `NamespaceInheritance.subsettingScope`
+  (inherited members of the owner, i.e. those the owner does not redefine, united with the enclosing
+  scope). `redefinitionScope` was tried first and rejected: with `part :>> wheels; part frontWheels :> wheels;`
+  the name `wheels` became ambiguous between the redefiner and the inherited member.
+  Regression test: `_052_BodiedUsageSubsetsInheritedScope` (scope tests; connection `chain :> links`
+  with `links` inherited from `Link`; expected set = inherited `bandwidth`, `label`, `links` plus the
+  owner's own `latency`). Mutation-checked: pointing the branch at `inheritableScope` makes it fail.
 * Open (decided 2026-11-24: postponed): the remaining `SysMLv2UsageRef` slots (`performed`, `exhibited`,
   `included`, `satisfied`, `referenced` x3, `SysMLv2ConnectorEnd.chain`, `SysMLv2FeatureChainEnd.chain`) hold
   dotted feature chains (`a.b.c`) as one sibling ref per feature (`UsageReferencePolicy.appendChain`;

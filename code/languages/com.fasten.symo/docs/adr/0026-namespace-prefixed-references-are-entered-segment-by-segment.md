@@ -1,6 +1,6 @@
 # 26. Namespace-prefixed references are entered one segment at a time
 
-* Status: accepted; not yet implemented (open item (B) in the project TODO)
+* Status: accepted; implemented with a coarser mechanism than decided (see "Implementation")
 * Date: 2026-11-22
 
 ## Problem
@@ -52,11 +52,25 @@ that computes the candidates itself (parameterized menu part over the kind-filte
 `SysMLv2QualifiedName.visibleOnlyForKind`) and creates the `SysMLv2QualifiedCalcRef` with its first
 segment already set.
 
+## Implementation (2026-11-24)
+
+The call entry is `SysMLv2QualifiedCalcRef_SubstituteMenu`: a wrap menu on the default menu of
+`SysMLv2QualifiedNameSegment` whose `can substitute` feature calls
+`NamespaceInheritance.offersCalleeNamed(parent, target, pattern, scopeKind, excluded, allowed)`. The part
+is offered only when a visible element matches the typed text (prefix, or the text before `::` exactly)
+and is a namespace that is not a usage, or an invocable calculation. This removes the collision with the
+feature-reference entry (`_300_Expressions_ReplaceLiteralWithFeatureReference` passes again,
+`_106_CalcRef_EnterQualifiedText` passes), but it is a switch for the whole part, not the per-candidate
+filtering decided above: once the part is on, the wrapped default menu still lists every element that
+matches the text, including ones that cannot lead to a calculation. A wrap menu cannot reject a single
+wrapped item. A parameterized menu part over the kind-filtered scope would be the exact solution and
+remains open; it is only needed if the coarse filter proves too permissive (for example a package and a
+usage with the same name).
+
 ## Consequences
 
 * Editor tests for these references type the first segment and `::`, then check that the second
   segment is an empty, scoped slot (`_106_CalcRef_EnterQualifiedText`).
 * Completion cost depends on the size of one namespace, not of the whole scope.
-* The calculation-call entry remains open until the disambiguation is designed; the two failing
-  editor tests (`_106_CalcRef_EnterQualifiedText`, `_106_CalcRef_ResolveQualifiedText`) are tracked in
-  the project TODO.
+* The editor tests `_106_CalcRef_EnterQualifiedText`, `_106_CalcRef_ResolveQualifiedText` and
+  `_300_Expressions_ReplaceLiteralWithFeatureReference` pass (editor suite green, 2026-11-24).

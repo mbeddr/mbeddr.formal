@@ -12,6 +12,30 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A whole-module MAKE that exceeds the MCP timeout is cancelled and leaves stale classes (2026-11-27)
+
+`mps_mcp_alter_nodes MAKE` on a whole language module can take longer than the MCP call timeout
+(120 s). MPS then cancels the make, and the module is left with incomplete classes: tests fail with
+`NoClassDefFoundError` (e.g. for a behavior helper class) or with unexplained scope failures. Make
+only the changed aspect model instead (`{"models":["r:<uuid>(<model name>)"]}`), which finishes in
+seconds; re-run the suites afterwards. Only fall back to a whole-module make when the structure
+changed (see the structure-to-aspect chain in the workflow skill).
+
+## `mps_mcp_parse_java_and_insert` needs `mode: "child"` and fully qualified names (2026-11-27)
+
+The insert argument is `{"mode":"child","parentRef":"<node ref>","role":"<role>","position":-1}`;
+the modes `ADD`, `ADD_CHILD` and `CHILD` (upper case) are rejected. Class names in the Java text must
+be fully qualified, otherwise they stay unresolved. `mps_mcp_update_node` has no DELETE operation for
+a child: `SET` x `CHILD` without `childJson` deletes it.
+
+## The `ResolveQualifiedNameText` intention silently does nothing for names not in scope (2026-11-27)
+
+The intention turns the `text` of a qualified name into segments but reports nothing when a segment
+is not visible, so a batch run can look successful while leaving names unresolved. Check afterwards
+that every name got segments (or run `check_root_node_problems`). A mismatch between the intention
+(resolves) and the checker ("out of search scope") means the scope of that slot is wrong, not the
+model; see `ISysMLv2Usage.getScope` for the `subsets` case.
+
 ## Grammar parsing must accept the empty literal created for a required operand (2026-11-24)
 
 MPS fills a required expression link with its default concrete literal before the
