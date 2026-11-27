@@ -21,13 +21,9 @@
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
     <import index="2k9e" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.adapter.structure(MPS.Core/)" />
-    <import index="ykok" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.constraints(MPS.Core/)" />
     <import index="w1kc" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel(MPS.Core/)" />
-    <import index="35tq" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.scope(MPS.Core/)" />
-    <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
     <import index="rb60" ref="r:7f83f9ab-ff79-487e-a314-5d66f2714dfb(com.symo.kerml.baselan.structure)" />
     <import index="xlxw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.math(JDK/)" />
-    <import index="dush" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.persistence(MPS.OpenAPI/)" />
     <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
     <import index="mte5" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.ide.findusages.model.scopes(MPS.Core/)" />
@@ -962,19 +958,19 @@
           </node>
         </node>
         <node concept="3clFbJ" id="6i6xKqD_Os6" role="3cqZAp">
-          <node concept="1Wc70l" id="6i6xKqD_Os7" role="3clFbw">
-            <node concept="2OqwBi" id="6i6xKqD_Os8" role="3uHU7B">
-              <node concept="37vLTw" id="6i6xKqD_Os9" role="2Oq$k0">
-                <ref role="3cqZAo" node="4N4m7hrZTEz" resolve="child" />
-              </node>
-              <node concept="1mIQ4w" id="6i6xKqD_Osa" role="2OqNvi">
-                <node concept="chp4Y" id="6i6xKqD_Osb" role="cj9EA">
-                  <ref role="cht4Q" to="5rf1:3Igz0sZP0mV" resolve="ISysMLv2Ref" />
+          <node concept="1Wc70l" id="1WalqIRs$mr" role="3clFbw">
+            <node concept="1Wc70l" id="6i6xKqD_Os7" role="3uHU7B">
+              <node concept="2OqwBi" id="6i6xKqD_Os8" role="3uHU7B">
+                <node concept="37vLTw" id="6i6xKqD_Os9" role="2Oq$k0">
+                  <ref role="3cqZAo" node="4N4m7hrZTEz" resolve="child" />
+                </node>
+                <node concept="1mIQ4w" id="6i6xKqD_Osa" role="2OqNvi">
+                  <node concept="chp4Y" id="6i6xKqD_Osb" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:3Igz0sZP0mV" resolve="ISysMLv2Ref" />
+                  </node>
                 </node>
               </node>
-            </node>
-            <node concept="1Wc70l" id="1WalqIRs$mr" role="3uHU7w">
-              <node concept="3fqX7Q" id="1WalqIRs$ms" role="3uHU7B">
+              <node concept="3fqX7Q" id="1WalqIRs$ms" role="3uHU7w">
                 <node concept="2OqwBi" id="1WalqIRs$mt" role="3fr31v">
                   <node concept="37vLTw" id="1WalqIRs$mu" role="2Oq$k0">
                     <ref role="3cqZAo" node="4N4m7hrZTEz" resolve="child" />
@@ -986,15 +982,15 @@
                   </node>
                 </node>
               </node>
-              <node concept="3fqX7Q" id="1WalqIRs$mx" role="3uHU7w">
-                <node concept="2OqwBi" id="1WalqIRs$my" role="3fr31v">
-                  <node concept="37vLTw" id="1WalqIRs$mz" role="2Oq$k0">
-                    <ref role="3cqZAo" node="4N4m7hrZTEz" resolve="child" />
-                  </node>
-                  <node concept="1mIQ4w" id="1WalqIRs$m$" role="2OqNvi">
-                    <node concept="chp4Y" id="1WalqIRs$m_" role="cj9EA">
-                      <ref role="cht4Q" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
-                    </node>
+            </node>
+            <node concept="3fqX7Q" id="1WalqIRs$mx" role="3uHU7w">
+              <node concept="2OqwBi" id="1WalqIRs$my" role="3fr31v">
+                <node concept="37vLTw" id="1WalqIRs$mz" role="2Oq$k0">
+                  <ref role="3cqZAo" node="4N4m7hrZTEz" resolve="child" />
+                </node>
+                <node concept="1mIQ4w" id="1WalqIRs$m$" role="2OqNvi">
+                  <node concept="chp4Y" id="1WalqIRs$m_" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
                   </node>
                 </node>
               </node>
