@@ -12,6 +12,15 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## An intention on a parent concept is not offered at a caret in a child cell (2026-11-27)
+
+An `invoke intention` editor test fails with `Expected one, found 0 intentions matching id ...` when
+the caret sits in a child node of the intention's concept (e.g. a transparent `% child %` cell) and
+the intention's `isAvailableInChildNodes` is false (default). Set it to true and rebuild the language.
+Also: `AnonymousCellAnnotation.cellId` must name a real cell of the annotated node's own editor
+(`No cell with id ... found`); a transparent `% role %` cell has no id of its own, so put the
+annotation on the child node and use that editor's cell id (e.g. `refNodeList_<role>`).
+
 ## A new textGen root is invisible to tests until the language is rebuilt (2026-11-27)
 
 Adding a `ConceptTextGenDeclaration` root (or changing structure) and then running a test that

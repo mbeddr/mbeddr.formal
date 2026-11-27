@@ -153,6 +153,12 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
      unresolved intermediate element (empty scope).
 4. **Editor and intention.** Segment-wise chain editor, `ResolveQualifiedNameText` for chains; editor tests
    only for hand-written logic.
+   *Status: editor (single line, `.`-separated elements), substitute menu "feature chain" and intention
+   "Extend to Feature Chain" (QUR to chain) done, with editor tests `_130` (menu) and `_131` (intention),
+   mutation-checked. Text resolution: `ResolveQualifiedNameText` already works on each chain element
+   (`resolveText` scopes element n by element n-1); the new intention `ResolveFeatureChainText` (on the chain,
+   available in child nodes) resolves all text elements in order. Editor test `_132`, mutation-checked.
+   Phase 4 complete.*
 5. **Importer.** Text-only chains from the importer, round trip, importer tests.
 6. **Widen and migrate, slot group by slot group.** (a) `subsets` / `redefines` / `references` / metadata
    accept chains (widen to `ISysMLv2FeatureRef`, nothing to convert; (a) is structurally and scope-wise
