@@ -32,9 +32,19 @@
     <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="g51k" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.nodeEditor.cells(MPS.Editor/)" />
+    <import index="6e71" ref="r:a0154fd8-5b98-4555-9e7b-4d71515b1ca1(com.symo.sysmlv2.baselan.typesystem)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
+      <concept id="1215507671101" name="jetbrains.mps.lang.test.structure.NodeErrorCheckOperation" flags="ng" index="1TM$A">
+        <child id="8489045168660938517" name="errorRef" index="3lydEf" />
+      </concept>
+      <concept id="1215603922101" name="jetbrains.mps.lang.test.structure.NodeOperationsContainer" flags="ng" index="7CXmI">
+        <child id="1215604436604" name="nodeOperations" index="7EUXB" />
+      </concept>
+      <concept id="7691029917083872157" name="jetbrains.mps.lang.test.structure.IRuleReference" flags="ngI" index="2u4UPC">
+        <reference id="8333855927540250453" name="declaration" index="39XzEq" />
+      </concept>
       <concept id="1228934484974" name="jetbrains.mps.lang.test.structure.PressKeyStatement" flags="nn" index="yd1bK">
         <child id="1228934507814" name="keyStrokes" index="yd6KS" />
       </concept>
@@ -55,6 +65,7 @@
         <property id="1932269937152561478" name="useLabelSelection" index="OXtK3" />
         <property id="1229432188737" name="isLastPosition" index="ZRATv" />
       </concept>
+      <concept id="4531408400484511853" name="jetbrains.mps.lang.test.structure.ReportErrorStatementReference" flags="ng" index="2PYRI3" />
       <concept id="1227182079811" name="jetbrains.mps.lang.test.structure.TypeKeyStatement" flags="nn" index="2TK7Tu">
         <property id="1227184461946" name="keys" index="2TTd_B" />
       </concept>
@@ -142,6 +153,9 @@
         <child id="717440187291777386" name="chain" index="2uUmlA" />
       </concept>
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE" />
+      <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
+        <child id="8764731256241894595" name="elements" index="2xFi1w" />
+      </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -6744,6 +6758,228 @@
     <node concept="3clFbS" id="1WalqJ4r_eL" role="LjaKd">
       <node concept="2TK7Tu" id="1WalqJ4r_eM" role="3cqZAp">
         <property role="2TTd_B" value=" or true" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="7Ay_afqYZQd">
+    <property role="TrG5h" value="_130_FeatureChain_EnterFromMenu" />
+    <property role="3YCmrE" value="typing &quot;feature chain&quot; in an empty subsets slot creates a chain of two empty elements" />
+    <node concept="1qefOq" id="7Ay_afqYZQe" role="25YQCW">
+      <node concept="2h0jOr" id="7Ay_afqYZQf" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="7Ay_afqYZQg" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="8GF0z" id="7Ay_afqYZQh" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+          </node>
+          <node concept="8GF0z" id="7Ay_afqYZQi" role="3Z9vGx">
+            <property role="TrG5h" value="tracker" />
+            <node concept="LIFWc" id="7Ay_afqYZQj" role="lGtFl">
+              <property role="LIFWd" value="property_name" />
+              <property role="LIFWa" value="7" />
+              <property role="ZRATv" value="true" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="7" />
+              <property role="p6zMs" value="7" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="7Ay_afqYZQk" role="25YQFr">
+      <node concept="2h0jOr" id="7Ay_afqYZQl" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="7Ay_afqYZQm" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="8GF0z" id="7Ay_afqYZQn" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+          </node>
+          <node concept="8GF0z" id="7Ay_afqYZQo" role="3Z9vGx">
+            <property role="TrG5h" value="tracker" />
+            <node concept="2xFi1x" id="7Ay_afqYZQp" role="3wdj9c">
+              <node concept="AsIwX" id="7Ay_afqYZQq" role="2xFi1w">
+                <node concept="7CXmI" id="7Ay_afqZ2jZ" role="lGtFl">
+                  <node concept="1TM$A" id="7Ay_afqZ2k0" role="7EUXB">
+                    <node concept="2PYRI3" id="7Ay_afqZ2k1" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:7vLXn5ie40b" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="AsIwX" id="7Ay_afqYZQr" role="2xFi1w">
+                <node concept="7CXmI" id="7Ay_afqZ2k2" role="lGtFl">
+                  <node concept="1TM$A" id="7Ay_afqZ2k3" role="7EUXB">
+                    <node concept="2PYRI3" id="7Ay_afqZ2k4" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:7vLXn5ie40b" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="7Ay_afqYZQs" role="LjaKd">
+      <node concept="2TK7Tu" id="7Ay_afqYZQt" role="3cqZAp">
+        <property role="2TTd_B" value=" :&gt; " />
+      </node>
+      <node concept="2TK7Tu" id="7Ay_afqYZQu" role="3cqZAp">
+        <property role="2TTd_B" value="feature chain" />
+      </node>
+      <node concept="yd1bK" id="7Ay_afqYZQv" role="3cqZAp">
+        <node concept="pLAjd" id="7Ay_afqYZQw" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="7Ay_afqZ2lt">
+    <property role="TrG5h" value="_131_FeatureChain_ExtendQualifiedRef" />
+    <property role="3YCmrE" value="intention Extend to Feature Chain turns a qualified reference into a chain with an empty second element" />
+    <node concept="1qefOq" id="7Ay_afqZ2lu" role="25YQCW">
+      <node concept="2h0jOr" id="7Ay_afqZ2lv" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="7Ay_afqZ2lw" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="8GF0z" id="7Ay_afqZ2lx" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+          </node>
+          <node concept="8GF0z" id="7Ay_afqZ2ly" role="3Z9vGx">
+            <property role="TrG5h" value="tracker" />
+            <node concept="fooMJ" id="7Ay_afqZ2lz" role="3wdj9c">
+              <node concept="AsIwX" id="7Ay_afqZ2lB" role="fooMH">
+                <node concept="AsIwU" id="7Ay_afqZ2lC" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afqZ2lx" resolve="car" />
+                </node>
+                <node concept="LIFWc" id="7Ay_afqZ7jA" role="lGtFl">
+                  <property role="LIFWd" value="refNodeList_segments" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="7Ay_afqZ2lE" role="25YQFr">
+      <node concept="2h0jOr" id="7Ay_afqZ2lF" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="7Ay_afqZ2lG" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="8GF0z" id="7Ay_afqZ2lH" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+          </node>
+          <node concept="8GF0z" id="7Ay_afqZ2lI" role="3Z9vGx">
+            <property role="TrG5h" value="tracker" />
+            <node concept="2xFi1x" id="7Ay_afqZ2lJ" role="3wdj9c">
+              <node concept="AsIwX" id="7Ay_afqZ2lK" role="2xFi1w">
+                <node concept="AsIwU" id="7Ay_afqZ2lL" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afqZ2lH" resolve="car" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="7Ay_afqZ2lM" role="2xFi1w">
+                <node concept="7CXmI" id="7Ay_afqZ2mA" role="lGtFl">
+                  <node concept="1TM$A" id="7Ay_afqZ2mB" role="7EUXB">
+                    <node concept="2PYRI3" id="7Ay_afqZ2mC" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:7vLXn5ie40b" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="7Ay_afqZ2lN" role="LjaKd">
+      <node concept="1MFPAf" id="7Ay_afqZ2lO" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:7Ay_afqtskf" resolve="ExtendToFeatureChain" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="7Ay_afs2zk0">
+    <property role="TrG5h" value="_132_FeatureChain_ResolveText" />
+    <property role="3YCmrE" value="intention Resolve Texts in Feature Chain resolves the text of every element in order; element 2 is scoped by element 1" />
+    <node concept="1qefOq" id="7Ay_afs2zk1" role="25YQCW">
+      <node concept="2h0jOr" id="7Ay_afs2zk2" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="7Ay_afs2zk3" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="3ZUotO" id="7Ay_afs2zk4" role="3Z9vGx">
+            <property role="TrG5h" value="Vehicle" />
+            <node concept="8GF0z" id="7Ay_afs2zk5" role="3w00ZY">
+              <property role="TrG5h" value="wheel" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="7Ay_afs2zk6" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+            <node concept="8CKM2" id="7Ay_afs2zk7" role="3w00ZT">
+              <node concept="AsIwX" id="7Ay_afs2zk8" role="1MHwYB">
+                <node concept="AsIwU" id="7Ay_afs2zk9" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afs2zk4" resolve="Vehicle" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="7Ay_afs2zka" role="3Z9vGx">
+            <property role="TrG5h" value="tracker" />
+            <node concept="2xFi1x" id="7Ay_afs2zkb" role="3wdj9c">
+              <node concept="AsIwX" id="7Ay_afs2zkc" role="2xFi1w">
+                <property role="AsIwZ" value="car" />
+                <node concept="LIFWc" id="7Ay_afs2zkd" role="lGtFl">
+                  <property role="LIFWd" value="property_text" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="7Ay_afs2zke" role="2xFi1w">
+                <property role="AsIwZ" value="wheel" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="7Ay_afs2zkf" role="25YQFr">
+      <node concept="2h0jOr" id="7Ay_afs2zkg" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="7Ay_afs2zkh" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="3ZUotO" id="7Ay_afs2zki" role="3Z9vGx">
+            <property role="TrG5h" value="Vehicle" />
+            <node concept="8GF0z" id="7Ay_afs2zkj" role="3w00ZY">
+              <property role="TrG5h" value="wheel" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="7Ay_afs2zkk" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+            <node concept="8CKM2" id="7Ay_afs2zkl" role="3w00ZT">
+              <node concept="AsIwX" id="7Ay_afs2zkm" role="1MHwYB">
+                <node concept="AsIwU" id="7Ay_afs2zkn" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afs2zki" resolve="Vehicle" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="7Ay_afs2zko" role="3Z9vGx">
+            <property role="TrG5h" value="tracker" />
+            <node concept="2xFi1x" id="7Ay_afs2zkp" role="3wdj9c">
+              <node concept="AsIwX" id="7Ay_afs2zkq" role="2xFi1w">
+                <node concept="AsIwU" id="7Ay_afs2zkr" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afs2zkk" resolve="car" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="7Ay_afs2zks" role="2xFi1w">
+                <node concept="AsIwU" id="7Ay_afs2zkt" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afs2zkj" resolve="wheel" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="7Ay_afs2zku" role="LjaKd">
+      <node concept="1MFPAf" id="7Ay_afs2zkv" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:7Ay_afrwQsh" resolve="ResolveFeatureChainText" />
       </node>
     </node>
   </node>
