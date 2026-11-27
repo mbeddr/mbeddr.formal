@@ -35,9 +35,32 @@ neither of which covers the standard's slots.
 
 Checked against the normative textual BNF (`bnf/KerML-textual-bnf.kebnf` and `bnf/SysML-textual-bnf.kebnf`,
 SysML-v2-Release tag 2026-08, the source of the specification's textual-notation sections) and against
-the two ANTLR grammars vendored in this repo (`SysMLv2Parser.g4`, `KerML.g4`). The PDF itself was not
-opened; the KEBNF is its machine-readable source, so the PDF wording should be spot-checked when a
-phase needs a section number.
+the two ANTLR grammars vendored in this repo (`SysMLv2Parser.g4`, `KerML.g4`). The repo's own copy of
+the specification was also read: `languages/com.symo.sysmlv2.baselan/spec/2a-OMG_Systems_Modeling_Language.pdf`
+(SysML v2.1 Beta 2, Part 1; textual-notation rules in 8.2.2.x match the KEBNF), clause **7.6.6 Feature
+Chains**:
+
+> A feature chain is a textual notation specified as a sequence of two or more qualified names separated
+> by dot (.) symbols. Each qualified name in a feature chain must resolve to a Usage (or, more generally,
+> a KerML Feature). The first qualified name in a feature chain is resolved in the local namespace as
+> usual. Subsequent qualified names are then resolved using the previously resolved usage (feature) as
+> the context namespace, but considering only public memberships. [...] the path of usages (features) in
+> the chain is recorded in the abstract syntax, not just the reference to the final usage, so different
+> paths to the same usage can be distinguished.
+
+Examples from 7.6.6: `item uncles subsets parents.siblings;`, `item cousins redefines
+parents.siblings.children;`, `connect vehicle.wheelAssembly.wheels to vehicle.road;`. The same clause says
+that wherever the notation identifies a usage, a qualified name or a feature chain may be given;
+the usage clauses repeat this for perform, exhibit, include, satisfy, event, assert, assume/require, then-targets and
+cross subsetting (the cross-subsetting target *must* be a chain). The path being recorded in the abstract
+syntax supports the explicit `FeatureChaining` elements asked about in the open question below.
+
+Consequences for resolution: later chain elements are resolved with the previous feature as the context
+namespace and only its **public** memberships count (an inherited or private member is not reachable that
+way). A later element that is itself qualified (`a.B::c`) resolves `B` as a member of the previous feature's
+context, not lexically. A definition body may own packages and nested definitions (`DefinitionMember :
+OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes `Package`; example in the definition-body clause
+`item def Super { private package N { item def Sub specializes Super; } item f : N::Sub; }`).
 
 * `QualifiedName = ( '$' '::' )? ( NAME '::' )* NAME`: `::` only.
 * `FeatureChain : Feature = ownedRelationship += OwnedFeatureChaining ( '.' ownedRelationship += OwnedFeatureChaining )+`
@@ -99,7 +122,7 @@ phase needs a section number.
 
 ## Phased plan
 
-1. **Survey and cross-check.** Check the rules above against the PDF BNF; list every slot that holds a
+1. **Survey and cross-check.** List every slot that holds a
    `SysMLv2UsageRef` or chain, including interface / binding / succession / flow ends; confirm the
    `FeatureChaining` question. Output: slot table in the project TODO.
 2. **Structure.** Add `SysMLv2FeatureChain` and make it implement `ISysMLv2FeatureRef`; no slot changes.

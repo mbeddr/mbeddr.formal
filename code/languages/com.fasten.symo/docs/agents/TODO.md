@@ -1874,7 +1874,7 @@ discussion. Each item says which lesson is blocked or affected.
   Bind, succession, flow and interface ends use `SysMLv2ConnectorEnd` (no other container holds a
   `SysMLv2UsageRef`). `SysMLv2AcceptActionUsage` payload/receiver are `SysMLv2ReferenceUsage` children,
   not refs. Not covered: a structure link typed `SysMLv2UsageRef` that has no instances yet (not
-  enumerated). Grammar verified against the KEBNF and both g4 files (PDF not opened). Still open: the
+  enumerated). Grammar verified against the KEBNF, both g4 files and the spec PDF in baselan/spec (clause 7.6.6). Still open: the
   `types` slots (spec: `OwnedFeatureTyping` also takes a chain; ours hold definition refs, rare in
   practice, decide in phase 2) and the `FeatureChaining` modelling question.
 * Open (decided 2026-11-24: postponed): the remaining `SysMLv2UsageRef` slots (`performed`, `exhibited`,
