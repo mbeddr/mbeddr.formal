@@ -364,6 +364,9 @@
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
       </concept>
       <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
+      <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
+        <child id="8764731256241894595" name="elements" index="2xFi1w" />
+      </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -115957,6 +115960,451 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="7Ay_afs5hoc">
+    <property role="3DII0k" value="2hh8MJdVwqT/none" />
+    <property role="TrG5h" value="_140_FeatureChainImportTest" />
+    <node concept="1LZb2c" id="7Ay_afs5hot" role="1SL9yI">
+      <property role="TrG5h" value="testRoundtripChainSubsets" />
+      <node concept="3cqZAl" id="7Ay_afs5hou" role="3clF45" />
+      <node concept="3clFbS" id="7Ay_afs5hov" role="3clF47">
+        <node concept="3cpWs8" id="7Ay_afs5how" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afs5hox" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="7Ay_afs5hoy" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afs5hoz" role="3cqZAp">
+          <node concept="37vLTI" id="7Ay_afs5ho$" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afs5ho_" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afs5hoA" role="37vLTx">
+              <property role="Xl_RC" value="package P {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_aft9Z9P" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_aft9Z9Q" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_aft9Z9R" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_aft9Z9S" role="37vLTx">
+              <property role="Xl_RC" value="  part def Car {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_aft9Z9T" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_aft9Z9U" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_aft9Z9V" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_aft9Z9W" role="37vLTx">
+              <property role="Xl_RC" value="    part wheel;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_aft9Z9X" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_aft9Z9Y" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_aft9Z9Z" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_aft9Za0" role="37vLTx">
+              <property role="Xl_RC" value="  }&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_aft9Za1" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_aft9Za2" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_aft9Za3" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_aft9Za4" role="37vLTx">
+              <property role="Xl_RC" value="  part car : Car;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_aft9Za5" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_aft9Za6" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_aft9Za7" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_aft9Za8" role="37vLTx">
+              <property role="Xl_RC" value="  part tracker :&gt; car.wheel;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_aft9Za9" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_aft9Zaa" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_aft9Zab" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_aft9Zac" role="37vLTx">
+              <property role="Xl_RC" value="}&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="7Ay_afs5hpr" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afs5hps" role="3cpWs9">
+            <property role="TrG5h" value="generateText" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="generateText" />
+            <node concept="2YIFZM" id="7Ay_afs5hpt" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="7Ay_afs5hpu" role="37wK5m">
+                <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="7Ay_afs5hpv" role="37wK5m">
+                <property role="Xl_RC" value="SubsRedefFile" />
+              </node>
+              <node concept="1jxXqW" id="7Ay_afs5hpw" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="7Ay_afs5hpx" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3vlDli" id="7Ay_afs5hpy" role="3cqZAp">
+          <node concept="37vLTw" id="7Ay_afs5hpz" role="3tpDZB">
+            <ref role="3cqZAo" node="7Ay_afs5hox" resolve="content" />
+          </node>
+          <node concept="37vLTw" id="7Ay_afs5hp$" role="3tpDZA">
+            <ref role="3cqZAo" node="7Ay_afs5hps" resolve="generateText" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="7Ay_afs5huv" role="1SL9yI">
+      <property role="TrG5h" value="testRoundtripChainWithQuotedDot" />
+      <node concept="3cqZAl" id="7Ay_afs5huw" role="3clF45" />
+      <node concept="3clFbS" id="7Ay_afs5hux" role="3clF47">
+        <node concept="3cpWs8" id="7Ay_afs5huy" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afs5huz" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="7Ay_afs5hu$" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afs5hu_" role="3cqZAp">
+          <node concept="37vLTI" id="7Ay_afs5huA" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afs5huB" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afs5huC" role="37vLTx">
+              <property role="Xl_RC" value="package P {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta0Xi" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta0Xj" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta0Xk" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta0Xl" role="37vLTx">
+              <property role="Xl_RC" value="  part def Car {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta0Xm" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta0Xn" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta0Xo" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta0Xp" role="37vLTx">
+              <property role="Xl_RC" value="    part 'v1.0';&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta0Xq" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta0Xr" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta0Xs" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta0Xt" role="37vLTx">
+              <property role="Xl_RC" value="  }&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta0Xu" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta0Xv" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta0Xw" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta0Xx" role="37vLTx">
+              <property role="Xl_RC" value="  part car : Car;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta0Xy" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta0Xz" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta0X$" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta0X_" role="37vLTx">
+              <property role="Xl_RC" value="  part tracker :&gt; car.'v1.0';&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta0XA" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta0XB" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta0XC" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta0XD" role="37vLTx">
+              <property role="Xl_RC" value="}&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="7Ay_afs5huD" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afs5huE" role="3cpWs9">
+            <property role="TrG5h" value="generateText" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="generateText" />
+            <node concept="2YIFZM" id="7Ay_afs5huF" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="7Ay_afs5huG" role="37wK5m">
+                <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="7Ay_afs5huH" role="37wK5m">
+                <property role="Xl_RC" value="SubsRedefFile" />
+              </node>
+              <node concept="1jxXqW" id="7Ay_afs5huI" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="7Ay_afs5huJ" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3vlDli" id="7Ay_afs5huK" role="3cqZAp">
+          <node concept="37vLTw" id="7Ay_afs5huL" role="3tpDZB">
+            <ref role="3cqZAo" node="7Ay_afs5huz" resolve="content" />
+          </node>
+          <node concept="37vLTw" id="7Ay_afs5huM" role="3tpDZA">
+            <ref role="3cqZAo" node="7Ay_afs5huE" resolve="generateText" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="7Ay_afs5htq" role="1SL9yI">
+      <property role="TrG5h" value="testRoundtripChainRedefinesAndQualifiedElement" />
+      <node concept="3cqZAl" id="7Ay_afs5htr" role="3clF45" />
+      <node concept="3clFbS" id="7Ay_afs5hts" role="3clF47">
+        <node concept="3cpWs8" id="7Ay_afs5htt" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afs5htu" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="7Ay_afs5htv" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afs5htw" role="3cqZAp">
+          <node concept="37vLTI" id="7Ay_afs5htx" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afs5hty" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afs5htz" role="37vLTx">
+              <property role="Xl_RC" value="package P {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta01i" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta01j" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta01k" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta01l" role="37vLTx">
+              <property role="Xl_RC" value="  part def Car {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta01m" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta01n" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta01o" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta01p" role="37vLTx">
+              <property role="Xl_RC" value="    part wheel;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta01q" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta01r" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta01s" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta01t" role="37vLTx">
+              <property role="Xl_RC" value="  }&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta01u" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta01v" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta01w" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta01x" role="37vLTx">
+              <property role="Xl_RC" value="  part car : Car;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta01y" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta01z" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta01$" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta01_" role="37vLTx">
+              <property role="Xl_RC" value="  part tracker :&gt;&gt; P::car.wheel;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta01A" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta01B" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta01C" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta01D" role="37vLTx">
+              <property role="Xl_RC" value="}&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="7Ay_afs5ht$" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afs5ht_" role="3cpWs9">
+            <property role="TrG5h" value="generateText" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="generateText" />
+            <node concept="2YIFZM" id="7Ay_afs5htA" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="7Ay_afs5htB" role="37wK5m">
+                <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="7Ay_afs5htC" role="37wK5m">
+                <property role="Xl_RC" value="SubsRedefFile" />
+              </node>
+              <node concept="1jxXqW" id="7Ay_afs5htD" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="7Ay_afs5htE" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3vlDli" id="7Ay_afs5htF" role="3cqZAp">
+          <node concept="37vLTw" id="7Ay_afs5htG" role="3tpDZB">
+            <ref role="3cqZAo" node="7Ay_afs5htu" resolve="content" />
+          </node>
+          <node concept="37vLTw" id="7Ay_afs5htH" role="3tpDZA">
+            <ref role="3cqZAo" node="7Ay_afs5ht_" resolve="generateText" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="7Ay_afsP9kM" role="1SL9yI">
+      <property role="TrG5h" value="testImportChainSubsetsIsTextOnly" />
+      <node concept="3cqZAl" id="7Ay_afsP9kN" role="3clF45" />
+      <node concept="3clFbS" id="7Ay_afsP9kO" role="3clF47">
+        <node concept="3cpWs8" id="7Ay_afsP9kP" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afsP9kQ" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="7Ay_afsP9kR" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afsP9kS" role="3cqZAp">
+          <node concept="37vLTI" id="7Ay_afsP9kT" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afsP9kU" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afsP9kQ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afsP9kV" role="37vLTx">
+              <property role="Xl_RC" value="package P {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta1Wo" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta1Wp" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta1Wq" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afsP9kQ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta1Wr" role="37vLTx">
+              <property role="Xl_RC" value="  part tracker :&gt; car.wheel;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afta1Ws" role="3cqZAp">
+          <node concept="d57v9" id="7Ay_afta1Wt" role="3clFbG">
+            <node concept="37vLTw" id="7Ay_afta1Wu" role="37vLTJ">
+              <ref role="3cqZAo" node="7Ay_afsP9kQ" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="7Ay_afta1Wv" role="37vLTx">
+              <property role="Xl_RC" value="}&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="7Ay_afsP9lC" role="3cqZAp">
+          <node concept="3cpWsn" id="7Ay_afsP9lD" role="3cpWs9">
+            <property role="TrG5h" value="m" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="m" />
+            <node concept="2YIFZM" id="7Ay_afsP9lE" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
+              <node concept="37vLTw" id="7Ay_afsP9lF" role="37wK5m">
+                <ref role="3cqZAo" node="7Ay_afsP9kQ" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="7Ay_afsP9lG" role="37wK5m">
+                <property role="Xl_RC" value="SubsRedefFile" />
+              </node>
+              <node concept="1jxXqW" id="7Ay_afsP9lH" role="37wK5m" />
+            </node>
+            <node concept="H_c77" id="7Ay_afsP9lI" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afsP9lJ" role="3cqZAp">
+          <node concept="2YIFZM" id="7Ay_afsP9lK" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="3PUPjB2rug2" resolve="checkFirstRoot" />
+            <node concept="37vLTw" id="7Ay_afsP9lL" role="37wK5m">
+              <ref role="3cqZAo" node="7Ay_afsP9lD" resolve="m" />
+            </node>
+            <node concept="3xONca" id="7Ay_afsP9lM" role="37wK5m">
+              <ref role="3xOPvv" node="7Ay_afsP9s_" resolve="chainSubsetsFile" />
+            </node>
+            <node concept="1jxXqW" id="7Ay_afsP9lN" role="37wK5m" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="7Ay_afsP9lO" role="3cqZAp">
+          <node concept="2YIFZM" id="7Ay_afsP9lP" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+            <node concept="37vLTw" id="7Ay_afsP9lQ" role="37wK5m">
+              <ref role="3cqZAo" node="7Ay_afsP9lD" resolve="m" />
+            </node>
+            <node concept="1jxXqW" id="7Ay_afsP9lR" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="7Ay_afsP9su" role="1SKRRt">
+      <node concept="2h0jOr" id="7Ay_afsP9sv" role="1qenE9">
+        <property role="TrG5h" value="SubsRedefFile" />
+        <node concept="3Z9vzX" id="7Ay_afsP9sw" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="8GF0z" id="7Ay_afsP9sx" role="3Z9vGx">
+            <property role="TrG5h" value="tracker" />
+            <node concept="2xFi1x" id="7Ay_afsP9sy" role="3wdj9c">
+              <node concept="AsIwX" id="7Ay_afsP9sz" role="2xFi1w">
+                <property role="AsIwZ" value="car" />
+              </node>
+              <node concept="AsIwX" id="7Ay_afsP9s$" role="2xFi1w">
+                <property role="AsIwZ" value="wheel" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="7Ay_afsP9s_" role="lGtFl">
+          <property role="TrG5h" value="chainSubsetsFile" />
         </node>
       </node>
     </node>
