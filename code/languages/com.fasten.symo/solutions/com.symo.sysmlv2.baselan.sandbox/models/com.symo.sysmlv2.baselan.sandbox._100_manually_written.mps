@@ -4814,5 +4814,51 @@
       </node>
     </node>
   </node>
+  <node concept="2h0jOr" id="7Ay_afo3KFF">
+    <property role="TrG5h" value="_180_packages_in_definitions" />
+    <node concept="3Z9vzX" id="7Ay_afo3KFG" role="2h0jOs">
+      <property role="TrG5h" value="PackagesInDefinitions" />
+      <node concept="3ZUotO" id="7Ay_afo3KFH" role="3Z9vGx">
+        <property role="TrG5h" value="Vehicle" />
+        <node concept="3Z9vzX" id="7Ay_afo3KFI" role="3w00ZY">
+          <property role="TrG5h" value="Parts" />
+          <node concept="3ZUotO" id="7Ay_afo3KFJ" role="3Z9vGx">
+            <property role="TrG5h" value="Wheel" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="7Ay_afo3KFK" role="3w00ZY">
+          <property role="TrG5h" value="wheel" />
+          <node concept="3w00Zy" id="7Ay_afo3KFL" role="3w00ZT">
+            <node concept="AsIwX" id="7Ay_afo3KFM" role="1MHwYB">
+              <node concept="AsIwU" id="7Ay_afo3KFN" role="AsIwY">
+                <ref role="AsIwW" node="7Ay_afo3KFI" resolve="Parts" />
+              </node>
+              <node concept="AsIwU" id="7Ay_afo3KFO" role="AsIwY">
+                <ref role="AsIwW" node="7Ay_afo3KFJ" resolve="Wheel" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3xZtmp" id="7Ay_afo3KFP" role="3Z9vGx">
+        <property role="TrG5h" value="Hub" />
+        <node concept="3Z9vzX" id="7Ay_afo3KFQ" role="3xZtmj">
+          <property role="TrG5h" value="Signals" />
+          <node concept="8EhVW" id="7Ay_afo3KFR" role="3Z9vGx">
+            <property role="TrG5h" value="Pulse" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhVW" id="7Ay_afo3KFS" role="3Z9vGx">
+        <property role="TrG5h" value="Measurement" />
+        <node concept="3Z9vzX" id="7Ay_afo3KFT" role="8EhVZ">
+          <property role="TrG5h" value="Units" />
+          <node concept="8EhVW" id="7Ay_afo3KFU" role="3Z9vGx">
+            <property role="TrG5h" value="Meter" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

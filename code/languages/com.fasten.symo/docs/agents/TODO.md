@@ -1891,3 +1891,12 @@ discussion. Each item says which lesson is blocked or affected.
   check: with an unconditional `return true` in `can substitute` `_300` fails, with the wrap part removed
   the two `_106` entry tests fail. The model-checker error in `SysMLv2QualifiedCalcRef_Behavior` was the
   missing `getPriolevel` and is fixed.
+* Resolved (2026-11-27): packages inside definition bodies. The spec allows them (`DefinitionBodyItem ->
+  DefinitionMember : OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes `Package`).
+  `SysMLv2Package` now also implements `ISysMLv2ItemBodyContent`, `ISysMLv2PartBodyContent`,
+  `ISysMLv2PortBodyContent` and `ISysMLv2AttributeBodyContent` (the four body interfaces every
+  `SysMLv2Definition` implements), so part / item / port / attribute definitions accept a nested package.
+  Sandbox example `_180_packages_in_definitions` (`part def Vehicle { package Parts { part def Wheel; }
+  part wheel : Parts::Wheel; }`, plus port and attribute definitions) is green. Not yet checked: usage
+  bodies (the spec allows packages only in definition bodies, so they stay rejected), and the other definition
+  kinds' own body interfaces if any exist beyond these four (action, state, requirement, ... definitions).
