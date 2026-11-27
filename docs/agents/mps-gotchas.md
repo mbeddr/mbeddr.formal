@@ -12,6 +12,27 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A new textGen root is invisible to tests until the language is rebuilt (2026-11-27)
+
+Adding a `ConceptTextGenDeclaration` root (or changing structure) and then running a test that
+generates text fails with `TextGen not found for <concept>`: the textgen aspect class does not exist
+at runtime yet. Rebuild the language (`MAKE modules ["<language>"] rebuild:true`) before the run.
+The failure is also a cheap proof that the test really exercises the textGen.
+
+## Test helpers that touch models must run on the EDT (2026-11-27)
+
+A BaseLanguage helper in a `@tests` model that mutates a parsed model fails with `Access is allowed
+from EDT only` when called from a plain JUnit test method. Wrap the body in
+`ApplicationManager.getApplication().invokeAndWait(...)` and, inside it,
+`project.getRepository().getModelAccess().executeCommand(...)`. Use `jetbrains.mps.project.Project`
+(not the `com.intellij` one) and `SNodeOperations.copyNode` when copying nodes.
+
+## Run test suites one at a time (2026-11-27)
+
+Launching several run configurations (`execute_run_configuration`) in parallel opens a modal dialog
+in the MPS IDE and produces spurious failures in all of them. Start the next suite only after the
+previous one has returned; the exit code is the number of failures.
+
 ## A whole-module MAKE that exceeds the MCP timeout is cancelled and leaves stale classes (2026-11-27)
 
 `mps_mcp_alter_nodes MAKE` on a whole language module can take longer than the MCP call timeout

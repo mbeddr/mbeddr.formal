@@ -155,7 +155,15 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
    only for hand-written logic.
 5. **Importer.** Text-only chains from the importer, round trip, importer tests.
 6. **Widen and migrate, slot group by slot group.** (a) `subsets` / `redefines` / `references` / metadata
-   accept chains (widen to `ISysMLv2FeatureRef`, nothing to convert); (b) `performed`, `exhibited`,
+   accept chains (widen to `ISysMLv2FeatureRef`, nothing to convert; (a) is structurally and scope-wise
+   done 2026-11-27, uncommitted until cross-check: the four links point at `ISysMLv2FeatureRef`,
+   `SysMLv2FeatureChain_TextGen` joins elements with `.`, `_370_FeatureChainSlotScope` tests a chain in
+   `subsets` (element 1 lexical: `{car}`; element 2: `{wheel, spare}`; element 3: `{sensor, hub}`),
+   `_380_FeatureChainRedefinesScope` tests `wheel.sensor` in `redefines` (`{wheel}`, then `{hub, sensor}`),
+   `_580_FeatureChainTextTest` tests the dotted text output; the redefinition and metadata rules read the
+   target through `resolvedTarget` (a chain answers with its last element), so no check assumed a QUR; all
+   four suites green. Not tested for (a): a chain in the `references` and metadata `feature` slots (same
+   scope path, no dedicated test). Still open: editor cells for chains in these slots (phase 4)); (b) `performed`, `exhibited`,
    `included`, `satisfied`, `referenced` x3; (c) connector / feature-chain ends. For each: widen, convert
    data by script, restore test annotations, narrow, green model checking.
 7. **Retire.** Remove the sibling-chain encoding and deprecate `SysMLv2UsageRef`; update ADR 0029
