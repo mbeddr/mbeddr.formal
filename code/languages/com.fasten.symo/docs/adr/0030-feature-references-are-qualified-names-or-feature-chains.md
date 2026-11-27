@@ -1,0 +1,91 @@
+# 30. Feature reference slots hold a qualified name or a feature chain
+
+* Status: accepted (design approved 2026-11-27); not implemented
+* Date: 2026-11-27
+
+## Problem
+
+In the SysML v2 / KerML textual notation every feature-reference slot takes a qualified name **or** a
+feature chain (OMG Pilot Implementation grammars; PDF BNF not yet cross-checked):
+
+```
+OwnedSubsetting          : subsettedFeature  = [Feature|QualifiedName] | ownedRelatedElement += OwnedFeatureChain
+OwnedRedefinition        : redefinedFeature  = [Feature|QualifiedName] | ownedRelatedElement += OwnedFeatureChain
+OwnedReferenceSubsetting : referencedFeature = [Feature|QualifiedName] | ownedRelatedElement += OwnedFeatureChain
+FeatureChain             : OwnedFeatureChaining ('.' OwnedFeatureChaining)+      // >= 2 elements
+OwnedFeatureChaining     : chainingFeature = [Feature|QualifiedName]
+```
+
+`OwnedReferenceSubsetting` is also the target of perform / exhibit / include / satisfy and of connector
+ends. A `QualifiedName` uses `::` only; the `.` separates chain elements, each of which is a qualified
+name (`Lib::p.q.r` and `A::p.B::q` are legal). There is no `FeatureChain` metaclass: a chain is an
+anonymous `Feature` owning ordered `FeatureChaining` relationships.
+
+ADR 0029 implemented only half of this union. Today:
+
+| Slots | Holds | Cannot express |
+|---|---|---|
+| `subsets`, `redefines`, `references`, metadata feature | `SysMLv2QualifiedUsageRef` (QN, `::`) | a chain (`:> a.b`) |
+| `performed`, `exhibited`, `included`, `satisfied`, `referenced` x3, `SysMLv2ConnectorEnd.chain`, `SysMLv2FeatureChainEnd.chain` | sibling `SysMLv2UsageRef`s (single names, `.` is an editor separator) | qualification (`perform Lib::a.b`) |
+
+Keeping `SysMLv2UsageRef` for the second group (the postponed option B) leaves two reference models,
+neither of which covers the standard's slots.
+
+## Considered options
+
+* **A. A `.` separator inside `SysMLv2QualifiedName`.** Rejected: in the standard `.` is not part of a
+  name, so `A::p.B::q` cannot be expressed, the two-level structure (chain of names) is lost, and chain
+  steps (scoped by the previous step's feature type) would be resolved by a namespace resolver.
+* **B. Keep `SysMLv2UsageRef` for chain slots.** Rejected: permanent divergence from the standard, see above.
+* **C. A chain element holding qualified names, and one reference concept for the union.** Chosen.
+
+## Decision
+
+1. `SysMLv2FeatureChain`: an ordered list (>= 2) of `SysMLv2QualifiedName` elements, mirroring
+   `OwnedFeatureChain` / `OwnedFeatureChaining`. A single element is a plain qualified name, not a chain.
+2. One reference-target concept for the union, `ISysMLv2FeatureRef` implemented by
+   `SysMLv2QualifiedUsageRef` (the name alternative; ADR 0029 already widened slots to this interface
+   for the migration) and `SysMLv2FeatureChain`. All slots in the table above hold it.
+3. Resolution: the first chain element resolves in the lexical scope of the slot (as a QUR does today,
+   including the redefinition/subsetting scopes); every later element resolves in the feature scope of the
+   previous element's type (reuse the scoping behind `SysMLv2ChainEnd` / `chainOutOfPath`). The last
+   element must be a `SysMLv2Usage`.
+4. The sibling-`SysMLv2UsageRef` chain encoding (`UsageReferencePolicy.appendChain`, `prev-sibling`
+   scoping in `rawScope` / `requiredKind` / `chainOutOfPath` / `performedAction`) is retired once all
+   slots are migrated; `SysMLv2UsageRef` is then deprecated.
+5. The importer builds a text-only chain (names split on `.`, then each on `::`); the intention
+   `ResolveQualifiedNameText` resolves it, as for QURs.
+6. This lives in the baselan because it mirrors the standard (project rule: base languages follow the spec).
+
+## Consequences
+
+* All reference slots accept every form the grammar allows; one scoping story instead of two.
+* Needs a data migration of the chain slots and an editor for chains (segment-wise entry, see ADR 0026).
+* The widen-migrate-narrow procedure of ADR 0029 applies; migrations drop `smodelAttribute` children
+  (test annotations) and must restore them (see the gotchas file).
+* Not covered and to be surveyed in phase 1: interface ends, binding / succession ends, flow ends
+  (spec: `FlowEndSubsetting` prefix chain `a.b.`), `exhibited` / `included` child roles, `VariantReference`.
+* Open: should the chain also be modelled with explicit `FeatureChaining` elements (metamodel fidelity)
+  or only as an ordered list of names (text fidelity)? Decide in phase 1; the list form is assumed here.
+
+## Phased plan
+
+1. **Survey and cross-check.** Check the rules above against the PDF BNF; list every slot that holds a
+   `SysMLv2UsageRef` or chain, including interface / binding / succession / flow ends; confirm the
+   `FeatureChaining` question. Output: slot table in the project TODO.
+2. **Structure.** Add `SysMLv2FeatureChain` and make it implement `ISysMLv2FeatureRef`; no slot changes.
+   Rebuild the language (structure chain in the workflow skill).
+3. **Scoping and checking.** Chain resolution (decision 3) in behavior/constraints, with `ScopesTest`
+   cases (first element lexical, later elements in the previous type's features, qualified elements,
+   wrong kind) and checking tests; mutation-check each.
+4. **Editor and intention.** Segment-wise chain editor, `ResolveQualifiedNameText` for chains; editor tests
+   only for hand-written logic.
+5. **Importer.** Text-only chains from the importer, round trip, importer tests.
+6. **Widen and migrate, slot group by slot group.** (a) `subsets` / `redefines` / `references` / metadata
+   accept chains (widen to `ISysMLv2FeatureRef`, nothing to convert); (b) `performed`, `exhibited`,
+   `included`, `satisfied`, `referenced` x3; (c) connector / feature-chain ends. For each: widen, convert
+   data by script, restore test annotations, narrow, green model checking.
+7. **Retire.** Remove the sibling-chain encoding and deprecate `SysMLv2UsageRef`; update ADR 0029
+   (its open point) and the project TODO.
+
+Each phase ends green (scope, checking, editor, importer suites) and is committed on request.
