@@ -2447,7 +2447,7 @@
             </node>
             <node concept="2ShNRf" id="5GrCtd8on7j" role="33vP2m">
               <node concept="1pGfFk" id="5GrCtd8on7v" role="2ShVmc">
-                <ref role="37wK5l" node="5GrCtd8nUve" />
+                <ref role="37wK5l" node="5GrCtd8nUve" resolve="SysMLv2FilesDataSource" />
                 <node concept="37vLTw" id="5GrCtd8on7w" role="37wK5m">
                   <ref role="3cqZAo" node="5GrCtd8on4F" resolve="folder" />
                 </node>
@@ -2533,7 +2533,7 @@
                   <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                   <node concept="2ShNRf" id="5GrCtd8on_F" role="37wK5m">
                     <node concept="1pGfFk" id="5GrCtd8on_T" role="2ShVmc">
-                      <ref role="37wK5l" node="5GrCtd8nXqu" />
+                      <ref role="37wK5l" node="5GrCtd8nXqu" resolve="SysMLv2FilesModelDescriptor" />
                       <node concept="37vLTw" id="5GrCtd8on_U" role="37wK5m">
                         <ref role="3cqZAo" node="5GrCtd8on57" resolve="reference" />
                       </node>
