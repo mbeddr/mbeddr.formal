@@ -6,7 +6,7 @@
 ## Problem
 
 In the SysML v2 / KerML textual notation every feature-reference slot takes a qualified name **or** a
-feature chain (OMG Pilot Implementation grammars; PDF BNF not yet cross-checked):
+feature chain (verified 2026-11-27 against the normative KEBNF, see "Verification" below):
 
 ```
 OwnedSubsetting          : subsettedFeature  = [Feature|QualifiedName] | ownedRelatedElement += OwnedFeatureChain
@@ -30,6 +30,35 @@ ADR 0029 implemented only half of this union. Today:
 
 Keeping `SysMLv2UsageRef` for the second group (the postponed option B) leaves two reference models,
 neither of which covers the standard's slots.
+
+## Verification (2026-11-27)
+
+Checked against the normative textual BNF (`bnf/KerML-textual-bnf.kebnf` and `bnf/SysML-textual-bnf.kebnf`,
+SysML-v2-Release tag 2026-08, the source of the specification's textual-notation sections) and against
+the two ANTLR grammars vendored in this repo (`SysMLv2Parser.g4`, `KerML.g4`). The PDF itself was not
+opened; the KEBNF is its machine-readable source, so the PDF wording should be spot-checked when a
+phase needs a section number.
+
+* `QualifiedName = ( '$' '::' )? ( NAME '::' )* NAME`: `::` only.
+* `FeatureChain : Feature = ownedRelationship += OwnedFeatureChaining ( '.' ownedRelationship += OwnedFeatureChaining )+`
+  and `OwnedFeatureChaining : FeatureChaining = chainingFeature = [QualifiedName]`: at least two elements,
+  each a qualified name; confirmed.
+* SysML BNF spells out the union for `OwnedFeatureTyping`, `OwnedSubsetting`, `OwnedReferenceSubsetting`,
+  `OwnedCrossSubsetting` and `OwnedRedefinition`: `[QualifiedName] | OwnedFeatureChain`. KerML expresses it
+  through `GeneralType`. Note `OwnedFeatureTyping` also takes a chain: our `types` slots are not covered by
+  this ADR and should be checked in phase 1.
+* `ConnectorEnd = OwnedCrossMultiplicityMember? ( declaredName = NAME REFERENCES )? OwnedReferenceSubsetting`
+  and `FlowEnd = ( OwnedReferenceSubsetting '.' )? FlowFeatureMember`: ends reuse the same union; a flow end
+  is a chain-prefix followed by the flow feature (a redefinition).
+* `FeatureChainMember` (used by transitions, `satisfy ... by`, assignments) is
+  `FeatureReferenceMember | OwnedFeatureChainMember` (a `FeatureChain`).
+* ANTLR grammars: `SysMLv2Parser.g4` flattens every one of these to `qualifiedName ( DOT qualifiedName )*`
+  (no separate chain rule; one element is a plain name, two or more a chain). `KerML.g4` keeps the BNF
+  structure (`ownedSubsetting : subsettedFeature=qualifiedName | ownedFeatureChain`, `ownedFeatureChaining :
+  chainingFeature=qualifiedName`). Both agree with decision 1 to 3: the chain is a list of qualified names,
+  `.` is never part of a name. The importer therefore sees `a::b.c::d` as two qualified names.
+* The KEBNF and the g4 files were consistent for all rules above; the g4 is lossy only in not
+  distinguishing chain from name syntactically (a count of 1 versus 2+).
 
 ## Considered options
 

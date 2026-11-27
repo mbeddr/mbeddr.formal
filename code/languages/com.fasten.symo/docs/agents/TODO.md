@@ -1862,6 +1862,17 @@ discussion. Each item says which lesson is blocked or affected.
   Regression test: `_052_BodiedUsageSubsetsInheritedScope` (scope tests; connection `chain :> links`
   with `links` inherited from `Link`; expected set = inherited `bandwidth`, `label`, `links` plus the
   owner's own `latency`). Mutation-checked: pointing the branch at `inheritableScope` makes it fail.
+* Phase 1 survey for ADR 0030 (2026-11-27, partial): concepts whose structure still holds `SysMLv2UsageRef`
+  (checked via concept details): `SysMLv2PerformActionUsage.performed`, `SysMLv2ExhibitStateUsage.exhibited`,
+  `SysMLv2IncludeUseCaseUsage.included`, `SysMLv2SatisfyRequirementUsage.satisfied`,
+  `SysMLv2FramedConcernUsage.referenced`, `SysMLv2RequirementConstraintUsage.referenced`,
+  `SysMLv2RequirementVerificationUsage.referenced` (all `0..n`), `SysMLv2ConnectorEnd.chain` and
+  `SysMLv2FeatureChainEnd.chain` (`1..n`). `SysMLv2AcceptActionUsage` payload/receiver are
+  `SysMLv2ReferenceUsage` children, not refs (out of scope). The repository holds 1351 `SysMLv2UsageRef`
+  instances in total. Not yet surveyed: bind / succession / flow / interface ends and other concepts that
+  may hold a `SysMLv2UsageRef` (the broad concept search was truncated at 50 results); the grammar quotes
+  in ADR 0030 are verified against the KEBNF and the g4 files (PDF not opened); the `types` slots (spec:
+  `OwnedFeatureTyping` also takes a chain) and the `FeatureChaining` modelling question are open.
 * Open (decided 2026-11-24: postponed): the remaining `SysMLv2UsageRef` slots (`performed`, `exhibited`,
   `included`, `satisfied`, `referenced` x3, `SysMLv2ConnectorEnd.chain`, `SysMLv2FeatureChainEnd.chain`) hold
   dotted feature chains (`a.b.c`) as one sibling ref per feature (`UsageReferencePolicy.appendChain`;
