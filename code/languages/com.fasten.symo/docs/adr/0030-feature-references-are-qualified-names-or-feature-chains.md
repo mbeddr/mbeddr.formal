@@ -160,6 +160,14 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
    available in child nodes) resolves all text elements in order. Editor test `_132`, mutation-checked.
    Phase 4 complete.*
 5. **Importer.** Text-only chains from the importer, round trip, importer tests.
+   *Status: `SysMLv2ImportFeatures.newFeatureRef` returns a `SysMLv2FeatureChain` of text-only
+   `SysMLv2QualifiedName`s when the text has an unquoted `.` (`UsageReferencePolicy.isChainText`, elements from
+   `chainTexts`; `::` stays inside an element, quoted dots do not split); anything else stays a QUR. Tests
+   `_140_FeatureChainImportTest` (importer suite): `testImportChainSubsetsIsTextOnly` (structure, mutation-checked:
+   without the branch it fails), roundtrip with `:>`, `:>>` plus `P::car.wheel`, and a quoted dot
+   (`car.'v1.0'`). The roundtrip tests alone do not prove a chain was built (a QUR with dotted text prints the
+   same), the structural test does. The expected fixture carries the checker's "Unresolved reference" warnings
+   for the text-only elements by design; the intention `ResolveFeatureChainText` resolves them. Phase 5 complete.*
 6. **Widen and migrate, slot group by slot group.** (a) `subsets` / `redefines` / `references` / metadata
    accept chains (widen to `ISysMLv2FeatureRef`, nothing to convert; (a) is structurally and scope-wise
    done 2026-11-27, uncommitted until cross-check: the four links point at `ISysMLv2FeatureRef`,
