@@ -39298,5 +39298,95 @@
       </node>
     </node>
   </node>
+  <node concept="1lH9Xt" id="7Ay_afnTdUf">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_052_BodiedUsageSubsetsInheritedScope" />
+    <node concept="1qefOq" id="7Ay_afnTdUg" role="1SKRRt">
+      <node concept="2h0jOr" id="7Ay_afnTdUh" role="1qenE9">
+        <property role="TrG5h" value="_050_AttributeRedefineScope_file" />
+        <node concept="3Z9vzX" id="7Ay_afnTdUi" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="8EhVW" id="7Ay_afnTdUj" role="3Z9vGx">
+            <property role="TrG5h" value="Rate" />
+          </node>
+          <node concept="3ZUotO" id="7Ay_afnTdUk" role="3Z9vGx">
+            <property role="TrG5h" value="Link" />
+            <node concept="8EhU9" id="7Ay_afnTdUl" role="3w00ZY">
+              <property role="TrG5h" value="bandwidth" />
+              <node concept="8EhVB" id="7Ay_afnTdUm" role="8EhU5">
+                <node concept="AsIwX" id="7Ay_afnTdUn" role="2_tBl3">
+                  <node concept="AsIwU" id="7Ay_afnTdUo" role="AsIwY">
+                    <ref role="AsIwW" node="7Ay_afnTdUj" resolve="Rate" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="7Ay_afnTdUp" role="3w00ZY">
+              <property role="TrG5h" value="label" />
+              <node concept="1_WVX6" id="7Ay_afnTdUq" role="2gbwqI">
+                <property role="1_WVXG" value="&quot;x&quot;" />
+              </node>
+            </node>
+            <node concept="2uUmlE" id="7Ay_afnTfLf" role="3w00ZY">
+              <property role="TrG5h" value="links" />
+              <node concept="2uUmlD" id="7Ay_afnTfLg" role="2uUmly">
+                <node concept="3wdj9f" id="7Ay_afnTfLh" role="2uUmlA" />
+              </node>
+              <node concept="2uUmlD" id="7Ay_afnTfLi" role="2uUmlz">
+                <node concept="3wdj9f" id="7Ay_afnTfLj" role="2uUmlA" />
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="7Ay_afnTdUr" role="3Z9vGx">
+            <property role="TrG5h" value="Wifi" />
+            <node concept="8CKM2" id="7Ay_afnTdUs" role="3w00Zx">
+              <node concept="AsIwX" id="7Ay_afnTdUt" role="1MHwYB">
+                <node concept="AsIwU" id="7Ay_afnTdUu" role="AsIwY">
+                  <ref role="AsIwW" node="7Ay_afnTdUk" resolve="Link" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="7Ay_afnTdUB" role="3w00ZY">
+              <property role="TrG5h" value="latency" />
+              <node concept="1_WVX6" id="7Ay_afnTdUC" role="2gbwqI">
+                <property role="1_WVXG" value="5" />
+              </node>
+            </node>
+            <node concept="2uUmlE" id="7Ay_afnTfLk" role="3w00ZY">
+              <property role="TrG5h" value="chain" />
+              <node concept="2uUmlD" id="7Ay_afnTfLl" role="2uUmly">
+                <node concept="3wdj9f" id="7Ay_afnTfLm" role="2uUmlA" />
+              </node>
+              <node concept="2uUmlD" id="7Ay_afnTfLn" role="2uUmlz">
+                <node concept="3wdj9f" id="7Ay_afnTfLo" role="2uUmlA" />
+              </node>
+              <node concept="fooMJ" id="7Ay_afnTdUx" role="3wdj9c">
+                <node concept="AsIwX" id="7Ay_afnTdUy" role="fooMH">
+                  <node concept="AsIwU" id="7Ay_afnTdUz" role="AsIwY">
+                    <ref role="AsIwW" node="7Ay_afnTfLf" resolve="links" />
+                    <node concept="2rqxmr" id="7Ay_afnTdU$" role="lGtFl">
+                      <ref role="1BTHP0" node="7Ay_afnTfLf" resolve="links" />
+                      <node concept="3KTrbX" id="7Ay_afnTdU_" role="3KTr4d">
+                        <ref role="3AHY9a" node="7Ay_afnTdUl" resolve="bandwidth" />
+                      </node>
+                      <node concept="3KTrbX" id="7Ay_afnTdUA" role="3KTr4d">
+                        <ref role="3AHY9a" node="7Ay_afnTdUp" resolve="label" />
+                      </node>
+                      <node concept="3KTrbX" id="7Ay_afnUB5Y" role="3KTr4d">
+                        <ref role="3AHY9a" node="7Ay_afnTdUB" resolve="latency" />
+                      </node>
+                      <node concept="3KTrbX" id="7Ay_afnUB5X" role="3KTr4d">
+                        <ref role="3AHY9a" node="7Ay_afnTfLf" resolve="links" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
