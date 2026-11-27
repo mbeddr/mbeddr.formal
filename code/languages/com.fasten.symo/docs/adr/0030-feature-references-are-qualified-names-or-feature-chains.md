@@ -117,8 +117,13 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
   (test annotations) and must restore them (see the gotchas file).
 * Not covered and to be surveyed in phase 1: interface ends, binding / succession ends, flow ends
   (spec: `FlowEndSubsetting` prefix chain `a.b.`), `exhibited` / `included` child roles, `VariantReference`.
-* Open: should the chain also be modelled with explicit `FeatureChaining` elements (metamodel fidelity)
-  or only as an ordered list of names (text fidelity)? Decide in phase 1; the list form is assumed here.
+* Decided (2026-11-27): the chain is an ordered list of `SysMLv2QualifiedName` elements (option L), not
+  explicit `FeatureChaining` nodes. If KerML `chains` declarations are ever mirrored (`feature f chains a;`
+  allows a single `OwnedFeatureChaining`), each list element can become a thin `SysMLv2FeatureChaining`
+  wrapper around the same `SysMLv2QualifiedName` child.
+* Decided (2026-11-27): the `types` slots (`OwnedFeatureTyping` also takes a chain, e.g. `part s : c.wheel`,
+  a usage typed by a feature) stay out of this ADR. Known gap, to be revisited after phase 6 works for the
+  usage slots. Definitions nested in definitions are reached with `::` (`Wheel::Sensor`), not a chain.
 
 ## Phased plan
 
@@ -126,7 +131,9 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
    `SysMLv2UsageRef` or chain, including interface / binding / succession / flow ends; confirm the
    `FeatureChaining` question. Output: slot table in the project TODO.
 2. **Structure.** Add `SysMLv2FeatureChain` and make it implement `ISysMLv2FeatureRef`; no slot changes.
-   Rebuild the language (structure chain in the workflow skill).
+   Rebuild the language (structure chain in the workflow skill). Done 2026-11-27: concept with child `elements`
+   (1..n; the two-element minimum is a checking rule in phase 3), `SysMLv2FeatureChain_Behavior` implements the
+   four `ISysMLv2Ref` methods as `return null` stubs, to be filled in phase 3.
 3. **Scoping and checking.** Chain resolution (decision 3) in behavior/constraints, with `ScopesTest`
    cases (first element lexical, later elements in the previous type's features, qualified elements,
    wrong kind) and checking tests; mutation-check each.
