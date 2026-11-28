@@ -1885,6 +1885,10 @@ discussion. Each item says which lesson is blocked or affected.
   separators in `SysMLv2QualifiedName` (mixed `Pkg::a.b`), or keeping `UsageRef` as the chain-segment
   concept. The target-role kind checks of `UsageReferencePolicy` would be rebuilt for QUR. Until
   decided, `SysMLv2UsageRef` is not deprecated.
+  *Update (2026-11-28): decided by ADR 0030 (feature chains of qualified names). After the 6b/6c data
+  migration `SysMLv2UsageRef` (with `usage` and `usageName`) and the `chain` links of
+  `SysMLv2ConnectorEnd` / `SysMLv2FeatureChainEnd` are annotated deprecated since 2026-11-28 (ADR 0007);
+  removal follows in 6c step (d) (`chain`) and phase 7 (`SysMLv2UsageRef`).*
 * Resolved (2026-11-24): the editor suite is green (76 tests). `_106_CalcRef_ResolveQualifiedText` was a
   duplicate-roots fixture problem, `_300_Expressions_ReplaceLiteralWithFeatureReference` was ambiguous
   completion between the two wrap menus (see ADR 0026 section above and the gotchas file). Mutation
