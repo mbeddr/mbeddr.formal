@@ -278,9 +278,12 @@
         <node concept="38pZS" id="QOfrm8STm" role="66U86">
           <property role="TrG5h" value="massObjective" />
           <node concept="3TIFET" id="QOfrm8STn" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrm8STo" role="3TIFEy">
-              <property role="3wdj9b" value="maxMassReq" />
-              <ref role="3wdj98" node="QOfrm8SSY" resolve="maxMassReq" />
+            <node concept="fooMJ" id="5LhAU6DfUi3" role="3TIFEy">
+              <node concept="AsIwX" id="5LhAU6DfUi1" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUi2" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8SSY" resolve="maxMassReq" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -387,9 +390,12 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8STP" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8STQ" role="3v7bcx">
-            <property role="3wdj9b" value="maxMassReq" />
-            <ref role="3wdj98" node="QOfrm8SSY" resolve="maxMassReq" />
+          <node concept="fooMJ" id="5LhAU6DfUe6" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUe4" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUe5" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SSY" resolve="maxMassReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrm8STR" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrm8STS" role="3hppFZ">
@@ -658,9 +664,12 @@
         <node concept="38pZS" id="QOfrm8SV0" role="66U86">
           <property role="TrG5h" value="flightTimeObjective" />
           <node concept="3TIFET" id="QOfrm8SV1" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrm8SV2" role="3TIFEy">
-              <property role="3wdj9b" value="minFlightTimeReq" />
-              <ref role="3wdj98" node="QOfrm8SUN" resolve="minFlightTimeReq" />
+            <node concept="fooMJ" id="5LhAU6DfUia" role="3TIFEy">
+              <node concept="AsIwX" id="5LhAU6DfUi8" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUi9" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8SUN" resolve="minFlightTimeReq" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -721,9 +730,12 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8SVk" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8SVl" role="3v7bcx">
-            <property role="3wdj9b" value="minFlightTimeReq" />
-            <ref role="3wdj98" node="QOfrm8SUN" resolve="minFlightTimeReq" />
+          <node concept="fooMJ" id="5LhAU6DfUed" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUeb" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUec" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8SUN" resolve="minFlightTimeReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrm8SVm" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrm8SVn" role="3hppFZ">

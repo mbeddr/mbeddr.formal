@@ -450,9 +450,12 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8z9J" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8z9K" role="3v7bcx">
-            <property role="3wdj9b" value="cameraMassReq" />
-            <ref role="3wdj98" node="QOfrm8z8W" resolve="cameraMassReq" />
+          <node concept="fooMJ" id="5LhAU6DfUfj" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUfh" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUfi" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8z8W" resolve="cameraMassReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrm8z9L" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrm8z9M" role="3hppFZ">
@@ -771,9 +774,12 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8zbe" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm8zbf" role="3v7bcx">
-            <property role="3wdj9b" value="gimbalMassReq" />
-            <ref role="3wdj98" node="QOfrm8zaH" resolve="gimbalMassReq" />
+          <node concept="fooMJ" id="5LhAU6DfUfq" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUfo" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUfp" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8zaH" resolve="gimbalMassReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrm8zbg" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrm8zbh" role="3hppFZ">

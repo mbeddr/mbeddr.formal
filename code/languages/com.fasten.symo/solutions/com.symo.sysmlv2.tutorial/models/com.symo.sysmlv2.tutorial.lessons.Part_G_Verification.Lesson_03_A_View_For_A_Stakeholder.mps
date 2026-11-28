@@ -22,6 +22,9 @@
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -69,10 +72,6 @@
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -213,9 +212,12 @@
         <node concept="38pZS" id="QOfrm7MFN" role="66U86">
           <property role="TrG5h" value="massObjective" />
           <node concept="3TIFET" id="QOfrm7MFO" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrm7MFP" role="3TIFEy">
-              <property role="3wdj9b" value="maxMassReq" />
-              <ref role="3wdj98" node="QOfrm7MFG" resolve="maxMassReq" />
+            <node concept="fooMJ" id="5LhAU6DfUio" role="3TIFEy">
+              <node concept="AsIwX" id="5LhAU6DfUim" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUin" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm7MFG" resolve="maxMassReq" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -306,9 +308,12 @@
       <node concept="66VRG" id="QOfrm7MGe" role="3Z9vGx">
         <property role="TrG5h" value="RequirementsView" />
         <node concept="3v7bcZ" id="QOfrm7MGf" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm7MGg" role="3v7bcx">
-            <property role="3wdj9b" value="certification" />
-            <ref role="3wdj98" node="QOfrm7MG4" resolve="certification" />
+          <node concept="fooMJ" id="5LhAU6DfUek" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUei" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUej" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MG4" resolve="certification" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -431,9 +436,12 @@
       <node concept="66VRG" id="QOfrm7MGP" role="3Z9vGx">
         <property role="TrG5h" value="VerificationView" />
         <node concept="3v7bcZ" id="QOfrm7MGQ" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrm7MGR" role="3v7bcx">
-            <property role="3wdj9b" value="test" />
-            <ref role="3wdj98" node="QOfrm7MGM" resolve="test" />
+          <node concept="fooMJ" id="5LhAU6DfUer" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUep" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUeq" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm7MGM" resolve="test" />
+              </node>
+            </node>
           </node>
         </node>
       </node>

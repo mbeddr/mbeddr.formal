@@ -253,9 +253,12 @@
         <node concept="38pZS" id="QOfrkkSsz" role="66U86">
           <property role="TrG5h" value="massObjective" />
           <node concept="3TIFET" id="QOfrkkSs$" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrkkSs_" role="3TIFEy">
-              <property role="3wdj9b" value="maxMassReq" />
-              <ref role="3wdj98" node="QOfrkkSsk" resolve="maxMassReq" />
+            <node concept="fooMJ" id="5LhAU6DfUh5" role="3TIFEy">
+              <node concept="AsIwX" id="5LhAU6DfUh3" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUh4" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrkkSsk" resolve="maxMassReq" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -360,15 +363,21 @@
         <node concept="38pZS" id="QOfrkkSt1" role="66U86">
           <property role="TrG5h" value="fieldObjective" />
           <node concept="3TIFET" id="QOfrkkSt2" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrkkSt3" role="3TIFEy">
-              <property role="3wdj9b" value="maxMassReq" />
-              <ref role="3wdj98" node="QOfrkkSsk" resolve="maxMassReq" />
+            <node concept="fooMJ" id="5LhAU6DfUhc" role="3TIFEy">
+              <node concept="AsIwX" id="5LhAU6DfUha" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUhb" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrkkSsk" resolve="maxMassReq" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="3TIFET" id="QOfrkkSt4" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrkkSt5" role="3TIFEy">
-              <property role="3wdj9b" value="minFlightTimeReq" />
-              <ref role="3wdj98" node="QOfrkkSsn" resolve="minFlightTimeReq" />
+            <node concept="fooMJ" id="5LhAU6DfUhj" role="3TIFEy">
+              <node concept="AsIwX" id="5LhAU6DfUhh" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUhi" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrkkSsn" resolve="minFlightTimeReq" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -571,9 +580,12 @@
         <node concept="38pZS" id="QOfrkkStW" role="66U86">
           <property role="TrG5h" value="flightTimeObjective" />
           <node concept="3TIFET" id="QOfrkkStX" role="SPUDq">
-            <node concept="3wdj9f" id="QOfrkkStY" role="3TIFEy">
-              <property role="3wdj9b" value="minFlightTimeReq" />
-              <ref role="3wdj98" node="QOfrkkStP" resolve="minFlightTimeReq" />
+            <node concept="fooMJ" id="5LhAU6DfUhq" role="3TIFEy">
+              <node concept="AsIwX" id="5LhAU6DfUho" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUhp" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrkkStP" resolve="minFlightTimeReq" />
+                </node>
+              </node>
             </node>
           </node>
         </node>

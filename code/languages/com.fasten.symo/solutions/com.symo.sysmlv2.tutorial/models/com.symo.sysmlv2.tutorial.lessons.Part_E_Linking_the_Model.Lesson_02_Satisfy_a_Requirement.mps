@@ -82,7 +82,6 @@
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
         <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
@@ -311,9 +310,12 @@
         </node>
         <node concept="3v7bcZ" id="QOfrfCNQ0" role="3w00ZY">
           <property role="TrG5h" value="b" />
-          <node concept="3wdj9f" id="QOfrfCNQ1" role="3v7bcx">
-            <property role="3wdj9b" value="takeOffMassReq" />
-            <ref role="3wdj98" node="QOfrfCNPL" resolve="takeOffMassReq" />
+          <node concept="fooMJ" id="5LhAU6DfUey" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUew" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUex" role="AsIwY">
+                <ref role="AsIwW" node="QOfrfCNPL" resolve="takeOffMassReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrhkLPH" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrhkLPI" role="3hppFZ">
@@ -322,9 +324,12 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrfCNQ3" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrfCNQ4" role="3v7bcx">
-            <property role="3wdj9b" value="flightTimeReq" />
-            <ref role="3wdj98" node="QOfrfCNPO" resolve="flightTimeReq" />
+          <node concept="fooMJ" id="5LhAU6DfUeD" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUeB" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUeC" role="AsIwY">
+                <ref role="AsIwW" node="QOfrfCNPO" resolve="flightTimeReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrhkM0W" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrhkM0X" role="3hppFZ">
@@ -364,9 +369,12 @@
             </node>
           </node>
           <node concept="3v7bcZ" id="QOfrfCNQf" role="8GFem">
-            <node concept="3wdj9f" id="QOfrfCNQg" role="3v7bcx">
-              <property role="3wdj9b" value="takeOffMassReq" />
-              <ref role="3wdj98" node="QOfrfCNPL" resolve="takeOffMassReq" />
+            <node concept="fooMJ" id="5LhAU6DfUeK" role="3v7bcx">
+              <node concept="AsIwX" id="5LhAU6DfUeI" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6DfUeJ" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNPL" resolve="takeOffMassReq" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -383,9 +391,12 @@
         <node concept="3v7bcZ" id="QOfrfCNQk" role="3w00ZY">
           <property role="3v7bcz" value="true" />
           <property role="SPUDj" value="true" />
-          <node concept="3wdj9f" id="QOfrfCNQl" role="3v7bcx">
-            <property role="3wdj9b" value="takeOffMassReq" />
-            <ref role="3wdj98" node="QOfrfCNPL" resolve="takeOffMassReq" />
+          <node concept="fooMJ" id="5LhAU6DfUeR" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUeP" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUeQ" role="AsIwY">
+                <ref role="AsIwW" node="QOfrfCNPL" resolve="takeOffMassReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkCy" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrjQkCz" role="3hppFZ">
@@ -859,9 +870,12 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrfCNSn" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrfCNSo" role="3v7bcx">
-            <property role="3wdj9b" value="cameraMassReq" />
-            <ref role="3wdj98" node="QOfrfCNSa" resolve="cameraMassReq" />
+          <node concept="fooMJ" id="5LhAU6DfUeY" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUeW" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUeX" role="AsIwY">
+                <ref role="AsIwW" node="QOfrfCNSa" resolve="cameraMassReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkDa" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrjQkDb" role="3hppFZ">
@@ -870,9 +884,12 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrfCNSq" role="3w00ZY">
-          <node concept="3wdj9f" id="QOfrfCNSr" role="3v7bcx">
-            <property role="3wdj9b" value="exposureReq" />
-            <ref role="3wdj98" node="QOfrfCNSd" resolve="exposureReq" />
+          <node concept="fooMJ" id="5LhAU6DfUf5" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUf3" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUf4" role="AsIwY">
+                <ref role="AsIwW" node="QOfrfCNSd" resolve="exposureReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkDK" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrjQkDL" role="3hppFZ">
@@ -886,9 +903,12 @@
         <node concept="3v7bcZ" id="QOfrfCNSt" role="3w00ZY">
           <property role="3v7bcz" value="true" />
           <property role="SPUDj" value="true" />
-          <node concept="3wdj9f" id="QOfrfCNSu" role="3v7bcx">
-            <property role="3wdj9b" value="cameraMassReq" />
-            <ref role="3wdj98" node="QOfrfCNSa" resolve="cameraMassReq" />
+          <node concept="fooMJ" id="5LhAU6DfUfc" role="3v7bcx">
+            <node concept="AsIwX" id="5LhAU6DfUfa" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUfb" role="AsIwY">
+                <ref role="AsIwW" node="QOfrfCNSa" resolve="cameraMassReq" />
+              </node>
+            </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkDN" role="3v7bcw">
             <node concept="3wdj9f" id="QOfrjQkDO" role="3hppFZ">
