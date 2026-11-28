@@ -12,6 +12,20 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `parse_java_and_insert` in behavior methods: wrong call concepts and a deprecated property (2026-11-28)
+
+* A call to a sibling method of the same behavior comes out of the parser as a BaseLanguage
+  `LocalMethodCall`, which does not resolve there. Replace it with a `LocalBehaviorMethodCall` blueprint
+  (`jetbrains.mps.lang.behavior`).
+* There is no `StaticConceptMethodCall` concept. A call to a static behavior method is a `DotExpression`
+  with a `ConceptIdRefExpression` operand (`concept/C/`) and a `Node_ConceptMethodCall` operation. Build it
+  as a blueprint.
+* The parser sets the deprecated `shortDescription` property on local variable declarations, and the
+  model checker reports it as deprecated. Clear it with `SET PROPERTY [[ref, "shortDescription", null]]`.
+* The nullability checker warns about a call on a value that may be null, such as
+  `n.getParent().isInstanceOf(...)`. A guard on the expression does not silence it. Store the value in a
+  local variable, check that variable for null, then use it.
+
 ## Side transforms on inline ref cells, mid-test intentions, editor blueprint shapes, MAKE failing in distribution generators (2026-11-28)
 
 * A transformation-menu item at the `AFTER` location, or a `RIGHT` side transform, did not fire on an

@@ -1892,6 +1892,18 @@ discussion. Each item says which lesson is blocked or affected.
   `a.b` in calculations, 108 nodes in the tutorial, sandbox and editor tests) still holds sibling
   `UsageRef`s, and the editor and importer still create them. That slot needs its own migration group
   before phase 7 can deprecate and remove `SysMLv2UsageRef`.*
+  *Update (2026-11-28, `652d65e8`): done by ADR 0030 group (d), option A. An expression reference has one
+  `referent`, and `a.b` is a `SysMLv2FeatureChainExpression`. A project-wide instance search finds no
+  `SysMLv2UsageRef` any more. Next: phase 7 (remove the concept).*
+* Open (2026-11-28), follow-ups from ADR 0030 group (d):
+  * No scope test yet for the target of a `SysMLv2FeatureChainExpression`, which resolves in the context
+    of the operand's result.
+  * No structural importer test for expression references. Add one with an expected `TestNode` fixture
+    and `de.itemis.mps.compare`.
+  * A `SysMLv2FeatureChain` is accepted as `referent` of any feature reference expression, while the
+    spec allows a chain only in the satisfy subject. Consider a constraint.
+  * The default substitute menus of `SysMLv2QualifiedUsageRef` and `SysMLv2FeatureReferenceExpression`
+    are deprecated `SubstituteMenu_Default` roots. Migrate them.
 * Resolved (2026-11-24): the editor suite is green (76 tests). `_106_CalcRef_ResolveQualifiedText` was a
   duplicate-roots fixture problem, `_300_Expressions_ReplaceLiteralWithFeatureReference` was ambiguous
   completion between the two wrap menus (see ADR 0026 section above and the gotchas file). Mutation

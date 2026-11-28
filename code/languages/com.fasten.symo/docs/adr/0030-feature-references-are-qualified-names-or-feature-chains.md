@@ -221,7 +221,43 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
    * *Suites after step (e) and `_107`: importer 496, scope 148, checking 285, editor 83, all green.*
    * *Before phase 7: `SysMLv2FeatureReferenceExpression.segments` (expression references, 108 nodes) still
      holds sibling `SysMLv2UsageRef`s and needs its own migration group, so `SysMLv2UsageRef` is not
-     deprecated yet (project TODO).*
+     deprecated yet (project TODO). Done by group (d) below.*
+
+   *Status (d), expression references (option A, 2026-11-28, `652d65e8`): expressions follow the KerML
+   abstract syntax instead of a list of sibling segments.*
+   * *`SysMLv2FeatureReferenceExpression` has one `referent` (`ISysMLv2FeatureRef`): a qualified usage
+     reference, or a `SysMLv2FeatureChain` where the spec allows a chain (the satisfy subject).*
+   * *`a.b` in an expression is a `SysMLv2FeatureChainExpression` (KerML `FeatureChainExpression`): the
+     operand is a primary expression, the target a qualified name resolved in the context of the
+     operand's result.*
+   * *The importer, textGen, typesystem, sandbox, tutorial lessons and tests were migrated. After the
+     migration a project-wide instance search finds no `SysMLv2UsageRef`, which unblocks phase 7.*
+   * *Library: the text-only redefinition targets in `Requirements` and `Views` are bound.
+     `NamespaceInheritance.redefined` falls back to KerML's implicit parameter redefinition (test `_324`
+     `NrParams`).*
+
+   *Editor completion for option A. All of it lives in the `SysMLv2QualifiedName` behavior, so the menus
+   stay thin:*
+   * *`slotKind(child)` answers the kind a segment must resolve to, and `kindScope(child, kind)` answers
+     the matching scope. `prefixCandidates` / `segmentPrefixes` list the namespaces (packages, definitions)
+     that can come before the segment.*
+   * *A plain name typed in an expression slot gives a feature reference with a bound segment. The
+     default substitute menu of the qualified usage reference creates it through
+     `FeatureRefPolicy.newEmptyFeatureRef()`. Editor test `_300`; mutation evidence: with the feature
+     reference action's `can substitute` and `yieldsToStrict` forced to `false`, `_300` fails and so do the
+     connector-end tests `_100`, `_110`, `_130`, `_160` and `_170`.*
+   * *While a segment is typed, namespaces are offered as `Name::` prefixes
+     (`SysMLv2QualifiedNameSegment_SubstituteMenu`). Choosing one inserts a bound prefix segment before the
+     current one and leaves a fresh empty segment for the rest. Editor test `_310`; mutation evidence: with
+     `offersPrefix` forced to `false`, only `_310` fails.*
+   * *A prefix yields to an exact usage match. `offersPrefix` hides `Gearbox::` when the typed text
+     equals a usage name in the slot's scope (`yieldsToStrict`, case-insensitive). Without it, `gearbox`
+     in a connector end was completed to the definition `Gearbox`. With `strictly` set, `offersPrefix`
+     accepts only the exact `Name::` text. This is interactive completion only; text resolution is
+     unchanged.*
+   * *Suites after (d): importer 494, scope 148, checking 284, editor 83, all green. (The counts 496 and
+     285 recorded for step (e) are probably miscounts: the previous run logs list the same 494 and 284
+     tests.)*
 7. **Retire.** Remove the sibling-chain encoding and deprecate `SysMLv2UsageRef`; update ADR 0029
    (its open point) and the project TODO.
 
