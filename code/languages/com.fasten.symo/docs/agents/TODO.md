@@ -1925,3 +1925,19 @@ discussion. Each item says which lesson is blocked or affected.
   Options to decide: resolve the text-only redefinition targets in the library (it is imported, so
   probably via the importer), or make the ambiguity check treat a text-only `:>>` whose last name matches
   as hiding; re-import or migrate the `Views` subject.
+  *Resolved (2026-11-28):*
+  - *`Requirements`: the two text-only targets (`assumptions`, `constraints :>> RequirementConstraintCheck::…`)
+    were bound in the library; the `subrequirements` subsetting now points at `RequirementCheck::constraints`
+    (the inherited one is hidden once the redefinition resolves).*
+  - *`Actions`: not a text-only problem. `ForLoopAction::body` has no explicit `:>>`; KerML
+    `checkFeatureParameterRedefinition` makes a Behavior/Step parameter without explicit redefinitions
+    implicitly redefine the parameter at the same position in each Behavior/Step supertype (result parameter
+    excluded). `NamespaceInheritance.redefined` now falls back to `implicitlyRedefined` when a member has no
+    explicit redefinitions. Test: `_324_NameResolutionChecks` package `NrParams` (mutation-checked: without
+    the fallback the error-messages check fails with `[ambiguous-name] 'body'`).*
+  - *`Views`: the subject is now a `SysMLv2FeatureReferenceExpression` with a text-only `that`.*
+  - *All 61 roots re-checked, no non-accepted errors; the four suites are green (checking 285, scope 148,
+    importer 496, editor 83).*
+  - *Still open (importer): the importer leaves resolvable qualified redefinition targets text-only (also
+    `RequirementCheck::subj` in `Views`) and emitted a plain-text expression for `that`. Re-importing the
+    library would bring both problems back until the importer is fixed.*
