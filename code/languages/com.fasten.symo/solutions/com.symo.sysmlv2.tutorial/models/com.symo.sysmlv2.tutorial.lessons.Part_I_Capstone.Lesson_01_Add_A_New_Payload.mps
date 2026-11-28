@@ -31,11 +31,12 @@
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
       </concept>
-      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD">
-        <child id="717440187291777386" name="chain" index="2uUmlA" />
-      </concept>
+      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
+      </concept>
+      <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
+        <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -70,6 +71,9 @@
       </concept>
       <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
         <property id="284754763133676347" name="expressionText" index="3bnkR9" />
+      </concept>
+      <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
+        <child id="3407750889245047224" name="reference" index="3rczFo" />
       </concept>
       <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
         <child id="8400219580107005971" name="subject" index="3v7bcw" />
@@ -388,23 +392,31 @@
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="videoLink" />
           <node concept="2uUmlD" id="QOfrm8z9p" role="2uUmly">
-            <node concept="3wdj9f" id="QOfrm8z9q" role="2uUmlA">
-              <property role="3wdj9b" value="camera" />
-              <ref role="3wdj98" node="QOfrm8z9m" resolve="camera" />
-            </node>
-            <node concept="3wdj9f" id="QOfrm8z9r" role="2uUmlA">
-              <property role="3wdj9b" value="videoOut" />
-              <ref role="3wdj98" node="QOfrm8z9g" resolve="videoOut" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fjv" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fjw" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjx" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8z9m" resolve="camera" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fjy" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjz" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8z9g" resolve="videoOut" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="2uUmlD" id="QOfrm8z9s" role="2uUmlz">
-            <node concept="3wdj9f" id="QOfrm8z9t" role="2uUmlA">
-              <property role="3wdj9b" value="avionics" />
-              <ref role="3wdj98" node="QOfrm8z8C" resolve="avionics" />
-            </node>
-            <node concept="3wdj9f" id="QOfrm8z9u" role="2uUmlA">
-              <property role="3wdj9b" value="videoIn" />
-              <ref role="3wdj98" node="QOfrm8z8x" resolve="videoIn" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fj$" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fj_" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjA" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8z8C" resolve="avionics" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fjB" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjC" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8z8x" resolve="videoIn" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -740,23 +752,31 @@
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="gimbalLink" />
           <node concept="2uUmlD" id="QOfrm8zaZ" role="2uUmly">
-            <node concept="3wdj9f" id="QOfrm8zb0" role="2uUmlA">
-              <property role="3wdj9b" value="gimbal" />
-              <ref role="3wdj98" node="QOfrm8zaW" resolve="gimbal" />
-            </node>
-            <node concept="3wdj9f" id="QOfrm8zb1" role="2uUmlA">
-              <property role="3wdj9b" value="control" />
-              <ref role="3wdj98" node="QOfrm8zaQ" resolve="control" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fjD" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fjE" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjF" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8zaW" resolve="gimbal" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fjG" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjH" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8zaQ" resolve="control" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="2uUmlD" id="QOfrm8zb2" role="2uUmlz">
-            <node concept="3wdj9f" id="QOfrm8zb3" role="2uUmlA">
-              <property role="3wdj9b" value="avionics" />
-              <ref role="3wdj98" node="QOfrm8zaw" resolve="avionics" />
-            </node>
-            <node concept="3wdj9f" id="QOfrm8zb4" role="2uUmlA">
-              <property role="3wdj9b" value="gimbalControl" />
-              <ref role="3wdj98" node="QOfrm8zap" resolve="gimbalControl" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fjI" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fjJ" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjK" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8zaw" resolve="avionics" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fjL" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fjM" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8zap" resolve="gimbalControl" />
+                </node>
+              </node>
             </node>
           </node>
         </node>

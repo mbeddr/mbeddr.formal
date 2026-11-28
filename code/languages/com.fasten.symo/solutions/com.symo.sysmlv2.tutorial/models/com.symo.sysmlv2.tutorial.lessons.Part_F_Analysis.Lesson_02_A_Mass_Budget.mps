@@ -25,6 +25,9 @@
       </concept>
       <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
       <concept id="4376090928952104928" name="com.symo.sysmlv2.baselan.structure.SysMLv2BindingUsage" flags="ng" index="2ghixz" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
@@ -33,8 +36,9 @@
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
       </concept>
-      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD">
-        <child id="717440187291777386" name="chain" index="2uUmlA" />
+      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
+      <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
+        <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -69,6 +73,9 @@
       <concept id="15429407285242330" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedCalcRef" flags="ng" index="3koz$G">
         <child id="15429407285242332" name="qualifiedName" index="3koz$E" />
         <child id="15429407285242333" name="arguments" index="3koz$F" />
+      </concept>
+      <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
+        <child id="3407750889245047224" name="reference" index="3rczFo" />
       </concept>
       <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
@@ -610,38 +617,52 @@
         <node concept="2ghixz" id="4WRUqFfWiem" role="3w00ZY">
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="2uUmlD" id="4WRUqFfWier" role="2uUmly">
-            <node concept="3wdj9f" id="4WRUqFfWies" role="2uUmlA">
-              <property role="3wdj9b" value="takeOffMass" />
-              <ref role="3wdj98" node="QOfrlWmdI" resolve="takeOffMass" />
+            <node concept="fooMJ" id="2XaKQ3Q9fJP" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fJN" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fJO" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmdI" resolve="takeOffMass" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="2uUmlD" id="4WRUqFfWiet" role="2uUmlz">
-            <node concept="3wdj9f" id="4WRUqFfWieu" role="2uUmlA">
-              <property role="3wdj9b" value="massWithinBudget" />
-              <ref role="3wdj98" node="QOfrlWmex" resolve="massWithinBudget" />
-            </node>
-            <node concept="3wdj9f" id="4WRUqFfWiev" role="2uUmlA">
-              <property role="3wdj9b" value="totalMass" />
-              <ref role="3wdj98" node="QOfrlWme6" resolve="totalMass" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fJT" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fJU" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fJV" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmex" resolve="massWithinBudget" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fJW" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fJX" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWme6" resolve="totalMass" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
         <node concept="2ghixz" id="4WRUqFfWiew" role="3w00ZY">
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="2uUmlD" id="4WRUqFfWie_" role="2uUmly">
-            <node concept="3wdj9f" id="4WRUqFfWieA" role="2uUmlA">
-              <property role="3wdj9b" value="massLimit" />
-              <ref role="3wdj98" node="QOfrlWmet" resolve="massLimit" />
+            <node concept="fooMJ" id="2XaKQ3Q9fK1" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fJZ" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fK0" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmet" resolve="massLimit" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="2uUmlD" id="4WRUqFfWieB" role="2uUmlz">
-            <node concept="3wdj9f" id="4WRUqFfWieC" role="2uUmlA">
-              <property role="3wdj9b" value="massWithinBudget" />
-              <ref role="3wdj98" node="QOfrlWmex" resolve="massWithinBudget" />
-            </node>
-            <node concept="3wdj9f" id="4WRUqFfWieD" role="2uUmlA">
-              <property role="3wdj9b" value="limit" />
-              <ref role="3wdj98" node="QOfrlWmea" resolve="limit" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fK5" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fK6" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fK7" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmex" resolve="massWithinBudget" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fK8" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fK9" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmea" resolve="limit" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -1176,38 +1197,52 @@
         <node concept="2ghixz" id="4WRUqFfWieE" role="3w00ZY">
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="2uUmlD" id="4WRUqFfWieJ" role="2uUmly">
-            <node concept="3wdj9f" id="4WRUqFfWieK" role="2uUmlA">
-              <property role="3wdj9b" value="range" />
-              <ref role="3wdj98" node="QOfrlWmgI" resolve="range" />
+            <node concept="fooMJ" id="2XaKQ3Q9fKd" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fKb" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fKc" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmgI" resolve="range" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="2uUmlD" id="4WRUqFfWieL" role="2uUmlz">
-            <node concept="3wdj9f" id="4WRUqFfWieM" role="2uUmlA">
-              <property role="3wdj9b" value="rangeWithinBudget" />
-              <ref role="3wdj98" node="QOfrlWmgX" resolve="rangeWithinBudget" />
-            </node>
-            <node concept="3wdj9f" id="4WRUqFfWieN" role="2uUmlA">
-              <property role="3wdj9b" value="achievedRange" />
-              <ref role="3wdj98" node="QOfrlWmgs" resolve="achievedRange" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fKh" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fKi" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fKj" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmgX" resolve="rangeWithinBudget" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fKk" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fKl" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmgs" resolve="achievedRange" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
         <node concept="2ghixz" id="4WRUqFfWieO" role="3w00ZY">
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="2uUmlD" id="4WRUqFfWieT" role="2uUmly">
-            <node concept="3wdj9f" id="4WRUqFfWieU" role="2uUmlA">
-              <property role="3wdj9b" value="minimumRange" />
-              <ref role="3wdj98" node="QOfrlWmgT" resolve="minimumRange" />
+            <node concept="fooMJ" id="2XaKQ3Q9fKp" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fKn" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fKo" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmgT" resolve="minimumRange" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="2uUmlD" id="4WRUqFfWieV" role="2uUmlz">
-            <node concept="3wdj9f" id="4WRUqFfWieW" role="2uUmlA">
-              <property role="3wdj9b" value="rangeWithinBudget" />
-              <ref role="3wdj98" node="QOfrlWmgX" resolve="rangeWithinBudget" />
-            </node>
-            <node concept="3wdj9f" id="4WRUqFfWieX" role="2uUmlA">
-              <property role="3wdj9b" value="requiredRange" />
-              <ref role="3wdj98" node="QOfrlWmgw" resolve="requiredRange" />
+            <node concept="2xFi1x" id="2XaKQ3Q9fKt" role="3rczFo">
+              <node concept="AsIwX" id="2XaKQ3Q9fKu" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fKv" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmgX" resolve="rangeWithinBudget" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="2XaKQ3Q9fKw" role="2xFi1w">
+                <node concept="AsIwU" id="2XaKQ3Q9fKx" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrlWmgw" resolve="requiredRange" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
