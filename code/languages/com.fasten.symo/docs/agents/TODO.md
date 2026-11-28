@@ -1907,3 +1907,21 @@ discussion. Each item says which lesson is blocked or affected.
   part wheel : Parts::Wheel; }`, plus port and attribute definitions) is green. Not yet checked: usage
   bodies (the spec allows packages only in definition bodies, so they stay rejected), and the other definition
   kinds' own body interfaces if any exist beyond these four (action, state, requirement, ... definitions).
+* Open (2026-11-28): per-root check of `system_model_library` after ADR 0030 phase 6c (model-wide check
+  times out after 30 s, so the 61 roots were checked one by one). Besides the accepted "Empty enumeration
+  property" and the `Unresolved reference` warnings of text-only names (by design, ADR 0029 decision 4),
+  three errors remain. None is a connector or feature-chain end, so phase 6c did not cause them:
+  - `Requirements`: `abstract requirement subrequirements :> requirementChecks, constraints` inside
+    `RequirementCheck` reports `[ambiguous-name] 'constraints'` (`RequirementCheck::constraints` vs.
+    `RequirementConstraintCheck::constraints`). `RequirementCheck` redefines the inherited one, but the
+    redefinition target is text-only (`:>> RequirementConstraintCheck::constraints`, no segments), so the
+    redefinition does not hide the inherited member in the scope.
+  - `Actions`: `then perform body;` reports `[ambiguous-name] 'body'` (`ForLoopAction::body` vs.
+    `LoopAction::body`), likely the same cause (text-only redefinition).
+  - `Views`: `satisfy requirement viewpointConformance by that` stores `that` as a
+    `SysMLv2PlainTextExpression` in `SysMLv2SatisfyRequirementUsage.subject`, which is typed
+    `SysMLv2FeatureReferenceExpression` (spec: `SatisfactionReferenceExpression` over a feature chain).
+    Stale importer output.
+  Options to decide: resolve the text-only redefinition targets in the library (it is imported, so
+  probably via the importer), or make the ambiguity check treat a text-only `:>>` whose last name matches
+  as hiding; re-import or migrate the `Views` subject.

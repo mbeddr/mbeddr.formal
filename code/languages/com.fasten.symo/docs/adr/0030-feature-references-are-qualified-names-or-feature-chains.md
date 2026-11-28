@@ -199,6 +199,29 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
      the same name) to the first segment of a role-specific feature reference. `_390_EnclosingPerformedActionScope`
      tests it (mutation-checked).*
    * *All four suites green (importer 496, scope 143, checking 289, editor 82).*
+   *Status (c), 2026-11-28 (steps a-c in `e1343d2b`, steps d-e in `0de0200e`): `SysMLv2ConnectorEnd` and
+   `SysMLv2FeatureChainEnd` hold one mandatory `reference` (`ISysMLv2FeatureRef`); the legacy `chain` link is
+   removed. Stored ends in the library, sandbox, tutorial, importer and test models were migrated; editors,
+   textGen, checks and the importer read `reference`; `ChainEnd.scopeOwnerAt` only answers the first name.
+   Choices and their consequences:*
+   * *The succession-end segment rule was deleted; it duplicated the generic unresolved-reference warning.*
+   * *Scoping of the first name: the end asks its owner first (`FeatureRefPolicy.chainEndFirstScope`), then
+     falls back outward through the enclosing namespaces, a nearer name hiding an outer one
+     (`withLexicalFallback`). This fixes package-level connector ends (`_400_PackageLevelConnectorEndScope`)
+     and ends nested in an allocation body (`_410_NestedAllocationEndScope`, mutation-checked). Transition
+     ends keep the transition's own scope (guard in `chainEndFirstScope`, and `slotKind` requires an
+     action usage for a transition's chain end; both mutation-checked by `_670_TransitionEndpointContracts`;
+     the `slotKind` branch also by checking test `_250_TransitionEndpointContracts`).*
+   * *Editor: typing `.` after a qualified name in an end turns it into a feature chain. A transformation
+     menu item did not fire on that inline reference cell, so this is a cell keymap (mutation evidence:
+     editor tests `_100`, `_130`, `_160`, `_170` fail without it). Its applicability condition — last
+     segment of a qualified name inside a feature reference — is covered by `_107_Alias_DotKeepsQualifiedTarget`:
+     with the condition forced to `true`, `.` in an alias target replaced the whole alias with a chain.*
+   * *Known gap: the flow-end prefix (`SysMLv2FlowEnd`) stays flattened.*
+   * *Suites after step (e) and `_107`: importer 496, scope 148, checking 285, editor 83, all green.*
+   * *Before phase 7: `SysMLv2FeatureReferenceExpression.segments` (expression references, 108 nodes) still
+     holds sibling `SysMLv2UsageRef`s and needs its own migration group, so `SysMLv2UsageRef` is not
+     deprecated yet (project TODO).*
 7. **Retire.** Remove the sibling-chain encoding and deprecate `SysMLv2UsageRef`; update ADR 0029
    (its open point) and the project TODO.
 

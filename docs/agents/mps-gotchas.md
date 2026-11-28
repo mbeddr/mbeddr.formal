@@ -12,6 +12,36 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Side transforms on inline ref cells, mid-test intentions, editor blueprint shapes, MAKE failing in distribution generators (2026-11-28)
+
+* A transformation-menu item at the `AFTER` location, or a `RIGHT` side transform, did not fire on an
+  inline reference cell inside a grammar-cells collection (typing `.` after a qualified name in a
+  connector end). A `CellKeyMapDeclaration` on the same cell, with its own `isApplicable` and
+  `execute` functions, does fire. Use a keymap there instead of debugging the menu.
+* An editor test's `invoke intention` statement in the middle of a test always targets the node
+  that held the caret when the test started. If earlier statements replaced that node, the call fails
+  with `Expected one, found 0 intentions matching id ...`. Put the intention in its own test, or start
+  the test where the intention applies.
+* Blueprint shapes for editor and behavior code:
+  * `list.add(x)` on a child list is `jetbrains.mps.baseLanguage.collections.structure.AddElementOperation`
+    (there is no `LinkList_AddChildOperation`; `LinkList_AddNewChildOperation` creates the child).
+  * `SNodeTypeCastExpression` needs its `conceptArgument` child (a `RefConcept_Reference`). Leave the
+    old `concept` reference empty.
+  * In transformation-menu and keymap functions use
+    `jetbrains.mps.lang.editor.structure.ConceptFunctionParameter_editorContext`. The `lang.sharedConcepts` one
+    is reported as "not applicable" there.
+  * `update_node` blueprints take arrays: `properties:[{name,value}]`, `references:[{role,target}]`,
+    `children:[{role,nodes:[...]}]`. A bare `{"concept": ...}` with no fields is accepted.
+* After several in-process JUnit runs and a `reload_all`, `MAKE` of a language failed on every aspect
+  model with `no required condition for IF macro`. The models' generation plans used only
+  MPS-distribution generators, and `search_concepts` reported `jetbrains.mps.lang.editor` and
+  `jetbrains.mps.lang.sharedConcepts` as `stale`. The source was not the cause: reverting the last
+  edit did not help. Do not rebuild distribution languages; restart MPS — confirmed to fix it (the
+  first `MAKE` after the restart succeeded). Until the restart, tests run against the classes of the
+  last successful make, so do not count a test result from that state as evidence. Run
+  configurations created by `mps_mcp_create_run_configuration` in that session were lost with the
+  restart; recreate them.
+
 ## Behavior `this`, local-binding `parse_java` replace, exact-set scope tests and stdlib (2026-11-28)
 
 * In behavior method JSON, `this` is `jetbrains.mps.lang.behavior.structure.ThisNodeExpression`; there is
