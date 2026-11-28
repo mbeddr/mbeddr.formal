@@ -10,7 +10,7 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
@@ -201,7 +201,7 @@
             </node>
           </node>
           <node concept="8d1xg" id="2XaKQ3VrnKK" role="2gbwqI">
-            <node concept="fooMJ" id="2XaKQ3VrnKL" role="3hppFZ">
+            <node concept="fooMJ" id="53JXwH_Ml4Q" role="OOehQ">
               <node concept="AsIwX" id="2XaKQ3VrnKP" role="fooMH">
                 <node concept="AsIwU" id="2XaKQ3VrryJ" role="AsIwY">
                   <ref role="AsIwW" node="2XaKQ3VrnKx" resolve="usableCapacityPercent" />

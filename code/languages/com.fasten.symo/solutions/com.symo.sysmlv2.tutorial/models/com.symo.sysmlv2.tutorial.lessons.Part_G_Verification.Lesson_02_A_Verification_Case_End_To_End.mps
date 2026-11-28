@@ -15,7 +15,7 @@
       <concept id="6353433212885159939" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementDefinition" flags="ng" index="66VRr" />
       <concept id="6353433212885159976" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseDefinition" flags="ng" index="66VRK" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -85,10 +85,6 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
@@ -398,9 +394,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrm8STR" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrm8STS" role="3hppFZ">
-              <property role="3wdj9b" value="prototype" />
-              <ref role="3wdj98" node="QOfrm8STM" resolve="prototype" />
+            <node concept="fooMJ" id="53JXwH_Mlj1" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_MliZ" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_Mlj0" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8STM" resolve="prototype" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -422,9 +421,12 @@
               </node>
             </node>
             <node concept="8d1xg" id="QOfrm8STY" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrm8STZ" role="3hppFZ">
-                <property role="3wdj9b" value="prototype" />
-                <ref role="3wdj98" node="QOfrm8STM" resolve="prototype" />
+              <node concept="fooMJ" id="53JXwH_Mlj8" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Mlj6" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Mlj7" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrm8STM" resolve="prototype" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -738,9 +740,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrm8SVm" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrm8SVn" role="3hppFZ">
-              <property role="3wdj9b" value="prototype" />
-              <ref role="3wdj98" node="QOfrm8SVh" resolve="prototype" />
+            <node concept="fooMJ" id="53JXwH_Mljf" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_Mljd" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_Mlje" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrm8SVh" resolve="prototype" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -762,9 +767,12 @@
               </node>
             </node>
             <node concept="8d1xg" id="QOfrm8SVt" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrm8SVu" role="3hppFZ">
-                <property role="3wdj9b" value="prototype" />
-                <ref role="3wdj98" node="QOfrm8SVh" resolve="prototype" />
+              <node concept="fooMJ" id="53JXwH_Mljm" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Mljk" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Mljl" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrm8SVh" resolve="prototype" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>

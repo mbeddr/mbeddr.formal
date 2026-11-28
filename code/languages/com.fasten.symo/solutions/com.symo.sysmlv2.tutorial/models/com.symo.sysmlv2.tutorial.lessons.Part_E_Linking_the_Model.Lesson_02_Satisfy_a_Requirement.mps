@@ -12,7 +12,7 @@
       <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
       <concept id="6353433212885159939" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementDefinition" flags="ng" index="66VRr" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -32,6 +32,9 @@
       </concept>
       <concept id="3997211576372409960" name="com.symo.sysmlv2.baselan.structure.ISysMLv2IdentifierNameConcept" flags="ngI" index="iIkiC">
         <property id="9028721269218146631" name="declaredShortName" index="6zCXJ" />
+      </concept>
+      <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
+        <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -80,9 +83,6 @@
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -318,8 +318,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrhkLPH" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrhkLPI" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNPX" resolve="drone" />
+            <node concept="fooMJ" id="53JXwH_MljF" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_MljD" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_MljE" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNPX" resolve="drone" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -332,8 +336,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrhkM0W" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrhkM0X" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNPX" resolve="drone" />
+            <node concept="fooMJ" id="53JXwH_MljM" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_MljK" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_MljL" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNPX" resolve="drone" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -399,8 +407,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkCy" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrjQkCz" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNQh" resolve="experimental" />
+            <node concept="fooMJ" id="53JXwH_MljT" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_MljR" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_MljS" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNQh" resolve="experimental" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -464,8 +476,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkC$" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrjQkC_" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNPt" resolve="drone" />
+            <node concept="fooMJ" id="53JXwH_Mlk0" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_MljY" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_MljZ" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNPt" resolve="drone" />
+                </node>
+              </node>
             </node>
           </node>
           <node concept="8EhU9" id="QOfrfCNQC" role="SPUDq">
@@ -878,8 +894,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkDa" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrjQkDb" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNSh" resolve="drone" />
+            <node concept="fooMJ" id="53JXwH_Mlk7" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_Mlk5" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_Mlk6" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNSh" resolve="drone" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -892,11 +912,17 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkDK" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrjQkDL" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNSh" resolve="drone" />
-            </node>
-            <node concept="3wdj9f" id="QOfrjQkDM" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNRN" resolve="camera" />
+            <node concept="2xFi1x" id="53JXwH_Mlkb" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_Mlkc" role="2xFi1w">
+                <node concept="AsIwU" id="53JXwH_Mlkd" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNSh" resolve="drone" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="53JXwH_Mlke" role="2xFi1w">
+                <node concept="AsIwU" id="53JXwH_Mlkf" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNRN" resolve="camera" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -911,8 +937,12 @@
             </node>
           </node>
           <node concept="8d1xg" id="QOfrjQkDN" role="3v7bcw">
-            <node concept="3wdj9f" id="QOfrjQkDO" role="3hppFZ">
-              <ref role="3wdj98" node="QOfrfCNSk" resolve="prototype" />
+            <node concept="fooMJ" id="53JXwH_Mlkj" role="OOehQ">
+              <node concept="AsIwX" id="53JXwH_Mlkh" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_Mlki" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrfCNSk" resolve="prototype" />
+                </node>
+              </node>
             </node>
           </node>
         </node>

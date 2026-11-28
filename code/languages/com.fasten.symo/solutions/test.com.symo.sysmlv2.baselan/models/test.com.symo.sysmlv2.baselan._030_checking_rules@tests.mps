@@ -185,7 +185,7 @@
       <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="6353433212885159970" name="com.symo.sysmlv2.baselan.structure.SysMLv2AnalysisCaseDefinition" flags="ng" index="66VRU" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -262,6 +262,10 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
+        <child id="5832150571255009879" name="targetFeature" index="OOehs" />
+        <child id="5832150571255009878" name="operand" index="OOeht" />
+      </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
@@ -282,6 +286,7 @@
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
         <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="6353433212932081538" name="content" index="SPUDq" />
+        <child id="6353433212932081535" name="direction" index="SPUEB" />
       </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159901" name="specializes" index="66U85" />
@@ -15366,7 +15371,7 @@
             <property role="TrG5h" value="validValue" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="8d1xg" id="1GUTkSlCxx0" role="2gbwqI">
-              <node concept="fooMJ" id="1GUTkSlCxx2" role="3hppFZ">
+              <node concept="fooMJ" id="53JXwH_MldB" role="OOehQ">
                 <node concept="AsIwX" id="1GUTkSlCxx5" role="fooMH">
                   <node concept="AsIwU" id="1GUTkSlCxx6" role="AsIwY">
                     <ref role="AsIwW" node="1GUTkSlCxwV" resolve="Values" />
@@ -15382,7 +15387,7 @@
             <property role="TrG5h" value="invalidValue" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="8d1xg" id="1GUTkSlCxx9" role="2gbwqI">
-              <node concept="fooMJ" id="1GUTkSlCxxb" role="3hppFZ">
+              <node concept="fooMJ" id="53JXwH_MldG" role="OOehQ">
                 <node concept="AsIwX" id="1GUTkSlCxxe" role="fooMH">
                   <node concept="AsIwU" id="1GUTkSlCxxf" role="AsIwY">
                     <ref role="AsIwW" node="1GUTkSlCxwV" resolve="Values" />
@@ -17266,6 +17271,48 @@
         <node concept="7CXmI" id="6p3MfvpL1E9" role="lGtFl">
           <node concept="7OXhh" id="6p3MfvpL1Ea" role="7EUXB">
             <property role="GvXf4" value="true" />
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="4Bsj3xcaBzY" role="2h0jOs">
+          <property role="TrG5h" value="NrParams" />
+          <node concept="66U8D" id="4Bsj3xcaBzZ" role="3Z9vGx">
+            <property role="TrG5h" value="NrLoopBase" />
+            <node concept="35c6Nh" id="4Bsj3xcaB$0" role="66U86">
+              <property role="TrG5h" value="iterator" />
+              <node concept="3xZtmk" id="4Bsj3xcaB$1" role="35c6Nr" />
+            </node>
+            <node concept="SPUEF" id="4Bsj3xcaB$2" role="66U86">
+              <property role="TrG5h" value="body" />
+              <node concept="3xZtmk" id="4Bsj3xcaB$3" role="SPUEB" />
+            </node>
+          </node>
+          <node concept="66U8D" id="4Bsj3xcaB$4" role="3Z9vGx">
+            <property role="TrG5h" value="NrForLoop" />
+            <node concept="35c6Nh" id="4Bsj3xcaB$5" role="66U86">
+              <property role="TrG5h" value="seq" />
+              <node concept="3xZtmk" id="4Bsj3xcaB$6" role="35c6Nr" />
+            </node>
+            <node concept="SPUEF" id="4Bsj3xcaB$7" role="66U86">
+              <property role="TrG5h" value="body" />
+              <node concept="3xZtmk" id="4Bsj3xcaB$8" role="SPUEB" />
+            </node>
+            <node concept="35c6Nh" id="4Bsj3xcaB$9" role="66U86">
+              <property role="TrG5h" value="bodyAlias" />
+              <node concept="fooMJ" id="4Bsj3xcaB_g" role="3wdj9c">
+                <node concept="AsIwX" id="4Bsj3xcaB_k" role="fooMH">
+                  <node concept="AsIwU" id="4Bsj3xcaB_l" role="AsIwY">
+                    <ref role="AsIwW" node="4Bsj3xcaB$7" resolve="body" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Ng" id="4Bsj3xcaB$F" role="66U85">
+              <node concept="AsIwX" id="4Bsj3xcaB$H" role="2_tBl3">
+                <node concept="AsIwU" id="4Bsj3xcaB$I" role="AsIwY">
+                  <ref role="AsIwW" node="4Bsj3xcaBzZ" resolve="NrLoopBase" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -20189,13 +20236,17 @@
           </node>
           <node concept="8EhU9" id="7Ay_afo9QmY" role="3Z9vGx">
             <property role="TrG5h" value="okProbe" />
-            <node concept="8d1xg" id="7Ay_afo9QmZ" role="2gbwqI">
-              <node concept="2xFi1x" id="7Ay_afo9Qn0" role="3hppFZ">
-                <node concept="AsIwX" id="7Ay_afo9Qn1" role="2xFi1w">
-                  <node concept="AsIwU" id="7Ay_afo9Qn2" role="AsIwY">
-                    <ref role="AsIwW" node="7Ay_afo9QmU" resolve="car" />
+            <node concept="OOehv" id="53JXwH_MldL" role="2gbwqI">
+              <node concept="8d1xg" id="53JXwH_MldM" role="OOeht">
+                <node concept="fooMJ" id="53JXwH_MldN" role="OOehQ">
+                  <node concept="AsIwX" id="7Ay_afo9Qn1" role="fooMH">
+                    <node concept="AsIwU" id="7Ay_afo9Qn2" role="AsIwY">
+                      <ref role="AsIwW" node="7Ay_afo9QmU" resolve="car" />
+                    </node>
                   </node>
                 </node>
+              </node>
+              <node concept="2xFi1x" id="53JXwH_MldK" role="OOehs">
                 <node concept="AsIwX" id="7Ay_afo9Qn3" role="2xFi1w">
                   <node concept="AsIwU" id="7Ay_afo9Qn4" role="AsIwY">
                     <ref role="AsIwW" node="7Ay_afo9QmQ" resolve="wheel" />
@@ -20212,17 +20263,10 @@
           <node concept="8EhU9" id="7Ay_afo9Qn7" role="3Z9vGx">
             <property role="TrG5h" value="shortProbe" />
             <node concept="8d1xg" id="7Ay_afo9Qn8" role="2gbwqI">
-              <node concept="2xFi1x" id="7Ay_afo9Qn9" role="3hppFZ">
-                <node concept="AsIwX" id="7Ay_afo9Qna" role="2xFi1w">
+              <node concept="fooMJ" id="53JXwH_MldS" role="OOehQ">
+                <node concept="AsIwX" id="7Ay_afo9Qna" role="fooMH">
                   <node concept="AsIwU" id="7Ay_afo9Qnb" role="AsIwY">
                     <ref role="AsIwW" node="7Ay_afo9QmU" resolve="car" />
-                  </node>
-                </node>
-                <node concept="7CXmI" id="7Ay_afo9Qnc" role="lGtFl">
-                  <node concept="1TM$A" id="7Ay_afo9Qnd" role="7EUXB">
-                    <node concept="2PYRI3" id="7Ay_afo9Qne" role="3lydEf">
-                      <ref role="39XzEq" to="6e71:7Ay_afo5AUl" />
-                    </node>
                   </node>
                 </node>
               </node>
@@ -20230,19 +20274,23 @@
           </node>
           <node concept="8EhU9" id="7Ay_afo9Qnp" role="3Z9vGx">
             <property role="TrG5h" value="textProbe" />
-            <node concept="8d1xg" id="7Ay_afo9Qnq" role="2gbwqI">
-              <node concept="2xFi1x" id="7Ay_afo9Qnr" role="3hppFZ">
-                <node concept="AsIwX" id="7Ay_afo9Qns" role="2xFi1w">
-                  <property role="AsIwZ" value="ghost" />
+            <node concept="OOehv" id="53JXwH_MldX" role="2gbwqI">
+              <node concept="8d1xg" id="53JXwH_MldY" role="OOeht">
+                <node concept="fooMJ" id="53JXwH_MldZ" role="OOehQ">
+                  <node concept="AsIwX" id="7Ay_afo9Qns" role="fooMH">
+                    <property role="AsIwZ" value="ghost" />
+                  </node>
                   <node concept="7CXmI" id="7Ay_afo9Qnt" role="lGtFl">
                     <node concept="29bkU" id="7Ay_afo9Qnu" role="7EUXB">
                       <node concept="2PQEqo" id="7Ay_afo9Qnv" role="3lydCh">
-                        <ref role="39XzEq" to="6e71:7Ay_afo5AUW" />
+                        <ref role="39XzEq" to="6e71:3Igz0t2yZLL" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="AsIwX" id="7Ay_afo9Qnw" role="2xFi1w">
+              </node>
+              <node concept="fooMJ" id="53JXwH_Mle3" role="OOehs">
+                <node concept="AsIwX" id="7Ay_afo9Qnw" role="fooMH">
                   <property role="AsIwZ" value="sensor" />
                 </node>
                 <node concept="7CXmI" id="7Ay_afo9Qnx" role="lGtFl">

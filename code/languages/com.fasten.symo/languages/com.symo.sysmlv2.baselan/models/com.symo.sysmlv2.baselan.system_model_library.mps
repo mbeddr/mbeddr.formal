@@ -31,6 +31,9 @@
       <concept id="6353433212885159976" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseDefinition" flags="ng" index="66VRK" />
       <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="6353433212885159970" name="com.symo.sysmlv2.baselan.structure.SysMLv2AnalysisCaseDefinition" flags="ng" index="66VRU" />
+      <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
+      </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
@@ -111936,7 +111939,12 @@
           <property role="TrG5h" value="assumptions" />
           <node concept="fooMJ" id="1WalqIQBMk1" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMk5" role="fooMH">
-              <property role="AsIwZ" value="RequirementConstraintCheck::assumptions" />
+              <node concept="AsIwU" id="4Bsj3xbDf49" role="AsIwY">
+                <ref role="AsIwW" node="4QEfSMD5_Ee" resolve="RequirementConstraintCheck" />
+              </node>
+              <node concept="AsIwU" id="4Bsj3xbDf4I" role="AsIwY">
+                <ref role="AsIwW" node="4QEfSMD5_Eg" resolve="assumptions" />
+              </node>
             </node>
           </node>
         </node>
@@ -111944,7 +111952,12 @@
           <property role="TrG5h" value="constraints" />
           <node concept="fooMJ" id="1WalqIQBMk6" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMka" role="fooMH">
-              <property role="AsIwZ" value="RequirementConstraintCheck::constraints" />
+              <node concept="AsIwU" id="4Bsj3xbDf1R" role="AsIwY">
+                <ref role="AsIwW" node="4QEfSMD5_Ee" resolve="RequirementConstraintCheck" />
+              </node>
+              <node concept="AsIwU" id="4Bsj3xbDf2s" role="AsIwY">
+                <ref role="AsIwW" node="4QEfSMD5_El" resolve="constraints" />
+              </node>
             </node>
           </node>
         </node>
@@ -111968,7 +111981,7 @@
           <node concept="fooMJ" id="1WalqIQBGDV" role="3wdj9c">
             <node concept="AsIwX" id="1WalqIQBGDZ" role="fooMH">
               <node concept="AsIwU" id="1WalqIQBGE0" role="AsIwY">
-                <ref role="AsIwW" node="4QEfSMD5_El" resolve="constraints" />
+                <ref role="AsIwW" node="4QEfSMD5_EM" resolve="constraints" />
               </node>
             </node>
           </node>
@@ -120357,8 +120370,12 @@
         </node>
         <node concept="3v7bcZ" id="4QEfSMD5A4a" role="3w00ZY">
           <property role="TrG5h" value="viewpointConformance" />
-          <node concept="3bnkR8" id="4QEfSMD5A4b" role="3v7bcw">
-            <property role="3bnkR9" value="that" />
+          <node concept="8d1xg" id="4Bsj3xcaBzk" role="3v7bcw">
+            <node concept="fooMJ" id="53JXwH_Mlby" role="OOehQ">
+              <node concept="AsIwX" id="4Bsj3xcaBzp" role="fooMH">
+                <property role="AsIwZ" value="that" />
+              </node>
+            </node>
           </node>
           <node concept="3HG_t4" id="4QEfSMD5A4c" role="SPUDs">
             <property role="3HG_t5" value="An assertion that all viewpointSatisfactions are true." />

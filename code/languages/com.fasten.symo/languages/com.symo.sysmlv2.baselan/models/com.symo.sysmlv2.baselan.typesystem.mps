@@ -233,7 +233,9 @@
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
         <child id="1207343664468" name="conceptArgument" index="ri$Ld" />
       </concept>
-      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
+      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI">
+        <property id="1238684351431" name="asCast" index="1BlNFB" />
+      </concept>
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
       </concept>
@@ -4316,12 +4318,18 @@
                 <node concept="1YBJjd" id="6p3MfvoNsUz" role="37wK5m">
                   <ref role="1YBMHb" node="6p3MfvoNsV6" resolve="usage" />
                 </node>
-                <node concept="2OqwBi" id="6p3MfvoNsU$" role="37wK5m">
-                  <node concept="37vLTw" id="6p3MfvoNsU_" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6p3MfvoNsUs" resolve="ref" />
+                <node concept="1PxgMI" id="53JXwHA5qyG" role="37wK5m">
+                  <property role="1BlNFB" value="true" />
+                  <node concept="2OqwBi" id="53JXwHA5qyH" role="1m5AlR">
+                    <node concept="37vLTw" id="53JXwHA5qyI" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6p3MfvoNsUs" resolve="ref" />
+                    </node>
+                    <node concept="2qgKlT" id="53JXwHA5qyJ" role="2OqNvi">
+                      <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
+                    </node>
                   </node>
-                  <node concept="3zqWPK" id="1WalqIPwsQv" role="2OqNvi">
-                    <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
+                  <node concept="chp4Y" id="53JXwHA5qyK" role="3oSUPX">
+                    <ref role="cht4Q" to="5rf1:6coPuU3buuw" resolve="SysMLv2Usage" />
                   </node>
                 </node>
               </node>
@@ -4366,12 +4374,18 @@
                     <node concept="1YBJjd" id="6p3MfvoNsUT" role="37wK5m">
                       <ref role="1YBMHb" node="6p3MfvoNsV6" resolve="usage" />
                     </node>
-                    <node concept="2OqwBi" id="6p3MfvoNsUU" role="37wK5m">
-                      <node concept="37vLTw" id="6p3MfvoNsUV" role="2Oq$k0">
-                        <ref role="3cqZAo" node="6p3MfvoNsUs" resolve="ref" />
+                    <node concept="1PxgMI" id="53JXwHA5q$4" role="37wK5m">
+                      <property role="1BlNFB" value="true" />
+                      <node concept="2OqwBi" id="53JXwHA5q$5" role="1m5AlR">
+                        <node concept="37vLTw" id="53JXwHA5q$6" role="2Oq$k0">
+                          <ref role="3cqZAo" node="6p3MfvoNsUs" resolve="ref" />
+                        </node>
+                        <node concept="2qgKlT" id="53JXwHA5q$7" role="2OqNvi">
+                          <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
+                        </node>
                       </node>
-                      <node concept="3zqWPK" id="1WalqIPwsRr" role="2OqNvi">
-                        <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
+                      <node concept="chp4Y" id="53JXwHA5q$8" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:6coPuU3buuw" resolve="SysMLv2Usage" />
                       </node>
                     </node>
                   </node>
@@ -6825,88 +6839,6 @@
     <node concept="1YaCAy" id="44cY$cBABfJ" role="1YuTPh">
       <property role="TrG5h" value="allocationUsage" />
       <ref role="1YaFvo" to="5rf1:3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
-    </node>
-  </node>
-  <node concept="18kY7G" id="QOfrj7ADe">
-    <property role="TrG5h" value="check_SysMLv2FeatureReferenceExpression_chain" />
-    <property role="3GE5qa" value="references" />
-    <node concept="3clFbS" id="QOfrj7ADf" role="18ibNy">
-      <node concept="3clFbJ" id="QOfrj7ADg" role="3cqZAp">
-        <node concept="3y3z36" id="QOfrj7ADh" role="3clFbw">
-          <node concept="2YIFZM" id="QOfrj7ADi" role="3uHU7B">
-            <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
-            <ref role="37wK5l" to="5wt7:QOfrj7kpk" resolve="chainUnresolvedLast" />
-            <node concept="1YBJjd" id="QOfrj7ADj" role="37wK5m">
-              <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
-            </node>
-          </node>
-          <node concept="10Nm6u" id="QOfrj7ADk" role="3uHU7w" />
-        </node>
-        <node concept="3clFbS" id="QOfrj7ADl" role="3clFbx">
-          <node concept="2MkqsV" id="QOfrj7ADm" role="3cqZAp">
-            <node concept="Xl_RD" id="QOfrj7ADn" role="2MkJ7o">
-              <property role="Xl_RC" value="[chain-target-unresolved] The last segment of the feature chain does not refer to a usage" />
-            </node>
-            <node concept="2YIFZM" id="QOfrj7ADo" role="1urrMF">
-              <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
-              <ref role="37wK5l" to="5wt7:QOfrj7kpk" resolve="chainUnresolvedLast" />
-              <node concept="1YBJjd" id="QOfrj7ADp" role="37wK5m">
-                <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="1DcWWT" id="QOfrj7ADq" role="3cqZAp">
-        <node concept="2YIFZM" id="QOfrj7ADs" role="1DdaDG">
-          <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
-          <ref role="37wK5l" to="5wt7:QOfrj7kq4" resolve="chainUnresolvedEarlier" />
-          <node concept="1YBJjd" id="QOfrj7ADt" role="37wK5m">
-            <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
-          </node>
-        </node>
-        <node concept="3cpWsn" id="QOfrj7ADu" role="1Duv9x">
-          <property role="TrG5h" value="segment" />
-          <node concept="3Tqbb2" id="QOfrj7ADv" role="1tU5fm" />
-        </node>
-        <node concept="3clFbS" id="QOfrj7ADw" role="2LFqv$">
-          <node concept="2MkqsV" id="QOfrj7ADx" role="3cqZAp">
-            <node concept="Xl_RD" id="QOfrj7ADy" role="2MkJ7o">
-              <property role="Xl_RC" value="[chain-segment-unresolved] This segment does not refer to a usage, so the rest of the chain cannot be followed" />
-            </node>
-            <node concept="37vLTw" id="QOfrj7ADz" role="1urrMF">
-              <ref role="3cqZAo" node="QOfrj7ADu" resolve="segment" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="1DcWWT" id="QOfrj7AD$" role="3cqZAp">
-        <node concept="2YIFZM" id="QOfrj7ADA" role="1DdaDG">
-          <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
-          <ref role="37wK5l" to="5wt7:QOfrj7kr3" resolve="chainOutOfPath" />
-          <node concept="1YBJjd" id="QOfrj7ADB" role="37wK5m">
-            <ref role="1YBMHb" node="QOfrj7ADI" resolve="chain" />
-          </node>
-        </node>
-        <node concept="3cpWsn" id="QOfrj7ADC" role="1Duv9x">
-          <property role="TrG5h" value="segment" />
-          <node concept="3Tqbb2" id="QOfrj7ADD" role="1tU5fm" />
-        </node>
-        <node concept="3clFbS" id="QOfrj7ADE" role="2LFqv$">
-          <node concept="2MkqsV" id="QOfrj7ADF" role="3cqZAp">
-            <node concept="Xl_RD" id="QOfrj7ADG" role="2MkJ7o">
-              <property role="Xl_RC" value="[chain-segment-out-of-scope] This segment is not a member of the preceding segment in the chain" />
-            </node>
-            <node concept="37vLTw" id="QOfrj7ADH" role="1urrMF">
-              <ref role="3cqZAo" node="QOfrj7ADC" resolve="segment" />
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1YaCAy" id="QOfrj7ADI" role="1YuTPh">
-      <property role="TrG5h" value="chain" />
-      <ref role="1YaFvo" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
     </node>
   </node>
   <node concept="18kY7G" id="4WRUqFfXGd6">

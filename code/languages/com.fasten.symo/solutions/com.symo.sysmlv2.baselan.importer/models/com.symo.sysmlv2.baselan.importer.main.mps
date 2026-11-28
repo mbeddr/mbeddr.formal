@@ -8973,24 +8973,17 @@
               </node>
             </node>
             <node concept="3clFbF" id="1GUTkSkK7Px" role="3cqZAp">
-              <node concept="2OqwBi" id="QOfrimUv2" role="3clFbG">
-                <node concept="2OqwBi" id="QOfrimUv3" role="2Oq$k0">
-                  <node concept="1PxgMI" id="QOfrimUv4" role="2Oq$k0">
-                    <node concept="37vLTw" id="QOfrimUv5" role="1m5AlR">
-                      <ref role="3cqZAo" node="1GUTkSkK7P0" resolve="expression" />
-                    </node>
-                    <node concept="chp4Y" id="QOfrimUv6" role="3oSUPX">
-                      <ref role="cht4Q" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
-                    </node>
+              <node concept="37vLTI" id="53JXwH_OUF3" role="3clFbG">
+                <node concept="2OqwBi" id="53JXwH_OUF4" role="37vLTJ">
+                  <node concept="37vLTw" id="53JXwH_OUF5" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1GUTkSkK7P0" resolve="expression" />
                   </node>
-                  <node concept="3Tsc0h" id="QOfrimUv7" role="2OqNvi">
-                    <ref role="3TtcxE" to="5rf1:QOfrhkOC9" resolve="segments" />
+                  <node concept="3TrEf2" id="53JXwH_OUF6" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:53JXwH$fL9X" resolve="referent" />
                   </node>
                 </node>
-                <node concept="TSZUe" id="QOfrimUv8" role="2OqNvi">
-                  <node concept="37vLTw" id="QOfrimUv9" role="25WWJ7">
-                    <ref role="3cqZAo" node="1GUTkSkK7P6" resolve="reference" />
-                  </node>
+                <node concept="37vLTw" id="53JXwH_OUF7" role="37vLTx">
+                  <ref role="3cqZAo" node="1GUTkSkK7P6" resolve="reference" />
                 </node>
               </node>
             </node>
@@ -58489,7 +58482,7 @@
               <property role="1BlNFB" value="true" />
               <node concept="2YIFZM" id="QOfrfILaU" role="1m5AlR">
                 <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
-                <ref role="37wK5l" to="5wt7:QOfrfG_zy" resolve="newFeatureReferenceChain" />
+                <ref role="37wK5l" to="5wt7:53JXwH_OLFI" resolve="newSatisfactionReference" />
                 <node concept="2YIFZM" id="QOfrfILaV" role="37wK5m">
                   <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
                   <ref role="37wK5l" to="5wt7:7TWXuyiy130" resolve="chainTexts" />

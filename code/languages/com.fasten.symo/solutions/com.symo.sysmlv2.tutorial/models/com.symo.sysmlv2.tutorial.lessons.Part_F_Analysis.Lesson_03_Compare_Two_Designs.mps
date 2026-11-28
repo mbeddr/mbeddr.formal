@@ -14,7 +14,7 @@
       <concept id="6353433212862553315" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameter" flags="ng" index="4Zb4V" />
       <concept id="6353433212885159970" name="com.symo.sysmlv2.baselan.structure.SysMLv2AnalysisCaseDefinition" flags="ng" index="66VRU" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -37,6 +37,10 @@
       </concept>
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
+        <child id="5832150571255009879" name="targetFeature" index="OOehs" />
+        <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
@@ -71,10 +75,6 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk" />
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
@@ -398,9 +398,12 @@
               </node>
             </node>
             <node concept="8d1xg" id="QOfrkkvZs" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrkkvZt" role="3hppFZ">
-                <property role="3wdj9b" value="survey" />
-                <ref role="3wdj98" node="QOfrkkvZh" resolve="survey" />
+              <node concept="fooMJ" id="53JXwH_Ml9t" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Ml9r" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Ml9s" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrkkvZh" resolve="survey" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -409,9 +412,12 @@
             <property role="1Bdp3X" value="true" />
             <node concept="3xZtmk" id="QOfrkkvZv" role="35c6Nr" />
             <node concept="8d1xg" id="QOfrkkvZw" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrkkvZx" role="3hppFZ">
-                <property role="3wdj9b" value="heavyLift" />
-                <ref role="3wdj98" node="QOfrkkvZk" resolve="heavyLift" />
+              <node concept="fooMJ" id="53JXwH_Ml9$" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Ml9y" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Ml9z" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrkkvZk" resolve="heavyLift" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -428,14 +434,22 @@
               </node>
             </node>
           </node>
-          <node concept="8d1xg" id="QOfrkkvZ_" role="2gbwqI">
-            <node concept="3wdj9f" id="QOfrkkvZA" role="3hppFZ">
-              <property role="3wdj9b" value="massStudy" />
-              <ref role="3wdj98" node="QOfrkkvZn" resolve="massStudy" />
+          <node concept="OOehv" id="53JXwH_Ml9H" role="2gbwqI">
+            <node concept="8d1xg" id="53JXwH_Ml9I" role="OOeht">
+              <node concept="fooMJ" id="53JXwH_Ml9J" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Ml9D" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Ml9E" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrkkvZn" resolve="massStudy" />
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="3wdj9f" id="QOfrkkvZB" role="3hppFZ">
-              <property role="3wdj9b" value="massSaving" />
-              <ref role="3wdj98" node="QOfrkkvZ1" resolve="massSaving" />
+            <node concept="fooMJ" id="53JXwH_Ml9N" role="OOehs">
+              <node concept="AsIwX" id="53JXwH_Ml9F" role="fooMH">
+                <node concept="AsIwU" id="53JXwH_Ml9G" role="AsIwY">
+                  <ref role="AsIwW" node="QOfrkkvZ1" resolve="massSaving" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -526,9 +540,12 @@
               </node>
             </node>
             <node concept="8d1xg" id="QOfrkkvZZ" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrkkw00" role="3hppFZ">
-                <property role="3wdj9b" value="heavyLift" />
-                <ref role="3wdj98" node="QOfrkkvZR" resolve="heavyLift" />
+              <node concept="fooMJ" id="53JXwH_Ml9U" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Ml9S" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Ml9T" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrkkvZR" resolve="heavyLift" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -537,9 +554,12 @@
             <property role="1Bdp3X" value="true" />
             <node concept="3xZtmk" id="QOfrkkw02" role="35c6Nr" />
             <node concept="8d1xg" id="QOfrkkw03" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrkkw04" role="3hppFZ">
-                <property role="3wdj9b" value="survey" />
-                <ref role="3wdj98" node="QOfrkkvZO" resolve="survey" />
+              <node concept="fooMJ" id="53JXwH_Mla1" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Ml9Z" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Mla0" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrkkvZO" resolve="survey" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -905,9 +925,12 @@
               </node>
             </node>
             <node concept="8d1xg" id="QOfrkkw1A" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrkkw1B" role="3hppFZ">
-                <property role="3wdj9b" value="survey" />
-                <ref role="3wdj98" node="QOfrkkw1r" resolve="survey" />
+              <node concept="fooMJ" id="53JXwH_Mla8" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Mla6" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Mla7" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrkkw1r" resolve="survey" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -916,9 +939,12 @@
             <property role="1Bdp3X" value="true" />
             <node concept="3xZtmk" id="QOfrkkw1D" role="35c6Nr" />
             <node concept="8d1xg" id="QOfrkkw1E" role="34b1dU">
-              <node concept="3wdj9f" id="QOfrkkw1F" role="3hppFZ">
-                <property role="3wdj9b" value="heavyLift" />
-                <ref role="3wdj98" node="QOfrkkw1u" resolve="heavyLift" />
+              <node concept="fooMJ" id="53JXwH_Mlaf" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Mlad" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Mlae" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrkkw1u" resolve="heavyLift" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>

@@ -102,7 +102,7 @@
       <concept id="6353433212885159988" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewDefinition" flags="ng" index="66VRG" />
       <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -242,9 +242,6 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
@@ -4981,8 +4978,12 @@
               <property role="TrG5h" value="computed" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
               <node concept="8d1xg" id="1GUTkSjPX6t" role="2gbwqI">
-                <node concept="3wdj9f" id="1GUTkSjPX6v" role="3hppFZ">
-                  <ref role="3wdj98" node="1GUTkSjPX6r" resolve="sourceValue" />
+                <node concept="fooMJ" id="53JXwH_Mlf_" role="OOehQ">
+                  <node concept="AsIwX" id="53JXwH_Mlfz" role="fooMH">
+                    <node concept="AsIwU" id="53JXwH_Mlf$" role="AsIwY">
+                      <ref role="AsIwW" node="1GUTkSjPX6r" resolve="sourceValue" />
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
@@ -5060,7 +5061,7 @@
               <property role="TrG5h" value="computed" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
               <node concept="8d1xg" id="1GUTkSlCxxZ" role="2gbwqI">
-                <node concept="fooMJ" id="1GUTkSlCxy1" role="3hppFZ">
+                <node concept="fooMJ" id="53JXwH_MlfE" role="OOehQ">
                   <node concept="AsIwX" id="1GUTkSlCxy4" role="fooMH">
                     <node concept="AsIwU" id="1GUTkSlCxy5" role="AsIwY">
                       <ref role="AsIwW" node="1GUTkSlCxxV" resolve="Values_310" />

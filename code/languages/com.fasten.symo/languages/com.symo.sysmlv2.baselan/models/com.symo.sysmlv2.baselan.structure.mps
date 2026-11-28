@@ -3064,20 +3064,20 @@
   <node concept="1TIwiD" id="1GUTkSj3JOu">
     <property role="EcuMT" value="1962132711163231518" />
     <property role="TrG5h" value="SysMLv2FeatureReferenceExpression" />
-    <property role="R4oN_" value="Expression referencing a feature, with unresolved-name fallback" />
+    <property role="R4oN_" value="Expression referencing a feature by qualified name" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="t5JxF" id="1GUTkSj3JOv" role="lGtFl">
-      <property role="t5JxN" value="An expression that evaluates the referenced usage. Reuses SysMLv2UsageRef scoping and reification. Initial importer support covers one unqualified feature name." />
+      <property role="t5JxN" value="KerML FeatureReferenceExpression: evaluates the feature named by its referent (a qualified name). A dotted path a.b is a SysMLv2FeatureChainExpression whose operand is a feature-reference expression. Only the satisfy-requirement subject uses a FeatureChain referent, as the KerML/SysML grammar does for 'satisfy ... by a.b'." />
     </node>
     <node concept="PrWs8" id="1GUTkSj3JOx" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
-    <node concept="1TJgyj" id="QOfrhkOC9" role="1TKVEi">
-      <property role="IQ2ns" value="15429407234804233" />
-      <property role="20kJfa" value="segments" />
+    <node concept="1TJgyj" id="53JXwH$fL9X" role="1TKVEi">
+      <property role="IQ2ns" value="5832150571255009917" />
+      <property role="20kJfa" value="referent" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
     </node>
   </node>
@@ -3781,6 +3781,33 @@
     </node>
     <node concept="PrWs8" id="7Ay_afo3Vj4" role="PzmwI">
       <ref role="PrY4T" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="53JXwH$fL9k">
+    <property role="EcuMT" value="5832150571255009876" />
+    <property role="TrG5h" value="SysMLv2FeatureChainExpression" />
+    <property role="R4oN_" value="Feature chain expression operand.target (KerML 8.2.5.8.2 FeatureChainExpression)" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="t5JxF" id="53JXwH$fL9l" role="lGtFl">
+      <property role="t5JxN" value="KerML FeatureChainExpression: NonFeatureChainPrimaryArgumentMember '.' FeatureChainMember. The operand is a primary expression, the target is a qualified name or a feature chain resolved in the context of the operand's result." />
+    </node>
+    <node concept="1TJgyj" id="53JXwH$fL9m" role="1TKVEi">
+      <property role="IQ2ns" value="5832150571255009878" />
+      <property role="20kJfa" value="operand" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="53JXwH$fL9n" role="1TKVEi">
+      <property role="IQ2ns" value="5832150571255009879" />
+      <property role="20kJfa" value="targetFeature" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+    </node>
+    <node concept="PrWs8" id="53JXwH$fL9o" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
 </model>

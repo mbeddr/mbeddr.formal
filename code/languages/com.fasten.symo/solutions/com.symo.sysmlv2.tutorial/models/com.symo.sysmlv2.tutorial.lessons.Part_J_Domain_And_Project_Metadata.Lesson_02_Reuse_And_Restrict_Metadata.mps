@@ -13,7 +13,7 @@
       <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
@@ -313,7 +313,7 @@
               </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940nh" role="1_WVXE">
-              <node concept="fooMJ" id="5GrCtd940ni" role="3hppFZ">
+              <node concept="fooMJ" id="53JXwH_Ml6q" role="OOehQ">
                 <node concept="AsIwX" id="5GrCtd940nm" role="fooMH">
                   <node concept="AsIwU" id="5GrCtd940nn" role="AsIwY">
                     <ref role="AsIwW" node="5GrCtd940mi" resolve="ReviewStatus" />
@@ -385,7 +385,7 @@
               </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940nD" role="1_WVXE">
-              <node concept="fooMJ" id="5GrCtd940nE" role="3hppFZ">
+              <node concept="fooMJ" id="53JXwH_Ml6v" role="OOehQ">
                 <node concept="AsIwX" id="5GrCtd940nI" role="fooMH">
                   <node concept="AsIwU" id="5GrCtd940nJ" role="AsIwY">
                     <ref role="AsIwW" node="5GrCtd940mi" resolve="ReviewStatus" />
@@ -457,7 +457,7 @@
               </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940o1" role="1_WVXE">
-              <node concept="fooMJ" id="5GrCtd940o2" role="3hppFZ">
+              <node concept="fooMJ" id="53JXwH_Ml6$" role="OOehQ">
                 <node concept="AsIwX" id="5GrCtd940o6" role="fooMH">
                   <node concept="AsIwU" id="5GrCtd940o7" role="AsIwY">
                     <ref role="AsIwW" node="5GrCtd940mi" resolve="ReviewStatus" />
@@ -617,7 +617,7 @@
               </node>
             </node>
             <node concept="8d1xg" id="5GrCtd940oQ" role="1_WVXE">
-              <node concept="fooMJ" id="5GrCtd940oR" role="3hppFZ">
+              <node concept="fooMJ" id="53JXwH_Ml6D" role="OOehQ">
                 <node concept="AsIwX" id="5GrCtd940oV" role="fooMH">
                   <node concept="AsIwU" id="5GrCtd940oW" role="AsIwY">
                     <ref role="AsIwW" node="5GrCtd940mi" resolve="ReviewStatus" />
@@ -707,7 +707,7 @@
             </node>
           </node>
           <node concept="8d1xg" id="5GrCtd940pi" role="1_WVXE">
-            <node concept="fooMJ" id="5GrCtd940pj" role="3hppFZ">
+            <node concept="fooMJ" id="53JXwH_Ml6I" role="OOehQ">
               <node concept="AsIwX" id="5GrCtd940pn" role="fooMH">
                 <node concept="AsIwU" id="5GrCtd940po" role="AsIwY">
                   <ref role="AsIwW" node="5GrCtd940mi" resolve="ReviewStatus" />

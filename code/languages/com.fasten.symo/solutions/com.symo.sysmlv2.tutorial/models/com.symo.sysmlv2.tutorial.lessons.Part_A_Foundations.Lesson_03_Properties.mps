@@ -12,7 +12,7 @@
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
       <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
@@ -533,7 +533,7 @@
             </node>
           </node>
           <node concept="8d1xg" id="4WRUqFfVGjx" role="2gbwqI">
-            <node concept="fooMJ" id="4WRUqFfVGjy" role="3hppFZ">
+            <node concept="fooMJ" id="53JXwH_Ml45" role="OOehQ">
               <node concept="AsIwX" id="4WRUqFfVGjA" role="fooMH">
                 <node concept="AsIwU" id="4WRUqFfVGjB" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGjp" resolve="PayloadKind" />
@@ -596,7 +596,7 @@
             </node>
           </node>
           <node concept="8d1xg" id="4WRUqFfVGiO" role="2gbwqI">
-            <node concept="fooMJ" id="4WRUqFfVGiP" role="3hppFZ">
+            <node concept="fooMJ" id="53JXwH_Ml4a" role="OOehQ">
               <node concept="AsIwX" id="4WRUqFfVGiT" role="fooMH">
                 <node concept="AsIwU" id="4WRUqFfVGiU" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGiF" resolve="PayloadKind" />
@@ -624,7 +624,7 @@
             </node>
           </node>
           <node concept="8d1xg" id="4WRUqFfVGj2" role="2gbwqI">
-            <node concept="fooMJ" id="4WRUqFfVGj3" role="3hppFZ">
+            <node concept="fooMJ" id="53JXwH_Ml4f" role="OOehQ">
               <node concept="AsIwX" id="4WRUqFfVGj7" role="fooMH">
                 <node concept="AsIwU" id="4WRUqFfVGj8" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGiF" resolve="PayloadKind" />

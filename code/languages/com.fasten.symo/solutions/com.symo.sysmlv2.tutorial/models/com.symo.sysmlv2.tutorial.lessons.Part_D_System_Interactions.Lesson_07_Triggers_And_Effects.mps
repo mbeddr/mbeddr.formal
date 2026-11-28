@@ -12,7 +12,7 @@
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
-        <child id="15429407234804233" name="segments" index="3hppFZ" />
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <child id="8930763252717678425" name="types" index="8EhU5" />
@@ -89,10 +89,6 @@
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429575677857" name="com.symo.sysmlv2.baselan.structure.SysMLv2UsageRef" flags="ng" index="3wdj9f">
-        <property id="7140692429575677861" name="usageName" index="3wdj9b" />
-        <reference id="7140692429575677862" name="usage" index="3wdj98" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
@@ -533,9 +529,12 @@
           </node>
           <node concept="37YT6C" id="QOfraDET8" role="3QFEA6">
             <node concept="8d1xg" id="QOfraDET6" role="37YT6D">
-              <node concept="3wdj9f" id="QOfraDET7" role="3hppFZ">
-                <property role="3wdj9b" value="batteryOk" />
-                <ref role="3wdj98" node="QOfraDESc" resolve="batteryOk" />
+              <node concept="fooMJ" id="53JXwH_Mlam" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Mlak" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Mlal" role="AsIwY">
+                    <ref role="AsIwW" node="QOfraDESc" resolve="batteryOk" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -1066,9 +1065,12 @@
           </node>
           <node concept="37YT6C" id="QOfraDEWF" role="3QFEA6">
             <node concept="8d1xg" id="QOfraDEWD" role="37YT6D">
-              <node concept="3wdj9f" id="QOfraDEWE" role="3hppFZ">
-                <property role="3wdj9b" value="batteryOk" />
-                <ref role="3wdj98" node="QOfraDEW3" resolve="batteryOk" />
+              <node concept="fooMJ" id="53JXwH_Mlat" role="OOehQ">
+                <node concept="AsIwX" id="53JXwH_Mlar" role="fooMH">
+                  <node concept="AsIwU" id="53JXwH_Mlas" role="AsIwY">
+                    <ref role="AsIwW" node="QOfraDEW3" resolve="batteryOk" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
