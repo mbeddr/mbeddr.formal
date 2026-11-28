@@ -4446,8 +4446,10 @@
             <property role="TrG5h" value="move" />
             <node concept="3QFEA0" id="6i6xKq$D5AA" role="3QFEA6">
               <node concept="3v7bcU" id="6i6xKq$D5AC" role="3QFEA2">
-                <node concept="3wdj9f" id="6i6xKq$D5AD" role="3v7bcY">
-                  <property role="3wdj9b" value="run" />
+                <node concept="fooMJ" id="5LhAU6DfUcE" role="3v7bcY">
+                  <node concept="AsIwX" id="5LhAU6DfUcD" role="fooMH">
+                    <property role="AsIwZ" value="run" />
+                  </node>
                 </node>
               </node>
             </node>
@@ -4510,8 +4512,10 @@
             <property role="TrG5h" value="move" />
             <node concept="3QFEA0" id="6i6xKq$D5B8" role="3QFEA6">
               <node concept="3v7bcU" id="6i6xKq$D5Ba" role="3QFEA2">
-                <node concept="3wdj9f" id="6i6xKq$D5Bb" role="3v7bcY">
-                  <property role="3wdj9b" value="run" />
+                <node concept="fooMJ" id="5LhAU6DfUcK" role="3v7bcY">
+                  <node concept="AsIwX" id="5LhAU6DfUcJ" role="fooMH">
+                    <property role="AsIwZ" value="run" />
+                  </node>
                 </node>
               </node>
             </node>
@@ -5141,21 +5145,24 @@
   </node>
   <node concept="LiM7Y" id="6wXJlapQUs9">
     <property role="TrG5h" value="_430_Actions_ExtendPerformChain" />
-    <property role="3YCmrE" value="typing the chain separator after a perform target segment adds the next segment of the dotted path (Gap 15)" />
+    <property role="3YCmrE" value="intention Extend to Feature Chain on a perform target turns it into a chain with an empty second element (Gap 15)" />
     <node concept="1qefOq" id="6wXJlapQUt8" role="25YQCW">
       <node concept="2h0jOr" id="6wXJlapQUt9" role="1qenE9">
         <property role="TrG5h" value="demo" />
         <node concept="3ZUotO" id="6wXJlapQUta" role="2h0jOs">
           <property role="TrG5h" value="H" />
-          <node concept="8GF0z" id="6wXJlapQUtb" role="3w00ZY">
+          <node concept="SPUEF" id="5LhAU6E7iYW" role="3w00ZY">
             <property role="TrG5h" value="local" />
           </node>
           <node concept="3v7bcU" id="6wXJlapQUtc" role="3w00ZY">
-            <node concept="3wdj9f" id="6wXJlapQUtd" role="3v7bcY">
-              <property role="3wdj9b" value="local" />
-              <node concept="LIFWc" id="6wXJlapQUte" role="lGtFl">
-                <property role="LIFWd" value="property_usageName" />
-                <property role="ZRATv" value="true" />
+            <node concept="fooMJ" id="5LhAU6DfUcQ" role="3v7bcY">
+              <node concept="AsIwX" id="5LhAU6E7iWr" role="fooMH">
+                <node concept="AsIwU" id="5LhAU6E7iWs" role="AsIwY">
+                  <ref role="AsIwW" node="5LhAU6E7iYW" resolve="local" />
+                </node>
+                <node concept="LIFWc" id="5LhAU6E7iWt" role="lGtFl">
+                  <property role="LIFWd" value="refNodeList_segments" />
+                </node>
               </node>
             </node>
           </node>
@@ -5167,21 +5174,33 @@
         <property role="TrG5h" value="demo" />
         <node concept="3ZUotO" id="6wXJlapQUth" role="2h0jOs">
           <property role="TrG5h" value="H" />
-          <node concept="8GF0z" id="6wXJlapQUti" role="3w00ZY">
+          <node concept="SPUEF" id="5LhAU6E7iYX" role="3w00ZY">
             <property role="TrG5h" value="local" />
           </node>
           <node concept="3v7bcU" id="6wXJlapQUtj" role="3w00ZY">
-            <node concept="3wdj9f" id="6wXJlapQUtk" role="3v7bcY">
-              <property role="3wdj9b" value="local" />
+            <node concept="2xFi1x" id="5LhAU6DfUcU" role="3v7bcY">
+              <node concept="AsIwX" id="5LhAU6E7iWu" role="2xFi1w">
+                <node concept="AsIwU" id="5LhAU6E7iWv" role="AsIwY">
+                  <ref role="AsIwW" node="5LhAU6E7iYX" resolve="local" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="5LhAU6E7nZ5" role="2xFi1w">
+                <node concept="7CXmI" id="5LhAU6E7nZ6" role="lGtFl">
+                  <node concept="1TM$A" id="5LhAU6E7nZ7" role="7EUXB">
+                    <node concept="2PYRI3" id="5LhAU6E7nZ8" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:7vLXn5ie40b" />
+                    </node>
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="3wdj9f" id="6wXJlapQUtl" role="3v7bcY" />
           </node>
         </node>
       </node>
     </node>
-    <node concept="3clFbS" id="6wXJlapQUtm" role="LjaKd">
-      <node concept="2TK7Tu" id="6wXJlapQUtn" role="3cqZAp">
-        <property role="2TTd_B" value="." />
+    <node concept="3clFbS" id="5LhAU6E7iXA" role="LjaKd">
+      <node concept="1MFPAf" id="5LhAU6E7iXB" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:7Ay_afqtskf" resolve="ExtendToFeatureChain" />
       </node>
     </node>
   </node>
