@@ -7160,5 +7160,79 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="4Bsj3xb2m9s">
+    <property role="TrG5h" value="_107_Alias_DotKeepsQualifiedTarget" />
+    <property role="3YCmrE" value="typing . after the last segment of an alias target does not turn it into a feature chain: the . keymap applies only to the qualified name of a feature reference" />
+    <node concept="1qefOq" id="4Bsj3xb2m9t" role="25YQCW">
+      <node concept="2h0jOr" id="4Bsj3xb2m9u" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="4Bsj3xb2m9v" role="2h0jOs">
+          <property role="TrG5h" value="DotLib" />
+          <node concept="3Z9vzX" id="4Bsj3xb2m9w" role="3Z9vGx">
+            <property role="TrG5h" value="DotSub" />
+            <node concept="3ZUotO" id="4Bsj3xb2m9x" role="3Z9vGx">
+              <property role="TrG5h" value="DotCam" />
+            </node>
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="4Bsj3xb2m9y" role="2h0jOs">
+          <property role="TrG5h" value="DotUse" />
+          <node concept="1AcQlj" id="4Bsj3xb2m9z" role="3Z9vGx">
+            <property role="TrG5h" value="DotSubA" />
+            <node concept="AsIwX" id="4Bsj3xb2m9$" role="2Z$kEI">
+              <node concept="AsIwU" id="4Bsj3xb2m9_" role="AsIwY">
+                <ref role="AsIwW" node="4Bsj3xb2m9v" resolve="DotLib" />
+              </node>
+              <node concept="AsIwU" id="4Bsj3xb2m9A" role="AsIwY">
+                <node concept="LIFWc" id="4Bsj3xb2m9B" role="lGtFl">
+                  <property role="LIFWd" value="empty_target" />
+                  <property role="ZRATv" value="true" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="0" />
+                  <property role="p6zMs" value="0" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="4Bsj3xb2m9C" role="25YQFr">
+      <node concept="2h0jOr" id="4Bsj3xb2m9D" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="4Bsj3xb2m9E" role="2h0jOs">
+          <property role="TrG5h" value="DotLib" />
+          <node concept="3Z9vzX" id="4Bsj3xb2m9F" role="3Z9vGx">
+            <property role="TrG5h" value="DotSub" />
+            <node concept="3ZUotO" id="4Bsj3xb2m9G" role="3Z9vGx">
+              <property role="TrG5h" value="DotCam" />
+            </node>
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="4Bsj3xb2m9H" role="2h0jOs">
+          <property role="TrG5h" value="DotUse" />
+          <node concept="1AcQlj" id="4Bsj3xb2m9I" role="3Z9vGx">
+            <property role="TrG5h" value="DotSubA" />
+            <node concept="AsIwX" id="4Bsj3xb2m9J" role="2Z$kEI">
+              <node concept="AsIwU" id="4Bsj3xb2m9K" role="AsIwY">
+                <ref role="AsIwW" node="4Bsj3xb2m9E" resolve="DotLib" />
+              </node>
+              <node concept="AsIwU" id="4Bsj3xb2m9L" role="AsIwY">
+                <ref role="AsIwW" node="4Bsj3xb2m9F" resolve="DotSub" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="4Bsj3xb2m9M" role="LjaKd">
+      <node concept="2TK7Tu" id="4Bsj3xb2m9N" role="3cqZAp">
+        <property role="2TTd_B" value="DotSub" />
+      </node>
+      <node concept="2TK7Tu" id="4Bsj3xb2mbn" role="3cqZAp">
+        <property role="2TTd_B" value="." />
+      </node>
+    </node>
+  </node>
 </model>
 
