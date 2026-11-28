@@ -11101,8 +11101,8 @@
         <property role="3F0ifm" value="for" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
-      <node concept="3F0A7n" id="3$z5ynUoxH6" role="3EZMnx">
-        <ref role="1NtTu8" to="5rf1:3$z5ynSjIJ2" resolve="variableName" />
+      <node concept="3F1sOY" id="5Z2_GkQf2Cm" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:5Z2_GkPJxhz" resolve="variable" />
       </node>
       <node concept="3F0ifn" id="3$z5ynUoxH7" role="3EZMnx">
         <property role="3F0ifm" value="in" />
@@ -13080,6 +13080,30 @@
           </node>
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="5Z2_GkQf2Cq">
+    <property role="TrG5h" value="SysMLv2ForLoopVariable_Editor" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5Z2_GkPJxhv" resolve="SysMLv2ForLoopVariable" />
+    <node concept="3EZMnI" id="5Z2_GkQf2Cr" role="2wV5jI">
+      <node concept="3F0A7n" id="5Z2_GkQf2Cs" role="3EZMnx">
+        <property role="39s7Ar" value="true" />
+        <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
+      </node>
+      <node concept="_tjkj" id="5Z2_GkQf2Ct" role="3EZMnx">
+        <node concept="3EZMnI" id="5Z2_GkQf2Cu" role="_tjki">
+          <node concept="3F0ifn" id="5Z2_GkQf2Cv" role="3EZMnx">
+            <property role="3F0ifm" value=":" />
+          </node>
+          <node concept="3F2HdR" id="5Z2_GkQf2Cw" role="3EZMnx">
+            <property role="2czwfO" value="," />
+            <ref role="1NtTu8" to="5rf1:fNDJb6KWCB" resolve="types" />
+            <node concept="l2Vlx" id="5Z2_GkQf2Cx" role="2czzBx" />
+          </node>
+        </node>
+      </node>
+      <node concept="l2Vlx" id="5Z2_GkQf2Cy" role="2iSdaV" />
     </node>
   </node>
 </model>

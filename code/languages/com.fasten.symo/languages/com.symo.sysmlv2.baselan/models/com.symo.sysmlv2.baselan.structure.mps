@@ -3398,16 +3398,18 @@
     <property role="R4oN_" value="SysML v2 ForLoopActionUsage: for &lt;variable&gt; in &lt;sequence&gt; { ... }" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
-    <node concept="1TJgyi" id="3$z5ynSjIJ2" role="1TKVEl">
-      <property role="IQ2nx" value="4117158836682288066" />
-      <property role="TrG5h" value="variableName" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
-    </node>
     <node concept="1TJgyj" id="3$z5ynSjIJ3" role="1TKVEi">
       <property role="IQ2ns" value="4117158836682288067" />
       <property role="20kJfa" value="iterable" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="5Z2_GkPJxhz" role="1TKVEi">
+      <property role="IQ2ns" value="6900243352839394403" />
+      <property role="20kJfa" value="variable" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5Z2_GkPJxhv" resolve="SysMLv2ForLoopVariable" />
     </node>
   </node>
   <node concept="1TIwiD" id="3$z5ynSjIIY">
@@ -3809,6 +3811,13 @@
     <node concept="PrWs8" id="53JXwH$fL9o" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+  </node>
+  <node concept="1TIwiD" id="5Z2_GkPJxhv">
+    <property role="EcuMT" value="6900243352839394399" />
+    <property role="TrG5h" value="SysMLv2ForLoopVariable" />
+    <property role="R4oN_" value="Named reference declaration bound to the current for-loop element; visible only in the loop body." />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
   </node>
 </model>
 

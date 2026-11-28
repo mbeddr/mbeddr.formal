@@ -185,8 +185,8 @@
       </concept>
       <concept id="7267068243654035155" name="com.symo.sysmlv2.baselan.structure.SysMLv2LibraryPackage" flags="ng" index="31n9r3" />
       <concept id="4117158836682288061" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopUsage" flags="ng" index="31rvQo">
-        <property id="4117158836682288066" name="variableName" index="31rvRB" />
         <child id="4117158836682288067" name="iterable" index="31rvRA" />
+        <child id="6900243352839394403" name="variable" index="1Ev8aA" />
       </concept>
       <concept id="4117158836682288060" name="com.symo.sysmlv2.baselan.structure.SysMLv2SendActionUsage" flags="ng" index="31rvQp">
         <child id="4117158836682288063" name="payload" index="31rvQq" />
@@ -321,6 +321,7 @@
         <child id="7368954382145192537" name="aliasedName" index="2Z$kEI" />
         <child id="9028721269300000001" name="content" index="3XVScD" />
       </concept>
+      <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
       </concept>
@@ -4478,9 +4479,12 @@
         </node>
       </node>
       <node concept="31rvQo" id="3$z5ynURvx5" role="66U86">
-        <property role="31rvRB" value="elem" />
         <node concept="1_WVX6" id="3$z5ynURvx6" role="31rvRA">
           <property role="1_WVXG" value="3" />
+        </node>
+        <node concept="1Ev8aq" id="5Z2_GkQgtFz" role="1Ev8aA">
+          <property role="TrG5h" value="elem" />
+          <property role="1Bdp3X" value="true" />
         </node>
       </node>
       <node concept="31rvQp" id="3$z5ynURvx7" role="66U86">
