@@ -704,29 +704,17 @@
       <property role="IQ2nx" value="7140692429575677861" />
       <property role="TrG5h" value="usageName" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
-      <node concept="asaX9" id="2XaKQ3TdfNs" role="lGtFl">
-        <property role="YLPcu" value="2026-11-28" />
-        <property role="YLQ7P" value="ADR 0030: the written (unresolved) name of a feature reference is SysMLv2QualifiedName.text. Read only by legacy helpers and migrations until phase 7." />
-      </node>
     </node>
     <node concept="1TJgyj" id="6coPuU3buuA" role="1TKVEi">
       <property role="IQ2ns" value="7140692429575677862" />
       <property role="20kJfa" value="usage" />
       <ref role="20lvS9" node="6coPuU3buuw" resolve="SysMLv2Usage" />
-      <node concept="asaX9" id="2XaKQ3TdfNo" role="lGtFl">
-        <property role="YLPcu" value="2026-11-28" />
-        <property role="YLQ7P" value="ADR 0030: the target of a feature reference is the last SysMLv2QualifiedName segment of a SysMLv2QualifiedUsageRef or SysMLv2FeatureChain. Read only by legacy helpers and migrations until phase 7." />
-      </node>
     </node>
     <node concept="RPilO" id="3MUZSeFqYDF" role="lGtFl">
       <ref role="RPilL" node="6coPuU3buuA" resolve="usage" />
     </node>
     <node concept="PrWs8" id="3Igz0sZP7py" role="PzmwI">
       <ref role="PrY4T" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
-    </node>
-    <node concept="asaX9" id="2XaKQ3TdfMN" role="lGtFl">
-      <property role="YLPcu" value="2026-11-28" />
-      <property role="YLQ7P" value="ADR 0030: feature references are ISysMLv2FeatureRef (SysMLv2QualifiedUsageRef for a name, SysMLv2FeatureChain for a.b.c). No slot accepts a UsageRef except the deprecated connector/feature-chain 'chain' links; UsageReferencePolicy, scoping helpers and the 6b/6c migrations still use it until phase 7 removes it." />
     </node>
   </node>
   <node concept="PlHQZ" id="4N4m7hrYNgN">
@@ -1046,17 +1034,6 @@
     <ref role="1TJDcQ" node="7ij$Nezl5Dh" resolve="SysMLv2ChainEnd" />
     <node concept="PrWs8" id="fNDJbaAFwY" role="PzmwI">
       <ref role="PrY4T" node="3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
-    </node>
-    <node concept="1TJgyj" id="BOR0Mn7r_E" role="1TKVEi">
-      <property role="IQ2ns" value="717440187291777386" />
-      <property role="20kJfa" value="chain" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="6coPuU3buux" resolve="SysMLv2UsageRef" />
-      <node concept="asaX9" id="2XaKQ3TdfMa" role="lGtFl">
-        <property role="YLPcu" value="2026-11-28" />
-        <property role="YLQ7P" value="ADR 0030 phase 6c: use 'reference' (one ISysMLv2FeatureRef: a qualified name or a feature chain). All stored ends are migrated; legacy behavior helpers still read this link until it is removed in phase 6c step (d)." />
-      </node>
     </node>
     <node concept="1TJgyj" id="7O9Ql6zbBv1" role="1TKVEi">
       <property role="IQ2ns" value="9009971474184697793" />
@@ -2254,17 +2231,6 @@
     <property role="R4oN_" value="feature chain a.b.c that ends a transition; no end name or multiplicity" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="7ij$Nezl5Dh" resolve="SysMLv2ChainEnd" />
-    <node concept="1TJgyj" id="7ij$Nezl5Dy" role="1TKVEi">
-      <property role="IQ2ns" value="8400219579968936546" />
-      <property role="20kJfa" value="chain" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="6coPuU3buux" resolve="SysMLv2UsageRef" />
-      <node concept="asaX9" id="2XaKQ3TdfMJ" role="lGtFl">
-        <property role="YLPcu" value="2026-11-28" />
-        <property role="YLQ7P" value="ADR 0030 phase 6c: use 'reference' (one ISysMLv2FeatureRef: a qualified name or a feature chain). All stored ends are migrated; legacy behavior helpers still read this link until it is removed in phase 6c step (d)." />
-      </node>
-    </node>
   </node>
   <node concept="1TIwiD" id="7ij$Nezl5Dh">
     <property role="EcuMT" value="8400219579968936529" />
@@ -2280,6 +2246,7 @@
       <property role="IQ2ns" value="3407750889245047224" />
       <property role="20kJfa" value="reference" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
     </node>
   </node>

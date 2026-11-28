@@ -1804,7 +1804,7 @@
           <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
       </node>
-      <node concept="2TK7Tu" id="3MUZSeFtiAW" role="3cqZAp">
+      <node concept="2TK7Tu" id="2XaKQ3UopMM" role="3cqZAp">
         <property role="2TTd_B" value="." />
       </node>
       <node concept="2TK7Tu" id="3MUZSeFtiAX" role="3cqZAp">
@@ -1833,7 +1833,7 @@
           <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
       </node>
-      <node concept="2TK7Tu" id="3MUZSeFtiB8" role="3cqZAp">
+      <node concept="2TK7Tu" id="2XaKQ3UopMN" role="3cqZAp">
         <property role="2TTd_B" value="." />
       </node>
       <node concept="2TK7Tu" id="3MUZSeFtiB9" role="3cqZAp">
@@ -2017,7 +2017,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2uUmlE" id="3MUZSeFZHnZ" role="3w00ZY">
             <node concept="LIFWc" id="3MUZSeFZHoa" role="lGtFl">
-              <property role="LIFWd" value="Constant_yj3wp4_a0a0a71a0" />
+              <property role="LIFWd" value="Constant_yj3wp4_a0a0r0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -3646,7 +3646,7 @@
             <node concept="2uUmlE" id="fNDJbb6FA8" role="3w00ZY">
               <node concept="2uUmlD" id="fNDJbb6FAd" role="2uUmly">
                 <node concept="LIFWc" id="fNDJbb6FAh" role="lGtFl">
-                  <property role="LIFWd" value="refNodeList_chain" />
+                  <property role="LIFWd" value="Collection_yxto1n_a0" />
                   <property role="ZRATv" value="true" />
                   <property role="OXtK3" value="false" />
                   <property role="p6zMq" value="0" />
@@ -4797,7 +4797,7 @@
                   <node concept="AsIwX" id="2XaKQ3Q9fTv" role="fooMH">
                     <property role="AsIwZ" value="future" />
                     <node concept="LIFWc" id="6i6xKqAJyRq" role="lGtFl">
-                      <property role="LIFWd" value="property_usageName" />
+                      <property role="LIFWd" value="property_text" />
                       <property role="ZRATv" value="true" />
                       <property role="OXtK3" value="false" />
                     </node>
@@ -4876,7 +4876,7 @@
                   <node concept="AsIwX" id="2XaKQ3Q9fHr" role="fooMH">
                     <property role="AsIwZ" value="future" />
                     <node concept="LIFWc" id="6i6xKqAJySb" role="lGtFl">
-                      <property role="LIFWd" value="property_usageName" />
+                      <property role="LIFWd" value="property_text" />
                       <property role="ZRATv" value="true" />
                       <property role="OXtK3" value="false" />
                     </node>

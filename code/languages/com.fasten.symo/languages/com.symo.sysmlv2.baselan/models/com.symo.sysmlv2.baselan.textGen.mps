@@ -5753,18 +5753,6 @@
             </node>
           </node>
         </node>
-        <node concept="lc7rE" id="BOR0Mn7wN2" role="3cqZAp">
-          <node concept="l9S2W" id="BOR0Mn7wN4" role="lcghm">
-            <property role="lbP0B" value="." />
-            <property role="XA4eZ" value="true" />
-            <node concept="2OqwBi" id="BOR0Mn7wN6" role="lbANJ">
-              <node concept="117lpO" id="BOR0Mn7wN9" role="2Oq$k0" />
-              <node concept="3Tsc0h" id="BOR0Mn7wNa" role="2OqNvi">
-                <ref role="3TtcxE" to="5rf1:BOR0Mn7r_E" resolve="chain" />
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3clFbJ" id="2XaKQ3PunUx" role="3cqZAp">
           <node concept="3y3z36" id="2XaKQ3PunUy" role="3clFbw">
             <node concept="2OqwBi" id="2XaKQ3PunUz" role="3uHU7B">
@@ -22836,18 +22824,6 @@
     <ref role="WuzLi" to="5rf1:7O9Ql6Cf9IB" resolve="SysMLv2FeatureChainEnd" />
     <node concept="11bSqf" id="7O9Ql6CwnnP" role="11c4hB">
       <node concept="3clFbS" id="7O9Ql6CwnnQ" role="2VODD2">
-        <node concept="lc7rE" id="7O9Ql6Cwnoh" role="3cqZAp">
-          <node concept="l9S2W" id="7O9Ql6Cwnoi" role="lcghm">
-            <property role="lbP0B" value="." />
-            <property role="XA4eZ" value="true" />
-            <node concept="2OqwBi" id="7O9Ql6Cwnoj" role="lbANJ">
-              <node concept="117lpO" id="7O9Ql6Cwnok" role="2Oq$k0" />
-              <node concept="3Tsc0h" id="7O9Ql6Cwnol" role="2OqNvi">
-                <ref role="3TtcxE" to="5rf1:7ij$Nezl5Dy" resolve="chain" />
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3clFbJ" id="2XaKQ3PunVx" role="3cqZAp">
           <node concept="3y3z36" id="2XaKQ3PunVy" role="3clFbw">
             <node concept="2OqwBi" id="2XaKQ3PunVz" role="3uHU7B">
