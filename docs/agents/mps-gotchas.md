@@ -12,6 +12,22 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Behavior `this`, local-binding `parse_java` replace, exact-set scope tests and stdlib (2026-11-28)
+
+* In behavior method JSON, `this` is `jetbrains.mps.lang.behavior.structure.ThisNodeExpression`; there is
+  no `jetbrains.mps.lang.smodel.structure.ThisNodeExpression`.
+* `mps_mcp_parse_java_and_insert` with `mode: "replace"` on a method's `StatementList` binds the
+  method's existing local variables and parameters by name. The same snippet inserted elsewhere leaves
+  them unresolved. Use fully qualified type names (`org.jetbrains.mps.openapi.model.SNode`,
+  `java.util.List`). To avoid the "can produce NullPointerException" warnings, null-check a local
+  instead of chaining `getParent().getParent()`.
+* A `ScopesTest` annotation compares the exact set of elements. In slots whose scope includes accessory
+  (standard-library) models, the expected set also contains every matching library element (e.g. about
+  20 stdlib action usages in a perform slot), so the test is unreadable. Assert membership instead:
+  `assert true qn.getScope(concept/X/, seg).getAvailableElements(null).contains(<label>)`.
+* Running a new test before its module is made gives "Could not find tests". MAKE the test solution
+  first.
+
 ## An intention on a parent concept is not offered at a caret in a child cell (2026-11-27)
 
 An `invoke intention` editor test fails with `Expected one, found 0 intentions matching id ...` when

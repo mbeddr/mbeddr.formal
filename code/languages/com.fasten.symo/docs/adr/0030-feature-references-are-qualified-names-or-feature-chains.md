@@ -180,6 +180,25 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
    scope path, no dedicated test). Still open: editor cells for chains in these slots (phase 4)); (b) `performed`, `exhibited`,
    `included`, `satisfied`, `referenced` x3; (c) connector / feature-chain ends. For each: widen, convert
    data by script, restore test annotations, narrow, green model checking.
+   *Status (b), 2026-11-28, uncommitted: the seven slots hold one `ISysMLv2FeatureRef`; the shared helper
+   `FeatureRefPolicy` (`requiredKind`, `targets`, `lastTarget`) answers the role-specific kind and the chain
+   targets for any feature reference. Choices and their consequences:*
+   * *The importer's wrong-kind rule was not ported. The required kind applies to the last target and is
+     enforced by scoping, so a name of the wrong kind stays unresolved text instead of being bound and then
+     rejected. The `_630_UsageReferenceContracts` and `_640_TransitionEffectContracts` counts changed
+     accordingly (e.g. all-wrong-kinds now (7,0,7), static paths (3,0,0); the wrong-kind perform effect is
+     (1,0,0,1)).*
+   * *Migration of legacy sibling chains: one segment per dotted element, each bound to its old target. The
+     alias or path spelling of the legacy text is lost and `useShortName` stays false. The `_630` migration
+     test rebuilds the legacy shape from the imported chains, migrates it and compares names and targets.*
+   * *Editor: typing `.` no longer extends a perform chain; the intention "Extend to Feature Chain" does.
+     Editor test `_430` was ported to the intention.*
+   * *Self-scope: `ISysMLv2Namespace.candidateMembers` leaves a usage out of the scope seen from inside it,
+     which made `perform recurse;` inside `action recurse` unresolvable. Kept the general rule;
+     `FeatureRefPolicy.withEnclosingUsages` adds the named enclosing elements (not hidden by a nearer member of
+     the same name) to the first segment of a role-specific feature reference. `_390_EnclosingPerformedActionScope`
+     tests it (mutation-checked).*
+   * *All four suites green (importer 496, scope 143, checking 289, editor 82).*
 7. **Retire.** Remove the sibling-chain encoding and deprecate `SysMLv2UsageRef`; update ADR 0029
    (its open point) and the project TODO.
 
