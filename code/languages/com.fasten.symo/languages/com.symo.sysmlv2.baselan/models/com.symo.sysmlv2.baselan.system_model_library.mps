@@ -107778,9 +107778,12 @@
             </node>
             <node concept="3sj5J8" id="4QEfSMD5_tM" role="SPUDs">
               <node concept="3v7bcU" id="4QEfSMD5_tN" role="3sj5Jd">
-                <node concept="3wdj9f" id="4QEfSMD5_tO" role="3v7bcY">
-                  <property role="3wdj9b" value="body" />
-                  <ref role="3wdj98" node="4QEfSMD5_tz" resolve="body" />
+                <node concept="fooMJ" id="5LhAU6DfUc$" role="3v7bcY">
+                  <node concept="AsIwX" id="5LhAU6DfUcy" role="fooMH">
+                    <node concept="AsIwU" id="5LhAU6DfUcz" role="AsIwY">
+                      <ref role="AsIwW" node="4QEfSMD5_tz" resolve="body" />
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
@@ -119832,8 +119835,10 @@
             <property role="3HG_t5" value="An assertion that all viewpointSatisfactions are true." />
           </node>
           <node concept="3TIFEV" id="4QEfSMD5A4d" role="SPUDs">
-            <node concept="3wdj9f" id="4QEfSMD5A4e" role="3TIFEW">
-              <property role="3wdj9b" value="viewpointSatisfactions" />
+            <node concept="fooMJ" id="5LhAU6DfUgz" role="3TIFEW">
+              <node concept="AsIwX" id="5LhAU6DfUgy" role="fooMH">
+                <property role="AsIwZ" value="viewpointSatisfactions" />
+              </node>
             </node>
             <node concept="3HG_t4" id="4QEfSMD5A4f" role="SPUDs">
               <property role="3HG_t5" value="The required ViewpointChecks." />
