@@ -42665,5 +42665,88 @@
       </node>
     </node>
   </node>
+  <node concept="1lH9Xt" id="5Z2_Gl2_DJk">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_352_NestedFeatureChainExpressionTargetScope" />
+    <node concept="1qefOq" id="5Z2_Gl2_DJl" role="1SKRRt">
+      <node concept="2h0jOr" id="5Z2_Gl2_DJm" role="1qenE9">
+        <property role="TrG5h" value="_352_NestedFeatureChainExpressionTargetScope_file" />
+        <node concept="3Z9vzX" id="5Z2_Gl2_DJn" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="3ZUotO" id="5Z2_Gl2_DJo" role="3Z9vGx">
+            <property role="TrG5h" value="Wheel" />
+            <node concept="8GF0z" id="5Z2_Gl2_DJp" role="3w00ZY">
+              <property role="TrG5h" value="sensor" />
+            </node>
+            <node concept="8GF0z" id="5Z2_Gl2_DJq" role="3w00ZY">
+              <property role="TrG5h" value="hub" />
+            </node>
+          </node>
+          <node concept="3ZUotO" id="5Z2_Gl2_DJr" role="3Z9vGx">
+            <property role="TrG5h" value="Vehicle" />
+            <node concept="8GF0z" id="5Z2_Gl2_DJs" role="3w00ZY">
+              <property role="TrG5h" value="wheel" />
+              <node concept="8CKM2" id="5Z2_Gl2_DJt" role="3w00ZT">
+                <node concept="AsIwX" id="5Z2_Gl2_DJu" role="1MHwYB">
+                  <node concept="AsIwU" id="5Z2_Gl2_DJv" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl2_DJo" resolve="Wheel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="5Z2_Gl2_DJw" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+            <node concept="8CKM2" id="5Z2_Gl2_DJx" role="3w00ZT">
+              <node concept="AsIwX" id="5Z2_Gl2_DJy" role="1MHwYB">
+                <node concept="AsIwU" id="5Z2_Gl2_DJz" role="AsIwY">
+                  <ref role="AsIwW" node="5Z2_Gl2_DJr" resolve="Vehicle" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="5Z2_Gl2_DJ$" role="3Z9vGx">
+            <property role="TrG5h" value="nested" />
+            <node concept="OOehv" id="5Z2_Gl2_DJ_" role="2gbwqI">
+              <node concept="OOehv" id="5Z2_Gl2_DJA" role="OOeht">
+                <node concept="8d1xg" id="5Z2_Gl2_DJB" role="OOeht">
+                  <node concept="fooMJ" id="5Z2_Gl2_DJC" role="OOehQ">
+                    <node concept="AsIwX" id="5Z2_Gl2_DJG" role="fooMH">
+                      <node concept="AsIwU" id="5Z2_Gl2_DJH" role="AsIwY">
+                        <ref role="AsIwW" node="5Z2_Gl2_DJw" resolve="car" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="5Z2_Gl2_DJI" role="OOehs">
+                  <node concept="AsIwX" id="5Z2_Gl2_DJM" role="fooMH">
+                    <node concept="AsIwU" id="5Z2_Gl2_DJN" role="AsIwY">
+                      <ref role="AsIwW" node="5Z2_Gl2_DJs" resolve="wheel" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="5Z2_Gl2_DJO" role="OOehs">
+                <node concept="AsIwX" id="5Z2_Gl2_DJS" role="fooMH">
+                  <node concept="AsIwU" id="5Z2_Gl2_DJT" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl2_DJp" resolve="sensor" />
+                    <node concept="2rqxmr" id="5Z2_Gl2_DJU" role="lGtFl">
+                      <ref role="1BTHP0" node="5Z2_Gl2_DJp" resolve="sensor" />
+                      <node concept="3KTrbX" id="5Z2_Gl2_DJV" role="3KTr4d">
+                        <ref role="3AHY9a" node="5Z2_Gl2_DJp" resolve="sensor" />
+                      </node>
+                      <node concept="3KTrbX" id="5Z2_Gl2_DJW" role="3KTr4d">
+                        <ref role="3AHY9a" node="5Z2_Gl2_DJq" resolve="hub" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
