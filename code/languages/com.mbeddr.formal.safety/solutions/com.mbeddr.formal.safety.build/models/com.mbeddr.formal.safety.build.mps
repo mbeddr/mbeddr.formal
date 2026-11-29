@@ -1850,35 +1850,6 @@
             </node>
           </node>
         </node>
-        <node concept="1yeLz9" id="5Zik4DTUfD1" role="1TViLv">
-          <property role="TrG5h" value="com.symo.sysmlv2.baselan.generator" />
-          <property role="3LESm3" value="9296eddd-4448-429b-95ac-3fe02a33cfd4" />
-          <node concept="1BupzO" id="5Zik4DTUfDf" role="3bR31x">
-            <property role="3ZfqAx" value="generator/templates" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="5Zik4DTUfDg" role="1HemKq">
-              <node concept="398BVA" id="5Zik4DTUfD2" role="3LXTmr">
-                <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
-                <node concept="2Ry0Ak" id="5Zik4DTUfD3" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="5Zik4DTUfD4" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
-                    <node concept="2Ry0Ak" id="5Zik4DTUfD5" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="5Zik4DTUfD6" role="2Ry0An">
-                        <property role="2Ry0Am" value="templates" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="5Zik4DTUfDh" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="1SiIV0" id="5Zik4DTUlg6" role="3bR37C">
           <node concept="3bR9La" id="5Zik4DTUlg7" role="1SiIV1">
             <ref role="3bR37D" node="5Zik4DTUkc$" resolve="com.symo.kerml.baselan" />
@@ -18077,6 +18048,11 @@
             <node concept="3qWCbU" id="7Ru_IKEbDtZ" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5Z2_Gl3ceNM" role="3bR37C">
+          <node concept="3bR9La" id="5Z2_Gl3ceNN" role="1SiIV1">
+            <ref role="3bR37D" to="90a9:77YfcvOLBqQ" resolve="de.itemis.mps.comparator" />
           </node>
         </node>
       </node>

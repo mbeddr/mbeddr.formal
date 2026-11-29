@@ -585,6 +585,9 @@
       <node concept="m$f5U" id="7a7$evTWB8n" role="m$_yh">
         <ref role="m$f5T" node="7a7$evTWl$t" resolve="fasten.symo" />
       </node>
+      <node concept="m$_yC" id="5Z2_Gl3c_i1" role="m$_yJ">
+        <ref role="m$_y1" to="ffeo:4k71ibbKLe8" resolve="jetbrains.mps.core" />
+      </node>
       <node concept="m$_yC" id="7a7$evTWCDI" role="m$_yJ">
         <ref role="m$_y1" to="k3fp:6hyv0iVPlE4" resolve="com.mpsbasics" />
       </node>
@@ -1408,35 +1411,6 @@
             </node>
             <node concept="3qWCbU" id="5Zik4DTUfD0" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-            </node>
-          </node>
-        </node>
-        <node concept="1yeLz9" id="5Zik4DTUfD1" role="1TViLv">
-          <property role="TrG5h" value="com.symo.sysmlv2.baselan.generator" />
-          <property role="3LESm3" value="9296eddd-4448-429b-95ac-3fe02a33cfd4" />
-          <node concept="1BupzO" id="5Zik4DTUfDf" role="3bR31x">
-            <property role="3ZfqAx" value="generator/templates" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="5Zik4DTUfDg" role="1HemKq">
-              <node concept="398BVA" id="5Zik4DTUfD2" role="3LXTmr">
-                <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
-                <node concept="2Ry0Ak" id="5Zik4DTUfD3" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="5Zik4DTUfD4" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
-                    <node concept="2Ry0Ak" id="5Zik4DTUfD5" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="5Zik4DTUfD6" role="2Ry0An">
-                        <property role="2Ry0Am" value="templates" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="5Zik4DTUfDh" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-              </node>
             </node>
           </node>
         </node>
