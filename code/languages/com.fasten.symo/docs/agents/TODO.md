@@ -1900,14 +1900,24 @@ discussion. Each item says which lesson is blocked or affected.
   90/90. MAKE the test solutions before running suites, see mps-gotchas.md.*
 * Open (2026-11-28), follow-ups from ADR 0030 group (d):
   * Done (2026-11-29): the target of a `SysMLv2FeatureChainExpression` is covered by the scope tests
-    `_350_FeatureChainScope` (a chain target) and `_351_FeatureChainExpressionTargetScope` (a single-name
-    target), and by the importer test `_141_ExpressionChainImportTest` (structural, expected `TestNode`
-    fixture). Still open: a test where the operand does not resolve (the target scope should be empty), and
-    an operand that is itself a chain expression.
-  * A `SysMLv2FeatureChain` is accepted as `referent` of any feature reference expression, while the
-    spec allows a chain only in the satisfy subject. Consider a constraint.
-  * The default substitute menus of `SysMLv2QualifiedUsageRef` and `SysMLv2FeatureReferenceExpression`
-    are deprecated `SubstituteMenu_Default` roots. Migrate them.
+    `_350_FeatureChainScope` (a chain target), `_351_FeatureChainExpressionTargetScope` (a single-name
+    target) and `_352_NestedFeatureChainExpressionTargetScope` (the operand is itself a chain expression,
+    `car.wheel.sensor` offers the features of `Wheel`), and by the importer test
+    `_141_ExpressionChainImportTest` (structural, expected `TestNode` fixture). An operand that does not
+    resolve cannot get a `ScopesTest` (`checkingReference` needs a resolved target); it is covered at the
+    checking level by `textProbe = ghost.sensor` in `_360_FeatureChainChecking` (both segments are
+    reported as unresolved).
+  * Done (2026-11-29): a `SysMLv2FeatureChain` as `referent` of a `SysMLv2FeatureReferenceExpression` is
+    only valid as the subject of a satisfy (the concept doc already says so). The checking rule
+    `check_SysMLv2FeatureReferenceExpression_chainReferent` reports an error everywhere else. Test
+    `_361_FeatureChainReferentChecking`, mutation-checked both ways (exemption removed: the satisfy
+    subject is flagged; rule disabled: the expected error is missing). The rule tests the parent concept,
+    not the `subject` role; that is enough as long as the satisfy has no other expression child.
+  * Done (2026-11-29): the four default substitute menus of `SysMLv2QualifiedUsageRef`,
+    `SysMLv2FeatureReferenceExpression`, `SysMLv2MetadataUsage` and `SysMLv2FeatureChain` were deprecated
+    `SubstituteMenu_Default` roots; they are now `SubstituteMenu` roots with the default menu type. No
+    `SubstituteMenu_Default` remains in the project. The editor suite is 90/90 but not every migrated menu
+    is mutation-checked.
 * Resolved (2026-11-24): the editor suite is green (76 tests). `_106_CalcRef_ResolveQualifiedText` was a
   duplicate-roots fixture problem, `_300_Expressions_ReplaceLiteralWithFeatureReference` was ambiguous
   completion between the two wrap menus (see ADR 0026 section above and the gotchas file). Mutation
