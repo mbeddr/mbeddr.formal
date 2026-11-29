@@ -30820,5 +30820,38 @@
       </node>
     </node>
   </node>
+  <node concept="WtQ9Q" id="cHHaqL32eA">
+    <property role="TrG5h" value="SysMLv2QuantityExpression_TextGen" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="WuzLi" to="5rf1:cHHaqKWWUP" resolve="SysMLv2QuantityExpression" />
+    <node concept="11bSqf" id="cHHaqL32eB" role="11c4hB">
+      <node concept="3clFbS" id="cHHaqL32eC" role="2VODD2">
+        <node concept="lc7rE" id="cHHaqL32eD" role="3cqZAp">
+          <node concept="l9hG8" id="cHHaqL32eE" role="lcghm">
+            <node concept="2OqwBi" id="cHHaqL32eF" role="lb14g">
+              <node concept="117lpO" id="cHHaqL32eG" role="2Oq$k0" />
+              <node concept="3TrEf2" id="cHHaqL32eH" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:cHHaqKWWUQ" resolve="magnitude" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="cHHaqL32eI" role="lcghm">
+            <property role="lacIc" value=" [" />
+          </node>
+          <node concept="l9hG8" id="cHHaqL32eJ" role="lcghm">
+            <node concept="2OqwBi" id="cHHaqL32eK" role="lb14g">
+              <node concept="117lpO" id="cHHaqL32eL" role="2Oq$k0" />
+              <node concept="3TrEf2" id="cHHaqL32eM" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:cHHaqKWWUR" resolve="measurementReference" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="cHHaqL32eN" role="lcghm">
+            <property role="lacIc" value="]" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

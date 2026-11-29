@@ -8319,5 +8319,103 @@
       <ref role="1YaFvo" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
     </node>
   </node>
+  <node concept="18kY7G" id="cHHaqM3bhF">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2TriggerInvocationExpression_argument" />
+    <node concept="3clFbS" id="cHHaqM3bhG" role="18ibNy">
+      <node concept="3cpWs8" id="cHHaqM3bhH" role="3cqZAp">
+        <node concept="3cpWsn" id="cHHaqM3bhI" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="cHHaqM3bhJ" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:cHHaqL32fi" resolve="TimingExpressions" />
+            <ref role="37wK5l" to="5wt7:cHHaqM0AMr" resolve="argumentProblem" />
+            <node concept="1YBJjd" id="cHHaqM3bhK" role="37wK5m">
+              <ref role="1YBMHb" node="cHHaqM3bhX" resolve="expression" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="cHHaqM3bhL" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="cHHaqM3bhM" role="3cqZAp">
+        <node concept="3y3z36" id="cHHaqM3bhN" role="3clFbw">
+          <node concept="37vLTw" id="cHHaqM3bhO" role="3uHU7B">
+            <ref role="3cqZAo" node="cHHaqM3bhI" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="cHHaqM3bhP" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="cHHaqM3bhQ" role="3clFbx">
+          <node concept="2MkqsV" id="cHHaqM3bhR" role="3cqZAp">
+            <node concept="37vLTw" id="cHHaqM3bhS" role="2MkJ7o">
+              <ref role="3cqZAo" node="cHHaqM3bhI" resolve="p" />
+            </node>
+            <node concept="2OqwBi" id="cHHaqM3bhT" role="1urrMF">
+              <node concept="1YBJjd" id="cHHaqM3bhU" role="2Oq$k0">
+                <ref role="1YBMHb" node="cHHaqM3bhX" resolve="expression" />
+              </node>
+              <node concept="3TrEf2" id="cHHaqM3bhV" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:QOfraDMrt" resolve="argument" />
+              </node>
+            </node>
+            <node concept="AMVWg" id="cHHaqM3bhW" role="lGtFl">
+              <property role="TrG5h" value="trigger_argument_problem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="cHHaqM3bhX" role="1YuTPh">
+      <property role="TrG5h" value="expression" />
+      <ref role="1YaFvo" to="5rf1:QOfraDMrr" resolve="SysMLv2TriggerInvocationExpression" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="cHHaqM3bic">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2QuantityExpression_operands" />
+    <node concept="3clFbS" id="cHHaqM3bid" role="18ibNy">
+      <node concept="3cpWs8" id="cHHaqM3bie" role="3cqZAp">
+        <node concept="3cpWsn" id="cHHaqM3bif" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="cHHaqM3big" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:cHHaqL32fi" resolve="TimingExpressions" />
+            <ref role="37wK5l" to="5wt7:cHHaqM0AOf" resolve="quantityProblem" />
+            <node concept="1YBJjd" id="cHHaqM3bih" role="37wK5m">
+              <ref role="1YBMHb" node="cHHaqM3biu" resolve="expression" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="cHHaqM3bii" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="cHHaqM3bij" role="3cqZAp">
+        <node concept="3y3z36" id="cHHaqM3bik" role="3clFbw">
+          <node concept="37vLTw" id="cHHaqM3bil" role="3uHU7B">
+            <ref role="3cqZAo" node="cHHaqM3bif" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="cHHaqM3bim" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="cHHaqM3bin" role="3clFbx">
+          <node concept="2MkqsV" id="cHHaqM3bio" role="3cqZAp">
+            <node concept="37vLTw" id="cHHaqM3bip" role="2MkJ7o">
+              <ref role="3cqZAo" node="cHHaqM3bif" resolve="p" />
+            </node>
+            <node concept="2OqwBi" id="cHHaqM3biq" role="1urrMF">
+              <node concept="1YBJjd" id="cHHaqM3bir" role="2Oq$k0">
+                <ref role="1YBMHb" node="cHHaqM3biu" resolve="expression" />
+              </node>
+              <node concept="3TrEf2" id="cHHaqM3bis" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:cHHaqKWWUQ" resolve="magnitude" />
+              </node>
+            </node>
+            <node concept="AMVWg" id="cHHaqM3bit" role="lGtFl">
+              <property role="TrG5h" value="quantity_operand_problem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="cHHaqM3biu" role="1YuTPh">
+      <property role="TrG5h" value="expression" />
+      <ref role="1YaFvo" to="5rf1:cHHaqKWWUP" resolve="SysMLv2QuantityExpression" />
+    </node>
+  </node>
 </model>
 

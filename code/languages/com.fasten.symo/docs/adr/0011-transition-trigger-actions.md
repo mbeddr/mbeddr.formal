@@ -118,3 +118,8 @@ The "unsupported" sentence above is superseded. The importer now reads `accept a
 kind and argument directly on `SysMLv2AcceptActionUsage`; that was replaced by migration
 `TriggerInvocationAtPayload` (language version 15) and the old fields were removed. The argument types
 (`after` a duration, `at` an instant, `when` a Boolean) are not checked yet; see the project TODO.
+
+**Update (2026-11-29):** [ADR 0036](0036-timing-trigger-arguments-and-quantity-expressions.md)
+adds argument checks for supported expressions, structured scalar quantities,
+timing-specific editor entry and acknowledgement/timeout model contracts.
+Unsupported expression forms still defer type classification.

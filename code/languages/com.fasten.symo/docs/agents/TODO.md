@@ -7,6 +7,26 @@ investigations specific to this project's own domain and generator pipeline).
 
 ## Current test status (2026-11-21) — read this before trusting a count below
 
+**Timing extension validation, 2026-11-29 (ADR 0036):** all 26 new tests pass
+(16 checking/model contracts, 6 editor contracts and 4 importer contracts).
+The full checking suite is 310/0 and the editor suite 96/0. Importer smoke tests
+are 494/3; existing-file tests are 106/5. The eight failures were reproduced
+with the new quantity import disabled:
+
+- `_310_ShortNameTest.testUsageAndAnnotationShortNames` and
+  `_550_ActionBodySequencingTest.testWhileLoopUsage` /
+  `testThenMemberBeforeActionNode` expect one space before a while-loop body;
+  the existing loop TextGen emits two.
+- The five `_140_ExistingFilesLimitationsTest` methods currently assert
+  successful round trips despite their `testRejects...` names. The importer
+  still explicitly rejects their reference-subsetting, non-occurrence usage,
+  qualified feature-chain and metadata-body constructs.
+
+Disabling quantity import also makes both new native-model comparison tests
+fail, while the text-only round trips still pass. Restoring the importer
+returns all four new importer tests to green. Keep these older failures
+separate from the timing implementation.
+
 The entries further down are a chronological log; the counts in them are what was observed **at that
 time** and were not re-checked afterwards.
 
@@ -1806,9 +1826,13 @@ discussion. Each item says which lesson is blocked or affected.
 - **Trigger and effect fidelity (Lesson 7 audit, 2026-11-21).** (A) Done 2026-11-21: the trigger is
   a `SysMLv2TriggerInvocationExpression` in the payload `value`, as in the spec; the old
   `triggerKind`/`triggerExpression` fields are removed (ADR 0011 addendum). (B) Trigger arguments are
-  never checked (`after` a duration, `at` an instant, `when` a Boolean). Deliberately no "cannot yet be
-  verified" warning like the guard one: it would put a warning on every time and change trigger in the
-  tutorial; add the check together with real expressions. (C) `do action beep : Beep` is a
+  **Implemented 2026-11-29, ADR 0036:** supported trigger arguments are checked (`after` a duration,
+  `at` an instant, `when` a Boolean), including declared feature types, scalar quantities with reified
+  measurement references, and structured Boolean expressions. Explicit non-scalar argument
+  multiplicities are rejected. Unknown or incomplete expressions defer checking without a blanket
+  warning. Compound units, general arithmetic type inference and calendar-value constructors remain
+  separate work. Timing editor contracts and a handwritten acknowledgement/timeout importer witness
+  cover the new support. (C) `do action beep : Beep` is a
   `SysMLv2PlainActionUsage`, which ADR 0010 already documents (the keyword form declares a new action,
   `do run` owns a `SysMLv2PerformActionUsage`); the grammar calls both PerformActionUsage, so revisit only
   if the audit of the effect path flags it again.

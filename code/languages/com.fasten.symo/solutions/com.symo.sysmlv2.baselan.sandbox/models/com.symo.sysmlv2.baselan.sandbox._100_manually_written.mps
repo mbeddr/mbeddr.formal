@@ -99,7 +99,9 @@
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
       </concept>
+      <concept id="6565018810687231263" name="com.symo.sysmlv2.baselan.structure.SysMLv2AndExpression" flags="ng" index="hRFjc" />
       <concept id="6565018810687231271" name="com.symo.sysmlv2.baselan.structure.SysMLv2GreaterThanExpression" flags="ng" index="hRFjO" />
+      <concept id="6565018810687231272" name="com.symo.sysmlv2.baselan.structure.SysMLv2GreaterThanOrEqualExpression" flags="ng" index="hRFjV" />
       <concept id="4376090928958005870" name="com.symo.sysmlv2.baselan.structure.SysMLv2FlowUsage" flags="ng" index="2hSLRH">
         <property id="4117158836747614235" name="isAll" index="354aSY" />
         <child id="4376090928965378360" name="types" index="2hs9UV" />
@@ -140,6 +142,10 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
+        <child id="229037784092102326" name="magnitude" index="2NRBCg" />
+        <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
       </concept>
       <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
         <child id="5832150571255009879" name="targetFeature" index="OOehs" />
@@ -5503,6 +5509,371 @@
                 </node>
               </node>
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="cHHaqNslAP">
+    <property role="TrG5h" value="_420_radio_acknowledgement_or_timeout" />
+    <node concept="3Z9vzX" id="cHHaqNslAQ" role="2h0jOs">
+      <property role="TrG5h" value="DroneRadioTiming" />
+      <node concept="3w00Z_" id="cHHaqNslAR" role="3Z9vGx">
+        <property role="TrG5h" value="LinkAck" />
+      </node>
+      <node concept="3xZtmp" id="cHHaqNslAS" role="3Z9vGx">
+        <property role="TrG5h" value="RadioPort" />
+        <node concept="3w00Zz" id="cHHaqNslAT" role="3xZtmj">
+          <property role="TrG5h" value="acknowledgement" />
+          <node concept="3xZtmk" id="cHHaqNslAU" role="3w00ZV" />
+          <node concept="3w00Zy" id="cHHaqNslAV" role="3w00ZT">
+            <node concept="AsIwX" id="cHHaqNslAW" role="1MHwYB">
+              <node concept="AsIwU" id="cHHaqNslAX" role="AsIwY">
+                <ref role="AsIwW" node="cHHaqNslAR" resolve="LinkAck" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66U8J" id="cHHaqNslAY" role="3Z9vGx">
+        <property role="TrG5h" value="RadioHandshake" />
+        <node concept="3xZtmn" id="cHHaqNslAZ" role="66U86">
+          <property role="TrG5h" value="radio" />
+          <node concept="3xZtmm" id="cHHaqNslB0" role="3xZtlF">
+            <node concept="AsIwX" id="cHHaqNslB2" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNslB3" role="AsIwY">
+                <ref role="AsIwW" node="cHHaqNslAS" resolve="RadioPort" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhU9" id="cHHaqNslB4" role="66U86">
+          <property role="TrG5h" value="timeout" />
+          <node concept="8EhVB" id="cHHaqNslB5" role="8EhU5">
+            <node concept="AsIwX" id="cHHaqNslB7" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNslB8" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNslB9" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="2NRBCj" id="cHHaqNslBa" role="2gbwqI">
+            <node concept="1_WVX6" id="cHHaqNslBb" role="2NRBCg">
+              <property role="1_WVXG" value="2" />
+            </node>
+            <node concept="fooMJ" id="cHHaqNslBc" role="2NRBCh">
+              <node concept="AsIwX" id="cHHaqNslBg" role="fooMH">
+                <node concept="AsIwU" id="cHHaqNslBh" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="cHHaqNslBi" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3sYOoB" id="cHHaqNslBj" role="66U86">
+          <node concept="1yxWCt" id="cHHaqNslBk" role="1yxWCs">
+            <node concept="2uUmlD" id="cHHaqNslBl" role="1WAobR">
+              <node concept="fooMJ" id="cHHaqNslBm" role="3rczFo">
+                <node concept="AsIwX" id="cHHaqNslBq" role="fooMH">
+                  <node concept="AsIwU" id="cHHaqNslBr" role="AsIwY">
+                    <ref role="AsIwW" node="cHHaqNslBs" resolve="waiting" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="cHHaqNslBs" role="66U86">
+          <property role="TrG5h" value="waiting" />
+        </node>
+        <node concept="SPUEG" id="cHHaqNslBt" role="66U86">
+          <property role="TrG5h" value="connected" />
+        </node>
+        <node concept="SPUEG" id="cHHaqNslBu" role="66U86">
+          <property role="TrG5h" value="failed" />
+        </node>
+        <node concept="3oOLx2" id="cHHaqNslBv" role="66U86">
+          <property role="TrG5h" value="ackReceived" />
+          <node concept="34u_n3" id="cHHaqNslBI" role="3QFEA6">
+            <node concept="34u_n2" id="cHHaqNslBO" role="34u_ne">
+              <node concept="35c6Nh" id="cHHaqNslBT" role="34u_n0">
+                <property role="TrG5h" value="ack" />
+                <node concept="35c6Ng" id="cHHaqNslBU" role="35c6Nl">
+                  <node concept="AsIwX" id="cHHaqNslBW" role="2_tBl3">
+                    <node concept="AsIwU" id="cHHaqNslBX" role="AsIwY">
+                      <ref role="AsIwW" node="cHHaqNslAR" resolve="LinkAck" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3xZtmk" id="cHHaqNslBY" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+              </node>
+              <node concept="35c6Nh" id="cHHaqNslBZ" role="34u_n1">
+                <node concept="3xZtmk" id="cHHaqNslC0" role="35c6Nr" />
+                <node concept="3bnkR8" id="cHHaqNslC1" role="34b1dU">
+                  <property role="3bnkR9" value="radio" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dk" id="cHHaqNslC2" role="31b6dK">
+            <node concept="3ldkbQ" id="cHHaqNslC9" role="31b6dj">
+              <node concept="fooMJ" id="cHHaqNslCa" role="3rczFo">
+                <node concept="AsIwX" id="cHHaqNslCe" role="fooMH">
+                  <node concept="AsIwU" id="cHHaqNslCf" role="AsIwY">
+                    <ref role="AsIwW" node="cHHaqNslBs" resolve="waiting" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="cHHaqNslCg" role="31b6dW">
+            <node concept="2uUmlD" id="cHHaqNslCn" role="31b6dg">
+              <node concept="fooMJ" id="cHHaqNslCo" role="3rczFo">
+                <node concept="AsIwX" id="cHHaqNslCs" role="fooMH">
+                  <node concept="AsIwU" id="cHHaqNslCt" role="AsIwY">
+                    <ref role="AsIwW" node="cHHaqNslBt" resolve="connected" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="cHHaqNslCu" role="66U86">
+          <property role="TrG5h" value="timeoutExpired" />
+          <node concept="34u_n3" id="cHHaqNslCH" role="3QFEA6">
+            <node concept="34u_n2" id="cHHaqNslCN" role="34u_ne">
+              <node concept="35c6Nh" id="cHHaqNslCS" role="34u_n0">
+                <node concept="3xZtmk" id="cHHaqNslCT" role="35c6Nr">
+                  <property role="3xZtlB" value="mwptYtLWO0/inout" />
+                </node>
+                <node concept="3a$voH" id="cHHaqNslCU" role="34b1dU">
+                  <property role="3a$voE" value="64OSbxAUB1k/after" />
+                  <node concept="8d1xg" id="cHHaqNslCV" role="3a$voF">
+                    <node concept="fooMJ" id="cHHaqNslCW" role="OOehQ">
+                      <node concept="AsIwX" id="cHHaqNslD0" role="fooMH">
+                        <node concept="AsIwU" id="cHHaqNslD1" role="AsIwY">
+                          <ref role="AsIwW" node="cHHaqNslB4" resolve="timeout" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="cHHaqNslD2" role="34u_n1">
+                <node concept="3xZtmk" id="cHHaqNslD3" role="35c6Nr" />
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dk" id="cHHaqNslD4" role="31b6dK">
+            <node concept="3ldkbQ" id="cHHaqNslDb" role="31b6dj">
+              <node concept="fooMJ" id="cHHaqNslDc" role="3rczFo">
+                <node concept="AsIwX" id="cHHaqNslDg" role="fooMH">
+                  <node concept="AsIwU" id="cHHaqNslDh" role="AsIwY">
+                    <ref role="AsIwW" node="cHHaqNslBs" resolve="waiting" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="cHHaqNslDi" role="31b6dW">
+            <node concept="2uUmlD" id="cHHaqNslDp" role="31b6dg">
+              <node concept="fooMJ" id="cHHaqNslDq" role="3rczFo">
+                <node concept="AsIwX" id="cHHaqNslDu" role="fooMH">
+                  <node concept="AsIwU" id="cHHaqNslDv" role="AsIwY">
+                    <ref role="AsIwW" node="cHHaqNslBu" resolve="failed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66U8D" id="cHHaqNslDw" role="3Z9vGx">
+        <property role="TrG5h" value="WaitForScheduledCheck" />
+        <node concept="35c6Nh" id="cHHaqNslDx" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="deadline" />
+          <node concept="35c6Ng" id="cHHaqNslDy" role="35c6Nl">
+            <node concept="AsIwX" id="cHHaqNslD$" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNslD_" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5$R4" resolve="Time" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNslDA" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5$Sn" resolve="TimeInstantValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="cHHaqNslDB" role="35c6Nr" />
+        </node>
+        <node concept="34u_n2" id="cHHaqNslDC" role="66U86">
+          <node concept="35c6Nh" id="cHHaqNslDH" role="34u_n0">
+            <node concept="3xZtmk" id="cHHaqNslDI" role="35c6Nr">
+              <property role="3xZtlB" value="mwptYtLWO0/inout" />
+            </node>
+            <node concept="3a$voH" id="cHHaqNslDJ" role="34b1dU">
+              <property role="3a$voE" value="7M6Xdc52glz/at" />
+              <node concept="8d1xg" id="cHHaqNslDK" role="3a$voF">
+                <node concept="fooMJ" id="cHHaqNslDL" role="OOehQ">
+                  <node concept="AsIwX" id="cHHaqNslDP" role="fooMH">
+                    <node concept="AsIwU" id="cHHaqNslDQ" role="AsIwY">
+                      <ref role="AsIwW" node="cHHaqNslDx" resolve="deadline" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Nh" id="cHHaqNslDR" role="34u_n1">
+            <node concept="3xZtmk" id="cHHaqNslDS" role="35c6Nr" />
+          </node>
+        </node>
+      </node>
+      <node concept="66U8D" id="cHHaqNslDT" role="3Z9vGx">
+        <property role="TrG5h" value="ObserveReadiness" />
+        <node concept="35c6Nh" id="cHHaqNslDU" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="ready" />
+          <node concept="35c6Ng" id="cHHaqNslDV" role="35c6Nl">
+            <node concept="AsIwX" id="cHHaqNslDX" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNslDY" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNslDZ" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="cHHaqNslE0" role="35c6Nr" />
+        </node>
+        <node concept="34u_n2" id="cHHaqNslE1" role="66U86">
+          <node concept="35c6Nh" id="cHHaqNslE6" role="34u_n0">
+            <node concept="3xZtmk" id="cHHaqNslE7" role="35c6Nr">
+              <property role="3xZtlB" value="mwptYtLWO0/inout" />
+            </node>
+            <node concept="3a$voH" id="cHHaqNslE8" role="34b1dU">
+              <property role="3a$voE" value="64MdQhhrQXw/when" />
+              <node concept="8d1xg" id="cHHaqNslE9" role="3a$voF">
+                <node concept="fooMJ" id="cHHaqNslEa" role="OOehQ">
+                  <node concept="AsIwX" id="cHHaqNslEe" role="fooMH">
+                    <node concept="AsIwU" id="cHHaqNslEf" role="AsIwY">
+                      <ref role="AsIwW" node="cHHaqNslDU" resolve="ready" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Nh" id="cHHaqNslEg" role="34u_n1">
+            <node concept="3xZtmk" id="cHHaqNslEh" role="35c6Nr" />
+          </node>
+        </node>
+      </node>
+      <node concept="66U8D" id="cHHaqNslEi" role="3Z9vGx">
+        <property role="TrG5h" value="RelativeDelay" />
+        <node concept="34u_n2" id="cHHaqNslEj" role="66U86">
+          <node concept="35c6Nh" id="cHHaqNslEo" role="34u_n0">
+            <node concept="3xZtmk" id="cHHaqNslEp" role="35c6Nr">
+              <property role="3xZtlB" value="mwptYtLWO0/inout" />
+            </node>
+            <node concept="3a$voH" id="cHHaqNslEq" role="34b1dU">
+              <property role="3a$voE" value="64OSbxAUB1k/after" />
+              <node concept="2NRBCj" id="cHHaqNslEr" role="3a$voF">
+                <node concept="1_WVX6" id="cHHaqNslEs" role="2NRBCg">
+                  <property role="1_WVXG" value="2" />
+                </node>
+                <node concept="fooMJ" id="cHHaqNslEt" role="2NRBCh">
+                  <node concept="AsIwX" id="cHHaqNslEx" role="fooMH">
+                    <node concept="AsIwU" id="cHHaqNslEy" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                    </node>
+                    <node concept="AsIwU" id="cHHaqNslEz" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Nh" id="cHHaqNslE$" role="34u_n1">
+            <node concept="3xZtmk" id="cHHaqNslE_" role="35c6Nr" />
+          </node>
+        </node>
+      </node>
+      <node concept="66U8D" id="cHHaqNslEA" role="3Z9vGx">
+        <property role="TrG5h" value="ObserveStableLink" />
+        <node concept="35c6Nh" id="cHHaqNslEB" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="linkHealthy" />
+          <node concept="35c6Ng" id="cHHaqNslEC" role="35c6Nl">
+            <node concept="AsIwX" id="cHHaqNslEE" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNslEF" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNslEG" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="cHHaqNslEH" role="35c6Nr" />
+        </node>
+        <node concept="35c6Nh" id="cHHaqNslEI" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="TrG5h" value="ackCount" />
+          <node concept="35c6Ng" id="cHHaqNslEJ" role="35c6Nl">
+            <node concept="AsIwX" id="cHHaqNslEL" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNslEM" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNslEN" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+              </node>
+            </node>
+          </node>
+          <node concept="3xZtmk" id="cHHaqNslEO" role="35c6Nr" />
+        </node>
+        <node concept="34u_n2" id="cHHaqNslEP" role="66U86">
+          <node concept="35c6Nh" id="cHHaqNslEU" role="34u_n0">
+            <node concept="3xZtmk" id="cHHaqNslEV" role="35c6Nr">
+              <property role="3xZtlB" value="mwptYtLWO0/inout" />
+            </node>
+            <node concept="3a$voH" id="cHHaqNslEW" role="34b1dU">
+              <property role="3a$voE" value="64MdQhhrQXw/when" />
+              <node concept="hRFjc" id="cHHaqNslEX" role="3a$voF">
+                <node concept="8d1xg" id="cHHaqNslEY" role="i2xD8">
+                  <node concept="fooMJ" id="cHHaqNslEZ" role="OOehQ">
+                    <node concept="AsIwX" id="cHHaqNslF3" role="fooMH">
+                      <node concept="AsIwU" id="cHHaqNslF4" role="AsIwY">
+                        <ref role="AsIwW" node="cHHaqNslEB" resolve="linkHealthy" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="hRFjV" id="cHHaqNslF5" role="i2xDf">
+                  <node concept="8d1xg" id="cHHaqNslF6" role="i2xD8">
+                    <node concept="fooMJ" id="cHHaqNslF7" role="OOehQ">
+                      <node concept="AsIwX" id="cHHaqNslFb" role="fooMH">
+                        <node concept="AsIwU" id="cHHaqNslFc" role="AsIwY">
+                          <ref role="AsIwW" node="cHHaqNslEI" resolve="ackCount" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="1_WVX6" id="cHHaqNslFd" role="i2xDf">
+                    <property role="1_WVXG" value="3" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Nh" id="cHHaqNslFe" role="34u_n1">
+            <node concept="3xZtmk" id="cHHaqNslFf" role="35c6Nr" />
           </node>
         </node>
       </node>
