@@ -1899,10 +1899,11 @@ discussion. Each item says which lesson is blocked or affected.
   see ADR 0030. `_422_Actions_NameLoopBody` fixed (caret at position 0 of the `{` label); editor suite
   90/90. MAKE the test solutions before running suites, see mps-gotchas.md.*
 * Open (2026-11-28), follow-ups from ADR 0030 group (d):
-  * No scope test yet for the target of a `SysMLv2FeatureChainExpression`, which resolves in the context
-    of the operand's result.
-  * No structural importer test for expression references. Add one with an expected `TestNode` fixture
-    and `de.itemis.mps.compare`.
+  * Done (2026-11-29): the target of a `SysMLv2FeatureChainExpression` is covered by the scope tests
+    `_350_FeatureChainScope` (a chain target) and `_351_FeatureChainExpressionTargetScope` (a single-name
+    target), and by the importer test `_141_ExpressionChainImportTest` (structural, expected `TestNode`
+    fixture). Still open: a test where the operand does not resolve (the target scope should be empty), and
+    an operand that is itself a chain expression.
   * A `SysMLv2FeatureChain` is accepted as `referent` of any feature reference expression, while the
     spec allows a chain only in the satisfy subject. Consider a constraint.
   * The default substitute menus of `SysMLv2QualifiedUsageRef` and `SysMLv2FeatureReferenceExpression`
