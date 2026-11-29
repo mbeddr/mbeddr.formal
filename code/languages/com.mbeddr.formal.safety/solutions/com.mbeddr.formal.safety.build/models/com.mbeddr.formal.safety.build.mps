@@ -15436,7 +15436,7 @@
       <node concept="3ZAF1B" id="1TD_kqsGBKs" role="3ZAC$U">
         <node concept="3_J27D" id="1TD_kqsGBKt" role="3ZAF1W">
           <node concept="3Mxwew" id="1TD_kqsGBKu" role="3MwsjC">
-            <property role="3MwjfP" value="2025" />
+            <property role="3MwjfP" value="2026" />
           </node>
         </node>
         <node concept="3_J27D" id="1TD_kqsGBKv" role="3ZAF13">
@@ -15659,9 +15659,6 @@
           <node concept="3LWZYq" id="42jqVeFkUvA" role="1juEy9">
             <property role="3LWZYl" value="branding.jar" />
           </node>
-          <node concept="3LWZYq" id="WKGDODET1c" role="1juEy9">
-            <property role="3LWZYl" value="mps-icons.jar" />
-          </node>
           <node concept="3LWZYq" id="407WgdX6WVy" role="1juEy9">
             <property role="3LWZYl" value="libpty/**" />
           </node>
@@ -15686,6 +15683,9 @@
               </node>
             </node>
           </node>
+          <node concept="3LWZYq" id="1PTdf0NKw$4" role="2HvfZ1">
+            <property role="3LWZYl" value="mps-icons.jar" />
+          </node>
         </node>
         <node concept="3981dx" id="42jqVeFkUvB" role="39821P">
           <node concept="3_J27D" id="42jqVeFkUvC" role="Nbhlr">
@@ -15694,7 +15694,7 @@
             </node>
           </node>
           <node concept="1zDrgl" id="42jqVeFkUvE" role="39821P">
-            <ref role="1zDrgn" node="42jqVeFkUtq" resolve="FASTEN 2025.1" />
+            <ref role="1zDrgn" node="42jqVeFkUtq" resolve="FASTEN 2026.1" />
           </node>
         </node>
       </node>
@@ -18619,6 +18619,53 @@
                 </node>
               </node>
             </node>
+            <node concept="3LWZYq" id="1PTdf0NKwzG" role="2HvfZ1">
+              <property role="3LWZYl" value="bin/**" />
+            </node>
+            <node concept="3LWZYq" id="1PTdf0NKwzI" role="2HvfZ1">
+              <property role="3LWZYl" value="lib/jexec" />
+            </node>
+            <node concept="3LWZYq" id="1PTdf0NKwzK" role="2HvfZ1">
+              <property role="3LWZYl" value="lib/jspawnhelper" />
+            </node>
+            <node concept="3LWZYq" id="1PTdf0NKwzM" role="2HvfZ1">
+              <property role="3LWZYl" value="lib/jcef_helper" />
+            </node>
+            <node concept="3LWZYq" id="1PTdf0NKwzO" role="2HvfZ1">
+              <property role="3LWZYl" value="lib/cef_server" />
+            </node>
+          </node>
+          <node concept="yKbIv" id="1PTdf0NKwzF" role="39821P">
+            <property role="yKbIr" value="755" />
+            <node concept="2HvfSZ" id="1PTdf0NKwzA" role="39821P">
+              <node concept="398BVA" id="1PTdf0NKwzB" role="2HvfZ0">
+                <ref role="398BVh" node="nwXZr_8le_" resolve="mbeddr.formal.home" />
+                <node concept="2Ry0Ak" id="1PTdf0NKwzC" role="iGT6I">
+                  <property role="2Ry0Am" value="build" />
+                  <node concept="2Ry0Ak" id="1PTdf0NKwzD" role="2Ry0An">
+                    <property role="2Ry0Am" value="jbrDownload" />
+                    <node concept="2Ry0Ak" id="1PTdf0NKwzE" role="2Ry0An">
+                      <property role="2Ry0Am" value="jbr_linux" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3LWZYx" id="1PTdf0NKwzH" role="2HvfZ1">
+                <property role="3LWZYw" value="bin/**" />
+              </node>
+              <node concept="3LWZYx" id="1PTdf0NKwzJ" role="2HvfZ1">
+                <property role="3LWZYw" value="lib/jexec" />
+              </node>
+              <node concept="3LWZYx" id="1PTdf0NKwzL" role="2HvfZ1">
+                <property role="3LWZYw" value="lib/jspawnhelper" />
+              </node>
+              <node concept="3LWZYx" id="1PTdf0NKwzN" role="2HvfZ1">
+                <property role="3LWZYw" value="lib/jcef_helper" />
+              </node>
+              <node concept="3LWZYx" id="1PTdf0NKwzP" role="2HvfZ1">
+                <property role="3LWZYw" value="lib/cef_server" />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="28jJK3" id="2eESJFYAUS6" role="39821P">
@@ -19147,6 +19194,47 @@
                         <property role="2Ry0Am" value="jbr_mac_aarch" />
                       </node>
                     </node>
+                  </node>
+                </node>
+                <node concept="3LWZYq" id="1PTdf0NKwzW" role="2HvfZ1">
+                  <property role="3LWZYl" value="Contents/Home/bin/**" />
+                </node>
+                <node concept="3LWZYq" id="1PTdf0NKwzY" role="2HvfZ1">
+                  <property role="3LWZYl" value="Contents/Home/lib/jspawnhelper" />
+                </node>
+                <node concept="3LWZYq" id="1PTdf0NKw$0" role="2HvfZ1">
+                  <property role="3LWZYl" value="Contents/Frameworks/**/Contents/MacOS/**" />
+                </node>
+                <node concept="3LWZYq" id="1PTdf0NKw$2" role="2HvfZ1">
+                  <property role="3LWZYl" value="Contents/Frameworks/Chromium?Embedded?Framework.framework/Chromium?Embedded?Framework" />
+                </node>
+              </node>
+              <node concept="yKbIv" id="1PTdf0NKwzV" role="39821P">
+                <property role="yKbIr" value="755" />
+                <node concept="2HvfSZ" id="1PTdf0NKwzQ" role="39821P">
+                  <node concept="398BVA" id="1PTdf0NKwzR" role="2HvfZ0">
+                    <ref role="398BVh" node="nwXZr_8le_" resolve="mbeddr.formal.home" />
+                    <node concept="2Ry0Ak" id="1PTdf0NKwzS" role="iGT6I">
+                      <property role="2Ry0Am" value="build" />
+                      <node concept="2Ry0Ak" id="1PTdf0NKwzT" role="2Ry0An">
+                        <property role="2Ry0Am" value="jbrDownload" />
+                        <node concept="2Ry0Ak" id="1PTdf0NKwzU" role="2Ry0An">
+                          <property role="2Ry0Am" value="jbr_mac_aarch" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3LWZYx" id="1PTdf0NKwzX" role="2HvfZ1">
+                    <property role="3LWZYw" value="Contents/Home/bin/**" />
+                  </node>
+                  <node concept="3LWZYx" id="1PTdf0NKwzZ" role="2HvfZ1">
+                    <property role="3LWZYw" value="Contents/Home/lib/jspawnhelper" />
+                  </node>
+                  <node concept="3LWZYx" id="1PTdf0NKw$1" role="2HvfZ1">
+                    <property role="3LWZYw" value="Contents/Frameworks/**/Contents/MacOS/**" />
+                  </node>
+                  <node concept="3LWZYx" id="1PTdf0NKw$3" role="2HvfZ1">
+                    <property role="3LWZYw" value="Contents/Frameworks/Chromium?Embedded?Framework.framework/Chromium?Embedded?Framework" />
                   </node>
                 </node>
               </node>
@@ -19823,7 +19911,7 @@
   <node concept="26EafH" id="nwXZr$UPFw">
     <property role="TrG5h" value="fastenScripts" />
     <property role="26FY9R" value="jetbrains.mps.Launcher" />
-    <ref role="1_kbm$" node="42jqVeFkUtq" resolve="FASTEN 2025.1" />
+    <ref role="1_kbm$" node="42jqVeFkUtq" resolve="FASTEN 2026.1" />
     <node concept="26EafG" id="7Ru_IKDtg68" role="26Ea7d">
       <property role="26EafJ" value="lib/annotations.jar" />
     </node>
@@ -20979,6 +21067,9 @@
     </node>
     <node concept="26Ea6D" id="7Ru_IKDtgc9" role="2hID6k">
       <property role="26Ea6C" value="-XX:SoftRefLRUPolicyMSPerMB=50" />
+    </node>
+    <node concept="26Ea6D" id="1PTdf0NQ9BT" role="2hID6k">
+      <property role="26Ea6C" value="-XX:+UseCompactObjectHeaders" />
     </node>
     <node concept="26Ea6D" id="7Ru_IKDtgca" role="2hID6k">
       <property role="26Ea6C" value="-XX:CICompilerCount=2" />

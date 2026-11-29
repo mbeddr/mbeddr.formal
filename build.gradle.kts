@@ -626,6 +626,8 @@ tasks {
 
     val produce_fasten_distribution_linux by registering(Tar::class) {
         dependsOn(package_fasten_distribution_for_specific_platforms)
+        // Preserve the executable modes assigned by the MPS build layout.
+        useFileSystemPermissions()
         compression = Compression.GZIP
         from(tarTree(artifactsDir.file("com.mbeddr.formal.safetyDistribution.platforms/fasten-${version}-Linux.tar.gz")))
         destinationDirectory = artifactsDir
@@ -634,6 +636,7 @@ tasks {
 
     val produce_fasten_distribution_macos by registering(Zip::class) {
 	    dependsOn(package_fasten_distribution_for_specific_platforms)
+        useFileSystemPermissions()
         from(zipTree(artifactsDir.file("com.mbeddr.formal.safetyDistribution.platforms/fasten-${version}-Macos.zip")))
         destinationDirectory = artifactsDir
         archiveFileName.set("fasten-${version}-Macos.zip")
