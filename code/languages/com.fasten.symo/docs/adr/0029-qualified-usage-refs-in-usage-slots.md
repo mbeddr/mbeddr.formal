@@ -32,6 +32,7 @@ reference cannot express that, so such text could not be entered or imported.
   `has error` annotations of the tests. They had to be restored by hand (see the gotchas file).
 * Tests that were green could become vacuous after the migration; the checking tests for `_323` now
   carry rule references and were mutation-checked.
-* Open: `SysMLv2UsageRef` stays in the target-role and `chain` slots because they hold dotted feature
-  chains, which a `::` qualified name cannot express; see the project TODO and
-  [ADR 0030](0030-feature-references-are-qualified-names-or-feature-chains.md) (accepted, not implemented).
+* Resolved (2026-11-29): the target-role and `chain` slots now hold `SysMLv2QualifiedUsageRef` or
+  `SysMLv2FeatureChainExpression` per
+  [ADR 0030](0030-feature-references-are-qualified-names-or-feature-chains.md), and the `SysMLv2UsageRef`
+  concept has been removed.

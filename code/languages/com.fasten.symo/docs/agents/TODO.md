@@ -1896,13 +1896,8 @@ discussion. Each item says which lesson is blocked or affected.
   `referent`, and `a.b` is a `SysMLv2FeatureChainExpression`. A project-wide instance search finds no
   `SysMLv2UsageRef` any more. Next: phase 7 (remove the concept).*
   *Update (2026-11-29): phase 7 done (uncommitted), `SysMLv2UsageRef` and its support code are removed,
-  see ADR 0030.*
-* Open (2026-11-29): `_422_Actions_NameLoopBody` (editor tests) fails with "Position 1 is not allowed
-  for EditorCell_Label: "{"" at the caret marker. It never ran in the editor suite because the
-  generated test sources were stale; regenerating the test solutions exposed it. Fix the caret marker or
-  the editor. Also keep the habit: regenerate `test.com.symo.sysmlv2.baselan` and
-  `test.com.symo.sysmlv2.baselan.importer` (MAKE) before running the suites, or edited and new tests are
-  silently missing.
+  see ADR 0030. `_422_Actions_NameLoopBody` fixed (caret at position 0 of the `{` label); editor suite
+  90/90. MAKE the test solutions before running suites, see mps-gotchas.md.*
 * Open (2026-11-28), follow-ups from ADR 0030 group (d):
   * No scope test yet for the target of a `SysMLv2FeatureChainExpression`, which resolves in the context
     of the operand's result.

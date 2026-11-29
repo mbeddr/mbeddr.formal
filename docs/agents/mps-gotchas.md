@@ -12,6 +12,17 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Stale generated test sources, and deleting roots (2026-11-29)
+
+* The run-configuration tool only recompiles generated Java. After changing a language or a test model, MAKE
+  the test solutions with `rebuild: true` first. Otherwise the compile fails ("build failed", the run never
+  starts), or edited and new tests are silently missing from the run and counts look lower than they should.
+* There is no MCP tool to delete a root node. Insert a console command (`BLCommand` with an
+  `ExpressionStatement` of a `DotExpression`: a `PastedNodeReference` operand and a `Node_DeleteOperation`),
+  then run it. `update_node` can only ADD and SET; a child is deleted with `SET CHILD` and no `childJson`.
+* `AnonymousCellAnnotation` on a constant label such as `{`: caret position 1 ("last position") is rejected
+  with "Position 1 is not allowed for EditorCell_Label". Use position 0.
+
 ## `parse_java_and_insert` in behavior methods: wrong call concepts and a deprecated property (2026-11-28)
 
 * A call to a sibling method of the same behavior comes out of the parser as a BaseLanguage
