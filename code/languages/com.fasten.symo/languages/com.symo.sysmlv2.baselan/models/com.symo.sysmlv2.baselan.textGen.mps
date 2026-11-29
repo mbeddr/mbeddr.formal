@@ -68,6 +68,9 @@
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
       </concept>
+      <concept id="1068580320020" name="jetbrains.mps.baseLanguage.structure.IntegerConstant" flags="nn" index="3cmrfG">
+        <property id="1068580320021" name="value" index="3cmrfH" />
+      </concept>
       <concept id="1068581242875" name="jetbrains.mps.baseLanguage.structure.PlusExpression" flags="nn" index="3cpWs3" />
       <concept id="1068581242878" name="jetbrains.mps.baseLanguage.structure.ReturnStatement" flags="nn" index="3cpWs6">
         <child id="1068581517676" name="expression" index="3cqZAk" />
@@ -30848,6 +30851,87 @@
           </node>
           <node concept="la8eA" id="cHHaqL32eN" role="lcghm">
             <property role="lacIc" value="]" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="WtQ9Q" id="cHHaqNGIUY">
+    <property role="3GE5qa" value="expressions" />
+    <property role="TrG5h" value="SysMLv2SequenceExpression_TextGen" />
+    <ref role="WuzLi" to="5rf1:cHHaqNGITN" resolve="SysMLv2SequenceExpression" />
+    <node concept="11bSqf" id="cHHaqNGIUZ" role="11c4hB">
+      <node concept="3clFbS" id="cHHaqNGIV0" role="2VODD2">
+        <node concept="lc7rE" id="cHHaqNGIV1" role="3cqZAp">
+          <node concept="la8eA" id="cHHaqNGIV2" role="lcghm">
+            <property role="lacIc" value="(" />
+          </node>
+          <node concept="l9S2W" id="cHHaqNGIV3" role="lcghm">
+            <property role="lbP0B" value=", " />
+            <property role="XA4eZ" value="true" />
+            <node concept="2OqwBi" id="cHHaqNGIV4" role="lbANJ">
+              <node concept="117lpO" id="cHHaqNGIV5" role="2Oq$k0" />
+              <node concept="3Tsc0h" id="cHHaqNGIV6" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:cHHaqNGITQ" resolve="elements" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="cHHaqObL6p" role="3cqZAp">
+          <node concept="3clFbC" id="cHHaqObL6q" role="3clFbw">
+            <node concept="2YIFZM" id="cHHaqObL6r" role="3uHU7B">
+              <ref role="1Pybhc" to="5wt7:cHHaqOb25l" resolve="CollectionExpressions" />
+              <ref role="37wK5l" to="5wt7:cHHaqObiwK" resolve="elementCount" />
+              <node concept="117lpO" id="cHHaqObL6s" role="37wK5m" />
+            </node>
+            <node concept="3cmrfG" id="cHHaqObL6t" role="3uHU7w">
+              <property role="3cmrfH" value="1" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="cHHaqObL6u" role="3clFbx">
+            <node concept="lc7rE" id="cHHaqObL6v" role="3cqZAp">
+              <node concept="la8eA" id="cHHaqObL6w" role="lcghm">
+                <property role="lacIc" value="," />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="lc7rE" id="cHHaqObL6A" role="3cqZAp">
+          <node concept="la8eA" id="cHHaqObL6B" role="lcghm">
+            <property role="lacIc" value=")" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="WtQ9Q" id="cHHaqNGIVj">
+    <property role="TrG5h" value="SysMLv2IndexExpression_TextGen" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="WuzLi" to="5rf1:cHHaqNGITP" resolve="SysMLv2IndexExpression" />
+    <node concept="11bSqf" id="cHHaqNGIVk" role="11c4hB">
+      <node concept="3clFbS" id="cHHaqNGIVl" role="2VODD2">
+        <node concept="lc7rE" id="cHHaqNGIVm" role="3cqZAp">
+          <node concept="l9hG8" id="cHHaqNGIVo" role="lcghm">
+            <node concept="2OqwBi" id="cHHaqNGIVp" role="lb14g">
+              <node concept="117lpO" id="cHHaqNGIVq" role="2Oq$k0" />
+              <node concept="3TrEf2" id="cHHaqNGIVr" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:cHHaqNGITS" resolve="sequence" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="cHHaqNGIVs" role="lcghm">
+            <property role="lacIc" value="#(" />
+          </node>
+          <node concept="l9hG8" id="cHHaqNGIVt" role="lcghm">
+            <node concept="2OqwBi" id="cHHaqNGIVu" role="lb14g">
+              <node concept="117lpO" id="cHHaqNGIVv" role="2Oq$k0" />
+              <node concept="3TrEf2" id="cHHaqNGIVw" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:cHHaqNGITT" resolve="index" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="cHHaqNGIVx" role="lcghm">
+            <property role="lacIc" value=")" />
           </node>
         </node>
       </node>

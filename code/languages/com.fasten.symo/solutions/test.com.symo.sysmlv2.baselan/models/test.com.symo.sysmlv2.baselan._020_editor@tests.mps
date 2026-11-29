@@ -164,6 +164,14 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="229037784138182260" name="com.symo.sysmlv2.baselan.structure.SysMLv2RangeExpression" flags="ng" index="2KBPFi" />
+      <concept id="229037784138182261" name="com.symo.sysmlv2.baselan.structure.SysMLv2IndexExpression" flags="ng" index="2KBPFj">
+        <child id="229037784138182264" name="sequence" index="2KBPFu" />
+        <child id="229037784138182265" name="index" index="2KBPFv" />
+      </concept>
+      <concept id="229037784138182259" name="com.symo.sysmlv2.baselan.structure.SysMLv2SequenceExpression" flags="ng" index="2KBPFl">
+        <child id="229037784138182262" name="elements" index="2KBPFg" />
+      </concept>
       <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
         <child id="229037784092102326" name="magnitude" index="2NRBCg" />
         <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
@@ -8128,6 +8136,139 @@
         <node concept="pLAjd" id="cHHaqMxLCn" role="yd6KS">
           <property role="pLAjf" value="VK_ENTER" />
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="cHHaqP77p9">
+    <property role="TrG5h" value="_660_Collections_CreateSequence" />
+    <node concept="1qefOq" id="cHHaqP77pa" role="25YQCW">
+      <node concept="2h0jOr" id="cHHaqP77pb" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="8EhU9" id="cHHaqP77pc" role="2h0jOs">
+          <property role="TrG5h" value="sample" />
+          <node concept="1_WVX6" id="cHHaqP77pd" role="2gbwqI">
+            <node concept="LIFWc" id="cHHaqP77pe" role="lGtFl">
+              <property role="LIFWd" value="property_value" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+              <property role="ZRATv" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="cHHaqP77pf" role="25YQFr">
+      <node concept="2h0jOr" id="cHHaqP77pg" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="8EhU9" id="cHHaqP77ph" role="2h0jOs">
+          <property role="TrG5h" value="sample" />
+          <node concept="2KBPFl" id="cHHaqP77pi" role="2gbwqI" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="cHHaqP77pj" role="LjaKd">
+      <node concept="2TK7Tu" id="cHHaqP77pk" role="3cqZAp">
+        <property role="2TTd_B" value="sequence" />
+      </node>
+      <node concept="yd1bK" id="cHHaqP77pl" role="3cqZAp">
+        <node concept="pLAjd" id="cHHaqP77pm" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="cHHaqP77pn">
+    <property role="TrG5h" value="_661_Collections_TypeRange" />
+    <node concept="1qefOq" id="cHHaqP77po" role="25YQCW">
+      <node concept="2h0jOr" id="cHHaqP77pp" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="8EhU9" id="cHHaqP77pq" role="2h0jOs">
+          <property role="TrG5h" value="sample" />
+          <node concept="1_WVX6" id="cHHaqP77pr" role="2gbwqI">
+            <property role="1_WVXG" value="1" />
+            <node concept="LIFWc" id="cHHaqP77ps" role="lGtFl">
+              <property role="LIFWd" value="property_value" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="1" />
+              <property role="p6zMs" value="1" />
+              <property role="ZRATv" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="cHHaqP77pt" role="25YQFr">
+      <node concept="2h0jOr" id="cHHaqP77pu" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="8EhU9" id="cHHaqP77pv" role="2h0jOs">
+          <property role="TrG5h" value="sample" />
+          <node concept="2KBPFi" id="cHHaqP77pw" role="2gbwqI">
+            <node concept="1_WVX6" id="cHHaqP77px" role="i2xD8">
+              <property role="1_WVXG" value="1" />
+            </node>
+            <node concept="1_WVX6" id="cHHaqP77py" role="i2xDf">
+              <property role="1_WVXG" value="4" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="cHHaqP77pz" role="LjaKd">
+      <node concept="2TK7Tu" id="cHHaqP77p$" role="3cqZAp">
+        <property role="2TTd_B" value="..4" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="cHHaqP77p_">
+    <property role="TrG5h" value="_662_Collections_IndexSequence" />
+    <node concept="1qefOq" id="cHHaqP77pA" role="25YQCW">
+      <node concept="2h0jOr" id="cHHaqP77pB" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="8EhU9" id="cHHaqP77pC" role="2h0jOs">
+          <property role="TrG5h" value="sample" />
+          <node concept="2KBPFl" id="27CACiguoLg" role="2gbwqI">
+            <node concept="1_WVX6" id="27CACiguoLh" role="2KBPFg">
+              <property role="1_WVXG" value="1" />
+            </node>
+            <node concept="1_WVX6" id="27CACiguoLi" role="2KBPFg">
+              <property role="1_WVXG" value="2" />
+            </node>
+            <node concept="LIFWc" id="27CACiguoLj" role="lGtFl">
+              <property role="LIFWd" value="Constant_6kdy39_c0" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="1" />
+              <property role="p6zMs" value="1" />
+              <property role="ZRATv" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="cHHaqP77pH" role="25YQFr">
+      <node concept="2h0jOr" id="cHHaqP77pI" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="8EhU9" id="cHHaqP77pJ" role="2h0jOs">
+          <property role="TrG5h" value="sample" />
+          <node concept="2KBPFj" id="27CACiguoLk" role="2gbwqI">
+            <node concept="2KBPFl" id="27CACiguoLl" role="2KBPFu">
+              <node concept="1_WVX6" id="27CACiguoLm" role="2KBPFg">
+                <property role="1_WVXG" value="1" />
+              </node>
+              <node concept="1_WVX6" id="27CACiguoLn" role="2KBPFg">
+                <property role="1_WVXG" value="2" />
+              </node>
+            </node>
+            <node concept="1_WVX6" id="27CACiguoLo" role="2KBPFv">
+              <property role="1_WVXG" value="1" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="cHHaqP77pP" role="LjaKd">
+      <node concept="2TK7Tu" id="cHHaqP77pQ" role="3cqZAp">
+        <property role="2TTd_B" value="#1" />
       </node>
     </node>
   </node>

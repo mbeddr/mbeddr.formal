@@ -1066,7 +1066,7 @@
   <node concept="PlHQZ" id="3MUZSeG_f$B">
     <property role="EcuMT" value="4376090928945101095" />
     <property role="TrG5h" value="ISysMLv2Expression" />
-    <property role="R4oN_" value="SysML v2 expression (currently only literals)" />
+    <property role="R4oN_" value="SysML v2 expression" />
     <property role="3GE5qa" value="expressions" />
     <node concept="PrWs8" id="34Y23q9TWAD" role="PrDN$">
       <ref role="PrY4T" node="34Y23q8cBCr" resolve="ISysMLv2SemanticExpression" />
@@ -3593,7 +3593,7 @@
   <node concept="1TIwiD" id="5GrCtd94rIn">
     <property role="EcuMT" value="6565018810658700183" />
     <property role="TrG5h" value="SysMLv2BinaryExpression" />
-    <property role="R4oN_" value="Boolean or scalar comparison expression" />
+    <property role="R4oN_" value="Binary expression with a concrete operator concept" />
     <property role="3GE5qa" value="expressions.binary" />
     <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
@@ -3847,6 +3847,57 @@
       <ref role="20lvS9" node="1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
     </node>
     <node concept="PrWs8" id="cHHaqKWWUS" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="cHHaqNGITN">
+    <property role="EcuMT" value="229037784138182259" />
+    <property role="TrG5h" value="SysMLv2SequenceExpression" />
+    <property role="34LRSv" value="sequence" />
+    <property role="R4oN_" value="Ordered sequence construction (including the empty sequence)." />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="cHHaqNGITQ" role="1TKVEi">
+      <property role="IQ2ns" value="229037784138182262" />
+      <property role="20kJfa" value="elements" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="cHHaqNGITR" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="cHHaqNGITO">
+    <property role="EcuMT" value="229037784138182260" />
+    <property role="TrG5h" value="SysMLv2RangeExpression" />
+    <property role="34LRSv" value=".." />
+    <property role="R4oN_" value="Inclusive integer range; an upper bound below the lower bound gives an empty sequence." />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="cHHaqNGITP">
+    <property role="EcuMT" value="229037784138182261" />
+    <property role="TrG5h" value="SysMLv2IndexExpression" />
+    <property role="34LRSv" value="index" />
+    <property role="R4oN_" value="One-based sequence indexing with an optional single result." />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="cHHaqNGITS" role="1TKVEi">
+      <property role="IQ2ns" value="229037784138182264" />
+      <property role="20kJfa" value="sequence" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="cHHaqNGITT" role="1TKVEi">
+      <property role="IQ2ns" value="229037784138182265" />
+      <property role="20kJfa" value="index" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="cHHaqNGITU" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>

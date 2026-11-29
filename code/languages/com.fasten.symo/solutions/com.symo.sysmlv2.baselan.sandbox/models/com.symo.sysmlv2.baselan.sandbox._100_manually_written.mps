@@ -143,6 +143,14 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="229037784138182260" name="com.symo.sysmlv2.baselan.structure.SysMLv2RangeExpression" flags="ng" index="2KBPFi" />
+      <concept id="229037784138182261" name="com.symo.sysmlv2.baselan.structure.SysMLv2IndexExpression" flags="ng" index="2KBPFj">
+        <child id="229037784138182264" name="sequence" index="2KBPFu" />
+        <child id="229037784138182265" name="index" index="2KBPFv" />
+      </concept>
+      <concept id="229037784138182259" name="com.symo.sysmlv2.baselan.structure.SysMLv2SequenceExpression" flags="ng" index="2KBPFl">
+        <child id="229037784138182262" name="elements" index="2KBPFg" />
+      </concept>
       <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
         <child id="229037784092102326" name="magnitude" index="2NRBCg" />
         <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
@@ -5874,6 +5882,515 @@
           </node>
           <node concept="35c6Nh" id="cHHaqNslFe" role="34u_n1">
             <node concept="3xZtmk" id="cHHaqNslFf" role="35c6Nr" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="27CACigNYbt">
+    <property role="TrG5h" value="_430_drone_collection_expressions" />
+    <node concept="3Z9vzX" id="27CACigNYbu" role="2h0jOs">
+      <property role="TrG5h" value="DroneMotorBench" />
+      <node concept="3HG_t4" id="27CACigNYbv" role="3Z9vGx">
+        <property role="3HG_t5" value="A drone motor bench checks an installed motor and a replacement motor, then reads a short RPM test profile.&#10;(1200, 1800, 2400) constructs an ordered sequence. () is empty; (1800,) explicitly constructs a singleton. Nested sequence elements concatenate their values, so ((1200, 1800), 2400) has three values.&#10;1 .. 3 includes both integer bounds; 3 .. 1 is empty. Sequence indices start at one. Indexing returns zero or one value, so its result usages below have multiplicity [0..1]. An index past the end gives no value.&#10;The first loop infers Motor as the common type of the installed and replacement motors, allowing motor.ratedPower. The range loop infers Integer for sampleNumber and uses it as an index. The final loop visits at most one motor because its iterable is an index expression.&#10;These are modeling examples; the sandbox does not execute the inspection or evaluate the profile." />
+        <property role="TrG5h" value="overview" />
+      </node>
+      <node concept="3ZUotO" id="27CACigNYbw" role="3Z9vGx">
+        <property role="TrG5h" value="Motor" />
+        <node concept="8EhU9" id="27CACigNYbx" role="3w00ZY">
+          <property role="TrG5h" value="ratedPower" />
+          <node concept="8EhVB" id="27CACigNYby" role="8EhU5">
+            <node concept="AsIwX" id="27CACigNYb$" role="2_tBl3">
+              <node concept="AsIwU" id="27CACigNYb_" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="27CACigNYbA" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="27CACigNYbB" role="3Z9vGx">
+        <property role="TrG5h" value="ReplacementMotor" />
+        <node concept="8CKM2" id="27CACigNYbC" role="3w00Zx">
+          <node concept="AsIwX" id="27CACigNYbD" role="1MHwYB">
+            <node concept="AsIwU" id="27CACigNYbE" role="AsIwY">
+              <ref role="AsIwW" node="27CACigNYbw" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="27CACigNYbF" role="3Z9vGx">
+        <property role="TrG5h" value="installedMotor" />
+        <node concept="8CKM2" id="27CACigNYbG" role="3w00ZT">
+          <node concept="AsIwX" id="27CACigNYbH" role="1MHwYB">
+            <node concept="AsIwU" id="27CACigNYbI" role="AsIwY">
+              <ref role="AsIwW" node="27CACigNYbw" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="27CACigNYbJ" role="3Z9vGx">
+        <property role="TrG5h" value="replacementMotor" />
+        <node concept="8CKM2" id="27CACigNYbK" role="3w00ZT">
+          <node concept="AsIwX" id="27CACigNYbL" role="1MHwYB">
+            <node concept="AsIwU" id="27CACigNYbM" role="AsIwY">
+              <ref role="AsIwW" node="27CACigNYbB" resolve="ReplacementMotor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="35c6Nh" id="27CACigNYbN" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="inspectionOrder" />
+        <node concept="35c6Ng" id="27CACigNYbO" role="35c6Nl">
+          <node concept="AsIwX" id="27CACigNYbQ" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYbR" role="AsIwY">
+              <ref role="AsIwW" node="27CACigNYbw" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYbS" role="35c6Nq">
+          <property role="8EhVr" value="2" />
+          <property role="8EhVk" value="2" />
+        </node>
+        <node concept="2KBPFl" id="27CACigNYbT" role="34b1dU">
+          <node concept="8d1xg" id="27CACigNYbU" role="2KBPFg">
+            <node concept="fooMJ" id="27CACigNYbV" role="OOehQ">
+              <node concept="AsIwX" id="27CACigNYbZ" role="fooMH">
+                <node concept="AsIwU" id="27CACigNYc0" role="AsIwY">
+                  <ref role="AsIwW" node="27CACigNYbF" resolve="installedMotor" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="27CACigNYc1" role="2KBPFg">
+            <node concept="fooMJ" id="27CACigNYc2" role="OOehQ">
+              <node concept="AsIwX" id="27CACigNYc6" role="fooMH">
+                <node concept="AsIwU" id="27CACigNYc7" role="AsIwY">
+                  <ref role="AsIwW" node="27CACigNYbJ" resolve="replacementMotor" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="27CACigNYc8" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="rpmProfile" />
+        <node concept="8EhVB" id="27CACigNYc9" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYcb" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYcc" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYcd" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYce" role="8EhU6">
+          <property role="8EhVr" value="3" />
+          <property role="8EhVk" value="3" />
+        </node>
+        <node concept="2KBPFl" id="27CACigNYcf" role="2gbwqI">
+          <node concept="1_WVX6" id="27CACigNYcg" role="2KBPFg">
+            <property role="1_WVXG" value="1200" />
+          </node>
+          <node concept="1_WVX6" id="27CACigNYch" role="2KBPFg">
+            <property role="1_WVXG" value="1800" />
+          </node>
+          <node concept="1_WVX6" id="27CACigNYci" role="2KBPFg">
+            <property role="1_WVXG" value="2400" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="27CACigNYcj" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="emptyProfile" />
+        <node concept="8EhVB" id="27CACigNYck" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYcm" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYcn" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYco" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYcp" role="8EhU6">
+          <property role="8EhVr" value="0" />
+          <property role="8EhVk" value="0" />
+        </node>
+        <node concept="2KBPFl" id="27CACigNYcq" role="2gbwqI" />
+      </node>
+      <node concept="8EhU9" id="27CACigNYcr" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="singleStepProfile" />
+        <node concept="8EhVB" id="27CACigNYcs" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYcu" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYcv" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYcw" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYcx" role="8EhU6">
+          <property role="8EhVr" value="1" />
+          <property role="8EhVk" value="1" />
+        </node>
+        <node concept="2KBPFl" id="27CACigNYcy" role="2gbwqI">
+          <node concept="1_WVX6" id="27CACigNYcz" role="2KBPFg">
+            <property role="1_WVXG" value="1800" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="27CACigNYc$" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="nestedProfile" />
+        <node concept="8EhVB" id="27CACigNYc_" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYcB" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYcC" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYcD" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYcE" role="8EhU6">
+          <property role="8EhVr" value="3" />
+          <property role="8EhVk" value="3" />
+        </node>
+        <node concept="2KBPFl" id="27CACigNYcF" role="2gbwqI">
+          <node concept="2KBPFl" id="27CACigNYcG" role="2KBPFg">
+            <node concept="1_WVX6" id="27CACigNYcH" role="2KBPFg">
+              <property role="1_WVXG" value="1200" />
+            </node>
+            <node concept="1_WVX6" id="27CACigNYcI" role="2KBPFg">
+              <property role="1_WVXG" value="1800" />
+            </node>
+          </node>
+          <node concept="1_WVX6" id="27CACigNYcJ" role="2KBPFg">
+            <property role="1_WVXG" value="2400" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="27CACigNYcK" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="sampleNumbers" />
+        <node concept="8EhVB" id="27CACigNYcL" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYcN" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYcO" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYcP" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYcQ" role="8EhU6">
+          <property role="8EhVr" value="3" />
+          <property role="8EhVk" value="3" />
+        </node>
+        <node concept="2KBPFi" id="27CACigNYcR" role="2gbwqI">
+          <node concept="1_WVX6" id="27CACigNYcS" role="i2xD8">
+            <property role="1_WVXG" value="1" />
+          </node>
+          <node concept="1_WVX6" id="27CACigNYcT" role="i2xDf">
+            <property role="1_WVXG" value="3" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="27CACigNYcU" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="noSampleNumbers" />
+        <node concept="8EhVB" id="27CACigNYcV" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYcX" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYcY" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYcZ" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYd0" role="8EhU6">
+          <property role="8EhVr" value="0" />
+          <property role="8EhVk" value="0" />
+        </node>
+        <node concept="2KBPFi" id="27CACigNYd1" role="2gbwqI">
+          <node concept="1_WVX6" id="27CACigNYd2" role="i2xD8">
+            <property role="1_WVXG" value="3" />
+          </node>
+          <node concept="1_WVX6" id="27CACigNYd3" role="i2xDf">
+            <property role="1_WVXG" value="1" />
+          </node>
+        </node>
+      </node>
+      <node concept="35c6Nh" id="27CACigNYd4" role="3Z9vGx">
+        <property role="TrG5h" value="firstMotor" />
+        <node concept="35c6Ng" id="27CACigNYd5" role="35c6Nl">
+          <node concept="AsIwX" id="27CACigNYd7" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYd8" role="AsIwY">
+              <ref role="AsIwW" node="27CACigNYbw" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYd9" role="35c6Nq">
+          <property role="8EhVr" value="0" />
+          <property role="8EhVk" value="1" />
+        </node>
+        <node concept="2KBPFj" id="27CACigNYda" role="34b1dU">
+          <node concept="8d1xg" id="27CACigNYdb" role="2KBPFu">
+            <node concept="fooMJ" id="27CACigNYdc" role="OOehQ">
+              <node concept="AsIwX" id="27CACigNYdg" role="fooMH">
+                <node concept="AsIwU" id="27CACigNYdh" role="AsIwY">
+                  <ref role="AsIwW" node="27CACigNYbN" resolve="inspectionOrder" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1_WVX6" id="27CACigNYdi" role="2KBPFv">
+            <property role="1_WVXG" value="1" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="27CACigNYdj" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="secondRpm" />
+        <node concept="8EhVB" id="27CACigNYdk" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYdm" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYdn" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYdo" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYdp" role="8EhU6">
+          <property role="8EhVr" value="0" />
+          <property role="8EhVk" value="1" />
+        </node>
+        <node concept="2KBPFj" id="27CACigNYdq" role="2gbwqI">
+          <node concept="8d1xg" id="27CACigNYdr" role="2KBPFu">
+            <node concept="fooMJ" id="27CACigNYds" role="OOehQ">
+              <node concept="AsIwX" id="27CACigNYdw" role="fooMH">
+                <node concept="AsIwU" id="27CACigNYdx" role="AsIwY">
+                  <ref role="AsIwW" node="27CACigNYc8" resolve="rpmProfile" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1_WVX6" id="27CACigNYdy" role="2KBPFv">
+            <property role="1_WVXG" value="2" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="27CACigNYdz" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="TrG5h" value="missingRpm" />
+        <node concept="8EhVB" id="27CACigNYd$" role="8EhU5">
+          <node concept="AsIwX" id="27CACigNYdA" role="2_tBl3">
+            <node concept="AsIwU" id="27CACigNYdB" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="27CACigNYdC" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="27CACigNYdD" role="8EhU6">
+          <property role="8EhVr" value="0" />
+          <property role="8EhVk" value="1" />
+        </node>
+        <node concept="2KBPFj" id="27CACigNYdE" role="2gbwqI">
+          <node concept="8d1xg" id="27CACigNYdF" role="2KBPFu">
+            <node concept="fooMJ" id="27CACigNYdG" role="OOehQ">
+              <node concept="AsIwX" id="27CACigNYdK" role="fooMH">
+                <node concept="AsIwU" id="27CACigNYdL" role="AsIwY">
+                  <ref role="AsIwW" node="27CACigNYc8" resolve="rpmProfile" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1_WVX6" id="27CACigNYdM" role="2KBPFv">
+            <property role="1_WVXG" value="9" />
+          </node>
+        </node>
+      </node>
+      <node concept="66U8D" id="27CACigNYdN" role="3Z9vGx">
+        <property role="TrG5h" value="InspectMotorBench" />
+        <node concept="31rvQo" id="27CACigNYdO" role="66U86">
+          <node concept="1Ev8aq" id="27CACigNYdQ" role="1Ev8aA">
+            <property role="1Bdp3X" value="true" />
+            <property role="TrG5h" value="motor" />
+          </node>
+          <node concept="2KBPFl" id="27CACigNYdR" role="31rvRA">
+            <node concept="8d1xg" id="27CACigNYdS" role="2KBPFg">
+              <node concept="fooMJ" id="27CACigNYdT" role="OOehQ">
+                <node concept="AsIwX" id="27CACigNYdX" role="fooMH">
+                  <node concept="AsIwU" id="27CACigNYdY" role="AsIwY">
+                    <ref role="AsIwW" node="27CACigNYbF" resolve="installedMotor" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="27CACigNYdZ" role="2KBPFg">
+              <node concept="fooMJ" id="27CACigNYe0" role="OOehQ">
+                <node concept="AsIwX" id="27CACigNYe4" role="fooMH">
+                  <node concept="AsIwU" id="27CACigNYe5" role="AsIwY">
+                    <ref role="AsIwW" node="27CACigNYbJ" resolve="replacementMotor" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1Csidz" id="27CACigNYe6" role="1CtIU3">
+            <property role="TrG5h" value="inspectEachMotor" />
+            <node concept="8EhU9" id="27CACigNYe7" role="SPUDs">
+              <property role="TrG5h" value="ratedPowerSnapshot" />
+              <node concept="8EhVB" id="27CACigNYe8" role="8EhU5">
+                <node concept="AsIwX" id="27CACigNYea" role="2_tBl3">
+                  <node concept="AsIwU" id="27CACigNYeb" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="27CACigNYec" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                  </node>
+                </node>
+              </node>
+              <node concept="OOehv" id="27CACigNYed" role="2gbwqI">
+                <node concept="8d1xg" id="27CACigNYee" role="OOeht">
+                  <node concept="fooMJ" id="27CACigNYef" role="OOehQ">
+                    <node concept="AsIwX" id="27CACigNYej" role="fooMH">
+                      <node concept="AsIwU" id="27CACigNYek" role="AsIwY">
+                        <ref role="AsIwW" node="27CACigNYdQ" resolve="motor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="27CACigNYel" role="OOehs">
+                  <node concept="AsIwX" id="27CACigNYep" role="fooMH">
+                    <node concept="AsIwU" id="27CACigNYeq" role="AsIwY">
+                      <ref role="AsIwW" node="27CACigNYbx" resolve="ratedPower" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="31rvQo" id="27CACigNYer" role="66U86">
+          <node concept="1Ev8aq" id="27CACigNYet" role="1Ev8aA">
+            <property role="1Bdp3X" value="true" />
+            <property role="TrG5h" value="sampleNumber" />
+          </node>
+          <node concept="2KBPFi" id="27CACigNYeu" role="31rvRA">
+            <node concept="1_WVX6" id="27CACigNYev" role="i2xD8">
+              <property role="1_WVXG" value="1" />
+            </node>
+            <node concept="1_WVX6" id="27CACigNYew" role="i2xDf">
+              <property role="1_WVXG" value="3" />
+            </node>
+          </node>
+          <node concept="1Csidz" id="27CACigNYex" role="1CtIU3">
+            <property role="TrG5h" value="inspectEachProfileStep" />
+            <node concept="8EhU9" id="27CACigNYey" role="SPUDs">
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="targetRpm" />
+              <node concept="8EhVB" id="27CACigNYez" role="8EhU5">
+                <node concept="AsIwX" id="27CACigNYe_" role="2_tBl3">
+                  <node concept="AsIwU" id="27CACigNYeA" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="27CACigNYeB" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+              <node concept="8EhVq" id="27CACigNYeC" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="1" />
+              </node>
+              <node concept="2KBPFj" id="27CACigNYeD" role="2gbwqI">
+                <node concept="8d1xg" id="27CACigNYeE" role="2KBPFu">
+                  <node concept="fooMJ" id="27CACigNYeF" role="OOehQ">
+                    <node concept="AsIwX" id="27CACigNYeJ" role="fooMH">
+                      <node concept="AsIwU" id="27CACigNYeK" role="AsIwY">
+                        <ref role="AsIwW" node="27CACigNYc8" resolve="rpmProfile" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="8d1xg" id="27CACigNYeL" role="2KBPFv">
+                  <node concept="fooMJ" id="27CACigNYeM" role="OOehQ">
+                    <node concept="AsIwX" id="27CACigNYeQ" role="fooMH">
+                      <node concept="AsIwU" id="27CACigNYeR" role="AsIwY">
+                        <ref role="AsIwW" node="27CACigNYet" resolve="sampleNumber" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="31rvQo" id="27CACigNYeS" role="66U86">
+          <node concept="1Ev8aq" id="27CACigNYeU" role="1Ev8aA">
+            <property role="1Bdp3X" value="true" />
+            <property role="TrG5h" value="selectedMotor" />
+          </node>
+          <node concept="2KBPFj" id="27CACigNYeV" role="31rvRA">
+            <node concept="8d1xg" id="27CACigNYeW" role="2KBPFu">
+              <node concept="fooMJ" id="27CACigNYeX" role="OOehQ">
+                <node concept="AsIwX" id="27CACigNYf1" role="fooMH">
+                  <node concept="AsIwU" id="27CACigNYf2" role="AsIwY">
+                    <ref role="AsIwW" node="27CACigNYbN" resolve="inspectionOrder" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="27CACigNYf3" role="2KBPFv">
+              <property role="1_WVXG" value="1" />
+            </node>
+          </node>
+          <node concept="1Csidz" id="27CACigNYf4" role="1CtIU3">
+            <property role="TrG5h" value="inspectFirstMotorIfPresent" />
+            <node concept="8EhU9" id="27CACigNYf5" role="SPUDs">
+              <property role="TrG5h" value="selectedPower" />
+              <node concept="8EhVB" id="27CACigNYf6" role="8EhU5">
+                <node concept="AsIwX" id="27CACigNYf8" role="2_tBl3">
+                  <node concept="AsIwU" id="27CACigNYf9" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="27CACigNYfa" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                  </node>
+                </node>
+              </node>
+              <node concept="OOehv" id="27CACigNYfb" role="2gbwqI">
+                <node concept="8d1xg" id="27CACigNYfc" role="OOeht">
+                  <node concept="fooMJ" id="27CACigNYfd" role="OOehQ">
+                    <node concept="AsIwX" id="27CACigNYfh" role="fooMH">
+                      <node concept="AsIwU" id="27CACigNYfi" role="AsIwY">
+                        <ref role="AsIwW" node="27CACigNYeU" resolve="selectedMotor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="27CACigNYfj" role="OOehs">
+                  <node concept="AsIwX" id="27CACigNYfn" role="fooMH">
+                    <node concept="AsIwU" id="27CACigNYfo" role="AsIwY">
+                      <ref role="AsIwW" node="27CACigNYbx" resolve="ratedPower" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>

@@ -2,7 +2,12 @@
 
 Date: 2026-11-29
 
-Status: assessment only; no baselan extensions implemented.
+Status: original assessment retained below. Its first implementation increment
+(native sequence, range and index expressions, with type/cardinality support)
+is now implemented; see [ADR 0037](../adr/0037-native-sequence-range-and-index-expressions.md).
+The support table and runtime probes describe the state before that increment.
+Standard-function exposure, receiver calls and predicate/mapper bodies remain
+outstanding.
 
 ## Conclusion
 
