@@ -7532,7 +7532,7 @@
       </node>
       <node concept="1kHk_G" id="5Z2_GkWy5bf" role="3EZMnx">
         <property role="ZjSer" value="loop" />
-        <ref role="1NtTu8" to="5rf1:5Z2_GkWxPqu" resolve="isLoopShorthand" />
+        <ref role="1NtTu8" to="5rf1:5Z2_GkWxPqu" resolve="useLoopKeyword" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="3EZMnI" id="5Z2_GkWy5bg" role="3EZMnx">
@@ -7552,7 +7552,7 @@
                 <node concept="2OqwBi" id="5Z2_GkWy5bp" role="3fr31v">
                   <node concept="pncrf" id="5Z2_GkWy5bq" role="2Oq$k0" />
                   <node concept="3TrcHB" id="5Z2_GkWy5br" role="2OqNvi">
-                    <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="isLoopShorthand" />
+                    <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="useLoopKeyword" />
                   </node>
                 </node>
               </node>
@@ -13156,7 +13156,7 @@
         <node concept="VPM3Z" id="5Z2_GkSdJeE" role="3F10Kt" />
         <node concept="3F0ifn" id="5Z2_GkSdJeF" role="3EZMnx">
           <property role="3F0ifm" value="{" />
-          <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
+          <ref role="1k5W1q" to="1ks0:7vLXn591F$s" resolve="LeftParensStyle" />
           <node concept="2SqB2G" id="5Z2_GkTTdgp" role="2SqHTX">
             <property role="TrG5h" value="loop_body_open" />
           </node>
@@ -13228,7 +13228,7 @@
                   <ref role="3cqZAo" node="5Z2_GkXrtH$" resolve="result" />
                 </node>
                 <node concept="3TrcHB" id="5Z2_GkXrtHH" role="2OqNvi">
-                  <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="isLoopShorthand" />
+                  <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="useLoopKeyword" />
                 </node>
               </node>
               <node concept="3clFbT" id="5Z2_GkXrtHI" role="37vLTx">
@@ -13292,7 +13292,7 @@
                   <ref role="3cqZAo" node="5Z2_GkWZA$l" resolve="result" />
                 </node>
                 <node concept="3TrcHB" id="5Z2_GkWZA$u" role="2OqNvi">
-                  <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="isLoopShorthand" />
+                  <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="useLoopKeyword" />
                 </node>
               </node>
               <node concept="3clFbT" id="5Z2_GkWZA$v" role="37vLTx">
