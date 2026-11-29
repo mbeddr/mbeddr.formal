@@ -260,6 +260,10 @@
         <child id="7368954382145192537" name="aliasedName" index="2Z$kEI" />
         <child id="9028721269300000001" name="content" index="3XVScD" />
       </concept>
+      <concept id="6900243352872269221" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopActionUsage" flags="ng" index="1Csidw">
+        <child id="6900243352872319046" name="bodyAction" index="1CtIU3" />
+      </concept>
+      <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
       </concept>
@@ -108260,32 +108264,34 @@
             <node concept="3bnkR8" id="4QEfSMD5_tI" role="3sj5CL">
               <property role="3bnkR9" value="index &lt;= size(seq)" />
             </node>
-            <node concept="3sj5Jf" id="4QEfSMD5_tJ" role="SPUDs">
-              <node concept="3bnkR8" id="4QEfSMD5_tK" role="3sj5CN">
-                <property role="3bnkR9" value="var" />
+            <node concept="1Csidz" id="5Z2_GkShQNr" role="1CtIU3">
+              <node concept="3sj5Jf" id="4QEfSMD5_tJ" role="SPUDs">
+                <node concept="3bnkR8" id="4QEfSMD5_tK" role="3sj5CN">
+                  <property role="3bnkR9" value="var" />
+                </node>
+                <node concept="3bnkR8" id="4QEfSMD5_tL" role="3sj5CM">
+                  <property role="3bnkR9" value="seq#(index)" />
+                </node>
               </node>
-              <node concept="3bnkR8" id="4QEfSMD5_tL" role="3sj5CM">
-                <property role="3bnkR9" value="seq#(index)" />
-              </node>
-            </node>
-            <node concept="3sj5J8" id="4QEfSMD5_tM" role="SPUDs">
-              <node concept="3v7bcU" id="4QEfSMD5_tN" role="3sj5Jd">
-                <node concept="fooMJ" id="5LhAU6DfUc$" role="3v7bcY">
-                  <node concept="AsIwX" id="5LhAU6DfUcy" role="fooMH">
-                    <node concept="AsIwU" id="5LhAU6DfUcz" role="AsIwY">
-                      <ref role="AsIwW" node="4QEfSMD5_tz" resolve="body" />
+              <node concept="3sj5J8" id="4QEfSMD5_tM" role="SPUDs">
+                <node concept="3v7bcU" id="4QEfSMD5_tN" role="3sj5Jd">
+                  <node concept="fooMJ" id="5LhAU6DfUc$" role="3v7bcY">
+                    <node concept="AsIwX" id="5LhAU6DfUcy" role="fooMH">
+                      <node concept="AsIwU" id="5LhAU6DfUcz" role="AsIwY">
+                        <ref role="AsIwW" node="4QEfSMD5_tz" resolve="body" />
+                      </node>
                     </node>
                   </node>
                 </node>
               </node>
-            </node>
-            <node concept="3sj5J8" id="4QEfSMD5_tP" role="SPUDs">
-              <node concept="3sj5Jf" id="4QEfSMD5_tQ" role="3sj5Jd">
-                <node concept="3bnkR8" id="4QEfSMD5_tR" role="3sj5CN">
-                  <property role="3bnkR9" value="index" />
-                </node>
-                <node concept="3bnkR8" id="4QEfSMD5_tS" role="3sj5CM">
-                  <property role="3bnkR9" value="index + 1" />
+              <node concept="3sj5J8" id="4QEfSMD5_tP" role="SPUDs">
+                <node concept="3sj5Jf" id="4QEfSMD5_tQ" role="3sj5Jd">
+                  <node concept="3bnkR8" id="4QEfSMD5_tR" role="3sj5CN">
+                    <property role="3bnkR9" value="index" />
+                  </node>
+                  <node concept="3bnkR8" id="4QEfSMD5_tS" role="3sj5CM">
+                    <property role="3bnkR9" value="index + 1" />
+                  </node>
                 </node>
               </node>
             </node>

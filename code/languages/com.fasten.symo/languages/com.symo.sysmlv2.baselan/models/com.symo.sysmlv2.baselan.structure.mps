@@ -2354,7 +2354,7 @@
   <node concept="1TIwiD" id="7ij$NeCRWzX">
     <property role="EcuMT" value="8400219580061960445" />
     <property role="TrG5h" value="SysMLv2WhileLoopUsage" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="5Z2_GkRGVm_" resolve="SysMLv2LoopActionUsage" />
     <node concept="1TJgyj" id="7ij$NeCRW$2" role="1TKVEi">
       <property role="IQ2ns" value="8400219580061960450" />
       <property role="20kJfa" value="condition" />
@@ -3397,7 +3397,7 @@
     <property role="TrG5h" value="SysMLv2ForLoopUsage" />
     <property role="R4oN_" value="SysML v2 ForLoopActionUsage: for &lt;variable&gt; in &lt;sequence&gt; { ... }" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="5Z2_GkRGVm_" resolve="SysMLv2LoopActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIJ3" role="1TKVEi">
       <property role="IQ2ns" value="4117158836682288067" />
       <property role="20kJfa" value="iterable" />
@@ -3818,6 +3818,33 @@
     <property role="R4oN_" value="Named reference declaration bound to the current for-loop element; visible only in the loop body." />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+  </node>
+  <node concept="1TIwiD" id="5Z2_GkRGVm_">
+    <property role="EcuMT" value="6900243352872269221" />
+    <property role="TrG5h" value="SysMLv2LoopActionUsage" />
+    <property role="R4oN_" value="Structured loop with a separately owned body action." />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <node concept="1TJgyj" id="5Z2_GkRH7x6" role="1TKVEi">
+      <property role="IQ2ns" value="6900243352872319046" />
+      <property role="20kJfa" value="bodyAction" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5Z2_GkRGVmA" resolve="SysMLv2LoopBodyActionUsage" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5Z2_GkRGVmA">
+    <property role="EcuMT" value="6900243352872269222" />
+    <property role="TrG5h" value="SysMLv2LoopBodyActionUsage" />
+    <property role="R4oN_" value="Action body parameter of a loop; braces are mandatory, even for an empty body." />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <node concept="1TJgyi" id="5Z2_GkRHyqB" role="1TKVEl">
+      <property role="IQ2nx" value="6900243352872429223" />
+      <property role="TrG5h" value="isExplicitAction" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
 </model>
 

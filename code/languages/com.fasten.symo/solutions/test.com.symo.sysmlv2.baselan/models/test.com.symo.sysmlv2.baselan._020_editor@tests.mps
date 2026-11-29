@@ -173,6 +173,7 @@
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
+        <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="6353433212932081538" name="content" index="SPUDq" />
       </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
@@ -230,7 +231,10 @@
         <child id="7243625513291015290" name="succession" index="31b6dW" />
         <child id="6939350625132162854" name="transitionFeatures" index="3QFEA6" />
       </concept>
-      <concept id="8400219580061960445" name="com.symo.sysmlv2.baselan.structure.SysMLv2WhileLoopUsage" flags="ng" index="3sj5Je" />
+      <concept id="8400219580061960445" name="com.symo.sysmlv2.baselan.structure.SysMLv2WhileLoopUsage" flags="ng" index="3sj5Je">
+        <child id="4117158836682288056" name="until" index="31rvQt" />
+        <child id="8400219580061960450" name="condition" index="3sj5CL" />
+      </concept>
       <concept id="8400219580061960444" name="com.symo.sysmlv2.baselan.structure.SysMLv2AssignActionUsage" flags="ng" index="3sj5Jf" />
       <concept id="8400219580107005963" name="com.symo.sysmlv2.baselan.structure.SysMLv2IncludeUseCaseUsage" flags="ng" index="3v7bcS" />
       <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU">
@@ -282,6 +286,10 @@
       <concept id="7354895567553737694" name="com.symo.sysmlv2.baselan.structure.SysMLv2Alias" flags="ng" index="1AcQlj">
         <child id="7368954382145192537" name="aliasedName" index="2Z$kEI" />
       </concept>
+      <concept id="6900243352872269221" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopActionUsage" flags="ng" index="1Csidw">
+        <child id="6900243352872319046" name="bodyAction" index="1CtIU3" />
+      </concept>
+      <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -5278,6 +5286,7 @@
             <node concept="LIFWc" id="7TWXuyhfWh$" role="lGtFl">
               <property role="LIFWd" value="Constant_hp7zfw_d0a" />
             </node>
+            <node concept="1Csidz" id="5Z2_GkShQNp" role="1CtIU3" />
           </node>
         </node>
       </node>
@@ -5289,6 +5298,7 @@
           <property role="TrG5h" value="Fly" />
           <node concept="3sj5Je" id="7TWXuyhfWhC" role="66U86">
             <property role="TrG5h" value="name" />
+            <node concept="1Csidz" id="5Z2_GkShQNq" role="1CtIU3" />
           </node>
         </node>
       </node>
@@ -7268,8 +7278,10 @@
               <node concept="1_WVX6" id="5Z2_GkRsBdY" role="31rvRA">
                 <property role="1_WVXG" value="1" />
               </node>
-              <node concept="SPUEF" id="5Z2_GkRsBdZ" role="SPUDq">
-                <property role="TrG5h" value="inspect" />
+              <node concept="1Csidz" id="5Z2_GkShQNl" role="1CtIU3">
+                <node concept="SPUEF" id="5Z2_GkRsBdZ" role="SPUDq">
+                  <property role="TrG5h" value="inspect" />
+                </node>
               </node>
             </node>
           </node>
@@ -7301,8 +7313,10 @@
               <node concept="1_WVX6" id="5Z2_GkRsBeb" role="31rvRA">
                 <property role="1_WVXG" value="1" />
               </node>
-              <node concept="SPUEF" id="5Z2_GkRsBec" role="SPUDq">
-                <property role="TrG5h" value="inspect" />
+              <node concept="1Csidz" id="5Z2_GkShQNm" role="1CtIU3">
+                <node concept="SPUEF" id="5Z2_GkRsBec" role="SPUDq">
+                  <property role="TrG5h" value="inspect" />
+                </node>
               </node>
             </node>
           </node>
@@ -7318,6 +7332,192 @@
       </node>
       <node concept="yd1bK" id="5Z2_GkRsBeg" role="3cqZAp">
         <node concept="pLAjd" id="5Z2_GkRsBeh" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5Z2_GkTThGE">
+    <property role="TrG5h" value="_422_Actions_NameLoopBody" />
+    <property role="3YCmrE" value="Name an anonymous contained loop body with the Add Action Name intention." />
+    <node concept="1qefOq" id="5Z2_GkTThGF" role="25YQCW">
+      <node concept="2h0jOr" id="5Z2_GkTThGG" role="1qenE9">
+        <property role="TrG5h" value="LoopBodyEditor" />
+        <node concept="66U8D" id="5Z2_GkTThGH" role="2h0jOs">
+          <property role="TrG5h" value="Inspect" />
+          <node concept="3sj5Je" id="5Z2_GkTThGI" role="66U86">
+            <node concept="1_WVX6" id="5Z2_GkTThGK" role="3sj5CL">
+              <property role="1_WVXG" value="true" />
+            </node>
+            <node concept="1Csidz" id="5Z2_GkTThGL" role="1CtIU3">
+              <node concept="LIFWc" id="5Z2_GkTThGM" role="lGtFl">
+                <property role="LIFWd" value="loop_body_open" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="1" />
+                <property role="p6zMs" value="1" />
+                <property role="ZRATv" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5Z2_GkTThGN" role="25YQFr">
+      <node concept="2h0jOr" id="5Z2_GkTThGO" role="1qenE9">
+        <property role="TrG5h" value="LoopBodyEditor" />
+        <node concept="66U8D" id="5Z2_GkTThGP" role="2h0jOs">
+          <property role="TrG5h" value="Inspect" />
+          <node concept="3sj5Je" id="5Z2_GkTThGQ" role="66U86">
+            <node concept="1_WVX6" id="5Z2_GkTThGS" role="3sj5CL">
+              <property role="1_WVXG" value="true" />
+            </node>
+            <node concept="1Csidz" id="5Z2_GkTThGT" role="1CtIU3">
+              <property role="TrG5h" value="name" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5Z2_GkUsdCw" role="LjaKd">
+      <node concept="1MFPAf" id="5Z2_GkUsdCx" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:5Z2_GkUsaJi" resolve="AddLoopBodyName" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5Z2_GkTThGY">
+    <property role="TrG5h" value="_423_Actions_UntilAfterLoopBody" />
+    <property role="3YCmrE" value="Enter a postcondition after the contained loop body." />
+    <node concept="1qefOq" id="5Z2_GkTThGZ" role="25YQCW">
+      <node concept="2h0jOr" id="5Z2_GkTThH0" role="1qenE9">
+        <property role="TrG5h" value="LoopBodyEditor" />
+        <node concept="66U8D" id="5Z2_GkTThH1" role="2h0jOs">
+          <property role="TrG5h" value="Inspect" />
+          <node concept="3sj5Je" id="5Z2_GkTThH2" role="66U86">
+            <node concept="1_WVX6" id="5Z2_GkTThH4" role="3sj5CL">
+              <property role="1_WVXG" value="true" />
+            </node>
+            <node concept="1Csidz" id="5Z2_GkTThH5" role="1CtIU3">
+              <node concept="LIFWc" id="5Z2_GkTThH6" role="lGtFl">
+                <property role="LIFWd" value="loop_body_close" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="1" />
+                <property role="p6zMs" value="1" />
+                <property role="ZRATv" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5Z2_GkTThH7" role="25YQFr">
+      <node concept="2h0jOr" id="5Z2_GkTThH8" role="1qenE9">
+        <property role="TrG5h" value="LoopBodyEditor" />
+        <node concept="66U8D" id="5Z2_GkTThH9" role="2h0jOs">
+          <property role="TrG5h" value="Inspect" />
+          <node concept="3sj5Je" id="5Z2_GkTThHa" role="66U86">
+            <node concept="1_WVX6" id="5Z2_GkTThHc" role="3sj5CL">
+              <property role="1_WVXG" value="true" />
+            </node>
+            <node concept="1Csidz" id="5Z2_GkTThHd" role="1CtIU3" />
+            <node concept="1_WVX6" id="5Z2_GkTThHe" role="31rvQt">
+              <property role="1_WVXG" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5Z2_GkTThHf" role="LjaKd">
+      <node concept="2TK7Tu" id="5Z2_GkTThHg" role="3cqZAp">
+        <property role="2TTd_B" value=" until " />
+      </node>
+      <node concept="2TK7Tu" id="5Z2_GkTThHh" role="3cqZAp">
+        <property role="2TTd_B" value="true" />
+      </node>
+      <node concept="yd1bK" id="5Z2_GkTThHi" role="3cqZAp">
+        <node concept="pLAjd" id="5Z2_GkTThHj" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5Z2_GkUYgDa">
+    <property role="TrG5h" value="_424_Actions_TypeLoopBody" />
+    <property role="3YCmrE" value="Add action-definition typing to a named loop body through its inline editor." />
+    <node concept="1qefOq" id="5Z2_GkUYgDb" role="25YQCW">
+      <node concept="2h0jOr" id="5Z2_GkUYgDc" role="1qenE9">
+        <property role="TrG5h" value="LoopBodyTyping" />
+        <node concept="3Z9vzX" id="5Z2_GkUYgDd" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="66U8D" id="5Z2_GkUYgDe" role="3Z9vGx">
+            <property role="TrG5h" value="InspectMotor" />
+          </node>
+          <node concept="66U8D" id="5Z2_GkUYgDf" role="3Z9vGx">
+            <property role="TrG5h" value="InspectFleet" />
+            <node concept="31rvQo" id="5Z2_GkUYgDg" role="66U86">
+              <node concept="1Ev8aq" id="5Z2_GkUYgDi" role="1Ev8aA">
+                <property role="TrG5h" value="motor" />
+                <property role="1Bdp3X" value="true" />
+              </node>
+              <node concept="1_WVX6" id="5Z2_GkUYgDj" role="31rvRA">
+                <property role="1_WVXG" value="1" />
+              </node>
+              <node concept="1Csidz" id="5Z2_GkUYgDk" role="1CtIU3">
+                <property role="TrG5h" value="inspectMotor" />
+                <node concept="LIFWc" id="5Z2_GkUYgDl" role="lGtFl">
+                  <property role="LIFWd" value="property_name" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="12" />
+                  <property role="p6zMs" value="12" />
+                  <property role="ZRATv" value="true" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5Z2_GkUYgDm" role="25YQFr">
+      <node concept="2h0jOr" id="5Z2_GkUYgDn" role="1qenE9">
+        <property role="TrG5h" value="LoopBodyTyping" />
+        <node concept="3Z9vzX" id="5Z2_GkUYgDo" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="66U8D" id="5Z2_GkUYgDp" role="3Z9vGx">
+            <property role="TrG5h" value="InspectMotor" />
+          </node>
+          <node concept="66U8D" id="5Z2_GkUYgDq" role="3Z9vGx">
+            <property role="TrG5h" value="InspectFleet" />
+            <node concept="31rvQo" id="5Z2_GkUYgDr" role="66U86">
+              <node concept="1Ev8aq" id="5Z2_GkUYgDt" role="1Ev8aA">
+                <property role="TrG5h" value="motor" />
+                <property role="1Bdp3X" value="true" />
+              </node>
+              <node concept="1_WVX6" id="5Z2_GkUYgDu" role="31rvRA">
+                <property role="1_WVXG" value="1" />
+              </node>
+              <node concept="1Csidz" id="5Z2_GkUYgDv" role="1CtIU3">
+                <property role="TrG5h" value="inspectMotor" />
+                <node concept="35c6Ng" id="5Z2_GkUYgDw" role="SPUDp">
+                  <node concept="AsIwX" id="5Z2_GkUYgDy" role="2_tBl3">
+                    <node concept="AsIwU" id="5Z2_GkUYgDz" role="AsIwY">
+                      <ref role="AsIwW" node="5Z2_GkUYgDp" resolve="InspectMotor" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5Z2_GkUYgD$" role="LjaKd">
+      <node concept="2TK7Tu" id="5Z2_GkUYgD_" role="3cqZAp">
+        <property role="2TTd_B" value=": " />
+      </node>
+      <node concept="2TK7Tu" id="5Z2_GkUYgDA" role="3cqZAp">
+        <property role="2TTd_B" value="InspectMotor" />
+      </node>
+      <node concept="yd1bK" id="5Z2_GkUYgDB" role="3cqZAp">
+        <node concept="pLAjd" id="5Z2_GkUYgDC" role="yd6KS">
           <property role="pLAjf" value="VK_ENTER" />
         </node>
       </node>
