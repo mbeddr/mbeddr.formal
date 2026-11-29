@@ -5,26 +5,9 @@
       <sourceRoot location="models" />
     </modelRoot>
     <modelRoot contentPath="${module}/lib" type="java_classes">
-      <sourceRoot location="joda-time.jar" />
-      <sourceRoot location="jsr305.jar" />
-      <sourceRoot location="httpasyncclient.jar" />
-      <sourceRoot location="commons-logging.jar" />
-      <sourceRoot location="httpclient-cache.jar" />
-      <sourceRoot location="httpcore-nio.jar" />
-      <sourceRoot location="atlassian-httpclient-api.jar" />
-      <sourceRoot location="atlassian-event.jar" />
-      <sourceRoot location="httpcore.jar" />
       <sourceRoot location="jira-rest-java-client-core.jar" />
-      <sourceRoot location="guava.jar" />
-      <sourceRoot location="httpclient.jar" />
       <sourceRoot location="atlassian-util-concurrent.jar" />
-      <sourceRoot location="spring-beans.jar" />
-      <sourceRoot location="jersey-client.jar" />
-      <sourceRoot location="httpmime.jar" />
       <sourceRoot location="jira-rest-java-client-api.jar" />
-      <sourceRoot location="spring-core.jar" />
-      <sourceRoot location="httpasyncclient-cache.jar" />
-      <sourceRoot location="jettison.jar" />
     </modelRoot>
   </models>
   <facets>
@@ -33,8 +16,6 @@
       <library location="${module}/lib/atlassian-event.jar" />
       <library location="${module}/lib/atlassian-httpclient-api.jar" />
       <library location="${module}/lib/atlassian-util-concurrent.jar" />
-      <library location="${module}/lib/commons-logging.jar" />
-      <library location="${module}/lib/guava.jar" />
       <library location="${module}/lib/httpasyncclient-cache.jar" />
       <library location="${module}/lib/httpasyncclient.jar" />
       <library location="${module}/lib/httpclient-cache.jar" />
@@ -43,7 +24,6 @@
       <library location="${module}/lib/httpcore.jar" />
       <library location="${module}/lib/httpmime.jar" />
       <library location="${module}/lib/jersey-client.jar" />
-      <library location="${module}/lib/jettison.jar" />
       <library location="${module}/lib/jira-rest-java-client-api.jar" />
       <library location="${module}/lib/jira-rest-java-client-core.jar" />
       <library location="${module}/lib/joda-time.jar" />
@@ -54,6 +34,7 @@
   </facets>
   <dependencies>
     <dependency reexport="false">6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)</dependency>
+    <dependency reexport="false">b00f36f0-49b7-456c-8405-740447ebb192(MPS.IDEA.Modules)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
@@ -66,6 +47,7 @@
   </languageVersions>
   <dependencyVersions>
     <module reference="6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)" version="0" />
+    <module reference="b00f36f0-49b7-456c-8405-740447ebb192(MPS.IDEA.Modules)" version="0" />
     <module reference="47b4ca2d-4ed7-41a6-b64f-df36b50a3c95(com.mpsbasics.jira.pluginSolution)" version="0" />
   </dependencyVersions>
 </solution>
