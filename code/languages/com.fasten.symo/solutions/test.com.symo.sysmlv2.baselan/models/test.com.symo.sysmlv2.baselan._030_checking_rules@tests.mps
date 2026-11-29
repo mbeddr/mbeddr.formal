@@ -351,6 +351,7 @@
         <child id="8400219580107005965" name="performed" index="3v7bcY" />
       </concept>
       <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
+        <child id="8400219580107005971" name="subject" index="3v7bcw" />
         <child id="8400219580107005970" name="satisfied" index="3v7bcx" />
       </concept>
       <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
@@ -21108,6 +21109,117 @@
           <node concept="7OXhh" id="5Z2_GkYqtLN" role="7EUXB">
             <property role="GvXf4" value="true" />
             <property role="G7GLP" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="5Z2_Gl14sqM">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_361_FeatureChainReferentChecking" />
+    <node concept="1qefOq" id="5Z2_Gl14sqN" role="1SKRRt">
+      <node concept="2h0jOr" id="5Z2_Gl14sqO" role="1qenE9">
+        <property role="TrG5h" value="_361_FeatureChainReferentChecking_file" />
+        <node concept="3Z9vzX" id="5Z2_Gl14sqP" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="3ZUotO" id="5Z2_Gl14sqQ" role="3Z9vGx">
+            <property role="TrG5h" value="Wheel" />
+            <node concept="8GF0z" id="5Z2_Gl14sqR" role="3w00ZY">
+              <property role="TrG5h" value="sensor" />
+            </node>
+            <node concept="8GF0z" id="5Z2_Gl14sqS" role="3w00ZY">
+              <property role="TrG5h" value="hub" />
+            </node>
+          </node>
+          <node concept="3ZUotO" id="5Z2_Gl14sqT" role="3Z9vGx">
+            <property role="TrG5h" value="Vehicle" />
+            <node concept="8GF0z" id="5Z2_Gl14sqU" role="3w00ZY">
+              <property role="TrG5h" value="wheel" />
+              <node concept="8CKM2" id="5Z2_Gl14sqV" role="3w00ZT">
+                <node concept="AsIwX" id="5Z2_Gl14sqW" role="1MHwYB">
+                  <node concept="AsIwU" id="5Z2_Gl14sqX" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl14sqQ" resolve="Wheel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="5Z2_Gl14sqY" role="3Z9vGx">
+            <property role="TrG5h" value="car" />
+            <node concept="8CKM2" id="5Z2_Gl14sqZ" role="3w00ZT">
+              <node concept="AsIwX" id="5Z2_Gl14sr0" role="1MHwYB">
+                <node concept="AsIwU" id="5Z2_Gl14sr1" role="AsIwY">
+                  <ref role="AsIwW" node="5Z2_Gl14sqT" resolve="Vehicle" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="SPUEH" id="5Z2_Gl14sr2" role="3Z9vGx">
+            <property role="TrG5h" value="req" />
+          </node>
+          <node concept="3v7bcZ" id="5Z2_Gl14sr3" role="3Z9vGx">
+            <node concept="fooMJ" id="5Z2_Gl14sr4" role="3v7bcx">
+              <node concept="AsIwX" id="5Z2_Gl14sr8" role="fooMH">
+                <node concept="AsIwU" id="5Z2_Gl14sr9" role="AsIwY">
+                  <ref role="AsIwW" node="5Z2_Gl14sr2" resolve="req" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="5Z2_Gl14sra" role="3v7bcw">
+              <node concept="2xFi1x" id="5Z2_Gl14srb" role="OOehQ">
+                <node concept="AsIwX" id="5Z2_Gl14src" role="2xFi1w">
+                  <node concept="AsIwU" id="5Z2_Gl14srd" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl14sqY" resolve="car" />
+                  </node>
+                </node>
+                <node concept="AsIwX" id="5Z2_Gl14sre" role="2xFi1w">
+                  <node concept="AsIwU" id="5Z2_Gl14srf" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl14sqU" resolve="wheel" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="5Z2_Gl14srg" role="3Z9vGx">
+            <property role="TrG5h" value="badProbe" />
+            <node concept="8d1xg" id="5Z2_Gl14srh" role="2gbwqI">
+              <node concept="2xFi1x" id="5Z2_Gl14sri" role="OOehQ">
+                <node concept="AsIwX" id="5Z2_Gl14srj" role="2xFi1w">
+                  <node concept="AsIwU" id="5Z2_Gl14srk" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl14sqY" resolve="car" />
+                  </node>
+                </node>
+                <node concept="AsIwX" id="5Z2_Gl14srl" role="2xFi1w">
+                  <node concept="AsIwU" id="5Z2_Gl14srm" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl14sqU" resolve="wheel" />
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="5Z2_Gl14srn" role="lGtFl">
+                <node concept="1TM$A" id="5Z2_Gl14sro" role="7EUXB">
+                  <node concept="2PYRI3" id="5Z2_Gl14srp" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:5Z2_Gl0$J$E" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="5Z2_Gl14srq" role="3Z9vGx">
+            <property role="TrG5h" value="okProbe" />
+            <node concept="8d1xg" id="5Z2_Gl14srr" role="2gbwqI">
+              <node concept="fooMJ" id="5Z2_Gl14srs" role="OOehQ">
+                <node concept="AsIwX" id="5Z2_Gl14srw" role="fooMH">
+                  <node concept="AsIwU" id="5Z2_Gl14srx" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_Gl14sqY" resolve="car" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="7CXmI" id="5Z2_Gl14sry" role="lGtFl">
+          <node concept="7OXhh" id="5Z2_Gl14srz" role="7EUXB">
+            <property role="GvXf4" value="true" />
           </node>
         </node>
       </node>

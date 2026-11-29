@@ -8262,5 +8262,63 @@
       <ref role="1YaFvo" to="5rf1:3$z5ynSjIIX" resolve="SysMLv2ForLoopUsage" />
     </node>
   </node>
+  <node concept="18kY7G" id="5Z2_Gl0$J$l">
+    <property role="TrG5h" value="check_SysMLv2FeatureReferenceExpression_chainReferent" />
+    <property role="3GE5qa" value="references" />
+    <node concept="3clFbS" id="5Z2_Gl0$J$m" role="18ibNy">
+      <node concept="3clFbJ" id="5Z2_Gl0$J$n" role="3cqZAp">
+        <node concept="3fqX7Q" id="5Z2_Gl0$J$o" role="3clFbw">
+          <node concept="2OqwBi" id="5Z2_Gl0$J$p" role="3fr31v">
+            <node concept="2OqwBi" id="5Z2_Gl0$J$q" role="2Oq$k0">
+              <node concept="1YBJjd" id="5Z2_Gl0$J$r" role="2Oq$k0">
+                <ref role="1YBMHb" node="5Z2_Gl0$J$H" resolve="fre" />
+              </node>
+              <node concept="3TrEf2" id="5Z2_Gl0$J$s" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:53JXwH$fL9X" resolve="referent" />
+              </node>
+            </node>
+            <node concept="1mIQ4w" id="5Z2_Gl0$J$t" role="2OqNvi">
+              <node concept="chp4Y" id="5Z2_Gl0$J$u" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:7Ay_afo3Vj2" resolve="SysMLv2FeatureChain" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="5Z2_Gl0$J$v" role="3clFbx">
+          <node concept="3cpWs6" id="5Z2_Gl0$J$w" role="3cqZAp" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="5Z2_Gl0$J$x" role="3cqZAp">
+        <node concept="2OqwBi" id="5Z2_Gl0$J$y" role="3clFbw">
+          <node concept="2OqwBi" id="5Z2_Gl0$J$z" role="2Oq$k0">
+            <node concept="1YBJjd" id="5Z2_Gl0$J$$" role="2Oq$k0">
+              <ref role="1YBMHb" node="5Z2_Gl0$J$H" resolve="fre" />
+            </node>
+            <node concept="1mfA1w" id="5Z2_Gl0$J$_" role="2OqNvi" />
+          </node>
+          <node concept="1mIQ4w" id="5Z2_Gl0$J$A" role="2OqNvi">
+            <node concept="chp4Y" id="5Z2_Gl0$J$B" role="cj9EA">
+              <ref role="cht4Q" to="5rf1:7ij$NeFzM0c" resolve="SysMLv2SatisfyRequirementUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="5Z2_Gl0$J$C" role="3clFbx">
+          <node concept="3cpWs6" id="5Z2_Gl0$J$D" role="3cqZAp" />
+        </node>
+      </node>
+      <node concept="2MkqsV" id="5Z2_Gl0$J$E" role="3cqZAp">
+        <node concept="Xl_RD" id="5Z2_Gl0$J$F" role="2MkJ7o">
+          <property role="Xl_RC" value="A feature chain referent is only allowed as the subject of a satisfy requirement" />
+        </node>
+        <node concept="1YBJjd" id="5Z2_Gl0$J$G" role="1urrMF">
+          <ref role="1YBMHb" node="5Z2_Gl0$J$H" resolve="fre" />
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="5Z2_Gl0$J$H" role="1YuTPh">
+      <property role="TrG5h" value="fre" />
+      <ref role="1YaFvo" to="5rf1:1GUTkSj3JOu" resolve="SysMLv2FeatureReferenceExpression" />
+    </node>
+  </node>
 </model>
 
