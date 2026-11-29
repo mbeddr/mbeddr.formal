@@ -260,5 +260,23 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
      tests.)*
 7. **Retire.** Remove the sibling-chain encoding and deprecate `SysMLv2UsageRef`; update ADR 0029
    (its open point) and the project TODO.
+   * *Status (2026-11-29): done in the working tree, not committed. `SysMLv2UsageRef` is removed
+     without a deprecation step, since no instance existed. Removed with it: its behavior, constraints,
+     editor, textGen and typesystem roots, the three migration support classes
+     (`TransitionEffectMigrationSupport`, `NamespaceRebindingMigrationSupport`,
+     `UsageChainMigrationSupport`), `NamespaceInheritance.replacementFor`, the twelve concept-only methods
+     of `UsageReferencePolicy` (only the chain-text, qualified-name and performed-action helpers remain)
+     and `SysMLv2TypeReifier.reifyAll`/`reify`. The three migration scripts that used the support classes
+     (`OwnTransitionEffectActions`, `RebindOverriddenUsageReferences`, `SplitDottedTargetPaths`) stay as
+     empty bodies so the language version chain is unchanged. Tests that built `SysMLv2UsageRef` nodes
+     (`_160`, `_270`, `_280`) now build `SysMLv2QualifiedUsageRef` through
+     `FeatureRefPolicy.newBoundFeatureRef`; `testLegacyDottedPathMigration` was deleted with its
+     migration. `SysMLv2TypeReifier.reifyUsageRefs` remains as a thin delegate to `reifyQualifiedNames`
+     for the importer tests.*
+   * *Suites after phase 7 (the test solutions were regenerated first; their generated sources were
+     stale and had hidden 20 scope, 8 checking and 7 editor tests): scope 168, checking 292, importer 493
+     (one fewer: the deleted migration test), all green; editor 90 with one failure,
+     `_422_Actions_NameLoopBody` ("Position 1 is not allowed for EditorCell_Label"), a for-loop test that
+     is unrelated to this change and had not run before.*
 
 Each phase ends green (scope, checking, editor, importer suites) and is committed on request.
