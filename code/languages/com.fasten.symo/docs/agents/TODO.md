@@ -1957,7 +1957,7 @@ discussion. Each item says which lesson is blocked or affected.
   part wheel : Parts::Wheel; }`, plus port and attribute definitions) is green. Not yet checked: usage
   bodies (the spec allows packages only in definition bodies, so they stay rejected), and the other definition
   kinds' own body interfaces if any exist beyond these four (action, state, requirement, ... definitions).
-* Open (2026-11-28): per-root check of `system_model_library` after ADR 0030 phase 6c (model-wide check
+* Resolved (2026-11-28, re-verified 2026-11-29; only the importer follow-up below stays open): per-root check of `system_model_library` after ADR 0030 phase 6c (model-wide check
   times out after 30 s, so the 61 roots were checked one by one). Besides the accepted "Empty enumeration
   property" and the `Unresolved reference` warnings of text-only names (by design, ADR 0029 decision 4),
   three errors remain. None is a connector or feature-chain end, so phase 6c did not cause them:
@@ -1988,6 +1988,7 @@ discussion. Each item says which lesson is blocked or affected.
   - *`Views`: the subject is now a `SysMLv2FeatureReferenceExpression` with a text-only `that`.*
   - *All 61 roots re-checked, no non-accepted errors; the four suites are green (checking 285, scope 148,
     importer 496, editor 83).*
+  - *Re-checked 2026-11-29: `Requirements`, `Actions` and `Views` have no errors besides the accepted "Empty enumeration property".*
   - *Still open (importer): the importer leaves resolvable qualified redefinition targets text-only (also
     `RequirementCheck::subj` in `Views`) and emitted a plain-text expression for `that`. Re-importing the
     library would bring both problems back until the importer is fixed.*
