@@ -232,7 +232,7 @@
         <child id="6939350625132162854" name="transitionFeatures" index="3QFEA6" />
       </concept>
       <concept id="8400219580061960445" name="com.symo.sysmlv2.baselan.structure.SysMLv2WhileLoopUsage" flags="ng" index="3sj5Je">
-        <property id="6900243352953247390" name="isLoopShorthand" index="1zhs1r" />
+        <property id="6900243352953247390" name="useLoopKeyword" index="1zhs1r" />
         <child id="4117158836682288056" name="until" index="31rvQt" />
         <child id="8400219580061960450" name="condition" index="3sj5CL" />
       </concept>
@@ -7354,9 +7354,9 @@
               <node concept="LIFWc" id="5Z2_GkTThGM" role="lGtFl">
                 <property role="LIFWd" value="loop_body_open" />
                 <property role="OXtK3" value="true" />
-                <property role="p6zMq" value="1" />
-                <property role="p6zMs" value="1" />
-                <property role="ZRATv" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+                <property role="ZRATv" value="false" />
               </node>
             </node>
           </node>
