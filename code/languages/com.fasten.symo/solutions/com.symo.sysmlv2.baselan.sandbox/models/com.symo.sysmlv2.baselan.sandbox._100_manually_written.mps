@@ -261,6 +261,7 @@
         <child id="8400219580061960446" name="member" index="3sj5Jd" />
       </concept>
       <concept id="8400219580061960445" name="com.symo.sysmlv2.baselan.structure.SysMLv2WhileLoopUsage" flags="ng" index="3sj5Je">
+        <property id="6900243352953247390" name="isLoopShorthand" index="1zhs1r" />
         <child id="4117158836682288056" name="until" index="31rvQt" />
         <child id="8400219580061960450" name="condition" index="3sj5CL" />
       </concept>
@@ -5320,6 +5321,73 @@
                   </node>
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="5Z2_GkWZmR$">
+    <property role="TrG5h" value="_400_loop_shorthand" />
+    <node concept="3Z9vzX" id="5Z2_GkWZmR_" role="2h0jOs">
+      <property role="TrG5h" value="DroneRadioOperations" />
+      <node concept="3ZUotO" id="5Z2_GkWZmRA" role="3Z9vGx">
+        <property role="TrG5h" value="DroneRadio" />
+        <node concept="8EhU9" id="5Z2_GkWZmRB" role="3w00ZY">
+          <property role="TrG5h" value="linkReady" />
+        </node>
+      </node>
+      <node concept="66U8D" id="5Z2_GkWZmRC" role="3Z9vGx">
+        <property role="TrG5h" value="EstablishRadioLink" />
+        <node concept="35c6Nh" id="5Z2_GkWZmRD" role="66U86">
+          <property role="TrG5h" value="radio" />
+          <property role="1Bdp3X" value="true" />
+          <node concept="3xZtmk" id="5Z2_GkWZmRE" role="35c6Nr" />
+          <node concept="35c6Ng" id="5Z2_GkWZmRF" role="35c6Nl">
+            <node concept="AsIwX" id="5Z2_GkWZmRH" role="2_tBl3">
+              <node concept="AsIwU" id="5Z2_GkWZmRI" role="AsIwY">
+                <ref role="AsIwW" node="5Z2_GkWZmRA" resolve="DroneRadio" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3sj5Je" id="5Z2_GkWZmRJ" role="66U86">
+          <property role="TrG5h" value="retryHandshake" />
+          <property role="1zhs1r" value="true" />
+          <node concept="1Csidz" id="5Z2_GkWZmRL" role="1CtIU3">
+            <property role="TrG5h" value="sendHandshake" />
+            <property role="1Ctb1y" value="true" />
+            <node concept="SPUEF" id="5Z2_GkWZmRM" role="SPUDs">
+              <property role="TrG5h" value="transmitHandshake" />
+            </node>
+          </node>
+          <node concept="OOehv" id="5Z2_GkWZmRN" role="31rvQt">
+            <node concept="8d1xg" id="5Z2_GkWZmRO" role="OOeht">
+              <node concept="fooMJ" id="5Z2_GkWZmRP" role="OOehQ">
+                <node concept="AsIwX" id="5Z2_GkWZmRT" role="fooMH">
+                  <node concept="AsIwU" id="5Z2_GkWZmRU" role="AsIwY">
+                    <ref role="AsIwW" node="5Z2_GkWZmRD" resolve="radio" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="fooMJ" id="5Z2_GkWZmRV" role="OOehs">
+              <node concept="AsIwX" id="5Z2_GkWZmRZ" role="fooMH">
+                <node concept="AsIwU" id="5Z2_GkWZmS0" role="AsIwY">
+                  <ref role="AsIwW" node="5Z2_GkWZmRB" resolve="linkReady" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66U8D" id="5Z2_GkWZmS1" role="3Z9vGx">
+        <property role="TrG5h" value="MonitorTelemetry" />
+        <node concept="3sj5Je" id="5Z2_GkWZmS2" role="66U86">
+          <property role="1zhs1r" value="true" />
+          <node concept="1Csidz" id="5Z2_GkWZmS4" role="1CtIU3">
+            <node concept="SPUEF" id="5Z2_GkWZmS5" role="SPUDs">
+              <property role="TrG5h" value="sampleTelemetry" />
             </node>
           </node>
         </node>

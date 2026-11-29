@@ -2367,6 +2367,11 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="1TJgyi" id="5Z2_GkWxPqu" role="1TKVEl">
+      <property role="IQ2nx" value="6900243352953247390" />
+      <property role="TrG5h" value="useLoopKeyword" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeFzM09">
     <property role="EcuMT" value="8400219580107005961" />

@@ -23436,15 +23436,34 @@
             </node>
           </node>
         </node>
-        <node concept="lc7rE" id="7ij$NeCS1oo" role="3cqZAp">
-          <node concept="la8eA" id="7ij$NeCS1op" role="lcghm">
-            <property role="lacIc" value="while " />
+        <node concept="3clFbJ" id="5Z2_GkWy2SA" role="3cqZAp">
+          <node concept="2OqwBi" id="5Z2_GkWy2SB" role="3clFbw">
+            <node concept="117lpO" id="5Z2_GkWy2SC" role="2Oq$k0" />
+            <node concept="3TrcHB" id="5Z2_GkWy2SD" role="2OqNvi">
+              <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="isLoopShorthand" />
+            </node>
           </node>
-          <node concept="l9hG8" id="7ij$NeCS1oq" role="lcghm">
-            <node concept="2OqwBi" id="7ij$NeCS1or" role="lb14g">
-              <node concept="117lpO" id="7ij$NeCS1os" role="2Oq$k0" />
-              <node concept="3TrEf2" id="7ij$NeCS1ot" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:7ij$NeCRW$2" resolve="condition" />
+          <node concept="3clFbS" id="5Z2_GkWy2SE" role="3clFbx">
+            <node concept="lc7rE" id="5Z2_GkWy2SF" role="3cqZAp">
+              <node concept="la8eA" id="5Z2_GkWy2SG" role="lcghm">
+                <property role="lacIc" value="loop" />
+              </node>
+            </node>
+          </node>
+          <node concept="9aQIb" id="5Z2_GkWy2SH" role="9aQIa">
+            <node concept="3clFbS" id="5Z2_GkWy2SI" role="9aQI4">
+              <node concept="lc7rE" id="5Z2_GkWy2SJ" role="3cqZAp">
+                <node concept="la8eA" id="5Z2_GkWy2SK" role="lcghm">
+                  <property role="lacIc" value="while " />
+                </node>
+                <node concept="l9hG8" id="5Z2_GkWy2SL" role="lcghm">
+                  <node concept="2OqwBi" id="5Z2_GkWy2SM" role="lb14g">
+                    <node concept="117lpO" id="5Z2_GkWy2SN" role="2Oq$k0" />
+                    <node concept="3TrEf2" id="5Z2_GkWy2SO" role="2OqNvi">
+                      <ref role="3Tt5mk" to="5rf1:7ij$NeCRW$2" resolve="condition" />
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>

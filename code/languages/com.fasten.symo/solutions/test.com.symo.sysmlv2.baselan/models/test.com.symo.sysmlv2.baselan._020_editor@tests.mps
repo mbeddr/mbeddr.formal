@@ -232,6 +232,7 @@
         <child id="6939350625132162854" name="transitionFeatures" index="3QFEA6" />
       </concept>
       <concept id="8400219580061960445" name="com.symo.sysmlv2.baselan.structure.SysMLv2WhileLoopUsage" flags="ng" index="3sj5Je">
+        <property id="6900243352953247390" name="isLoopShorthand" index="1zhs1r" />
         <child id="4117158836682288056" name="until" index="31rvQt" />
         <child id="8400219580061960450" name="condition" index="3sj5CL" />
       </concept>
@@ -5284,7 +5285,7 @@
           <property role="TrG5h" value="Fly" />
           <node concept="3sj5Je" id="7TWXuyhfWhz" role="66U86">
             <node concept="LIFWc" id="7TWXuyhfWh$" role="lGtFl">
-              <property role="LIFWd" value="Constant_hp7zfw_d0a" />
+              <property role="LIFWd" value="Constant_hp7zfw_a4a0" />
             </node>
             <node concept="1Csidz" id="5Z2_GkShQNp" role="1CtIU3" />
           </node>
@@ -7518,6 +7519,139 @@
       </node>
       <node concept="yd1bK" id="5Z2_GkUYgDB" role="3cqZAp">
         <node concept="pLAjd" id="5Z2_GkUYgDC" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5Z2_GkWZfQp">
+    <property role="TrG5h" value="_425_Actions_CreateLoop" />
+    <node concept="1qefOq" id="5Z2_GkWZfQq" role="25YQCW">
+      <node concept="2h0jOr" id="5Z2_GkWZfQr" role="1qenE9">
+        <property role="TrG5h" value="LoopEditor" />
+        <node concept="66U8D" id="5Z2_GkWZfQs" role="2h0jOs">
+          <property role="TrG5h" value="Calibrate" />
+          <node concept="2h0jOo" id="5Z2_GkWZfQt" role="66U86">
+            <node concept="LIFWc" id="5Z2_GkWZfQu" role="lGtFl">
+              <property role="LIFWd" value="Constant_68dwa1_a" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+              <property role="ZRATv" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5Z2_GkWZfQv" role="25YQFr">
+      <node concept="2h0jOr" id="5Z2_GkWZfQw" role="1qenE9">
+        <property role="TrG5h" value="LoopEditor" />
+        <node concept="66U8D" id="5Z2_GkWZfQx" role="2h0jOs">
+          <property role="TrG5h" value="Calibrate" />
+          <node concept="3sj5Je" id="5Z2_GkWZfQy" role="66U86">
+            <property role="1zhs1r" value="true" />
+            <node concept="1Csidz" id="5Z2_GkWZfQ$" role="1CtIU3" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5Z2_GkWZfQ_" role="LjaKd">
+      <node concept="2TK7Tu" id="5Z2_GkWZfQA" role="3cqZAp">
+        <property role="2TTd_B" value="loop" />
+      </node>
+      <node concept="yd1bK" id="5Z2_GkWZfQB" role="3cqZAp">
+        <node concept="pLAjd" id="5Z2_GkWZfQC" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5Z2_GkWZi7K">
+    <property role="TrG5h" value="_426_Actions_LoopUntilAfterBody" />
+    <node concept="1qefOq" id="5Z2_GkWZi7L" role="25YQCW">
+      <node concept="2h0jOr" id="5Z2_GkWZi7M" role="1qenE9">
+        <property role="TrG5h" value="LoopEditor" />
+        <node concept="66U8D" id="5Z2_GkWZi7N" role="2h0jOs">
+          <property role="TrG5h" value="Calibrate" />
+          <node concept="3sj5Je" id="5Z2_GkWZi7O" role="66U86">
+            <property role="1zhs1r" value="true" />
+            <node concept="1Csidz" id="5Z2_GkWZi7Q" role="1CtIU3">
+              <node concept="LIFWc" id="5Z2_GkWZi7R" role="lGtFl">
+                <property role="LIFWd" value="loop_body_close" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="1" />
+                <property role="p6zMs" value="1" />
+                <property role="ZRATv" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5Z2_GkWZi7S" role="25YQFr">
+      <node concept="2h0jOr" id="5Z2_GkWZi7T" role="1qenE9">
+        <property role="TrG5h" value="LoopEditor" />
+        <node concept="66U8D" id="5Z2_GkWZi7U" role="2h0jOs">
+          <property role="TrG5h" value="Calibrate" />
+          <node concept="3sj5Je" id="5Z2_GkWZi7V" role="66U86">
+            <property role="1zhs1r" value="true" />
+            <node concept="1Csidz" id="5Z2_GkWZi7X" role="1CtIU3" />
+            <node concept="1_WVX6" id="5Z2_GkWZi7Y" role="31rvQt">
+              <property role="1_WVXG" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5Z2_GkWZi7Z" role="LjaKd">
+      <node concept="2TK7Tu" id="5Z2_GkWZi80" role="3cqZAp">
+        <property role="2TTd_B" value=" until " />
+      </node>
+      <node concept="2TK7Tu" id="5Z2_GkWZi81" role="3cqZAp">
+        <property role="2TTd_B" value="true" />
+      </node>
+      <node concept="yd1bK" id="5Z2_GkWZi82" role="3cqZAp">
+        <node concept="pLAjd" id="5Z2_GkWZi83" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5Z2_GkXRqao">
+    <property role="TrG5h" value="_427_Actions_CreateWhile" />
+    <node concept="1qefOq" id="5Z2_GkXRqap" role="25YQCW">
+      <node concept="2h0jOr" id="5Z2_GkXRqaq" role="1qenE9">
+        <property role="TrG5h" value="LoopEditor" />
+        <node concept="66U8D" id="5Z2_GkXRqar" role="2h0jOs">
+          <property role="TrG5h" value="Calibrate" />
+          <node concept="2h0jOo" id="5Z2_GkXRqas" role="66U86">
+            <node concept="LIFWc" id="5Z2_GkXRqat" role="lGtFl">
+              <property role="LIFWd" value="Constant_68dwa1_a" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5Z2_GkXRqau" role="25YQFr">
+      <node concept="2h0jOr" id="5Z2_GkXRqav" role="1qenE9">
+        <property role="TrG5h" value="LoopEditor" />
+        <node concept="66U8D" id="5Z2_GkXRqaw" role="2h0jOs">
+          <property role="TrG5h" value="Calibrate" />
+          <node concept="3sj5Je" id="5Z2_GkXRqax" role="66U86">
+            <node concept="1Csidz" id="5Z2_GkXRqaz" role="1CtIU3" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5Z2_GkXRqa$" role="LjaKd">
+      <node concept="2TK7Tu" id="5Z2_GkXRqa_" role="3cqZAp">
+        <property role="2TTd_B" value="while" />
+      </node>
+      <node concept="yd1bK" id="5Z2_GkXRqaA" role="3cqZAp">
+        <node concept="pLAjd" id="5Z2_GkXRqaB" role="yd6KS">
           <property role="pLAjf" value="VK_ENTER" />
         </node>
       </node>
