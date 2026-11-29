@@ -15577,6 +15577,25 @@
             </node>
           </node>
         </node>
+        <node concept="28jJK3" id="vB3P6xwWV1" role="39821P">
+          <node concept="398BVA" id="vB3P6xwWV2" role="28jJRO">
+            <ref role="398BVh" node="wUJmWCxY0q" resolve="rcp.resources" />
+            <node concept="2Ry0Ak" id="vB3P6xwWV3" role="iGT6I">
+              <property role="2Ry0Am" value="icons" />
+              <node concept="2Ry0Ak" id="vB3P6xwWV4" role="2Ry0An">
+                <property role="2Ry0Am" value="fasten32.svg" />
+              </node>
+            </node>
+          </node>
+          <node concept="2$gBol" id="vB3P6xwWV5" role="28jJR8">
+            <property role="2$htvj" value="*" />
+            <node concept="NbPM2" id="vB3P6xwWV6" role="2$htvi">
+              <node concept="3Mxwew" id="vB3P6xwWV7" role="3MwsjC">
+                <property role="3MwjfP" value="fasten.svg" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="398223" id="7xR82YgKH6g" role="39821P">
         <node concept="398223" id="7xR82YgKHu6" role="39821P">
@@ -18590,6 +18609,9 @@
             <node concept="3LWZYx" id="7F6gpAm2rnS" role="2HvfZ1">
               <property role="3LWZYw" value="log.xml" />
             </node>
+            <node concept="3LWZYx" id="vB3P6xwWV8" role="2HvfZ1">
+              <property role="3LWZYw" value="fasten.svg" />
+            </node>
           </node>
           <node concept="28jJK3" id="7F6gpAm2CDa" role="39821P">
             <property role="28jJZ5" value="755" />
@@ -19099,6 +19121,9 @@
                 <node concept="3LWZYq" id="7F6gpAm2ro0" role="2HvfZ1">
                   <property role="3LWZYl" value="idea.properties" />
                 </node>
+                <node concept="3LWZYx" id="vB3P6xwWV9" role="2HvfZ1">
+                  <property role="3LWZYw" value="fasten.svg" />
+                </node>
               </node>
             </node>
             <node concept="398223" id="1dONgcPskIs" role="39821P">
@@ -19535,6 +19560,9 @@
             </node>
             <node concept="3LWZYx" id="7F6gpAm2ro8" role="2HvfZ1">
               <property role="3LWZYw" value="fasten.ico" />
+            </node>
+            <node concept="3LWZYx" id="vB3P6xwWVa" role="2HvfZ1">
+              <property role="3LWZYw" value="fasten.svg" />
             </node>
           </node>
           <node concept="28jJK3" id="7F6gpAm2CDk" role="39821P">

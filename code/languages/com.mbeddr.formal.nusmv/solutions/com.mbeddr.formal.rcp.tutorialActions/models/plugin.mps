@@ -311,6 +311,34 @@
           <property role="2pNNFO" value="actions" />
           <node concept="2pNNFK" id="7836$RyXdVZ" role="3o6s8t">
             <property role="2pNNFO" value="group" />
+            <node concept="2pNNFK" id="vB3P6xwDxI" role="3o6s8t">
+              <property role="2pNNFO" value="action" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="vB3P6xwDxJ" role="2pNNFR">
+                <property role="2pNUuO" value="id" />
+                <node concept="2pMdtt" id="vB3P6xwDxK" role="2pMdts">
+                  <property role="2pMdty" value="OpenMPSProjectAction" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="vB3P6xwDxL" role="2pNNFR">
+                <property role="2pNUuO" value="class" />
+                <node concept="2pMdtt" id="vB3P6xwDxM" role="2pMdts">
+                  <property role="2pMdty" value="jetbrains.mps.workbench.actions.OpenMPSProjectAction" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="vB3P6xwDxN" role="2pNNFR">
+                <property role="2pNUuO" value="text" />
+                <node concept="2pMdtt" id="vB3P6xwDxO" role="2pMdts">
+                  <property role="2pMdty" value="Open Project" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="vB3P6xwDxP" role="2pNNFR">
+                <property role="2pNUuO" value="description" />
+                <node concept="2pMdtt" id="vB3P6xwDxQ" role="2pMdts">
+                  <property role="2pMdty" value="Opens an existing FASTEN project" />
+                </node>
+              </node>
+            </node>
             <node concept="2pNNFK" id="5qXR41WlGXv" role="3o6s8t">
               <property role="2pNNFO" value="action" />
               <property role="qg3DV" value="true" />
