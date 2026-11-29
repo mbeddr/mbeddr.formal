@@ -378,7 +378,7 @@ tasks {
         exclude("com.mbeddr.platform/com.mbeddr.mpsutil.ecore/**")
         exclude("com.mbeddr.platform/org.mockito/**")
         exclude("com.mbeddr.platform/org.modelix.model.api/**")
-        exclude("com.mbeddr.platform/com.mbeddr.mpsutil.jfreechart/**")
+        // The bundled mbeddr.mpsutil plugin requires com.mbeddr.mpsutil.jfreechart.
     }
 
     // "com.fasten.safety.rcp.pluginSolution" makes use of the mbeddr actionsfilter plugin.

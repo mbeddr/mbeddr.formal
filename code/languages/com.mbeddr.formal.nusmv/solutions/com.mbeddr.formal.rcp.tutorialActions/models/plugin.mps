@@ -511,7 +511,7 @@
               <node concept="2pNUuL" id="7Nv7YQoE1sD" role="2pNNFR">
                 <property role="2pNUuO" value="id" />
                 <node concept="2pMdtt" id="7Nv7YQoE1sE" role="2pMdts">
-                  <property role="2pMdty" value="ShowHomepage" />
+                  <property role="2pMdty" value="com.mbeddr.formal.rcp.tutorialActions.ShowHomepage" />
                 </node>
               </node>
               <node concept="2pNUuL" id="7Nv7YQoE1sJ" role="2pNNFR">
