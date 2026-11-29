@@ -42,9 +42,6 @@
       <concept id="1169127622168" name="jetbrains.mps.lang.structure.structure.InterfaceConceptReference" flags="ig" index="PrWs8">
         <reference id="1169127628841" name="intfc" index="PrY4T" />
       </concept>
-      <concept id="8842732777748207592" name="jetbrains.mps.lang.structure.structure.SmartReferenceAttribute" flags="ng" index="RPilO">
-        <reference id="8842732777748207597" name="charactersticReference" index="RPilL" />
-      </concept>
       <concept id="1071489090640" name="jetbrains.mps.lang.structure.structure.ConceptDeclaration" flags="ig" index="1TIwiD">
         <property id="1096454100552" name="rootable" index="19KtqR" />
         <reference id="1071489389519" name="extends" index="1TJDcQ" />
@@ -692,29 +689,6 @@
     </node>
     <node concept="PrWs8" id="34Y23q90Hlk" role="PzmwI">
       <ref role="PrY4T" node="34Y23q90Hla" resolve="ISysMLv2Usage" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="6coPuU3buux">
-    <property role="EcuMT" value="7140692429575677857" />
-    <property role="TrG5h" value="SysMLv2UsageRef" />
-    <property role="R4oN_" value="reference to a feature (usage), with fallback name as written" />
-    <property role="3GE5qa" value="base" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="6coPuU3buu_" role="1TKVEl">
-      <property role="IQ2nx" value="7140692429575677861" />
-      <property role="TrG5h" value="usageName" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
-    </node>
-    <node concept="1TJgyj" id="6coPuU3buuA" role="1TKVEi">
-      <property role="IQ2ns" value="7140692429575677862" />
-      <property role="20kJfa" value="usage" />
-      <ref role="20lvS9" node="6coPuU3buuw" resolve="SysMLv2Usage" />
-    </node>
-    <node concept="RPilO" id="3MUZSeFqYDF" role="lGtFl">
-      <ref role="RPilL" node="6coPuU3buuA" resolve="usage" />
-    </node>
-    <node concept="PrWs8" id="3Igz0sZP7py" role="PzmwI">
-      <ref role="PrY4T" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
     </node>
   </node>
   <node concept="PlHQZ" id="4N4m7hrYNgN">

@@ -74,12 +74,6 @@
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
-      <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
-      <concept id="1163668896201" name="jetbrains.mps.baseLanguage.structure.TernaryOperatorExpression" flags="nn" index="3K4zz7">
-        <child id="1163668914799" name="condition" index="3K4Cdx" />
-        <child id="1163668922816" name="ifTrue" index="3K4E3e" />
-        <child id="1163668934364" name="ifFalse" index="3K4GZi" />
-      </concept>
       <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
         <child id="8356039341262087992" name="line" index="1aUNEU" />
       </concept>
@@ -89,8 +83,6 @@
       <concept id="6702802731807351367" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_CanBeAChild" flags="in" index="9S07l" />
       <concept id="6702802731807420587" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_CanBeAParent" flags="ig" index="9SLcT" />
       <concept id="1202989658459" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_parentNode" flags="nn" index="nLn13" />
-      <concept id="8966504967485224688" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_contextNode" flags="nn" index="2rP1CM" />
-      <concept id="4656991770397278600" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_position" flags="nn" index="$OBjv" />
       <concept id="4303308395523343364" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_link" flags="ng" index="2DA6wF" />
       <concept id="4303308395523096213" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_childConcept" flags="ng" index="2DD5aU" />
       <concept id="1147467115080" name="jetbrains.mps.lang.constraints.structure.NodePropertyConstraint" flags="ng" index="EnEH3">
@@ -99,12 +91,9 @@
       </concept>
       <concept id="1147468365020" name="jetbrains.mps.lang.constraints.structure.ConstraintsFunctionParameter_node" flags="nn" index="EsrRn" />
       <concept id="1212096972063" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_PropertyValidator" flags="in" index="QB0g5" />
-      <concept id="5564765827938091039" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_ReferentSearchScope_Scope" flags="ig" index="3dgokm" />
-      <concept id="5564765827938108528" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_containmentLink" flags="ng" index="3dgs5T" />
       <concept id="8401916545537438642" name="jetbrains.mps.lang.constraints.structure.InheritedNodeScopeFactory" flags="ng" index="1dDu$B">
         <reference id="8401916545537438643" name="kind" index="1dDu$A" />
       </concept>
-      <concept id="1163200647017" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_referenceNode" flags="nn" index="3kakTB" />
       <concept id="1213093968558" name="jetbrains.mps.lang.constraints.structure.ConceptConstraints" flags="ng" index="1M2fIO">
         <reference id="1213093996982" name="concept" index="1M2myG" />
         <reference id="1213106917431" name="defaultConcreteConcept" index="1MND4H" />
@@ -133,7 +122,6 @@
       <concept id="2644386474300074836" name="jetbrains.mps.lang.smodel.structure.ConceptIdRefExpression" flags="nn" index="35c_gC">
         <reference id="2644386474300074837" name="conceptDeclaration" index="35c_gD" />
       </concept>
-      <concept id="1139613262185" name="jetbrains.mps.lang.smodel.structure.Node_GetParentOperation" flags="nn" index="1mfA1w" />
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
@@ -249,73 +237,6 @@
                       <property role="Xl_RC" value="[A-Za-z_][A-Za-z0-9_]*" />
                     </node>
                   </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="1M2fIO" id="3MUZSeFlpEl">
-    <property role="3GE5qa" value="base" />
-    <property role="TrG5h" value="SysMLv2UsageRef_Constraints" />
-    <ref role="1M2myG" to="5rf1:6coPuU3buux" resolve="SysMLv2UsageRef" />
-    <node concept="1N5Pfh" id="3MUZSeFtipY" role="1Mr941">
-      <ref role="1N5Vy1" to="5rf1:6coPuU3buuA" resolve="usage" />
-      <node concept="3dgokm" id="3MUZSeFtipZ" role="1N6uqs">
-        <node concept="3clFbS" id="3MUZSeFtiq1" role="2VODD2">
-          <node concept="3clFbJ" id="61dxE2jSMi0" role="3cqZAp">
-            <node concept="2YIFZM" id="61dxE2jSMi1" role="3clFbw">
-              <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
-              <ref role="37wK5l" to="5wt7:61dxE2jSwhJ" resolve="isTargetRole" />
-              <node concept="3kakTB" id="61dxE2jSMi2" role="37wK5m" />
-            </node>
-            <node concept="3clFbS" id="61dxE2jSMi3" role="3clFbx">
-              <node concept="3cpWs6" id="61dxE2jSMi4" role="3cqZAp">
-                <node concept="2YIFZM" id="61dxE2jSMi5" role="3cqZAk">
-                  <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
-                  <ref role="37wK5l" to="5wt7:61dxE2jSwkz" resolve="scope" />
-                  <node concept="3kakTB" id="61dxE2jSMi6" role="37wK5m" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3cpWs6" id="3MUZSeFtiq2" role="3cqZAp">
-            <node concept="3K4zz7" id="3MUZSeHjSfe" role="3cqZAk">
-              <node concept="1Wc70l" id="3MUZSeHjSfi" role="3K4Cdx">
-                <node concept="3y3z36" id="3MUZSeHjSfl" role="3uHU7B">
-                  <node concept="3kakTB" id="3MUZSeHjSfo" role="3uHU7B" />
-                  <node concept="10Nm6u" id="3MUZSeHjSfp" role="3uHU7w" />
-                </node>
-                <node concept="3y3z36" id="3MUZSeHjSfq" role="3uHU7w">
-                  <node concept="2OqwBi" id="3MUZSeHjSft" role="3uHU7B">
-                    <node concept="3kakTB" id="3MUZSeHjSfw" role="2Oq$k0" />
-                    <node concept="1mfA1w" id="3MUZSeHjSfx" role="2OqNvi" />
-                  </node>
-                  <node concept="10Nm6u" id="3MUZSeHjSfy" role="3uHU7w" />
-                </node>
-              </node>
-              <node concept="2YIFZM" id="3MUZSeHjSfz" role="3K4E3e">
-                <ref role="1Pybhc" to="o8zo:3fifI_xCtN$" resolve="Scope" />
-                <ref role="37wK5l" to="o8zo:52_Geb4SiYg" resolve="getScope" />
-                <node concept="2OqwBi" id="3MUZSeHjSf$" role="37wK5m">
-                  <node concept="3kakTB" id="3MUZSeHjSfB" role="2Oq$k0" />
-                  <node concept="1mfA1w" id="3MUZSeHjSfC" role="2OqNvi" />
-                </node>
-                <node concept="3kakTB" id="3MUZSeHjSfD" role="37wK5m" />
-                <node concept="35c_gC" id="3MUZSeHjSfE" role="37wK5m">
-                  <ref role="35c_gD" to="5rf1:6coPuU3buuw" resolve="SysMLv2Usage" />
-                </node>
-              </node>
-              <node concept="2YIFZM" id="3MUZSeHjSfF" role="3K4GZi">
-                <ref role="1Pybhc" to="o8zo:3fifI_xCtN$" resolve="Scope" />
-                <ref role="37wK5l" to="o8zo:52_Geb4R1Rv" resolve="getScope" />
-                <node concept="2rP1CM" id="3MUZSeHjSfG" role="37wK5m" />
-                <node concept="3dgs5T" id="3MUZSeHjSfH" role="37wK5m" />
-                <node concept="$OBjv" id="3MUZSeHjSfI" role="37wK5m" />
-                <node concept="35c_gC" id="3MUZSeHjSfJ" role="37wK5m">
-                  <ref role="35c_gD" to="5rf1:6coPuU3buuw" resolve="SysMLv2Usage" />
                 </node>
               </node>
             </node>

@@ -3613,25 +3613,6 @@
       </node>
     </node>
   </node>
-  <node concept="WtQ9Q" id="6coPuU3cb$O">
-    <property role="3GE5qa" value="base" />
-    <property role="TrG5h" value="SysMLv2UsageRef_TextGen" />
-    <ref role="WuzLi" to="5rf1:6coPuU3buux" resolve="SysMLv2UsageRef" />
-    <node concept="11bSqf" id="6coPuU3cb$P" role="11c4hB">
-      <node concept="3clFbS" id="6coPuU3cb$R" role="2VODD2">
-        <node concept="lc7rE" id="6coPuU3cb$S" role="3cqZAp">
-          <node concept="l9hG8" id="6coPuU3cb$U" role="lcghm">
-            <node concept="2OqwBi" id="6coPuU3cb$W" role="lb14g">
-              <node concept="117lpO" id="6coPuU3cb$Z" role="2Oq$k0" />
-              <node concept="2qgKlT" id="6coPuU3cb_0" role="2OqNvi">
-                <ref role="37wK5l" to="5wt7:3Igz0sZP7pD" resolve="getEffectiveName" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
   <node concept="WtQ9Q" id="3kx1GVo$Q9h">
     <property role="3GE5qa" value="annotation" />
     <property role="TrG5h" value="SysMLv2Documentation_TextGen" />
@@ -23440,7 +23421,7 @@
           <node concept="2OqwBi" id="5Z2_GkWy2SB" role="3clFbw">
             <node concept="117lpO" id="5Z2_GkWy2SC" role="2Oq$k0" />
             <node concept="3TrcHB" id="5Z2_GkWy2SD" role="2OqNvi">
-              <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="isLoopShorthand" />
+              <ref role="3TsBF5" to="5rf1:5Z2_GkWxPqu" resolve="useLoopKeyword" />
             </node>
           </node>
           <node concept="3clFbS" id="5Z2_GkWy2SE" role="3clFbx">
