@@ -18402,6 +18402,9 @@
         <property role="AB_bT" value="1HQQX4XU8$A/gzip" />
         <node concept="3ygNvl" id="nwXZr$UPy2" role="39821P">
           <ref role="3ygNvj" node="42jqVeFkUwD" />
+          <node concept="3LWZYq" id="7F6gpAm2rnM" role="1juEy9">
+            <property role="3LWZYl" value="bin/**" />
+          </node>
         </node>
         <node concept="398223" id="nwXZr$UPy3" role="39821P">
           <node concept="398223" id="nwXZr$UPy4" role="39821P">
@@ -18492,6 +18495,9 @@
                     <property role="2Ry0Am" value="linux" />
                   </node>
                 </node>
+              </node>
+              <node concept="3LWZYq" id="7F6gpAm2CD9" role="2HvfZ1">
+                <property role="3LWZYl" value="mps" />
               </node>
             </node>
           </node>
@@ -18606,6 +18612,46 @@
                       </node>
                     </node>
                   </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2HvfSZ" id="7F6gpAm2rnN" role="39821P">
+            <node concept="398BVA" id="7F6gpAm2rnO" role="2HvfZ0">
+              <ref role="398BVh" node="6Dg8mJJsbWO" resolve="artifacts.generic.distribution" />
+              <node concept="2Ry0Ak" id="7F6gpAm2rnP" role="iGT6I">
+                <property role="2Ry0Am" value="bin" />
+              </node>
+            </node>
+            <node concept="3LWZYx" id="7F6gpAm2rnQ" role="2HvfZ1">
+              <property role="3LWZYw" value="*.policy" />
+            </node>
+            <node concept="3LWZYx" id="7F6gpAm2rnR" role="2HvfZ1">
+              <property role="3LWZYw" value="*.properties" />
+            </node>
+            <node concept="3LWZYx" id="7F6gpAm2rnS" role="2HvfZ1">
+              <property role="3LWZYw" value="log.xml" />
+            </node>
+          </node>
+          <node concept="28jJK3" id="7F6gpAm2CDa" role="39821P">
+            <property role="28jJZ5" value="755" />
+            <node concept="398BVA" id="7F6gpAm2CDb" role="28jJRO">
+              <ref role="398BVh" node="nwXZr$UPwG" resolve="mps_home" />
+              <node concept="2Ry0Ak" id="7F6gpAm2CDc" role="iGT6I">
+                <property role="2Ry0Am" value="bin" />
+                <node concept="2Ry0Ak" id="7F6gpAm2CDd" role="2Ry0An">
+                  <property role="2Ry0Am" value="linux" />
+                  <node concept="2Ry0Ak" id="7F6gpAm2CDe" role="2Ry0An">
+                    <property role="2Ry0Am" value="mps" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2$gBol" id="7F6gpAm2CDf" role="28jJR8">
+              <property role="2$htvj" value="*" />
+              <node concept="NbPM2" id="7F6gpAm2CDg" role="2$htvi">
+                <node concept="3Mxwew" id="7F6gpAm2CDh" role="3MwsjC">
+                  <property role="3MwjfP" value="fasten" />
                 </node>
               </node>
             </node>
@@ -18766,14 +18812,8 @@
           <node concept="398223" id="1dONgcPskHz" role="39821P">
             <node concept="3ygNvl" id="2s$CssrxCaU" role="39821P">
               <ref role="3ygNvj" node="42jqVeFkUwD" />
-              <node concept="3LWZYq" id="5mv1DnKin4a" role="1juEy9">
-                <property role="3LWZYl" value="bin/idea.properties" />
-              </node>
-              <node concept="3LWZYq" id="5mv1DnKin4n" role="1juEy9">
-                <property role="3LWZYl" value="bin/linux/**" />
-              </node>
-              <node concept="3LWZYq" id="5mv1DnKin4p" role="1juEy9">
-                <property role="3LWZYl" value="bin/win/**" />
+              <node concept="3LWZYq" id="7F6gpAm2rnT" role="1juEy9">
+                <property role="3LWZYl" value="bin/**" />
               </node>
             </node>
             <node concept="3_J27D" id="1dONgcPskH_" role="Nbhlr">
@@ -18984,8 +19024,11 @@
                     <property role="2Ry0Am" value="bin" />
                     <node concept="2Ry0Ak" id="3lD0$za7zTP" role="2Ry0An">
                       <property role="2Ry0Am" value="mac" />
-                      <node concept="2Ry0Ak" id="3lD0$za7zTQ" role="2Ry0An">
-                        <property role="2Ry0Am" value="restarter" />
+                      <node concept="2Ry0Ak" id="7F6gpAm2CDs" role="2Ry0An">
+                        <property role="2Ry0Am" value="aarch64" />
+                        <node concept="2Ry0Ak" id="7F6gpAm2CDt" role="2Ry0An">
+                          <property role="2Ry0Am" value="restarter" />
+                        </node>
                       </node>
                     </node>
                   </node>
@@ -19077,6 +19120,26 @@
                       </node>
                     </node>
                   </node>
+                </node>
+              </node>
+              <node concept="2HvfSZ" id="7F6gpAm2rnU" role="39821P">
+                <node concept="398BVA" id="7F6gpAm2rnV" role="2HvfZ0">
+                  <ref role="398BVh" node="6Dg8mJJsbWO" resolve="artifacts.generic.distribution" />
+                  <node concept="2Ry0Ak" id="7F6gpAm2rnW" role="iGT6I">
+                    <property role="2Ry0Am" value="bin" />
+                  </node>
+                </node>
+                <node concept="3LWZYx" id="7F6gpAm2rnX" role="2HvfZ1">
+                  <property role="3LWZYw" value="*.policy" />
+                </node>
+                <node concept="3LWZYx" id="7F6gpAm2rnY" role="2HvfZ1">
+                  <property role="3LWZYw" value="*.properties" />
+                </node>
+                <node concept="3LWZYx" id="7F6gpAm2rnZ" role="2HvfZ1">
+                  <property role="3LWZYw" value="log.xml" />
+                </node>
+                <node concept="3LWZYq" id="7F6gpAm2ro0" role="2HvfZ1">
+                  <property role="3LWZYl" value="idea.properties" />
                 </node>
               </node>
             </node>
@@ -19335,23 +19398,8 @@
           <node concept="3LWZYq" id="6IZjKZDKN15" role="1juEy9">
             <property role="3LWZYl" value="lib/pty4j/**" />
           </node>
-          <node concept="3LWZYq" id="4lJSf3LgSfs" role="1juEy9">
-            <property role="3LWZYl" value="bin/linux/**" />
-          </node>
-          <node concept="3LWZYq" id="4lJSf3LgSlB" role="1juEy9">
-            <property role="3LWZYl" value="bin/mac/**" />
-          </node>
-          <node concept="3LWZYq" id="4lJSf3LgSsE" role="1juEy9">
-            <property role="3LWZYl" value="bin/win/**" />
-          </node>
-          <node concept="3LWZYq" id="4lJSf3LgTTu" role="1juEy9">
-            <property role="3LWZYl" value="bin/*.vmoptions" />
-          </node>
-          <node concept="3LWZYq" id="4lJSf3LgU0x" role="1juEy9">
-            <property role="3LWZYl" value="bin/mps.bat" />
-          </node>
-          <node concept="3LWZYq" id="4lJSf3LgU43" role="1juEy9">
-            <property role="3LWZYl" value="bin/mps.sh" />
+          <node concept="3LWZYq" id="7F6gpAm2ro1" role="1juEy9">
+            <property role="3LWZYl" value="bin/**" />
           </node>
         </node>
         <node concept="398223" id="nwXZr$UPzK" role="39821P">
@@ -19464,6 +19512,12 @@
                   </node>
                 </node>
               </node>
+              <node concept="3LWZYq" id="7F6gpAm2CDi" role="2HvfZ1">
+                <property role="3LWZYl" value="mps.bat" />
+              </node>
+              <node concept="3LWZYq" id="7F6gpAm2CDj" role="2HvfZ1">
+                <property role="3LWZYl" value="mps64.exe" />
+              </node>
             </node>
           </node>
           <node concept="28u9K_" id="nwXZr$UP$r" role="39821P">
@@ -19501,6 +19555,49 @@
                       </node>
                     </node>
                   </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2HvfSZ" id="7F6gpAm2ro2" role="39821P">
+            <node concept="398BVA" id="7F6gpAm2ro3" role="2HvfZ0">
+              <ref role="398BVh" node="6Dg8mJJsbWO" resolve="artifacts.generic.distribution" />
+              <node concept="2Ry0Ak" id="7F6gpAm2ro4" role="iGT6I">
+                <property role="2Ry0Am" value="bin" />
+              </node>
+            </node>
+            <node concept="3LWZYx" id="7F6gpAm2ro5" role="2HvfZ1">
+              <property role="3LWZYw" value="*.policy" />
+            </node>
+            <node concept="3LWZYx" id="7F6gpAm2ro6" role="2HvfZ1">
+              <property role="3LWZYw" value="*.properties" />
+            </node>
+            <node concept="3LWZYx" id="7F6gpAm2ro7" role="2HvfZ1">
+              <property role="3LWZYw" value="log.xml" />
+            </node>
+            <node concept="3LWZYx" id="7F6gpAm2ro8" role="2HvfZ1">
+              <property role="3LWZYw" value="fasten.ico" />
+            </node>
+          </node>
+          <node concept="28jJK3" id="7F6gpAm2CDk" role="39821P">
+            <property role="28jJZ5" value="755" />
+            <node concept="398BVA" id="7F6gpAm2CDl" role="28jJRO">
+              <ref role="398BVh" node="nwXZr$UPwG" resolve="mps_home" />
+              <node concept="2Ry0Ak" id="7F6gpAm2CDm" role="iGT6I">
+                <property role="2Ry0Am" value="bin" />
+                <node concept="2Ry0Ak" id="7F6gpAm2CDn" role="2Ry0An">
+                  <property role="2Ry0Am" value="win" />
+                  <node concept="2Ry0Ak" id="7F6gpAm2CDo" role="2Ry0An">
+                    <property role="2Ry0Am" value="mps64.exe" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2$gBol" id="7F6gpAm2CDp" role="28jJR8">
+              <property role="2$htvj" value="*" />
+              <node concept="NbPM2" id="7F6gpAm2CDq" role="2$htvi">
+                <node concept="3Mxwew" id="7F6gpAm2CDr" role="3MwsjC">
+                  <property role="3MwjfP" value="fasten64.exe" />
                 </node>
               </node>
             </node>
