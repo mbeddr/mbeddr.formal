@@ -30834,11 +30834,16 @@
                 </node>
               </node>
             </node>
+            <node concept="lc7rE" id="VFfRM1kQYx" role="3cqZAp">
+              <node concept="la8eA" id="VFfRM1kQYy" role="lcghm">
+                <property role="lacIc" value=" " />
+              </node>
+            </node>
           </node>
         </node>
         <node concept="lc7rE" id="5Z2_GkTnGyW" role="3cqZAp">
           <node concept="la8eA" id="5Z2_GkTnGyX" role="lcghm">
-            <property role="lacIc" value=" {" />
+            <property role="lacIc" value="{" />
           </node>
           <node concept="l8MVK" id="5Z2_GkTnGyY" role="lcghm" />
         </node>

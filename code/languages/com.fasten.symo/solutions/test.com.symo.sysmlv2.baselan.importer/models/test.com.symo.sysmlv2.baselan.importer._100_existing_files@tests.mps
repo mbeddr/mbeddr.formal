@@ -104,6 +104,7 @@
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
       </concept>
+      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT" />
       <concept id="1068581242864" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" flags="nn" index="3cpWs8">
         <child id="1068581242865" name="localVariableDeclaration" index="3cpWs9" />
       </concept>
@@ -9790,49 +9791,64 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="5Zik4DTFoK5" role="3cqZAp">
-          <node concept="3cpWsn" id="5Zik4DTFoK4" role="3cpWs9">
-            <property role="TrG5h" value="generated" />
-            <node concept="3uibUv" id="5Zik4DTFoK6" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        <node concept="3J1_TO" id="VFfRM1mrvl" role="3cqZAp">
+          <node concept="3uVAMA" id="VFfRM1mrvm" role="1zxBo5">
+            <node concept="3clFbS" id="VFfRM1mrvf" role="1zc67A">
+              <node concept="1gVbGN" id="VFfRM1mrvk" role="3cqZAp">
+                <node concept="2OqwBi" id="VFfRM1mrvH" role="1gVkn0">
+                  <node concept="Xl_RD" id="VFfRM1mrvh" role="2Oq$k0">
+                    <property role="Xl_RC" value="Unsupported SysML v2 construct: reference subsetting / crossing on usage" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mrvI" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2OqwBi" id="VFfRM1mrwm" role="37wK5m">
+                      <node concept="37vLTw" id="VFfRM1mrvQ" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRM1mrvb" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="VFfRM1mrwn" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="VFfRM1mrw6" role="1gVpfI">
+                  <node concept="37vLTw" id="VFfRM1mrvK" role="2Oq$k0">
+                    <ref role="3cqZAo" node="VFfRM1mrvb" resolve="e" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mrw7" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="2YIFZM" id="5Zik4DTFoKs" role="33vP2m">
-              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
-              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
-              <node concept="37vLTw" id="5Zik4DTFoKt" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFoJH" resolve="content" />
+            <node concept="XOnhg" id="VFfRM1mrvb" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="VFfRM1mrvd" role="1tU5fm">
+                <node concept="3uibUv" id="VFfRM1mrvc" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                </node>
               </node>
-              <node concept="Xl_RD" id="5Zik4DTFoKu" role="37wK5m">
-                <property role="Xl_RC" value="TestReferenceSubsettingOnPortUsageInActionBody" />
-              </node>
-              <node concept="1jxXqW" id="5Zik4DTFr80" role="37wK5m" />
             </node>
           </node>
-        </node>
-        <node concept="1gVbGN" id="5Zik4DTFoKi" role="3cqZAp">
-          <node concept="2OqwBi" id="5Zik4DTFoNb" role="1gVkn0">
-            <node concept="2YIFZM" id="5Zik4DTFoKC" role="2Oq$k0">
-              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-              <node concept="37vLTw" id="5Zik4DTFoKD" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFoJH" resolve="content" />
+          <node concept="3clFbS" id="VFfRM1mrv2" role="1zxBo7">
+            <node concept="3clFbF" id="VFfRM1mrv3" role="3cqZAp">
+              <node concept="2YIFZM" id="VFfRM1mrvM" role="3clFbG">
+                <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+                <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+                <node concept="37vLTw" id="VFfRM1mrvN" role="37wK5m">
+                  <ref role="3cqZAo" node="5Zik4DTFoJH" resolve="content" />
+                </node>
+                <node concept="Xl_RD" id="VFfRM1mrvO" role="37wK5m">
+                  <property role="Xl_RC" value="TestReferenceSubsettingOnPortUsageInActionBody" />
+                </node>
+                <node concept="1jxXqW" id="VFfRM1msvJ" role="37wK5m" />
               </node>
-              <node concept="37vLTw" id="5Zik4DTFoKE" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFoK4" resolve="generated" />
+            </node>
+            <node concept="1gVbGN" id="VFfRM1mrva" role="3cqZAp">
+              <node concept="3clFbT" id="VFfRM1mrv8" role="1gVkn0" />
+              <node concept="Xl_RD" id="VFfRM1mrv9" role="1gVpfI">
+                <property role="Xl_RC" value="Expected unsupported construct rejection" />
               </node>
-            </node>
-            <node concept="liA8E" id="5Zik4DTFoNc" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
-            </node>
-          </node>
-          <node concept="2YIFZM" id="5Zik4DTFoKF" role="1gVpfI">
-            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-            <node concept="37vLTw" id="5Zik4DTFoKG" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFoJH" resolve="content" />
-            </node>
-            <node concept="37vLTw" id="5Zik4DTFoKH" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFoK4" resolve="generated" />
             </node>
           </node>
         </node>
@@ -9950,49 +9966,64 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="5Zik4DTFrSR" role="3cqZAp">
-          <node concept="3cpWsn" id="5Zik4DTFrSQ" role="3cpWs9">
-            <property role="TrG5h" value="generated" />
-            <node concept="3uibUv" id="5Zik4DTFrSS" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        <node concept="3J1_TO" id="VFfRM1msw5" role="3cqZAp">
+          <node concept="3uVAMA" id="VFfRM1msw6" role="1zxBo5">
+            <node concept="3clFbS" id="VFfRM1msvZ" role="1zc67A">
+              <node concept="1gVbGN" id="VFfRM1msw4" role="3cqZAp">
+                <node concept="2OqwBi" id="VFfRM1mswt" role="1gVkn0">
+                  <node concept="Xl_RD" id="VFfRM1msw1" role="2Oq$k0">
+                    <property role="Xl_RC" value="Unsupported SysML v2 construct: non-feature element in metadata body" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mswu" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2OqwBi" id="VFfRM1msx6" role="37wK5m">
+                      <node concept="37vLTw" id="VFfRM1mswA" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRM1msvV" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="VFfRM1msx7" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="VFfRM1mswQ" role="1gVpfI">
+                  <node concept="37vLTw" id="VFfRM1msww" role="2Oq$k0">
+                    <ref role="3cqZAo" node="VFfRM1msvV" resolve="e" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mswR" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="2YIFZM" id="5Zik4DTFttE" role="33vP2m">
-              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
-              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
-              <node concept="37vLTw" id="5Zik4DTFttF" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrRN" resolve="content" />
+            <node concept="XOnhg" id="VFfRM1msvV" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="VFfRM1msvX" role="1tU5fm">
+                <node concept="3uibUv" id="VFfRM1msvW" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                </node>
               </node>
-              <node concept="Xl_RD" id="5Zik4DTFttG" role="37wK5m">
-                <property role="Xl_RC" value="TestNonFeatureElementInMetadataBody" />
-              </node>
-              <node concept="1jxXqW" id="5Zik4DTFwfY" role="37wK5m" />
             </node>
           </node>
-        </node>
-        <node concept="1gVbGN" id="5Zik4DTFrT4" role="3cqZAp">
-          <node concept="2OqwBi" id="5Zik4DTFtwp" role="1gVkn0">
-            <node concept="2YIFZM" id="5Zik4DTFttQ" role="2Oq$k0">
-              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-              <node concept="37vLTw" id="5Zik4DTFttR" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrRN" resolve="content" />
+          <node concept="3clFbS" id="VFfRM1msvM" role="1zxBo7">
+            <node concept="3clFbF" id="VFfRM1msvN" role="3cqZAp">
+              <node concept="2YIFZM" id="VFfRM1mswy" role="3clFbG">
+                <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+                <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+                <node concept="37vLTw" id="VFfRM1mswz" role="37wK5m">
+                  <ref role="3cqZAo" node="5Zik4DTFrRN" resolve="content" />
+                </node>
+                <node concept="Xl_RD" id="VFfRM1msw$" role="37wK5m">
+                  <property role="Xl_RC" value="TestNonFeatureElementInMetadataBody" />
+                </node>
+                <node concept="1jxXqW" id="VFfRM1mtyJ" role="37wK5m" />
               </node>
-              <node concept="37vLTw" id="5Zik4DTFttS" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrSQ" resolve="generated" />
+            </node>
+            <node concept="1gVbGN" id="VFfRM1msvU" role="3cqZAp">
+              <node concept="3clFbT" id="VFfRM1msvS" role="1gVkn0" />
+              <node concept="Xl_RD" id="VFfRM1msvT" role="1gVpfI">
+                <property role="Xl_RC" value="Expected unsupported construct rejection" />
               </node>
-            </node>
-            <node concept="liA8E" id="5Zik4DTFtwq" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
-            </node>
-          </node>
-          <node concept="2YIFZM" id="5Zik4DTFttT" role="1gVpfI">
-            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-            <node concept="37vLTw" id="5Zik4DTFttU" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrRN" resolve="content" />
-            </node>
-            <node concept="37vLTw" id="5Zik4DTFttV" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrSQ" resolve="generated" />
             </node>
           </node>
         </node>
@@ -10060,49 +10091,64 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="5Zik4DTFrTu" role="3cqZAp">
-          <node concept="3cpWsn" id="5Zik4DTFrTt" role="3cpWs9">
-            <property role="TrG5h" value="generated" />
-            <node concept="3uibUv" id="5Zik4DTFrTv" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        <node concept="3J1_TO" id="VFfRM1mtz5" role="3cqZAp">
+          <node concept="3uVAMA" id="VFfRM1mtz6" role="1zxBo5">
+            <node concept="3clFbS" id="VFfRM1mtyZ" role="1zc67A">
+              <node concept="1gVbGN" id="VFfRM1mtz4" role="3cqZAp">
+                <node concept="2OqwBi" id="VFfRM1mtzt" role="1gVkn0">
+                  <node concept="Xl_RD" id="VFfRM1mtz1" role="2Oq$k0">
+                    <property role="Xl_RC" value="Unsupported SysML v2 construct: reference subsetting / crossing on usage" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mtzu" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2OqwBi" id="VFfRM1mt$6" role="37wK5m">
+                      <node concept="37vLTw" id="VFfRM1mtzA" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRM1mtyV" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="VFfRM1mt$7" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="VFfRM1mtzQ" role="1gVpfI">
+                  <node concept="37vLTw" id="VFfRM1mtzw" role="2Oq$k0">
+                    <ref role="3cqZAo" node="VFfRM1mtyV" resolve="e" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mtzR" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="2YIFZM" id="5Zik4DTFuvk" role="33vP2m">
-              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
-              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
-              <node concept="37vLTw" id="5Zik4DTFuvl" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrT6" resolve="content" />
+            <node concept="XOnhg" id="VFfRM1mtyV" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="VFfRM1mtyX" role="1tU5fm">
+                <node concept="3uibUv" id="VFfRM1mtyW" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                </node>
               </node>
-              <node concept="Xl_RD" id="5Zik4DTFuvm" role="37wK5m">
-                <property role="Xl_RC" value="TestReferenceSubsettingOnItemUsage" />
-              </node>
-              <node concept="1jxXqW" id="5Zik4DTFwg1" role="37wK5m" />
             </node>
           </node>
-        </node>
-        <node concept="1gVbGN" id="5Zik4DTFrTF" role="3cqZAp">
-          <node concept="2OqwBi" id="5Zik4DTFuy3" role="1gVkn0">
-            <node concept="2YIFZM" id="5Zik4DTFuvw" role="2Oq$k0">
-              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-              <node concept="37vLTw" id="5Zik4DTFuvx" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrT6" resolve="content" />
+          <node concept="3clFbS" id="VFfRM1mtyM" role="1zxBo7">
+            <node concept="3clFbF" id="VFfRM1mtyN" role="3cqZAp">
+              <node concept="2YIFZM" id="VFfRM1mtzy" role="3clFbG">
+                <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+                <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+                <node concept="37vLTw" id="VFfRM1mtzz" role="37wK5m">
+                  <ref role="3cqZAo" node="5Zik4DTFrT6" resolve="content" />
+                </node>
+                <node concept="Xl_RD" id="VFfRM1mtz$" role="37wK5m">
+                  <property role="Xl_RC" value="TestReferenceSubsettingOnItemUsage" />
+                </node>
+                <node concept="1jxXqW" id="VFfRM1muBZ" role="37wK5m" />
               </node>
-              <node concept="37vLTw" id="5Zik4DTFuvy" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrTt" resolve="generated" />
+            </node>
+            <node concept="1gVbGN" id="VFfRM1mtyU" role="3cqZAp">
+              <node concept="3clFbT" id="VFfRM1mtyS" role="1gVkn0" />
+              <node concept="Xl_RD" id="VFfRM1mtyT" role="1gVpfI">
+                <property role="Xl_RC" value="Expected unsupported construct rejection" />
               </node>
-            </node>
-            <node concept="liA8E" id="5Zik4DTFuy4" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
-            </node>
-          </node>
-          <node concept="2YIFZM" id="5Zik4DTFuvz" role="1gVpfI">
-            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-            <node concept="37vLTw" id="5Zik4DTFuv$" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrT6" resolve="content" />
-            </node>
-            <node concept="37vLTw" id="5Zik4DTFuv_" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrTt" resolve="generated" />
             </node>
           </node>
         </node>
@@ -10200,49 +10246,64 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="5Zik4DTFrR_" role="3cqZAp">
-          <node concept="3cpWsn" id="5Zik4DTFrR$" role="3cpWs9">
-            <property role="TrG5h" value="generated" />
-            <node concept="3uibUv" id="5Zik4DTFrRD" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        <node concept="3J1_TO" id="VFfRM1muCl" role="3cqZAp">
+          <node concept="3uVAMA" id="VFfRM1muCm" role="1zxBo5">
+            <node concept="3clFbS" id="VFfRM1muCf" role="1zc67A">
+              <node concept="1gVbGN" id="VFfRM1muCk" role="3cqZAp">
+                <node concept="2OqwBi" id="VFfRM1muCH" role="1gVkn0">
+                  <node concept="Xl_RD" id="VFfRM1muCh" role="2Oq$k0">
+                    <property role="Xl_RC" value="Unsupported SysML v2 construct: non-attribute non-occurrence usage element" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1muCI" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2OqwBi" id="VFfRM1muDm" role="37wK5m">
+                      <node concept="37vLTw" id="VFfRM1muCQ" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRM1muCb" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="VFfRM1muDn" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="VFfRM1muD6" role="1gVpfI">
+                  <node concept="37vLTw" id="VFfRM1muCK" role="2Oq$k0">
+                    <ref role="3cqZAo" node="VFfRM1muCb" resolve="e" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1muD7" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="2YIFZM" id="5Zik4DTFrTP" role="33vP2m">
-              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
-              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
-              <node concept="37vLTw" id="5Zik4DTFrTQ" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
+            <node concept="XOnhg" id="VFfRM1muCb" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="VFfRM1muCd" role="1tU5fm">
+                <node concept="3uibUv" id="VFfRM1muCc" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                </node>
               </node>
-              <node concept="Xl_RD" id="5Zik4DTFrTR" role="37wK5m">
-                <property role="Xl_RC" value="TestNonAttributeNonOccurrenceUsageElement" />
-              </node>
-              <node concept="1jxXqW" id="5Zik4DTFwg0" role="37wK5m" />
             </node>
           </node>
-        </node>
-        <node concept="1gVbGN" id="5Zik4DTFrSp" role="3cqZAp">
-          <node concept="2OqwBi" id="5Zik4DTFrW$" role="1gVkn0">
-            <node concept="2YIFZM" id="5Zik4DTFrU1" role="2Oq$k0">
-              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-              <node concept="37vLTw" id="5Zik4DTFrU2" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
+          <node concept="3clFbS" id="VFfRM1muC2" role="1zxBo7">
+            <node concept="3clFbF" id="VFfRM1muC3" role="3cqZAp">
+              <node concept="2YIFZM" id="VFfRM1muCM" role="3clFbG">
+                <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+                <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+                <node concept="37vLTw" id="VFfRM1muCN" role="37wK5m">
+                  <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
+                </node>
+                <node concept="Xl_RD" id="VFfRM1muCO" role="37wK5m">
+                  <property role="Xl_RC" value="TestNonAttributeNonOccurrenceUsageElement" />
+                </node>
+                <node concept="1jxXqW" id="VFfRM1mvJv" role="37wK5m" />
               </node>
-              <node concept="37vLTw" id="5Zik4DTFrU3" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrR$" resolve="generated" />
+            </node>
+            <node concept="1gVbGN" id="VFfRM1muCa" role="3cqZAp">
+              <node concept="3clFbT" id="VFfRM1muC8" role="1gVkn0" />
+              <node concept="Xl_RD" id="VFfRM1muC9" role="1gVpfI">
+                <property role="Xl_RC" value="Expected unsupported construct rejection" />
               </node>
-            </node>
-            <node concept="liA8E" id="5Zik4DTFrW_" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
-            </node>
-          </node>
-          <node concept="2YIFZM" id="5Zik4DTFrU4" role="1gVpfI">
-            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-            <node concept="37vLTw" id="5Zik4DTFrU5" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="37vLTw" id="5Zik4DTFrU6" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrR$" resolve="generated" />
             </node>
           </node>
         </node>
@@ -10350,49 +10411,64 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="5Zik4DTFrRM" role="3cqZAp">
-          <node concept="3cpWsn" id="5Zik4DTFrRK" role="3cpWs9">
-            <property role="TrG5h" value="generated" />
-            <node concept="3uibUv" id="5Zik4DTFrRO" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        <node concept="3J1_TO" id="VFfRM1mvJP" role="3cqZAp">
+          <node concept="3uVAMA" id="VFfRM1mvJQ" role="1zxBo5">
+            <node concept="3clFbS" id="VFfRM1mvJJ" role="1zc67A">
+              <node concept="1gVbGN" id="VFfRM1mvJO" role="3cqZAp">
+                <node concept="2OqwBi" id="VFfRM1mvKd" role="1gVkn0">
+                  <node concept="Xl_RD" id="VFfRM1mvJL" role="2Oq$k0">
+                    <property role="Xl_RC" value="Unsupported SysML v2 construct: qualified name in feature chain" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mvKe" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2OqwBi" id="VFfRM1mvKQ" role="37wK5m">
+                      <node concept="37vLTw" id="VFfRM1mvKm" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRM1mvJF" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="VFfRM1mvKR" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="VFfRM1mvKA" role="1gVpfI">
+                  <node concept="37vLTw" id="VFfRM1mvKg" role="2Oq$k0">
+                    <ref role="3cqZAo" node="VFfRM1mvJF" resolve="e" />
+                  </node>
+                  <node concept="liA8E" id="VFfRM1mvKB" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="2YIFZM" id="5Zik4DTFsAB" role="33vP2m">
-              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
-              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
-              <node concept="37vLTw" id="5Zik4DTFsAC" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrQ_" resolve="content" />
+            <node concept="XOnhg" id="VFfRM1mvJF" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="VFfRM1mvJH" role="1tU5fm">
+                <node concept="3uibUv" id="VFfRM1mvJG" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                </node>
               </node>
-              <node concept="Xl_RD" id="5Zik4DTFsAD" role="37wK5m">
-                <property role="Xl_RC" value="TestQualifiedNameInFeatureChain" />
-              </node>
-              <node concept="1jxXqW" id="5Zik4DTFwfZ" role="37wK5m" />
             </node>
           </node>
-        </node>
-        <node concept="1gVbGN" id="5Zik4DTFrSh" role="3cqZAp">
-          <node concept="2OqwBi" id="5Zik4DTFsDm" role="1gVkn0">
-            <node concept="2YIFZM" id="5Zik4DTFsAN" role="2Oq$k0">
-              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-              <node concept="37vLTw" id="5Zik4DTFsAO" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrQ_" resolve="content" />
+          <node concept="3clFbS" id="VFfRM1mvJy" role="1zxBo7">
+            <node concept="3clFbF" id="VFfRM1mvJz" role="3cqZAp">
+              <node concept="2YIFZM" id="VFfRM1mvKi" role="3clFbG">
+                <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+                <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+                <node concept="37vLTw" id="VFfRM1mvKj" role="37wK5m">
+                  <ref role="3cqZAo" node="5Zik4DTFrQ_" resolve="content" />
+                </node>
+                <node concept="Xl_RD" id="VFfRM1mvKk" role="37wK5m">
+                  <property role="Xl_RC" value="TestQualifiedNameInFeatureChain" />
+                </node>
+                <node concept="1jxXqW" id="VFfRM1mwTf" role="37wK5m" />
               </node>
-              <node concept="37vLTw" id="5Zik4DTFsAP" role="37wK5m">
-                <ref role="3cqZAo" node="5Zik4DTFrRK" resolve="generated" />
+            </node>
+            <node concept="1gVbGN" id="VFfRM1mvJE" role="3cqZAp">
+              <node concept="3clFbT" id="VFfRM1mvJC" role="1gVkn0" />
+              <node concept="Xl_RD" id="VFfRM1mvJD" role="1gVpfI">
+                <property role="Xl_RC" value="Expected unsupported construct rejection" />
               </node>
-            </node>
-            <node concept="liA8E" id="5Zik4DTFsDn" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
-            </node>
-          </node>
-          <node concept="2YIFZM" id="5Zik4DTFsAQ" role="1gVpfI">
-            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
-            <node concept="37vLTw" id="5Zik4DTFsAR" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrQ_" resolve="content" />
-            </node>
-            <node concept="37vLTw" id="5Zik4DTFsAS" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrRK" resolve="generated" />
             </node>
           </node>
         </node>

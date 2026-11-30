@@ -50,6 +50,7 @@ entry, tree rotation, unary signs and compact subtraction. Together these add
 48 passing tests. Sandbox `_490_drone_arithmetic` provides review examples.
 
 Regression results: 500 checking tests and 127 editor tests pass. The 526-test
-import suite retains its three pre-existing loop-whitespace failures; the
-106-test existing-file suite retains its five pre-existing limitation-test
-failures. No additional failures remain.
+import suite and the 106-test existing-file suite also pass after correcting
+loop-body brace spacing and restoring explicit rejection assertions in the
+five limitation tests. Those tests verify the exact unsupported-construct
+diagnostic and fail if the importer accepts the fixture.
