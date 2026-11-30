@@ -30042,7 +30042,7 @@
         <node concept="3clFbJ" id="1xZ6N05TRCI" role="3cqZAp">
           <node concept="2YIFZM" id="1xZ6N05TRCJ" role="3clFbw">
             <ref role="1Pybhc" to="5wt7:1xZ6N05OKJI" resolve="ControlFunctionCalls" />
-            <ref role="37wK5l" to="5wt7:1xZ6N05P1CB" resolve="hasTrailingBodySyntax" />
+            <ref role="37wK5l" to="5wt7:1xZ6N05P1CB" resolve="hasTrailingCallableArgument" />
             <node concept="117lpO" id="1xZ6N05TRCK" role="37wK5m" />
           </node>
           <node concept="3clFbS" id="1xZ6N05TRCL" role="3clFbx">
@@ -31130,6 +31130,25 @@
               <node concept="117lpO" id="1xZ6N05TRE1" role="2Oq$k0" />
               <node concept="3Tsc0h" id="1xZ6N05TRE2" role="2OqNvi">
                 <ref role="3TtcxE" to="5rf1:QOfrkleBt" resolve="arguments" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="WtQ9Q" id="1xZ6N08oClL">
+    <property role="TrG5h" value="SysMLv2FunctionReferenceExpression_TextGen" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="WuzLi" to="5rf1:1xZ6N08npEQ" resolve="SysMLv2FunctionReferenceExpression" />
+    <node concept="11bSqf" id="1xZ6N08oClM" role="11c4hB">
+      <node concept="3clFbS" id="1xZ6N08oClN" role="2VODD2">
+        <node concept="lc7rE" id="1xZ6N08oClO" role="3cqZAp">
+          <node concept="l9hG8" id="1xZ6N08oClP" role="lcghm">
+            <node concept="2OqwBi" id="1xZ6N08oClQ" role="lb14g">
+              <node concept="117lpO" id="1xZ6N08oClR" role="2Oq$k0" />
+              <node concept="3TrEf2" id="1xZ6N08oClS" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:1xZ6N08npER" resolve="qualifiedName" />
               </node>
             </node>
           </node>

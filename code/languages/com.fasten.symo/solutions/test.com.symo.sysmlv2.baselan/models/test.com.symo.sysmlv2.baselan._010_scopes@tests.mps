@@ -185,6 +185,7 @@
       <concept id="6353433212862553314" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationDefinition" flags="ng" index="4Zb4U">
         <child id="6353433212862553321" name="result" index="4Zb4L" />
       </concept>
+      <concept id="6353433212862553315" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameter" flags="ng" index="4Zb4V" />
       <concept id="6353433212885159933" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintDefinition" flags="ng" index="66U8_" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
@@ -222,6 +223,9 @@
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
       </concept>
+      <concept id="1765159472065256118" name="com.symo.sysmlv2.baselan.structure.SysMLv2FunctionReferenceExpression" flags="ng" index="g8C66">
+        <child id="1765159472065256119" name="qualifiedName" index="g8C67" />
+      </concept>
       <concept id="4376090928952104928" name="com.symo.sysmlv2.baselan.structure.SysMLv2BindingUsage" flags="ng" index="2ghixz" />
       <concept id="4376090928935955022" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceUsage" flags="ng" index="2gGTnd" />
       <concept id="4376090928935955021" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceDefinition" flags="ng" index="2gGTne" />
@@ -238,6 +242,10 @@
         <child id="4376090928965378360" name="types" index="2hs9UV" />
       </concept>
       <concept id="4376090928958005869" name="com.symo.sysmlv2.baselan.structure.SysMLv2FlowDefinition" flags="ng" index="2hSLRI" />
+      <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
+        <child id="6565018810658700187" name="left" index="i2xD8" />
+        <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
       <concept id="3997211576372409960" name="com.symo.sysmlv2.baselan.structure.ISysMLv2IdentifierNameConcept" flags="ngI" index="iIkiC">
         <property id="9028721269218146631" name="declaredShortName" index="6zCXJ" />
       </concept>
@@ -254,6 +262,7 @@
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
       </concept>
       <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
+      <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -774,6 +783,9 @@
                     <node concept="3KTrbX" id="1xZ6N05QpuT" role="3KTr4d">
                       <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
                     </node>
+                    <node concept="3KTrbX" id="1xZ6N07JkBd" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -1010,6 +1022,9 @@
                   </node>
                   <node concept="3KTrbX" id="1xZ6N05QqC5" role="3KTr4d">
                     <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                  </node>
+                  <node concept="3KTrbX" id="1xZ6N07JkBe" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
                   </node>
                 </node>
               </node>
@@ -1348,6 +1363,9 @@
                       <node concept="3KTrbX" id="1xZ6N05QqC6" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
                       </node>
+                      <node concept="3KTrbX" id="1xZ6N07JkBf" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -1612,6 +1630,9 @@
                       <node concept="3KTrbX" id="1xZ6N05QqC7" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
                       </node>
+                      <node concept="3KTrbX" id="1xZ6N07JkBg" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -1855,6 +1876,9 @@
                   </node>
                   <node concept="3KTrbX" id="1xZ6N05QqC8" role="3KTr4d">
                     <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                  </node>
+                  <node concept="3KTrbX" id="1xZ6N07JkBh" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
                   </node>
                 </node>
               </node>
@@ -2324,6 +2348,9 @@
                       <node concept="3KTrbX" id="1xZ6N05QqC9" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
                       </node>
+                      <node concept="3KTrbX" id="1xZ6N07JkBi" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -2574,6 +2601,9 @@
                       </node>
                       <node concept="3KTrbX" id="1xZ6N05QqCa" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                      </node>
+                      <node concept="3KTrbX" id="1xZ6N07JkBj" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
                       </node>
                     </node>
                   </node>
@@ -2837,6 +2867,9 @@
                       <node concept="3KTrbX" id="1xZ6N05QqCb" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
                       </node>
+                      <node concept="3KTrbX" id="1xZ6N07JkBk" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -3057,6 +3090,9 @@
                       </node>
                       <node concept="3KTrbX" id="1xZ6N05QqCI" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                      </node>
+                      <node concept="3KTrbX" id="1xZ6N07JkBl" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
                       </node>
                     </node>
                   </node>
@@ -3293,6 +3329,9 @@
                     </node>
                     <node concept="3KTrbX" id="1xZ6N05QqCJ" role="3KTr4d">
                       <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                    </node>
+                    <node concept="3KTrbX" id="1xZ6N07JkBm" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
                     </node>
                   </node>
                 </node>
@@ -3820,6 +3859,9 @@
                       <node concept="3KTrbX" id="1xZ6N05QqCK" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
                       </node>
+                      <node concept="3KTrbX" id="1xZ6N07JkBn" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -4062,6 +4104,9 @@
                     </node>
                     <node concept="3KTrbX" id="1xZ6N05QqCL" role="3KTr4d">
                       <ref role="3AHY9a" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                    </node>
+                    <node concept="3KTrbX" id="1xZ6N07JkBo" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
                     </node>
                   </node>
                 </node>
@@ -44326,6 +44371,696 @@
               <node concept="3JPx81" id="1xZ6N06pIv1" role="2OqNvi">
                 <node concept="3xONca" id="1xZ6N06pIv2" role="25WWJ7">
                   <ref role="3xOPvv" node="1xZ6N06pIjz" resolve="controlScopes15" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="1xZ6N08SKbS">
+    <property role="3DII0k" value="2hh8MJdVwqU/read" />
+    <property role="TrG5h" value="_480_ReductionAndCallableScopes" />
+    <node concept="1qefOq" id="1xZ6N08SKbT" role="1SKRRt">
+      <node concept="2h0jOr" id="1xZ6N08SKbU" role="1qenE9">
+        <property role="TrG5h" value="ReductionScopes" />
+        <node concept="3Z9vzX" id="1xZ6N08SKbV" role="2h0jOs">
+          <property role="TrG5h" value="ReductionScopes" />
+          <node concept="3ZUotO" id="1xZ6N08SKbW" role="3Z9vGx">
+            <property role="TrG5h" value="Motor" />
+            <node concept="8EhU9" id="1xZ6N08SKbX" role="3w00ZY">
+              <property role="TrG5h" value="available" />
+              <node concept="8EhVB" id="1xZ6N08SKbY" role="8EhU5">
+                <node concept="AsIwX" id="1xZ6N08SKc0" role="2_tBl3">
+                  <node concept="AsIwU" id="1xZ6N08SKc1" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="1xZ6N08SKc2" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="1xZ6N08SKc3" role="3w00ZY">
+              <property role="TrG5h" value="ratedPower" />
+              <node concept="8EhVB" id="1xZ6N08SKc4" role="8EhU5">
+                <node concept="AsIwX" id="1xZ6N08SKc6" role="2_tBl3">
+                  <node concept="AsIwU" id="1xZ6N08SKc7" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="1xZ6N08SKc8" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="1xZ6N08SKc9" role="lGtFl">
+                <property role="TrG5h" value="reductionScopes9" />
+              </node>
+            </node>
+            <node concept="8GF0z" id="1xZ6N08SKca" role="3w00ZY">
+              <property role="TrG5h" value="backup" />
+              <node concept="8CKM2" id="1xZ6N08SKcb" role="3w00ZT">
+                <node concept="AsIwX" id="1xZ6N08SKcc" role="1MHwYB">
+                  <node concept="AsIwU" id="1xZ6N08SKcd" role="AsIwY">
+                    <ref role="AsIwW" node="1xZ6N08SKbW" resolve="Motor" />
+                    <node concept="3xLA65" id="1xZ6N08SKce" role="lGtFl">
+                      <property role="TrG5h" value="reductionScopes1" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="8EhVq" id="1xZ6N08SKcf" role="3w00ZS">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="1" />
+              </node>
+            </node>
+            <node concept="3xLA65" id="1xZ6N08SKcg" role="lGtFl">
+              <property role="TrG5h" value="reductionScopes2" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="1xZ6N08SKch" role="3Z9vGx">
+            <property role="TrG5h" value="motors" />
+            <node concept="8CKM2" id="1xZ6N08SKci" role="3w00ZT">
+              <node concept="AsIwX" id="1xZ6N08SKcj" role="1MHwYB">
+                <node concept="AsIwU" id="1xZ6N08SKck" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N08SKbW" resolve="Motor" />
+                  <node concept="3xLA65" id="1xZ6N08SKcl" role="lGtFl">
+                    <property role="TrG5h" value="reductionScopes3" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8EhVq" id="1xZ6N08SKcm" role="3w00ZS">
+              <property role="8EhVr" value="0" />
+              <property role="8EhVk" value="4" />
+            </node>
+            <node concept="3xLA65" id="1xZ6N08SKcn" role="lGtFl">
+              <property role="TrG5h" value="reductionScopes16" />
+            </node>
+          </node>
+          <node concept="4Zb4U" id="1xZ6N08SKco" role="3Z9vGx">
+            <property role="TrG5h" value="AddPower" />
+            <node concept="35c6Nh" id="1xZ6N08SKcp" role="66U86">
+              <property role="1Bdp3X" value="true" />
+              <property role="TrG5h" value="accumulated" />
+              <node concept="3xZtmk" id="1xZ6N08SKcq" role="35c6Nr" />
+              <node concept="35c6Ng" id="1xZ6N08SKcr" role="35c6Nl">
+                <node concept="AsIwX" id="1xZ6N08SKct" role="2_tBl3">
+                  <node concept="AsIwU" id="1xZ6N08SKcu" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="1xZ6N08SKcv" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="1xZ6N08SKcw" role="lGtFl">
+                <property role="TrG5h" value="reductionScopes20" />
+              </node>
+            </node>
+            <node concept="35c6Nh" id="1xZ6N08SKcx" role="66U86">
+              <property role="1Bdp3X" value="true" />
+              <property role="TrG5h" value="nextSample" />
+              <node concept="3xZtmk" id="1xZ6N08SKcy" role="35c6Nr" />
+              <node concept="35c6Ng" id="1xZ6N08SKcz" role="35c6Nl">
+                <node concept="AsIwX" id="1xZ6N08SKc_" role="2_tBl3">
+                  <node concept="AsIwU" id="1xZ6N08SKcA" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="1xZ6N08SKcB" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="1xZ6N08SKcC" role="lGtFl">
+                <property role="TrG5h" value="reductionScopes22" />
+              </node>
+            </node>
+            <node concept="4Zb4V" id="1xZ6N08SKcD" role="66U86">
+              <node concept="35c6Ng" id="1xZ6N08SKcE" role="35c6Nl">
+                <node concept="AsIwX" id="1xZ6N08SKcG" role="2_tBl3">
+                  <node concept="AsIwU" id="1xZ6N08SKcH" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="1xZ6N08SKcI" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="vHuiE" id="1xZ6N08SKcJ" role="4Zb4L">
+              <node concept="8d1xg" id="1xZ6N08SKcK" role="i2xD8">
+                <node concept="fooMJ" id="1xZ6N08SKcL" role="OOehQ">
+                  <node concept="AsIwX" id="1xZ6N08SKcP" role="fooMH">
+                    <node concept="AsIwU" id="1xZ6N08SKcQ" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N08SKcp" resolve="accumulated" />
+                      <node concept="3xLA65" id="1xZ6N08SKcR" role="lGtFl">
+                        <property role="TrG5h" value="reductionScopes19" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="8d1xg" id="1xZ6N08SKcS" role="i2xDf">
+                <node concept="fooMJ" id="1xZ6N08SKcT" role="OOehQ">
+                  <node concept="AsIwX" id="1xZ6N08SKcX" role="fooMH">
+                    <node concept="AsIwU" id="1xZ6N08SKcY" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N08SKcx" resolve="nextSample" />
+                      <node concept="3xLA65" id="1xZ6N08SKcZ" role="lGtFl">
+                        <property role="TrG5h" value="reductionScopes21" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="1xZ6N08SKd0" role="lGtFl">
+              <property role="TrG5h" value="reductionScopes24" />
+            </node>
+          </node>
+          <node concept="1AcQlj" id="1xZ6N08SKd1" role="3Z9vGx">
+            <property role="TrG5h" value="CombinePower" />
+            <node concept="AsIwX" id="1xZ6N08SKd2" role="2Z$kEI">
+              <node concept="AsIwU" id="1xZ6N08SKd3" role="AsIwY">
+                <ref role="AsIwW" node="1xZ6N08SKco" resolve="AddPower" />
+                <node concept="3xLA65" id="1xZ6N08SKd4" role="lGtFl">
+                  <property role="TrG5h" value="reductionScopes23" />
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="1xZ6N08SKd5" role="lGtFl">
+              <property role="TrG5h" value="reductionScopes26" />
+            </node>
+          </node>
+          <node concept="8EhU9" id="1xZ6N08SKd6" role="3Z9vGx">
+            <property role="TrG5h" value="nonCallable" />
+            <node concept="8EhVB" id="1xZ6N08SKd7" role="8EhU5">
+              <node concept="AsIwX" id="1xZ6N08SKd9" role="2_tBl3">
+                <node concept="AsIwU" id="1xZ6N08SKda" role="AsIwY">
+                  <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="1xZ6N08SKdb" role="AsIwY">
+                  <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="1xZ6N08SKdc" role="lGtFl">
+              <property role="TrG5h" value="note" />
+            </node>
+          </node>
+          <node concept="8EhU9" id="1xZ6N08SKdd" role="3Z9vGx">
+            <property role="TrG5h" value="reduced" />
+            <node concept="3koz$G" id="1xZ6N08SKde" role="2gbwqI">
+              <node concept="AsIwX" id="1xZ6N08SKdh" role="3koz$E">
+                <node concept="AsIwU" id="1xZ6N08SKdi" role="AsIwY">
+                  <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                </node>
+                <node concept="AsIwU" id="1xZ6N08SKdj" role="AsIwY">
+                  <ref role="AsIwW" to="l681:1xZ6N07MKe$" resolve="reduce" />
+                </node>
+              </node>
+              <node concept="sx05w" id="1xZ6N08SKdk" role="3koz$F">
+                <node concept="sx05x" id="1xZ6N08SKdm" role="sx0lX">
+                  <node concept="35c6Nh" id="1xZ6N08SKdn" role="sx0hJ">
+                    <property role="1Bdp3X" value="true" />
+                    <property role="TrG5h" value="accumulated" />
+                    <node concept="3xZtmk" id="1xZ6N08SKdo" role="35c6Nr" />
+                    <node concept="3xLA65" id="1xZ6N08SKdp" role="lGtFl">
+                      <property role="TrG5h" value="reductionScopes5" />
+                    </node>
+                  </node>
+                  <node concept="35c6Nh" id="1xZ6N08SKdq" role="sx0hJ">
+                    <property role="1Bdp3X" value="true" />
+                    <property role="TrG5h" value="nextMotor" />
+                    <node concept="3xZtmk" id="1xZ6N08SKdr" role="35c6Nr" />
+                    <node concept="3xLA65" id="1xZ6N08SKds" role="lGtFl">
+                      <property role="TrG5h" value="reductionScopes12" />
+                    </node>
+                  </node>
+                  <node concept="8EhU9" id="1xZ6N08SKdt" role="sx0hJ">
+                    <property role="TrG5h" value="firstPower" />
+                    <node concept="OOehv" id="1xZ6N08SKdu" role="2gbwqI">
+                      <node concept="8d1xg" id="1xZ6N08SKdv" role="OOeht">
+                        <node concept="fooMJ" id="1xZ6N08SKdw" role="OOehQ">
+                          <node concept="AsIwX" id="1xZ6N08SKd$" role="fooMH">
+                            <node concept="AsIwU" id="1xZ6N08SKd_" role="AsIwY">
+                              <ref role="AsIwW" node="1xZ6N08SKdn" resolve="accumulated" />
+                              <node concept="3xLA65" id="1xZ6N08SKdA" role="lGtFl">
+                                <property role="TrG5h" value="reductionScopes7" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="fooMJ" id="1xZ6N08SKdB" role="OOehs">
+                        <node concept="AsIwX" id="1xZ6N08SKdF" role="fooMH">
+                          <node concept="AsIwU" id="1xZ6N08SKdG" role="AsIwY">
+                            <ref role="AsIwW" node="1xZ6N08SKc3" resolve="ratedPower" />
+                            <node concept="3xLA65" id="1xZ6N08SKdH" role="lGtFl">
+                              <property role="TrG5h" value="reductionScopes8" />
+                            </node>
+                          </node>
+                          <node concept="3xLA65" id="1xZ6N08SKdI" role="lGtFl">
+                            <property role="TrG5h" value="firstMemberName" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="8EhU9" id="1xZ6N08SKdJ" role="sx0hJ">
+                    <property role="TrG5h" value="nextPower" />
+                    <node concept="OOehv" id="1xZ6N08SKdK" role="2gbwqI">
+                      <node concept="8d1xg" id="1xZ6N08SKdL" role="OOeht">
+                        <node concept="fooMJ" id="1xZ6N08SKdM" role="OOehQ">
+                          <node concept="AsIwX" id="1xZ6N08SKdQ" role="fooMH">
+                            <node concept="AsIwU" id="1xZ6N08SKdR" role="AsIwY">
+                              <ref role="AsIwW" node="1xZ6N08SKdq" resolve="nextMotor" />
+                              <node concept="3xLA65" id="1xZ6N08SKdS" role="lGtFl">
+                                <property role="TrG5h" value="reductionScopes11" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="fooMJ" id="1xZ6N08SKdT" role="OOehs">
+                        <node concept="AsIwX" id="1xZ6N08SKdX" role="fooMH">
+                          <node concept="AsIwU" id="1xZ6N08SKdY" role="AsIwY">
+                            <ref role="AsIwW" node="1xZ6N08SKc3" resolve="ratedPower" />
+                            <node concept="3xLA65" id="1xZ6N08SKdZ" role="lGtFl">
+                              <property role="TrG5h" value="reductionScopes13" />
+                            </node>
+                          </node>
+                          <node concept="3xLA65" id="1xZ6N08SKe0" role="lGtFl">
+                            <property role="TrG5h" value="nextMemberName" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="8d1xg" id="1xZ6N08SKe1" role="sx0hm">
+                    <node concept="fooMJ" id="1xZ6N08SKe2" role="OOehQ">
+                      <node concept="AsIwX" id="1xZ6N08SKe6" role="fooMH">
+                        <node concept="AsIwU" id="1xZ6N08SKe7" role="AsIwY">
+                          <ref role="AsIwW" node="1xZ6N08SKdn" resolve="accumulated" />
+                          <node concept="3xLA65" id="1xZ6N08SKe8" role="lGtFl">
+                            <property role="TrG5h" value="reductionScopes4" />
+                          </node>
+                        </node>
+                        <node concept="3xLA65" id="1xZ6N08SKe9" role="lGtFl">
+                          <property role="TrG5h" value="insideName" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="8d1xg" id="1xZ6N08SKea" role="3XEwz$">
+                <node concept="fooMJ" id="1xZ6N08SKeb" role="OOehQ">
+                  <node concept="AsIwX" id="1xZ6N08SKef" role="fooMH">
+                    <node concept="AsIwU" id="1xZ6N08SKeg" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N08SKch" resolve="motors" />
+                      <node concept="3xLA65" id="1xZ6N08SKeh" role="lGtFl">
+                        <property role="TrG5h" value="reductionScopes15" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="1xZ6N08SKei" role="3Z9vGx">
+            <property role="TrG5h" value="outside" />
+            <node concept="8d1xg" id="1xZ6N08SKej" role="2gbwqI">
+              <node concept="fooMJ" id="1xZ6N08SKek" role="OOehQ">
+                <node concept="AsIwX" id="1xZ6N08SKeo" role="fooMH">
+                  <node concept="AsIwU" id="1xZ6N08SKep" role="AsIwY">
+                    <ref role="AsIwW" node="1xZ6N08SKch" resolve="motors" />
+                    <node concept="3xLA65" id="1xZ6N08SKeq" role="lGtFl">
+                      <property role="TrG5h" value="reductionScopes17" />
+                    </node>
+                  </node>
+                  <node concept="3xLA65" id="1xZ6N08SKer" role="lGtFl">
+                    <property role="TrG5h" value="outsideName" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8EhU9" id="1xZ6N08SKes" role="3Z9vGx">
+            <property role="TrG5h" value="named" />
+            <node concept="3koz$G" id="1xZ6N08SKet" role="2gbwqI">
+              <node concept="AsIwX" id="1xZ6N08SKew" role="3koz$E">
+                <node concept="AsIwU" id="1xZ6N08SKex" role="AsIwY">
+                  <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+                </node>
+                <node concept="AsIwU" id="1xZ6N08SKey" role="AsIwY">
+                  <ref role="AsIwW" to="l681:1xZ6N07MKe$" resolve="reduce" />
+                </node>
+              </node>
+              <node concept="g8C66" id="1xZ6N08SKez" role="3koz$F">
+                <node concept="AsIwX" id="1xZ6N08SKe_" role="g8C67">
+                  <node concept="AsIwU" id="1xZ6N08SKeA" role="AsIwY">
+                    <ref role="AsIwW" node="1xZ6N08SKd1" resolve="CombinePower" />
+                    <node concept="3xLA65" id="1xZ6N08SKeB" role="lGtFl">
+                      <property role="TrG5h" value="reductionScopes25" />
+                    </node>
+                  </node>
+                  <node concept="3xLA65" id="1xZ6N08SKeC" role="lGtFl">
+                    <property role="TrG5h" value="callableName" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2KBPFl" id="1xZ6N08SKeD" role="3XEwz$">
+                <node concept="1_WVX6" id="1xZ6N08SKeE" role="2KBPFg">
+                  <property role="1_WVXG" value="1.0" />
+                </node>
+                <node concept="1_WVX6" id="1xZ6N08SKeF" role="2KBPFg">
+                  <property role="1_WVXG" value="2.0" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="1xZ6N08SKeG" role="lGtFl">
+          <property role="TrG5h" value="expectedReductionScopes" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKff" role="1SL9yI">
+      <property role="TrG5h" value="testFirstInputMember" />
+      <node concept="3cqZAl" id="1xZ6N08SKfh" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKfi" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKfj" role="3cqZAp">
+          <node concept="2OqwBi" id="1xZ6N08SKfk" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKfl" role="2Oq$k0">
+              <node concept="2OqwBi" id="1xZ6N08SKfm" role="2Oq$k0">
+                <node concept="3xONca" id="1xZ6N08SKfn" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1xZ6N08SKdI" resolve="firstMemberName" />
+                </node>
+                <node concept="3zqWPK" id="1xZ6N08SKfo" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="1xZ6N08SKfp" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="1xZ6N08SKfq" role="37wK5m">
+                    <ref role="3xOPvv" node="1xZ6N08SKdH" resolve="reductionScopes8" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="1xZ6N08SKfr" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="1xZ6N08SKfs" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="1xZ6N08SKft" role="2OqNvi">
+              <node concept="3xONca" id="1xZ6N08SKfu" role="25WWJ7">
+                <ref role="3xOPvv" node="1xZ6N08SKc9" resolve="reductionScopes9" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKho" role="1SL9yI">
+      <property role="TrG5h" value="testSecondInputMember" />
+      <node concept="3cqZAl" id="1xZ6N08SKhq" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKhr" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKhs" role="3cqZAp">
+          <node concept="2OqwBi" id="1xZ6N08SKht" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKhu" role="2Oq$k0">
+              <node concept="2OqwBi" id="1xZ6N08SKhv" role="2Oq$k0">
+                <node concept="3xONca" id="1xZ6N08SKhw" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1xZ6N08SKe0" resolve="nextMemberName" />
+                </node>
+                <node concept="3zqWPK" id="1xZ6N08SKhx" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="1xZ6N08SKhy" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="1xZ6N08SKhz" role="37wK5m">
+                    <ref role="3xOPvv" node="1xZ6N08SKdZ" resolve="reductionScopes13" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="1xZ6N08SKh$" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="1xZ6N08SKh_" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="1xZ6N08SKhA" role="2OqNvi">
+              <node concept="3xONca" id="1xZ6N08SKhB" role="25WWJ7">
+                <ref role="3xOPvv" node="1xZ6N08SKc9" resolve="reductionScopes9" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKim" role="1SL9yI">
+      <property role="TrG5h" value="testFirstInputVisible" />
+      <node concept="3cqZAl" id="1xZ6N08SKio" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKip" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKiq" role="3cqZAp">
+          <node concept="2OqwBi" id="1xZ6N08SKir" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKis" role="2Oq$k0">
+              <node concept="2OqwBi" id="1xZ6N08SKit" role="2Oq$k0">
+                <node concept="3xONca" id="1xZ6N08SKiu" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1xZ6N08SKe9" resolve="insideName" />
+                </node>
+                <node concept="3zqWPK" id="1xZ6N08SKiv" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="1xZ6N08SKiw" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="1xZ6N08SKix" role="37wK5m">
+                    <ref role="3xOPvv" node="1xZ6N08SKe8" resolve="reductionScopes4" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="1xZ6N08SKiy" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="1xZ6N08SKiz" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="1xZ6N08SKi$" role="2OqNvi">
+              <node concept="3xONca" id="1xZ6N08SKi_" role="25WWJ7">
+                <ref role="3xOPvv" node="1xZ6N08SKdp" resolve="reductionScopes5" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKjk" role="1SL9yI">
+      <property role="TrG5h" value="testSecondInputVisible" />
+      <node concept="3cqZAl" id="1xZ6N08SKjm" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKjn" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKjo" role="3cqZAp">
+          <node concept="2OqwBi" id="1xZ6N08SKjp" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKjq" role="2Oq$k0">
+              <node concept="2OqwBi" id="1xZ6N08SKjr" role="2Oq$k0">
+                <node concept="3xONca" id="1xZ6N08SKjs" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1xZ6N08SKe9" resolve="insideName" />
+                </node>
+                <node concept="3zqWPK" id="1xZ6N08SKjt" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="1xZ6N08SKju" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="1xZ6N08SKjv" role="37wK5m">
+                    <ref role="3xOPvv" node="1xZ6N08SKe8" resolve="reductionScopes4" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="1xZ6N08SKjw" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="1xZ6N08SKjx" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="1xZ6N08SKjy" role="2OqNvi">
+              <node concept="3xONca" id="1xZ6N08SKjz" role="25WWJ7">
+                <ref role="3xOPvv" node="1xZ6N08SKds" resolve="reductionScopes12" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKki" role="1SL9yI">
+      <property role="TrG5h" value="testFirstInputDoesNotLeak" />
+      <node concept="3cqZAl" id="1xZ6N08SKkk" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKkl" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKkm" role="3cqZAp">
+          <node concept="3fqX7Q" id="1xZ6N08SKkn" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKko" role="3fr31v">
+              <node concept="2OqwBi" id="1xZ6N08SKkp" role="2Oq$k0">
+                <node concept="2OqwBi" id="1xZ6N08SKkq" role="2Oq$k0">
+                  <node concept="3xONca" id="1xZ6N08SKkr" role="2Oq$k0">
+                    <ref role="3xOPvv" node="1xZ6N08SKer" resolve="outsideName" />
+                  </node>
+                  <node concept="3zqWPK" id="1xZ6N08SKks" role="2OqNvi">
+                    <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                    <node concept="35c_gC" id="1xZ6N08SKkt" role="37wK5m">
+                      <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                    </node>
+                    <node concept="3xONca" id="1xZ6N08SKku" role="37wK5m">
+                      <ref role="3xOPvv" node="1xZ6N08SKeq" resolve="reductionScopes17" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="1xZ6N08SKkv" role="2OqNvi">
+                  <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                  <node concept="10Nm6u" id="1xZ6N08SKkw" role="37wK5m" />
+                </node>
+              </node>
+              <node concept="3JPx81" id="1xZ6N08SKkx" role="2OqNvi">
+                <node concept="3xONca" id="1xZ6N08SKky" role="25WWJ7">
+                  <ref role="3xOPvv" node="1xZ6N08SKdp" resolve="reductionScopes5" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKlh" role="1SL9yI">
+      <property role="TrG5h" value="testSecondInputDoesNotLeak" />
+      <node concept="3cqZAl" id="1xZ6N08SKlj" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKlk" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKll" role="3cqZAp">
+          <node concept="3fqX7Q" id="1xZ6N08SKlm" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKln" role="3fr31v">
+              <node concept="2OqwBi" id="1xZ6N08SKlo" role="2Oq$k0">
+                <node concept="2OqwBi" id="1xZ6N08SKlp" role="2Oq$k0">
+                  <node concept="3xONca" id="1xZ6N08SKlq" role="2Oq$k0">
+                    <ref role="3xOPvv" node="1xZ6N08SKer" resolve="outsideName" />
+                  </node>
+                  <node concept="3zqWPK" id="1xZ6N08SKlr" role="2OqNvi">
+                    <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                    <node concept="35c_gC" id="1xZ6N08SKls" role="37wK5m">
+                      <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                    </node>
+                    <node concept="3xONca" id="1xZ6N08SKlt" role="37wK5m">
+                      <ref role="3xOPvv" node="1xZ6N08SKeq" resolve="reductionScopes17" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="1xZ6N08SKlu" role="2OqNvi">
+                  <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                  <node concept="10Nm6u" id="1xZ6N08SKlv" role="37wK5m" />
+                </node>
+              </node>
+              <node concept="3JPx81" id="1xZ6N08SKlw" role="2OqNvi">
+                <node concept="3xONca" id="1xZ6N08SKlx" role="25WWJ7">
+                  <ref role="3xOPvv" node="1xZ6N08SKds" resolve="reductionScopes12" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKmg" role="1SL9yI">
+      <property role="TrG5h" value="testCallableDefinitionVisible" />
+      <node concept="3cqZAl" id="1xZ6N08SKmi" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKmj" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKmk" role="3cqZAp">
+          <node concept="2OqwBi" id="1xZ6N08SKml" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKmm" role="2Oq$k0">
+              <node concept="2OqwBi" id="1xZ6N08SKmn" role="2Oq$k0">
+                <node concept="3xONca" id="1xZ6N08SKmo" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1xZ6N08SKeC" resolve="callableName" />
+                </node>
+                <node concept="3zqWPK" id="1xZ6N08SKmp" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="1xZ6N08SKmq" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="1xZ6N08SKmr" role="37wK5m">
+                    <ref role="3xOPvv" node="1xZ6N08SKeB" resolve="reductionScopes25" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="1xZ6N08SKms" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="1xZ6N08SKmt" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="1xZ6N08SKmu" role="2OqNvi">
+              <node concept="3xONca" id="1xZ6N08SKmv" role="25WWJ7">
+                <ref role="3xOPvv" node="1xZ6N08SKd0" resolve="reductionScopes24" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKop" role="1SL9yI">
+      <property role="TrG5h" value="testCallableAliasVisible" />
+      <node concept="3cqZAl" id="1xZ6N08SKor" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKos" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKot" role="3cqZAp">
+          <node concept="2OqwBi" id="1xZ6N08SKou" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKov" role="2Oq$k0">
+              <node concept="2OqwBi" id="1xZ6N08SKow" role="2Oq$k0">
+                <node concept="3xONca" id="1xZ6N08SKox" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1xZ6N08SKeC" resolve="callableName" />
+                </node>
+                <node concept="3zqWPK" id="1xZ6N08SKoy" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="1xZ6N08SKoz" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="1xZ6N08SKo$" role="37wK5m">
+                    <ref role="3xOPvv" node="1xZ6N08SKeB" resolve="reductionScopes25" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="1xZ6N08SKo_" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="1xZ6N08SKoA" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="1xZ6N08SKoB" role="2OqNvi">
+              <node concept="3xONca" id="1xZ6N08SKoC" role="25WWJ7">
+                <ref role="3xOPvv" node="1xZ6N08SKd5" resolve="reductionScopes26" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1xZ6N08SKpn" role="1SL9yI">
+      <property role="TrG5h" value="testAttributeIsNotCallable" />
+      <node concept="3cqZAl" id="1xZ6N08SKpp" role="3clF45" />
+      <node concept="3clFbS" id="1xZ6N08SKpq" role="3clF47">
+        <node concept="3vwNmj" id="1xZ6N08SKpr" role="3cqZAp">
+          <node concept="3fqX7Q" id="1xZ6N08SKps" role="3vwVQn">
+            <node concept="2OqwBi" id="1xZ6N08SKpt" role="3fr31v">
+              <node concept="2OqwBi" id="1xZ6N08SKpu" role="2Oq$k0">
+                <node concept="2OqwBi" id="1xZ6N08SKpv" role="2Oq$k0">
+                  <node concept="3xONca" id="1xZ6N08SKpw" role="2Oq$k0">
+                    <ref role="3xOPvv" node="1xZ6N08SKeC" resolve="callableName" />
+                  </node>
+                  <node concept="3zqWPK" id="1xZ6N08SKpx" role="2OqNvi">
+                    <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                    <node concept="35c_gC" id="1xZ6N08SKpy" role="37wK5m">
+                      <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                    </node>
+                    <node concept="3xONca" id="1xZ6N08SKpz" role="37wK5m">
+                      <ref role="3xOPvv" node="1xZ6N08SKeB" resolve="reductionScopes25" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="1xZ6N08SKp$" role="2OqNvi">
+                  <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                  <node concept="10Nm6u" id="1xZ6N08SKp_" role="37wK5m" />
+                </node>
+              </node>
+              <node concept="3JPx81" id="1xZ6N08SKpA" role="2OqNvi">
+                <node concept="3xONca" id="1xZ6N08SKpB" role="25WWJ7">
+                  <ref role="3xOPvv" node="1xZ6N08SKdc" resolve="note" />
                 </node>
               </node>
             </node>

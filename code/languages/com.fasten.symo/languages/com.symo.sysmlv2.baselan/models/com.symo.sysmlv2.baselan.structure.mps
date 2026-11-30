@@ -3975,5 +3975,31 @@
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" node="1xZ6N05OD$i" resolve="SysMLv2CollectionBodyExpression" />
   </node>
+  <node concept="1TIwiD" id="1xZ6N07MJYq">
+    <property role="EcuMT" value="1765159472055648154" />
+    <property role="TrG5h" value="SysMLv2AddExpression" />
+    <property role="34LRSv" value="+" />
+    <property role="R4oN_" value="Scalar addition or string concatenation." />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N08npEQ">
+    <property role="EcuMT" value="1765159472065256118" />
+    <property role="TrG5h" value="SysMLv2FunctionReferenceExpression" />
+    <property role="34LRSv" value="function reference" />
+    <property role="R4oN_" value="A callable value referring to a calculation, rather than invoking it." />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="1xZ6N08npER" role="1TKVEi">
+      <property role="IQ2ns" value="1765159472065256119" />
+      <property role="20kJfa" value="qualifiedName" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+    </node>
+    <node concept="PrWs8" id="1xZ6N08npES" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
 </model>
 

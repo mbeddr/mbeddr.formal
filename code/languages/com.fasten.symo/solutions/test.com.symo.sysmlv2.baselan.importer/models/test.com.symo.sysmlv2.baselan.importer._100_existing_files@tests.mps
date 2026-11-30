@@ -164,6 +164,7 @@
         <child id="6565018810658700188" name="right" index="i2xDf" />
       </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
+      <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -14528,8 +14529,13 @@
               </node>
             </node>
             <node concept="2NRBCj" id="cHHaqNrzin" role="2gbwqI">
-              <node concept="3bnkR8" id="cHHaqNrzio" role="2NRBCg">
-                <property role="3bnkR9" value="(2 + 3)" />
+              <node concept="vHuiE" id="1xZ6N096Jw1" role="2NRBCg">
+                <node concept="1_WVX6" id="1xZ6N096Jw2" role="i2xD8">
+                  <property role="1_WVXG" value="2" />
+                </node>
+                <node concept="1_WVX6" id="1xZ6N096Jw3" role="i2xDf">
+                  <property role="1_WVXG" value="3" />
+                </node>
               </node>
               <node concept="fooMJ" id="cHHaqNrzip" role="2NRBCh">
                 <node concept="AsIwX" id="cHHaqNrzit" role="fooMH">

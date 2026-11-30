@@ -11527,7 +11527,7 @@
               <node concept="3fqX7Q" id="1xZ6N074tEd" role="3clFbG">
                 <node concept="2YIFZM" id="1xZ6N074tEe" role="3fr31v">
                   <ref role="1Pybhc" to="5wt7:1xZ6N05OKJI" resolve="ControlFunctionCalls" />
-                  <ref role="37wK5l" to="5wt7:1xZ6N05P1CB" resolve="hasTrailingBody" />
+                  <ref role="37wK5l" to="5wt7:1xZ6N05P1CB" resolve="hasTrailingCallableArgument" />
                   <node concept="pncrf" id="1xZ6N074tEf" role="37wK5m" />
                 </node>
               </node>
@@ -11559,7 +11559,7 @@
               <node concept="3fqX7Q" id="1xZ6N074tEz" role="3clFbG">
                 <node concept="2YIFZM" id="1xZ6N074tE$" role="3fr31v">
                   <ref role="1Pybhc" to="5wt7:1xZ6N05OKJI" resolve="ControlFunctionCalls" />
-                  <ref role="37wK5l" to="5wt7:1xZ6N05P1CB" resolve="hasTrailingBody" />
+                  <ref role="37wK5l" to="5wt7:1xZ6N05P1CB" resolve="hasTrailingCallableArgument" />
                   <node concept="pncrf" id="1xZ6N074tE_" role="37wK5m" />
                 </node>
               </node>
@@ -15819,6 +15819,14 @@
           </node>
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="1xZ6N08oC4H">
+    <property role="TrG5h" value="SysMLv2FunctionReferenceExpression_Editor" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1XX52x" to="5rf1:1xZ6N08npEQ" resolve="SysMLv2FunctionReferenceExpression" />
+    <node concept="3F1sOY" id="1xZ6N08oC4I" role="2wV5jI">
+      <ref role="1NtTu8" to="5rf1:1xZ6N08npER" resolve="qualifiedName" />
     </node>
   </node>
 </model>
