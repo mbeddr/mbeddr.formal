@@ -3563,7 +3563,7 @@
   <node concept="1TIwiD" id="QOfrkleBq">
     <property role="EcuMT" value="15429407285242330" />
     <property role="TrG5h" value="SysMLv2QualifiedCalcRef" />
-    <property role="R4oN_" value="Invocation expression: a qualified reference to a calculation followed by actual argument expressions, name(arg, ...)" />
+    <property role="R4oN_" value="Calculation invocation, optionally applying a receiver as its first argument." />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="QOfrkleBs" role="1TKVEi">
@@ -3582,6 +3582,12 @@
     </node>
     <node concept="PrWs8" id="QOfrkleBu" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="zudXjPt3WK" role="1TKVEi">
+      <property role="IQ2ns" value="639009584923819824" />
+      <property role="20kJfa" value="receiver" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
   <node concept="PlHQZ" id="QOfrkleBr">

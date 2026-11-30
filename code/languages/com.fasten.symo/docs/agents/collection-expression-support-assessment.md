@@ -1,13 +1,15 @@
 # Collection-expression support assessment for F4
 
-Date: 2026-11-29
+Date: 2026-11-29; implementation status updated 2026-11-30
 
 Status: original assessment retained below. Its first implementation increment
 (native sequence, range and index expressions, with type/cardinality support)
 is now implemented; see [ADR 0037](../adr/0037-native-sequence-range-and-index-expressions.md).
 The support table and runtime probes describe the state before that increment.
-Standard-function exposure, receiver calls and predicate/mapper bodies remain
-outstanding.
+The second increment exposes `SequenceFunctions::size` and `isEmpty`, native
+receiver calls, and declared calculation-result type/cardinality analysis; see
+[ADR 0038](../adr/0038-standard-sequence-functions-and-receiver-calls.md).
+Predicate/mapper bodies, control functions and reductions remain outstanding.
 
 ## Conclusion
 
@@ -106,6 +108,8 @@ the native model, import mapping and editor/semantic support.
    callable and signature contracts. Reuse qualified calls where appropriate and
    add receiver invocation support. Verify resolution and result contracts with
    a small operation such as `size` before introducing function bodies.
+   **Implemented for `size` and `isEmpty`, including receiver notation.** Control
+   functions remain part of the following body-expression increment.
 3. Add contained predicate/mapper bodies with scoped parameters and inferred
    element types. Implement the `select`/`collect` and reduction path needed for
    the lesson. Verify nested shadowing, no parameter leakage, invalid predicate

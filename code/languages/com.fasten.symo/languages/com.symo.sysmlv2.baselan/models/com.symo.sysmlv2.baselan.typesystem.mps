@@ -8524,5 +8524,49 @@
       <ref role="1YaFvo" to="5rf1:cHHaqNGITP" resolve="SysMLv2IndexExpression" />
     </node>
   </node>
+  <node concept="18kY7G" id="zudXjPtta0">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2QualifiedCalcRef_sequenceArguments" />
+    <node concept="3clFbS" id="zudXjPtta1" role="18ibNy">
+      <node concept="3cpWs8" id="zudXjPtta2" role="3cqZAp">
+        <node concept="3cpWsn" id="zudXjPtta3" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="zudXjPtta4" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:zudXjPtc8r" resolve="CalculationInvocations" />
+            <ref role="37wK5l" to="5wt7:zudXjPtfxN" resolve="argumentProblem" />
+            <node concept="1YBJjd" id="zudXjPtta5" role="37wK5m">
+              <ref role="1YBMHb" node="zudXjPttag" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="zudXjPtta6" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="zudXjPtta7" role="3cqZAp">
+        <node concept="3y3z36" id="zudXjPtta8" role="3clFbw">
+          <node concept="37vLTw" id="zudXjPtta9" role="3uHU7B">
+            <ref role="3cqZAo" node="zudXjPtta3" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="zudXjPttaa" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="zudXjPttab" role="3clFbx">
+          <node concept="2MkqsV" id="zudXjPttac" role="3cqZAp">
+            <node concept="37vLTw" id="zudXjPttad" role="2MkJ7o">
+              <ref role="3cqZAo" node="zudXjPtta3" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="zudXjPttae" role="1urrMF">
+              <ref role="1YBMHb" node="zudXjPttag" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="zudXjPttaf" role="lGtFl">
+              <property role="TrG5h" value="sequence_function_argument_problem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="zudXjPttag" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+    </node>
+  </node>
 </model>
 

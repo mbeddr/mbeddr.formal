@@ -121856,5 +121856,75 @@
       </node>
     </node>
   </node>
+  <node concept="2h0jOr" id="zudXjPt3WU">
+    <property role="3GE5qa" value="Kernel Library" />
+    <property role="TrG5h" value="SequenceFunctions" />
+    <node concept="31n9r3" id="zudXjPt3WV" role="2h0jOs">
+      <property role="31n9r4" value="true" />
+      <property role="TrG5h" value="SequenceFunctions" />
+      <node concept="3HG_t4" id="zudXjPt3WW" role="3Z9vGx">
+        <property role="3HG_t5" value="SysML-side declarations of the kernel SequenceFunctions size and isEmpty signatures. The unconstrained reference input represents Anything[0..*] nonunique. These declarations expose signatures, not executable function bodies; definitions are specified by the standard Kernel Function Library." />
+        <property role="TrG5h" value="signatures" />
+      </node>
+      <node concept="4Zb4U" id="zudXjPt3WX" role="3Z9vGx">
+        <property role="TrG5h" value="size" />
+        <node concept="35c6Nh" id="zudXjPt3WY" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="4JrGk" value="true" />
+          <property role="TrG5h" value="seq" />
+          <node concept="3xZtmk" id="zudXjPt3WZ" role="35c6Nr" />
+          <node concept="8EhVq" id="zudXjPt3X0" role="35c6Nq">
+            <property role="8EhVr" value="0" />
+            <property role="8EhVk" value="*" />
+          </node>
+        </node>
+        <node concept="4Zb4V" id="zudXjQ8boH" role="66U86">
+          <node concept="35c6Ng" id="zudXjQ8boI" role="35c6Nl">
+            <node concept="AsIwX" id="zudXjQ8boK" role="2_tBl3">
+              <node concept="AsIwU" id="zudXjQ8boL" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="zudXjQ8boM" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAF" resolve="Natural" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="zudXjQ8boN" role="35c6Nq">
+            <property role="8EhVr" value="1" />
+            <property role="8EhVk" value="1" />
+          </node>
+        </node>
+      </node>
+      <node concept="4Zb4U" id="zudXjPt3X8" role="3Z9vGx">
+        <property role="TrG5h" value="isEmpty" />
+        <node concept="35c6Nh" id="zudXjPt3X9" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="4JrGk" value="true" />
+          <property role="TrG5h" value="seq" />
+          <node concept="3xZtmk" id="zudXjPt3Xa" role="35c6Nr" />
+          <node concept="8EhVq" id="zudXjPt3Xb" role="35c6Nq">
+            <property role="8EhVr" value="0" />
+            <property role="8EhVk" value="*" />
+          </node>
+        </node>
+        <node concept="4Zb4V" id="zudXjQ8boU" role="66U86">
+          <node concept="35c6Ng" id="zudXjQ8boV" role="35c6Nl">
+            <node concept="AsIwX" id="zudXjQ8boX" role="2_tBl3">
+              <node concept="AsIwU" id="zudXjQ8boY" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="zudXjQ8boZ" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAj" resolve="Boolean" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="zudXjQ8bp0" role="35c6Nq">
+            <property role="8EhVr" value="1" />
+            <property role="8EhVk" value="1" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
