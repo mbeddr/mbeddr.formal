@@ -3907,5 +3907,49 @@
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
+  <node concept="1TIwiD" id="1xZ6N04YLDg">
+    <property role="EcuMT" value="1765159472008469072" />
+    <property role="TrG5h" value="SysMLv2BodyExpression" />
+    <property role="R4oN_" value="Inline expression reference owning a reusable expression body." />
+    <property role="3GE5qa" value="expressions" />
+    <property role="34LRSv" value="body" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="1xZ6N04YLDi" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="1xZ6N04YLTd" role="1TKVEi">
+      <property role="IQ2ns" value="1765159472008470093" />
+      <property role="20kJfa" value="body" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="1xZ6N04YLDh">
+    <property role="EcuMT" value="1765159472008469073" />
+    <property role="TrG5h" value="SysMLv2ExpressionBody" />
+    <property role="R4oN_" value="Anonymous expression body with scoped declarations and a final result expression." />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="1xZ6N04YLDj" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgN" resolve="ISysMLv2Namespace" />
+    </node>
+    <node concept="PrWs8" id="1xZ6N04YLDk" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMD6mkw" resolve="ISysMLv2ReturnOwner" />
+    </node>
+    <node concept="1TJgyj" id="1xZ6N04YLXv" role="1TKVEi">
+      <property role="IQ2ns" value="1765159472008470367" />
+      <property role="20kJfa" value="content" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="1TJgyj" id="1xZ6N04YLXA" role="1TKVEi">
+      <property role="IQ2ns" value="1765159472008470374" />
+      <property role="20kJfa" value="result" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
 </model>
 

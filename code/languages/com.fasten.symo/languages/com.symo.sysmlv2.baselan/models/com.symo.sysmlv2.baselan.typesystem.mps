@@ -8568,5 +8568,49 @@
       <ref role="1YaFvo" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
     </node>
   </node>
+  <node concept="18kY7G" id="1xZ6N04Z_Wn">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2ExpressionBody_contract" />
+    <node concept="3clFbS" id="1xZ6N04Z_Wo" role="18ibNy">
+      <node concept="3cpWs8" id="1xZ6N04Z_Wp" role="3cqZAp">
+        <node concept="3cpWsn" id="1xZ6N04Z_Wq" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="1xZ6N04Z_Wr" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:1xZ6N04YTl2" resolve="ExpressionBodies" />
+            <ref role="37wK5l" to="5wt7:1xZ6N04ZjSp" resolve="contractProblem" />
+            <node concept="1YBJjd" id="1xZ6N04Z_Ws" role="37wK5m">
+              <ref role="1YBMHb" node="1xZ6N04Z_WB" resolve="body" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="1xZ6N04Z_Wt" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="1xZ6N04Z_Wu" role="3cqZAp">
+        <node concept="3y3z36" id="1xZ6N04Z_Wv" role="3clFbw">
+          <node concept="37vLTw" id="1xZ6N04Z_Ww" role="3uHU7B">
+            <ref role="3cqZAo" node="1xZ6N04Z_Wq" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="1xZ6N04Z_Wx" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="1xZ6N04Z_Wy" role="3clFbx">
+          <node concept="2MkqsV" id="1xZ6N04Z_Wz" role="3cqZAp">
+            <node concept="37vLTw" id="1xZ6N04Z_W$" role="2MkJ7o">
+              <ref role="3cqZAo" node="1xZ6N04Z_Wq" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="1xZ6N04Z_W_" role="1urrMF">
+              <ref role="1YBMHb" node="1xZ6N04Z_WB" resolve="body" />
+            </node>
+            <node concept="AMVWg" id="1xZ6N04Z_WA" role="lGtFl">
+              <property role="TrG5h" value="expression_body_contract_problem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="1xZ6N04Z_WB" role="1YuTPh">
+      <property role="TrG5h" value="body" />
+      <ref role="1YaFvo" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+    </node>
+  </node>
 </model>
 

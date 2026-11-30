@@ -9,7 +9,10 @@ The support table and runtime probes describe the state before that increment.
 The second increment exposes `SequenceFunctions::size` and `isEmpty`, native
 receiver calls, and declared calculation-result type/cardinality analysis; see
 [ADR 0038](../adr/0038-standard-sequence-functions-and-receiver-calls.md).
-Predicate/mapper bodies, control functions and reductions remain outstanding.
+Reusable inline bodies, lexical scope, callable-signature queries and contextual
+input inference are now implemented; see
+[ADR 0039](../adr/0039-reusable-inline-expression-bodies.md). Standard control
+functions, their trailing-body notation and reductions remain outstanding.
 
 ## Conclusion
 
@@ -115,6 +118,10 @@ the native model, import mapping and editor/semantic support.
    the lesson. Verify nested shadowing, no parameter leakage, invalid predicate
    results and empty-input behavior. Use handwritten expected-model witnesses
    with `itemis.compare` for structural import checks and focused editor tests.
+   **Body foundation implemented:** separate wrapper and reusable body,
+   declaration scope, result contracts and input inference from user-defined
+   callable parameters. `ControlFunctions` exposure and operation-specific
+   collection inference are the next increment.
 4. Write F4 around available motors and their power demand, with one exercise
    combining selection, mapping and aggregation in about 30 minutes. Reserve
    `forAll`/`exists` and deeper nesting for F5, reusing the same foundations.
