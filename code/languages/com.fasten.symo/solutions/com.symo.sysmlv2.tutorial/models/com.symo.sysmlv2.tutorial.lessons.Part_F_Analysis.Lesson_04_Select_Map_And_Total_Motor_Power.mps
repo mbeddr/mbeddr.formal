@@ -113,7 +113,7 @@
   <node concept="2h0jOr" id="1xZ6N07MJtL">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="1xZ6N07MJtM" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson F4 - Select, map and total motor power (about 30 minutes)&#10;&#10;Goal: derive an operating power total from a collection of drone motors, including the case where no motor qualifies.&#10;&#10;Before you start: A2 multiplicity, C1 reference usages, C7 collection subsets, and F1 calculation inputs and results. The supplied motor catalog makes this lesson self-contained.&#10;&#10;You will learn:&#10;- select existing motor references using a Boolean expression body&#10;- use an inferred body input and its local scope&#10;- map motors to numeric power samples with collect&#10;- total the samples with standard RealFunctions::sum&#10;- explain source, selected and mapped multiplicities and empty-input behavior&#10;&#10;Time box: 5 minutes for the catalog, 10 minutes for the worked selection and total, 10 minutes for the exercise, and 5 minutes to compare and explain the solution. All exercise steps are required.&#10;&#10;Roots: _020_motor_catalog, _030_select_available_motors, _040_map_and_total_power, _050_exercise and _060_exercise_solution.&#10;&#10;Next: Part G links model claims to verification and stakeholder communication. More general reduction bodies and named reducer functions are advanced language facilities beyond this 30-minute lesson." />
+      <property role="3HG_t5" value="Lesson F4 - Select, map and total motor power (about 30 minutes)&#10;&#10;Goal: select an operating set of drone motors, check collection-wide conditions, and derive its power total, including when no motor qualifies.&#10;&#10;Before you start: A2 multiplicity, C1 reference usages, C7 collection subsets, and F1 calculation inputs and results. The supplied motor catalog makes this lesson self-contained.&#10;&#10;You will learn:&#10;- select existing motor references using a Boolean expression body&#10;- reuse the same predicate with forAll and exists to obtain single Boolean results&#10;- use an inferred body input and its local scope&#10;- map motors to numeric power samples with collect and total them with RealFunctions::sum&#10;- distinguish the empty-input results: no selected motors, no mapped samples, zero sum, forAll true and exists false&#10;&#10;Time box: 3 minutes for the catalog, 12 minutes for the worked selection, conditions and total, 10 minutes for the exercise, and 5 minutes to compare and explain the solution. All exercise steps are required. The predicate and mapper bodies are supplied so that editing concentrates on conditions and receivers.&#10;&#10;Roots: _020_motor_catalog, _030_select_available_motors, _040_map_and_total_power, _050_exercise and _060_exercise_solution.&#10;&#10;Read and trace the values by hand; the tutorial does not execute the expressions. Next: Part G links model claims to verification and stakeholder communication. General reduction and named callbacks remain beyond this lesson's time box." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -375,7 +375,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N07MJwr" role="3Z9vGx">
-        <property role="3HG_t5" value="select keeps source elements whose predicate returns true. The receiver motors supplies the collection; { in motor; motor.available } supplies a callable predicate. The input motor is inferred as Motor, so completion offers available and ratedPower. The body input is visible only in its body. The result still contains Motor references; it does not contain Boolean values or copies of the motors.&#10;&#10;Predict the result: frontLeft, frontRight and rearRight. Although the source contains four motors, a selection can contain zero through four, so availableMotors declares [0..4]. The same selection can be written motors.?{ in motor; motor.available }. Read that shorthand here; use the arrow form for the exercise.&#10;&#10;Editor entry: create the receiver call with -&gt;select, then choose body (or {) in its argument slot. Add an in reference parameter named motor and complete motor.available as the body result. The call displays trailing-body notation automatically." />
+        <property role="3HG_t5" value="select keeps source elements whose predicate returns true. The receiver motors supplies the collection; { in motor; motor.available } supplies a callable predicate. The input motor is inferred as Motor, so completion offers available and ratedPower. The input is local to its body. The result contains existing Motor references.&#10;&#10;Predict availableMotors: frontLeft, frontRight and rearRight. A selection can contain zero through four motors, so the result declares [0..4]. The same selection can be written motors.?{ in motor; motor.available }; use the arrow form for the exercise.&#10;&#10;forAll and exists reuse that predicate but answer different questions. allMotorsAvailable asks whether every motor in the original catalog is available: false, because rearLeft is unavailable. anyMotorAvailable asks whether at least one is available: true. Each operation returns one Boolean, rather than a collection of motors or Boolean values.&#10;&#10;Compare the receivers carefully. Applying forAll to availableMotors would return true, because selection already kept only available motors. That does not establish that all four catalog motors are available. Each written motor parameter belongs to its own body; the shared spelling does not share the parameter." />
         <property role="TrG5h" value="selection" />
       </node>
       <node concept="35c6Nh" id="1xZ6N07MJws" role="3Z9vGx">
@@ -435,6 +435,118 @@
           </node>
         </node>
       </node>
+      <node concept="8EhU9" id="VFfRM1OW3h" role="3Z9vGx">
+        <property role="TrG5h" value="allMotorsAvailable" />
+        <node concept="3koz$G" id="VFfRM1OW3i" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW3l" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW3m" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viFI" resolve="forAll" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW3n" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW3p" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRM1OW3q" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="motor" />
+                <node concept="3xZtmk" id="VFfRM1OW3r" role="35c6Nr" />
+              </node>
+              <node concept="OOehv" id="VFfRM1OW3t" role="sx0hm">
+                <node concept="8d1xg" id="VFfRM1OW3u" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM1OW3v" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM1OW3z" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM1OW3$" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRM1OW3q" resolve="motor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM1OW3A" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM1OW3E" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM1OW3F" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N07MJtS" resolve="available" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRM1OW3G" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRM1OW3H" role="OOehQ">
+              <node concept="AsIwX" id="VFfRM1OW3L" role="fooMH">
+                <node concept="AsIwU" id="VFfRM1OW3M" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N07MJvB" resolve="motors" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW3N" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW3P" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW3Q" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW3R" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRM1OW3S" role="3Z9vGx">
+        <property role="TrG5h" value="anyMotorAvailable" />
+        <node concept="3koz$G" id="VFfRM1OW3T" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW3W" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW3X" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viGF" resolve="exists" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW3Y" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW40" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRM1OW41" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="motor" />
+                <node concept="3xZtmk" id="VFfRM1OW42" role="35c6Nr" />
+              </node>
+              <node concept="OOehv" id="VFfRM1OW44" role="sx0hm">
+                <node concept="8d1xg" id="VFfRM1OW45" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM1OW46" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM1OW4a" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM1OW4b" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRM1OW41" resolve="motor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM1OW4d" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM1OW4h" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM1OW4i" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N07MJtS" resolve="available" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRM1OW4j" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRM1OW4k" role="OOehQ">
+              <node concept="AsIwX" id="VFfRM1OW4o" role="fooMH">
+                <node concept="AsIwU" id="VFfRM1OW4p" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N07MJvB" resolve="motors" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW4q" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW4s" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW4t" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW4u" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="2h0jOr" id="1xZ6N07MJx9">
@@ -478,7 +590,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N07MJxp" role="3Z9vGx">
-        <property role="3HG_t5" value="collect maps each selected motor to its ratedPower. Its result contains Real values: 120.0, 80.0 and 100.0, rather than motors. The mapped values form one flat sequence. One sample per selected motor gives powerSamples the same 0..4 bounds. A mapper may in general return multiple values, so mapping does not always preserve a count.&#10;&#10;sum is the standard RealFunctions operation. It consumes the sequence and returns one Real: the predicted total is 300.0 W. Empty input has total 0.0, so emptyTotal still has a single result. Use RealFunctions::sum(powerSamples) when you prefer an ordinary qualified call.&#10;&#10;The pipeline example writes the same selection, mapping and summation as chained receiver calls. Read and explain both versions; use the named intermediate values to inspect and edit the exercise. The model describes the computation. This tutorial asks you to reason through its values manually; the editor does not execute these expressions." />
+        <property role="3HG_t5" value="collect maps each selected motor to its ratedPower. Its result contains Real samples 120.0, 80.0 and 100.0. This mapper returns one sample per selected motor, so powerSamples has the same 0..4 bounds. select keeps motor references, collect produces power values, and sum produces one Real total: 300.0 W.&#10;&#10;Compare the empty-input examples together:&#10;- emptyTotal is 0.0: sum returns one Real even with no samples.&#10;- emptyAll is true: an empty source has no element that violates the predicate.&#10;- emptyAny is false: an empty source has no element that satisfies it.&#10;The true predicate supplied to both empty checks does not create an element. Their results differ because every and at least one have different meanings.&#10;&#10;A true forAll result alone therefore does not establish that any motor was selected. Use an existence check when a nonempty operating set is required.&#10;&#10;The pipeline example combines the same selection, mapping and summation. The named intermediates expose the receivers you will edit in the exercise. Read the chained form for comparison; no additional pipeline construction is required. The model describes computations for manual reasoning; the editor does not evaluate them." />
         <property role="TrG5h" value="mapping_and_total" />
       </node>
       <node concept="8EhU9" id="1xZ6N07MJxq" role="3Z9vGx">
@@ -688,6 +800,62 @@
           </node>
         </node>
       </node>
+      <node concept="8EhU9" id="VFfRM1OW4v" role="3Z9vGx">
+        <property role="TrG5h" value="emptyAll" />
+        <node concept="3koz$G" id="VFfRM1OW4w" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW4z" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW4$" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viFI" resolve="forAll" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW4_" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW4B" role="sx0lX">
+              <node concept="1_WVX6" id="VFfRM1OW4C" role="sx0hm">
+                <property role="1_WVXG" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="2KBPFl" id="VFfRM1OW4D" role="3XEwz$" />
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW4E" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW4G" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW4H" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW4I" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRM1OW4J" role="3Z9vGx">
+        <property role="TrG5h" value="emptyAny" />
+        <node concept="3koz$G" id="VFfRM1OW4K" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW4N" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW4O" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viGF" resolve="exists" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW4P" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW4R" role="sx0lX">
+              <node concept="1_WVX6" id="VFfRM1OW4S" role="sx0hm">
+                <property role="1_WVXG" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="2KBPFl" id="VFfRM1OW4T" role="3XEwz$" />
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW4U" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW4W" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW4X" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW4Y" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="2h0jOr" id="1xZ6N07MJzI">
@@ -722,7 +890,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N07MJzU" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (10 minutes). Plan a low-power operating set using the supplied motors.&#10;&#10;1. Extend the selectedMotors predicate to require available AND ratedPower &lt;= 100.0. Keep one body input and a single Boolean result; use completion for its member references. Predict the two selected motor names before editing.&#10;2. The starter powerSamples intentionally maps all four motors. Change its receiver to selectedMotors, preserving the mapper. Explain why mapping and selection produce different element types.&#10;3. Keep totalPower as a sum of the corrected samples. Write down the sample values and their total in watts.&#10;4. Temporarily lower the threshold from 100.0 to 50.0. Predict the selected count, mapped sequence and sum. Explain why the total is one Real even when no motor is selected. Restore 100.0.&#10;&#10;Every step is required. Compare with _060 only after attempting all steps. Do not edit the supplied catalog." />
+        <property role="3HG_t5" value="Exercise (10 minutes). Plan a low-power operating set using the supplied motors. Predicate and mapper bodies are supplied; concentrate on what each operation receives and returns.&#10;&#10;1. Extend selectedMotors to require available AND ratedPower &lt;= 100.0. Keep one body input and a single Boolean predicate result. Predict the two selected motor names before editing.&#10;2. The starters powerSamples, allSelectedAvailable and anySelectedAvailable intentionally use the original motors collection. Change all three receivers to selectedMotors, preserving the supplied bodies. Explain the element type or result type of each operation.&#10;3. Keep totalPower as the sum of powerSamples. Record the selected names, power samples, total, and the two Boolean results. Explain why allMotorsAvailable in the worked model and allSelectedAvailable need not agree.&#10;4. Temporarily lower the threshold to 50.0. Predict the selected count, mapped sequence, total, and both Boolean results. Does allSelectedAvailable alone establish that an operating set exists? Explain the result of allSelectedAvailable and anySelectedAvailable together. Restore 100.0.&#10;&#10;Every step is required. Compare with _060 only after attempting all steps. Do not edit the supplied catalog. These checks describe the selected set; they are not a complete flight-readiness rule." />
         <property role="TrG5h" value="task" />
       </node>
       <node concept="35c6Nh" id="1xZ6N07MJzV" role="3Z9vGx">
@@ -871,6 +1039,118 @@
           </node>
         </node>
       </node>
+      <node concept="8EhU9" id="VFfRM1OW4Z" role="3Z9vGx">
+        <property role="TrG5h" value="allSelectedAvailable" />
+        <node concept="3koz$G" id="VFfRM1OW50" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW53" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW54" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viFI" resolve="forAll" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW55" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW57" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRM1OW58" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="motor" />
+                <node concept="3xZtmk" id="VFfRM1OW59" role="35c6Nr" />
+              </node>
+              <node concept="OOehv" id="VFfRM1OW5b" role="sx0hm">
+                <node concept="8d1xg" id="VFfRM1OW5c" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM1OW5d" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM1OW5h" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM1OW5i" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRM1OW58" resolve="motor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM1OW5k" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM1OW5o" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM1OW5p" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N07MJtS" resolve="available" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRM1OW5q" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRM1OW5r" role="OOehQ">
+              <node concept="AsIwX" id="VFfRM1OW5v" role="fooMH">
+                <node concept="AsIwU" id="VFfRM1OW5w" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N07MJvB" resolve="motors" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW5x" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW5z" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW5$" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW5_" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRM1OW5A" role="3Z9vGx">
+        <property role="TrG5h" value="anySelectedAvailable" />
+        <node concept="3koz$G" id="VFfRM1OW5B" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW5E" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW5F" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viGF" resolve="exists" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW5G" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW5I" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRM1OW5J" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="motor" />
+                <node concept="3xZtmk" id="VFfRM1OW5K" role="35c6Nr" />
+              </node>
+              <node concept="OOehv" id="VFfRM1OW5M" role="sx0hm">
+                <node concept="8d1xg" id="VFfRM1OW5N" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM1OW5O" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM1OW5S" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM1OW5T" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRM1OW5J" resolve="motor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM1OW5V" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM1OW5Z" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM1OW60" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N07MJtS" resolve="available" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRM1OW61" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRM1OW62" role="OOehQ">
+              <node concept="AsIwX" id="VFfRM1OW66" role="fooMH">
+                <node concept="AsIwU" id="VFfRM1OW67" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N07MJvB" resolve="motors" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW68" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW6a" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW6b" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW6c" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="2h0jOr" id="1xZ6N07MJ_$">
@@ -905,7 +1185,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N07MJ_K" role="3Z9vGx">
-        <property role="3HG_t5" value="One solution. frontRight and rearRight are available and draw at most 100.0 W. Their samples are 80.0 and 100.0, giving totalPower = 180.0 W. frontLeft is available but exceeds the limit; rearLeft is unavailable and also exceeds it.&#10;&#10;At a threshold of 50.0, no motor qualifies. selectedMotors and powerSamples have no values, while sum returns the single value 0.0. Restoring 100.0 recovers the 180.0 W result.&#10;&#10;select retains motors; collect produces power values; sum aggregates those values. The untyped motor inputs are inferred from their receivers, and their scopes are independent. Named intermediates make these changes visible without changing the source equipment or requiring an action loop." />
+        <property role="3HG_t5" value="One solution. frontRight and rearRight are available and draw at most 100.0 W. Their power samples are 80.0 and 100.0, giving totalPower = 180.0 W. allSelectedAvailable is true and anySelectedAvailable is true. Every sample and condition now uses selectedMotors as its receiver.&#10;&#10;The original catalog's allMotorsAvailable is false because it includes rearLeft. That does not contradict allSelectedAvailable: the two checks receive different collections. frontLeft is available but exceeds the exercise limit; rearLeft is unavailable and also exceeds it.&#10;&#10;At a threshold of 50.0, selectedMotors and powerSamples have no values. totalPower is still one Real, 0.0. allSelectedAvailable is true because no selected motor violates availability; anySelectedAvailable is false because no selected motor exists. Their conjunction is false, so it avoids treating the empty selection as an available operating set. Restoring 100.0 restores 180.0 W and both Boolean results to true.&#10;&#10;select retains motors; collect produces power values; sum aggregates those values; forAll and exists return single Booleans. Body inputs are inferred from their own receivers and remain local. Explain the receiver and result type of each operation before considering the exercise complete." />
         <property role="TrG5h" value="answer" />
       </node>
       <node concept="35c6Nh" id="1xZ6N07MJ_L" role="3Z9vGx">
@@ -1075,6 +1355,118 @@
             </node>
             <node concept="AsIwU" id="1xZ6N07MJBG" role="AsIwY">
               <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRM1OW6d" role="3Z9vGx">
+        <property role="TrG5h" value="allSelectedAvailable" />
+        <node concept="3koz$G" id="VFfRM1OW6e" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW6h" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW6i" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viFI" resolve="forAll" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW6j" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW6l" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRM1OW6m" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="motor" />
+                <node concept="3xZtmk" id="VFfRM1OW6n" role="35c6Nr" />
+              </node>
+              <node concept="OOehv" id="VFfRM1OW6p" role="sx0hm">
+                <node concept="8d1xg" id="VFfRM1OW6q" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM1OW6r" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM1OW6v" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM1OW6w" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRM1OW6m" resolve="motor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM1OW6y" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM1OW6A" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM1OW6B" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N07MJtS" resolve="available" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRM1OW6C" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRM1OW6D" role="OOehQ">
+              <node concept="AsIwX" id="VFfRM1OW6H" role="fooMH">
+                <node concept="AsIwU" id="VFfRM1OW6I" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N07MJ_L" resolve="selectedMotors" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW6J" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW6L" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW6M" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW6N" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRM1OW6O" role="3Z9vGx">
+        <property role="TrG5h" value="anySelectedAvailable" />
+        <node concept="3koz$G" id="VFfRM1OW6P" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRM1OW6S" role="3koz$E">
+            <node concept="AsIwU" id="VFfRM1OW6T" role="AsIwY">
+              <ref role="AsIwW" to="l681:VFfRM1viGF" resolve="exists" />
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRM1OW6U" role="3koz$F">
+            <node concept="sx05x" id="VFfRM1OW6W" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRM1OW6X" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="motor" />
+                <node concept="3xZtmk" id="VFfRM1OW6Y" role="35c6Nr" />
+              </node>
+              <node concept="OOehv" id="VFfRM1OW70" role="sx0hm">
+                <node concept="8d1xg" id="VFfRM1OW71" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM1OW72" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM1OW76" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM1OW77" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRM1OW6X" resolve="motor" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM1OW79" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM1OW7d" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM1OW7e" role="AsIwY">
+                      <ref role="AsIwW" node="1xZ6N07MJtS" resolve="available" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRM1OW7f" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRM1OW7g" role="OOehQ">
+              <node concept="AsIwX" id="VFfRM1OW7k" role="fooMH">
+                <node concept="AsIwU" id="VFfRM1OW7l" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N07MJ_L" resolve="selectedMotors" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVB" id="VFfRM1OW7m" role="8EhU5">
+          <node concept="AsIwX" id="VFfRM1OW7o" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM1OW7p" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRM1OW7q" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAj" resolve="Boolean" />
             </node>
           </node>
         </node>

@@ -35,6 +35,22 @@ named callbacks. Combining all-available with any-available avoids treating an
 empty installation as ready. These are static modeling examples; no evaluator
 or operational flight decision is implemented.
 
+## F4 integration
+
+F4 reuses its four-motor catalog to contrast selection with `forAll` and
+`exists`. The original collection gives all-available false and any-available
+true. Its empty-input examples compare zero summation with universal truth
+and existential falsehood.
+
+The exercise supplies the predicate bodies and asks the learner to apply both
+checks and the mapper to the selected motors. At the 100 W threshold the
+selected samples are 80 W and 100 W, totaling 180 W, with both checks true.
+At 50 W the selection is empty: the total is zero, all-available is true and
+any-available is false. The review explains why the universal result alone
+does not establish that an operating set exists. The lesson retains six roots
+and a 30-minute time box: 3 minutes for the catalog, 12 for worked examples,
+10 for the exercise and 5 for review. The curriculum remains at 45 lessons.
+
 ## Verification
 
 `_470_QuantifiedPredicateContracts` checks result types and bounds, inferred
