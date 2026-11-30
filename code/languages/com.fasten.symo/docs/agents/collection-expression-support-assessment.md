@@ -15,9 +15,13 @@ input inference are now implemented; see
 Standard `select` and `collect`, trailing-body and dot shorthand notation,
 collection-element body inputs and mapped/filtered result inference are now
 implemented; see [ADR 0040](../adr/0040-standard-select-and-collect.md).
-Aggregation/reduction and quantified predicates remain outstanding.
+Standard real summation, native addition, inline reduction and named callable
+references are implemented; see
+[ADR 0041](../adr/0041-standard-aggregation-and-callable-references.md).
+F4 now teaches selection, mapping and summation in one 30-minute lesson.
+Quantified predicates remain outstanding.
 
-## Conclusion
+## Original assessment conclusion
 
 Baselan supports multi-valued features, ordering, feature-chain references,
 structured iteration and ordinary calculation calls. It does not yet provide
@@ -127,10 +131,16 @@ the native model, import mapping and editor/semantic support.
    callable parameters. `ControlFunctions` exposure and operation-specific
    collection inference are implemented for `select` and `collect`, including
    trailing-body calls, dot shorthand, flattened mapper results, predicate
-   contracts and scope/editor tests. Reduction remains to be designed.
+   contracts and scope/editor tests. Reduction now reuses the same body
+   representation with two inputs, result/feedback checks and separate result
+   analysis. Named callable references also support reducer, selector and
+   mapper receiver calls.
 4. Write F4 around available motors and their power demand, with one exercise
    combining selection, mapping and aggregation in about 30 minutes. Reserve
    `forAll`/`exists` and deeper nesting for F5, reusing the same foundations.
+   **F4 implemented:** it uses standard `RealFunctions::sum`, including an
+   empty-selection exercise. General reduction is demonstrated in the sandbox
+   so that it does not overload the lesson's time box.
 
 A general expression execution engine is not a prerequisite for the lesson.
 Native editing, name resolution, suitable checks and faithful text generation
