@@ -102,6 +102,14 @@
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
       </concept>
+      <concept id="1765159472090100742" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubtractExpression" flags="ng" index="hDUWQ" />
+      <concept id="1765159472090100743" name="com.symo.sysmlv2.baselan.structure.SysMLv2MultiplyExpression" flags="ng" index="hDUWR" />
+      <concept id="1765159472090100744" name="com.symo.sysmlv2.baselan.structure.SysMLv2DivideExpression" flags="ng" index="hDUWS" />
+      <concept id="1765159472090100745" name="com.symo.sysmlv2.baselan.structure.SysMLv2RemainderExpression" flags="ng" index="hDUWT" />
+      <concept id="1765159472090100746" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExponentExpression" flags="ng" index="hDUWU" />
+      <concept id="1765159472090100747" name="com.symo.sysmlv2.baselan.structure.SysMLv2PowerExpression" flags="ng" index="hDUWV" />
+      <concept id="1765159472090100748" name="com.symo.sysmlv2.baselan.structure.SysMLv2UnaryPlusExpression" flags="ng" index="hDUWW" />
+      <concept id="1765159472090100749" name="com.symo.sysmlv2.baselan.structure.SysMLv2UnaryMinusExpression" flags="ng" index="hDUWX" />
       <concept id="6565018810687231263" name="com.symo.sysmlv2.baselan.structure.SysMLv2AndExpression" flags="ng" index="hRFjc" />
       <concept id="6565018810687231271" name="com.symo.sysmlv2.baselan.structure.SysMLv2GreaterThanExpression" flags="ng" index="hRFjO" />
       <concept id="6565018810687231270" name="com.symo.sysmlv2.baselan.structure.SysMLv2LessThanOrEqualExpression" flags="ng" index="hRFjP" />
@@ -120,6 +128,9 @@
       </concept>
       <concept id="3997211576372409960" name="com.symo.sysmlv2.baselan.structure.ISysMLv2IdentifierNameConcept" flags="ngI" index="iIkiC">
         <property id="9028721269218146631" name="declaredShortName" index="6zCXJ" />
+      </concept>
+      <concept id="6565018810709752424" name="com.symo.sysmlv2.baselan.structure.SysMLv2UnaryExpression" flags="ng" index="n1LIV">
+        <child id="6565018810658700190" name="operand" index="i2xDd" />
       </concept>
       <concept id="4690398249177261840" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceDefinition" flags="ng" index="oh8db">
         <child id="4690398249177261842" name="content" index="oh8d9" />
@@ -8573,6 +8584,220 @@
             </node>
             <node concept="AsIwU" id="1xZ6N08SJWi" role="AsIwY">
               <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="1xZ6N0aNhzT">
+    <property role="TrG5h" value="_490_drone_arithmetic" />
+    <node concept="3Z9vzX" id="1xZ6N0aNhzU" role="2h0jOs">
+      <property role="TrG5h" value="DroneArithmetic" />
+      <node concept="3HG_t4" id="1xZ6N0aNhzV" role="3Z9vGx">
+        <property role="3HG_t5" value="Scalar calculations for a drone design review. Mass samples are in kilograms, motor power samples in watts, and altitude corrections in metres. The examples describe expressions; baselan does not execute them.&#10;&#10;Read maximumMass - emptyMass as the remaining payload allowance, motorPower * motorCount as the combined motor demand, and 7 / 4 as a Rational result. Remainder rotates a zero-based motor index; powers describe a quadratic scaling factor. Unary minus reverses an altitude correction. Use explicit parentheses when grouping differs from the standard precedence. Arithmetic over unit-bearing quantities is outside this scalar example." />
+        <property role="TrG5h" value="overview" />
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNhzW" role="3Z9vGx">
+        <property role="TrG5h" value="maximumMass" />
+        <node concept="1_WVX6" id="1xZ6N0aNhzX" role="2gbwqI">
+          <property role="1_WVXG" value="4.0" />
+        </node>
+        <node concept="8EhVB" id="1xZ6N0aNhzY" role="8EhU5">
+          <node concept="AsIwX" id="1xZ6N0aNh$0" role="2_tBl3">
+            <node concept="AsIwU" id="1xZ6N0aNh$1" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="1xZ6N0aNh$2" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh$4" role="3Z9vGx">
+        <property role="TrG5h" value="emptyMass" />
+        <node concept="1_WVX6" id="1xZ6N0aNh$5" role="2gbwqI">
+          <property role="1_WVXG" value="2.5" />
+        </node>
+        <node concept="8EhVB" id="1xZ6N0aNh$6" role="8EhU5">
+          <node concept="AsIwX" id="1xZ6N0aNh$8" role="2_tBl3">
+            <node concept="AsIwU" id="1xZ6N0aNh$9" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="1xZ6N0aNh$a" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh$c" role="3Z9vGx">
+        <property role="TrG5h" value="motorPower" />
+        <node concept="1_WVX6" id="1xZ6N0aNh$d" role="2gbwqI">
+          <property role="1_WVXG" value="120.0" />
+        </node>
+        <node concept="8EhVB" id="1xZ6N0aNh$e" role="8EhU5">
+          <node concept="AsIwX" id="1xZ6N0aNh$g" role="2_tBl3">
+            <node concept="AsIwU" id="1xZ6N0aNh$h" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="1xZ6N0aNh$i" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh$k" role="3Z9vGx">
+        <property role="TrG5h" value="motorCount" />
+        <node concept="1_WVX6" id="1xZ6N0aNh$l" role="2gbwqI">
+          <property role="1_WVXG" value="4" />
+        </node>
+        <node concept="8EhVB" id="1xZ6N0aNh$m" role="8EhU5">
+          <node concept="AsIwX" id="1xZ6N0aNh$o" role="2_tBl3">
+            <node concept="AsIwU" id="1xZ6N0aNh$p" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="1xZ6N0aNh$q" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh$s" role="3Z9vGx">
+        <property role="TrG5h" value="altitudeCorrection" />
+        <node concept="1_WVX6" id="1xZ6N0aNh$t" role="2gbwqI">
+          <property role="1_WVXG" value="2.5" />
+        </node>
+        <node concept="8EhVB" id="1xZ6N0aNh$u" role="8EhU5">
+          <node concept="AsIwX" id="1xZ6N0aNh$w" role="2_tBl3">
+            <node concept="AsIwU" id="1xZ6N0aNh$x" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="1xZ6N0aNh$y" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh$$" role="3Z9vGx">
+        <property role="TrG5h" value="payloadAllowance" />
+        <node concept="hDUWQ" id="1xZ6N0aNh$_" role="2gbwqI">
+          <node concept="8d1xg" id="1xZ6N0aNh$A" role="i2xD8">
+            <node concept="fooMJ" id="1xZ6N0aNh$B" role="OOehQ">
+              <node concept="AsIwX" id="1xZ6N0aNh$F" role="fooMH">
+                <node concept="AsIwU" id="1xZ6N0aNh$G" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N0aNhzW" resolve="maximumMass" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="1xZ6N0aNh$I" role="i2xDf">
+            <node concept="fooMJ" id="1xZ6N0aNh$J" role="OOehQ">
+              <node concept="AsIwX" id="1xZ6N0aNh$N" role="fooMH">
+                <node concept="AsIwU" id="1xZ6N0aNh$O" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N0aNh$4" resolve="emptyMass" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh$Q" role="3Z9vGx">
+        <property role="TrG5h" value="totalPower" />
+        <node concept="hDUWR" id="1xZ6N0aNh$R" role="2gbwqI">
+          <node concept="8d1xg" id="1xZ6N0aNh$S" role="i2xD8">
+            <node concept="fooMJ" id="1xZ6N0aNh$T" role="OOehQ">
+              <node concept="AsIwX" id="1xZ6N0aNh$X" role="fooMH">
+                <node concept="AsIwU" id="1xZ6N0aNh$Y" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N0aNh$c" resolve="motorPower" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="1xZ6N0aNh_0" role="i2xDf">
+            <node concept="fooMJ" id="1xZ6N0aNh_1" role="OOehQ">
+              <node concept="AsIwX" id="1xZ6N0aNh_5" role="fooMH">
+                <node concept="AsIwU" id="1xZ6N0aNh_6" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N0aNh$k" resolve="motorCount" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh_8" role="3Z9vGx">
+        <property role="TrG5h" value="meanSamples" />
+        <node concept="hDUWS" id="1xZ6N0aNh_9" role="2gbwqI">
+          <node concept="1_WVX6" id="1xZ6N0aNh_a" role="i2xD8">
+            <property role="1_WVXG" value="7" />
+          </node>
+          <node concept="1_WVX6" id="1xZ6N0aNh_b" role="i2xDf">
+            <property role="1_WVXG" value="4" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh_c" role="3Z9vGx">
+        <property role="TrG5h" value="nextMotorIndex" />
+        <node concept="hDUWT" id="1xZ6N0aNh_d" role="2gbwqI">
+          <node concept="1_WVX6" id="1xZ6N0aNh_e" role="i2xD8">
+            <property role="1_WVXG" value="5" />
+          </node>
+          <node concept="8d1xg" id="1xZ6N0aNh_f" role="i2xDf">
+            <node concept="fooMJ" id="1xZ6N0aNh_g" role="OOehQ">
+              <node concept="AsIwX" id="1xZ6N0aNh_k" role="fooMH">
+                <node concept="AsIwU" id="1xZ6N0aNh_l" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N0aNh$k" resolve="motorCount" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh_n" role="3Z9vGx">
+        <property role="TrG5h" value="quadraticScale" />
+        <node concept="hDUWV" id="1xZ6N0aNh_o" role="2gbwqI">
+          <node concept="1_WVX6" id="1xZ6N0aNh_p" role="i2xD8">
+            <property role="1_WVXG" value="2" />
+          </node>
+          <node concept="1_WVX6" id="1xZ6N0aNh_q" role="i2xDf">
+            <property role="1_WVXG" value="2" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh_r" role="3Z9vGx">
+        <property role="TrG5h" value="sameScale" />
+        <node concept="hDUWU" id="1xZ6N0aNh_s" role="2gbwqI">
+          <node concept="1_WVX6" id="1xZ6N0aNh_t" role="i2xD8">
+            <property role="1_WVXG" value="2" />
+          </node>
+          <node concept="1_WVX6" id="1xZ6N0aNh_u" role="i2xDf">
+            <property role="1_WVXG" value="2" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh_v" role="3Z9vGx">
+        <property role="TrG5h" value="reverseCorrection" />
+        <node concept="hDUWX" id="1xZ6N0aNh_w" role="2gbwqI">
+          <node concept="8d1xg" id="1xZ6N0aNh_x" role="i2xDd">
+            <node concept="fooMJ" id="1xZ6N0aNh_y" role="OOehQ">
+              <node concept="AsIwX" id="1xZ6N0aNh_A" role="fooMH">
+                <node concept="AsIwU" id="1xZ6N0aNh_B" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N0aNh$s" resolve="altitudeCorrection" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="1xZ6N0aNh_D" role="3Z9vGx">
+        <property role="TrG5h" value="positiveCorrection" />
+        <node concept="hDUWW" id="1xZ6N0aNh_E" role="2gbwqI">
+          <node concept="8d1xg" id="1xZ6N0aNh_F" role="i2xDd">
+            <node concept="fooMJ" id="1xZ6N0aNh_G" role="OOehQ">
+              <node concept="AsIwX" id="1xZ6N0aNh_K" role="fooMH">
+                <node concept="AsIwU" id="1xZ6N0aNh_L" role="AsIwY">
+                  <ref role="AsIwW" node="1xZ6N0aNh$s" resolve="altitudeCorrection" />
+                </node>
+              </node>
             </node>
           </node>
         </node>

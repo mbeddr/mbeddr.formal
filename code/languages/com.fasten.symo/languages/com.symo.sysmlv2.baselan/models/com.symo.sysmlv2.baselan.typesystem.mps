@@ -8746,7 +8746,7 @@
   </node>
   <node concept="18kY7G" id="1xZ6N07Nl3k">
     <property role="3GE5qa" value="behavior" />
-    <property role="TrG5h" value="check_SysMLv2AddExpression_operands" />
+    <property role="TrG5h" value="check_SysMLv2ArithmeticBinaryExpression_operands" />
     <node concept="3clFbS" id="1xZ6N07Nl3l" role="18ibNy">
       <node concept="3cpWs8" id="1xZ6N07Nl3m" role="3cqZAp">
         <node concept="3cpWsn" id="1xZ6N07Nl3n" role="3cpWs9">
@@ -8785,7 +8785,7 @@
     </node>
     <node concept="1YaCAy" id="1xZ6N07Nl3$" role="1YuTPh">
       <property role="TrG5h" value="call" />
-      <ref role="1YaFvo" to="5rf1:1xZ6N07MJYq" resolve="SysMLv2AddExpression" />
+      <ref role="1YaFvo" to="5rf1:1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
     </node>
   </node>
   <node concept="18kY7G" id="1xZ6N07PD33">
@@ -8874,6 +8874,50 @@
     <node concept="1YaCAy" id="1xZ6N08oCmk" role="1YuTPh">
       <property role="TrG5h" value="call" />
       <ref role="1YaFvo" to="5rf1:1xZ6N08npEQ" resolve="SysMLv2FunctionReferenceExpression" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="1xZ6N09RwSI">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2ArithmeticUnaryExpression_operands" />
+    <node concept="3clFbS" id="1xZ6N09RwSJ" role="18ibNy">
+      <node concept="3cpWs8" id="1xZ6N09RwSK" role="3cqZAp">
+        <node concept="3cpWsn" id="1xZ6N09RwSL" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="1xZ6N09RwSM" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:1xZ6N07MKxi" resolve="ArithmeticExpressions" />
+            <ref role="37wK5l" to="5wt7:1xZ6N07MUdL" resolve="problem" />
+            <node concept="1YBJjd" id="1xZ6N09RwSN" role="37wK5m">
+              <ref role="1YBMHb" node="1xZ6N09RwSY" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="1xZ6N09RwSO" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="1xZ6N09RwSP" role="3cqZAp">
+        <node concept="3y3z36" id="1xZ6N09RwSQ" role="3clFbw">
+          <node concept="37vLTw" id="1xZ6N09RwSR" role="3uHU7B">
+            <ref role="3cqZAo" node="1xZ6N09RwSL" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="1xZ6N09RwSS" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="1xZ6N09RwST" role="3clFbx">
+          <node concept="2MkqsV" id="1xZ6N09RwSU" role="3cqZAp">
+            <node concept="37vLTw" id="1xZ6N09RwSV" role="2MkJ7o">
+              <ref role="3cqZAo" node="1xZ6N09RwSL" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="1xZ6N09RwSW" role="1urrMF">
+              <ref role="1YBMHb" node="1xZ6N09RwSY" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="1xZ6N09RwSX" role="lGtFl">
+              <property role="TrG5h" value="unaryArithmeticOperandsProblem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="1xZ6N09RwSY" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
     </node>
   </node>
 </model>

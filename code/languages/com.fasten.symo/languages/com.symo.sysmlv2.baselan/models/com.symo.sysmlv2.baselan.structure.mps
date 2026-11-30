@@ -3981,7 +3981,7 @@
     <property role="34LRSv" value="+" />
     <property role="R4oN_" value="Scalar addition or string concatenation." />
     <property role="3GE5qa" value="expressions.binary" />
-    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
   </node>
   <node concept="1TIwiD" id="1xZ6N08npEQ">
     <property role="EcuMT" value="1765159472065256118" />
@@ -4000,6 +4000,76 @@
     <node concept="PrWs8" id="1xZ6N08npES" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbg4">
+    <property role="EcuMT" value="1765159472090100740" />
+    <property role="TrG5h" value="SysMLv2ArithmeticBinaryExpression" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbg5">
+    <property role="EcuMT" value="1765159472090100741" />
+    <property role="TrG5h" value="SysMLv2ArithmeticUnaryExpression" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="expressions.unary" />
+    <ref role="1TJDcQ" node="5GrCtdc7bDC" resolve="SysMLv2UnaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbg6">
+    <property role="EcuMT" value="1765159472090100742" />
+    <property role="TrG5h" value="SysMLv2SubtractExpression" />
+    <property role="34LRSv" value="-" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbg7">
+    <property role="EcuMT" value="1765159472090100743" />
+    <property role="TrG5h" value="SysMLv2MultiplyExpression" />
+    <property role="34LRSv" value="*" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbg8">
+    <property role="EcuMT" value="1765159472090100744" />
+    <property role="TrG5h" value="SysMLv2DivideExpression" />
+    <property role="34LRSv" value="/" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbg9">
+    <property role="EcuMT" value="1765159472090100745" />
+    <property role="TrG5h" value="SysMLv2RemainderExpression" />
+    <property role="34LRSv" value="%" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbga">
+    <property role="EcuMT" value="1765159472090100746" />
+    <property role="TrG5h" value="SysMLv2ExponentExpression" />
+    <property role="34LRSv" value="**" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbgb">
+    <property role="EcuMT" value="1765159472090100747" />
+    <property role="TrG5h" value="SysMLv2PowerExpression" />
+    <property role="34LRSv" value="^" />
+    <property role="3GE5qa" value="expressions.binary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbgc">
+    <property role="EcuMT" value="1765159472090100748" />
+    <property role="TrG5h" value="SysMLv2UnaryPlusExpression" />
+    <property role="34LRSv" value="+" />
+    <property role="3GE5qa" value="expressions.unary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N09Qbgd">
+    <property role="EcuMT" value="1765159472090100749" />
+    <property role="TrG5h" value="SysMLv2UnaryMinusExpression" />
+    <property role="34LRSv" value="-" />
+    <property role="3GE5qa" value="expressions.unary" />
+    <ref role="1TJDcQ" node="1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
   </node>
 </model>
 

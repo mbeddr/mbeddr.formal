@@ -18,6 +18,8 @@ implemented; see [ADR 0040](../adr/0040-standard-select-and-collect.md).
 Standard real summation, native addition, inline reduction and named callable
 references are implemented; see
 [ADR 0041](../adr/0041-standard-aggregation-and-callable-references.md).
+Scalar subtraction, multiplication, division, remainder, powers and unary signs
+are also native; see [ADR 0042](../adr/0042-scalar-arithmetic-expressions.md).
 F4 now teaches selection, mapping and summation in one 30-minute lesson.
 Quantified predicates remain outstanding.
 

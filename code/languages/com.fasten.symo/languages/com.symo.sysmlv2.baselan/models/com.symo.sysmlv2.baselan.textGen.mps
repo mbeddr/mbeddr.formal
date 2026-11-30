@@ -31156,5 +31156,50 @@
       </node>
     </node>
   </node>
+  <node concept="WtQ9Q" id="1xZ6N09RxgR">
+    <property role="TrG5h" value="SysMLv2ArithmeticUnaryExpression_TextGen" />
+    <property role="3GE5qa" value="expressions.unary" />
+    <ref role="WuzLi" to="5rf1:1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
+    <node concept="11bSqf" id="1xZ6N09RxgS" role="11c4hB">
+      <node concept="3clFbS" id="1xZ6N09RxgT" role="2VODD2">
+        <node concept="lc7rE" id="1xZ6N09RxgU" role="3cqZAp">
+          <node concept="l9hG8" id="1xZ6N09RxgV" role="lcghm">
+            <node concept="2OqwBi" id="1xZ6N09RxgW" role="lb14g">
+              <node concept="2OqwBi" id="1xZ6N09RxgX" role="2Oq$k0">
+                <node concept="1eOMI4" id="1xZ6N09RxgY" role="2Oq$k0">
+                  <node concept="10QFUN" id="1xZ6N09RxgZ" role="1eOMHV">
+                    <node concept="3uibUv" id="1xZ6N09Rxh0" role="10QFUM">
+                      <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                    </node>
+                    <node concept="117lpO" id="1xZ6N09Rxh1" role="10QFUP" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="1xZ6N09Rxh2" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                </node>
+              </node>
+              <node concept="liA8E" id="1xZ6N09Rxh3" role="2OqNvi">
+                <ref role="37wK5l" to="c17a:~SAbstractConcept.getConceptAlias()" resolve="getConceptAlias" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="1xZ6N09Rxh4" role="lcghm">
+            <property role="lacIc" value=" (" />
+          </node>
+          <node concept="l9hG8" id="1xZ6N09Rxh5" role="lcghm">
+            <node concept="2OqwBi" id="1xZ6N09Rxh6" role="lb14g">
+              <node concept="117lpO" id="1xZ6N09Rxh7" role="2Oq$k0" />
+              <node concept="3TrEf2" id="1xZ6N09Rxh8" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:5GrCtd94rIu" resolve="operand" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="1xZ6N09Rxh9" role="lcghm">
+            <property role="lacIc" value=")" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
