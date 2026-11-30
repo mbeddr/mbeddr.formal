@@ -21,7 +21,10 @@ references are implemented; see
 Scalar subtraction, multiplication, division, remainder, powers and unary signs
 are also native; see [ADR 0042](../adr/0042-scalar-arithmetic-expressions.md).
 F4 now teaches selection, mapping and summation in one 30-minute lesson.
-Quantified predicates remain outstanding.
+Standard `forAll` and `exists` now reuse the collection-body machinery, with
+element-type inference and Boolean result contracts; see
+[ADR 0043](../adr/0043-collection-wide-predicates.md). Their tutorial placement
+is planned as an extension to F4 rather than a separate F5.
 
 ## Original assessment conclusion
 
