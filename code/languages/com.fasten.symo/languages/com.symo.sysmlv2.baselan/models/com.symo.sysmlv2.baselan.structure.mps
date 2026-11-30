@@ -3951,5 +3951,29 @@
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
+  <node concept="1TIwiD" id="1xZ6N05OD$i">
+    <property role="EcuMT" value="1765159472022591762" />
+    <property role="TrG5h" value="SysMLv2CollectionBodyExpression" />
+    <property role="R4oN_" value="Collection operator with an implicit standard callee and one owned body argument." />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" node="QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N05OD$j">
+    <property role="EcuMT" value="1765159472022591763" />
+    <property role="TrG5h" value="SysMLv2SelectExpression" />
+    <property role="34LRSv" value=".?" />
+    <property role="R4oN_" value="Selection shorthand, receiver.?{ body }." />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" node="1xZ6N05OD$i" resolve="SysMLv2CollectionBodyExpression" />
+  </node>
+  <node concept="1TIwiD" id="1xZ6N05OD$k">
+    <property role="EcuMT" value="1765159472022591764" />
+    <property role="TrG5h" value="SysMLv2CollectExpression" />
+    <property role="34LRSv" value="." />
+    <property role="R4oN_" value="Collection shorthand, receiver.{ body }." />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" node="1xZ6N05OD$i" resolve="SysMLv2CollectionBodyExpression" />
+  </node>
 </model>
 

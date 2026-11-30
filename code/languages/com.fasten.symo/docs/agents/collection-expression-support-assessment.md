@@ -11,8 +11,11 @@ receiver calls, and declared calculation-result type/cardinality analysis; see
 [ADR 0038](../adr/0038-standard-sequence-functions-and-receiver-calls.md).
 Reusable inline bodies, lexical scope, callable-signature queries and contextual
 input inference are now implemented; see
-[ADR 0039](../adr/0039-reusable-inline-expression-bodies.md). Standard control
-functions, their trailing-body notation and reductions remain outstanding.
+[ADR 0039](../adr/0039-reusable-inline-expression-bodies.md).
+Standard `select` and `collect`, trailing-body and dot shorthand notation,
+collection-element body inputs and mapped/filtered result inference are now
+implemented; see [ADR 0040](../adr/0040-standard-select-and-collect.md).
+Aggregation/reduction and quantified predicates remain outstanding.
 
 ## Conclusion
 
@@ -111,8 +114,9 @@ the native model, import mapping and editor/semantic support.
    callable and signature contracts. Reuse qualified calls where appropriate and
    add receiver invocation support. Verify resolution and result contracts with
    a small operation such as `size` before introducing function bodies.
-   **Implemented for `size` and `isEmpty`, including receiver notation.** Control
-   functions remain part of the following body-expression increment.
+   **Implemented for `size` and `isEmpty`, including receiver notation.** Their
+   control-function counterparts are covered by the following body-expression
+   increment.
 3. Add contained predicate/mapper bodies with scoped parameters and inferred
    element types. Implement the `select`/`collect` and reduction path needed for
    the lesson. Verify nested shadowing, no parameter leakage, invalid predicate
@@ -121,7 +125,9 @@ the native model, import mapping and editor/semantic support.
    **Body foundation implemented:** separate wrapper and reusable body,
    declaration scope, result contracts and input inference from user-defined
    callable parameters. `ControlFunctions` exposure and operation-specific
-   collection inference are the next increment.
+   collection inference are implemented for `select` and `collect`, including
+   trailing-body calls, dot shorthand, flattened mapper results, predicate
+   contracts and scope/editor tests. Reduction remains to be designed.
 4. Write F4 around available motors and their power demand, with one exercise
    combining selection, mapping and aggregation in about 30 minutes. Reserve
    `forAll`/`exists` and deeper nesting for F5, reusing the same foundations.

@@ -8612,5 +8612,93 @@
       <ref role="1YaFvo" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
     </node>
   </node>
+  <node concept="18kY7G" id="1xZ6N05Qdeo">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2QualifiedCalcRef_controlArguments" />
+    <node concept="3clFbS" id="1xZ6N05Qdep" role="18ibNy">
+      <node concept="3cpWs8" id="1xZ6N05Qdeq" role="3cqZAp">
+        <node concept="3cpWsn" id="1xZ6N05Qder" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="1xZ6N05Qdes" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:1xZ6N05OKJI" resolve="ControlFunctionCalls" />
+            <ref role="37wK5l" to="5wt7:1xZ6N05P1Ed" resolve="argumentProblem" />
+            <node concept="1YBJjd" id="1xZ6N05Qdet" role="37wK5m">
+              <ref role="1YBMHb" node="1xZ6N05QdeC" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="1xZ6N05Qdeu" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="1xZ6N05Qdev" role="3cqZAp">
+        <node concept="3y3z36" id="1xZ6N05Qdew" role="3clFbw">
+          <node concept="37vLTw" id="1xZ6N05Qdex" role="3uHU7B">
+            <ref role="3cqZAo" node="1xZ6N05Qder" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="1xZ6N05Qdey" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="1xZ6N05Qdez" role="3clFbx">
+          <node concept="2MkqsV" id="1xZ6N05Qde$" role="3cqZAp">
+            <node concept="37vLTw" id="1xZ6N05Qde_" role="2MkJ7o">
+              <ref role="3cqZAo" node="1xZ6N05Qder" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="1xZ6N05QdeA" role="1urrMF">
+              <ref role="1YBMHb" node="1xZ6N05QdeC" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="1xZ6N05QdeB" role="lGtFl">
+              <property role="TrG5h" value="argumentProblemControlFunctionProblem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="1xZ6N05QdeC" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="1xZ6N05Qdui">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2QualifiedCalcRef_bodySyntax" />
+    <node concept="3clFbS" id="1xZ6N05Qduj" role="18ibNy">
+      <node concept="3cpWs8" id="1xZ6N05Qduk" role="3cqZAp">
+        <node concept="3cpWsn" id="1xZ6N05Qdul" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="1xZ6N05Qdum" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:1xZ6N05OKJI" resolve="ControlFunctionCalls" />
+            <ref role="37wK5l" to="5wt7:1xZ6N05P1Dj" resolve="syntaxProblem" />
+            <node concept="1YBJjd" id="1xZ6N05Qdun" role="37wK5m">
+              <ref role="1YBMHb" node="1xZ6N05Qduy" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="1xZ6N05Qduo" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="1xZ6N05Qdup" role="3cqZAp">
+        <node concept="3y3z36" id="1xZ6N05Qduq" role="3clFbw">
+          <node concept="37vLTw" id="1xZ6N05Qdur" role="3uHU7B">
+            <ref role="3cqZAo" node="1xZ6N05Qdul" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="1xZ6N05Qdus" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="1xZ6N05Qdut" role="3clFbx">
+          <node concept="2MkqsV" id="1xZ6N05Qduu" role="3cqZAp">
+            <node concept="37vLTw" id="1xZ6N05Qduv" role="2MkJ7o">
+              <ref role="3cqZAo" node="1xZ6N05Qdul" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="1xZ6N05Qduw" role="1urrMF">
+              <ref role="1YBMHb" node="1xZ6N05Qduy" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="1xZ6N05Qdux" role="lGtFl">
+              <property role="TrG5h" value="syntaxProblemControlFunctionProblem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="1xZ6N05Qduy" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+    </node>
+  </node>
 </model>
 
