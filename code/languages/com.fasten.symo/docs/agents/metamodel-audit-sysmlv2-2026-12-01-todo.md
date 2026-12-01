@@ -1,0 +1,424 @@
+# SysML v2 baselan meta-model fidelity audit — TODO (2026-12-01)
+
+Open action list from the `sysmlv2-fidelity-auditor` run of 2026-12-01 (pedantic, meta-model focus).
+Predecessor audit: [metamodel-audit-sysmlv2.md](metamodel-audit-sysmlv2.md) (2026-11-08, findings 1–9
+addressed — not repeated here).
+
+**Scope.** Live structure of `com.symo.sysmlv2.baselan` (language version 16) at commit `706b0e84`:
+230 concepts (42 interfaces) and 7 enumerations; `com.symo.kerml.baselan` (47 concepts) only where it
+touches SysML. Finding: SysML inherits nothing from KerML. `extendedLanguages` is empty, no SysML
+concept has a KerML super-concept, and the KerML language is only a module dependency. Editors,
+constraints and scoping were looked at only where they revealed a meta-model distortion. Typesystem and
+behavior were not audited.
+
+**Baseline.** Normative XMI `SysML/20250201/SysML.xmi` and `KerML/20250201/KerML.xmi`. Bundled SysML
+2.1 Beta 2 PDF (clauses below: 8.3.x abstract syntax, 8.2.2.x textual notation). Pilot `SysML.xtext` /
+`KerMLExpressions.xtext` as supporting evidence only.
+
+**Classification.**
+- **B — distorted:** exists but deviates. A fix needs restructuring or migration.
+- **A — not yet implemented:** missing. Can be added later without changing existing concepts.
+
+**Severity:** 5 = major/critical structural distortion … 1 = minor/cosmetic. Deviations documented in
+an ADR are still listed, because they depart from [ADR 0001](../adr/0001-base-languages-mirror-the-source-spec.md)
+("mirror the spec").
+
+Node counts are from the audit snapshot and indicate migration cost.
+
+---
+
+## 1. Top 10 distortions (category B), ranked
+
+### [ ] D1 — [5] No KerML Element / Relationship / Membership foundation; ownership flattened into per-concept `content` lists
+
+- **MPS:**
+  - No SysML concept extends a KerML concept. `SysMLv2Definition` and `SysMLv2Usage` extend `BaseConcept`.
+  - Ownership is plain containment via `content` links typed by syntax-category marker interfaces
+    (`ISysMLv2PartBodyContent`, `ItemBodyContent`, `PortBodyContent`, `AttributeBodyContent`, `FileContent`).
+  - Visibility sits on the owned element (`ISysMLv2Member.visibility`).
+  - `SysMLv2Alias`, `SysMLv2ElementFilter` and `SysMLv2Import` are elements, not relationships.
+  - Specializations are reference wrappers in role-named child links (`types`, `specializes`, `subsets`,
+    `redefines`, `references`).
+  - KerML baselan has the same pattern: `KerMLNamespace.ownedMember : IKerMLNamespaceMember`, whose own
+    description says it "replaces the spec's Membership". `KerMLFeatureValue` extends `KerMLRelationship`,
+    not `OwningMembership`.
+- **OMG:** KerML 8.3.2 Root.
+  - `Element.ownedRelationship` (composite, ordered) and `Relationship.ownedRelatedElement`.
+  - `Namespace./ownedMembership` and `/ownedMember` are derived.
+  - `Membership.visibility`, `memberName` and `memberShortName`.
+  - `OwningMembership`, `FeatureMembership`, `Alias` (a Membership), `ElementFilterMembership`.
+  - `Specialization`, `FeatureTyping`, `Subclassification`, `Subsetting`, `Redefinition`, `ReferenceSubsetting`.
+  - SysML 8.3.6.2 / 8.3.6.4: Definition is a Classifier, Usage is a Feature.
+- **Deviation:** the owningMembership/ownedRelationship pattern is absent.
+  - Relationships have no identity: they cannot be annotated, have no `isImplied` and no relationship bodies.
+  - Membership names (aliases) and visibility are element attributes.
+- **Risk:**
+  - No lossless XMI/API interchange.
+  - Comments, metadata and `{ }` bodies on relationships cannot be represented.
+  - Membership semantics (visibility, alias names, implied relationships) must be re-derived everywhere.
+  - Root cause of D2–D5, D7 and D9.
+- **Fix direction:** decide explicitly between a real KerML Relationship/Membership substrate under SysML
+  (respecting strict layering: KerML never depends on SysML) and a documented, total projection API.
+  Then retire the wrapper links incrementally.
+
+### [ ] D2 — [4] Membership kinds encoded as usage subclasses, subclass splits or boolean flags instead of membership metaclasses with `kind` enums
+
+- **MPS:**
+  - Usage subclasses: `SysMLv2SubjectUsage`, `ActorUsage`, `StakeholderUsage`, `ObjectiveUsage`,
+    `RequirementConstraintUsage` (`kind : SysMLv2RequirementKind`), `FramedConcernUsage`,
+    `RequirementVerificationUsage`, `ReturnParameter` (: ReferenceUsage), `ReturnAttributeUsage` (: AttributeUsage).
+  - `SysMLv2StateActionMember` is abstract with subclasses `Entry`/`Do`/`ExitActionMember`, and its
+    `action` is [0..1].
+  - `SysMLv2TransitionFeatureMembership` is abstract with subclasses `Trigger`/`Guard`/`EffectMembership`.
+  - `ISysMLv2Usage.isVariant : boolean`.
+- **OMG:**
+  - ActorMembership, StakeholderMembership, SubjectMembership, RequirementConstraintMembership
+    (`kind : RequirementConstraintKind`), FramedConcernMembership, RequirementVerificationMembership
+    (8.3.21, 8.3.24), ObjectiveMembership (8.3.22.4).
+  - `ReturnParameterMembership`. Grammar rule `ReturnParameterMember` (8.2.2.19) owns any `UsageElement`.
+  - `StateSubactionMembership.kind : StateSubactionKind {entry, do, exit}`, with a [1] action that may be
+    an `EmptyActionUsage` (8.3.18.4, 8.2.2.18).
+  - One concrete `TransitionFeatureMembership.kind : TransitionFeatureKind {trigger, guard, effect}` (8.3.18.8).
+  - `VariantMembership` (8.3.6.5).
+- **Deviation:**
+  - The role is fused into the usage's concept, so a role cannot be held by another usage kind. For
+    example, `return part p : P;` needs yet another subclass, and so does a non-reference subject.
+  - Two enum-kinded metaclasses are split into subclasses.
+  - Variant membership is reduced to a flag.
+  - Documented in [ADR 0008](../adr/0008-membership-role-contracts.md) ("integrated syntax"), which
+    conflicts with ADR 0001.
+- **Risk:**
+  - Concepts multiply with every newly supported role/kind combination.
+  - Moving to real memberships means migrating every subject, actor, objective, entry/do/exit, return
+    and variant node.
+- **Fix direction:** introduce membership concepts that carry `kind` and own an ordinary usage. Migrate
+  the role subclasses into them.
+
+### [ ] D3 — [4] Core Feature/Type/Definition/Usage properties re-declared per concept instead of once on Usage/Definition
+
+- **MPS** (number of separate declaring concepts):
+  - `direction`: 5 (`ISysMLv2BodiedUsage`, `AttributeUsage`, `ItemUsage`, `PortUsage`, `ReferenceUsage`).
+    None on `BindingUsage` or `FlowUsage`.
+  - `multiplicity`: 7.
+  - `types`: 7, with 6 different reference concepts (`DefinitionRef`, `AttributeDefinitionRef`,
+    `ItemDefinitionRef`, `PortDefinitionRef`, `FlowDefinitionRef`, plus subclasses).
+  - `specializes`: 6. `PlainOccurrenceDefinition.specializes` is typed `ItemDefinitionRef`.
+  - `content`: 15 or more.
+  - `value`, `isDefaultValue`, `isInitialValue`: 3 each (`OccurrenceUsage`, `AttributeUsage`, `ReferenceUsage`).
+  - `result`: 5.
+  - `SysMLv2ItemDefinitionRef` is a `BaseConcept`, not a `QualifiedDefinitionRef`, so the reference
+    hierarchy forks.
+  - `MetadataUsage` inherits `ItemUsage.types : ItemDefinitionRef[0..n]`, while `PrefixMetadata` uses
+    `MetadataDefinitionRef`.
+- **OMG** (KerML XMI):
+  - `Feature.direction [0..1]`, `Type./multiplicity [0..1]`, `Feature./ownedTyping`,
+    `Classifier./ownedSubclassification`.
+  - The FeatureValue is owned by the feature.
+  - `MetadataUsage./metadataDefinition : Metaclass [0..1]` (8.3.27.3).
+- **Risk:**
+  - The same spec property has many MPS feature identities, so generic code (queries, importer,
+    interchange, extensions) needs per-concept dispatch.
+  - Some usages cannot carry properties the spec gives every Feature.
+  - Hoisting later is an identity-changing migration (2,716 `SysMLv2Multiplicity` nodes alone).
+- **Fix direction:** hoist onto `ISysMLv2Usage`/`SysMLv2Definition`, as
+  [ADR 0003](../adr/0003-semantic-inheritance-and-shared-syntax.md) did for the usage flags, and
+  enforce kind via constraints.
+
+### [ ] D4 — [4] Connector ends are not Features; connectors have a fixed binary shape
+
+- **MPS:**
+  - `ISysMLv2ConnectorAsUsage.source/target : SysMLv2ConnectorEnd[0..1]`, plus an extra
+    `SysMLv2ConnectionUsage.extraEnds[0..n]`.
+  - `SysMLv2ConnectorEnd` extends `SysMLv2ChainEnd` extends `BaseConcept`: name, multiplicity and
+    reference, but not a usage.
+- **OMG:**
+  - Grammar 8.2.2.13: `ConnectorEnd : ReferenceUsage`, owned via `ConnectorEndMember : EndFeatureMembership`,
+    plus `NaryConnectorPart`.
+  - `Connector./connectorEnd` is derived from ordered end features (KerML XMI). ConnectorAsUsage is 8.3.13.5.
+- **Deviation:** ends are syntax objects in two fixed slots, not an ordered list of owned end features.
+  N-ary ends exist only on ConnectionUsage.
+- **Risk:** n-ary connections and interfaces, end redefinition of connection-definition ends, end typing
+  and cross-multiplicity semantics all need restructuring. Affects Connection, Interface, Allocation,
+  Binding, Flow and Succession usages.
+- **Fix direction:** model ends as end ReferenceUsages in one ordered containment role, and derive
+  source/target from it.
+
+### [ ] D5 — [4] Shorthand successions and transitions are not Usages; their containment differs from the grammar
+
+- **MPS:** all of these are `BaseConcept` implementing `ISysMLv2SemanticSuccession`, with no name and no namespace:
+  - `SysMLv2TargetSuccession` (21 nodes)
+  - `GuardedTargetSuccession` (3 nodes)
+  - `DefaultTargetSuccession`
+  - `GuardedSuccession`
+  - `EntryTransition` (19 nodes), nested in `SysMLv2EntryActionMember.transitions`
+  - `SysMLv2ThenMember.member` (32 nodes) wraps the action that follows `then`.
+- **OMG** (8.2.2.17.8, 8.2.2.18.1):
+  - `TargetSuccession : SuccessionAsUsage`.
+  - `GuardedTargetSuccession`, `DefaultTargetSuccession` and `GuardedSuccession` are `TransitionUsage`.
+    `GuardedSuccession` may have `'succession' UsageDeclaration`, i.e. be named.
+  - `EntryTransitionMember` is a sibling FeatureMembership in the state body.
+  - `then` is a sibling `SourceSuccessionMember` (owning a SuccessionAsUsage) next to the action member.
+- **Risk:**
+  - Queries and slots over TransitionUsage or SuccessionAsUsage miss these forms.
+  - Named guarded successions cannot be represented.
+  - The wrapper hides owned members; ADR 0023 already had to add unwrapping in `namedOwnedMembers`.
+  - Documented in [ADR 0021](../adr/0021-succession-shorthands-in-action-bodies.md),
+    [ADR 0022](../adr/0022-guarded-successions-in-action-bodies.md) and
+    [ADR 0023](../adr/0023-nodes-declared-after-then-are-owned-members.md) ("notation one-to-one with text").
+- **Fix direction:** make them subconcepts of `SysMLv2TransitionUsage`/`SuccessionUsage` (as Usages). Put
+  `then` and entry transitions as siblings in the owner's body.
+
+### [ ] D6 — [4] Flow family distorted: invented `MessageUsage`, `SuccessionFlowUsage` merged into a flag, payload as a type reference
+
+- **MPS:**
+  - `SysMLv2MessageUsage` extends `BodiedUsage` extends `OccurrenceUsage`. Verified via GET_ALL_SUPERCONCEPTS:
+    not a FlowUsage, ActionUsage or ConnectorAsUsage. It has its own `source`, `target` and `payload` (3 nodes).
+  - `SysMLv2FlowUsage.isSuccession : boolean`.
+  - `FlowUsage.payload` and `MessageUsage.payload : SysMLv2ItemDefinitionRef[0..1]`.
+  - `FlowUsage.isAll : boolean` (see U3).
+- **OMG:**
+  - There is no MessageUsage metaclass in either the XMI or the 2.1 Beta 2 PDF. The grammar is
+    `Message : FlowUsage … { isAbstract = true }`, with source/target as `MessageEventMember : ParameterMembership`
+    owning an `EventOccurrenceUsage` (8.2.2.16).
+  - `SuccessionFlowUsage : SuccessionFlow, FlowUsage` (8.3.16.4).
+  - The payload is an owned `PayloadFeature` via `FlowPayloadFeatureMember`, with name, type and multiplicity.
+- **Risk:** messages are excluded from every flow, action and connector contract. Named or multiplied
+  payloads (`of w : Mass[1]`) need restructuring.
+- **Fix direction:** make a message a `FlowUsage` (or a subclass of it) with event-member ends. Make
+  `SuccessionFlowUsage` a subconcept of FlowUsage. Make the payload an owned usage.
+
+### [ ] D7 — [3] Concrete metaclasses split into an abstract placeholder plus a "Plain" concrete twin; action subtypes hang inconsistently
+
+- **MPS:**
+  - `SysMLv2Definition`, `SysMLv2Usage`, `OccurrenceDefinition`, `OccurrenceUsage`, `ActionDefinition`
+    and `ActionUsage` are abstract.
+  - The twins are `PlainOccurrenceDefinition`, `PlainOccurrenceUsage` (extends the deprecated `BodiedUsage`),
+    `PlainActionDefinition` and `PlainActionUsage`.
+  - Action subtypes split inconsistently:
+
+    | Hangs from `PlainActionUsage` | Hangs from `ActionUsage` directly |
+    |---|---|
+    | `ControlNode`, `IfActionUsage`, `AssignActionUsage`, `SendActionUsage`, `TerminateNode`, `LoopActionUsage`, `LoopBodyActionUsage`, `PerformActionUsage` | `AcceptActionUsage`, `TransitionUsage`, `FlowUsage`, `StateUsage`, `CalculationUsage` |
+
+- **OMG:**
+  - In the XMI, all six base concepts are concrete. Only LoopActionUsage, ControlNode, ConnectorAsUsage
+    and Expose (and KerML Import, Relationship and Element) are abstract.
+  - `ExtendedDefinition : Definition` and `ExtendedUsage : Usage` instantiate the bases directly (8.2.2.27).
+- **Risk:** "is a Plain*" matches no spec set. `#Meta def X;` and `#Meta x;` cannot be represented.
+  ADR 0001 lists the abstract placeholders as a known deviation.
+- **Fix direction:** make the base concepts concrete, merge the Plain* twins into them, and re-parent the
+  action subtypes onto `ActionUsage`.
+
+### [ ] D8 — [3] `SysMLv2SuccessionUsage` has the wrong hierarchy and name
+
+- **MPS:** `SysMLv2SuccessionUsage` extends the deprecated `SysMLv2BodiedUsage` → `OccurrenceUsage`, and
+  implements `ISysMLv2ConnectorAsUsage` (80 nodes).
+- **OMG:** `SuccessionAsUsage : ConnectorAsUsage, Succession` (8.3.13.6). It is not an OccurrenceUsage.
+- **Risk:** successions pick up occurrence semantics they do not have (portion kind, individual, occurrence
+  typing and values). The name differs. `SysMLv2BindingUsage` (spec `BindingConnectorAsUsage`) has the
+  same naming problem.
+- **Fix direction:** re-parent to `SysMLv2Usage` plus the ConnectorAsUsage interface. Rename (or alias) to
+  `SuccessionAsUsage` and `BindingConnectorAsUsage`.
+
+### [ ] D9 — [3] Reference subsetting stored in several places and with the wrong multiplicity
+
+- **MPS:**
+  - `ISysMLv2Usage.references : ISysMLv2FeatureRef[0..n]` holds `::>`.
+  - The same relationship is stored again separately in `PerformActionUsage.performed`,
+    `ExhibitStateUsage.exhibited`, `IncludeUseCaseUsage.included`, `SatisfyRequirementUsage.satisfied`,
+    `RequirementConstraintUsage.referenced`, `FramedConcernUsage.referenced` and
+    `RequirementVerificationUsage.referenced` (all [0..1]).
+- **OMG:**
+  - `Feature./ownedReferenceSubsetting : ReferenceSubsetting [0..1]` (KerML XMI).
+  - `performedAction`, `satisfiedRequirement` and `referencedConstraint` are derived from it (8.3.17.14,
+    8.3.21.10, grammar rule `OwnedReferenceSubsetting`).
+- **Risk:** two sources of truth for one relationship. Wrong multiplicity (0..n instead of 0..1). Code
+  reading `references` misses perform/satisfy/... targets, and the reverse.
+- **Fix direction:** make `references` [0..1] and derive the role-specific accessors from it. Relates to
+  [ADR 0009](../adr/0009-role-specific-usage-references.md).
+
+### [ ] D10 — [3] Multiplicities and literals are strings; literal metaclasses are merged
+
+- **MPS:**
+  - `SysMLv2Multiplicity` (`BaseConcept`, `lower/upper : string`, 2,716 nodes).
+  - `SysMLv2LiteralExpression.value : string` (2,042 nodes).
+- **OMG:**
+  - `MultiplicityRange : Multiplicity : Feature`, with owned `/bound : Expression [1..2]`
+    (`lowerBound`, `upperBound`).
+  - `LiteralString`, `LiteralInteger`, `LiteralRational`, `LiteralBoolean` and `LiteralInfinity` are
+    separate subclasses of `LiteralExpression` (KerML XMI).
+  - `kerml.baselan` already has `KerMLMultiplicityRange` with expression bounds and typed literals.
+- **Risk:** a symbolic bound (`[n]`) has no reference edge. Literal kinds have no type identity; `*` is a
+  string. Introducing structure later migrates thousands of nodes.
+- **Fix direction:** multiplicity as a range with expression bounds. Split literal concepts with typed values.
+
+---
+
+## 2. Further distortions (category B)
+
+### Severity 3
+- [ ] **D11 — Port conjugation stored twice.**
+  - It is held in both `SysMLv2PortUsage.conjugated` (62 nodes set to true) and
+    `SysMLv2QualifiedDefinitionRef.conjugated` (2 nodes set to true; also inherited by
+    `AttributeDefinitionRef` and `MetadataDefinitionRef`).
+  - Spec: `ConjugatedPortTyping` on the typing, plus `ConjugatedPortDefinition` (8.3.12.2–3).
+- [ ] **D12 — `SysMLv2IfActionUsage` flattens its bodies.**
+  - The then-body is the if-node's own inherited `content`.
+  - The else branch is `SysMLv2ElseBody`, a `BaseConcept` and not an ActionUsage.
+  - `condition` is [0..1].
+  - Spec: `ifArgument [1]`, plus `thenAction` and `elseAction : ActionUsage` owned via ParameterMemberships
+    (8.3.17.10, grammar rule `IfNode`).
+  - `LoopActionUsage.bodyAction` already does this correctly
+    ([ADR 0032](../adr/0032-contained-loop-body-actions.md)).
+- [ ] **D13 — Metadata body features are not usages.**
+  - `SysMLv2MetadataValue` (feature + value + nested `entries`; 58 nodes) stands in for the spec's
+    `MetadataBodyUsage : ReferenceUsage`, with redefinition and FeatureValue (8.2.2.27).
+- [ ] **D14 — Prefix metadata is a separate concept.**
+  - `SysMLv2PrefixMetadata` (23 nodes) is not a MetadataUsage.
+  - Spec: `PrefixMetadataUsage : MetadataUsage`.
+- [ ] **D15 — FeatureValue relationship flattened onto usages.**
+  - The usage holds `value` + `isDefaultValue` + `isInitialValue`.
+  - Spec: `FeatureValue : OwningMembership {isDefault, isInitial, value}`.
+
+### Severity 2
+- [ ] **D16 — `SysMLv2Import` merges two metaclasses.**
+  - It merges `MembershipImport` and `NamespaceImport` behind an `isNamespace` flag.
+  - `filters` are expressions held directly on the import.
+  - Spec: a filtered import imports from an owned `FilterPackage` with `ElementFilterMembership`s (8.2.2.5.1).
+- [ ] **D17 — `SysMLv2Expose` is concrete and merged.**
+  - It extends Import.
+  - Spec: `Expose` is abstract, with `MembershipExpose`/`NamespaceExpose`, visibility protected and
+    `isImportAll` true by default (8.3.26.2–4).
+- [ ] **D18 — Usage/Type flags stored in the wrong form or on the wrong owner.**
+  - `isReference` is stored; the spec derives `/isReference` from the stored `isComposite`.
+  - `isNonUnique` inverts the spec's `isUnique` (default true); the KerML baselan uses `isUnique`.
+  - `isIndividual` sits on `ISysMLv2Type` (so also on attribute, reference and binding concepts).
+    Spec: OccurrenceDefinition and OccurrenceUsage only.
+  - `portionKind` sits on `ISysMLv2Usage`. Spec: OccurrenceUsage only.
+  - `isVariation` sits on Type rather than on Definition and Usage (harmless today).
+- [ ] **D19 — Feature direction wrapped in a node.**
+  - `SysMLv2FeatureDirection` (and `KerMLFeatureDirection`) wraps the enum.
+  - Spec: `Feature.direction` is a nullable enum attribute. Visibility, by contrast, is already a nullable enum.
+- [ ] **D20 — Requirement-kind enum has the wrong name and literals.**
+  - `SysMLv2RequirementKind {require, assume}` should be `RequirementConstraintKind {assumption, requirement}`.
+- [ ] **D21 — Expressions split per operator.**
+  - About 25 concepts (`AndExpression`, `AddExpression`, …) replace `OperatorExpression.operator : String`.
+  - `SysMLv2ParensExpression` and the abstract groupings have no spec counterpart.
+  - Mechanical 1:1 mapping, hence low migration risk.
+- [ ] **D22 — `SysMLv2MetadataAccessExpression` is misnamed.**
+  - It is the spec's `@` classification `OperatorExpression` (SelfReference operand + TypeReference).
+  - The spec's `MetadataAccessExpression` is `X.metadata` with `referencedElement : Element`, so the name is taken.
+- [ ] **D23 — `SysMLv2AssignActionUsage.target` merges two roles.**
+  - A single expression replaces the spec's `referent : Feature` (FeatureChainMember) plus `targetArgument` (8.3.17.5).
+  - The name should be `AssignmentActionUsage`.
+- [ ] **D24 — End cross features are not features.**
+  - `SysMLv2EndCrossFeature` (`BaseConcept`) stands in for the owned cross feature or `ownedCrossSubsetting`.
+- [ ] **D25 — Documentation does not specialize Comment.**
+  - `SysMLv2Documentation` should be a subconcept of `SysMLv2Comment`.
+  - Neither is an `ISysMLv2Member`, so visibility on a comment member is lost.
+- [ ] **D26 — Deprecated legacy remains in the baselan.**
+  - `SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).
+  - The deprecated `SysMLv2AcceptTrigger` remains (0 instances).
+  - The deprecated `SysMLv2BodiedDefinition`/`BodiedUsage` are still superconcepts of live concepts
+    (Constraint, EventOccurrence, Message, PlainOccurrence, Succession).
+- [ ] **D27 — KerML-internal problems.**
+  - `KerMLSpecialization.general/specific`, `KerMLAnnotation.annotatedElement` and the `KerMLDisjoining`
+    ends are [0..1]; spec [1..1].
+  - `KerMLMembershipImport.importedElement : Element`; spec `importedMembership : Membership`.
+  - `KerMLExpression`, `KerMLMultiplicity` and `KerMLAnnotatingElement` are abstract; concrete in the XMI.
+  - `KerMLExpression` extends `KerMLFeature` directly; the spec has a `Step` in between.
+
+### Severity 1
+- [ ] **D28 — Syntax-preservation flags stored as meta-model properties:** `withKeyword` (Binding,
+  Connection, Succession), `bare` (Comment, TextualRepresentation), `MetadataUsage.atSign`,
+  `EnumeratedValue.omitKeyword`, `WhileLoopUsage.useLoopKeyword`, `LoopBodyActionUsage.isExplicitAction`,
+  `PlainOccurrenceUsage.isMultiplicityAfterTyping`, `ReferenceUsage.isImplicitRef`,
+  `SatisfyRequirementUsage.isAsserted` (see U4).
+- [ ] **D29 — Concept names differ from spec metaclass names:**
+  - `ForLoopUsage` → `ForLoopActionUsage`
+  - `WhileLoopUsage` → `WhileLoopActionUsage`
+  - `TerminateNode` → `TerminateActionUsage` ("Node" wrongly suggests a ControlNode)
+  - `EnumeratedValue` → `EnumerationUsage`
+  - `QualifiedCalcRef` → `InvocationExpression`
+  - `SequenceExpression` (the spec's `,` operator)
+- [ ] **D30 — Feature names differ from the spec:**
+  - `SendActionUsage.via` → `senderArgument`; its payload is [0..1] where the spec has [1].
+  - `Dependency.sources/targets` → `client/supplier`.
+  - `ForLoopUsage.iterable` → `seqArgument`.
+- [ ] **D31 — Extra non-spec concepts inside the baselan:**
+  - `SysMLv2EmptyLine`: 291 formatting nodes inside member lists.
+  - `SysMLv2LoopBodyActionUsage` and `SysMLv2ForLoopVariable`, where the spec uses a plain ActionUsage
+    and ReferenceUsage.
+  - `SysMLv2StateActionMember.action` is [0..1] where the spec has [1] (EmptyActionUsage).
+
+---
+
+## 3. Not yet implemented (category A)
+
+- **Definitions/usages:**
+  - [ ] `isSufficient` on Type (and ConnectionDefinition's default of true).
+  - [ ] ConjugatedPortDefinition as an element (see D11).
+  - [ ] `crosses` / owned cross subsetting on non-end features.
+  - [ ] Type featuring (`featured by`).
+  - [ ] Disjoining, unioning, intersecting and differencing on SysML definitions/usages (KerML only today).
+  - [ ] Standalone `specialization` / `subclassification` relationship declarations.
+  - [ ] KerML classifiers as Usage types.
+- **Connections/interfaces/allocations:**
+  - [ ] `allocate` ends on AllocationUsage.
+  - [ ] Flow-end FlowFeature redefinitions.
+  - [ ] Message source/target events (blocked by D6).
+- **Actions/states:**
+  - [ ] `ViewRenderingMembership` / `render`.
+  - [ ] Bodies on control nodes and on `first`/`then` items.
+  - [ ] Member prefixes on successions.
+  - [ ] Transition parameter semantics.
+  - [ ] Implicit library specializations beyond [ADR 0020](../adr/0020-implicit-library-specialization-for-actions.md).
+- **Requirements/cases:** structurally essentially complete. The remaining gaps are distortions (D2, D9).
+- **Expressions:**
+  - [ ] NullExpression (`null`, `()`).
+  - [ ] Distinct LiteralRational and LiteralInfinity in SysML (see D10).
+  - [ ] ConstructorExpression (`new`).
+  - [ ] Operators `xor`, `implies`, `===`, `!==`, `??`, `istype`, `hastype`, `as`, `meta`, `@@`, `all`.
+  - [ ] Real `X.metadata` MetadataAccessExpression (name clash: D22).
+  - [ ] SelfReferenceExpression.
+- **Views/viewpoints:**
+  - [ ] Rendering membership, view conditions, `exposedElement` semantics.
+- **Metadata:**
+  - [ ] SemanticMetadata (`baseType`).
+  - [ ] Metadata on relationships (needs D1).
+- **Relationships:**
+  - [ ] Conjugation (`conjugates`).
+  - [ ] FeatureInverting and FeatureChaining in SysML (KerML only).
+  - [ ] Relationship bodies.
+- **KerML layer under SysML:**
+  - [ ] Step, Behavior, Function, Predicate, Connector, Succession, Interaction and the other Kernel classifiers.
+
+---
+
+## 4. Open classification questions (A vs. B unclear)
+
+- [ ] **U1 — Infrastructure concepts.**
+  - Concerns `SysMLv2File`, `SysMLv2QualifiedName`/`Segment` (path segments plus a `text` fallback) and
+    `SysMLv2PlainTextExpression` (1,800 nodes).
+  - They are extra concepts (B), but they are MPS infrastructure and do not distort other concepts.
+  - Proposal: accept as B-1.
+- [ ] **U2 — `SysMLv2EnumeratedValue` only inside an enum def.**
+  - The general `EnumerationUsage` (`enum x : E;` anywhere, 8.2.2.8) is missing, which is A.
+  - Reusing this concept for it needs the rename (D29), which is B.
+- [ ] **U3 — `FlowUsage.isAll`.**
+  - `all` appears in neither the 2.1 Beta 2 flow grammar nor the pilot master grammar; the formal 2.0 PDF
+    was not checked.
+  - If it came from 2.0, it is a misplaced `isSufficient` (B-2). Otherwise it is an extra feature (B-1).
+- [ ] **U4 — `SatisfyRequirementUsage.isAsserted`.**
+  - The pilot grammar has `'assert'?`, which makes it syntax-only.
+  - The 2.1 Beta 2 PDF extraction shows `'assert'` without `?`, possibly an extraction artifact.
+  - Optionality could not be confirmed from the OMG text.
+- [ ] **U5 — Per-operator expressions (D21).** B by definition, but they map mechanically onto
+  `OperatorExpression.operator`, so the risk is low. Rated 2.
+- [ ] **U6 — Missing KerML inheritance (D1).**
+  - The 2026-11-08 audit did not count it as a defect.
+  - Rated B-5 here, because it is exactly the flattened owningMembership/ownedRelationship pattern.
+- [ ] **U7 — Typing via per-kind reference concepts (`*DefinitionRef`).**
+  - Could be read as an acceptable reification of FeatureTyping/Subclassification.
+  - Counted as B because the same wrapper serves both relationships. The relationship kind is decided
+    by the containing link, and the target kind by the wrapper concept plus `canBeChild` constraints.

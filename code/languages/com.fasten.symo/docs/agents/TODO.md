@@ -108,6 +108,17 @@ The older counts below (e.g. "importer 61/61", "baselan 47/47") counted **test m
 - `Tests in '...'` suite configurations: `mps_mcp_create_run_configuration` with `modelReference`
   creates a live model-scoped suite (done for `_100_existing_files@tests` on 2026-11-21).
 
+## SysML v2 baselan meta-model fidelity audit (opened 2026-12-01)
+
+The `sysmlv2-fidelity-auditor` compared the `com.symo.sysmlv2.baselan` structure with the OMG XMI. The
+full checklist is in [metamodel-audit-sysmlv2-2026-12-01-todo.md](metamodel-audit-sysmlv2-2026-12-01-todo.md):
+- 10 ranked top distortions (D1–D10), led by D1: no KerML Relationship/Membership foundation
+- 21 further distortions (D11–D31)
+- the not-yet-implemented parts
+- 7 open classification questions
+
+Track progress there, not here.
+
 ## Add checking rules for known `com.symo.plantuml` generated-syntax gaps
 
 A model passing all MPS-side checks should generate syntactically correct PlantUML. Two confirmed
