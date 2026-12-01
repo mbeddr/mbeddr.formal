@@ -5667,6 +5667,11 @@
       <node concept="PMmxH" id="3WfSgMMqljh" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="VFfRMaJQVX" role="3EZMnx">
+        <property role="ZjSer" value="end" />
+        <ref role="1NtTu8" to="5rf1:BOR0Mn7teG" resolve="isEnd" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="_tjkj" id="3WfSgMMqljp" role="3EZMnx">
         <node concept="3F1sOY" id="3WfSgMMqljq" role="_tjki">
           <ref role="1NtTu8" to="5rf1:5wFVtxwZ4tZ" resolve="direction" />

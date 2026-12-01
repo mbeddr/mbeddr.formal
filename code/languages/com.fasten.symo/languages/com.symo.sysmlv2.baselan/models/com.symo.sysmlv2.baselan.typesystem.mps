@@ -9328,5 +9328,93 @@
       </node>
     </node>
   </node>
+  <node concept="18kY7G" id="VFfRMbeSj$">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2ConnectionUsage_derivation" />
+    <node concept="3clFbS" id="VFfRMbeSj_" role="18ibNy">
+      <node concept="3cpWs8" id="VFfRMbeSjA" role="3cqZAp">
+        <node concept="3cpWsn" id="VFfRMbeSjB" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="VFfRMbeSjC" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:VFfRMbetXF" resolve="RequirementDerivations" />
+            <ref role="37wK5l" to="5wt7:VFfRMbePPl" resolve="problem" />
+            <node concept="1YBJjd" id="VFfRMbeSjD" role="37wK5m">
+              <ref role="1YBMHb" node="VFfRMbeSjO" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="VFfRMbeSjE" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="VFfRMbeSjF" role="3cqZAp">
+        <node concept="3y3z36" id="VFfRMbeSjG" role="3clFbw">
+          <node concept="37vLTw" id="VFfRMbeSjH" role="3uHU7B">
+            <ref role="3cqZAo" node="VFfRMbeSjB" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="VFfRMbeSjI" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="VFfRMbeSjJ" role="3clFbx">
+          <node concept="2MkqsV" id="VFfRMbeSjK" role="3cqZAp">
+            <node concept="37vLTw" id="VFfRMbeSjL" role="2MkJ7o">
+              <ref role="3cqZAo" node="VFfRMbeSjB" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="VFfRMbeSjM" role="1urrMF">
+              <ref role="1YBMHb" node="VFfRMbeSjO" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="VFfRMbeSjN" role="lGtFl">
+              <property role="TrG5h" value="derivationProblem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="VFfRMbeSjO" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="VFfRMbeSjU">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2ConnectionDefinition_derivation" />
+    <node concept="3clFbS" id="VFfRMbeSjV" role="18ibNy">
+      <node concept="3cpWs8" id="VFfRMbeSjW" role="3cqZAp">
+        <node concept="3cpWsn" id="VFfRMbeSjX" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="VFfRMbeSjY" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:VFfRMbetXF" resolve="RequirementDerivations" />
+            <ref role="37wK5l" to="5wt7:VFfRMbePPl" resolve="problem" />
+            <node concept="1YBJjd" id="VFfRMbeSjZ" role="37wK5m">
+              <ref role="1YBMHb" node="VFfRMbeSka" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="VFfRMbeSk0" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="VFfRMbeSk1" role="3cqZAp">
+        <node concept="3y3z36" id="VFfRMbeSk2" role="3clFbw">
+          <node concept="37vLTw" id="VFfRMbeSk3" role="3uHU7B">
+            <ref role="3cqZAo" node="VFfRMbeSjX" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="VFfRMbeSk4" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="VFfRMbeSk5" role="3clFbx">
+          <node concept="2MkqsV" id="VFfRMbeSk6" role="3cqZAp">
+            <node concept="37vLTw" id="VFfRMbeSk7" role="2MkJ7o">
+              <ref role="3cqZAo" node="VFfRMbeSjX" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="VFfRMbeSk8" role="1urrMF">
+              <ref role="1YBMHb" node="VFfRMbeSka" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="VFfRMbeSk9" role="lGtFl">
+              <property role="TrG5h" value="derivationProblem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="VFfRMbeSka" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
+    </node>
+  </node>
 </model>
 

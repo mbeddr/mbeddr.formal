@@ -191,6 +191,7 @@
       <concept id="717440187291777380" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinitionRef" flags="ng" index="2uUmlC" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE" />
+      <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
       <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
@@ -224,6 +225,7 @@
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="9028721269187661116" name="isNonUnique" index="4JrGk" />
         <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
+        <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
         <property id="4117158836588424511" name="portionKind" index="3b_rGq" />
         <property id="4117158836588424507" name="isVariant" index="3b_rGu" />
@@ -231,6 +233,7 @@
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
+      <concept id="6353433212932081525" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementUsage" flags="ng" index="SPUEH" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
         <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="6353433212932081538" name="content" index="SPUDq" />
@@ -12793,6 +12796,87 @@
     <node concept="3clFbS" id="VFfRMaHfrs" role="LjaKd">
       <node concept="2TK7Tu" id="VFfRMaHfrt" role="3cqZAp">
         <property role="2TTd_B" value="120" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRMbhSgK">
+    <property role="TrG5h" value="_728_Requirements_EnterEnd" />
+    <node concept="1qefOq" id="VFfRMbhSgL" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRMbhSgM" role="1qenE9">
+        <property role="TrG5h" value="RequirementEndEditor" />
+        <node concept="2uUmlJ" id="VFfRMbhSgN" role="2h0jOs">
+          <property role="TrG5h" value="MissionDerivation" />
+          <node concept="SPUEH" id="VFfRMbhSgO" role="3w00ZY">
+            <property role="TrG5h" value="missionEnd" />
+            <node concept="LIFWc" id="VFfRMbhSgP" role="lGtFl">
+              <property role="LIFWd" value="Constant_7nxr0z_h0a" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRMbhSgQ" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRMbhSgR" role="1qenE9">
+        <property role="TrG5h" value="RequirementEndEditor" />
+        <node concept="2uUmlJ" id="VFfRMbhSgS" role="2h0jOs">
+          <property role="TrG5h" value="MissionDerivation" />
+          <node concept="SPUEH" id="VFfRMbhSgT" role="3w00ZY">
+            <property role="TrG5h" value="missionEnd" />
+            <property role="2uUgYw" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRMbhSgU" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRMbhSgV" role="3cqZAp">
+        <property role="2TTd_B" value="end" />
+      </node>
+      <node concept="2HxZob" id="VFfRMbhSgW" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRMbhSgX" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRMbhSgY">
+    <property role="TrG5h" value="_729_Requirements_DeleteEnd" />
+    <node concept="1qefOq" id="VFfRMbhSgZ" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRMbhSh0" role="1qenE9">
+        <property role="TrG5h" value="RequirementEndEditor" />
+        <node concept="2uUmlJ" id="VFfRMbhSh1" role="2h0jOs">
+          <property role="TrG5h" value="MissionDerivation" />
+          <node concept="SPUEH" id="VFfRMbhSh2" role="3w00ZY">
+            <property role="TrG5h" value="missionEnd" />
+            <property role="2uUgYw" value="true" />
+            <node concept="LIFWc" id="VFfRMbhSh3" role="lGtFl">
+              <property role="LIFWd" value="flag_isEnd" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRMbhSh4" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRMbhSh5" role="1qenE9">
+        <property role="TrG5h" value="RequirementEndEditor" />
+        <node concept="2uUmlJ" id="VFfRMbhSh6" role="2h0jOs">
+          <property role="TrG5h" value="MissionDerivation" />
+          <node concept="SPUEH" id="VFfRMbhSh7" role="3w00ZY">
+            <property role="TrG5h" value="missionEnd" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRMbhSh8" role="LjaKd">
+      <node concept="2HxZob" id="VFfRMbhSh9" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRMbhSha" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Delete_Action" />
+        </node>
       </node>
     </node>
   </node>

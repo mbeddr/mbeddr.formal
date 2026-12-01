@@ -293,6 +293,7 @@
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
+        <child id="4117158836746483848" name="extraEnds" index="350mUH" />
       </concept>
       <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
       <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
@@ -352,6 +353,7 @@
       <concept id="6353433212932081526" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConcernUsage" flags="ng" index="SPUEI" />
       <concept id="6353433212932081527" name="com.symo.sysmlv2.baselan.structure.SysMLv2CaseUsage" flags="ng" index="SPUEJ" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
+        <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="6353433212932081538" name="content" index="SPUDq" />
         <child id="6353433212932081535" name="direction" index="SPUEB" />
@@ -39929,6 +39931,1051 @@
           <node concept="7OXhh" id="VFfRMaHfpJ" role="7EUXB">
             <property role="GvXf4" value="true" />
             <property role="G7GLP" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="VFfRMbhPAM">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_510_RequirementDerivationContracts" />
+    <node concept="1qefOq" id="VFfRMbhPAN" role="1SKRRt">
+      <node concept="2h0jOr" id="VFfRMbhPAO" role="1qenE9">
+        <property role="TrG5h" value="DerivationContracts" />
+        <node concept="3Z9vzX" id="VFfRMbhPAP" role="2h0jOs">
+          <property role="TrG5h" value="DerivationContracts" />
+          <node concept="3Z0THl" id="VFfRMbhPAQ" role="3Z9vGx">
+            <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+            <property role="3d8W_J" value="true" />
+            <node concept="AsIwX" id="VFfRMbhPAR" role="AsIwy">
+              <node concept="AsIwU" id="VFfRMbhPAS" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+              </node>
+            </node>
+          </node>
+          <node concept="66VRr" id="VFfRMbhPAT" role="3Z9vGx">
+            <property role="TrG5h" value="MissionRequirement" />
+          </node>
+          <node concept="3ZUotO" id="VFfRMbhPAV" role="3Z9vGx">
+            <property role="TrG5h" value="Battery" />
+          </node>
+          <node concept="SPUEH" id="VFfRMbhPAX" role="3Z9vGx">
+            <property role="TrG5h" value="mission" />
+            <node concept="35c6Ng" id="VFfRMbhPAY" role="SPUDp">
+              <node concept="AsIwX" id="VFfRMbhPB0" role="2_tBl3">
+                <node concept="AsIwU" id="VFfRMbhPB1" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPAT" resolve="MissionRequirement" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="SPUEH" id="VFfRMbhPB4" role="3Z9vGx">
+            <property role="TrG5h" value="batteryCapacity" />
+            <node concept="35c6Ng" id="VFfRMbhPB5" role="SPUDp">
+              <node concept="AsIwX" id="VFfRMbhPB7" role="2_tBl3">
+                <node concept="AsIwU" id="VFfRMbhPB8" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPAT" resolve="MissionRequirement" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="SPUEH" id="VFfRMbhPBb" role="3Z9vGx">
+            <property role="TrG5h" value="propulsionPower" />
+            <node concept="35c6Ng" id="VFfRMbhPBc" role="SPUDp">
+              <node concept="AsIwX" id="VFfRMbhPBe" role="2_tBl3">
+                <node concept="AsIwU" id="VFfRMbhPBf" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPAT" resolve="MissionRequirement" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRMbhPBi" role="3Z9vGx">
+            <property role="TrG5h" value="battery" />
+            <node concept="8CKM2" id="VFfRMbhPBj" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPBk" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPBl" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPAV" resolve="Battery" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPBo" role="3Z9vGx">
+            <property role="3eyS6o" value="false" />
+            <property role="TrG5h" value="MissionDerivation" />
+            <node concept="2uUmlC" id="VFfRMbhPBp" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocDm" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDn" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDo" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPBs" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPBt" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPBx" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPBy" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPBz" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="batteryEnd" />
+              <node concept="fooMJ" id="VFfRMbhPB$" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPBC" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPBD" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRMbhPBE" role="lGtFl">
+              <property role="TrG5h" value="binaryDefinition" />
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPBF" role="3Z9vGx">
+            <property role="3eyS6o" value="false" />
+            <property role="TrG5h" value="MissionRequirements" />
+            <node concept="2uUmlC" id="VFfRMbhPBG" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocDp" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDq" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDr" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPBJ" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPBK" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPBO" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPBP" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPBQ" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="batteryEnd" />
+              <node concept="fooMJ" id="VFfRMbhPBR" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPBV" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPBW" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPBX" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="propulsionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPBY" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPC2" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPC3" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1AcQlj" id="VFfRMbhPC5" role="3Z9vGx">
+            <property role="TrG5h" value="SelectedDerivation" />
+            <node concept="AsIwX" id="VFfRMbhPC6" role="2Z$kEI">
+              <node concept="AsIwU" id="VFfRMbhPC7" role="AsIwY">
+                <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+              </node>
+            </node>
+          </node>
+          <node concept="1AcQlj" id="VFfRMbhPCa" role="3Z9vGx">
+            <property role="TrG5h" value="SameMission" />
+            <node concept="AsIwX" id="VFfRMbhPCb" role="2Z$kEI">
+              <node concept="AsIwU" id="VFfRMbhPCc" role="AsIwY">
+                <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+              </node>
+            </node>
+          </node>
+          <node concept="SPUEH" id="VFfRMbhPCf" role="3Z9vGx">
+            <property role="35c6MN" value="true" />
+            <property role="TrG5h" value="missionReference" />
+            <node concept="fooMJ" id="VFfRMbhPCg" role="3fR_Pr">
+              <node concept="AsIwX" id="VFfRMbhPCk" role="fooMH">
+                <node concept="AsIwU" id="VFfRMbhPCl" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPCo" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="binary" />
+            <node concept="2uUmlC" id="VFfRMbhPC_" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPCA" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPCB" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPCD" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPCE" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPCI" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPCJ" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPCL" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPCM" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPCQ" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPCR" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPCT" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="oneToMany" />
+            <node concept="2uUmlC" id="VFfRMbhPD6" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPD7" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPD8" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBF" resolve="MissionRequirements" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPDa" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPDb" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPDf" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPDg" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPDi" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPDj" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPDn" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPDo" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPDq" role="350mUH">
+              <node concept="fooMJ" id="VFfRMbhPDr" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPDv" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPDw" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPBb" resolve="propulsionPower" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPDy" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="standardBinary" />
+            <node concept="2uUmlC" id="VFfRMbhPDJ" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbocDs" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDt" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDu" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPDM" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPDN" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPDR" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPDS" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPDU" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPDV" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPDZ" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPE0" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPE2" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="standardMany" />
+            <node concept="2uUmlC" id="VFfRMbhPEf" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbocDv" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDw" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDx" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPEi" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPEj" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPEn" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPEo" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPEq" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPEr" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPEv" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPEw" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPEy" role="350mUH">
+              <node concept="fooMJ" id="VFfRMbhPEz" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPEB" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPEC" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPBb" resolve="propulsionPower" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRMbhPEE" role="lGtFl">
+              <property role="TrG5h" value="standardMany" />
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPEF" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="aliasedDefinition" />
+            <node concept="2uUmlC" id="VFfRMbhPES" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPET" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPEU" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPC5" resolve="SelectedDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPEW" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPEX" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPF1" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPF2" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPF4" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPF5" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPF9" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPFa" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPFc" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="reorderedNamed" />
+            <node concept="2uUmlC" id="VFfRMbhPFp" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPFq" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPFr" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBF" resolve="MissionRequirements" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPFt" role="2uUmly">
+              <property role="TrG5h" value="batteryEnd" />
+              <node concept="fooMJ" id="VFfRMbhPFu" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPFy" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPFz" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPF_" role="2uUmlz">
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPFA" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPFE" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPFF" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPFH" role="350mUH">
+              <property role="TrG5h" value="propulsionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPFI" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPFM" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPFN" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPBb" resolve="propulsionPower" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPFP" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="bodyBindings" />
+            <node concept="2uUmlC" id="VFfRMbhPG2" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPG3" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPG4" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBF" resolve="MissionRequirements" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPG6" role="8GFem">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPG7" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMbhPGb" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPGc" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPGe" role="8GFem">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="batteryEnd" />
+              <node concept="fooMJ" id="VFfRMbhPGf" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMbhPGj" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPGk" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPGm" role="8GFem">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="propulsionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPGn" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMbhPGr" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPGs" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPBb" resolve="propulsionPower" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPGu" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="partIsNotRequirement" />
+            <node concept="2uUmlC" id="VFfRMbhPGF" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPGG" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPGH" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPGJ" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPGK" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPGO" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPGP" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPGR" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPGS" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPGW" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPGX" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPBi" resolve="battery" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPGZ" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPH0" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPH1" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSjK" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPH2" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="self" />
+            <node concept="2uUmlC" id="VFfRMbhPHf" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPHg" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPHh" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPHj" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPHk" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPHo" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPHp" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPHr" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPHs" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPHw" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPHx" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPHz" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPH$" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPH_" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSjK" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPHA" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="selfThroughAlias" />
+            <node concept="2uUmlC" id="VFfRMbhPHN" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPHO" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPHP" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPHR" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPHS" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPHW" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPHX" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPHZ" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPI0" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPI4" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPI5" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPCa" resolve="SameMission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPI7" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPI8" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPI9" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSjK" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPIa" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="selfThroughReference" />
+            <node concept="2uUmlC" id="VFfRMbhPIn" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPIo" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPIp" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPIr" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPIs" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPIw" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPIx" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPIz" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPI$" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPIC" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPID" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPCf" resolve="missionReference" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPIF" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPIG" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPIH" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSjK" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPII" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="unknownRole" />
+            <node concept="2uUmlC" id="VFfRMbhPIV" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPIW" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPIX" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPIZ" role="2uUmly">
+              <property role="TrG5h" value="unknownEnd" />
+              <node concept="fooMJ" id="VFfRMbhPJ0" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPJ4" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPJ5" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPJ7" role="2uUmlz">
+              <property role="TrG5h" value="batteryEnd" />
+              <node concept="fooMJ" id="VFfRMbhPJ8" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPJc" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPJd" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPB4" resolve="batteryCapacity" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPJf" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPJg" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPJh" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSjK" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPJi" role="3Z9vGx">
+            <property role="3eyS6o" value="false" />
+            <property role="TrG5h" value="TwoOriginals" />
+            <node concept="2uUmlC" id="VFfRMbhPJj" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocDy" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDz" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocD$" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPJm" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="firstMission" />
+              <node concept="fooMJ" id="VFfRMbhPJn" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPJr" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPJs" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPJt" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="secondMission" />
+              <node concept="fooMJ" id="VFfRMbhPJu" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPJy" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPJz" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPJ$" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPJ_" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPJA" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSk6" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPJB" role="3Z9vGx">
+            <property role="3eyS6o" value="false" />
+            <property role="TrG5h" value="NoOriginal" />
+            <node concept="2uUmlC" id="VFfRMbhPJC" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocD_" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDA" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDB" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPJF" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="batteryEnd" />
+              <node concept="fooMJ" id="VFfRMbhPJG" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPJK" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPJL" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPJM" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="propulsionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPJN" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPJR" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPJS" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPJT" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPJU" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPJV" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSk6" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPJW" role="3Z9vGx">
+            <property role="3eyS6o" value="false" />
+            <property role="TrG5h" value="UnclassifiedEnd" />
+            <node concept="2uUmlC" id="VFfRMbhPJX" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocDC" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDD" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDE" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPK0" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPK1" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPK5" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPK6" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPK7" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="other" />
+              <node concept="fooMJ" id="VFfRMbhPK8" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPKc" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPKd" role="AsIwY">
+                    <ref role="AsIwW" to="l681:VFfRMbd1eO" resolve="participant" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPKe" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPKf" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPKg" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSk6" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPKh" role="3Z9vGx">
+            <property role="TrG5h" value="WrongEndKind" />
+            <node concept="2uUmlC" id="VFfRMbhPKi" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocDF" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDG" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDH" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPKl" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPKm" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPKq" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPKr" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8GF0z" id="VFfRMbhPKs" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="notARequirement" />
+              <node concept="8CKM2" id="VFfRMbhPKt" role="3w00ZT">
+                <node concept="AsIwX" id="VFfRMbhPKu" role="1MHwYB">
+                  <node concept="AsIwU" id="VFfRMbhPKv" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAV" resolve="Battery" />
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRMbhPKx" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPK_" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPKA" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPKB" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPKC" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPKD" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSk6" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPKE" role="3Z9vGx">
+            <property role="3eyS6o" value="false" />
+            <property role="TrG5h" value="TwoOriginalValues" />
+            <node concept="2uUmlC" id="VFfRMbhPKF" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocDI" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDJ" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDK" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPKI" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPKJ" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPKN" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPKO" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+              <node concept="8EhVq" id="VFfRMbhPKP" role="SPUDo">
+                <property role="8EhVr" value="2" />
+                <property role="8EhVk" value="2" />
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPKQ" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="batteryEnd" />
+              <node concept="fooMJ" id="VFfRMbhPKR" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPKV" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPKW" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRMbhPKX" role="lGtFl">
+              <node concept="1TM$A" id="VFfRMbhPKY" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRMbhPKZ" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRMbeSk6" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlE" id="VFfRMbhPL0" role="3Z9vGx">
+            <property role="2uUmlw" value="true" />
+            <property role="TrG5h" value="unfinished" />
+            <node concept="2uUmlC" id="VFfRMbhPLd" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRMbhPLe" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbhPLf" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMbhPBo" resolve="MissionDerivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPLh" role="2uUmly">
+              <node concept="fooMJ" id="VFfRMbhPLi" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPLm" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPLn" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPAX" resolve="mission" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2uUmlD" id="VFfRMbhPLp" role="2uUmlz">
+              <node concept="fooMJ" id="VFfRMbhPLq" role="3rczFo">
+                <node concept="AsIwX" id="VFfRMbhPLu" role="fooMH">
+                  <property role="AsIwZ" value="unfinishedRequirement" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlJ" id="VFfRMbhPM3" role="3Z9vGx">
+            <property role="TrG5h" value="AnonymousDerivedRole" />
+            <node concept="2uUmlC" id="VFfRMbhPM4" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMbocDL" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMbocDM" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+                </node>
+                <node concept="AsIwU" id="VFfRMbocDN" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPM7" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <property role="TrG5h" value="missionEnd" />
+              <node concept="fooMJ" id="VFfRMbhPM8" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMbhPMc" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPMd" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_m7" resolve="originalRequirement" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEH" id="VFfRMbhPMe" role="3w00ZY">
+              <property role="2uUgYw" value="true" />
+              <property role="35c6MN" value="true" />
+              <node concept="fooMJ" id="VFfRMbhPMf" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMbhPMj" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMbhPMk" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="VFfRMbhPMl" role="lGtFl">
+                <property role="TrG5h" value="anonymousRole" />
+              </node>
+            </node>
+          </node>
+          <node concept="3Z9vzX" id="VFfRMbl8$N" role="3Z9vGx">
+            <property role="TrG5h" value="Unrelated" />
+            <node concept="2uUmlJ" id="VFfRMbhPLv" role="3Z9vGx">
+              <property role="TrG5h" value="Derivation" />
+            </node>
+            <node concept="2uUmlE" id="VFfRMbhPLx" role="3Z9vGx">
+              <property role="2uUmlw" value="true" />
+              <property role="TrG5h" value="sameSpellingIsOrdinary" />
+              <node concept="2uUmlC" id="VFfRMbhPLI" role="3w00ZT">
+                <node concept="AsIwX" id="VFfRMbhPLJ" role="1MHwYB">
+                  <node concept="AsIwU" id="VFfRMbhPLK" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMbhPLv" resolve="Derivation" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2uUmlD" id="VFfRMbhPLM" role="2uUmly">
+                <node concept="fooMJ" id="VFfRMbhPLN" role="3rczFo">
+                  <node concept="AsIwX" id="VFfRMbhPLR" role="fooMH">
+                    <node concept="AsIwU" id="VFfRMbhPLS" role="AsIwY">
+                      <ref role="AsIwW" node="VFfRMbhPBi" resolve="battery" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="2uUmlD" id="VFfRMbhPLU" role="2uUmlz">
+                <node concept="fooMJ" id="VFfRMbhPLV" role="3rczFo">
+                  <node concept="AsIwX" id="VFfRMbhPLZ" role="fooMH">
+                    <node concept="AsIwU" id="VFfRMbhPM0" role="AsIwY">
+                      <ref role="AsIwW" node="VFfRMbhPBi" resolve="battery" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="VFfRMbhPM2" role="lGtFl">
+                <property role="TrG5h" value="ordinary" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="7CXmI" id="VFfRMbhPMn" role="lGtFl">
+          <node concept="7OXhh" id="VFfRMbhPMo" role="7EUXB">
+            <property role="GvXf4" value="true" />
+            <property role="G7GLP" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRMbhPMV" role="1SL9yI">
+      <property role="TrG5h" value="testDerivationClassification" />
+      <node concept="3cqZAl" id="VFfRMbhPMX" role="3clF45" />
+      <node concept="3clFbS" id="VFfRMbhPN3" role="3clF47">
+        <node concept="1gVbGN" id="VFfRMbhPN2" role="3cqZAp">
+          <node concept="2YIFZM" id="VFfRMbhPN4" role="1gVkn0">
+            <ref role="1Pybhc" to="5wt7:VFfRMbetXF" resolve="RequirementDerivations" />
+            <ref role="37wK5l" to="5wt7:VFfRMbePIy" resolve="isDerivation" />
+            <node concept="3xONca" id="VFfRMbhPO0" role="37wK5m">
+              <ref role="3xOPvv" node="VFfRMbhPBE" resolve="binaryDefinition" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRMbhPOz" role="1SL9yI">
+      <property role="TrG5h" value="testStandardOneToMany" />
+      <node concept="3cqZAl" id="VFfRMbhPO_" role="3clF45" />
+      <node concept="3clFbS" id="VFfRMbhPOH" role="3clF47">
+        <node concept="1gVbGN" id="VFfRMbhPOG" role="3cqZAp">
+          <node concept="3clFbC" id="VFfRMbhPOC" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRMbhPOI" role="3uHU7B">
+              <ref role="1Pybhc" to="5wt7:VFfRMbetXF" resolve="RequirementDerivations" />
+              <ref role="37wK5l" to="5wt7:VFfRMbePPl" resolve="problem" />
+              <node concept="3xONca" id="VFfRMbhPRb" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRMbhPEE" resolve="standardMany" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="VFfRMbhPOF" role="3uHU7w" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRMbhPRc" role="1SL9yI">
+      <property role="TrG5h" value="testNamesDoNotImplyDerivation" />
+      <node concept="3cqZAl" id="VFfRMbhPRe" role="3clF45" />
+      <node concept="3clFbS" id="VFfRMbhPRl" role="3clF47">
+        <node concept="1gVbGN" id="VFfRMbhPRk" role="3cqZAp">
+          <node concept="3fqX7Q" id="VFfRMbhPRh" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRMbhPRm" role="3fr31v">
+              <ref role="1Pybhc" to="5wt7:VFfRMbetXF" resolve="RequirementDerivations" />
+              <ref role="37wK5l" to="5wt7:VFfRMbePIy" resolve="isDerivation" />
+              <node concept="3xONca" id="VFfRMbhPVj" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRMbhPM2" resolve="ordinary" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRMbhPVk" role="1SL9yI">
+      <property role="TrG5h" value="testAnonymousDerivedRoleName" />
+      <node concept="3cqZAl" id="VFfRMbhPVm" role="3clF45" />
+      <node concept="3clFbS" id="VFfRMbhPVu" role="3clF47">
+        <node concept="1gVbGN" id="VFfRMbhPVt" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRMbhPWF" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRMbhPVJ" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+              <ref role="37wK5l" to="5wt7:6i6xKqEboOf" resolve="memberName" />
+              <node concept="3xONca" id="VFfRMbhQcl" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRMbhPMl" resolve="anonymousRole" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRMbhPWG" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+              <node concept="Xl_RD" id="VFfRMbhPWH" role="37wK5m">
+                <property role="Xl_RC" value="derivedRequirements" />
+              </node>
+            </node>
           </node>
         </node>
       </node>

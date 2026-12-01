@@ -106237,13 +106237,17 @@
             <property role="3HG_t5" value="The single original requirement." />
           </node>
           <node concept="fooMJ" id="1WalqIQBGDF" role="3wdj9c">
-            <node concept="AsIwX" id="1WalqIQBGDJ" role="fooMH">
-              <property role="AsIwZ" value="participant" />
+            <node concept="AsIwX" id="VFfRMbdqHy" role="fooMH">
+              <node concept="AsIwU" id="VFfRMbdqHz" role="AsIwY">
+                <ref role="AsIwW" node="VFfRMbd1eO" resolve="participant" />
+              </node>
             </node>
           </node>
           <node concept="fooMJ" id="1WalqIQBMl9" role="3wdj9d">
-            <node concept="AsIwX" id="1WalqIQBMld" role="fooMH">
-              <property role="AsIwZ" value="originalRequirements" />
+            <node concept="AsIwX" id="VFfRMbdqHB" role="fooMH">
+              <node concept="AsIwU" id="VFfRMbdqHC" role="AsIwY">
+                <ref role="AsIwW" node="4QEfSMD5_lZ" resolve="originalRequirements" />
+              </node>
             </node>
           </node>
         </node>
@@ -106257,13 +106261,17 @@
             <property role="3HG_t5" value="The one or more requirements that are derived from the original requirement." />
           </node>
           <node concept="fooMJ" id="1WalqIQBGDK" role="3wdj9c">
-            <node concept="AsIwX" id="1WalqIQBGDO" role="fooMH">
-              <property role="AsIwZ" value="participant" />
+            <node concept="AsIwX" id="VFfRMbdqIe" role="fooMH">
+              <node concept="AsIwU" id="VFfRMbdqIf" role="AsIwY">
+                <ref role="AsIwW" node="VFfRMbd1eO" resolve="participant" />
+              </node>
             </node>
           </node>
           <node concept="fooMJ" id="1WalqIQBMle" role="3wdj9d">
-            <node concept="AsIwX" id="1WalqIQBMli" role="fooMH">
-              <property role="AsIwZ" value="derivedRequirements" />
+            <node concept="AsIwX" id="VFfRMbdqIj" role="fooMH">
+              <node concept="AsIwU" id="VFfRMbdqIk" role="AsIwY">
+                <ref role="AsIwW" node="4QEfSMD5_m2" resolve="derivedRequirements" />
+              </node>
             </node>
           </node>
         </node>
@@ -109196,6 +109204,19 @@
         </node>
         <node concept="3HG_t4" id="4QEfSMD5_x4" role="3w00ZY">
           <property role="3HG_t5" value="Connection is the most general class of links between things within some&#10;containing structure. Connection is the base type of all ConnectionDefinitions." />
+        </node>
+        <node concept="35c6Nh" id="VFfRMbd1eO" role="3w00ZY">
+          <property role="TrG5h" value="participant" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="4JrGu" value="true" />
+          <property role="4JrGk" value="true" />
+          <node concept="8EhVq" id="VFfRMbd1eP" role="35c6Nq">
+            <property role="8EhVr" value="2" />
+            <property role="8EhVk" value="*" />
+          </node>
+          <node concept="3HG_t4" id="VFfRMbd1eQ" role="6al$D">
+            <property role="3HG_t5" value="Projection of the inherited Links::Link::participant feature through the SysML library bridge. Participants are ordered and nonunique, with multiplicity 2..*." />
+          </node>
         </node>
       </node>
       <node concept="2uUmlJ" id="4QEfSMD5_x5" role="3Z9vGx">
