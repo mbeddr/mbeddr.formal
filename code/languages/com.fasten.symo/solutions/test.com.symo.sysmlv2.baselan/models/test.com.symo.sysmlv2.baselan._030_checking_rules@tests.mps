@@ -328,9 +328,11 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="9028721269187661116" name="isNonUnique" index="4JrGk" />
+        <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
         <property id="4117158836588424511" name="portionKind" index="3b_rGq" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
         <child id="7140692429575677858" name="subsets" index="3wdj9c" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
@@ -39074,6 +39076,859 @@
               </node>
             </node>
             <node concept="10Nm6u" id="VFfRM5P5Ve" role="3uHU7w" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="VFfRMaHfiL">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_500_UsageUniquenessConformance" />
+    <node concept="1qefOq" id="VFfRMaHfiM" role="1SKRRt">
+      <node concept="2h0jOr" id="VFfRMaHfiN" role="1qenE9">
+        <property role="TrG5h" value="UniquenessContracts" />
+        <node concept="3Z9vzX" id="VFfRMaHfiO" role="2h0jOs">
+          <property role="TrG5h" value="SubsetsContracts" />
+          <node concept="3ZUotO" id="VFfRMaHfiP" role="3Z9vGx">
+            <property role="TrG5h" value="BaseUniqueToUnique" />
+            <node concept="8EhU9" id="VFfRMaHfiQ" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfiR" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfiS" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfiU" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfiV" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfiW" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfiZ" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedUniqueToUnique" />
+            <node concept="8CKM2" id="VFfRMaHfj0" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfj1" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfj2" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfiP" resolve="BaseUniqueToUnique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfj4" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfj5" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfj6" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfja" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfjb" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfiQ" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfjd" role="3Z9vGx">
+            <property role="TrG5h" value="BaseUniqueToNonunique" />
+            <node concept="8EhU9" id="VFfRMaHfje" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfjf" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfjg" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfji" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfjj" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfjk" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfjn" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedUniqueToNonunique" />
+            <node concept="8CKM2" id="VFfRMaHfjo" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfjp" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfjq" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfjd" resolve="BaseUniqueToNonunique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfjs" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfjt" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfju" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfjy" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfjz" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfje" resolve="readings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfj_" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfjA" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfjB" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1zi" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfjC" role="3Z9vGx">
+            <property role="TrG5h" value="BaseNonuniqueToUnique" />
+            <node concept="8EhU9" id="VFfRMaHfjD" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfjE" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfjF" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfjH" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfjI" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfjJ" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfjM" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedNonuniqueToUnique" />
+            <node concept="8CKM2" id="VFfRMaHfjN" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfjO" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfjP" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfjC" resolve="BaseNonuniqueToUnique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfjR" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfjS" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfjT" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfjX" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfjY" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfjD" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfk0" role="3Z9vGx">
+            <property role="TrG5h" value="BaseNonuniqueToNonunique" />
+            <node concept="8EhU9" id="VFfRMaHfk1" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfk2" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfk3" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfk5" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfk6" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfk7" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfka" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedNonuniqueToNonunique" />
+            <node concept="8CKM2" id="VFfRMaHfkb" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfkc" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfkd" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfk0" resolve="BaseNonuniqueToNonunique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfkf" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfkg" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfkh" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfkl" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfkm" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfk1" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfko" role="3Z9vGx">
+            <property role="TrG5h" value="ReferenceCases" />
+            <node concept="35c6Nh" id="VFfRMaHfkp" role="3w00ZY">
+              <property role="TrG5h" value="uniqueReadings" />
+              <node concept="8EhVq" id="VFfRMaHfkq" role="35c6Nq">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfks" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="repeatedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfkt" role="35c6Nq">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+            </node>
+            <node concept="1AcQlj" id="VFfRMaHfkv" role="3w00ZY">
+              <property role="TrG5h" value="SelectedReadings" />
+              <node concept="AsIwX" id="VFfRMaHfkw" role="2Z$kEI">
+                <node concept="AsIwU" id="VFfRMaHfkx" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfkp" resolve="uniqueReadings" />
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfk$" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="aliasedReadings" />
+              <node concept="fooMJ" id="VFfRMaHfk_" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfkD" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfkE" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfkv" resolve="SelectedReadings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfkG" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfkH" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfkI" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1zi" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfkJ" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="mixedReadings" />
+              <node concept="fooMJ" id="VFfRMaHfkK" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfkO" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfkP" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfks" resolve="repeatedReadings" />
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfkR" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfkV" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfkW" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfkp" resolve="uniqueReadings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfkY" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfkZ" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfl0" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1zi" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfl1" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="incomplete" />
+              <node concept="fooMJ" id="VFfRMaHfl2" role="3wdj9c">
+                <node concept="AsIwX" id="VFfRMaHfl6" role="fooMH">
+                  <property role="AsIwZ" value="unfinishedFeature" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="VFfRMaHfl7" role="2h0jOs">
+          <property role="TrG5h" value="RedefinesContracts" />
+          <node concept="3ZUotO" id="VFfRMaHfl8" role="3Z9vGx">
+            <property role="TrG5h" value="BaseUniqueToUnique" />
+            <node concept="8EhU9" id="VFfRMaHfl9" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfla" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHflb" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfld" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfle" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHflf" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfli" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedUniqueToUnique" />
+            <node concept="8CKM2" id="VFfRMaHflj" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHflk" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfll" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfl8" resolve="BaseUniqueToUnique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfln" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHflo" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHflp" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHflt" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHflu" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfl9" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHflw" role="3Z9vGx">
+            <property role="TrG5h" value="BaseUniqueToNonunique" />
+            <node concept="8EhU9" id="VFfRMaHflx" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfly" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHflz" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfl_" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHflA" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHflB" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHflE" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedUniqueToNonunique" />
+            <node concept="8CKM2" id="VFfRMaHflF" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHflG" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHflH" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHflw" resolve="BaseUniqueToNonunique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHflJ" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHflK" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHflL" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHflP" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHflQ" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHflx" resolve="readings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHflS" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHflT" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHflU" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1zK" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHflV" role="3Z9vGx">
+            <property role="TrG5h" value="BaseNonuniqueToUnique" />
+            <node concept="8EhU9" id="VFfRMaHflW" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHflX" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHflY" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfm0" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfm1" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfm2" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfm5" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedNonuniqueToUnique" />
+            <node concept="8CKM2" id="VFfRMaHfm6" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfm7" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfm8" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHflV" resolve="BaseNonuniqueToUnique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfma" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfmb" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfmc" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHfmg" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfmh" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHflW" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfmj" role="3Z9vGx">
+            <property role="TrG5h" value="BaseNonuniqueToNonunique" />
+            <node concept="8EhU9" id="VFfRMaHfmk" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfml" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfmm" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfmo" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfmp" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfmq" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfmt" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedNonuniqueToNonunique" />
+            <node concept="8CKM2" id="VFfRMaHfmu" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfmv" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfmw" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfmj" resolve="BaseNonuniqueToNonunique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfmy" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfmz" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfm$" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHfmC" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfmD" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfmk" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfmF" role="3Z9vGx">
+            <property role="TrG5h" value="ReferenceCases" />
+            <node concept="35c6Nh" id="VFfRMaHfmR" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="aliasedReadings" />
+              <node concept="fooMJ" id="VFfRMaHfmS" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHfmW" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfmX" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfmM" resolve="SelectedReadings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfmZ" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfn0" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfn1" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1zK" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfn2" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="mixedReadings" />
+              <node concept="fooMJ" id="VFfRMaHfn3" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHfn7" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfn8" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfmJ" resolve="repeatedReadings" />
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfna" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHfne" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfnf" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfmG" resolve="uniqueReadings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfnh" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfni" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfnj" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1zK" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfnk" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="incomplete" />
+              <node concept="fooMJ" id="VFfRMaHfnl" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRMaHfnp" role="fooMH">
+                  <property role="AsIwZ" value="unfinishedFeature" />
+                </node>
+              </node>
+            </node>
+            <node concept="8CKM2" id="VFfRMaHViJ" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHViK" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHViL" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHViI" resolve="ReferenceBase" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHViI" role="3Z9vGx">
+            <property role="TrG5h" value="ReferenceBase" />
+            <node concept="35c6Nh" id="VFfRMaHfmG" role="3w00ZY">
+              <property role="TrG5h" value="uniqueReadings" />
+              <node concept="8EhVq" id="VFfRMaHfmH" role="35c6Nq">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfmJ" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="repeatedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfmK" role="35c6Nq">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+            </node>
+            <node concept="1AcQlj" id="VFfRMaHfmM" role="3w00ZY">
+              <property role="TrG5h" value="SelectedReadings" />
+              <node concept="AsIwX" id="VFfRMaHfmN" role="2Z$kEI">
+                <node concept="AsIwU" id="VFfRMaHfmO" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfmG" resolve="uniqueReadings" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3Z9vzX" id="VFfRMaHfnq" role="2h0jOs">
+          <property role="TrG5h" value="ReferencesContracts" />
+          <node concept="3ZUotO" id="VFfRMaHfnr" role="3Z9vGx">
+            <property role="TrG5h" value="BaseUniqueToUnique" />
+            <node concept="8EhU9" id="VFfRMaHfns" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfnt" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfnu" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfnw" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfnx" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfny" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfn_" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedUniqueToUnique" />
+            <node concept="8CKM2" id="VFfRMaHfnA" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfnB" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfnC" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfnr" resolve="BaseUniqueToUnique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfnE" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfnF" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfnG" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfnK" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfnL" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfns" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfnN" role="3Z9vGx">
+            <property role="TrG5h" value="BaseUniqueToNonunique" />
+            <node concept="8EhU9" id="VFfRMaHfnO" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfnP" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfnQ" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfnS" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfnT" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfnU" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfnX" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedUniqueToNonunique" />
+            <node concept="8CKM2" id="VFfRMaHfnY" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfnZ" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfo0" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfnN" resolve="BaseUniqueToNonunique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfo2" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfo3" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfo4" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfo8" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfo9" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfnO" resolve="readings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfob" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfoc" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfod" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1$e" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfoe" role="3Z9vGx">
+            <property role="TrG5h" value="BaseNonuniqueToUnique" />
+            <node concept="8EhU9" id="VFfRMaHfof" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfog" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfoh" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfoj" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfok" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfol" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfoo" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedNonuniqueToUnique" />
+            <node concept="8CKM2" id="VFfRMaHfop" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfoq" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfor" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfoe" resolve="BaseNonuniqueToUnique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfot" role="3w00ZY">
+              <property role="4JrGk" value="false" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfou" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfov" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfoz" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfo$" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfof" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfoA" role="3Z9vGx">
+            <property role="TrG5h" value="BaseNonuniqueToNonunique" />
+            <node concept="8EhU9" id="VFfRMaHfoB" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="readings" />
+              <node concept="8EhVq" id="VFfRMaHfoC" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="8EhVB" id="VFfRMaHfoD" role="8EhU5">
+                <node concept="AsIwX" id="VFfRMaHfoF" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRMaHfoG" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRMaHfoH" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfoK" role="3Z9vGx">
+            <property role="TrG5h" value="DerivedNonuniqueToNonunique" />
+            <node concept="8CKM2" id="VFfRMaHfoL" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRMaHfoM" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRMaHfoN" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfoA" resolve="BaseNonuniqueToNonunique" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="VFfRMaHfoP" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="4JrGu" value="true" />
+              <property role="TrG5h" value="selectedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfoQ" role="8EhU6">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfoR" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfoV" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfoW" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfoB" resolve="readings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRMaHfoY" role="3Z9vGx">
+            <property role="TrG5h" value="ReferenceCases" />
+            <node concept="35c6Nh" id="VFfRMaHfoZ" role="3w00ZY">
+              <property role="TrG5h" value="uniqueReadings" />
+              <node concept="8EhVq" id="VFfRMaHfp0" role="35c6Nq">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfp2" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="repeatedReadings" />
+              <node concept="8EhVq" id="VFfRMaHfp3" role="35c6Nq">
+                <property role="8EhVr" value="0" />
+                <property role="8EhVk" value="*" />
+              </node>
+            </node>
+            <node concept="1AcQlj" id="VFfRMaHfp5" role="3w00ZY">
+              <property role="TrG5h" value="SelectedReadings" />
+              <node concept="AsIwX" id="VFfRMaHfp6" role="2Z$kEI">
+                <node concept="AsIwU" id="VFfRMaHfp7" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaHfoZ" resolve="uniqueReadings" />
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfpa" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="aliasedReadings" />
+              <node concept="fooMJ" id="VFfRMaHfpb" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfpf" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfpg" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfp5" resolve="SelectedReadings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfpi" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfpj" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfpk" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1$e" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfpl" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="mixedReadings" />
+              <node concept="fooMJ" id="VFfRMaHfpm" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfpq" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfpr" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfp2" resolve="repeatedReadings" />
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRMaHfpt" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfpx" role="fooMH">
+                  <node concept="AsIwU" id="VFfRMaHfpy" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRMaHfoZ" resolve="uniqueReadings" />
+                  </node>
+                </node>
+                <node concept="7CXmI" id="VFfRMaHfp$" role="lGtFl">
+                  <node concept="1TM$A" id="VFfRMaHfp_" role="7EUXB">
+                    <node concept="2PYRI3" id="VFfRMaHfpA" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:VFfRMaH1$e" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="VFfRMaHfpB" role="3w00ZY">
+              <property role="4JrGk" value="true" />
+              <property role="TrG5h" value="incomplete" />
+              <node concept="fooMJ" id="VFfRMaHfpC" role="3fR_Pr">
+                <node concept="AsIwX" id="VFfRMaHfpG" role="fooMH">
+                  <property role="AsIwZ" value="unfinishedFeature" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="7CXmI" id="VFfRMaHfpI" role="lGtFl">
+          <node concept="7OXhh" id="VFfRMaHfpJ" role="7EUXB">
+            <property role="GvXf4" value="true" />
+            <property role="G7GLP" value="true" />
           </node>
         </node>
       </node>

@@ -9087,5 +9087,246 @@
       <ref role="1YaFvo" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     </node>
   </node>
+  <node concept="18kY7G" id="VFfRMaH1yK">
+    <property role="TrG5h" value="check_ISysMLv2Usage_uniquenessConformance" />
+    <property role="3GE5qa" value="specialization" />
+    <node concept="1YaCAy" id="VFfRMaH1yL" role="1YuTPh">
+      <property role="TrG5h" value="usage" />
+      <ref role="1YaFvo" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+    </node>
+    <node concept="3clFbS" id="VFfRMaH1yM" role="18ibNy">
+      <node concept="3clFbJ" id="VFfRMaH1yN" role="3cqZAp">
+        <node concept="2OqwBi" id="VFfRMaH1yO" role="3clFbw">
+          <node concept="1YBJjd" id="VFfRMaH1yP" role="2Oq$k0">
+            <ref role="1YBMHb" node="VFfRMaH1yL" resolve="usage" />
+          </node>
+          <node concept="3TrcHB" id="VFfRMaH1yQ" role="2OqNvi">
+            <ref role="3TsBF5" to="5rf1:7PctyxTWsOW" resolve="isNonUnique" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="VFfRMaH1yR" role="3clFbx">
+          <node concept="1DcWWT" id="VFfRMaH1yS" role="3cqZAp">
+            <node concept="2OqwBi" id="VFfRMaH1yU" role="1DdaDG">
+              <node concept="1YBJjd" id="VFfRMaH1yV" role="2Oq$k0">
+                <ref role="1YBMHb" node="VFfRMaH1yL" resolve="usage" />
+              </node>
+              <node concept="3Tsc0h" id="VFfRMaH1yW" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:6coPuU3buuy" resolve="subsets" />
+              </node>
+            </node>
+            <node concept="3cpWsn" id="VFfRMaH1yX" role="1Duv9x">
+              <property role="TrG5h" value="ref" />
+              <node concept="3Tqbb2" id="VFfRMaH1yY" role="1tU5fm">
+                <ref role="ehGHo" to="5rf1:1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="VFfRMaH1yZ" role="2LFqv$">
+              <node concept="3cpWs8" id="VFfRMaH1z0" role="3cqZAp">
+                <node concept="3cpWsn" id="VFfRMaH1z1" role="3cpWs9">
+                  <property role="TrG5h" value="general" />
+                  <node concept="3Tqbb2" id="VFfRMaH1z2" role="1tU5fm">
+                    <ref role="ehGHo" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                  </node>
+                  <node concept="1PxgMI" id="VFfRMaH1z3" role="33vP2m">
+                    <property role="1BlNFB" value="true" />
+                    <node concept="2OqwBi" id="VFfRMaH1z4" role="1m5AlR">
+                      <node concept="37vLTw" id="VFfRMaH1z5" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRMaH1yX" resolve="ref" />
+                      </node>
+                      <node concept="2qgKlT" id="VFfRMaH1z6" role="2OqNvi">
+                        <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
+                      </node>
+                    </node>
+                    <node concept="chp4Y" id="VFfRMaH1z7" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbJ" id="VFfRMaH1z8" role="3cqZAp">
+                <node concept="1Wc70l" id="VFfRMaH1z9" role="3clFbw">
+                  <node concept="17QLQc" id="VFfRMaH1za" role="3uHU7B">
+                    <node concept="37vLTw" id="VFfRMaH1zb" role="3uHU7B">
+                      <ref role="3cqZAo" node="VFfRMaH1z1" resolve="general" />
+                    </node>
+                    <node concept="10Nm6u" id="VFfRMaH1zc" role="3uHU7w" />
+                  </node>
+                  <node concept="3fqX7Q" id="VFfRMaH1zd" role="3uHU7w">
+                    <node concept="2OqwBi" id="VFfRMaH1ze" role="3fr31v">
+                      <node concept="37vLTw" id="VFfRMaH1zf" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRMaH1z1" resolve="general" />
+                      </node>
+                      <node concept="3TrcHB" id="VFfRMaH1zg" role="2OqNvi">
+                        <ref role="3TsBF5" to="5rf1:7PctyxTWsOW" resolve="isNonUnique" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="VFfRMaH1zh" role="3clFbx">
+                  <node concept="2MkqsV" id="VFfRMaH1zi" role="3cqZAp">
+                    <node concept="Xl_RD" id="VFfRMaH1zj" role="2MkJ7o">
+                      <property role="Xl_RC" value="[usage-uniqueness] A nonunique feature cannot subset a unique feature; remove nonunique or make the general feature nonunique." />
+                    </node>
+                    <node concept="37vLTw" id="VFfRMaH1zk" role="1urrMF">
+                      <ref role="3cqZAo" node="VFfRMaH1yX" resolve="ref" />
+                    </node>
+                    <node concept="AMVWg" id="VFfRMaH1zl" role="lGtFl">
+                      <property role="TrG5h" value="usage_subsets_uniqueness" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1DcWWT" id="VFfRMaH1zm" role="3cqZAp">
+            <node concept="2OqwBi" id="VFfRMaH1zo" role="1DdaDG">
+              <node concept="1YBJjd" id="VFfRMaH1zp" role="2Oq$k0">
+                <ref role="1YBMHb" node="VFfRMaH1yL" resolve="usage" />
+              </node>
+              <node concept="3Tsc0h" id="VFfRMaH1zq" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:6coPuU3buuz" resolve="redefines" />
+              </node>
+            </node>
+            <node concept="3cpWsn" id="VFfRMaH1zr" role="1Duv9x">
+              <property role="TrG5h" value="ref" />
+              <node concept="3Tqbb2" id="VFfRMaH1zs" role="1tU5fm">
+                <ref role="ehGHo" to="5rf1:1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="VFfRMaH1zt" role="2LFqv$">
+              <node concept="3cpWs8" id="VFfRMaH1zu" role="3cqZAp">
+                <node concept="3cpWsn" id="VFfRMaH1zv" role="3cpWs9">
+                  <property role="TrG5h" value="general" />
+                  <node concept="3Tqbb2" id="VFfRMaH1zw" role="1tU5fm">
+                    <ref role="ehGHo" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                  </node>
+                  <node concept="1PxgMI" id="VFfRMaH1zx" role="33vP2m">
+                    <property role="1BlNFB" value="true" />
+                    <node concept="2OqwBi" id="VFfRMaH1zy" role="1m5AlR">
+                      <node concept="37vLTw" id="VFfRMaH1zz" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRMaH1zr" resolve="ref" />
+                      </node>
+                      <node concept="2qgKlT" id="VFfRMaH1z$" role="2OqNvi">
+                        <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
+                      </node>
+                    </node>
+                    <node concept="chp4Y" id="VFfRMaH1z_" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbJ" id="VFfRMaH1zA" role="3cqZAp">
+                <node concept="1Wc70l" id="VFfRMaH1zB" role="3clFbw">
+                  <node concept="17QLQc" id="VFfRMaH1zC" role="3uHU7B">
+                    <node concept="37vLTw" id="VFfRMaH1zD" role="3uHU7B">
+                      <ref role="3cqZAo" node="VFfRMaH1zv" resolve="general" />
+                    </node>
+                    <node concept="10Nm6u" id="VFfRMaH1zE" role="3uHU7w" />
+                  </node>
+                  <node concept="3fqX7Q" id="VFfRMaH1zF" role="3uHU7w">
+                    <node concept="2OqwBi" id="VFfRMaH1zG" role="3fr31v">
+                      <node concept="37vLTw" id="VFfRMaH1zH" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRMaH1zv" resolve="general" />
+                      </node>
+                      <node concept="3TrcHB" id="VFfRMaH1zI" role="2OqNvi">
+                        <ref role="3TsBF5" to="5rf1:7PctyxTWsOW" resolve="isNonUnique" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="VFfRMaH1zJ" role="3clFbx">
+                  <node concept="2MkqsV" id="VFfRMaH1zK" role="3cqZAp">
+                    <node concept="Xl_RD" id="VFfRMaH1zL" role="2MkJ7o">
+                      <property role="Xl_RC" value="[usage-uniqueness] A nonunique feature cannot redefine a unique feature; remove nonunique or make the general feature nonunique." />
+                    </node>
+                    <node concept="37vLTw" id="VFfRMaH1zM" role="1urrMF">
+                      <ref role="3cqZAo" node="VFfRMaH1zr" resolve="ref" />
+                    </node>
+                    <node concept="AMVWg" id="VFfRMaH1zN" role="lGtFl">
+                      <property role="TrG5h" value="usage_redefines_uniqueness" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1DcWWT" id="VFfRMaH1zO" role="3cqZAp">
+            <node concept="2OqwBi" id="VFfRMaH1zQ" role="1DdaDG">
+              <node concept="1YBJjd" id="VFfRMaH1zR" role="2Oq$k0">
+                <ref role="1YBMHb" node="VFfRMaH1yL" resolve="usage" />
+              </node>
+              <node concept="3Tsc0h" id="VFfRMaH1zS" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:3$z5ynQZkHY" resolve="references" />
+              </node>
+            </node>
+            <node concept="3cpWsn" id="VFfRMaH1zT" role="1Duv9x">
+              <property role="TrG5h" value="ref" />
+              <node concept="3Tqbb2" id="VFfRMaH1zU" role="1tU5fm">
+                <ref role="ehGHo" to="5rf1:1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="VFfRMaH1zV" role="2LFqv$">
+              <node concept="3cpWs8" id="VFfRMaH1zW" role="3cqZAp">
+                <node concept="3cpWsn" id="VFfRMaH1zX" role="3cpWs9">
+                  <property role="TrG5h" value="general" />
+                  <node concept="3Tqbb2" id="VFfRMaH1zY" role="1tU5fm">
+                    <ref role="ehGHo" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                  </node>
+                  <node concept="1PxgMI" id="VFfRMaH1zZ" role="33vP2m">
+                    <property role="1BlNFB" value="true" />
+                    <node concept="2OqwBi" id="VFfRMaH1$0" role="1m5AlR">
+                      <node concept="37vLTw" id="VFfRMaH1$1" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRMaH1zT" resolve="ref" />
+                      </node>
+                      <node concept="2qgKlT" id="VFfRMaH1$2" role="2OqNvi">
+                        <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
+                      </node>
+                    </node>
+                    <node concept="chp4Y" id="VFfRMaH1$3" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbJ" id="VFfRMaH1$4" role="3cqZAp">
+                <node concept="1Wc70l" id="VFfRMaH1$5" role="3clFbw">
+                  <node concept="17QLQc" id="VFfRMaH1$6" role="3uHU7B">
+                    <node concept="37vLTw" id="VFfRMaH1$7" role="3uHU7B">
+                      <ref role="3cqZAo" node="VFfRMaH1zX" resolve="general" />
+                    </node>
+                    <node concept="10Nm6u" id="VFfRMaH1$8" role="3uHU7w" />
+                  </node>
+                  <node concept="3fqX7Q" id="VFfRMaH1$9" role="3uHU7w">
+                    <node concept="2OqwBi" id="VFfRMaH1$a" role="3fr31v">
+                      <node concept="37vLTw" id="VFfRMaH1$b" role="2Oq$k0">
+                        <ref role="3cqZAo" node="VFfRMaH1zX" resolve="general" />
+                      </node>
+                      <node concept="3TrcHB" id="VFfRMaH1$c" role="2OqNvi">
+                        <ref role="3TsBF5" to="5rf1:7PctyxTWsOW" resolve="isNonUnique" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="VFfRMaH1$d" role="3clFbx">
+                  <node concept="2MkqsV" id="VFfRMaH1$e" role="3cqZAp">
+                    <node concept="Xl_RD" id="VFfRMaH1$f" role="2MkJ7o">
+                      <property role="Xl_RC" value="[usage-uniqueness] A nonunique feature cannot reference-subset a unique feature; remove nonunique or make the general feature nonunique." />
+                    </node>
+                    <node concept="37vLTw" id="VFfRMaH1$g" role="1urrMF">
+                      <ref role="3cqZAo" node="VFfRMaH1zT" resolve="ref" />
+                    </node>
+                    <node concept="AMVWg" id="VFfRMaH1$h" role="lGtFl">
+                      <property role="TrG5h" value="usage_references_uniqueness" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

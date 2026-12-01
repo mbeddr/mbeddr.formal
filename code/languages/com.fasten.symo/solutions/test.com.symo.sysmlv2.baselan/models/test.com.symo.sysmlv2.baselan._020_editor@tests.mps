@@ -222,6 +222,8 @@
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="9028721269187661116" name="isNonUnique" index="4JrGk" />
+        <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
         <property id="4117158836588424511" name="portionKind" index="3b_rGq" />
         <property id="4117158836588424507" name="isVariant" index="3b_rGu" />
@@ -12548,6 +12550,249 @@
         <node concept="3iKlGA" id="VFfRM5PglB" role="3iKnsn">
           <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRMaHfqi">
+    <property role="TrG5h" value="_723_Collections_AttributeOrdered" />
+    <property role="3YCmrE" value="Enter ordered on an attribute collection without changing its name." />
+    <node concept="1qefOq" id="VFfRMaHfqj" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRMaHfqk" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfql" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8EhU9" id="VFfRMaHfqm" role="3w00ZY">
+            <property role="TrG5h" value="readings" />
+            <node concept="LIFWc" id="VFfRMaHfqn" role="lGtFl">
+              <property role="LIFWd" value="Constant_mg3szj_z0a1a" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+              <property role="ZRATv" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRMaHfqo" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRMaHfqp" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfqq" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8EhU9" id="VFfRMaHfqr" role="3w00ZY">
+            <property role="4JrGu" value="true" />
+            <property role="TrG5h" value="readings" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRMaHfqs" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRMaHfqt" role="3cqZAp">
+        <property role="2TTd_B" value="ordered" />
+      </node>
+      <node concept="2HxZob" id="VFfRMaHfqu" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRMaHfqv" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRMaHfqw">
+    <property role="TrG5h" value="_724_Collections_AttributeNonuniqueAfterOrdered" />
+    <property role="3YCmrE" value="Enter nonunique after ordered and retain both modifiers." />
+    <node concept="1qefOq" id="VFfRMaHfqx" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRMaHfqy" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfqz" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8EhU9" id="VFfRMaHfq$" role="3w00ZY">
+            <property role="4JrGu" value="true" />
+            <property role="TrG5h" value="readings" />
+            <node concept="LIFWc" id="VFfRMaHfq_" role="lGtFl">
+              <property role="LIFWd" value="flag_isOrdered" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="7" />
+              <property role="p6zMs" value="7" />
+              <property role="ZRATv" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRMaHfqA" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRMaHfqB" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfqC" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8EhU9" id="VFfRMaHfqD" role="3w00ZY">
+            <property role="4JrGu" value="true" />
+            <property role="4JrGk" value="true" />
+            <property role="TrG5h" value="readings" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRMaHfqE" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRMaHfqF" role="3cqZAp">
+        <property role="2TTd_B" value="nonunique" />
+      </node>
+      <node concept="2HxZob" id="VFfRMaHfqG" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRMaHfqH" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRMaHfqI">
+    <property role="TrG5h" value="_725_Collections_ReferenceOrderedBeforeNonunique" />
+    <property role="3YCmrE" value="Enter ordered before an existing nonunique modifier on a reference usage." />
+    <node concept="1qefOq" id="VFfRMaHfqJ" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRMaHfqK" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfqL" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="35c6Nh" id="VFfRMaHfqM" role="3w00ZY">
+            <property role="4JrGk" value="true" />
+            <property role="TrG5h" value="readings" />
+            <node concept="LIFWc" id="VFfRMaHfqN" role="lGtFl">
+              <property role="LIFWd" value="flag_isNonUnique" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+              <property role="ZRATv" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRMaHfqO" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRMaHfqP" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfqQ" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="35c6Nh" id="VFfRMaHfqR" role="3w00ZY">
+            <property role="4JrGu" value="true" />
+            <property role="4JrGk" value="true" />
+            <property role="TrG5h" value="readings" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRMaHfqS" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRMaHfqT" role="3cqZAp">
+        <property role="2TTd_B" value="ordered" />
+      </node>
+      <node concept="2HxZob" id="VFfRMaHfqU" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRMaHfqV" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRMaHfqW">
+    <property role="TrG5h" value="_726_Collections_PartNonunique" />
+    <property role="3YCmrE" value="Enter nonunique on a part usage." />
+    <node concept="1qefOq" id="VFfRMaHfqX" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRMaHfqY" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfqZ" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8GF0z" id="VFfRMaHfr0" role="3w00ZY">
+            <property role="TrG5h" value="readings" />
+            <node concept="LIFWc" id="VFfRMaHfr1" role="lGtFl">
+              <property role="LIFWd" value="Constant_bu76z7_fb0a" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+              <property role="ZRATv" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRMaHfr2" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRMaHfr3" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfr4" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8GF0z" id="VFfRMaHfr5" role="3w00ZY">
+            <property role="4JrGk" value="true" />
+            <property role="TrG5h" value="readings" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRMaHfr6" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRMaHfr7" role="3cqZAp">
+        <property role="2TTd_B" value="nonunique" />
+      </node>
+      <node concept="2HxZob" id="VFfRMaHfr8" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRMaHfr9" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRMaHfra">
+    <property role="TrG5h" value="_727_Collections_RepeatedSequenceEntry" />
+    <property role="3YCmrE" value="Entering a repeated reading retains all three entries in their original positions." />
+    <node concept="1qefOq" id="VFfRMaHfrb" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRMaHfrc" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfrd" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8EhU9" id="VFfRMaHfre" role="3w00ZY">
+            <property role="4JrGu" value="true" />
+            <property role="4JrGk" value="true" />
+            <property role="TrG5h" value="readings" />
+            <node concept="2KBPFl" id="VFfRMaHfrf" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRMaHfrg" role="2KBPFg">
+                <property role="1_WVXG" value="120" />
+              </node>
+              <node concept="1_WVX6" id="VFfRMaHfrh" role="2KBPFg">
+                <property role="1_WVXG" value="80" />
+              </node>
+              <node concept="1_WVX6" id="VFfRMaHfri" role="2KBPFg">
+                <node concept="LIFWc" id="VFfRMaHfrj" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="0" />
+                  <property role="p6zMs" value="0" />
+                  <property role="ZRATv" value="false" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRMaHfrk" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRMaHfrl" role="1qenE9">
+        <property role="TrG5h" value="CollectionEditor" />
+        <node concept="3ZUotO" id="VFfRMaHfrm" role="2h0jOs">
+          <property role="TrG5h" value="Drone" />
+          <node concept="8EhU9" id="VFfRMaHfrn" role="3w00ZY">
+            <property role="4JrGu" value="true" />
+            <property role="4JrGk" value="true" />
+            <property role="TrG5h" value="readings" />
+            <node concept="2KBPFl" id="VFfRMaHfro" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRMaHfrp" role="2KBPFg">
+                <property role="1_WVXG" value="120" />
+              </node>
+              <node concept="1_WVX6" id="VFfRMaHfrq" role="2KBPFg">
+                <property role="1_WVXG" value="80" />
+              </node>
+              <node concept="1_WVX6" id="VFfRMaHfrr" role="2KBPFg">
+                <property role="1_WVXG" value="120" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRMaHfrs" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRMaHfrt" role="3cqZAp">
+        <property role="2TTd_B" value="120" />
       </node>
     </node>
   </node>
