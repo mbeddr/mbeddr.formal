@@ -3076,6 +3076,9 @@
     <node concept="PrWs8" id="1GUTkSkmQB$" role="PzmwI">
       <ref role="PrY4T" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
     </node>
+    <node concept="PrWs8" id="VFfRM1OWLd" role="PzmwI">
+      <ref role="PrY4T" node="VFfRM1OWL6" resolve="ISysMLv2MeasurementReference" />
+    </node>
   </node>
   <node concept="PlHQZ" id="1GUTkSkmQBy">
     <property role="EcuMT" value="1962132711185017314" />
@@ -3850,7 +3853,7 @@
       <property role="20kJfa" value="measurementReference" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
+      <ref role="20lvS9" node="VFfRM1OWL6" resolve="ISysMLv2MeasurementReference" />
     </node>
     <node concept="PrWs8" id="cHHaqKWWUS" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
@@ -4070,6 +4073,62 @@
     <property role="34LRSv" value="-" />
     <property role="3GE5qa" value="expressions.unary" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
+  </node>
+  <node concept="PlHQZ" id="VFfRM1OWL6">
+    <property role="EcuMT" value="1075022740044631110" />
+    <property role="TrG5h" value="ISysMLv2MeasurementReference" />
+    <property role="3GE5qa" value="expressions.quantities" />
+    <property role="R4oN_" value="A simple or compound scalar measurement reference." />
+  </node>
+  <node concept="1TIwiD" id="VFfRM1OWLk">
+    <property role="EcuMT" value="1075022740044631124" />
+    <property role="TrG5h" value="SysMLv2ConditionalExpression" />
+    <property role="34LRSv" value="if" />
+    <property role="R4oN_" value="Conditional value: if condition ? thenValue else elseValue." />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="VFfRM1OWLm" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="VFfRM1OWLr" role="1TKVEi">
+      <property role="IQ2ns" value="1075022740044631131" />
+      <property role="20kJfa" value="condition" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="VFfRM1OWLy" role="1TKVEi">
+      <property role="IQ2ns" value="1075022740044631138" />
+      <property role="20kJfa" value="thenValue" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="VFfRM1OWMb" role="1TKVEi">
+      <property role="IQ2ns" value="1075022740044631179" />
+      <property role="20kJfa" value="elseValue" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="VFfRM1OWLl">
+    <property role="EcuMT" value="1075022740044631125" />
+    <property role="TrG5h" value="SysMLv2MeasurementReferenceExpression" />
+    <property role="34LRSv" value="unit expression" />
+    <property role="R4oN_" value="A compound unit expression, for example metre / second." />
+    <property role="3GE5qa" value="expressions.quantities" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="VFfRM1OWLn" role="PzmwI">
+      <ref role="PrY4T" node="VFfRM1OWL6" resolve="ISysMLv2MeasurementReference" />
+    </node>
+    <node concept="1TJgyj" id="VFfRM1OWMi" role="1TKVEi">
+      <property role="IQ2ns" value="1075022740044631186" />
+      <property role="20kJfa" value="expression" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
   </node>
 </model>
 

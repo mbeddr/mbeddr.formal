@@ -129,6 +129,11 @@
       <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
       <concept id="4544097993703497186" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingUsage" flags="ng" index="2cjfNI" />
       <concept id="4544097993703497187" name="com.symo.sysmlv2.baselan.structure.SysMLv2AllocationUsage" flags="ng" index="2cjfNJ" />
+      <concept id="1075022740044631124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConditionalExpression" flags="ng" index="2fefcC">
+        <child id="1075022740044631138" name="thenValue" index="2fefcu" />
+        <child id="1075022740044631131" name="condition" index="2fefcB" />
+        <child id="1075022740044631179" name="elseValue" index="2feffR" />
+      </concept>
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
       </concept>
@@ -12100,6 +12105,237 @@
         <node concept="pLAjd" id="VFfRM1EpK7" role="yd6KS">
           <property role="pLAjf" value="VK_ENTER" />
           <property role="3hacHL" value="5SFo3Mf0QpD/replace_all" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRM2UyiO">
+    <property role="TrG5h" value="_716_Conditional_Create" />
+    <node concept="1qefOq" id="VFfRM2UyiP" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRM2UyiQ" role="1qenE9">
+        <property role="TrG5h" value="ConditionalEditor" />
+        <node concept="3Z9vzX" id="VFfRM2UyiR" role="2h0jOs">
+          <property role="TrG5h" value="ConditionalEditor" />
+          <node concept="8EhU9" id="VFfRM2UyiS" role="3Z9vGx">
+            <property role="TrG5h" value="value" />
+            <node concept="1_WVX6" id="VFfRM2UyiT" role="2gbwqI">
+              <property role="1_WVXG" value="" />
+              <node concept="LIFWc" id="VFfRM2UyiU" role="lGtFl">
+                <property role="LIFWd" value="property_value" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+                <property role="ZRATv" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="VFfRM2UyiV" role="lGtFl">
+          <property role="TrG5h" value="expectedConditionalEditor" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRM2UyiW" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRM2UyiX" role="1qenE9">
+        <property role="TrG5h" value="ConditionalEditor" />
+        <node concept="3Z9vzX" id="VFfRM2UyiY" role="2h0jOs">
+          <property role="TrG5h" value="ConditionalEditor" />
+          <node concept="8EhU9" id="VFfRM2UyiZ" role="3Z9vGx">
+            <property role="TrG5h" value="value" />
+            <node concept="2fefcC" id="VFfRM2Uyj0" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRM2Uyj1" role="2fefcB">
+                <property role="1_WVXG" value="true" />
+              </node>
+              <node concept="1_WVX6" id="VFfRM2Uyj2" role="2fefcu">
+                <property role="1_WVXG" value="1" />
+              </node>
+              <node concept="1_WVX6" id="VFfRM2Uyj3" role="2feffR">
+                <property role="1_WVXG" value="2" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="VFfRM2Uyj4" role="lGtFl">
+          <property role="TrG5h" value="expectedConditionalEditor" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRM4hQeM" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRM4hQeN" role="3cqZAp">
+        <property role="2TTd_B" value="if " />
+      </node>
+      <node concept="2TK7Tu" id="VFfRM4hQeO" role="3cqZAp">
+        <property role="2TTd_B" value="true" />
+      </node>
+      <node concept="yd1bK" id="VFfRM4hQeP" role="3cqZAp">
+        <node concept="pLAjd" id="VFfRM4hQeQ" role="yd6KS">
+          <property role="pLAjf" value="VK_TAB" />
+        </node>
+      </node>
+      <node concept="2TK7Tu" id="VFfRM4hQeR" role="3cqZAp">
+        <property role="2TTd_B" value="1" />
+      </node>
+      <node concept="yd1bK" id="VFfRM4hQeS" role="3cqZAp">
+        <node concept="pLAjd" id="VFfRM4hQeT" role="yd6KS">
+          <property role="pLAjf" value="VK_TAB" />
+        </node>
+      </node>
+      <node concept="2TK7Tu" id="VFfRM4hQeU" role="3cqZAp">
+        <property role="2TTd_B" value="2" />
+      </node>
+      <node concept="yd1bK" id="VFfRM4hQeV" role="3cqZAp">
+        <node concept="pLAjd" id="VFfRM4hQeW" role="yd6KS">
+          <property role="pLAjf" value="VK_ESCAPE" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRM2Uyj9">
+    <property role="TrG5h" value="_717_Conditional_ThenArithmetic" />
+    <node concept="1qefOq" id="VFfRM2Uyja" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRM2Uyjb" role="1qenE9">
+        <property role="TrG5h" value="ConditionalEditor" />
+        <node concept="3Z9vzX" id="VFfRM2Uyjc" role="2h0jOs">
+          <property role="TrG5h" value="ConditionalEditor" />
+          <node concept="8EhU9" id="VFfRM2Uyjd" role="3Z9vGx">
+            <property role="TrG5h" value="value" />
+            <node concept="2fefcC" id="VFfRM2Uyje" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRM2Uyjf" role="2fefcB">
+                <property role="1_WVXG" value="true" />
+              </node>
+              <node concept="1_WVX6" id="VFfRM2Uyjg" role="2fefcu">
+                <property role="1_WVXG" value="1" />
+                <node concept="LIFWc" id="VFfRM2Uyjh" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="1" />
+                  <property role="p6zMs" value="1" />
+                  <property role="ZRATv" value="true" />
+                </node>
+              </node>
+              <node concept="1_WVX6" id="VFfRM2Uyji" role="2feffR">
+                <property role="1_WVXG" value="2" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="VFfRM2Uyjj" role="lGtFl">
+          <property role="TrG5h" value="expectedConditionalEditor" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRM2Uyjk" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRM2Uyjl" role="1qenE9">
+        <property role="TrG5h" value="ConditionalEditor" />
+        <node concept="3Z9vzX" id="VFfRM2Uyjm" role="2h0jOs">
+          <property role="TrG5h" value="ConditionalEditor" />
+          <node concept="8EhU9" id="VFfRM2Uyjn" role="3Z9vGx">
+            <property role="TrG5h" value="value" />
+            <node concept="2fefcC" id="VFfRM2Uyjo" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRM2Uyjp" role="2fefcB">
+                <property role="1_WVXG" value="true" />
+              </node>
+              <node concept="vHuiE" id="VFfRM2Uyjq" role="2fefcu">
+                <node concept="1_WVX6" id="VFfRM2Uyjr" role="i2xD8">
+                  <property role="1_WVXG" value="1" />
+                </node>
+                <node concept="1_WVX6" id="VFfRM2Uyjs" role="i2xDf">
+                  <property role="1_WVXG" value="3" />
+                </node>
+              </node>
+              <node concept="1_WVX6" id="VFfRM2Uyjt" role="2feffR">
+                <property role="1_WVXG" value="2" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="VFfRM2Uyju" role="lGtFl">
+          <property role="TrG5h" value="expectedConditionalEditor" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRM2Uyjv" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRM2Uyjw" role="3cqZAp">
+        <property role="2TTd_B" value=" + 3 " />
+      </node>
+      <node concept="yd1bK" id="VFfRM2Uyjx" role="3cqZAp">
+        <node concept="pLAjd" id="VFfRM2Uyjy" role="yd6KS">
+          <property role="pLAjf" value="VK_ESCAPE" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRM2Uyjz">
+    <property role="TrG5h" value="_718_Conditional_ElseArithmetic" />
+    <node concept="1qefOq" id="VFfRM2Uyj$" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRM2Uyj_" role="1qenE9">
+        <property role="TrG5h" value="ConditionalEditor" />
+        <node concept="3Z9vzX" id="VFfRM2UyjA" role="2h0jOs">
+          <property role="TrG5h" value="ConditionalEditor" />
+          <node concept="8EhU9" id="VFfRM2UyjB" role="3Z9vGx">
+            <property role="TrG5h" value="value" />
+            <node concept="2fefcC" id="VFfRM2UyjC" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRM2UyjD" role="2fefcB">
+                <property role="1_WVXG" value="true" />
+              </node>
+              <node concept="1_WVX6" id="VFfRM2UyjE" role="2fefcu">
+                <property role="1_WVXG" value="1" />
+              </node>
+              <node concept="1_WVX6" id="VFfRM2UyjF" role="2feffR">
+                <property role="1_WVXG" value="2" />
+                <node concept="LIFWc" id="VFfRM2UyjG" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="1" />
+                  <property role="p6zMs" value="1" />
+                  <property role="ZRATv" value="true" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="VFfRM2UyjH" role="lGtFl">
+          <property role="TrG5h" value="expectedConditionalEditor" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRM2UyjI" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRM2UyjJ" role="1qenE9">
+        <property role="TrG5h" value="ConditionalEditor" />
+        <node concept="3Z9vzX" id="VFfRM2UyjK" role="2h0jOs">
+          <property role="TrG5h" value="ConditionalEditor" />
+          <node concept="8EhU9" id="VFfRM2UyjL" role="3Z9vGx">
+            <property role="TrG5h" value="value" />
+            <node concept="2fefcC" id="VFfRM2UyjM" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRM2UyjN" role="2fefcB">
+                <property role="1_WVXG" value="true" />
+              </node>
+              <node concept="1_WVX6" id="VFfRM2UyjO" role="2fefcu">
+                <property role="1_WVXG" value="1" />
+              </node>
+              <node concept="hDUWR" id="VFfRM2UyjP" role="2feffR">
+                <node concept="1_WVX6" id="VFfRM2UyjQ" role="i2xD8">
+                  <property role="1_WVXG" value="2" />
+                </node>
+                <node concept="1_WVX6" id="VFfRM2UyjR" role="i2xDf">
+                  <property role="1_WVXG" value="3" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="VFfRM2UyjS" role="lGtFl">
+          <property role="TrG5h" value="expectedConditionalEditor" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRM2UyjT" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRM2UyjU" role="3cqZAp">
+        <property role="2TTd_B" value=" * 3 " />
+      </node>
+      <node concept="yd1bK" id="VFfRM2UyjV" role="3cqZAp">
+        <node concept="pLAjd" id="VFfRM2UyjW" role="yd6KS">
+          <property role="pLAjf" value="VK_ESCAPE" />
         </node>
       </node>
     </node>

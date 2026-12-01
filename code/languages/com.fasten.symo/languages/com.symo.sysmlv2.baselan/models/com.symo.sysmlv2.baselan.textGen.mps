@@ -31206,5 +31206,71 @@
       </node>
     </node>
   </node>
+  <node concept="WtQ9Q" id="VFfRM1RWlw">
+    <property role="TrG5h" value="SysMLv2ConditionalExpression_TextGen" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="WuzLi" to="5rf1:VFfRM1OWLk" resolve="SysMLv2ConditionalExpression" />
+    <node concept="11bSqf" id="VFfRM1RWlx" role="11c4hB">
+      <node concept="3clFbS" id="VFfRM1RWly" role="2VODD2">
+        <node concept="lc7rE" id="VFfRM1RWlz" role="3cqZAp">
+          <node concept="la8eA" id="VFfRM1RWl$" role="lcghm">
+            <property role="lacIc" value="(if " />
+          </node>
+          <node concept="l9hG8" id="VFfRM1RWl_" role="lcghm">
+            <node concept="2OqwBi" id="VFfRM1RWlA" role="lb14g">
+              <node concept="117lpO" id="VFfRM1RWlB" role="2Oq$k0" />
+              <node concept="3TrEf2" id="VFfRM1RWlC" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:VFfRM1OWLr" resolve="condition" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="VFfRM1RWlD" role="lcghm">
+            <property role="lacIc" value=" ? " />
+          </node>
+          <node concept="l9hG8" id="VFfRM1RWlE" role="lcghm">
+            <node concept="2OqwBi" id="VFfRM1RWlF" role="lb14g">
+              <node concept="117lpO" id="VFfRM1RWlG" role="2Oq$k0" />
+              <node concept="3TrEf2" id="VFfRM1RWlH" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:VFfRM1OWLy" resolve="thenValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="VFfRM1RWlI" role="lcghm">
+            <property role="lacIc" value=" else " />
+          </node>
+          <node concept="l9hG8" id="VFfRM1RWlJ" role="lcghm">
+            <node concept="2OqwBi" id="VFfRM1RWlK" role="lb14g">
+              <node concept="117lpO" id="VFfRM1RWlL" role="2Oq$k0" />
+              <node concept="3TrEf2" id="VFfRM1RWlM" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:VFfRM1OWMb" resolve="elseValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="VFfRM1RWlN" role="lcghm">
+            <property role="lacIc" value=")" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="WtQ9Q" id="VFfRM1RWmf">
+    <property role="TrG5h" value="SysMLv2MeasurementReferenceExpression_TextGen" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="WuzLi" to="5rf1:VFfRM1OWLl" resolve="SysMLv2MeasurementReferenceExpression" />
+    <node concept="11bSqf" id="VFfRM1RWmg" role="11c4hB">
+      <node concept="3clFbS" id="VFfRM1RWmh" role="2VODD2">
+        <node concept="lc7rE" id="VFfRM1RWmi" role="3cqZAp">
+          <node concept="l9hG8" id="VFfRM1RWmj" role="lcghm">
+            <node concept="2OqwBi" id="VFfRM1RWmk" role="lb14g">
+              <node concept="117lpO" id="VFfRM1RWml" role="2Oq$k0" />
+              <node concept="3TrEf2" id="VFfRM1RWmm" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:VFfRM1OWMi" resolve="expression" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

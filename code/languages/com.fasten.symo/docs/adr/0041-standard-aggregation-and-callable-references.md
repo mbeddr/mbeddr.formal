@@ -42,8 +42,8 @@ parenthesized canonical form. No operator property or second binary TextGen is
 introduced.
 
 Normalization only unwraps an unadorned parenthesized group, preserving quantity
-suffixes and their unit references. Explicit unit-bearing addition retains its
-complete-text fallback pending unit-aware arithmetic support.
+suffixes and their unit references. Explicit unit-bearing addition is supported
+by the later [F1 quantity extension](0044-conditional-values-and-f1-quantity-arithmetic.md).
 
 Project `ControlFunctions::reduce` with its standard collection input and
 two-input, single-result reducer signature. Reuse qualified calculation calls

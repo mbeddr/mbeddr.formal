@@ -8920,5 +8920,93 @@
       <ref role="1YaFvo" to="5rf1:1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
     </node>
   </node>
+  <node concept="18kY7G" id="VFfRM1RWjA">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2ConditionalExpression_contract" />
+    <node concept="3clFbS" id="VFfRM1RWjB" role="18ibNy">
+      <node concept="3cpWs8" id="VFfRM1RWjC" role="3cqZAp">
+        <node concept="3cpWsn" id="VFfRM1RWjD" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="VFfRM1RWjE" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:VFfRM1Pfqd" resolve="ConditionalExpressions" />
+            <ref role="37wK5l" to="5wt7:VFfRM1Psp$" resolve="problem" />
+            <node concept="1YBJjd" id="VFfRM1RWjF" role="37wK5m">
+              <ref role="1YBMHb" node="VFfRM1RWjQ" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="VFfRM1RWjG" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="VFfRM1RWjH" role="3cqZAp">
+        <node concept="3y3z36" id="VFfRM1RWjI" role="3clFbw">
+          <node concept="37vLTw" id="VFfRM1RWjJ" role="3uHU7B">
+            <ref role="3cqZAo" node="VFfRM1RWjD" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="VFfRM1RWjK" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="VFfRM1RWjL" role="3clFbx">
+          <node concept="2MkqsV" id="VFfRM1RWjM" role="3cqZAp">
+            <node concept="37vLTw" id="VFfRM1RWjN" role="2MkJ7o">
+              <ref role="3cqZAo" node="VFfRM1RWjD" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="VFfRM1RWjO" role="1urrMF">
+              <ref role="1YBMHb" node="VFfRM1RWjQ" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="VFfRM1RWjP" role="lGtFl">
+              <property role="TrG5h" value="conditionalProblem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="VFfRM1RWjQ" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:VFfRM1OWLk" resolve="SysMLv2ConditionalExpression" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="VFfRM1RWjW">
+    <property role="3GE5qa" value="behavior" />
+    <property role="TrG5h" value="check_SysMLv2MeasurementReferenceExpression_contract" />
+    <node concept="3clFbS" id="VFfRM1RWjX" role="18ibNy">
+      <node concept="3cpWs8" id="VFfRM1RWjY" role="3cqZAp">
+        <node concept="3cpWsn" id="VFfRM1RWjZ" role="3cpWs9">
+          <property role="TrG5h" value="p" />
+          <node concept="2YIFZM" id="VFfRM1RWk0" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:VFfRM1OWN8" resolve="QuantityExpressions" />
+            <ref role="37wK5l" to="5wt7:VFfRM1Pe0F" resolve="measurementProblem" />
+            <node concept="1YBJjd" id="VFfRM1RWk1" role="37wK5m">
+              <ref role="1YBMHb" node="VFfRM1RWkc" resolve="call" />
+            </node>
+          </node>
+          <node concept="17QB3L" id="VFfRM1RWk2" role="1tU5fm" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="VFfRM1RWk3" role="3cqZAp">
+        <node concept="3y3z36" id="VFfRM1RWk4" role="3clFbw">
+          <node concept="37vLTw" id="VFfRM1RWk5" role="3uHU7B">
+            <ref role="3cqZAo" node="VFfRM1RWjZ" resolve="p" />
+          </node>
+          <node concept="10Nm6u" id="VFfRM1RWk6" role="3uHU7w" />
+        </node>
+        <node concept="3clFbS" id="VFfRM1RWk7" role="3clFbx">
+          <node concept="2MkqsV" id="VFfRM1RWk8" role="3cqZAp">
+            <node concept="37vLTw" id="VFfRM1RWk9" role="2MkJ7o">
+              <ref role="3cqZAo" node="VFfRM1RWjZ" resolve="p" />
+            </node>
+            <node concept="1YBJjd" id="VFfRM1RWka" role="1urrMF">
+              <ref role="1YBMHb" node="VFfRM1RWkc" resolve="call" />
+            </node>
+            <node concept="AMVWg" id="VFfRM1RWkb" role="lGtFl">
+              <property role="TrG5h" value="measurementExpressionProblem" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="VFfRM1RWkc" role="1YuTPh">
+      <property role="TrG5h" value="call" />
+      <ref role="1YaFvo" to="5rf1:VFfRM1OWLl" resolve="SysMLv2MeasurementReferenceExpression" />
+    </node>
+  </node>
 </model>
 

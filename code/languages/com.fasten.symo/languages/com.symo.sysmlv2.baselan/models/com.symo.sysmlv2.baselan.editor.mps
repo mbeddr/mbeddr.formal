@@ -15923,5 +15923,42 @@
       </node>
     </node>
   </node>
+  <node concept="24kQdi" id="VFfRM1RWkO">
+    <property role="TrG5h" value="SysMLv2ConditionalExpression_Editor" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1XX52x" to="5rf1:VFfRM1OWLk" resolve="SysMLv2ConditionalExpression" />
+    <node concept="3EZMnI" id="VFfRM3PPl$" role="2wV5jI">
+      <node concept="3F0ifn" id="VFfRM3PPl_" role="3EZMnx">
+        <property role="3F0ifm" value="if" />
+      </node>
+      <node concept="3F1sOY" id="VFfRM3PPlA" role="3EZMnx">
+        <property role="1cu_pB" value="gtguBGO/firstEditableCell" />
+        <ref role="1NtTu8" to="5rf1:VFfRM1OWLr" resolve="condition" />
+      </node>
+      <node concept="3F0ifn" id="VFfRM3PPlB" role="3EZMnx">
+        <property role="3F0ifm" value="?" />
+      </node>
+      <node concept="3F1sOY" id="VFfRM3PPlC" role="3EZMnx">
+        <property role="1cu_pB" value="gtguBGO/firstEditableCell" />
+        <ref role="1NtTu8" to="5rf1:VFfRM1OWLy" resolve="thenValue" />
+      </node>
+      <node concept="3F0ifn" id="VFfRM3PPlD" role="3EZMnx">
+        <property role="3F0ifm" value="else" />
+      </node>
+      <node concept="3F1sOY" id="VFfRM3PPlE" role="3EZMnx">
+        <property role="1cu_pB" value="gtguBGO/firstEditableCell" />
+        <ref role="1NtTu8" to="5rf1:VFfRM1OWMb" resolve="elseValue" />
+      </node>
+      <node concept="l2Vlx" id="VFfRM3PPlF" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="24kQdi" id="VFfRM1RWlr">
+    <property role="TrG5h" value="SysMLv2MeasurementReferenceExpression_Editor" />
+    <property role="3GE5qa" value="expressions.quantities" />
+    <ref role="1XX52x" to="5rf1:VFfRM1OWLl" resolve="SysMLv2MeasurementReferenceExpression" />
+    <node concept="3F1sOY" id="VFfRM1RWls" role="2wV5jI">
+      <ref role="1NtTu8" to="5rf1:VFfRM1OWMi" resolve="expression" />
+    </node>
+  </node>
 </model>
 

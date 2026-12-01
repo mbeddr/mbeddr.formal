@@ -20,9 +20,10 @@ expression tree; TextGen uses the established parenthesized binary form.
 `ArithmeticExpressionImport` reuses the existing ANTLR expression grammar and
 recursively imports supported operands. Signed numeric literals retain their
 literal representation. Parentheses are unwrapped only when they have no
-quantity or other suffix. Arithmetic on explicit quantities retains the
-complete-text fallback pending unit-aware support; arithmetic within a quantity's
-magnitude can be represented structurally.
+quantity or other suffix. Arithmetic within a quantity's magnitude is native.
+The later [F1 quantity extension](0044-conditional-values-and-f1-quantity-arithmetic.md)
+also imports explicit quantity operands structurally and supplies bounded
+quantity-kind inference.
 
 `ArithmeticExpressions` supplies conservative scalar result types and bounds.
 Integer subtraction, multiplication and remainder produce Integer; Integer

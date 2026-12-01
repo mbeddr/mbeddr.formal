@@ -14628,8 +14628,26 @@
           </node>
           <node concept="8EhU9" id="cHHaqNrziw" role="3Z9vGx">
             <property role="TrG5h" value="mixedExpression" />
-            <node concept="3bnkR8" id="cHHaqNrzix" role="2gbwqI">
-              <property role="3bnkR9" value="2 + 3 [SI::s]" />
+            <node concept="vHuiE" id="VFfRM4qRkX" role="2gbwqI">
+              <node concept="1_WVX6" id="VFfRM4qRkY" role="i2xD8">
+                <property role="1_WVXG" value="2" />
+              </node>
+              <node concept="2NRBCj" id="VFfRM4qRkZ" role="i2xDf">
+                <node concept="1_WVX6" id="VFfRM4qRl0" role="2NRBCg">
+                  <property role="1_WVXG" value="3" />
+                </node>
+                <node concept="fooMJ" id="VFfRM4qRl1" role="2NRBCh">
+                  <node concept="AsIwX" id="VFfRM4qRl5" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4qRl6" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                    </node>
+                    <node concept="AsIwU" id="VFfRM4qRl7" role="AsIwY">
+                      <property role="27wswJ" value="true" />
+                      <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                    </node>
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -14679,7 +14697,7 @@
               <ref role="3cqZAo" node="cHHaqNrziC" resolve="content" />
             </node>
             <node concept="Xl_RD" id="cHHaqNrziR" role="37vLTx">
-              <property role="Xl_RC" value="  attribute mixedExpression = 2 + 3 [SI::s];&#10;" />
+              <property role="Xl_RC" value="  attribute mixedExpression = (2 + 3 [SI::s]);&#10;" />
             </node>
           </node>
         </node>
@@ -14803,7 +14821,7 @@
               <ref role="3cqZAo" node="cHHaqNr$sg" resolve="content" />
             </node>
             <node concept="Xl_RD" id="cHHaqNr$sv" role="37vLTx">
-              <property role="Xl_RC" value="  attribute mixedExpression = 2 + 3 [SI::s];&#10;" />
+              <property role="Xl_RC" value="  attribute mixedExpression = (2 + 3 [SI::s]);&#10;" />
             </node>
           </node>
         </node>
