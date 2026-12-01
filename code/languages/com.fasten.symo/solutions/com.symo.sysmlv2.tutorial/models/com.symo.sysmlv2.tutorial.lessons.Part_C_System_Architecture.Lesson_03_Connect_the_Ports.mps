@@ -7,6 +7,9 @@
   <imports />
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
+      </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
         <property id="8930763252717678344" name="upper" index="8EhVk" />
@@ -45,6 +48,14 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="229037784138182261" name="com.symo.sysmlv2.baselan.structure.SysMLv2IndexExpression" flags="ng" index="2KBPFj">
+        <child id="229037784138182264" name="sequence" index="2KBPFu" />
+        <child id="229037784138182265" name="index" index="2KBPFv" />
+      </concept>
+      <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
+        <child id="5832150571255009879" name="targetFeature" index="OOehs" />
+        <child id="5832150571255009878" name="operand" index="OOeht" />
+      </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
@@ -52,9 +63,6 @@
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
-      </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
       </concept>
       <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
         <child id="3407750889245047224" name="reference" index="3rczFo" />
@@ -81,6 +89,9 @@
       </concept>
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
+      </concept>
+      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
+        <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -582,8 +593,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="dFZSsh_dGb" role="7Qp9p">
-            <property role="3bnkR9" value="payloadBay.latches#(1)" />
+          <node concept="2KBPFj" id="VFfRM4zyow" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zyox" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zyoy" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyoz" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyoB" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyoC" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dG3" resolve="payloadBay" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyoD" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyoH" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyoI" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dFJ" resolve="latches" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zyoJ" role="2KBPFv">
+              <property role="1_WVXG" value="1" />
+            </node>
           </node>
         </node>
         <node concept="8GF0z" id="dFZSsh_dGc" role="3w00ZY">
@@ -596,8 +627,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="dFZSsh_dGg" role="7Qp9p">
-            <property role="3bnkR9" value="payloadBay.latches#(2)" />
+          <node concept="2KBPFj" id="VFfRM4zyoK" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zyoL" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zyoM" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyoN" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyoR" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyoS" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dG3" resolve="payloadBay" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyoT" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyoX" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyoY" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dFJ" resolve="latches" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zyoZ" role="2KBPFv">
+              <property role="1_WVXG" value="2" />
+            </node>
           </node>
         </node>
         <node concept="3xZtmn" id="dFZSsh_dGh" role="3w00ZY">
@@ -611,8 +662,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="dFZSsh_dGm" role="7Qp9p">
-            <property role="3bnkR9" value="flightController.releaseOut#(1)" />
+          <node concept="2KBPFj" id="VFfRM4zyp0" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zyp1" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zyp2" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyp3" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyp7" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyp8" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dFZ" resolve="flightController" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyp9" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zypd" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zype" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dFQ" resolve="releaseOut" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zypf" role="2KBPFv">
+              <property role="1_WVXG" value="1" />
+            </node>
           </node>
         </node>
         <node concept="3xZtmn" id="dFZSsh_dGn" role="3w00ZY">
@@ -626,8 +697,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="dFZSsh_dGs" role="7Qp9p">
-            <property role="3bnkR9" value="flightController.releaseOut#(2)" />
+          <node concept="2KBPFj" id="VFfRM4zypg" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zyph" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zypi" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zypj" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zypn" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zypo" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dFZ" resolve="flightController" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zypp" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zypt" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zypu" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dFQ" resolve="releaseOut" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zypv" role="2KBPFv">
+              <property role="1_WVXG" value="2" />
+            </node>
           </node>
         </node>
         <node concept="2uUmlE" id="dFZSsh_dGt" role="3w00ZY">
@@ -979,8 +1070,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH8r" role="7Qp9p">
-            <property role="3bnkR9" value="payloadBay.weightSensors#(1)" />
+          <node concept="2KBPFj" id="VFfRM4zypw" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zypx" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zypy" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zypz" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zypB" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zypC" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dIc" resolve="payloadBay" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zypD" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zypH" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zypI" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dHJ" resolve="weightSensors" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zypJ" role="2KBPFv">
+              <property role="1_WVXG" value="1" />
+            </node>
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH8s" role="3w00ZY">
@@ -995,8 +1106,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH8x" role="7Qp9p">
-            <property role="3bnkR9" value="flightController.weightIn#(1)" />
+          <node concept="2KBPFj" id="VFfRM4zypK" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zypL" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zypM" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zypN" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zypR" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zypS" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dI8" resolve="flightController" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zypT" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zypX" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zypY" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dHP" resolve="weightIn" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zypZ" role="2KBPFv">
+              <property role="1_WVXG" value="1" />
+            </node>
           </node>
         </node>
         <node concept="8GF0z" id="4WRUqFfWH8y" role="3w00ZY">
@@ -1010,8 +1141,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH8A" role="7Qp9p">
-            <property role="3bnkR9" value="payloadBay.weightSensors#(2)" />
+          <node concept="2KBPFj" id="VFfRM4zyq0" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zyq1" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zyq2" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyq3" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyq7" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyq8" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dIc" resolve="payloadBay" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyq9" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyqd" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyqe" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dHJ" resolve="weightSensors" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zyqf" role="2KBPFv">
+              <property role="1_WVXG" value="2" />
+            </node>
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH8B" role="3w00ZY">
@@ -1026,8 +1177,28 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH8G" role="7Qp9p">
-            <property role="3bnkR9" value="flightController.weightIn#(2)" />
+          <node concept="2KBPFj" id="VFfRM4zyqg" role="7Qp9p">
+            <node concept="OOehv" id="VFfRM4zyqh" role="2KBPFu">
+              <node concept="8d1xg" id="VFfRM4zyqi" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyqj" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyqn" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyqo" role="AsIwY">
+                      <ref role="AsIwW" node="dFZSsh_dI8" resolve="flightController" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyqp" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyqt" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyqu" role="AsIwY">
+                    <ref role="AsIwW" node="dFZSsh_dHP" resolve="weightIn" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1_WVX6" id="VFfRM4zyqv" role="2KBPFv">
+              <property role="1_WVXG" value="2" />
+            </node>
           </node>
         </node>
         <node concept="2uUmlE" id="dFZSsh_dIg" role="3w00ZY">

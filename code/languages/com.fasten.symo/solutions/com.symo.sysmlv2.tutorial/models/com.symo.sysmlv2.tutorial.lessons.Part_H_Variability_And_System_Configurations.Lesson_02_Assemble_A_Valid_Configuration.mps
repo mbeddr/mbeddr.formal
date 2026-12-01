@@ -41,7 +41,19 @@
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
       </concept>
+      <concept id="6565018810687231267" name="com.symo.sysmlv2.baselan.structure.SysMLv2EqualsExpression" flags="ng" index="hRFjK" />
+      <concept id="6565018810687231264" name="com.symo.sysmlv2.baselan.structure.SysMLv2OrExpression" flags="ng" index="hRFjN" />
+      <concept id="6565018810687231270" name="com.symo.sysmlv2.baselan.structure.SysMLv2LessThanOrEqualExpression" flags="ng" index="hRFjP" />
+      <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
+        <child id="6565018810658700187" name="left" index="i2xD8" />
+        <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
+      <concept id="6565018810709752424" name="com.symo.sysmlv2.baselan.structure.SysMLv2UnaryExpression" flags="ng" index="n1LIV">
+        <child id="6565018810658700190" name="operand" index="i2xDd" />
+      </concept>
+      <concept id="6565018810720554055" name="com.symo.sysmlv2.baselan.structure.SysMLv2ParensExpression" flags="ng" index="nQyQk" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
+      <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -49,10 +61,15 @@
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <property id="3159266800665243717" name="useShortName" index="27wswJ" />
         <reference id="8642959026948349261" name="target" index="AsIwW" />
       </concept>
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
+        <child id="229037784092102326" name="magnitude" index="2NRBCg" />
+        <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
       </concept>
       <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
         <child id="5832150571255009879" name="targetFeature" index="OOehs" />
@@ -83,9 +100,6 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
-      </concept>
       <concept id="7267068243734581638" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Type" flags="ngI" index="3eyS6m">
         <property id="4117158836588424503" name="isVariation" index="3b_rGi" />
         <property id="7267068243734581640" name="isAbstract" index="3eyS6o" />
@@ -106,6 +120,9 @@
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk" />
+      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
+        <property id="6214786105876472933" name="value" index="1_WVXG" />
+      </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
       </concept>
@@ -209,8 +226,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWGOW" role="2gbwqI">
-            <property role="3bnkR9" value="0.4 [kg]" />
+          <node concept="2NRBCj" id="VFfRM4zyGS" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyGT" role="2NRBCg">
+              <property role="1_WVXG" value="0.4" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyYr" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyYv" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyYw" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyYx" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="fooMJ" id="1WalqIQBMid" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMih" role="fooMH">
@@ -255,8 +285,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWGPd" role="2gbwqI">
-            <property role="3bnkR9" value="1.1 [kg]" />
+          <node concept="2NRBCj" id="VFfRM4zyH0" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyH1" role="2NRBCg">
+              <property role="1_WVXG" value="1.1" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyYy" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyYA" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyYB" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyYC" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="fooMJ" id="1WalqIQBMij" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMin" role="fooMH">
@@ -320,8 +363,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWGP_" role="2gbwqI">
-            <property role="3bnkR9" value="0.6 [kg]" />
+          <node concept="2NRBCj" id="VFfRM4zyH8" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyH9" role="2NRBCg">
+              <property role="1_WVXG" value="0.6" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyYD" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyYH" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyYI" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyYJ" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="fooMJ" id="1WalqIQBMip" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMit" role="fooMH">
@@ -355,8 +411,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWGPL" role="2gbwqI">
-            <property role="3bnkR9" value="1.0 [kg]" />
+          <node concept="2NRBCj" id="VFfRM4zyHg" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyHh" role="2NRBCg">
+              <property role="1_WVXG" value="1.0" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyYK" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyYO" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyYP" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyYQ" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="fooMJ" id="1WalqIQBMiv" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMiz" role="fooMH">
@@ -510,8 +579,36 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWGQE" role="34b1dU">
-            <property role="3bnkR9" value="airframeMass + batteryMass + payloadMass" />
+          <node concept="vHuiE" id="VFfRM4zyHo" role="34b1dU">
+            <node concept="vHuiE" id="VFfRM4zyHp" role="i2xD8">
+              <node concept="8d1xg" id="VFfRM4zyHq" role="i2xD8">
+                <node concept="fooMJ" id="VFfRM4zyHr" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyHv" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyHw" role="AsIwY">
+                      <ref role="AsIwW" node="4WRUqFfWGQf" resolve="airframeMass" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="8d1xg" id="VFfRM4zyHx" role="i2xDf">
+                <node concept="fooMJ" id="VFfRM4zyHy" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyHA" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyHB" role="AsIwY">
+                      <ref role="AsIwW" node="4WRUqFfWGQm" resolve="batteryMass" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="VFfRM4zyHC" role="i2xDf">
+              <node concept="fooMJ" id="VFfRM4zyHD" role="OOehQ">
+                <node concept="AsIwX" id="VFfRM4zyHH" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyHI" role="AsIwY">
+                    <ref role="AsIwW" node="4WRUqFfWGQt" resolve="payloadMass" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -533,8 +630,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWGQM" role="2gbwqI">
-            <property role="3bnkR9" value="1.2 [kg]" />
+          <node concept="2NRBCj" id="VFfRM4zyHJ" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyHK" role="2NRBCg">
+              <property role="1_WVXG" value="1.2" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyZp" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyZt" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyZu" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyZv" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8EhU9" id="4WRUqFfWGQN" role="3w00ZY">
@@ -551,8 +661,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWGQT" role="2gbwqI">
-            <property role="3bnkR9" value="3.5 [kg]" />
+          <node concept="2NRBCj" id="VFfRM4zyHR" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyHS" role="2NRBCg">
+              <property role="1_WVXG" value="3.5" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyZw" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyZ$" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyZ_" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyZA" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
         <node concept="8GF0z" id="4WRUqFfWGQU" role="3w00ZY">
@@ -722,20 +845,86 @@
         <node concept="SPUEA" id="4WRUqFfWGRM" role="3w00ZY">
           <property role="TrG5h" value="payloadBatteryCompatible" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3bnkR8" id="4WRUqFfWGRN" role="SPUDi">
-            <property role="3bnkR9" value="(payload == PayloadChoices::camera) or (battery == BatteryChoices::solidState)" />
+          <node concept="hRFjN" id="VFfRM4zyJB" role="SPUDi">
+            <node concept="nQyQk" id="VFfRM4zyJC" role="i2xD8">
+              <node concept="hRFjK" id="VFfRM4zyJD" role="i2xDd">
+                <node concept="8d1xg" id="VFfRM4zyJE" role="i2xD8">
+                  <node concept="fooMJ" id="VFfRM4zyJF" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM4zyJJ" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM4zyJK" role="AsIwY">
+                        <ref role="AsIwW" node="4WRUqFfWGQU" resolve="payload" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="8d1xg" id="VFfRM4zyJL" role="i2xDf">
+                  <node concept="fooMJ" id="VFfRM4zyJM" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM4zyJQ" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM4zyJR" role="AsIwY">
+                        <ref role="AsIwW" node="4WRUqFfWGPQ" resolve="PayloadChoices" />
+                      </node>
+                      <node concept="AsIwU" id="VFfRM4zyJS" role="AsIwY">
+                        <ref role="AsIwW" node="4WRUqFfWGPU" resolve="camera" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="nQyQk" id="VFfRM4zyJT" role="i2xDf">
+              <node concept="hRFjK" id="VFfRM4zyJU" role="i2xDd">
+                <node concept="8d1xg" id="VFfRM4zyJV" role="i2xD8">
+                  <node concept="fooMJ" id="VFfRM4zyJW" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM4zyK0" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM4zyK1" role="AsIwY">
+                        <ref role="AsIwW" node="4WRUqFfWGQZ" resolve="battery" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="8d1xg" id="VFfRM4zyK2" role="i2xDf">
+                  <node concept="fooMJ" id="VFfRM4zyK3" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM4zyK7" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM4zyK8" role="AsIwY">
+                        <ref role="AsIwW" node="4WRUqFfWGQ2" resolve="BatteryChoices" />
+                      </node>
+                      <node concept="AsIwU" id="VFfRM4zyK9" role="AsIwY">
+                        <ref role="AsIwW" node="4WRUqFfWGQa" resolve="solidState" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
         <node concept="SPUEA" id="4WRUqFfWGRO" role="3w00ZY">
           <property role="TrG5h" value="massWithinBudget" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3bnkR8" id="4WRUqFfWGRP" role="SPUDi">
-            <property role="3bnkR9" value="takeOffMass &lt;= massLimit" />
+          <node concept="hRFjP" id="VFfRM4zyKa" role="SPUDi">
+            <node concept="8d1xg" id="VFfRM4zyKb" role="i2xD8">
+              <node concept="fooMJ" id="VFfRM4zyKc" role="OOehQ">
+                <node concept="AsIwX" id="VFfRM4zyKg" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyKh" role="AsIwY">
+                    <ref role="AsIwW" node="4WRUqFfWGRD" resolve="takeOffMass" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="VFfRM4zyKi" role="i2xDf">
+              <node concept="fooMJ" id="VFfRM4zyKj" role="OOehQ">
+                <node concept="AsIwX" id="VFfRM4zyKn" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyKo" role="AsIwY">
+                    <ref role="AsIwW" node="4WRUqFfWGQN" resolve="massLimit" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGRQ" role="3Z9vGx">
-        <property role="3HG_t5" value="The family rule is specific to this example: the parcel payload requires the solid-state pack; the camera may use either listed pack. payloadBatteryCompatible expresses that rule: camera is allowed, or the selected battery must be solidState. The separate massWithinBudget assertion limits take-off mass to 3.5 kg. The TotalMass rule and its three input bindings are supplied as a recap of Part F. The selected payload also determines which performed action belongs to the design.&#10;&#10;The Boolean and arithmetic expressions are represented as text in this implementation. They state the model rules but are not evaluated by the checker. Use the following small cases to check compatibility and mass by hand; this lesson does not claim to execute a configuration solver." />
+        <property role="3HG_t5" value="The family rule is specific to this example: the parcel payload requires the solid-state pack; the camera may use either listed pack. payloadBatteryCompatible expresses that rule: camera is allowed, or the selected battery must be solidState. The separate massWithinBudget assertion limits take-off mass to 3.5 kg. The TotalMass rule and its three input bindings are supplied as a recap of Part F. The selected payload also determines which performed action belongs to the design.&#10;&#10;The Boolean and arithmetic expressions are structured and refer to the selected components and declared inputs. They state the model rules but are not evaluated by the checker. Use the following small cases to check compatibility and mass by hand; this lesson does not claim to execute a configuration solver." />
         <property role="TrG5h" value="rules" />
       </node>
     </node>
@@ -874,7 +1063,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGSB" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The parcel selection and solidState battery selection are both permitted. Their combination satisfies the family compatibility rule. The parcel payload supplies releaseParcel. The inherited calculation gives 1.2 kg + 1.0 kg + 1.1 kg = 3.3 kg, within the 3.5 kg budget. Replacing the selected battery with lipo would give 2.9 kg but violate the compatibility assertion. The calculation definition is unchanged: its inputs follow the selected components through the inherited bindings. These checks are manual because the expression bodies are kept as text." />
+        <property role="3HG_t5" value="One possible solution. The parcel selection and solidState battery selection are both permitted. Their combination satisfies the family compatibility rule. The parcel payload supplies releaseParcel. The inherited calculation gives 1.2 kg + 1.0 kg + 1.1 kg = 3.3 kg, within the 3.5 kg budget. Replacing the selected battery with lipo would give 2.9 kg but violate the compatibility assertion. The calculation definition is unchanged: its inputs follow the selected components through the inherited bindings. These checks are manual because this tutorial does not execute a configuration solver." />
         <property role="TrG5h" value="answer" />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGSC" role="3Z9vGx">

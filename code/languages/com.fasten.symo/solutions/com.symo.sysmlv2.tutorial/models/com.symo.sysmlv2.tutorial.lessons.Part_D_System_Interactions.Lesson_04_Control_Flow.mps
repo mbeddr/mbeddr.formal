@@ -10,6 +10,9 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
+      <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
+      </concept>
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <child id="8930763252717678425" name="types" index="8EhU5" />
         <child id="7140692429570903510" name="direction" index="3xZtwS" />
@@ -35,6 +38,10 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
+        <child id="5832150571255009879" name="targetFeature" index="OOehs" />
+        <child id="5832150571255009878" name="operand" index="OOeht" />
+      </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
         <child id="6353433212932081537" name="types" index="SPUDp" />
@@ -45,9 +52,6 @@
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
-      </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
       </concept>
       <concept id="9009971474269510567" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainEnd" flags="ng" index="3ldkbQ" />
       <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
@@ -718,7 +722,7 @@
     <node concept="3Z9vzX" id="44cY$cw6xra" role="2h0jOs">
       <property role="TrG5h" value="MissionDecision" />
       <node concept="3HG_t4" id="44cY$cw6xrb" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone flies only when the wind allows it. decide windCheck; is a decision: exactly one of the ways after it is taken. if checkWind.calm then fly; is taken when the guard checkWind.calm is true; else postpone; is taken otherwise. The guard is kept as text in this tool: it is not checked. Both ways meet again at merge finish;, and the customer gets a message in either case. A merge is also how a loop is written with control nodes: a then back to a merge before an earlier step repeats that step. D10 develops structured for, while and loop ... until actions, including scoped loop variables and named bodies. D11 then adds timing and bounded acknowledgement waits." />
+        <property role="3HG_t5" value="The drone flies only when the wind allows it. decide windCheck; is a decision: exactly one of the ways after it is taken. if checkWind.calm then fly; is taken when the guard checkWind.calm is true; else postpone; is taken otherwise. The guard is a structured reference to the Boolean output of checkWind. Trace which branch is enabled; the tutorial does not execute the action. Both ways meet again at merge finish;, and the customer gets a message in either case. A merge is also how a loop is written with control nodes: a then back to a merge before an earlier step repeats that step. D10 develops structured for, while and loop ... until actions, including scoped loop variables and named bodies. D11 then adds timing and bounded acknowledgement waits." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="3Z0THl" id="44cY$cw6xrc" role="3Z9vGx">
@@ -799,8 +803,23 @@
           </node>
         </node>
         <node concept="3Pzq1V" id="44cY$cw6xr_" role="66U86">
-          <node concept="3bnkR8" id="44cY$cw6xrA" role="3Pzq1z">
-            <property role="3bnkR9" value="checkWind.calm" />
+          <node concept="OOehv" id="VFfRM4zyro" role="3Pzq1z">
+            <node concept="8d1xg" id="VFfRM4zyrp" role="OOeht">
+              <node concept="fooMJ" id="VFfRM4zyrq" role="OOehQ">
+                <node concept="AsIwX" id="VFfRM4zyru" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyrv" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cw6xrv" resolve="checkWind" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyrw" role="OOehs">
+              <node concept="AsIwX" id="VFfRM4zyr$" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyr_" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cw6xp3" resolve="calm" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="2uUmlD" id="44cY$cw6xrB" role="3Pzq1w">
             <node concept="fooMJ" id="2XaKQ3Q9f0v" role="3rczFo">
@@ -1258,8 +1277,23 @@
           </node>
         </node>
         <node concept="3Pzq1V" id="44cY$cw6xtM" role="66U86">
-          <node concept="3bnkR8" id="44cY$cw6xtN" role="3Pzq1z">
-            <property role="3bnkR9" value="photograph.blurred" />
+          <node concept="OOehv" id="VFfRM4zyrA" role="3Pzq1z">
+            <node concept="8d1xg" id="VFfRM4zyrB" role="OOeht">
+              <node concept="fooMJ" id="VFfRM4zyrC" role="OOehQ">
+                <node concept="AsIwX" id="VFfRM4zyrG" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyrH" role="AsIwY">
+                    <ref role="AsIwW" node="44cY$cw6xtz" resolve="photograph" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyrI" role="OOehs">
+              <node concept="AsIwX" id="VFfRM4zyrM" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyrN" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cw6xsW" resolve="blurred" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="2uUmlD" id="44cY$cw6xtO" role="3Pzq1w">
             <node concept="fooMJ" id="2XaKQ3Q9f1_" role="3rczFo">

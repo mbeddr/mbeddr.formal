@@ -5,7 +5,7 @@
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
   </languages>
   <imports>
-    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
+    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
   </imports>
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
@@ -24,15 +24,25 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="6565018810687231269" name="com.symo.sysmlv2.baselan.structure.SysMLv2LessThanExpression" flags="ng" index="hRFjQ" />
+      <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
+        <child id="6565018810658700187" name="left" index="i2xD8" />
+        <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <property id="3159266800665243717" name="useShortName" index="27wswJ" />
         <reference id="8642959026948349261" name="target" index="AsIwW" />
       </concept>
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
+        <child id="229037784092102326" name="magnitude" index="2NRBCg" />
+        <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
@@ -69,9 +79,6 @@
         <property id="15429407122859740" name="kind" index="3a$voE" />
         <child id="15429407122859741" name="argument" index="3a$voF" />
       </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
-      </concept>
       <concept id="9009971474269510567" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainEnd" flags="ng" index="3ldkbQ" />
       <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
         <child id="3407750889245047224" name="reference" index="3rczFo" />
@@ -96,6 +103,9 @@
       <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
         <child id="5477295978641539419" name="target" index="1WAobR" />
       </concept>
+      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
+        <property id="6214786105876472933" name="value" index="1_WVXG" />
+      </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
       </concept>
@@ -119,7 +129,7 @@
   <node concept="2h0jOr" id="QOfraDEQ7">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="QOfraDEQ8" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 7 - Reacting to events: triggers and effects (about 30 minutes)&#10;&#10;Goal: say what makes the drone change its mode, and what it does on the way.&#10;You will learn:&#10;- accept ArmCommand - a transition that fires when the event ArmCommand arrives&#10;- if batteryOk - a guard: the transition is only possible while the condition holds&#10;- accept after 30 [s] - a time trigger: the transition fires after the given time in the source state&#10;- accept when altitude &lt; 1 - a change trigger: the transition fires when the condition becomes true&#10;- do action beep : Beep - an effect: what the drone does while it takes the transition&#10;- the order of events on a transition: leave the source state (exit action), run the effect, enter the target state (entry action)&#10;Known limitation: expressions such as batteryOk or altitude &lt; 1 are kept as text for now. The model checker therefore shows the warning &quot;guard result type or multiplicity cannot yet be verified&quot; on each guard. It is expected in this lesson.&#10;Roots in this model:&#10;_020_events_of_the_drone - the commands and signals the drone reacts to&#10;_030_accept_triggers - transitions fired by events&#10;_040_guards - conditions on transitions&#10;_050_time_and_change_triggers - after and when&#10;_060_effects - what the drone does while it takes a transition&#10;_070_exercise - your turn: the inspection drone reacts to events&#10;_080_exercise_solution - one possible solution&#10;Next lesson: D8, send a command and receive a response." />
+      <property role="3HG_t5" value="Lesson 7 - Reacting to events: triggers and effects (about 30 minutes)&#10;&#10;Goal: say what makes the drone change its mode, and what it does on the way.&#10;You will learn:&#10;- accept ArmCommand - a transition that fires when the event ArmCommand arrives&#10;- if batteryOk - a guard: the transition is only possible while the condition holds&#10;- accept after 30 [s] - a time trigger: the transition fires after the given time in the source state&#10;- accept when altitude &lt; 1 - a change trigger: the transition fires when the condition becomes true&#10;- do action beep : Beep - an effect: what the drone does while it takes the transition&#10;- the order of events on a transition: leave the source state (exit action), run the effect, enter the target state (entry action)&#10;Guards and change-trigger arguments use structured Boolean expressions with references to their properties. The checker inspects comparison expressions, but currently reports &quot;guard result type or multiplicity cannot yet be verified&quot; on the two standalone batteryOk guards. These guards are structured references, not raw text. Follow the event traces manually; this lesson does not execute a state machine.&#10;Roots in this model:&#10;_020_events_of_the_drone - the commands and signals the drone reacts to&#10;_030_accept_triggers - transitions fired by events&#10;_040_guards - conditions on transitions&#10;_050_time_and_change_triggers - after and when&#10;_060_effects - what the drone does while it takes a transition&#10;_070_exercise - your turn: the inspection drone reacts to events&#10;_080_exercise_solution - one possible solution&#10;Next lesson: D8, send a command and receive a response." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -683,8 +693,21 @@
                 </node>
                 <node concept="3a$voH" id="QOfrbHK9W" role="34b1dU">
                   <property role="3a$voE" value="64OSbxAUB1k/after" />
-                  <node concept="3bnkR8" id="QOfraDEU6" role="3a$voF">
-                    <property role="3bnkR9" value="30 [s]" />
+                  <node concept="2NRBCj" id="VFfRM4zyrO" role="3a$voF">
+                    <node concept="1_WVX6" id="VFfRM4zyrP" role="2NRBCg">
+                      <property role="1_WVXG" value="30" />
+                    </node>
+                    <node concept="fooMJ" id="VFfRM4zySk" role="2NRBCh">
+                      <node concept="AsIwX" id="VFfRM4zySo" role="fooMH">
+                        <node concept="AsIwU" id="VFfRM4zySp" role="AsIwY">
+                          <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                        </node>
+                        <node concept="AsIwU" id="VFfRM4zySq" role="AsIwY">
+                          <property role="27wswJ" value="true" />
+                          <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                        </node>
+                      </node>
+                    </node>
                   </node>
                 </node>
               </node>
@@ -770,8 +793,19 @@
                 </node>
                 <node concept="3a$voH" id="QOfrbHK9X" role="34b1dU">
                   <property role="3a$voE" value="64MdQhhrQXw/when" />
-                  <node concept="3bnkR8" id="QOfraDEUP" role="3a$voF">
-                    <property role="3bnkR9" value="altitude &lt; 1" />
+                  <node concept="hRFjQ" id="VFfRM4zyrW" role="3a$voF">
+                    <node concept="8d1xg" id="VFfRM4zyrX" role="i2xD8">
+                      <node concept="fooMJ" id="VFfRM4zyrY" role="OOehQ">
+                        <node concept="AsIwX" id="VFfRM4zys2" role="fooMH">
+                          <node concept="AsIwU" id="VFfRM4zys3" role="AsIwY">
+                            <ref role="AsIwW" node="QOfraDETj" resolve="altitude" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1_WVX6" id="VFfRM4zys4" role="i2xDf">
+                      <property role="1_WVXG" value="1" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -1107,8 +1141,21 @@
                 </node>
                 <node concept="3a$voH" id="QOfrbHK9Y" role="34b1dU">
                   <property role="3a$voE" value="64OSbxAUB1k/after" />
-                  <node concept="3bnkR8" id="QOfraDEWX" role="3a$voF">
-                    <property role="3bnkR9" value="120 [s]" />
+                  <node concept="2NRBCj" id="VFfRM4zys5" role="3a$voF">
+                    <node concept="1_WVX6" id="VFfRM4zys6" role="2NRBCg">
+                      <property role="1_WVXG" value="120" />
+                    </node>
+                    <node concept="fooMJ" id="VFfRM4zySr" role="2NRBCh">
+                      <node concept="AsIwX" id="VFfRM4zySv" role="fooMH">
+                        <node concept="AsIwU" id="VFfRM4zySw" role="AsIwY">
+                          <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                        </node>
+                        <node concept="AsIwU" id="VFfRM4zySx" role="AsIwY">
+                          <property role="27wswJ" value="true" />
+                          <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                        </node>
+                      </node>
+                    </node>
                   </node>
                 </node>
               </node>
@@ -1206,8 +1253,19 @@
                 </node>
                 <node concept="3a$voH" id="QOfrbHK9Z" role="34b1dU">
                   <property role="3a$voE" value="64MdQhhrQXw/when" />
-                  <node concept="3bnkR8" id="QOfraDEXL" role="3a$voF">
-                    <property role="3bnkR9" value="altitude &lt; 1" />
+                  <node concept="hRFjQ" id="VFfRM4zysd" role="3a$voF">
+                    <node concept="8d1xg" id="VFfRM4zyse" role="i2xD8">
+                      <node concept="fooMJ" id="VFfRM4zysf" role="OOehQ">
+                        <node concept="AsIwX" id="VFfRM4zysj" role="fooMH">
+                          <node concept="AsIwU" id="VFfRM4zysk" role="AsIwY">
+                            <ref role="AsIwW" node="QOfraDEW6" resolve="altitude" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1_WVX6" id="VFfRM4zysl" role="i2xDf">
+                      <property role="1_WVXG" value="1" />
+                    </node>
                   </node>
                 </node>
               </node>

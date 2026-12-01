@@ -30,7 +30,13 @@
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
       </concept>
+      <concept id="1765159472090100742" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubtractExpression" flags="ng" index="hDUWQ" />
+      <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
+        <child id="6565018810658700187" name="left" index="i2xD8" />
+        <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
+      <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -61,9 +67,6 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
-      </concept>
       <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
         <child id="3407750889245047224" name="reference" index="3rczFo" />
       </concept>
@@ -91,6 +94,9 @@
       </concept>
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
+      </concept>
+      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
+        <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -139,8 +145,8 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH3r" role="2gbwqI">
-            <property role="3bnkR9" value="1" />
+          <node concept="1_WVX6" id="VFfRM4zysm" role="2gbwqI">
+            <property role="1_WVXG" value="1" />
           </node>
         </node>
       </node>
@@ -161,8 +167,8 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH3z" role="2gbwqI">
-            <property role="3bnkR9" value="1" />
+          <node concept="1_WVX6" id="VFfRM4zysn" role="2gbwqI">
+            <property role="1_WVXG" value="1" />
           </node>
         </node>
       </node>
@@ -183,8 +189,8 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH3F" role="2gbwqI">
-            <property role="3bnkR9" value="1" />
+          <node concept="1_WVX6" id="VFfRM4zyso" role="2gbwqI">
+            <property role="1_WVXG" value="1" />
           </node>
         </node>
       </node>
@@ -244,8 +250,8 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH3Z" role="2gbwqI">
-            <property role="3bnkR9" value="1" />
+          <node concept="1_WVX6" id="VFfRM4zysp" role="2gbwqI">
+            <property role="1_WVXG" value="1" />
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH40" role="3w00ZY">
@@ -317,8 +323,19 @@
                 </node>
               </node>
             </node>
-            <node concept="3bnkR8" id="4WRUqFfWH4r" role="3sj5CM">
-              <property role="3bnkR9" value="remainingParcels - 1" />
+            <node concept="hDUWQ" id="VFfRM4zysq" role="3sj5CM">
+              <node concept="8d1xg" id="VFfRM4zysr" role="i2xD8">
+                <node concept="fooMJ" id="VFfRM4zyss" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zysw" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zysx" role="AsIwY">
+                      <ref role="AsIwW" node="4WRUqFfWH3T" resolve="remainingParcels" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1_WVX6" id="VFfRM4zysy" role="i2xDf">
+                <property role="1_WVXG" value="1" />
+              </node>
             </node>
           </node>
           <node concept="3pztLT" id="4WRUqFfWH4s" role="SPUDq">
@@ -409,7 +426,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWH4K" role="3Z9vGx">
-        <property role="3HG_t5" value="Trace the one operation by hand: the bay starts with remainingParcels = 1; accepting the command does not change the count; after releasing, decrement assigns zero. The initial := belongs to PayloadBay, while assign belongs to its performed action. The assigned arithmetic expression is kept as text in this implementation; this exercise does not execute the behavior or claim that the checker evaluates the count." />
+        <property role="3HG_t5" value="Trace the one operation by hand: the bay starts with remainingParcels = 1; accepting the command does not change the count; after releasing, decrement assigns zero. The initial := belongs to PayloadBay, while assign belongs to its performed action. The assigned arithmetic expression refers to remainingParcels and subtracts one. This exercise does not execute the behavior or claim that the checker evaluates the count." />
         <property role="TrG5h" value="review" />
       </node>
     </node>
@@ -618,8 +635,8 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="4WRUqFfWH5R" role="2gbwqI">
-            <property role="3bnkR9" value="0" />
+          <node concept="1_WVX6" id="VFfRM4zysz" role="2gbwqI">
+            <property role="1_WVXG" value="0" />
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH5S" role="3w00ZY">
@@ -691,8 +708,19 @@
                 </node>
               </node>
             </node>
-            <node concept="3bnkR8" id="4WRUqFfWH6j" role="3sj5CM">
-              <property role="3bnkR9" value="imageCount + 1" />
+            <node concept="vHuiE" id="VFfRM4zys$" role="3sj5CM">
+              <node concept="8d1xg" id="VFfRM4zys_" role="i2xD8">
+                <node concept="fooMJ" id="VFfRM4zysA" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zysE" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zysF" role="AsIwY">
+                      <ref role="AsIwW" node="4WRUqFfWH5L" resolve="imageCount" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1_WVX6" id="VFfRM4zysG" role="i2xDf">
+                <property role="1_WVXG" value="1" />
+              </node>
             </node>
           </node>
           <node concept="3pztLT" id="4WRUqFfWH6k" role="SPUDq">

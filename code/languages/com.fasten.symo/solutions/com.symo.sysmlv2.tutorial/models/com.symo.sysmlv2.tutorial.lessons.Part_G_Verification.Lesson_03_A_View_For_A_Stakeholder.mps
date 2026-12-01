@@ -16,6 +16,9 @@
       <concept id="6353433212885159994" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewpointDefinition" flags="ng" index="66VRy" />
       <concept id="6353433212885159988" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewDefinition" flags="ng" index="66VRG" />
       <concept id="6353433212885159976" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseDefinition" flags="ng" index="66VRK" />
+      <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
+        <child id="5832150571255009917" name="referent" index="OOehQ" />
+      </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <child id="8930763252717678425" name="types" index="8EhU5" />
@@ -28,14 +31,31 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="6565018810687231270" name="com.symo.sysmlv2.baselan.structure.SysMLv2LessThanOrEqualExpression" flags="ng" index="hRFjP" />
+      <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
+        <child id="6565018810658700187" name="left" index="i2xD8" />
+        <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
+      <concept id="6565018810658700185" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataAccessExpression" flags="ng" index="i2xDa">
+        <child id="6565018810658700192" name="metadataType" index="i2xDN" />
+      </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <property id="3159266800665243717" name="useShortName" index="27wswJ" />
         <reference id="8642959026948349261" name="target" index="AsIwW" />
       </concept>
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
+        <child id="229037784092102326" name="magnitude" index="2NRBCg" />
+        <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
+      </concept>
+      <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
+        <child id="5832150571255009879" name="targetFeature" index="OOehs" />
+        <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="6353433212932081529" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseUsage" flags="ng" index="SPUEx" />
       <concept id="6353433212932081531" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewpointUsage" flags="ng" index="SPUEz" />
@@ -57,9 +77,6 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
-      </concept>
       <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
         <child id="8400219580107005970" name="satisfied" index="3v7bcx" />
       </concept>
@@ -72,6 +89,10 @@
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
+      </concept>
+      <concept id="6214786105876472908" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinitionRef" flags="ng" index="1_WVX5" />
+      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
+        <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -182,8 +203,41 @@
           </node>
         </node>
         <node concept="3TIFEV" id="QOfrm7MFE" role="66U86">
-          <node concept="3bnkR8" id="QOfrm7MFF" role="SPUDi">
-            <property role="3bnkR9" value="drone.mass &lt;= 2.5 [kg]" />
+          <node concept="hRFjP" id="VFfRM4zyF_" role="SPUDi">
+            <node concept="OOehv" id="VFfRM4zyFA" role="i2xD8">
+              <node concept="8d1xg" id="VFfRM4zyFB" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyFC" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyFG" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyFH" role="AsIwY">
+                      <ref role="AsIwW" node="QOfrm7MFB" resolve="drone" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyFI" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyFM" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyFN" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrm7MFv" resolve="mass" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2NRBCj" id="VFfRM4zyFO" role="i2xDf">
+              <node concept="1_WVX6" id="VFfRM4zyFP" role="2NRBCg">
+                <property role="1_WVXG" value="2.5" />
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyXE" role="2NRBCh">
+                <node concept="AsIwX" id="VFfRM4zyXI" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyXJ" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRM4zyXK" role="AsIwY">
+                    <property role="27wswJ" value="true" />
+                    <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -335,8 +389,17 @@
           </node>
         </node>
         <node concept="3IEtzz" id="QOfrm7MGm" role="8GFem">
-          <node concept="3bnkR8" id="QOfrm7MGn" role="3IEtzx">
-            <property role="3bnkR9" value="@SysML::RequirementUsage" />
+          <node concept="i2xDa" id="VFfRM4zyFW" role="3IEtzx">
+            <node concept="1_WVX5" id="VFfRM4zyFX" role="i2xDN">
+              <node concept="AsIwX" id="VFfRM4zyFZ" role="2_tBl3">
+                <node concept="AsIwU" id="VFfRM4zyG0" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_HW" resolve="SysML" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyG1" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_Tx" resolve="RequirementUsage" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -463,8 +526,17 @@
           </node>
         </node>
         <node concept="3IEtzz" id="QOfrm7MGX" role="8GFem">
-          <node concept="3bnkR8" id="QOfrm7MGY" role="3IEtzx">
-            <property role="3bnkR9" value="@SysML::VerificationCaseUsage" />
+          <node concept="i2xDa" id="VFfRM4zyG2" role="3IEtzx">
+            <node concept="1_WVX5" id="VFfRM4zyG3" role="i2xDN">
+              <node concept="AsIwX" id="VFfRM4zyG5" role="2_tBl3">
+                <node concept="AsIwU" id="VFfRM4zyG6" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5_HW" resolve="SysML" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyG7" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5A0p" resolve="VerificationCaseUsage" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>

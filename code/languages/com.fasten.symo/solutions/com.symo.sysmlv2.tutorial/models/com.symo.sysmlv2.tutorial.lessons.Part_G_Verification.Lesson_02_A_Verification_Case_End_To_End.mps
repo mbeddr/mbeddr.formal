@@ -5,7 +5,7 @@
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
   </languages>
   <imports>
-    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
+    <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
   </imports>
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
@@ -30,14 +30,29 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="6565018810687231270" name="com.symo.sysmlv2.baselan.structure.SysMLv2LessThanOrEqualExpression" flags="ng" index="hRFjP" />
+      <concept id="6565018810687231272" name="com.symo.sysmlv2.baselan.structure.SysMLv2GreaterThanOrEqualExpression" flags="ng" index="hRFjV" />
+      <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
+        <child id="6565018810658700187" name="left" index="i2xD8" />
+        <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <property id="3159266800665243717" name="useShortName" index="27wswJ" />
         <reference id="8642959026948349261" name="target" index="AsIwW" />
       </concept>
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
+        <child id="229037784092102326" name="magnitude" index="2NRBCg" />
+        <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
+      </concept>
+      <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
+        <child id="5832150571255009879" name="targetFeature" index="OOehs" />
+        <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
@@ -65,9 +80,6 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
-      </concept>
       <concept id="15429407285242330" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedCalcRef" flags="ng" index="3koz$G">
         <child id="15429407285242332" name="qualifiedName" index="3koz$E" />
         <child id="15429407285242333" name="arguments" index="3koz$F" />
@@ -88,6 +100,9 @@
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
+      </concept>
+      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
+        <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
         <property id="3828348643708195211" name="body" index="3HG_t5" />
@@ -176,8 +191,41 @@
           </node>
         </node>
         <node concept="3TIFEV" id="QOfrm8SSW" role="66U86">
-          <node concept="3bnkR8" id="QOfrm8SSX" role="SPUDi">
-            <property role="3bnkR9" value="drone.mass &lt;= 2.5 [kg]" />
+          <node concept="hRFjP" id="VFfRM4zyCS" role="SPUDi">
+            <node concept="OOehv" id="VFfRM4zyCT" role="i2xD8">
+              <node concept="8d1xg" id="VFfRM4zyCU" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyCV" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyCZ" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyD0" role="AsIwY">
+                      <ref role="AsIwW" node="QOfrm8SST" resolve="drone" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyD1" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyD5" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyD6" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrm8SSP" resolve="mass" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2NRBCj" id="VFfRM4zyD7" role="i2xDf">
+              <node concept="1_WVX6" id="VFfRM4zyD8" role="2NRBCg">
+                <property role="1_WVXG" value="2.5" />
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyWM" role="2NRBCh">
+                <node concept="AsIwX" id="VFfRM4zyWQ" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyWR" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRM4zyWS" role="AsIwY">
+                    <property role="27wswJ" value="true" />
+                    <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -208,8 +256,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="QOfrm8ST6" role="2gbwqI">
-            <property role="3bnkR9" value="2.3 [kg]" />
+          <node concept="2NRBCj" id="VFfRM4zyDf" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyDg" role="2NRBCg">
+              <property role="1_WVXG" value="2.3" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyWT" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyWX" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyWY" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyWZ" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -256,7 +317,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8STh" role="3Z9vGx">
-        <property role="3HG_t5" value="A complete verification case definition has three parts. The objective names the requirement with verify. The steps say how the check is done: the action weigh puts the drone on a scale and delivers the measured mass as its out parameter. The return parameter is the verdict, a pass or a fail, computed from the measurement. PassIf is a calculation from the standard library package VerificationCases: it turns a Boolean into a VerdictKind, so the verdict is pass when the measured mass is within the limit and fail otherwise. The call to PassIf is a reference to that calculation, so the tool checks that it exists. Its argument, the comparison, is still plain text and is not checked yet. The definition works for any drone, it does not know the prototype." />
+        <property role="3HG_t5" value="A complete verification case definition has three parts. The objective names the requirement with verify. The steps say how the check is done: the action weigh puts the drone on a scale and delivers the measured mass as its out parameter. The return parameter is the verdict, a pass or a fail, computed from the measurement. PassIf is a calculation from the standard library package VerificationCases: it turns a Boolean into a VerdictKind, so the verdict is pass when the measured mass is within the limit and fail otherwise. The call to PassIf is a reference to that calculation, so the tool checks that it exists. Its comparison argument is structured and refers to the measured mass; trace its Boolean result manually. The definition works for any drone, it does not know the prototype." />
         <property role="TrG5h" value="intro" />
       </node>
       <node concept="66VRK" id="QOfrm8STi" role="3Z9vGx">
@@ -321,8 +382,41 @@
                 <ref role="AsIwW" to="l681:4QEfSMD5A3o" resolve="PassIf" />
               </node>
             </node>
-            <node concept="3bnkR8" id="QOfrm8ST_" role="3koz$F">
-              <property role="3bnkR9" value="weigh.measuredMass &lt;= 2.5 [kg]" />
+            <node concept="hRFjP" id="VFfRM4zyDn" role="3koz$F">
+              <node concept="OOehv" id="VFfRM4zyDo" role="i2xD8">
+                <node concept="8d1xg" id="VFfRM4zyDp" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM4zyDq" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM4zyDu" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM4zyDv" role="AsIwY">
+                        <ref role="AsIwW" node="QOfrm8STp" resolve="weigh" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM4zyDw" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM4zyD$" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyD_" role="AsIwY">
+                      <ref role="AsIwW" node="QOfrm8STq" resolve="measuredMass" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="2NRBCj" id="VFfRM4zyDA" role="i2xDf">
+                <node concept="1_WVX6" id="VFfRM4zyDB" role="2NRBCg">
+                  <property role="1_WVXG" value="2.5" />
+                </node>
+                <node concept="fooMJ" id="VFfRM4zyX0" role="2NRBCh">
+                  <node concept="AsIwX" id="VFfRM4zyX4" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyX5" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                    </node>
+                    <node concept="AsIwU" id="VFfRM4zyX6" role="AsIwY">
+                      <property role="27wswJ" value="true" />
+                      <ref role="AsIwW" to="l681:4QEfSMD5$uk" resolve="kilogram" />
+                    </node>
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -498,8 +592,41 @@
           </node>
         </node>
         <node concept="3TIFEV" id="QOfrm8SUh" role="66U86">
-          <node concept="3bnkR8" id="QOfrm8SUi" role="SPUDi">
-            <property role="3bnkR9" value="drone.maxFlightTime &gt;= 1200 [s]" />
+          <node concept="hRFjV" id="VFfRM4zyDI" role="SPUDi">
+            <node concept="OOehv" id="VFfRM4zyDJ" role="i2xD8">
+              <node concept="8d1xg" id="VFfRM4zyDK" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyDL" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyDP" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyDQ" role="AsIwY">
+                      <ref role="AsIwW" node="QOfrm8SUe" resolve="drone" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyDR" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyDV" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyDW" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrm8SUa" resolve="maxFlightTime" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2NRBCj" id="VFfRM4zyDX" role="i2xDf">
+              <node concept="1_WVX6" id="VFfRM4zyDY" role="2NRBCg">
+                <property role="1_WVXG" value="1200" />
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyX7" role="2NRBCh">
+                <node concept="AsIwX" id="VFfRM4zyXb" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyXc" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRM4zyXd" role="AsIwY">
+                    <property role="27wswJ" value="true" />
+                    <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -530,8 +657,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="QOfrm8SUr" role="2gbwqI">
-            <property role="3bnkR9" value="1500 [s]" />
+          <node concept="2NRBCj" id="VFfRM4zyE5" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyE6" role="2NRBCg">
+              <property role="1_WVXG" value="1500" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyXe" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyXi" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyXj" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyXk" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -614,8 +754,41 @@
           </node>
         </node>
         <node concept="3TIFEV" id="QOfrm8SUL" role="66U86">
-          <node concept="3bnkR8" id="QOfrm8SUM" role="SPUDi">
-            <property role="3bnkR9" value="drone.maxFlightTime &gt;= 1200 [s]" />
+          <node concept="hRFjV" id="VFfRM4zyEd" role="SPUDi">
+            <node concept="OOehv" id="VFfRM4zyEe" role="i2xD8">
+              <node concept="8d1xg" id="VFfRM4zyEf" role="OOeht">
+                <node concept="fooMJ" id="VFfRM4zyEg" role="OOehQ">
+                  <node concept="AsIwX" id="VFfRM4zyEk" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyEl" role="AsIwY">
+                      <ref role="AsIwW" node="QOfrm8SUI" resolve="drone" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyEm" role="OOehs">
+                <node concept="AsIwX" id="VFfRM4zyEq" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyEr" role="AsIwY">
+                    <ref role="AsIwW" node="QOfrm8SUE" resolve="maxFlightTime" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2NRBCj" id="VFfRM4zyEs" role="i2xDf">
+              <node concept="1_WVX6" id="VFfRM4zyEt" role="2NRBCg">
+                <property role="1_WVXG" value="1200" />
+              </node>
+              <node concept="fooMJ" id="VFfRM4zyXl" role="2NRBCh">
+                <node concept="AsIwX" id="VFfRM4zyXp" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM4zyXq" role="AsIwY">
+                    <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRM4zyXr" role="AsIwY">
+                    <property role="27wswJ" value="true" />
+                    <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -646,8 +819,21 @@
               </node>
             </node>
           </node>
-          <node concept="3bnkR8" id="QOfrm8SUV" role="2gbwqI">
-            <property role="3bnkR9" value="1500 [s]" />
+          <node concept="2NRBCj" id="VFfRM4zyF6" role="2gbwqI">
+            <node concept="1_WVX6" id="VFfRM4zyF7" role="2NRBCg">
+              <property role="1_WVXG" value="1500" />
+            </node>
+            <node concept="fooMJ" id="VFfRM4zyXs" role="2NRBCh">
+              <node concept="AsIwX" id="VFfRM4zyXw" role="fooMH">
+                <node concept="AsIwU" id="VFfRM4zyXx" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                </node>
+                <node concept="AsIwU" id="VFfRM4zyXy" role="AsIwY">
+                  <property role="27wswJ" value="true" />
+                  <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -713,8 +899,41 @@
                 <ref role="AsIwW" to="l681:4QEfSMD5A3o" resolve="PassIf" />
               </node>
             </node>
-            <node concept="3bnkR8" id="QOfrm8SVf" role="3koz$F">
-              <property role="3bnkR9" value="fly.measuredTime &gt;= 1200 [s]" />
+            <node concept="hRFjV" id="VFfRM4zyFe" role="3koz$F">
+              <node concept="OOehv" id="VFfRM4zyFf" role="i2xD8">
+                <node concept="8d1xg" id="VFfRM4zyFg" role="OOeht">
+                  <node concept="fooMJ" id="VFfRM4zyFh" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRM4zyFl" role="fooMH">
+                      <node concept="AsIwU" id="VFfRM4zyFm" role="AsIwY">
+                        <ref role="AsIwW" node="QOfrm8SV3" resolve="fly" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="VFfRM4zyFn" role="OOehs">
+                  <node concept="AsIwX" id="VFfRM4zyFr" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyFs" role="AsIwY">
+                      <ref role="AsIwW" node="QOfrm8SV4" resolve="measuredTime" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="2NRBCj" id="VFfRM4zyFt" role="i2xDf">
+                <node concept="1_WVX6" id="VFfRM4zyFu" role="2NRBCg">
+                  <property role="1_WVXG" value="1200" />
+                </node>
+                <node concept="fooMJ" id="VFfRM4zyXz" role="2NRBCh">
+                  <node concept="AsIwX" id="VFfRM4zyXB" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM4zyXC" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
+                    </node>
+                    <node concept="AsIwU" id="VFfRM4zyXD" role="AsIwY">
+                      <property role="27wswJ" value="true" />
+                      <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
+                    </node>
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>
