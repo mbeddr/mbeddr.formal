@@ -132,13 +132,39 @@ Node counts are from the audit snapshot and indicate migration cost.
 >   "Unsupported SysML v2 construct: non-reference return parameter".
 > - Valid text that is rejected today: `calc def PickSpare { in fleet : Drone[*]; return part spare : Drone; }`
 >   and `analysis def RangeStudy { subject d : Drone; return item report : RangeReport; }`.
-> - [ ] Fix direction (preferred): an `isReturn` flag on `ISysMLv2Usage`, the same pattern as `isVariant`.
->   - Add a constraint allowing it only under an `ISysMLv2ReturnOwner`.
+> - [ ] **Open choice — decide before implementing** (record the decision in an ADR):
+>
+>   **Option 1 — `isReturn` flag on `ISysMLv2Usage`** (same pattern as `isVariant`).
+>   - Add a constraint allowing it only under an `ISysMLv2ReturnOwner`, at most one per owner.
 >   - Migrate the two return concepts to `ReferenceUsage`/`AttributeUsage` with the flag set.
 >   - Support it in the importer and textgen for every usage kind.
->   - Rejected alternative: a `SysMLv2ReturnMember` wrapper owning any usage. It would be a new
->     wrapper behind the `ownedMembers()` projection (ADR 0046 / ADR 0023 risk), and every
->     `result`/return lookup would have to unwrap it.
+>   - The returned usage stays a direct, named child of its owner, so no traversal rule changes.
+>   - Cost: a non-spec flag on every usage, meaningful only under a return owner.
+>
+>   **Option 2 — general transparent wrapper.** A `SysMLv2ReturnMember` (closest to
+>   `ReturnParameterMembership`) owns any usage, built on a shared mechanism instead of another special case:
+>   - A marker interface (e.g. `ISysMLv2TransparentMember`) with a behavior method `member()`.
+>   - Downward: `SysMLv2NamespaceMembers.namedOwnedMembers` unwraps any implementor, generalizing the
+>     ADR 0023 `ThenMember` special case.
+>   - Upward: a single owner projection (e.g. `owningNamespace()`) skips any implementor. A wrapped
+>     member's `parent` is the wrapper, which `ownedMembers()` alone cannot hide.
+>   - Retrofit `SysMLv2ThenMember` onto the interface, removing its ad hoc checks.
+>   - Route raw tree walks through the projections. Known today:
+>     - `TransitionGuards` filters `content` for `SysMLv2ReturnParameter` directly (behavior, generated
+>       `TransitionGuards.java:88`).
+>     - `NamespaceInheritance` tests `isA(member, "SysMLv2ReturnAttributeUsage")` (`NamespaceInheritance.java:150`).
+>     - `OccurrenceSemantics` skips a `ThenMember` owner by hand (`OccurrenceSemantics.java:46`).
+>   - Extend the ADR 0046 coverage guard to both directions.
+>   - Cost: every usage concept's `canBeChild` must accept the wrapper as a parent, plus the traversal
+>     discipline above. The editor gets a two-step entry (`return`, then the usage kind).
+>   - Benefit: cleans up `ThenMember` and serves future wrappers too (D5 entry transitions, D12 if/else bodies).
+>
+>   Not an argument either way: the language already has wrapper memberships
+>   (`Entry`/`Do`/`ExitActionMember`, `Trigger`/`Guard`/`EffectMembership`), so a wrapper does not
+>   break consistency.
+>
+>   Trade-off: option 1 is the cheaper and safer fix for `return` alone. Option 2 pays off if
+>   wrappers are to be handled uniformly anyway.
 >
 > The original audit text follows.
 
