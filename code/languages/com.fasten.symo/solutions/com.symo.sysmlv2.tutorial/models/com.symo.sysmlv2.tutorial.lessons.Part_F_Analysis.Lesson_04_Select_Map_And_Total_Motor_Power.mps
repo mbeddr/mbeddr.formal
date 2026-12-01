@@ -30,8 +30,10 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="1765159472090100744" name="com.symo.sysmlv2.baselan.structure.SysMLv2DivideExpression" flags="ng" index="hDUWS" />
       <concept id="6565018810687231263" name="com.symo.sysmlv2.baselan.structure.SysMLv2AndExpression" flags="ng" index="hRFjc" />
       <concept id="6565018810687231270" name="com.symo.sysmlv2.baselan.structure.SysMLv2LessThanOrEqualExpression" flags="ng" index="hRFjP" />
+      <concept id="6565018810687231272" name="com.symo.sysmlv2.baselan.structure.SysMLv2GreaterThanOrEqualExpression" flags="ng" index="hRFjV" />
       <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
         <child id="6565018810658700187" name="left" index="i2xD8" />
         <child id="6565018810658700188" name="right" index="i2xDf" />
@@ -60,6 +62,8 @@
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="9028721269187661116" name="isNonUnique" index="4JrGk" />
+        <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
@@ -113,7 +117,7 @@
   <node concept="2h0jOr" id="1xZ6N07MJtL">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="1xZ6N07MJtM" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson F4 - Select, map and total motor power (about 30 minutes)&#10;&#10;Goal: select an operating set of drone motors, check collection-wide conditions, and derive its power total, including when no motor qualifies.&#10;&#10;Before you start: A2 multiplicity, C1 reference usages, C7 collection subsets, and F1 calculation inputs and results. The supplied motor catalog makes this lesson self-contained.&#10;&#10;You will learn:&#10;- select existing motor references using a Boolean expression body&#10;- reuse the same predicate with forAll and exists to obtain single Boolean results&#10;- use an inferred body input and its local scope&#10;- map motors to numeric power samples with collect and total them with RealFunctions::sum&#10;- distinguish the empty-input results: no selected motors, no mapped samples, zero sum, forAll true and exists false&#10;&#10;Time box: 3 minutes for the catalog, 12 minutes for the worked selection, conditions and total, 10 minutes for the exercise, and 5 minutes to compare and explain the solution. All exercise steps are required. The predicate and mapper bodies are supplied so that editing concentrates on conditions and receivers.&#10;&#10;Roots: _020_motor_catalog, _030_select_available_motors, _040_map_and_total_power, _050_exercise and _060_exercise_solution.&#10;&#10;Read and trace the values by hand; the tutorial does not execute the expressions. Next: Part G links model claims to verification and stakeholder communication. General reduction and named callbacks remain beyond this lesson's time box." />
+      <property role="3HG_t5" value="Lesson F4 - Select, map and total motor power (about 30 minutes)&#10;&#10;Goal: select an operating set of drone motors, check collection-wide conditions, and derive its power total, including when no motor qualifies.&#10;&#10;Before you start: A2 multiplicity, C1 reference usages, C7 collection subsets, and F1 calculation inputs and results. The supplied motor catalog makes this lesson self-contained.&#10;&#10;You will learn:&#10;- select existing motor references using a Boolean expression body&#10;- reuse the same predicate with forAll and exists to obtain single Boolean results&#10;- use an inferred body input and its local scope&#10;- map motors to numeric power samples with collect and total them with RealFunctions::sum&#10;- retain repeated telemetry readings through select and collect using ordered nonunique declarations, and count entries with size&#10;- distinguish the empty-input results: no selected motors, no mapped samples, zero sum, forAll true and exists false&#10;&#10;Time box: 3 minutes for the catalog, 12 minutes for the worked selection, conditions, total and supplied telemetry trace, 10 minutes for the exercise, and 5 minutes to compare and explain the solution. All exercise steps are required. The telemetry branch is supplied for tracing and explanation; it adds no second construction exercise. The predicate and mapper bodies are supplied so that editing concentrates on conditions and receivers.&#10;&#10;Roots: _020_motor_catalog, _030_select_available_motors, _040_map_and_total_power, _050_exercise and _060_exercise_solution.&#10;&#10;Read and trace the values by hand; the tutorial does not execute the expressions. Next: Part G links model claims to verification and stakeholder communication. General reduction and named callbacks remain beyond this lesson's time box." />
       <property role="TrG5h" value="scope" />
     </node>
   </node>
@@ -122,7 +126,7 @@
     <node concept="3Z9vzX" id="1xZ6N07MJtP" role="2h0jOs">
       <property role="TrG5h" value="F4MotorCatalog" />
       <node concept="3HG_t4" id="1xZ6N07MJtQ" role="3Z9vGx">
-        <property role="3HG_t5" value="Four motor samples for one drone: frontLeft is available and draws 120 W; frontRight is available and draws 80 W; rearLeft is unavailable and draws 150 W; rearRight is available and draws 100 W. ratedPower uses ScalarValues::Real; every value in this lesson is a numeric power sample in watts. Quantity and unit modeling is covered in A3. motors is a reference collection of the four existing motors, not four additional owned components. The member redefinitions supply each motor's values." />
+        <property role="3HG_t5" value="Four motor samples for one drone: frontLeft is available and draws 120 W; frontRight is available and draws 80 W; rearLeft is unavailable and draws 150 W; rearRight is available and draws 100 W. ratedPower uses ScalarValues::Real; every value in this lesson is a numeric power sample in watts. Quantity and unit modeling is covered in A3. motors is a reference collection of the four existing motors, not four additional owned components. The member redefinitions supply each motor's values.&#10;&#10;motors is ordered so the supplied sequence order is available to later collection expressions. It remains unique: each of the four physical motors appears once. Mapping distinct motors to numeric readings can nevertheless produce equal values, so the mapped powerSamples collections are declared ordered nonunique." />
         <property role="TrG5h" value="catalog" />
       </node>
       <node concept="3ZUotO" id="1xZ6N07MJtR" role="3Z9vGx">
@@ -300,6 +304,7 @@
       </node>
       <node concept="35c6Nh" id="1xZ6N07MJvB" role="3Z9vGx">
         <property role="TrG5h" value="motors" />
+        <property role="4JrGu" value="true" />
         <node concept="35c6Ng" id="1xZ6N07MJvC" role="35c6Nl">
           <node concept="AsIwX" id="1xZ6N07MJvE" role="2_tBl3">
             <node concept="AsIwU" id="1xZ6N07MJvF" role="AsIwY">
@@ -380,6 +385,7 @@
       </node>
       <node concept="35c6Nh" id="1xZ6N07MJws" role="3Z9vGx">
         <property role="TrG5h" value="availableMotors" />
+        <property role="4JrGu" value="true" />
         <node concept="35c6Ng" id="1xZ6N07MJwt" role="35c6Nl">
           <node concept="AsIwX" id="1xZ6N07MJwv" role="2_tBl3">
             <node concept="AsIwU" id="1xZ6N07MJww" role="AsIwY">
@@ -589,12 +595,23 @@
           </node>
         </node>
       </node>
+      <node concept="3Z0THl" id="VFfRMaJQD4" role="3Z9vGx">
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <property role="3d8W_J" value="true" />
+        <node concept="AsIwX" id="VFfRMaJQD5" role="AsIwy">
+          <node concept="AsIwU" id="VFfRMaJQD6" role="AsIwY">
+            <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
+          </node>
+        </node>
+      </node>
       <node concept="3HG_t4" id="1xZ6N07MJxp" role="3Z9vGx">
         <property role="3HG_t5" value="collect maps each selected motor to its ratedPower. Its result contains Real samples 120.0, 80.0 and 100.0. This mapper returns one sample per selected motor, so powerSamples has the same 0..4 bounds. select keeps motor references, collect produces power values, and sum produces one Real total: 300.0 W.&#10;&#10;Compare the empty-input examples together:&#10;- emptyTotal is 0.0: sum returns one Real even with no samples.&#10;- emptyAll is true: an empty source has no element that violates the predicate.&#10;- emptyAny is false: an empty source has no element that satisfies it.&#10;The true predicate supplied to both empty checks does not create an element. Their results differ because every and at least one have different meanings.&#10;&#10;A true forAll result alone therefore does not establish that any motor was selected. Use an existence check when a nonempty operating set is required.&#10;&#10;The pipeline example combines the same selection, mapping and summation. The named intermediates expose the receivers you will edit in the exercise. Read the chained form for comparison; no additional pipeline construction is required. The model describes computations for manual reasoning; the editor does not evaluate them." />
         <property role="TrG5h" value="mapping_and_total" />
       </node>
       <node concept="8EhU9" id="1xZ6N07MJxq" role="3Z9vGx">
         <property role="TrG5h" value="powerSamples" />
+        <property role="4JrGu" value="true" />
+        <property role="4JrGk" value="true" />
         <node concept="3koz$G" id="1xZ6N07MJxr" role="2gbwqI">
           <node concept="AsIwX" id="1xZ6N07MJxu" role="3koz$E">
             <node concept="AsIwU" id="1xZ6N07MJxv" role="AsIwY">
@@ -856,6 +873,214 @@
           </node>
         </node>
       </node>
+      <node concept="3HG_t4" id="VFfRMaJQFW" role="3Z9vGx">
+        <property role="3HG_t5" value="Read the separate telemetry branch after the motor-power calculation. telemetryReadings records one channel's three samples, in supplied record order: (120.0, 80.0, 120.0) W. Its [3] ordered nonunique declaration establishes positions and permits the repeated 120.0. recordedCount is 3, not 2; size counts entries, not distinct numeric values.&#10;&#10;highReadings selects readings &gt;= 100.0 and retains both occurrences of 120.0. reportedReadings maps each retained reading by dividing by 1000.0, so its numeric kW samples are (0.12, 0.12); reportedCount is 2. Both intermediate attributes are ordered nonunique. Selection tests each source entry; mapping does not merge equal results. The mapper produces one output per retained entry.&#10;&#10;These are readings at different sampling positions, whereas totalPower adds contributions from different motors for one operating set. Do not treat the sum of readings over time as an instantaneous motor-power budget. ordered alone does not attach timestamps. The supplied record establishes this example's sequence; numeric conversion here uses Real values, with quantity types and units taught in A3.&#10;&#10;Trace this supplied branch by hand, then return to the existing operating-set exercise. No additional callback construction is required." />
+        <property role="TrG5h" value="repeated_readings" />
+      </node>
+      <node concept="8EhU9" id="VFfRMaJQD7" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="4JrGk" value="true" />
+        <property role="TrG5h" value="telemetryReadings" />
+        <node concept="8EhVB" id="VFfRMaJQD8" role="8EhU5">
+          <node concept="AsIwX" id="VFfRMaJQDa" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaJQDb" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRMaJQDc" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="VFfRMaJQDd" role="8EhU6">
+          <property role="8EhVr" value="3" />
+          <property role="8EhVk" value="3" />
+        </node>
+        <node concept="2KBPFl" id="VFfRMaJQDe" role="2gbwqI">
+          <node concept="1_WVX6" id="VFfRMaJQDf" role="2KBPFg">
+            <property role="1_WVXG" value="120.0" />
+          </node>
+          <node concept="1_WVX6" id="VFfRMaJQDg" role="2KBPFg">
+            <property role="1_WVXG" value="80.0" />
+          </node>
+          <node concept="1_WVX6" id="VFfRMaJQDh" role="2KBPFg">
+            <property role="1_WVXG" value="120.0" />
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRMaJQDi" role="3Z9vGx">
+        <property role="TrG5h" value="recordedCount" />
+        <node concept="8EhVB" id="VFfRMaJQDj" role="8EhU5">
+          <node concept="AsIwX" id="VFfRMaJQDl" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaJQDm" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRMaJQDn" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAF" resolve="Natural" />
+            </node>
+          </node>
+        </node>
+        <node concept="3koz$G" id="VFfRMaJQDo" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRMaJQDr" role="3koz$E">
+            <node concept="AsIwU" id="VFfRMaJQDs" role="AsIwY">
+              <ref role="AsIwW" to="l681:zudXjPt3WX" resolve="size" />
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRMaJQDt" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRMaJQDu" role="OOehQ">
+              <node concept="AsIwX" id="VFfRMaJQDy" role="fooMH">
+                <node concept="AsIwU" id="VFfRMaJQDz" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaJQD7" resolve="telemetryReadings" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRMaJQD$" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="4JrGk" value="true" />
+        <property role="TrG5h" value="highReadings" />
+        <node concept="8EhVB" id="VFfRMaJQD_" role="8EhU5">
+          <node concept="AsIwX" id="VFfRMaJQDB" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaJQDC" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRMaJQDD" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="VFfRMaJQDE" role="8EhU6">
+          <property role="8EhVr" value="0" />
+          <property role="8EhVk" value="3" />
+        </node>
+        <node concept="3koz$G" id="VFfRMaJQDF" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRMaJQDI" role="3koz$E">
+            <node concept="AsIwU" id="VFfRMaJQDJ" role="AsIwY">
+              <ref role="AsIwW" to="l681:1xZ6N05ODgS" resolve="select" />
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRMaJQDK" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRMaJQDL" role="OOehQ">
+              <node concept="AsIwX" id="VFfRMaJQDP" role="fooMH">
+                <node concept="AsIwU" id="VFfRMaJQDQ" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaJQD7" resolve="telemetryReadings" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRMaJQDR" role="3koz$F">
+            <node concept="sx05x" id="VFfRMaJQDT" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRMaJQDU" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="reading" />
+                <node concept="3xZtmk" id="VFfRMaJQDV" role="35c6Nr" />
+              </node>
+              <node concept="hRFjV" id="VFfRMaJQDW" role="sx0hm">
+                <node concept="8d1xg" id="VFfRMaJQDX" role="i2xD8">
+                  <node concept="fooMJ" id="VFfRMaJQDY" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRMaJQE2" role="fooMH">
+                      <node concept="AsIwU" id="VFfRMaJQE3" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRMaJQDU" resolve="reading" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="1_WVX6" id="VFfRMaJQE4" role="i2xDf">
+                  <property role="1_WVXG" value="100.0" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRMaJQE5" role="3Z9vGx">
+        <property role="4JrGu" value="true" />
+        <property role="4JrGk" value="true" />
+        <property role="TrG5h" value="reportedReadings" />
+        <node concept="8EhVB" id="VFfRMaJQE6" role="8EhU5">
+          <node concept="AsIwX" id="VFfRMaJQE8" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaJQE9" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRMaJQEa" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+        <node concept="8EhVq" id="VFfRMaJQEb" role="8EhU6">
+          <property role="8EhVr" value="0" />
+          <property role="8EhVk" value="3" />
+        </node>
+        <node concept="3koz$G" id="VFfRMaJQEc" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRMaJQEf" role="3koz$E">
+            <node concept="AsIwU" id="VFfRMaJQEg" role="AsIwY">
+              <ref role="AsIwW" to="l681:1xZ6N05ODhb" resolve="collect" />
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRMaJQEh" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRMaJQEi" role="OOehQ">
+              <node concept="AsIwX" id="VFfRMaJQEm" role="fooMH">
+                <node concept="AsIwU" id="VFfRMaJQEn" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaJQD$" resolve="highReadings" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="sx05w" id="VFfRMaJQEo" role="3koz$F">
+            <node concept="sx05x" id="VFfRMaJQEq" role="sx0lX">
+              <node concept="35c6Nh" id="VFfRMaJQEr" role="sx0hJ">
+                <property role="1Bdp3X" value="true" />
+                <property role="TrG5h" value="reading" />
+                <node concept="3xZtmk" id="VFfRMaJQEs" role="35c6Nr" />
+              </node>
+              <node concept="hDUWS" id="VFfRMaJQEt" role="sx0hm">
+                <node concept="8d1xg" id="VFfRMaJQEu" role="i2xD8">
+                  <node concept="fooMJ" id="VFfRMaJQEv" role="OOehQ">
+                    <node concept="AsIwX" id="VFfRMaJQEz" role="fooMH">
+                      <node concept="AsIwU" id="VFfRMaJQE$" role="AsIwY">
+                        <ref role="AsIwW" node="VFfRMaJQEr" resolve="reading" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="1_WVX6" id="VFfRMaJQE_" role="i2xDf">
+                  <property role="1_WVXG" value="1000.0" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="VFfRMaJQEA" role="3Z9vGx">
+        <property role="TrG5h" value="reportedCount" />
+        <node concept="8EhVB" id="VFfRMaJQEB" role="8EhU5">
+          <node concept="AsIwX" id="VFfRMaJQED" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaJQEE" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="VFfRMaJQEF" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAF" resolve="Natural" />
+            </node>
+          </node>
+        </node>
+        <node concept="3koz$G" id="VFfRMaJQEG" role="2gbwqI">
+          <node concept="AsIwX" id="VFfRMaJQEJ" role="3koz$E">
+            <node concept="AsIwU" id="VFfRMaJQEK" role="AsIwY">
+              <ref role="AsIwW" to="l681:zudXjPt3WX" resolve="size" />
+            </node>
+          </node>
+          <node concept="8d1xg" id="VFfRMaJQEL" role="3XEwz$">
+            <node concept="fooMJ" id="VFfRMaJQEM" role="OOehQ">
+              <node concept="AsIwX" id="VFfRMaJQEQ" role="fooMH">
+                <node concept="AsIwU" id="VFfRMaJQER" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRMaJQE5" resolve="reportedReadings" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="2h0jOr" id="1xZ6N07MJzI">
@@ -890,11 +1115,12 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N07MJzU" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (10 minutes). Plan a low-power operating set using the supplied motors. Predicate and mapper bodies are supplied; concentrate on what each operation receives and returns.&#10;&#10;1. Extend selectedMotors to require available AND ratedPower &lt;= 100.0. Keep one body input and a single Boolean predicate result. Predict the two selected motor names before editing.&#10;2. The starters powerSamples, allSelectedAvailable and anySelectedAvailable intentionally use the original motors collection. Change all three receivers to selectedMotors, preserving the supplied bodies. Explain the element type or result type of each operation.&#10;3. Keep totalPower as the sum of powerSamples. Record the selected names, power samples, total, and the two Boolean results. Explain why allMotorsAvailable in the worked model and allSelectedAvailable need not agree.&#10;4. Temporarily lower the threshold to 50.0. Predict the selected count, mapped sequence, total, and both Boolean results. Does allSelectedAvailable alone establish that an operating set exists? Explain the result of allSelectedAvailable and anySelectedAvailable together. Restore 100.0.&#10;&#10;Every step is required. Compare with _060 only after attempting all steps. Do not edit the supplied catalog. These checks describe the selected set; they are not a complete flight-readiness rule." />
+        <property role="3HG_t5" value="Exercise (10 minutes). Plan a low-power operating set using the supplied motors. Predicate and mapper bodies are supplied; concentrate on what each operation receives and returns.&#10;&#10;1. Extend selectedMotors to require available AND ratedPower &lt;= 100.0. Keep one body input and a single Boolean predicate result. Predict the two selected motor names before editing.&#10;2. The starters powerSamples, allSelectedAvailable and anySelectedAvailable intentionally use the original motors collection. Change all three receivers to selectedMotors, preserving the supplied bodies. Explain the element type or result type of each operation.&#10;3. Keep totalPower as the sum of powerSamples. Record the selected names, power samples, total, and the two Boolean results. Explain why allMotorsAvailable in the worked model and allSelectedAvailable need not agree. Then trace the supplied telemetry branch in _040: why do three recorded entries become two high readings and two reported readings, even though each output value is equal? Identify the two independent modifiers that preserve the intended record.&#10;4. Temporarily lower the threshold to 50.0. Predict the selected count, mapped sequence, total, and both Boolean results. Does allSelectedAvailable alone establish that an operating set exists? Explain the result of allSelectedAvailable and anySelectedAvailable together. Restore 100.0.&#10;&#10;Every step is required. Compare with _060 only after attempting all steps. Do not edit the supplied catalog. These checks describe the selected set; they are not a complete flight-readiness rule." />
         <property role="TrG5h" value="task" />
       </node>
       <node concept="35c6Nh" id="1xZ6N07MJzV" role="3Z9vGx">
         <property role="TrG5h" value="selectedMotors" />
+        <property role="4JrGu" value="true" />
         <node concept="35c6Ng" id="1xZ6N07MJzW" role="35c6Nl">
           <node concept="AsIwX" id="1xZ6N07MJzY" role="2_tBl3">
             <node concept="AsIwU" id="1xZ6N07MJzZ" role="AsIwY">
@@ -952,6 +1178,8 @@
       </node>
       <node concept="8EhU9" id="1xZ6N07MJ$_" role="3Z9vGx">
         <property role="TrG5h" value="powerSamples" />
+        <property role="4JrGu" value="true" />
+        <property role="4JrGk" value="true" />
         <node concept="3koz$G" id="1xZ6N07MJ$A" role="2gbwqI">
           <node concept="AsIwX" id="1xZ6N07MJ$D" role="3koz$E">
             <node concept="AsIwU" id="1xZ6N07MJ$E" role="AsIwY">
@@ -1185,11 +1413,12 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N07MJ_K" role="3Z9vGx">
-        <property role="3HG_t5" value="One solution. frontRight and rearRight are available and draw at most 100.0 W. Their power samples are 80.0 and 100.0, giving totalPower = 180.0 W. allSelectedAvailable is true and anySelectedAvailable is true. Every sample and condition now uses selectedMotors as its receiver.&#10;&#10;The original catalog's allMotorsAvailable is false because it includes rearLeft. That does not contradict allSelectedAvailable: the two checks receive different collections. frontLeft is available but exceeds the exercise limit; rearLeft is unavailable and also exceeds it.&#10;&#10;At a threshold of 50.0, selectedMotors and powerSamples have no values. totalPower is still one Real, 0.0. allSelectedAvailable is true because no selected motor violates availability; anySelectedAvailable is false because no selected motor exists. Their conjunction is false, so it avoids treating the empty selection as an available operating set. Restoring 100.0 restores 180.0 W and both Boolean results to true.&#10;&#10;select retains motors; collect produces power values; sum aggregates those values; forAll and exists return single Booleans. Body inputs are inferred from their own receivers and remain local. Explain the receiver and result type of each operation before considering the exercise complete." />
+        <property role="3HG_t5" value="One solution. frontRight and rearRight are available and draw at most 100.0 W. Their power samples are 80.0 and 100.0, giving totalPower = 180.0 W. allSelectedAvailable is true and anySelectedAvailable is true. Every sample and condition now uses selectedMotors as its receiver.&#10;&#10;The original catalog's allMotorsAvailable is false because it includes rearLeft. That does not contradict allSelectedAvailable: the two checks receive different collections. frontLeft is available but exceeds the exercise limit; rearLeft is unavailable and also exceeds it.&#10;&#10;At a threshold of 50.0, selectedMotors and powerSamples have no values. totalPower is still one Real, 0.0. allSelectedAvailable is true because no selected motor violates availability; anySelectedAvailable is false because no selected motor exists. Their conjunction is false, so it avoids treating the empty selection as an available operating set. Restoring 100.0 restores 180.0 W and both Boolean results to true.&#10;&#10;select retains motors; collect produces power values; sum aggregates those values; forAll and exists return single Booleans. Body inputs are inferred from their own receivers and remain local. Explain the receiver and result type of each operation before considering the exercise complete.&#10;&#10;For the supplied telemetry comparison in _040, the input entries are (120.0, 80.0, 120.0), so recordedCount = 3. Selection retains (120.0, 120.0), and mapping gives (0.12, 0.12), so reportedCount = 2. ordered preserves positions and nonunique permits repeated equal values. This differs from the unique motors collection: equal power readings do not imply that two distinct motors are the same motor. The telemetry branch represents repeated samples, not additional simultaneous motor contributions." />
         <property role="TrG5h" value="answer" />
       </node>
       <node concept="35c6Nh" id="1xZ6N07MJ_L" role="3Z9vGx">
         <property role="TrG5h" value="selectedMotors" />
+        <property role="4JrGu" value="true" />
         <node concept="35c6Ng" id="1xZ6N07MJ_M" role="35c6Nl">
           <node concept="AsIwX" id="1xZ6N07MJ_O" role="2_tBl3">
             <node concept="AsIwU" id="1xZ6N07MJ_P" role="AsIwY">
@@ -1272,6 +1501,8 @@
       </node>
       <node concept="8EhU9" id="1xZ6N07MJAJ" role="3Z9vGx">
         <property role="TrG5h" value="powerSamples" />
+        <property role="4JrGu" value="true" />
+        <property role="4JrGk" value="true" />
         <node concept="3koz$G" id="1xZ6N07MJAK" role="2gbwqI">
           <node concept="AsIwX" id="1xZ6N07MJAN" role="3koz$E">
             <node concept="AsIwU" id="1xZ6N07MJAO" role="AsIwY">

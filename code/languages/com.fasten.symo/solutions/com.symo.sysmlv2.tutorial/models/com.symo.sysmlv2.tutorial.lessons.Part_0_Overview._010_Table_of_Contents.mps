@@ -30,7 +30,7 @@
   <node concept="2h0jOr" id="7vLXn591F3w">
     <property role="TrG5h" value="_020_curriculum" />
     <node concept="3HG_t4" id="7vLXn591F3x" role="2h0jOs">
-      <property role="3HG_t5" value="Part A - Foundations&#10;&#10;Lesson 1: Definitions and usages  [available]&#10;Lesson 2: Several of a kind: multiplicity and a concrete drone  [available]&#10;Lesson 3: Properties: quantities, units and enumerated choices  [available]" />
+      <property role="3HG_t5" value="Part A - Foundations&#10;&#10;Lesson 1: Definitions and usages  [available]&#10;Lesson 2: Several of a kind: multiplicity, ordering, uniqueness and a concrete drone  [available]&#10;Lesson 3: Properties: quantities, units and enumerated choices  [available]" />
       <property role="TrG5h" value="part_A" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3y" role="2h0jOs">
@@ -38,7 +38,7 @@
       <property role="TrG5h" value="part_B" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3z" role="2h0jOs">
-      <property role="3HG_t5" value="Part C - System architecture&#10;&#10;Lesson 1: Decompose the system: owned parts and references  [available]&#10;Lesson 2: Give parts ports  [available]&#10;Lesson 3: Connect the ports  [available]&#10;Lesson 4: Define the interface: what flows across  [available]&#10;Lesson 5: Variants of a component: specialization  [available]&#10;Lesson 6: Adapt a part: redefinition  [available]&#10;Lesson 7: Describe subsets of a collection: typing, subsetting and redefinition  [available]&#10;Lesson 8: Organize a larger model: packages and libraries  [available]&#10;Lesson 9: Connect the system boundary to its internals: port bindings and external connections  [available]" />
+      <property role="3HG_t5" value="Part C - System architecture&#10;&#10;Lesson 1: Decompose the system: owned parts and references  [available]&#10;Lesson 2: Give parts ports  [available]&#10;Lesson 3: Connect the ports: ordered positions and distinct physical members  [available]&#10;Lesson 4: Define the interface: what flows across  [available]&#10;Lesson 5: Variants of a component: specialization  [available]&#10;Lesson 6: Adapt a part: redefinition  [available]&#10;Lesson 7: Describe subsets of a collection: typing, subsetting, redefinition and uniqueness conformance  [available]&#10;Lesson 8: Organize a larger model: packages and libraries  [available]&#10;Lesson 9: Connect the system boundary to its internals: port bindings and external connections  [available]" />
       <property role="TrG5h" value="part_C" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3$" role="2h0jOs">
@@ -50,7 +50,7 @@
       <property role="TrG5h" value="part_E" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3A" role="2h0jOs">
-      <property role="3HG_t5" value="Part F - Analysis&#10;&#10;Lesson 1: Compute a value and bind its inputs: calculations, nested calls and bindings. Includes a conditional mission reserve with compatible quantity alternatives  [available] .&#10;Lesson 2: A mass or range budget  [available]&#10;Lesson 3: Compare two designs: analysis case  [available]&#10;Lesson 4: Select, map and total motor power: selection, all/any conditions, inferred inputs and standard summation  [available]" />
+      <property role="3HG_t5" value="Part F - Analysis&#10;&#10;Lesson 1: Compute a value and bind its inputs: calculations, nested calls and bindings. Includes a conditional mission reserve with compatible quantity alternatives  [available] .&#10;Lesson 2: A mass or range budget  [available]&#10;Lesson 3: Compare two designs: analysis case  [available]&#10;Lesson 4: Select, map and total motor power: selection, all/any conditions, inferred inputs, standard summation and repeated telemetry entries  [available]" />
       <property role="TrG5h" value="part_F" />
     </node>
     <node concept="3HG_t4" id="7vLXn591F3B" role="2h0jOs">
