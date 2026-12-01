@@ -103,6 +103,7 @@
         <child id="6353433212862553321" name="result" index="4Zb4L" />
       </concept>
       <concept id="6353433212862553315" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameter" flags="ng" index="4Zb4V" />
+      <concept id="7270937307965565810" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceUsage" flags="ng" index="5yUm7" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
       <concept id="6353433212885160000" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingDefinition" flags="ng" index="66VQo" />
@@ -177,6 +178,7 @@
         <child id="6565018810658700190" name="operand" index="i2xDd" />
       </concept>
       <concept id="6565018810720554055" name="com.symo.sysmlv2.baselan.structure.SysMLv2ParensExpression" flags="ng" index="nQyQk" />
+      <concept id="4690398249177261840" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceDefinition" flags="ng" index="oh8db" />
       <concept id="1765159472008469072" name="com.symo.sysmlv2.baselan.structure.SysMLv2BodyExpression" flags="ng" index="sx05w">
         <child id="1765159472008470093" name="body" index="sx0lX" />
       </concept>
@@ -276,6 +278,7 @@
         <property id="284754763133676347" name="expressionText" index="3bnkR9" />
       </concept>
       <concept id="7267068243734581638" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Type" flags="ngI" index="3eyS6m">
+        <property id="4117158836588428177" name="isIndividual" index="3b_qQO" />
         <property id="4117158836588424503" name="isVariation" index="3b_rGi" />
         <property id="7267068243734581640" name="isAbstract" index="3eyS6o" />
       </concept>
@@ -5578,14 +5581,17 @@
       <node concept="2h0jOr" id="44cY$c$v3Sl" role="1qenE9">
         <property role="TrG5h" value="demo" />
         <node concept="2h0jOo" id="44cY$c$v3Sm" role="2h0jOs" />
-        <node concept="8GF0z" id="44cY$c$v3Sn" role="2h0jOs">
-          <property role="TrG5h" value="engine" />
-          <node concept="LIFWc" id="44cY$c$v3So" role="lGtFl">
-            <property role="LIFWd" value="Constant_bu76z7_l0a" />
-            <property role="LIFWa" value="0" />
-            <property role="OXtK3" value="true" />
-            <property role="p6zMq" value="0" />
-            <property role="p6zMs" value="0" />
+        <node concept="8GF0z" id="VFfRM9Omfr" role="2h0jOs">
+          <property role="TrG5h" value="aircraft" />
+          <node concept="8GF0z" id="VFfRM9Omfs" role="8GFem">
+            <property role="TrG5h" value="engine" />
+            <node concept="LIFWc" id="VFfRM9Omft" role="lGtFl">
+              <property role="LIFWd" value="Constant_bu76z7_l0a" />
+              <property role="LIFWa" value="0" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
           </node>
         </node>
         <node concept="2h0jOo" id="44cY$c$v3Sp" role="2h0jOs" />
@@ -5595,19 +5601,22 @@
       <node concept="2h0jOr" id="44cY$c$v3Sr" role="1qenE9">
         <property role="TrG5h" value="demo" />
         <node concept="2h0jOo" id="44cY$c$v3Ss" role="2h0jOs" />
-        <node concept="8GF0z" id="44cY$c$v3St" role="2h0jOs">
-          <property role="TrG5h" value="engine" />
-          <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+        <node concept="8GF0z" id="VFfRM9Omfu" role="2h0jOs">
+          <property role="TrG5h" value="aircraft" />
+          <node concept="8GF0z" id="VFfRM9Omfv" role="8GFem">
+            <property role="TrG5h" value="engine" />
+            <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+          </node>
         </node>
         <node concept="2h0jOo" id="44cY$c$v3Su" role="2h0jOs" />
       </node>
     </node>
-    <node concept="3clFbS" id="44cY$c$v3Sv" role="LjaKd">
-      <node concept="2TK7Tu" id="44cY$c$v3Sw" role="3cqZAp">
+    <node concept="3clFbS" id="VFfRMag_un" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRMag_uo" role="3cqZAp">
         <property role="2TTd_B" value="snapshot" />
       </node>
-      <node concept="2HxZob" id="44cY$c$v3Sx" role="3cqZAp">
-        <node concept="3iKlGA" id="44cY$c$v3Sy" role="3iKnsn">
+      <node concept="2HxZob" id="VFfRMag_up" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRMag_uq" role="3iKnsn">
           <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
       </node>
@@ -12336,6 +12345,208 @@
       <node concept="yd1bK" id="VFfRM2UyjV" role="3cqZAp">
         <node concept="pLAjd" id="VFfRM2UyjW" role="yd6KS">
           <property role="pLAjf" value="VK_ESCAPE" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRM5PgkC">
+    <property role="3YCmrE" value="typing snapshot in front of an unset part usage sets its portion kind" />
+    <property role="TrG5h" value="_719_Individual_OccurrenceDefinition" />
+    <node concept="1qefOq" id="VFfRM5PgkD" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRM5PgkE" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5PgkF" role="2h0jOs" />
+        <node concept="oh8db" id="VFfRM5PgkG" role="2h0jOs">
+          <property role="TrG5h" value="delivery" />
+          <node concept="LIFWc" id="VFfRM5PgkH" role="lGtFl">
+            <property role="LIFWd" value="Constant_q7dh03_e0a" />
+            <property role="LIFWa" value="0" />
+            <property role="OXtK3" value="true" />
+            <property role="p6zMq" value="0" />
+            <property role="p6zMs" value="0" />
+          </node>
+        </node>
+        <node concept="2h0jOo" id="VFfRM5PgkI" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRM5PgkJ" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRM5PgkK" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5PgkL" role="2h0jOs" />
+        <node concept="oh8db" id="VFfRM5PgkM" role="2h0jOs">
+          <property role="TrG5h" value="delivery" />
+          <property role="3b_qQO" value="true" />
+        </node>
+        <node concept="2h0jOo" id="VFfRM5PgkN" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRM5PgkO" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRM5PgkP" role="3cqZAp">
+        <property role="2TTd_B" value="individual" />
+      </node>
+      <node concept="2HxZob" id="VFfRM5PgkQ" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRM5PgkR" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRM5PgkS">
+    <property role="3YCmrE" value="typing snapshot in front of an unset part usage sets its portion kind" />
+    <property role="TrG5h" value="_720_Individual_OccurrenceUsage" />
+    <node concept="1qefOq" id="VFfRM5PgkT" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRM5PgkU" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5PgkV" role="2h0jOs" />
+        <node concept="5yUm7" id="VFfRM5PgkW" role="2h0jOs">
+          <property role="TrG5h" value="delivery" />
+          <node concept="LIFWc" id="VFfRM5PgkX" role="lGtFl">
+            <property role="LIFWd" value="Constant_9y6173_m0a" />
+            <property role="LIFWa" value="0" />
+            <property role="OXtK3" value="true" />
+            <property role="p6zMq" value="0" />
+            <property role="p6zMs" value="0" />
+          </node>
+          <node concept="35c6Ng" id="VFfRM7U9rd" role="SPUDp">
+            <node concept="AsIwX" id="VFfRM7U9rf" role="2_tBl3">
+              <node concept="AsIwU" id="VFfRM7U9rg" role="AsIwY">
+                <ref role="AsIwW" node="VFfRM7U9rc" resolve="Delivery42" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2h0jOo" id="VFfRM5PgkY" role="2h0jOs" />
+        <node concept="oh8db" id="VFfRM7U9rc" role="2h0jOs">
+          <property role="3b_qQO" value="true" />
+          <property role="TrG5h" value="Delivery42" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRM5PgkZ" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRM5Pgl0" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5Pgl1" role="2h0jOs" />
+        <node concept="5yUm7" id="VFfRM5Pgl2" role="2h0jOs">
+          <property role="TrG5h" value="delivery" />
+          <property role="3b_qQO" value="true" />
+          <node concept="35c6Ng" id="VFfRM7U9ri" role="SPUDp">
+            <node concept="AsIwX" id="VFfRM7U9rk" role="2_tBl3">
+              <node concept="AsIwU" id="VFfRM7U9rl" role="AsIwY">
+                <ref role="AsIwW" node="VFfRM7U9rh" resolve="Delivery42" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2h0jOo" id="VFfRM5Pgl3" role="2h0jOs" />
+        <node concept="oh8db" id="VFfRM7U9rh" role="2h0jOs">
+          <property role="3b_qQO" value="true" />
+          <property role="TrG5h" value="Delivery42" />
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRM5Pgl4" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRM5Pgl5" role="3cqZAp">
+        <property role="2TTd_B" value="individual" />
+      </node>
+      <node concept="2HxZob" id="VFfRM5Pgl6" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRM5Pgl7" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRM5Pgl8">
+    <property role="3YCmrE" value="typing snapshot in front of an unset part usage sets its portion kind" />
+    <property role="TrG5h" value="_721_Snapshot_OccurrenceUsage" />
+    <node concept="1qefOq" id="VFfRM5Pgl9" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRM5Pgla" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5Pglb" role="2h0jOs" />
+        <node concept="8GF0z" id="VFfRM7U9rm" role="2h0jOs">
+          <property role="TrG5h" value="aircraft" />
+          <node concept="5yUm7" id="VFfRM7U9rn" role="8GFem">
+            <property role="TrG5h" value="delivery" />
+            <node concept="LIFWc" id="VFfRM7U9ro" role="lGtFl">
+              <property role="LIFWd" value="Constant_9y6173_m0a" />
+              <property role="LIFWa" value="0" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="2h0jOo" id="VFfRM5Pgle" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRM5Pglf" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRM5Pglg" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5Pglh" role="2h0jOs" />
+        <node concept="8GF0z" id="VFfRM7U9rp" role="2h0jOs">
+          <property role="TrG5h" value="aircraft" />
+          <node concept="5yUm7" id="VFfRM7U9rq" role="8GFem">
+            <property role="TrG5h" value="delivery" />
+            <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+          </node>
+        </node>
+        <node concept="2h0jOo" id="VFfRM5Pglj" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRM5Pglk" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRM5Pgll" role="3cqZAp">
+        <property role="2TTd_B" value="snapshot" />
+      </node>
+      <node concept="2HxZob" id="VFfRM5Pglm" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRM5Pgln" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="VFfRM5Pglo">
+    <property role="3YCmrE" value="typing snapshot in front of an unset part usage sets its portion kind" />
+    <property role="TrG5h" value="_722_Timeslice_OccurrenceUsage" />
+    <node concept="1qefOq" id="VFfRM5Pglp" role="25YQCW">
+      <node concept="2h0jOr" id="VFfRM5Pglq" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5Pglr" role="2h0jOs" />
+        <node concept="8GF0z" id="VFfRM7U9rr" role="2h0jOs">
+          <property role="TrG5h" value="aircraft" />
+          <node concept="5yUm7" id="VFfRM7U9rs" role="8GFem">
+            <property role="TrG5h" value="delivery" />
+            <node concept="LIFWc" id="VFfRM7U9rt" role="lGtFl">
+              <property role="LIFWd" value="Constant_9y6173_m0a" />
+              <property role="LIFWa" value="0" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="2h0jOo" id="VFfRM5Pglu" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="1qefOq" id="VFfRM5Pglv" role="25YQFr">
+      <node concept="2h0jOr" id="VFfRM5Pglw" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="2h0jOo" id="VFfRM5Pglx" role="2h0jOs" />
+        <node concept="8GF0z" id="VFfRM7U9ru" role="2h0jOs">
+          <property role="TrG5h" value="aircraft" />
+          <node concept="5yUm7" id="VFfRM7U9rv" role="8GFem">
+            <property role="TrG5h" value="delivery" />
+            <property role="3b_rGq" value="4GmCH_9ykuo/timeslice" />
+          </node>
+        </node>
+        <node concept="2h0jOo" id="VFfRM5Pglz" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="VFfRM5Pgl$" role="LjaKd">
+      <node concept="2TK7Tu" id="VFfRM5Pgl_" role="3cqZAp">
+        <property role="2TTd_B" value="timeslice" />
+      </node>
+      <node concept="2HxZob" id="VFfRM5PglA" role="3cqZAp">
+        <node concept="3iKlGA" id="VFfRM5PglB" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
         </node>
       </node>
     </node>

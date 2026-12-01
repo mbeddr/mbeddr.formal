@@ -327,8 +327,10 @@
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="9028721269187661116" name="isNonUnique" index="4JrGk" />
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
+        <property id="4117158836588424511" name="portionKind" index="3b_rGq" />
         <child id="7140692429575677858" name="subsets" index="3wdj9c" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
@@ -395,6 +397,7 @@
         <property id="284754763133676347" name="expressionText" index="3bnkR9" />
       </concept>
       <concept id="7267068243734581638" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Type" flags="ngI" index="3eyS6m">
+        <property id="4117158836588428177" name="isIndividual" index="3b_qQO" />
         <property id="7267068243734581640" name="isAbstract" index="3eyS6o" />
       </concept>
       <concept id="15429407285242330" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedCalcRef" flags="ng" index="3koz$G">
@@ -38515,6 +38518,562 @@
             <node concept="liA8E" id="VFfRM2Tf4i" role="2OqNvi">
               <ref role="37wK5l" to="33ny:~List.isEmpty()" resolve="isEmpty" />
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="VFfRM5P20w">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_490_IndividualsAndTemporalPortions" />
+    <node concept="1qefOq" id="VFfRM5P20x" role="1SKRRt">
+      <node concept="2h0jOr" id="VFfRM5P20y" role="1qenE9">
+        <property role="TrG5h" value="OccurrenceContracts" />
+        <node concept="3Z9vzX" id="VFfRM5P20z" role="2h0jOs">
+          <property role="TrG5h" value="OccurrenceContracts" />
+          <node concept="3ZUotO" id="VFfRM5P20$" role="3Z9vGx">
+            <property role="TrG5h" value="Drone" />
+            <node concept="8EhU9" id="VFfRM5P20_" role="3w00ZY">
+              <property role="TrG5h" value="charge" />
+              <node concept="1_WVX6" id="VFfRM5P20A" role="2gbwqI">
+                <property role="1_WVXG" value="100" />
+              </node>
+              <node concept="8EhVB" id="VFfRM5P20B" role="8EhU5">
+                <node concept="AsIwX" id="VFfRM5P20D" role="2_tBl3">
+                  <node concept="AsIwU" id="VFfRM5P20E" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                  </node>
+                  <node concept="AsIwU" id="VFfRM5P20F" role="AsIwY">
+                    <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="VFfRM5P20G" role="lGtFl">
+                <property role="TrG5h" value="occurrenceContracts7" />
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRM5P20H" role="lGtFl">
+              <property role="TrG5h" value="occurrenceContracts2" />
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRM5P20I" role="3Z9vGx">
+            <property role="3b_qQO" value="true" />
+            <property role="TrG5h" value="Drone17" />
+            <node concept="8CKM2" id="VFfRM5P20J" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRM5P20K" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P20L" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20$" resolve="Drone" />
+                  <node concept="3xLA65" id="VFfRM5P20M" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts1" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRM5P20N" role="lGtFl">
+              <property role="TrG5h" value="occurrenceContracts5" />
+            </node>
+          </node>
+          <node concept="3ZUotO" id="VFfRM5P20O" role="3Z9vGx">
+            <property role="3b_qQO" value="true" />
+            <property role="TrG5h" value="Drone18" />
+            <node concept="8CKM2" id="VFfRM5P20P" role="3w00Zx">
+              <node concept="AsIwX" id="VFfRM5P20Q" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P20R" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20$" resolve="Drone" />
+                  <node concept="3xLA65" id="VFfRM5P20S" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts3" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRM5P20T" role="lGtFl">
+              <property role="TrG5h" value="occurrenceContracts16" />
+            </node>
+          </node>
+          <node concept="1AcQlj" id="VFfRM5P20U" role="3Z9vGx">
+            <property role="TrG5h" value="SelectedAircraft" />
+            <node concept="AsIwX" id="VFfRM5P20V" role="2Z$kEI">
+              <node concept="AsIwU" id="VFfRM5P20W" role="AsIwY">
+                <ref role="AsIwW" node="VFfRM5P20I" resolve="Drone17" />
+                <node concept="3xLA65" id="VFfRM5P20X" role="lGtFl">
+                  <property role="TrG5h" value="occurrenceContracts4" />
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRM5P20Y" role="lGtFl">
+              <property role="TrG5h" value="occurrenceContracts12" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P20Z" role="3Z9vGx">
+            <property role="3b_qQO" value="true" />
+            <property role="TrG5h" value="aircraft" />
+            <node concept="8CKM2" id="VFfRM5P210" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P211" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P212" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20I" resolve="Drone17" />
+                  <node concept="3xLA65" id="VFfRM5P213" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts8" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="5yUm7" id="VFfRM5P214" role="8GFem">
+              <property role="3b_rGq" value="4GmCH_9ykuo/timeslice" />
+              <property role="TrG5h" value="cruise" />
+              <node concept="5yUm7" id="VFfRM5P215" role="SPUDq">
+                <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+                <property role="TrG5h" value="touchdown" />
+                <node concept="3xLA65" id="VFfRM5P216" role="lGtFl">
+                  <property role="TrG5h" value="nested" />
+                </node>
+              </node>
+              <node concept="3xLA65" id="VFfRM5P217" role="lGtFl">
+                <property role="TrG5h" value="phase" />
+              </node>
+            </node>
+            <node concept="8GF0z" id="VFfRM5P218" role="8GFem">
+              <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+              <property role="TrG5h" value="onPad" />
+              <node concept="8EhU9" id="VFfRM5P219" role="8GFem">
+                <property role="TrG5h" value="charge" />
+                <node concept="1_WVX6" id="VFfRM5P21a" role="2gbwqI">
+                  <property role="1_WVXG" value="95" />
+                </node>
+                <node concept="fooMJ" id="VFfRM5P21b" role="3wdj9d">
+                  <node concept="AsIwX" id="VFfRM5P21f" role="fooMH">
+                    <node concept="AsIwU" id="VFfRM5P21g" role="AsIwY">
+                      <ref role="AsIwW" node="VFfRM5P20_" resolve="charge" />
+                      <node concept="3xLA65" id="VFfRM5P21h" role="lGtFl">
+                        <property role="TrG5h" value="occurrenceContracts6" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="VFfRM5P21i" role="lGtFl">
+                <property role="TrG5h" value="snapshot" />
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRM5P21j" role="lGtFl">
+              <property role="TrG5h" value="aircraft" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P21k" role="3Z9vGx">
+            <property role="TrG5h" value="inferred" />
+            <node concept="8CKM2" id="VFfRM5P21l" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P21m" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P21n" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20I" resolve="Drone17" />
+                  <node concept="3xLA65" id="VFfRM5P21o" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts9" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRM5P21p" role="lGtFl">
+              <property role="TrG5h" value="inferred" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P21q" role="3Z9vGx">
+            <property role="3b_qQO" value="true" />
+            <property role="TrG5h" value="sameIdentity" />
+            <node concept="8CKM2" id="VFfRM5P21r" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P21s" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P21t" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20I" resolve="Drone17" />
+                  <node concept="3xLA65" id="VFfRM5P21u" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts10" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8CKM2" id="VFfRM5P21v" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P21w" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P21x" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20U" resolve="SelectedAircraft" />
+                  <node concept="3xLA65" id="VFfRM5P21y" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts11" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="VFfRM5P21z" role="lGtFl">
+              <property role="TrG5h" value="same" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P21$" role="3Z9vGx">
+            <property role="3b_qQO" value="true" />
+            <property role="TrG5h" value="notAnIndividual" />
+            <node concept="8CKM2" id="VFfRM5P21_" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P21A" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P21B" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20$" resolve="Drone" />
+                  <node concept="3xLA65" id="VFfRM5P21C" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts13" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRM5P21D" role="lGtFl">
+              <node concept="1TM$A" id="VFfRM5P21E" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRM5P21F" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRM4$mv0" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P21G" role="3Z9vGx">
+            <property role="TrG5h" value="twoIdentities" />
+            <node concept="8CKM2" id="VFfRM5P21H" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P21I" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P21J" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20I" resolve="Drone17" />
+                  <node concept="3xLA65" id="VFfRM5P21K" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts14" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8CKM2" id="VFfRM5P21L" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P21M" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P21N" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20O" resolve="Drone18" />
+                  <node concept="3xLA65" id="VFfRM5P21O" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts15" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="7CXmI" id="VFfRM5P21P" role="lGtFl">
+              <node concept="1TM$A" id="VFfRM5P21Q" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRM5P21R" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRM4$mv0" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="5yUm7" id="VFfRM5P21S" role="3Z9vGx">
+            <property role="3b_rGq" value="4GmCH_9ykuo/timeslice" />
+            <property role="TrG5h" value="unowned" />
+            <node concept="7CXmI" id="VFfRM5P21T" role="lGtFl">
+              <node concept="1TM$A" id="VFfRM5P21U" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRM5P21V" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRM4$mv0" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P21W" role="3Z9vGx">
+            <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+            <property role="TrG5h" value="unownedSnapshot" />
+            <node concept="7CXmI" id="VFfRM5P21X" role="lGtFl">
+              <node concept="1TM$A" id="VFfRM5P21Y" role="7EUXB">
+                <node concept="2PYRI3" id="VFfRM5P21Z" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:VFfRM4$mv0" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P220" role="3Z9vGx">
+            <property role="TrG5h" value="ordinary" />
+            <node concept="8CKM2" id="VFfRM5P221" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P222" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P223" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20$" resolve="Drone" />
+                  <node concept="3xLA65" id="VFfRM5P224" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts17" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="5yUm7" id="VFfRM5P225" role="8GFem">
+              <property role="3b_rGq" value="4GmCH_9ykuo/timeslice" />
+              <property role="TrG5h" value="ordinaryPhase" />
+            </node>
+            <node concept="3xLA65" id="VFfRM5P226" role="lGtFl">
+              <property role="TrG5h" value="ordinary" />
+            </node>
+          </node>
+          <node concept="5yUm7" id="VFfRM5P227" role="3Z9vGx">
+            <property role="TrG5h" value="notAPortion" />
+            <node concept="3xLA65" id="VFfRM5P228" role="lGtFl">
+              <property role="TrG5h" value="toplevel" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="VFfRM5P229" role="3Z9vGx">
+            <property role="3b_qQO" value="true" />
+            <property role="4JrGk" value="true" />
+            <property role="TrG5h" value="repeatedObservations" />
+            <node concept="8CKM2" id="VFfRM5P22a" role="3w00ZT">
+              <node concept="AsIwX" id="VFfRM5P22b" role="1MHwYB">
+                <node concept="AsIwU" id="VFfRM5P22c" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5P20I" resolve="Drone17" />
+                  <node concept="3xLA65" id="VFfRM5P22d" role="lGtFl">
+                    <property role="TrG5h" value="occurrenceContracts18" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8EhVq" id="VFfRM5P22e" role="3w00ZS">
+              <property role="8EhVr" value="0" />
+              <property role="8EhVk" value="*" />
+            </node>
+            <node concept="3xLA65" id="VFfRM5P22f" role="lGtFl">
+              <property role="TrG5h" value="fleet" />
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="VFfRM5P22g" role="lGtFl">
+          <property role="TrG5h" value="expectedOccurrenceContracts" />
+        </node>
+        <node concept="7CXmI" id="VFfRM5P22h" role="lGtFl">
+          <node concept="7OXhh" id="VFfRM5P22i" role="7EUXB">
+            <property role="GvXf4" value="true" />
+            <property role="G7GLP" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P22j" role="1SL9yI">
+      <property role="TrG5h" value="testExplicitIndividual" />
+      <node concept="3cqZAl" id="VFfRM5P22l" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P22r" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P22q" role="3cqZAp">
+          <node concept="2YIFZM" id="VFfRM5P22s" role="1gVkn0">
+            <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+            <ref role="37wK5l" to="5wt7:VFfRM4zKij" resolve="isIndividual" />
+            <node concept="3xONca" id="VFfRM5P23U" role="37wK5m">
+              <ref role="3xOPvv" node="VFfRM5P21j" resolve="aircraft" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P23V" role="1SL9yI">
+      <property role="TrG5h" value="testImplicitIndividual" />
+      <node concept="3cqZAl" id="VFfRM5P23X" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P243" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P242" role="3cqZAp">
+          <node concept="2YIFZM" id="VFfRM5P244" role="1gVkn0">
+            <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+            <ref role="37wK5l" to="5wt7:VFfRM4zKij" resolve="isIndividual" />
+            <node concept="3xONca" id="VFfRM5P26q" role="37wK5m">
+              <ref role="3xOPvv" node="VFfRM5P21p" resolve="inferred" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P26r" role="1SL9yI">
+      <property role="TrG5h" value="testIndividualDefinition" />
+      <node concept="3cqZAl" id="VFfRM5P26t" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P26_" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P26$" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRM5P27e" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P26Q" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKhx" resolve="individualDefinition" />
+              <node concept="3xONca" id="VFfRM5P2dr" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P21p" resolve="inferred" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRM5P27f" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+              <node concept="3xONca" id="VFfRM5P2ds" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P20N" resolve="occurrenceContracts5" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P2dt" role="1SL9yI">
+      <property role="TrG5h" value="testAliasDeduplicatesIdentity" />
+      <node concept="3cqZAl" id="VFfRM5P2dv" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P2dB" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P2dA" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRM5P2eg" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P2dS" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKhx" resolve="individualDefinition" />
+              <node concept="3xONca" id="VFfRM5P2rr" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P21z" resolve="same" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRM5P2eh" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+              <node concept="3xONca" id="VFfRM5P2rs" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P20N" resolve="occurrenceContracts5" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P2rt" role="1SL9yI">
+      <property role="TrG5h" value="testPortionInheritsIndividualType" />
+      <node concept="3cqZAl" id="VFfRM5P2rv" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P2rB" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P2rA" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRM5P2sg" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P2rS" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKhx" resolve="individualDefinition" />
+              <node concept="3xONca" id="VFfRM5P2DQ" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P217" resolve="phase" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRM5P2sh" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+              <node concept="3xONca" id="VFfRM5P2DR" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P20N" resolve="occurrenceContracts5" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P2DS" role="1SL9yI">
+      <property role="TrG5h" value="testNestedSnapshotKeepsIdentity" />
+      <node concept="3cqZAl" id="VFfRM5P2DU" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P2E2" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P2E1" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRM5P2EF" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P2Ej" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKhx" resolve="individualDefinition" />
+              <node concept="3xONca" id="VFfRM5P2Uw" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P216" resolve="nested" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRM5P2EG" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+              <node concept="3xONca" id="VFfRM5P2Ux" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P20N" resolve="occurrenceContracts5" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P2Uy" role="1SL9yI">
+      <property role="TrG5h" value="testPartSnapshotKeepsIdentity" />
+      <node concept="3cqZAl" id="VFfRM5P2U$" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P2UG" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P2UF" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRM5P2Vl" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P2UX" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKhx" resolve="individualDefinition" />
+              <node concept="3xONca" id="VFfRM5P3cY" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P21i" resolve="snapshot" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRM5P2Vm" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+              <node concept="3xONca" id="VFfRM5P3cZ" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P20N" resolve="occurrenceContracts5" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P3d0" role="1SL9yI">
+      <property role="TrG5h" value="testPortionMemberLookup" />
+      <node concept="3cqZAl" id="VFfRM5P3d2" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P3da" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P3d9" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRM5P3gJ" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P3dr" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+              <ref role="37wK5l" to="5wt7:6i6xKqEboIr" resolve="inheritedMembers" />
+              <node concept="3xONca" id="VFfRM5P3FO" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P216" resolve="nested" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRM5P3gK" role="2OqNvi">
+              <ref role="37wK5l" to="33ny:~List.contains(java.lang.Object)" resolve="contains" />
+              <node concept="3xONca" id="VFfRM5P3FP" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P20G" resolve="occurrenceContracts7" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P3FQ" role="1SL9yI">
+      <property role="TrG5h" value="testNamedPhaseMemberLookup" />
+      <node concept="3cqZAl" id="VFfRM5P3FS" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P3G0" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P3FZ" role="3cqZAp">
+          <node concept="2OqwBi" id="VFfRM5P3J_" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P3Gh" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+              <ref role="37wK5l" to="5wt7:6i6xKqEboIr" resolve="inheritedMembers" />
+              <node concept="3xONca" id="VFfRM5P4rq" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P217" resolve="phase" />
+              </node>
+            </node>
+            <node concept="liA8E" id="VFfRM5P3JA" role="2OqNvi">
+              <ref role="37wK5l" to="33ny:~List.contains(java.lang.Object)" resolve="contains" />
+              <node concept="3xONca" id="VFfRM5P4rr" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P20G" resolve="occurrenceContracts7" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P4rs" role="1SL9yI">
+      <property role="TrG5h" value="testOrdinaryOccurrenceHasNoPortionOwner" />
+      <node concept="3cqZAl" id="VFfRM5P4ru" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P4rA" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P4r_" role="3cqZAp">
+          <node concept="3clFbC" id="VFfRM5P4rx" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P4rB" role="3uHU7B">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKea" resolve="portionOwner" />
+              <node concept="3xONca" id="VFfRM5P5bb" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P228" resolve="toplevel" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="VFfRM5P4r$" role="3uHU7w" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P5bc" role="1SL9yI">
+      <property role="TrG5h" value="testOrdinaryPartIsNotIndividual" />
+      <node concept="3cqZAl" id="VFfRM5P5be" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P5bR" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P5bQ" role="3cqZAp">
+          <node concept="3fqX7Q" id="VFfRM5P5bN" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P5bS" role="3fr31v">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKij" resolve="isIndividual" />
+              <node concept="3xONca" id="VFfRM5P5V5" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P226" resolve="ordinary" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VFfRM5P5V6" role="1SL9yI">
+      <property role="TrG5h" value="testIndividualDoesNotForceUsageMultiplicity" />
+      <node concept="3cqZAl" id="VFfRM5P5V8" role="3clF45" />
+      <node concept="3clFbS" id="VFfRM5P5Vg" role="3clF47">
+        <node concept="1gVbGN" id="VFfRM5P5Vf" role="3cqZAp">
+          <node concept="3clFbC" id="VFfRM5P5Vb" role="1gVkn0">
+            <node concept="2YIFZM" id="VFfRM5P5Vh" role="3uHU7B">
+              <ref role="1Pybhc" to="5wt7:VFfRM4zz3V" resolve="OccurrenceSemantics" />
+              <ref role="37wK5l" to="5wt7:VFfRM4zKiG" resolve="problem" />
+              <node concept="3xONca" id="VFfRM5P6Dt" role="37wK5m">
+                <ref role="3xOPvv" node="VFfRM5P22f" resolve="fleet" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="VFfRM5P5Ve" role="3uHU7w" />
           </node>
         </node>
       </node>

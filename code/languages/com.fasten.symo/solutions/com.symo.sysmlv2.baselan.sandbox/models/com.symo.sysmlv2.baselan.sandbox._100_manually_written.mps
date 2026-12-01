@@ -142,6 +142,7 @@
       </concept>
       <concept id="4690398249177261840" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceDefinition" flags="ng" index="oh8db">
         <child id="4690398249177261842" name="content" index="oh8d9" />
+        <child id="4690398249177261841" name="specializes" index="oh8da" />
       </concept>
       <concept id="1765159472008469072" name="com.symo.sysmlv2.baselan.structure.SysMLv2BodyExpression" flags="ng" index="sx05w">
         <child id="1765159472008470093" name="body" index="sx0lX" />
@@ -9772,6 +9773,126 @@
             </node>
             <node concept="AsIwU" id="VFfRM3PJfu" role="AsIwY">
               <ref role="AsIwW" to="l681:4QEfSMD5wJ1" resolve="LengthValue" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="VFfRM5PgmG">
+    <property role="TrG5h" value="_520_drone_individuals_and_temporal_portions" />
+    <node concept="3Z9vzX" id="VFfRM5PgmH" role="2h0jOs">
+      <property role="TrG5h" value="DroneLifecycle" />
+      <node concept="3HG_t4" id="VFfRM5PgmI" role="3Z9vGx">
+        <property role="3HG_t5" value="An individual aircraft and temporal portions of its lifetime. DeliveryDrone is reusable; individual part def Drone17 represents the lifetime of one identifiable aircraft. aircraft is explicitly individual and is typed by Drone17. deliveryRecord is implicitly individual because its definition Delivery42 is individual.&#10;&#10;readyOnPad is a snapshot of aircraft: a portion at one instant. deliveryFlight is a time slice: a portion over an interval. touchdown is a nested snapshot within that flight. These are portions of the same aircraft, not additional owned aircraft. Their omitted types follow the containing occurrence, so charge can be redefined without declaring another drone type. charge is an illustrative integer percentage: 95 on the pad and 25 at touchdown. The flight slice leaves charge unconstrained, allowing it to differ at its snapshots. These bindings are illustrative descriptions; no battery dynamics or timeline is executed.&#10;&#10;The separate Delivery definition shows generic occurrence syntax. The importer accepts individual def, individual, timeslice and snapshot shorthand and normalizes it to explicit occurrence keywords. The editor uses the explicit forms. To add a modifier, type individual, snapshot or timeslice at the left of the occurrence keyword and complete. A temporal portion must be nested in an occurrence; an explicitly individual usage needs one individual definition. Multiple distinct individual types are rejected; an alias to the same definition does not create another identity.&#10;&#10;This sandbox demonstrates modeling, reference scope and validation. It does not construct the full KerML Occurrences library closure or execute time." />
+        <property role="TrG5h" value="overview" />
+      </node>
+      <node concept="3ZUotO" id="VFfRM5PgmJ" role="3Z9vGx">
+        <property role="TrG5h" value="DeliveryDrone" />
+        <node concept="8EhU9" id="VFfRM5PgmK" role="3w00ZY">
+          <property role="TrG5h" value="charge" />
+          <node concept="8EhVB" id="VFfRM5PgmL" role="8EhU5">
+            <node concept="AsIwX" id="VFfRM5PgmN" role="2_tBl3">
+              <node concept="AsIwU" id="VFfRM5PgmO" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="VFfRM5PgmP" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="VFfRM5PgmS" role="3Z9vGx">
+        <property role="3b_qQO" value="true" />
+        <property role="TrG5h" value="Drone17" />
+        <node concept="8CKM2" id="VFfRM5PgmT" role="3w00Zx">
+          <node concept="AsIwX" id="VFfRM5PgmU" role="1MHwYB">
+            <node concept="AsIwU" id="VFfRM5PgmV" role="AsIwY">
+              <ref role="AsIwW" node="VFfRM5PgmJ" resolve="DeliveryDrone" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="VFfRM5PgmY" role="3Z9vGx">
+        <property role="3b_qQO" value="true" />
+        <property role="TrG5h" value="aircraft" />
+        <node concept="8CKM2" id="VFfRM5PgmZ" role="3w00ZT">
+          <node concept="AsIwX" id="VFfRM5Pgn0" role="1MHwYB">
+            <node concept="AsIwU" id="VFfRM5Pgn1" role="AsIwY">
+              <ref role="AsIwW" node="VFfRM5PgmS" resolve="Drone17" />
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="VFfRM5Pgn3" role="8GFem">
+          <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+          <property role="TrG5h" value="readyOnPad" />
+          <node concept="8EhU9" id="VFfRM5Pgn4" role="8GFem">
+            <node concept="1_WVX6" id="VFfRM5Pgn5" role="2gbwqI">
+              <property role="1_WVXG" value="95" />
+            </node>
+            <node concept="fooMJ" id="VFfRM5Pgn6" role="3wdj9d">
+              <node concept="AsIwX" id="VFfRM5Pgna" role="fooMH">
+                <node concept="AsIwU" id="VFfRM5Pgnb" role="AsIwY">
+                  <ref role="AsIwW" node="VFfRM5PgmK" resolve="charge" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="5yUm7" id="VFfRM5Pgnd" role="8GFem">
+          <property role="3b_rGq" value="4GmCH_9ykuo/timeslice" />
+          <property role="TrG5h" value="deliveryFlight" />
+          <node concept="5yUm7" id="VFfRM5Pgne" role="SPUDs">
+            <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+            <property role="TrG5h" value="touchdown" />
+            <node concept="8EhU9" id="VFfRM5Pgnf" role="SPUDs">
+              <node concept="1_WVX6" id="VFfRM5Pgng" role="2gbwqI">
+                <property role="1_WVXG" value="25" />
+              </node>
+              <node concept="fooMJ" id="VFfRM5Pgnh" role="3wdj9d">
+                <node concept="AsIwX" id="VFfRM5Pgnl" role="fooMH">
+                  <node concept="AsIwU" id="VFfRM5Pgnm" role="AsIwY">
+                    <ref role="AsIwW" node="VFfRM5PgmK" resolve="charge" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="oh8db" id="VFfRM5Pgno" role="3Z9vGx">
+        <property role="TrG5h" value="Delivery" />
+        <node concept="5yUm7" id="VFfRM5Pgnp" role="oh8d9">
+          <property role="3b_rGq" value="4GmCH_9ykuo/timeslice" />
+          <property role="TrG5h" value="preflight" />
+        </node>
+        <node concept="5yUm7" id="VFfRM5Pgnq" role="oh8d9">
+          <property role="3b_rGq" value="4GmCH_9ykuo/timeslice" />
+          <property role="TrG5h" value="inflight" />
+        </node>
+        <node concept="5yUm7" id="VFfRM5Pgnr" role="oh8d9">
+          <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+          <property role="TrG5h" value="handover" />
+        </node>
+      </node>
+      <node concept="oh8db" id="VFfRM5Pgnt" role="3Z9vGx">
+        <property role="3b_qQO" value="true" />
+        <property role="TrG5h" value="Delivery42" />
+        <node concept="3w00Zy" id="VFfRM5Pgnu" role="oh8da">
+          <node concept="AsIwX" id="VFfRM5Pgnv" role="1MHwYB">
+            <node concept="AsIwU" id="VFfRM5Pgnw" role="AsIwY">
+              <ref role="AsIwW" node="VFfRM5Pgno" resolve="Delivery" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="5yUm7" id="VFfRM5Pgnz" role="3Z9vGx">
+        <property role="TrG5h" value="deliveryRecord" />
+        <node concept="35c6Ng" id="VFfRM5Pgn$" role="SPUDr">
+          <node concept="AsIwX" id="VFfRM5PgnA" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRM5PgnB" role="AsIwY">
+              <ref role="AsIwW" node="VFfRM5Pgnt" resolve="Delivery42" />
             </node>
           </node>
         </node>
