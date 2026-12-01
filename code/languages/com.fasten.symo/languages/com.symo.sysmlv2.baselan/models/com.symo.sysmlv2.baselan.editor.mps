@@ -462,6 +462,7 @@
       <concept id="1138661924179" name="jetbrains.mps.lang.smodel.structure.Property_SetOperation" flags="nn" index="tyxLq">
         <child id="1138662048170" name="value" index="tz02z" />
       </concept>
+      <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
@@ -11459,9 +11460,7 @@
               <node concept="2OqwBi" id="VFfRMag$Ei" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag$Ej" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag$Ek" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag$El" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9EgND" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag$Em" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16117,9 +16116,7 @@
               <node concept="2OqwBi" id="VFfRMag$IH" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag$II" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag$IJ" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag$IK" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9E8k5" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag$IL" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16183,9 +16180,7 @@
               <node concept="2OqwBi" id="VFfRMag$M9" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag$Ma" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag$Mb" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag$Mc" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9Ecxf" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag$Md" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16245,9 +16240,7 @@
               <node concept="2OqwBi" id="VFfRMag$Qk" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag$Ql" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag$Qm" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag$Qn" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9DSOG" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag$Qo" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16341,9 +16334,7 @@
               <node concept="2OqwBi" id="VFfRMag$Vc" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag$Vd" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag$Ve" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag$Vf" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9DONm" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag$Vg" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16437,9 +16428,7 @@
               <node concept="2OqwBi" id="VFfRMag$Zg" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag$Zh" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag$Zi" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag$Zj" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9E4Tf" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag$Zk" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16533,9 +16522,7 @@
               <node concept="2OqwBi" id="VFfRMag_3C" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag_3D" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag_3E" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag_3F" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9EmTD" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag_3G" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16629,9 +16616,7 @@
               <node concept="2OqwBi" id="VFfRMag_7X" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag_7Y" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag_7Z" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag_80" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9DKGM" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag_81" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16695,9 +16680,7 @@
               <node concept="2OqwBi" id="VFfRMag_bC" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag_bD" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag_bE" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag_bF" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9E0IB" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag_bG" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16761,9 +16744,7 @@
               <node concept="2OqwBi" id="VFfRMag_fB" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag_fC" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag_fD" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag_fE" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9Epz_" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag_fF" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16827,9 +16808,7 @@
               <node concept="2OqwBi" id="VFfRMag_jA" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag_jB" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag_jC" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag_jD" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9DH5J" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag_jE" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16893,9 +16872,7 @@
               <node concept="2OqwBi" id="VFfRMag_n2" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag_n3" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag_n4" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag_n5" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9DW_r" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag_n6" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -16959,9 +16936,7 @@
               <node concept="2OqwBi" id="VFfRMag_qK" role="3cqZAk">
                 <node concept="2OqwBi" id="VFfRMag_qL" role="2Oq$k0">
                   <node concept="7Obwk" id="VFfRMag_qM" role="2Oq$k0" />
-                  <node concept="liA8E" id="VFfRMag_qN" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-                  </node>
+                  <node concept="2yIwOk" id="3aEYHD9Es1x" role="2OqNvi" />
                 </node>
                 <node concept="liA8E" id="VFfRMag_qO" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
