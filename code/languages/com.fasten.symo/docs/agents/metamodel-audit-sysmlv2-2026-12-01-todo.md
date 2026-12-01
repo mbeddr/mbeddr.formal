@@ -19,6 +19,10 @@ behavior were not audited.
 - **B — distorted:** exists but deviates. A fix needs restructuring or migration.
 - **A — not yet implemented:** missing. Can be added later without changing existing concepts.
 
+**Scope decision (after the audit).** [ADR 0046](../adr/0046-textual-notation-scope-memberships-not-reified.md):
+the conformance target is the textual notation, and API/XMI interchange is out of scope. Scores below are
+read against that target. D1 was re-rated accordingly.
+
 **Severity:** 5 = major/critical structural distortion … 1 = minor/cosmetic. Deviations documented in
 an ADR are still listed, because they depart from [ADR 0001](../adr/0001-base-languages-mirror-the-source-spec.md)
 ("mirror the spec").
@@ -29,7 +33,37 @@ Node counts are from the audit snapshot and indicate migration cost.
 
 ## 1. Top 10 distortions (category B), ranked
 
-### [ ] D1 — [5] No KerML Element / Relationship / Membership foundation; ownership flattened into per-concept `content` lists
+### [ ] D1 — [3, re-rated from 5] No KerML Element / Relationship / Membership foundation; ownership flattened into per-concept `content` lists
+
+> **Re-rated 2026-12-01** per [ADR 0046](../adr/0046-textual-notation-scope-memberships-not-reified.md).
+> The conformance target is the textual notation; API/XMI interchange is out of scope. The flattening
+> itself is now an accepted deviation, and memberships are not reified.
+>
+> **What drops out with text-only scope:**
+> - relationship identity, annotations and metadata on relationships, `isImplied`
+> - lossless interchange
+>
+> The textual notation cannot express any of these.
+>
+> **Remaining text-only risk:** the semantics are defined over the uniform membership list, and here
+> every container link and wrapper must be known to `ownedMembers()`. That covers name resolution,
+> inherited and imported members (`::*`, `::**`), filters, visibility and the distinct-name check. A
+> missed link makes names in a valid text silently fail to resolve, which already happened once
+> ([ADR 0023](../adr/0023-nodes-declared-after-then-are-owned-members.md), `then merge retry; … then retry;`).
+>
+> **Fix direction (replaces the original one below):**
+> - [ ] Route all lookup, inheritance, import, filter, visibility and distinct-name code through the
+>   projection (`ownedMembers()` / `SysMLv2NamespaceMembers.namedOwnedMembers`). Audit the current users
+>   for direct walks of raw container links.
+> - [ ] Add a coverage guard: a test or checking rule that fails when a containment link able to hold named
+>   members is not covered by `ownedMembers()`. Mutation-check it.
+> - [ ] Register each new wrapper or content link in the projection. The next candidates are D5, D12 and D13.
+>
+> Root-cause links to D2–D5, D7 and D9 remain, but those findings are judged on their own text-visible
+> consequences, and their scores are unchanged.
+>
+> The original audit text follows.
+
 
 - **MPS:**
   - No SysML concept extends a KerML concept. `SysMLv2Definition` and `SysMLv2Usage` extend `BaseConcept`.

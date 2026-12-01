@@ -112,7 +112,9 @@ The older counts below (e.g. "importer 61/61", "baselan 47/47") counted **test m
 
 The `sysmlv2-fidelity-auditor` compared the `com.symo.sysmlv2.baselan` structure with the OMG XMI. The
 full checklist is in [metamodel-audit-sysmlv2-2026-12-01-todo.md](metamodel-audit-sysmlv2-2026-12-01-todo.md):
-- 10 ranked top distortions (D1–D10), led by D1: no KerML Relationship/Membership foundation
+- 10 ranked top distortions (D1–D10). D1 (no KerML Relationship/Membership foundation) was re-rated
+  from 5 to 3 per [ADR 0046](../adr/0046-textual-notation-scope-memberships-not-reified.md): text-only scope,
+  memberships not reified, member-access projection plus coverage guard.
 - 21 further distortions (D11–D31)
 - the not-yet-implemented parts
 - 7 open classification questions

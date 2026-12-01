@@ -35,6 +35,16 @@ its vocabulary, aggregates, invariants, or relationships.
   `docs/agents/editor-audit-sysmlv2.md`, `docs/agents/TODO.md`, and `docs/agents/mps-gotchas.md`
   first. Prior audits and ADRs record *deliberate* deviations; don't re-report a documented,
   justified deviation as a defect (but do flag one whose justification no longer holds).
+- **Conformance target is the textual notation** (ADR 0046). Rate deviations by their consequences
+  for SysML v2 text and its semantics: representability, import, checking, regeneration and name
+  resolution. SysML v2 API/XMI interchange is out of scope.
+  - Flattened memberships and relationship wrappers that have no textual identity are an accepted
+    deviation, not a distortion in themselves.
+  - Do flag a wrapper or containment link that the member-access projection (`ownedMembers()`)
+    doesn't cover.
+  - Do flag a flattening whose consequences are visible in text.
+  - If a finding only matters for interchange, mark it as such and score it low.
+  - Prior audit for comparison: `docs/agents/metamodel-audit-sysmlv2-2026-12-01-todo.md`.
 - `*.baselan` languages mirror the spec; MPS-style conveniences belong in separate extension
   languages. A baselan feature that does not exist in the spec is a finding. Strict layering:
   KerML must never depend on SysML.
