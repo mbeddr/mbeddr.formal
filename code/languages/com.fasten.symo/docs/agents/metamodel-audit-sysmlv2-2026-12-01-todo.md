@@ -95,7 +95,53 @@ Node counts are from the audit snapshot and indicate migration cost.
   (respecting strict layering: KerML never depends on SysML) and a documented, total projection API.
   Then retire the wrapper links incrementally.
 
-### [ ] D2 — [4] Membership kinds encoded as usage subclasses, subclass splits or boolean flags instead of membership metaclasses with `kind` enums
+### [ ] D2 — [2, re-rated from 4] Membership kinds encoded as usage subclasses, subclass splits or boolean flags instead of membership metaclasses with `kind` enums
+
+> **Re-rated 2026-12-01** against the textual notation ([ADR 0046](../adr/0046-textual-notation-scope-memberships-not-reified.md)).
+> Checked against the live structure and the bundled 2.1 Beta 2 grammar.
+>
+> **Role subclasses are text-aligned, not distorted.** The textual grammar itself fixes the usage kind
+> per role keyword, and each MPS role concept is one grammar non-terminal with the correct semantic
+> superconcept. The membership contracts are interfaces (`ISysMLv2SubjectMembership`, `ISysMLv2ActorMembership`,
+> … → `ISysMLv2ParameterMembership`, per [ADR 0008](../adr/0008-membership-role-contracts.md)).
+>
+> | Grammar rule | MPS concept |
+> |---|---|
+> | `SubjectUsage : ReferenceUsage` | `SysMLv2SubjectUsage` → `SysMLv2ReferenceUsage` |
+> | `ActorUsage : PartUsage`, `StakeholderUsage : PartUsage` | `SysMLv2ActorUsage`, `SysMLv2StakeholderUsage` → `SysMLv2PartUsage` |
+> | `ObjectiveRequirementUsage : RequirementUsage` | `SysMLv2ObjectiveUsage` → `SysMLv2RequirementUsage` |
+> | `FramedConcernUsage : ConcernUsage` | `SysMLv2FramedConcernUsage` → `SysMLv2ConcernUsage` |
+> | `RequirementVerificationUsage : RequirementUsage` | `SysMLv2RequirementVerificationUsage` → `SysMLv2RequirementUsage` |
+>
+> **Corrections to the original text:**
+> - "a non-reference subject" is not valid text: the grammar has `SubjectUsage : ReferenceUsage`.
+> - `SysMLv2StateActionMember.action` is now typed `SysMLv2ActionUsage` (abstract) [0..1], so
+>   `entry send …` and `do accept …` fit. `[0..1]` covers `entry;`.
+>
+> **Score-1 leftovers (same information, different shape):**
+> - [ ] Entry/do/exit and trigger/guard/effect are subclasses instead of `kind` enums. Cosmetic; no
+>   action unless these concepts are touched anyway.
+> - [ ] `isVariant` is a flag instead of `VariantMembership`. Equivalent for text. Verify that a constraint
+>   limits it to variation bodies.
+>
+> **Remaining real gap (score 2): `return` owning a non-reference/non-attribute usage.**
+> - Grammar: `ReturnParameterMember : ReturnParameterMembership = MemberPrefix? 'return' ownedRelatedElement += UsageElement`,
+>   so any usage kind may be returned.
+> - MPS has only `SysMLv2ReturnParameter` (→ `ReferenceUsage`) and `SysMLv2ReturnAttributeUsage` (→ `AttributeUsage`).
+> - The importer rejects other kinds: `SysMLv2ImportCalculations.importReturnParameter` throws
+>   "Unsupported SysML v2 construct: non-reference return parameter".
+> - Valid text that is rejected today: `calc def PickSpare { in fleet : Drone[*]; return part spare : Drone; }`
+>   and `analysis def RangeStudy { subject d : Drone; return item report : RangeReport; }`.
+> - [ ] Fix direction (preferred): an `isReturn` flag on `ISysMLv2Usage`, the same pattern as `isVariant`.
+>   - Add a constraint allowing it only under an `ISysMLv2ReturnOwner`.
+>   - Migrate the two return concepts to `ReferenceUsage`/`AttributeUsage` with the flag set.
+>   - Support it in the importer and textgen for every usage kind.
+>   - Rejected alternative: a `SysMLv2ReturnMember` wrapper owning any usage. It would be a new
+>     wrapper behind the `ownedMembers()` projection (ADR 0046 / ADR 0023 risk), and every
+>     `result`/return lookup would have to unwrap it.
+>
+> The original audit text follows.
+
 
 - **MPS:**
   - Usage subclasses: `SysMLv2SubjectUsage`, `ActorUsage`, `StakeholderUsage`, `ObjectiveUsage`,
