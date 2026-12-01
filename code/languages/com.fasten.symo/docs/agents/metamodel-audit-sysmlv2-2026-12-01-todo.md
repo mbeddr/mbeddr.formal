@@ -138,7 +138,10 @@ Node counts are from the audit snapshot and indicate migration cost.
 >     and the transition memberships.
 >   - [x] Downward projection: `namedOwnedMembers` and `Memberships.ownedFeature` unwrap any transparent
 >     member. Fixed on the way: named entry/do/exit actions were not owned members of their state.
->   - [ ] Upward projection `owningNamespace()` and the sweep of raw parent walks.
+>   - [x] Upward projection `SysMLv2NamespaceMembers.owningNamespace()` and the sweep of raw parent
+>     walks (sites listed in ADR 0047). Fixed on the way: the nested name of a wrapped member skipped
+>     its owner (`S::a` came out as `a`), and `then action a;` got `actions` instead of `subactions` (code fix only; no test yet, it
+>     needs library-attached nodes).
 >   - [ ] Route raw downward walks (`TransitionGuards`, `NamespaceInheritance`, `ExpressionBodies`,
 >     requirement constraints) through the projections.
 >   - [ ] `visibilityOf` helper; coverage guard in both directions.

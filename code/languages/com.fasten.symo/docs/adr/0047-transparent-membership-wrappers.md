@@ -1,7 +1,7 @@
 # 47. Membership wrappers are transparent members
 
-* Status: accepted, partly implemented. The interface and the downward projection are done; the
-  upward projection, the coverage guard and the `return` wrapper are open. Tracked as D2 in the
+* Status: accepted, partly implemented. The interface and both projections are done; the coverage
+  guard and the `return` wrapper are open. Tracked as D2 in the
   [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md).
 * Date: 2026-12-02
 
@@ -55,10 +55,24 @@ Chosen option: **2**.
   - `Memberships.ownedFeature`: a wrapper that is itself an `ISysMLv2FeatureMembership` (the transition
     memberships) yields its wrapped node as the owned feature; other wrappers are looked through and the
     wrapped node is judged by the usual rule.
-* **Upward projection (open).** A wrapped member's `parent` is the wrapper. An `owningNamespace(node)`
-  helper skips transparent members. Code that walks to the owner (`getParent`, `ancestor`, containing link)
-  goes through it. `OccurrenceSemantics.portionOwner`, which skips a `ThenMember` by hand, is the first
-  case.
+* **Upward projection (implemented).** A wrapped member's `parent` is the wrapper.
+  `SysMLv2NamespaceMembers.owningNamespace(node)` returns the parent, skipping transparent members.
+  - **Semantic owner lookups go through it.** Sites rewired:
+    - `NamespaceInheritance`: `implicitlyRedefined`, `redefinitionScope`, `subsettingScope`,
+      `referenceRedefinitionScope`.
+    - `ISysMLv2Usage.getScope`: the owner in the `redefines` branch.
+    - `ISysMLv2Namespace.getNestedNameInContext`: both steps of the walk.
+    - `ImplicitLibrarySpecialization.implicitSupertype`: the owner of an action usage (`subactions`).
+    - `VariationPolicy.isVariantOutsideVariation`.
+    - `OccurrenceSemantics.portionOwner`: its hand-written `ThenMember` skip is removed.
+  - **Lexical scope keeps the real parent.** `Scope.getScope(parent, child, kind)` passes the actual
+    parent and its actual child. A wrapper is not a `ScopeProvider`, so the lookup climbs through it.
+  - **Left raw on purpose.**
+    - Walks inside expressions and qualified names.
+    - Full ancestor walks that skip unnamed nodes anyway.
+    - `TransitionEffects.isStateMemberAction`: it asks about the direct wrapper's role.
+    - `Memberships.ownerOf`: its subject/objective roles are never wrapped. Revisit it with the
+      `return` wrapper.
 * **Visibility.** On a wrapper that is an `ISysMLv2Member`, visibility lives on the wrapper, as in the
   text (`public entry action a;`, `private return part p;`). A `visibilityOf(member)` helper reads the
   wrapper's visibility when there is one.
@@ -71,7 +85,10 @@ Chosen option: **2**.
 ## Consequences
 
 * Positive: a single rule for every wrapper. Named entry/do/exit actions are owned members now (covered by
-  `_260_UsageNamespaceContracts.testNamedStateActionsAreOwnedMembers`).
+  `_260_UsageNamespaceContracts.testNamedStateActionsAreOwnedMembers`). Their owner and nested name see the
+  state, not the wrapper (`testWrappedMembersAreOwnedByTheElementAroundTheWrapper`,
+  `testNestedNameOfStateActionIncludesState`). Mutation check: with the `isInstanceOf` in
+  `owningNamespace` pointed at another concept, both tests fail and nothing else does.
 * Positive: `return part p : P;` and other return kinds become representable without a flag on every
   usage.
 * Negative: traversal discipline. Raw walks to the parent or into a container's links bypass the
