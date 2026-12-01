@@ -109,6 +109,14 @@
   <node concept="2wR3oc" id="6wRVFFwyqlG">
     <property role="3GE5qa" value="model_level" />
     <ref role="2wR3oD" to="emnw:3jiJ$OUDXsn" resolve="models_in_same_project_with_same_IDs" />
+    <node concept="2j1LYv" id="VFfRMbEWEz" role="2j1YRv">
+      <node concept="Xl_RD" id="VFfRMbEWE$" role="2j1LYg">
+        <property role="Xl_RC" value="^.*build/.*$" />
+      </node>
+      <node concept="2j1LYi" id="VFfRMbEWE_" role="2j1YQj">
+        <ref role="2j1LYj" to="emnw:2CaUdg_VvlT" resolve="ignoredPathsRegex" />
+      </node>
+    </node>
   </node>
   <node concept="2wR3oc" id="6wRVFFwyqlF">
     <property role="3GE5qa" value="model_level" />
@@ -173,6 +181,14 @@
   <node concept="2wR3oc" id="6wRVFFwyqlM">
     <property role="3GE5qa" value="module_level" />
     <ref role="2wR3oD" to="wpu7:3jiJ$OUGH7s" resolve="modules_in_same_project_with_same_IDs" />
+    <node concept="2j1LYv" id="VFfRMbEWEA" role="2j1YRv">
+      <node concept="Xl_RD" id="VFfRMbEWEB" role="2j1LYg">
+        <property role="Xl_RC" value="^.*build/.*$" />
+      </node>
+      <node concept="2j1LYi" id="VFfRMbEWEC" role="2j1YQj">
+        <ref role="2j1LYj" to="wpu7:2CaUdg_VvlT" resolve="ignoredPathsRegex" />
+      </node>
+    </node>
   </node>
   <node concept="2wR3oc" id="6wRVFFwyqlI">
     <property role="3GE5qa" value="module_level" />
@@ -271,6 +287,21 @@
       <property role="3qxsY3" value="5731233839534037106" />
       <property role="3qxsSb" value="r:161dadb5-0fef-403d-8aac-88c1e026ee75(org.mpsqa.lint.generic.linters_library.models)" />
     </node>
+    <node concept="3dgnlM" id="VFfRMbEWED" role="3dgnlQ">
+      <property role="3dgnlN" value="The Script is not re-used" />
+      <property role="3qxsSb" value="r:cadc46fc-2365-43d7-bda1-08e980cf970d(org.mpsqa.lint.generic.linters_library.modules)" />
+      <property role="3qxsY3" value="3398751545329445289" />
+    </node>
+    <node concept="3dgnlM" id="VFfRMbEWEE" role="3dgnlQ">
+      <property role="3dgnlN" value="The Script is not re-used" />
+      <property role="3qxsSb" value="r:cadc46fc-2365-43d7-bda1-08e980cf970d(org.mpsqa.lint.generic.linters_library.modules)" />
+      <property role="3qxsY3" value="6567136689810211906" />
+    </node>
+    <node concept="3dgnlM" id="VFfRMbEWEF" role="3dgnlQ">
+      <property role="3dgnlN" value="The Script is not re-used" />
+      <property role="3qxsSb" value="r:cadc46fc-2365-43d7-bda1-08e980cf970d(org.mpsqa.lint.generic.linters_library.modules)" />
+      <property role="3qxsY3" value="2387883973358170326" />
+    </node>
   </node>
   <node concept="2wR3oc" id="6wRVFFwyqlK">
     <property role="3GE5qa" value="module_level" />
@@ -309,7 +340,7 @@
       </node>
       <node concept="2tJFMh" id="1_6mr9XVrkF" role="2j1LYg">
         <node concept="ZC_QK" id="1_6mr9XVrUM" role="2tJFKM">
-          <ref role="2aWVGs" node="1_6mr9XVrdH" />
+          <ref role="2aWVGs" node="1_6mr9XVrdH" resolve="linters_without_documentation" />
         </node>
       </node>
     </node>
