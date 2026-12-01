@@ -1,6 +1,7 @@
 # 23. Nodes declared after `then` are owned members of the action
 
-* Status: accepted and implemented
+* Status: accepted and implemented; the `ThenMember` unwrapping is generalized to all membership
+  wrappers by [ADR 0047](0047-transparent-membership-wrappers.md)
 * Date: 2026-11-19
 
 ## Problem

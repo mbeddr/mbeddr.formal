@@ -2064,6 +2064,9 @@
     <node concept="PrWs8" id="7O9Ql6xWDXV" role="PzmwI">
       <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
+    <node concept="PrWs8" id="3aEYHD7zB76" role="PzmwI">
+      <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXQ">
     <property role="EcuMT" value="9009971474163998582" />
@@ -2306,6 +2309,9 @@
     </node>
     <node concept="PrWs8" id="7ij$NeEHHQw" role="PzmwI">
       <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="3aEYHD7zB72" role="PzmwI">
+      <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
     </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeCRWzW">
@@ -2931,6 +2937,9 @@
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="61dxE2mSMWx" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqj" resolve="ISysMLv2FeatureMembership" />
+    </node>
+    <node concept="PrWs8" id="3aEYHD7zB7a" role="PzmwI">
+      <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
     </node>
   </node>
   <node concept="1TIwiD" id="61dxE2mSMWw">
@@ -4128,6 +4137,15 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="3aEYHD7zB6r">
+    <property role="EcuMT" value="3651006263347540379" />
+    <property role="TrG5h" value="ISysMLv2TransparentMember" />
+    <property role="R4oN_" value="membership wrapper that is transparent for member access" />
+    <property role="3GE5qa" value="membership" />
+    <node concept="t5JxF" id="3aEYHD7zB6s" role="lGtFl">
+      <property role="t5JxN" value="A syntax wrapper that carries a membership role (then, entry/do/exit, transition trigger/guard/effect, return) around exactly one owned member. Member access looks through it downward (member()) and upward (owningNamespace); see ADR 0047." />
     </node>
   </node>
 </model>

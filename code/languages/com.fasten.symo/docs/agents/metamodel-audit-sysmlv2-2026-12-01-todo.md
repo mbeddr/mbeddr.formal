@@ -132,7 +132,19 @@ Node counts are from the audit snapshot and indicate migration cost.
 >   "Unsupported SysML v2 construct: non-reference return parameter".
 > - Valid text that is rejected today: `calc def PickSpare { in fleet : Drone[*]; return part spare : Drone; }`
 >   and `analysis def RangeStudy { subject d : Drone; return item report : RangeReport; }`.
-> - [ ] **Open choice — decide before implementing** (record the decision in an ADR):
+> - [x] **Decided 2026-12-02: option 2** ([ADR 0047](../adr/0047-transparent-membership-wrappers.md)).
+>   Progress:
+>   - [x] `ISysMLv2TransparentMember` with `member()`; implemented by `ThenMember`, `StateActionMember`
+>     and the transition memberships.
+>   - [x] Downward projection: `namedOwnedMembers` and `Memberships.ownedFeature` unwrap any transparent
+>     member. Fixed on the way: named entry/do/exit actions were not owned members of their state.
+>   - [ ] Upward projection `owningNamespace()` and the sweep of raw parent walks.
+>   - [ ] Route raw downward walks (`TransitionGuards`, `NamespaceInheritance`, `ExpressionBodies`,
+>     requirement constraints) through the projections.
+>   - [ ] `visibilityOf` helper; coverage guard in both directions.
+>   - [ ] `SysMLv2ReturnParameterMember`, migration of the two return concepts, importer/textgen/editor.
+>
+>   The options as weighed:
 >
 >   **Option 1 — `isReturn` flag on `ISysMLv2Usage`** (same pattern as `isVariant`).
 >   - Add a constraint allowing it only under an `ISysMLv2ReturnOwner`, at most one per owner.
