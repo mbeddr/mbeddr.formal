@@ -50,7 +50,7 @@ concepts so parts do not inherit duplicate item-prefix actions.
 The new editing workflow is scoped to the five occurrence kinds needed for the
 lifecycle examples; further specialized occurrence editors remain separate work.
 
-## Scope and next lesson
+## Scope and tutorial integration
 
 This increment supports static authoring, import, generation, identity queries,
 portion-member scope and targeted validation. It does not execute a timeline,
@@ -58,14 +58,16 @@ simulate changing properties or materialize the complete KerML `Occurrences`
 library specialization closure. That library is absent from the bundled kernel
 library; this increment does not invent a substitute execution model.
 
-The proposed lesson should contrast a reusable `DeliveryDrone` with `Drone17`,
-then describe its flight interval and snapshots with different charge readings.
-Bind changing readings at snapshots, leaving the enclosing interval unconstrained.
-An individual modifier does not impose an extra syntactic `[1]` requirement on a
-usage. Keep the exercise to one aircraft and one interval within 30 minutes.
+Tutorial X3, `Lesson_03_Model_One_Drone_Across_Its_Lifetime`, now contrasts a
+reusable `DeliveryDrone` with `Drone17`, then describes its flight interval and
+snapshots with different charge readings. Changing readings are bound at
+snapshots, leaving the enclosing interval unconstrained. Its required maintenance
+exercise uses a second individual aircraft, one interval and two snapshots.
+The lesson takes about 30 minutes and includes a worked model and solution.
 
-The tutorial lesson is intentionally deferred until the language extension has
-been cross-checked.
+An individual modifier does not impose an extra syntactic `[1]` requirement on a
+usage. X3 also distinguishes snapshot descriptions from behavioral assignments
+and explains that names and declaration order alone do not impose chronology.
 
 ## Verification
 
