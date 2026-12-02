@@ -24,6 +24,10 @@ actions, and exported namespace membership. Existing namespace shadowing rules
 handle nested loops: an inner body's variable hides an outer variable with the
 same name, while the inner iterable can still refer to the outer variable.
 
+> Amended by [ADR 0047](0047-transparent-membership-wrappers.md): the variable is now an owned member
+> of the loop, so qualified access (`loop::v`) sees it. Lexical lookup is unchanged:
+> `ForLoopVariables.hiddenVariables` removes it from `localMembers` outside the loop body.
+
 The importer uses its reference-declaration parser to preserve optional typing,
 then transfers the result into the dedicated variable concept. Typed variables
 can therefore expose their declared type's members in a feature chain. The

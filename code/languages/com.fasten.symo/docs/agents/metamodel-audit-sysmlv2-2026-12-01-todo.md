@@ -55,8 +55,9 @@ Node counts are from the audit snapshot and indicate migration cost.
 > - [ ] Route all lookup, inheritance, import, filter, visibility and distinct-name code through the
 >   projection (`ownedMembers()` / `SysMLv2NamespaceMembers.namedOwnedMembers`). Audit the current users
 >   for direct walks of raw container links.
-> - [ ] Add a coverage guard: a test or checking rule that fails when a containment link able to hold named
->   members is not covered by `ownedMembers()`. Mutation-check it.
+> - [x] Add a coverage guard: a test or checking rule that fails when a containment link able to hold named
+>   members is not covered by `ownedMembers()`. Mutation-check it. (ADR 0047,
+>   `testEveryMemberLinkGoesThroughTheProjections`.)
 > - [ ] Register each new wrapper or content link in the projection. The next candidates are D5, D12 and D13.
 >
 > Root-cause links to D2–D5, D7 and D9 remain, but those findings are judged on their own text-visible
@@ -148,7 +149,10 @@ Node counts are from the audit snapshot and indicate migration cost.
 >     by `Memberships.ownedFeature`. The return-specific walks (`TransitionGuards.returnParameters`,
 >     `ExpressionBodies`, the return check in `NamespaceInheritance`) move with the `return` wrapper
 >     below, since return concepts are never wrapped today.
->   - [ ] `visibilityOf` helper; coverage guard in both directions.
+>   - [x] Wrapper visibility (inside `declaredVisibility`, no separate helper); coverage guard in both
+>     directions (`testEveryMemberLinkGoesThroughTheProjections`, mutation-checked). Fixed on the way:
+>     header features (connector/message ends, accept payload/receiver, loop variable, else branch,
+>     transition features), else-body and loop-body content were not owned members (ADR 0047).
 >   - [ ] `SysMLv2ReturnParameterMember`, migration of the two return concepts, importer/textgen/editor.
 >     Includes routing the return-specific downward walks through the projection.
 >

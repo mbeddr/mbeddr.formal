@@ -3178,6 +3178,9 @@
     <node concept="PrWs8" id="6wXJlaqEpfy" role="PzmwI">
       <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
     </node>
+    <node concept="PrWs8" id="3aEYHDfngwl" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgN" resolve="ISysMLv2Namespace" />
+    </node>
   </node>
   <node concept="PlHQZ" id="6wXJlaqEpft">
     <property role="EcuMT" value="7511367916003627997" />

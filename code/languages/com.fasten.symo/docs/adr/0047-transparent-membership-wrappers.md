@@ -1,7 +1,7 @@
 # 47. Membership wrappers are transparent members
 
-* Status: accepted, partly implemented. The interface and both projections are done; the coverage
-  guard and the `return` wrapper are open. Tracked as D2 in the
+* Status: accepted, partly implemented. The interface, both projections, wrapper visibility, header
+  members and the coverage guard are done; the `return` wrapper is open. Tracked as D2 in the
   [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md).
 * Date: 2026-12-02
 
@@ -91,26 +91,67 @@ Chosen option: **2**.
     - `TransitionEffects.isStateMemberAction`: it asks about the direct wrapper's role.
     - `Memberships.ownerOf`: its subject/objective roles are never wrapped. Revisit it with the
       `return` wrapper.
-* **Visibility.** On a wrapper that is an `ISysMLv2Member`, visibility lives on the wrapper, as in the
-  text (`public entry action a;`, `private return part p;`). A `visibilityOf(member)` helper reads the
-  wrapper's visibility when there is one.
+* **Visibility (implemented).** On a wrapper that is an `ISysMLv2Member`, visibility lives on the
+  wrapper, as in the text (`public entry action a;`, `private return part p;`). There is no separate
+  helper: `declaredVisibility` of a wrapped member returns the wrapper's visibility, so every visibility
+  filter sees it (`testVisibilityOfWrappedMemberIsOnTheWrapper`).
+* **Header members (implemented).** Features declared in a usage's header slots are owned features of
+  that usage in the spec, so they are owned members too. `HeaderMembers.append(owner, members)` adds the
+  named children of these links to every `ownedMembers()` implementation:
+  - connector ends (`source`, `target`, `extraEnds`) and `endFeature` (KerML `Connector::connectorEnd`,
+    end features);
+  - message ends (`source`, `target`) of a message/flow;
+  - accept `payload` and `receiver`;
+  - the for-loop `variable`;
+  - `elseBranch`;
+  - `transitionFeatures`.
+  The default `ISysMLv2Namespace.ownedMembers` now unwraps (`namedOwnedMembers(localMembers())`).
+  `SysMLv2ElseBody` is a namespace that owns its `content`. The loop body's `content` joins
+  `SysMLv2LoopActionUsage.ownedFeatures`.
+  - This supersedes [ADR 0014](0014-usage-owned-namespace-members.md)'s "connector ends do not acquire
+    namespace membership".
+  - It amends [ADR 0031](0031-contained-for-loop-variable-declarations.md): the loop variable is now
+    an owned member of the loop, so `loop::v` resolves. Lexical lookup still hides it outside the loop
+    body: `ForLoopVariables.hiddenVariables` removes it from `localMembers` when the lookup context is
+    not inside the body. All ADR 0031 scope tests are unchanged and green.
 * **`return` (open).** A `SysMLv2ReturnParameterMember` wrapper owns one usage of any kind, implements
   the parameter-membership role, and carries the visibility. Existing `SysMLv2ReturnParameter` and
   `SysMLv2ReturnAttributeUsage` nodes are migrated into it; the two concepts are then deprecated.
-* **Coverage guard (open).** The ADR 0046 guard covers both directions: a containment link that can hold
-  named members, and a wrapper not seen by the upward projection, both fail a test.
+* **Coverage guard (implemented).** `_260_UsageNamespaceContracts.testEveryMemberLinkGoesThroughTheProjections`
+  enumerates at runtime the concrete sub-concepts of `ISysMLv2Namespace` (`sub-concepts`). For each of
+  them and each of its containment links (attributes excluded):
+  - a named concept the link accepts must be in `localMembers(owner)`;
+  - an unnamed concept that holds named children must be an `ISysMLv2TransparentMember`, its wrapped
+    member must be in `localMembers(owner)`, and `owningNamespace(member)` must be the owner.
+  The test body is three loops; each check is a short utility method (`checkMember`, `checkWrapper`,
+  `checkWrappedMember`). Nodes are created with `new instance`, so constructors run as they do for a
+  user; `put` replaces a child that a constructor already placed in a single-valued slot.
+  Skipped, each with its reason in the test: unnamed namespaces, which own their members and are
+  checked as owners themselves; shorthand-succession ends, owned by the anonymous succession; and
+  annotations of imports and exposes, owned by the relationship. The deprecated transition slots are
+  **not** skipped: until they are removed, the guard reports `SysMLv2TransitionUsage.target` and
+  `.trigger` (ADR 0011/0013). The guard lists all violations at once. Its first run found 737; they
+  were fixed by the header members above. Mutation checks: with the header append in
+  `HeaderMembers.append` disabled, the guard reports 87 violations, and the binding, flow and for-loop
+  scope tests fail too. Without the single-slot replacement in `put`, it reports the loop `bodyAction`
+  and the transition memberships.
 
 ## Consequences
 
 * Positive: a single rule for every wrapper. Named entry/do/exit actions are owned members now (covered by
-  `_260_UsageNamespaceContracts.testNamedStateActionsAreOwnedMembers`). Their owner and nested name see the
-  state, not the wrapper (`testWrappedMembersAreOwnedByTheElementAroundTheWrapper`,
-  `testNestedNameOfStateActionIncludesState`). Mutation check: with the `isInstanceOf` in
-  `owningNamespace` pointed at another concept, both tests fail and nothing else does.
-* Positive: a node declared after `then` in a flow, reference or binding usage body is an owned member
-  (`testThenMembersInUsageBodiesAreOwnedMembers`). The test was red before the fix. Mutation check: with
-  the `BindingUsage` override back to its raw `content` walk, only this test fails, and it fails at the
-  binding assertion.
+  `_260_UsageNamespaceContracts.testNamedStateActionsAreOwnedMembers`, on a hand-written fixture). Their
+  owner and nested name see the state, not the wrapper (the coverage guard checks `owningNamespace` for
+  every wrapper link; `testNestedNameOfStateActionIncludesState`). Mutation check: with the
+  `isInstanceOf` in `owningNamespace` pointed at another concept, the guard ("wrapped, wrong owner" for
+  every wrapper link) and the nested-name test fail, and nothing else does.
+* Positive: a node declared after `then` in a flow, reference or binding usage body is an owned member.
+  The coverage guard checks this for every usage body, since each `content` link holding a `ThenMember`
+  is one of its wrapper links. (A dedicated test, removed in favour of the guard, was red before the fix.)
+* Positive: named header features (connector and message ends, accept payload/receiver, loop
+  variable, else branch, transition features) are owned members, so qualified names reach them and the
+  distinct-name check sees them. Before, binding and flow ends were not owned members (ADR 0014).
+* Positive: a new containment link that can hold named members fails the coverage guard until it is
+  registered in a projection.
 * Positive: `return part p : P;` and other return kinds become representable without a flag on every
   usage.
 * Negative: traversal discipline. Raw walks to the parent or into a container's links bypass the

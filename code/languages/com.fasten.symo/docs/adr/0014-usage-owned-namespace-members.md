@@ -36,6 +36,10 @@ It does not scan arbitrary named descendants. Header type wrappers, connector
 ends, values and reference syntax do not acquire namespace membership. Existing
 body storage, concept identities and link identities remain unchanged.
 
+> Superseded in part by [ADR 0047](0047-transparent-membership-wrappers.md): connector ends and the
+> other header features (message ends, accept payload/receiver, loop variable, else branch,
+> transition features) are owned members now, as in the spec.
+
 Usage `localMembers()` combines owned declarations with the existing inherited
 feature implementation when FeatureOwner is present. Lexical lookup delegates
 to the common Namespace scope. The existing subsetting and satisfaction outer
