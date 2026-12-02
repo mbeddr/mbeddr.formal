@@ -55,6 +55,24 @@ Chosen option: **2**.
   - `Memberships.ownedFeature`: a wrapper that is itself an `ISysMLv2FeatureMembership` (the transition
     memberships) yields its wrapped node as the owned feature; other wrappers are looked through and the
     wrapped node is judged by the usual rule.
+  - **Every `ownedMembers()` override goes through `namedOwnedMembers`.** The overrides in
+    `SysMLv2FlowUsage`, `SysMLv2ReferenceUsage`, `SysMLv2BindingUsage` and `SysMLv2AttributeUsage`
+    read `content.ofConcept<INamedConcept>` directly, so `then action a;` in a flow, reference or binding
+    body was not an owned member. Attribute bodies cannot hold a wrapper today; the override is routed
+    anyway so that every override follows one rule. `namedOwnedMembers` takes a `sequence<node<>>`
+    (covariant), so each typed `content` list can be passed in.
+  - **Dead branch removed.** `SysMLv2ChainEnd.membersScope` had a `StateDefinition` branch that walked
+    `content` raw. It was unreachable, because a state definition is an `ISysMLv2FeatureOwner` and is
+    handled by the general branch before it.
+  - **Left raw on purpose.**
+    - Return walks: `TransitionGuards.returnParameters`, `ExpressionBodies` (`returns`, `content`), and
+      the return check in `NamespaceInheritance`. Return concepts are never wrapped today; they move
+      with the `return` wrapper.
+    - `MetadataApplicability.restrictions`: metadata bodies hold no wrappers, and it needs the unnamed
+      redefinitions that `ownedMembers()` filters out.
+    - Requirement constraints already go through `Memberships.ownedFeature`.
+    - Walks over non-member links (`elements`, `segments`, `types`, `arguments`, multiplicities,
+      `childByRole` helpers).
 * **Upward projection (implemented).** A wrapped member's `parent` is the wrapper.
   `SysMLv2NamespaceMembers.owningNamespace(node)` returns the parent, skipping transparent members.
   - **Semantic owner lookups go through it.** Sites rewired:
@@ -89,6 +107,10 @@ Chosen option: **2**.
   state, not the wrapper (`testWrappedMembersAreOwnedByTheElementAroundTheWrapper`,
   `testNestedNameOfStateActionIncludesState`). Mutation check: with the `isInstanceOf` in
   `owningNamespace` pointed at another concept, both tests fail and nothing else does.
+* Positive: a node declared after `then` in a flow, reference or binding usage body is an owned member
+  (`testThenMembersInUsageBodiesAreOwnedMembers`). The test was red before the fix. Mutation check: with
+  the `BindingUsage` override back to its raw `content` walk, only this test fails, and it fails at the
+  binding assertion.
 * Positive: `return part p : P;` and other return kinds become representable without a flag on every
   usage.
 * Negative: traversal discipline. Raw walks to the parent or into a container's links bypass the

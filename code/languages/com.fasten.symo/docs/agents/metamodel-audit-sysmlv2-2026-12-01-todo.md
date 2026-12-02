@@ -142,10 +142,15 @@ Node counts are from the audit snapshot and indicate migration cost.
 >     walks (sites listed in ADR 0047). Fixed on the way: the nested name of a wrapped member skipped
 >     its owner (`S::a` came out as `a`), and `then action a;` got `actions` instead of `subactions` (code fix only; no test yet, it
 >     needs library-attached nodes).
->   - [ ] Route raw downward walks (`TransitionGuards`, `NamespaceInheritance`, `ExpressionBodies`,
->     requirement constraints) through the projections.
+>   - [x] Downward sweep of raw member walks (sites in ADR 0047). Fixed on the way: the `ownedMembers`
+>     overrides of flow, reference, binding and attribute usages read `content` raw, so a node declared
+>     after `then` in their bodies was not an owned member. Requirement constraints were already covered
+>     by `Memberships.ownedFeature`. The return-specific walks (`TransitionGuards.returnParameters`,
+>     `ExpressionBodies`, the return check in `NamespaceInheritance`) move with the `return` wrapper
+>     below, since return concepts are never wrapped today.
 >   - [ ] `visibilityOf` helper; coverage guard in both directions.
 >   - [ ] `SysMLv2ReturnParameterMember`, migration of the two return concepts, importer/textgen/editor.
+>     Includes routing the return-specific downward walks through the projection.
 >
 >   The options as weighed:
 >
