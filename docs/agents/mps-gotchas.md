@@ -12,6 +12,16 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Helper parameters typed `Iterable<node<>>` reject typed node lists (2026-12-02)
+
+- A static helper with a Java `Iterable<node<>>` parameter generates, compiles and runs fine when called
+  with `this.content` (a `nlist<X>`). But model checking reports "type node<> is not a subtype of node<X>"
+  on every call site, because Java generics are invariant. Type such parameters as `sequence<node<>>`
+  (collections `SequenceType`, which is covariant). The generated Java signature stays `Iterable<SNode>`.
+- Green tests don't show this. Run `check_root_node_problems` on the behavior roots that hold the call
+  sites, not only on the test root. A model-scope check writes its per-node errors to the returned JSON
+  file; the inline summary lists only the infos.
+
 ## Stale generated test sources, and deleting roots (2026-11-29)
 
 * The run-configuration tool only recompiles generated Java. After changing a language or a test model, MAKE
