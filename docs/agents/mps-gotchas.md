@@ -12,6 +12,38 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `new instance` fills single slots; openapi `addChild` then adds a second child (2026-12-02)
+
+- `concept.new instance()` (smodel `Concept_NewInstance`) runs the behavior constructors. Some of them
+  create a default child in a single-valued (`0..1`/`1`) link, for example a loop's `bodyAction` or a
+  transition membership's `action`.
+- The openapi `SNode.addChild(link, child)` does not replace that child. It silently adds a second
+  child to the single-valued link. Code that reads the link (`node.link`, a behavior's `member()`) then
+  sees the constructor's child, not yours.
+- For a dynamic `SContainmentLink`, check `link.isMultiple()` first. If the link is single-valued,
+  remove the old children before adding: `SNodeOperations.getChildren(parent, link)` from
+  `jetbrains.mps.lang.smodel.generator.smodelAdapter` returns a copy, so it is safe to remove while
+  iterating.
+- The smodel language has no construct that adds into a runtime `SContainmentLink`, so this stays
+  openapi code.
+- `SContainmentLink` has no `isMultiple()` or `getName()` of its own. Their stub targets are
+  `~SAbstractLink.isMultiple()` and `~SNamedElement.getName()`.
+- A local typed `node<>` cannot be the operand of an openapi `SNode` method call ("not a strong
+  subtype"). Declare the local as `SNode`; `concept.new instance()` assigns to it without a cast.
+
+## Comments in BaseLanguage code, `model/` in tests, unwrapping an expression (2026-12-02)
+
+- A `SingleLineComment` built from a `TextCommentPart` child is deprecated and fails the
+  no-deprecated-nodes rule. Use `SingleLineComment{line: jetbrains.mps.lang.text.structure.Line{elements:
+  Word{value}}}`. A whole sentence in one `Word` gets only an info ("Words should not contain spaces").
+- In a `NodesTestCase`, `model/` (lang.test `ModelExpression`) has the smodel type `model`, so
+  `.getRepository()` on it is an error ("not a strong subtype of SModel"). Wrap it in a
+  `SemanticDowncastExpression` (`model/ /`) first.
+- To unwrap an expression (e.g. turn `assert !x` into `assert x`), `alter_nodes MOVE_NODE_TO_PARENT`
+  refuses a single-valued role that is already occupied. Add an empty holder (`update_node ADD CHILD`
+  with `{"concept": "...AssertStatement"}`), move the inner expression into it, then delete the old
+  statement with `SET CHILD` and no `childJson`. The inner subtree keeps its node ids.
+
 ## Helper parameters typed `Iterable<node<>>` reject typed node lists (2026-12-02)
 
 - A static helper with a Java `Iterable<node<>>` parameter generates, compiles and runs fine when called
