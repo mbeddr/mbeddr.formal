@@ -1601,6 +1601,10 @@
     <property role="R4oN_" value="SysML v2 return parameter (returnParameterMember): the result feature of a calculation" />
     <property role="3GE5qa" value="calc" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="asaX9" id="3aEYHDlPUkg" role="lGtFl">
+      <property role="YLPcu" value="2026-12-02" />
+      <property role="YLQ7P" value="use SysMLv2ReturnParameterMember owning a SysMLv2ReferenceUsage (ADR 0047); kept only for the WrapReturnParameters migration" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc4Zo">
     <property role="EcuMT" value="6353433212885159896" />
@@ -2043,6 +2047,10 @@
     <ref role="1TJDcQ" node="7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
     <node concept="t5JxF" id="7O9Ql6wW85u" role="lGtFl">
       <property role="t5JxN" value="return attribute x : T; the result feature of a calculation or case, declared as an attribute usage. Inherits all features of the attribute usage." />
+    </node>
+    <node concept="asaX9" id="3aEYHDlPUuv" role="lGtFl">
+      <property role="YLPcu" value="2026-12-02" />
+      <property role="YLQ7P" value="use SysMLv2ReturnParameterMember owning a SysMLv2AttributeUsage (ADR 0047); kept only for the WrapReturnParameters migration" />
     </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXP">
@@ -4053,6 +4061,30 @@
     <property role="3GE5qa" value="membership" />
     <node concept="t5JxF" id="3aEYHD7zB6s" role="lGtFl">
       <property role="t5JxN" value="A syntax wrapper that carries a membership role (then, entry/do/exit, transition trigger/guard/effect, return) around exactly one owned member. Member access looks through it downward (member()) and upward (owningNamespace); see ADR 0047." />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="3aEYHDlf4Cs">
+    <property role="EcuMT" value="3651006263577037340" />
+    <property role="TrG5h" value="SysMLv2ReturnParameterMember" />
+    <property role="34LRSv" value="return" />
+    <property role="R4oN_" value="return member of a calculation, case, constraint or expression body: [visibility] return &lt;usage&gt;; owns one usage of any kind (spec: ReturnParameterMembership)" />
+    <property role="3GE5qa" value="calc" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="3aEYHDlf4Ct" role="1TKVEi">
+      <property role="IQ2ns" value="3651006263577037341" />
+      <property role="20kJfa" value="member" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="34Y23q90Hla" resolve="ISysMLv2Usage" />
+    </node>
+    <node concept="PrWs8" id="3aEYHDlf4Cu" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+    <node concept="PrWs8" id="3aEYHDlf4Cv" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="3aEYHDlf4Cw" role="PzmwI">
+      <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
     </node>
   </node>
 </model>

@@ -151,7 +151,11 @@
       <node concept="3clFbS" id="6coPuU3aqOH" role="2VODD2">
         <node concept="3clFbF" id="6coPuU3bujT" role="3cqZAp">
           <node concept="2OqwBi" id="4QEfSMBnOI3" role="3clFbG">
-            <node concept="nLn13" id="4QEfSMBnOI4" role="2Oq$k0" />
+            <node concept="2YIFZM" id="3aEYHDlfe2W" role="2Oq$k0">
+              <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+              <ref role="37wK5l" to="5wt7:3aEYHDlfcQ1" resolve="semanticOwner" />
+              <node concept="nLn13" id="3aEYHDlfe2X" role="37wK5m" />
+            </node>
             <node concept="1mIQ4w" id="4QEfSMBnOI5" role="2OqNvi">
               <node concept="chp4Y" id="4QEfSMBnOI6" role="cj9EA">
                 <ref role="cht4Q" to="5rf1:4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
@@ -296,62 +300,6 @@
       </node>
     </node>
   </node>
-  <node concept="1M2fIO" id="5wFVtxsUzPd">
-    <property role="3GE5qa" value="calc" />
-    <property role="TrG5h" value="SysMLv2ReturnParameter_Constraints" />
-    <ref role="1M2myG" to="5rf1:5wFVtxsPPNz" resolve="SysMLv2ReturnParameter" />
-    <node concept="9S07l" id="5wFVtxsUzPe" role="9Vyp8">
-      <node concept="3clFbS" id="5wFVtxsUzPg" role="2VODD2">
-        <node concept="3clFbJ" id="4QEfSM$NiH9" role="3cqZAp">
-          <node concept="22lmx$" id="4QEfSM$NiHa" role="3clFbw">
-            <node concept="22lmx$" id="4QEfSM$NiHb" role="3uHU7B">
-              <node concept="2OqwBi" id="4QEfSM$NiHc" role="3uHU7B">
-                <node concept="nLn13" id="4QEfSM$NiHd" role="2Oq$k0" />
-                <node concept="1mIQ4w" id="4QEfSM$NiHe" role="2OqNvi">
-                  <node concept="chp4Y" id="4QEfSM$NiHf" role="cj9EA">
-                    <ref role="cht4Q" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
-                  </node>
-                </node>
-              </node>
-              <node concept="2OqwBi" id="4QEfSM$NiHg" role="3uHU7w">
-                <node concept="nLn13" id="4QEfSM$NiHh" role="2Oq$k0" />
-                <node concept="1mIQ4w" id="4QEfSM$NiHi" role="2OqNvi">
-                  <node concept="chp4Y" id="4QEfSM$NiHj" role="cj9EA">
-                    <ref role="cht4Q" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="2OqwBi" id="4QEfSM$NiHk" role="3uHU7w">
-              <node concept="nLn13" id="4QEfSM$NiHl" role="2Oq$k0" />
-              <node concept="1mIQ4w" id="4QEfSM$NiHm" role="2OqNvi">
-                <node concept="chp4Y" id="4QEfSM$NiHn" role="cj9EA">
-                  <ref role="cht4Q" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="4QEfSM$NiHo" role="3clFbx">
-            <node concept="3cpWs6" id="4QEfSM$NiHp" role="3cqZAp">
-              <node concept="3clFbT" id="4QEfSM$NiHq" role="3cqZAk">
-                <property role="3clFbU" value="true" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5wFVtxsUzPh" role="3cqZAp">
-          <node concept="2OqwBi" id="4QEfSMD6mmo" role="3clFbG">
-            <node concept="nLn13" id="4QEfSMD6mmp" role="2Oq$k0" />
-            <node concept="1mIQ4w" id="4QEfSMD6mmq" role="2OqNvi">
-              <node concept="chp4Y" id="4QEfSMD6mmr" role="cj9EA">
-                <ref role="cht4Q" to="5rf1:4QEfSMD6mkw" resolve="ISysMLv2ReturnOwner" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
   <node concept="1M2fIO" id="6jBzJlBLxyR">
     <property role="TrG5h" value="SysMLv2SubjectUsage_Constraints" />
     <property role="3GE5qa" value="cases" />
@@ -401,25 +349,6 @@
             <node concept="nLn13" id="1AVz0_dB7O6" role="37wK5m" />
             <node concept="2DD5aU" id="1AVz0_dB7O7" role="37wK5m" />
             <node concept="2DA6wF" id="1AVz0_dB7O8" role="37wK5m" />
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="1M2fIO" id="7O9Ql6wW9fq">
-    <property role="3GE5qa" value="calc" />
-    <property role="TrG5h" value="SysMLv2ReturnAttributeUsage_Constraints" />
-    <ref role="1M2myG" to="5rf1:7O9Ql6wW85t" resolve="SysMLv2ReturnAttributeUsage" />
-    <node concept="9S07l" id="7O9Ql6wW9fr" role="9Vyp8">
-      <node concept="3clFbS" id="7O9Ql6wW9fs" role="2VODD2">
-        <node concept="3clFbF" id="7O9Ql6wW9ft" role="3cqZAp">
-          <node concept="2OqwBi" id="4QEfSMD6mlK" role="3clFbG">
-            <node concept="nLn13" id="4QEfSMD6mlL" role="2Oq$k0" />
-            <node concept="1mIQ4w" id="4QEfSMD6mlM" role="2OqNvi">
-              <node concept="chp4Y" id="4QEfSMD6mlN" role="cj9EA">
-                <ref role="cht4Q" to="5rf1:4QEfSMD6mkw" resolve="ISysMLv2ReturnOwner" />
-              </node>
-            </node>
           </node>
         </node>
       </node>
@@ -692,7 +621,7 @@
                 <node concept="liA8E" id="3Igz0sRZJcQ" role="2OqNvi">
                   <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
                   <node concept="35c_gC" id="3Igz0sRZJcR" role="37wK5m">
-                    <ref role="35c_gD" to="5rf1:5wFVtxsPPNz" resolve="SysMLv2ReturnParameter" />
+                    <ref role="35c_gD" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
                   </node>
                 </node>
               </node>
@@ -770,7 +699,7 @@
                 <node concept="liA8E" id="3Igz0sRZJdN" role="2OqNvi">
                   <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
                   <node concept="35c_gC" id="3Igz0sRZJdO" role="37wK5m">
-                    <ref role="35c_gD" to="5rf1:5wFVtxsPPNz" resolve="SysMLv2ReturnParameter" />
+                    <ref role="35c_gD" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
                   </node>
                 </node>
               </node>
@@ -793,6 +722,61 @@
             <node concept="nLn13" id="1AVz0_dB7Of" role="37wK5m" />
             <node concept="2DD5aU" id="1AVz0_dB7Og" role="37wK5m" />
             <node concept="2DA6wF" id="1AVz0_dB7Oh" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="3aEYHDlfcD5">
+    <property role="3GE5qa" value="calc" />
+    <ref role="1M2myG" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
+    <node concept="9S07l" id="3aEYHDlfcD6" role="9Vyp8">
+      <node concept="3clFbS" id="3aEYHDlfcD7" role="2VODD2">
+        <node concept="3clFbJ" id="3aEYHDlfcD8" role="3cqZAp">
+          <node concept="22lmx$" id="3aEYHDlfcD9" role="3clFbw">
+            <node concept="22lmx$" id="3aEYHDlfcDa" role="3uHU7B">
+              <node concept="2OqwBi" id="3aEYHDlfcDb" role="3uHU7B">
+                <node concept="nLn13" id="3aEYHDlfcDc" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="3aEYHDlfcDd" role="2OqNvi">
+                  <node concept="chp4Y" id="3aEYHDlfcDe" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="3aEYHDlfcDf" role="3uHU7w">
+                <node concept="nLn13" id="3aEYHDlfcDg" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="3aEYHDlfcDh" role="2OqNvi">
+                  <node concept="chp4Y" id="3aEYHDlfcDi" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="3aEYHDlfcDj" role="3uHU7w">
+              <node concept="nLn13" id="3aEYHDlfcDk" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="3aEYHDlfcDl" role="2OqNvi">
+                <node concept="chp4Y" id="3aEYHDlfcDm" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="3aEYHDlfcDn" role="3clFbx">
+            <node concept="3cpWs6" id="3aEYHDlfcDo" role="3cqZAp">
+              <node concept="3clFbT" id="3aEYHDlfcDp" role="3cqZAk">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3aEYHDlfcDq" role="3cqZAp">
+          <node concept="2OqwBi" id="3aEYHDlfcDr" role="3clFbG">
+            <node concept="nLn13" id="3aEYHDlfcDs" role="2Oq$k0" />
+            <node concept="1mIQ4w" id="3aEYHDlfcDt" role="2OqNvi">
+              <node concept="chp4Y" id="3aEYHDlfcDu" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:4QEfSMD6mkw" resolve="ISysMLv2ReturnOwner" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
