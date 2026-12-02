@@ -12,6 +12,21 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Wrapping nodes in a migration; typed smodel on Java `SNode`; deleting roots via MCP (2026-12-02)
+
+- `applyTransormMigration` (migration support) gives the new node the origin's node ID. So you cannot
+  create the wrapper first and then transform the old node into it. Transform first, then detach the
+  result and put it into a new wrapper at the old position.
+- smodel operations (`.ancestor`, `isInstanceOf`, link access) do not apply to a variable of the Java
+  type `SNode`, and a `node<>` value cannot be passed where a Java `SNode` method is expected without a
+  cast. Retype the variable to `node<…>`, or add a small typed helper method.
+- An `SNodeTypeCastExpression` (`node:C`) needs a `conceptArgument` child (`RefConcept_Reference`). A
+  `concept` reference on the cast node itself is not enough and leaves the cast unresolved.
+- `mps_mcp_alter_nodes` has no delete. Delete a root with `mps_mcp_update_root_node_from_json` and
+  `operation: "DELETE"`.
+- `mps_mcp_check_root_node_problems` on a whole large model (the SysML system model library) times
+  out after 30 s. Check its roots one by one.
+
 ## `new instance` fills single slots; openapi `addChild` then adds a second child (2026-12-02)
 
 - `concept.new instance()` (smodel `Concept_NewInstance`) runs the behavior constructors. Some of them

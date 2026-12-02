@@ -1,7 +1,8 @@
 # 47. Membership wrappers are transparent members
 
-* Status: accepted, partly implemented. The interface, both projections, wrapper visibility, header
-  members and the coverage guard are done; the `return` wrapper is open. Tracked as D2 in the
+* Status: accepted, implemented. The interface, both projections, wrapper visibility, header
+  members, the coverage guard and the `return` wrapper are done; `canBeChild` of wrapped usages
+  judging the semantic owner is partly done (see Consequences). Tracked as D2 in the
   [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md).
 * Date: 2026-12-02
 
@@ -16,7 +17,7 @@ own around the member, because the keyword carries a membership role:
 | `then merge m;` | `SysMLv2ThenMember` | `member` |
 | `entry action a;`, `do …`, `exit …` | `SysMLv2StateActionMember` (Entry/Do/Exit) | `action` |
 | `accept s : S`, `if g`, `do e` in a transition | `SysMLv2TransitionFeatureMembership` (Trigger/Guard/Effect) | `action` / `expression` |
-| `return part spare : Drone;` | not representable yet (audit D2) | — |
+| `return part spare : Drone;` | `SysMLv2ReturnParameterMember` (added by this ADR) | `member` |
 
 Each wrapper was handled ad hoc. [ADR 0023](0023-nodes-declared-after-then-are-owned-members.md) taught
 `SysMLv2NamespaceMembers.namedOwnedMembers` to unwrap `ThenMember` only. `Memberships.ownedFeature`
@@ -64,10 +65,10 @@ Chosen option: **2**.
   - **Dead branch removed.** `SysMLv2ChainEnd.membersScope` had a `StateDefinition` branch that walked
     `content` raw. It was unreachable, because a state definition is an `ISysMLv2FeatureOwner` and is
     handled by the general branch before it.
+  - **Return walks unwrap.** `ExpressionBodies.returns` yields the wrapped usages;
+    `TransitionGuards.returnParameters` counts wrapped attribute usages only; the return check in
+    `NamespaceInheritance` (`isReturnMember`) asks whether the parent is a return wrapper.
   - **Left raw on purpose.**
-    - Return walks: `TransitionGuards.returnParameters`, `ExpressionBodies` (`returns`, `content`), and
-      the return check in `NamespaceInheritance`. Return concepts are never wrapped today; they move
-      with the `return` wrapper.
     - `MetadataApplicability.restrictions`: metadata bodies hold no wrappers, and it needs the unnamed
       redefinitions that `ownedMembers()` filters out.
     - Requirement constraints already go through `Memberships.ownedFeature`.
@@ -89,8 +90,8 @@ Chosen option: **2**.
     - Walks inside expressions and qualified names.
     - Full ancestor walks that skip unnamed nodes anyway.
     - `TransitionEffects.isStateMemberAction`: it asks about the direct wrapper's role.
-    - `Memberships.ownerOf`: its subject/objective roles are never wrapped. Revisit it with the
-      `return` wrapper.
+    - `Memberships.ownerOf`: its subject/objective roles are never wrapped. The old return concepts
+      were never `ISysMLv2FeatureMembership`s either, so the return wrapper changes nothing here.
 * **Visibility (implemented).** On a wrapper that is an `ISysMLv2Member`, visibility lives on the
   wrapper, as in the text (`public entry action a;`, `private return part p;`). There is no separate
   helper: `declaredVisibility` of a wrapped member returns the wrapper's visibility, so every visibility
@@ -114,9 +115,26 @@ Chosen option: **2**.
     an owned member of the loop, so `loop::v` resolves. Lexical lookup still hides it outside the loop
     body: `ForLoopVariables.hiddenVariables` removes it from `localMembers` when the lookup context is
     not inside the body. All ADR 0031 scope tests are unchanged and green.
-* **`return` (open).** A `SysMLv2ReturnParameterMember` wrapper owns one usage of any kind, implements
-  the parameter-membership role, and carries the visibility. Existing `SysMLv2ReturnParameter` and
-  `SysMLv2ReturnAttributeUsage` nodes are migrated into it; the two concepts are then deprecated.
+* **`return` (implemented 2026-12-02).** `SysMLv2ReturnParameterMember` is an
+  `ISysMLv2TransparentMember` and an `ISysMLv2Member`. It owns one usage of any kind in `member` and
+  carries the visibility. Editor and textgen print `MemberPrefix? 'return'` and then the wrapped usage.
+  - **Migration.** `WrapReturnParameters` (language version 16 → 17) wraps every
+    `SysMLv2ReturnParameter` and `SysMLv2ReturnAttributeUsage`: 192 returns across the library,
+    tutorial, sandbox and tests. The transform keeps the original node ID on the new usage, so the
+    wrapper is created after it. The two old concepts carry `@deprecated` (2026-12-02); their editor,
+    constraints and textgen roots are deleted.
+  - **Importer.** `importReturnParameter` imports the `UsageElement` with the regular usage visitor
+    and wraps it (`newReturnParameterMember`, which rejects a non-usage). The reference-member
+    fallback and the `asReturn` flag of `buildAttributeUsage` are gone.
+  - **Placement.** `canBeChild` of the structural usages judges `semanticOwner`, the owner behind the
+    wrapper. The other usage kinds follow (see Consequences).
+  - **Fix found on the way.** The reference-usage textgen printed `isImplicitRef ? "<" : " <" + name + ">"`,
+    so an implicit `ref` with a short name lost it (`return <res> r` came out as `return < r`). It is
+    parenthesized now.
+  - **Tests.** `_490_ReturnAttributeUsageTest.testReturnOfAnyUsageKind` round-trips
+    `return part spare : Drone;` and `protected return port p : DataPort;`. Mutation check: with
+    `newReturnParameterMember` accepting only reference usages, it and 11 other importer tests fail.
+    `_220` and `_230` build their fixtures with the wrapper.
 * **Coverage guard (implemented).** `_260_UsageNamespaceContracts.testEveryMemberLinkGoesThroughTheProjections`
   enumerates at runtime the concrete sub-concepts of `ISysMLv2Namespace` (`sub-concepts`). For each of
   them and each of its containment links (attributes excluded):
@@ -152,10 +170,10 @@ Chosen option: **2**.
   distinct-name check sees them. Before, binding and flow ends were not owned members (ADR 0014).
 * Positive: a new containment link that can hold named members fails the coverage guard until it is
   registered in a projection.
-* Positive: `return part p : P;` and other return kinds become representable without a flag on every
-  usage.
+* Positive: `return part p : P;` and other return kinds are representable and importable without a
+  flag on every usage.
 * Negative: traversal discipline. Raw walks to the parent or into a container's links bypass the
   projections; the upward sweep and the coverage guard must catch them.
 * Negative: placement constraints (`canBeChild`) of wrapped usages must judge the effective owner, not
-  the wrapper.
+  the wrapper. Only the structural-usage constraint does so today; the rest is open (audit D2).
 * ADR 0023 stays valid for its semantics; its `ThenMember` special case is generalized by this ADR.

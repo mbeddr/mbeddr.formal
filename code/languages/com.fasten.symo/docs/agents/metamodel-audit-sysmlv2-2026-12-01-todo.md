@@ -153,8 +153,14 @@ Node counts are from the audit snapshot and indicate migration cost.
 >     directions (`testEveryMemberLinkGoesThroughTheProjections`, mutation-checked). Fixed on the way:
 >     header features (connector/message ends, accept payload/receiver, loop variable, else branch,
 >     transition features), else-body and loop-body content were not owned members (ADR 0047).
->   - [ ] `SysMLv2ReturnParameterMember`, migration of the two return concepts, importer/textgen/editor.
->     Includes routing the return-specific downward walks through the projection.
+>   - [x] `SysMLv2ReturnParameterMember` (2026-12-02), with editor, textgen, constraints and the
+>     `WrapReturnParameters` migration (language version 17; 192 returns wrapped). The two old concepts
+>     are deprecated and their aspect roots deleted. The importer wraps any usage kind, so both examples
+>     above import (`_490.testReturnOfAnyUsageKind`, mutation-checked). The return walks unwrap
+>     (ADR 0047). Fixed on the way: the reference-usage textgen dropped the short name of an implicit
+>     `ref` (`return <res> r` came out as `return < r`).
+>   - [ ] `canBeChild` of every wrapped usage judges the semantic owner, not the wrapper (only the
+>     structural-usage constraint does today).
 >
 >   The options as weighed:
 >
