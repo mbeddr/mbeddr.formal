@@ -88,6 +88,10 @@ Language version 9 supplies `OwnTransitionGuards`, migrating from version 8.
 The historical transition `guard` slot is annotated deprecated since 2026-11-14
 and retained for migration.
 
+**Removed 2026-12-02.** The `guard` slot is deleted. `OwnTransitionGuards` is kept
+with an empty `execute()`; its support class is deleted. Models still at version 8
+are no longer migrated.
+
 The migration moves the same expression into a new guard membership and clears
 the old slot. No expression concept conversion is needed: the old syntax
 interface already extends the semantic expression interface. Expression IDs,

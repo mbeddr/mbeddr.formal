@@ -59309,52 +59309,6 @@
                 </node>
               </node>
             </node>
-            <node concept="3clFbJ" id="61dxE2nW3Ea" role="3cqZAp">
-              <node concept="2OqwBi" id="61dxE2nW8rk" role="3clFbw">
-                <node concept="10QFUN" id="61dxE2nW8rl" role="2Oq$k0">
-                  <node concept="3Tqbb2" id="61dxE2nW8rm" role="10QFUM" />
-                  <node concept="37vLTw" id="61dxE2nW8rn" role="10QFUP">
-                    <ref role="3cqZAo" node="61dxE2nW3DW" resolve="n" />
-                  </node>
-                </node>
-                <node concept="1mIQ4w" id="61dxE2nW8ro" role="2OqNvi">
-                  <node concept="chp4Y" id="61dxE2nW8rp" role="cj9EA">
-                    <ref role="cht4Q" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3clFbS" id="61dxE2nW3El" role="3clFbx">
-                <node concept="1gVbGN" id="61dxE2nW3Ek" role="3cqZAp">
-                  <node concept="3fqX7Q" id="61dxE2nW3Ee" role="1gVkn0">
-                    <node concept="2OqwBi" id="61dxE2nW47s" role="3fr31v">
-                      <node concept="2OqwBi" id="61dxE2nW3YD" role="2Oq$k0">
-                        <node concept="2OqwBi" id="61dxE2nW3Ue" role="2Oq$k0">
-                          <node concept="37vLTw" id="61dxE2nW3If" role="2Oq$k0">
-                            <ref role="3cqZAo" node="61dxE2nW3DW" resolve="n" />
-                          </node>
-                          <node concept="liA8E" id="61dxE2nW3Uf" role="2OqNvi">
-                            <ref role="37wK5l" to="mhbf:~SNode.getChildren(org.jetbrains.mps.openapi.language.SContainmentLink)" resolve="getChildren" />
-                            <node concept="359W_D" id="61dxE2nW8r9" role="37wK5m">
-                              <ref role="359W_E" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
-                              <ref role="359W_F" to="5rf1:7ij$NeAWA65" resolve="effect" />
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="liA8E" id="61dxE2nW3YE" role="2OqNvi">
-                          <ref role="37wK5l" to="wyt6:~Iterable.iterator()" resolve="iterator" />
-                        </node>
-                      </node>
-                      <node concept="liA8E" id="61dxE2nW47t" role="2OqNvi">
-                        <ref role="37wK5l" to="33ny:~Iterator.hasNext()" resolve="hasNext" />
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="Xl_RD" id="61dxE2nW3Ej" role="1gVpfI">
-                    <property role="Xl_RC" value="Legacy definition effect still stored" />
-                  </node>
-                </node>
-              </node>
-            </node>
             <node concept="3clFbJ" id="61dxE2nW3Em" role="3cqZAp">
               <node concept="3fqX7Q" id="61dxE2nW3En" role="3clFbw">
                 <node concept="2OqwBi" id="61dxE2nW8rq" role="3fr31v">

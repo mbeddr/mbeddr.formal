@@ -447,8 +447,9 @@ Node counts are from the audit snapshot and indicate migration cost.
   - `SysMLv2Documentation` should be a subconcept of `SysMLv2Comment`.
   - Neither is an `ISysMLv2Member`, so visibility on a comment member is lost.
 - [ ] **D26 — Deprecated legacy remains in the baselan.**
-  - `SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).
-  - The deprecated `SysMLv2AcceptTrigger` remains (0 instances).
+  - [x] ~~`SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).~~
+    Removed 2026-12-02; the three migrations that read them now have an empty `execute()`.
+  - [x] ~~The deprecated `SysMLv2AcceptTrigger` remains (0 instances).~~ Removed 2026-12-02.
   - The deprecated `SysMLv2BodiedDefinition`/`BodiedUsage` are still superconcepts of live concepts
     (Constraint, EventOccurrence, Message, PlainOccurrence, Succession).
 - [ ] **D27 — KerML-internal problems.**

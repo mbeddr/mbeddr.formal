@@ -7245,50 +7245,6 @@
       </node>
     </node>
   </node>
-  <node concept="24kQdi" id="7ij$Ne_VeVf">
-    <property role="3GE5qa" value="state" />
-    <property role="TrG5h" value="SysMLv2AcceptTrigger_Editor" />
-    <ref role="1XX52x" to="5rf1:7ij$Ne_EBvK" resolve="SysMLv2AcceptTrigger" />
-    <node concept="3EZMnI" id="7ij$Ne_VeVg" role="2wV5jI">
-      <node concept="3F0ifn" id="7ij$Ne_VeVh" role="3EZMnx">
-        <property role="3F0ifm" value="accept" />
-        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
-      </node>
-      <node concept="3F0A7n" id="7ij$Ne_VeVi" role="3EZMnx">
-        <property role="39s7Ar" value="true" />
-        <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
-      </node>
-      <node concept="_tjkj" id="7ij$Ne_VeVj" role="3EZMnx">
-        <node concept="3F1sOY" id="7ij$Ne_VeVk" role="_tjki">
-          <ref role="1NtTu8" to="5rf1:7ij$Ne_EBvM" resolve="multiplicity" />
-        </node>
-      </node>
-      <node concept="_tjkj" id="7ij$Ne_VeVl" role="3EZMnx">
-        <node concept="3EZMnI" id="7ij$Ne_VeVm" role="_tjki">
-          <node concept="3F0ifn" id="7ij$Ne_VeVn" role="3EZMnx">
-            <property role="3F0ifm" value=":" />
-          </node>
-          <node concept="3F2HdR" id="7ij$Ne_VeVo" role="3EZMnx">
-            <property role="2czwfO" value="," />
-            <ref role="1NtTu8" to="5rf1:7ij$Ne_EBvL" resolve="types" />
-            <node concept="l2Vlx" id="7ij$Ne_VeVp" role="2czzBx" />
-          </node>
-        </node>
-      </node>
-      <node concept="_tjkj" id="7ij$Ne_VeVq" role="3EZMnx">
-        <node concept="3EZMnI" id="7ij$Ne_VeVr" role="_tjki">
-          <node concept="3F0ifn" id="7ij$Ne_VeVs" role="3EZMnx">
-            <property role="3F0ifm" value="via" />
-            <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
-          </node>
-          <node concept="3F1sOY" id="7ij$Ne_VeVt" role="3EZMnx">
-            <ref role="1NtTu8" to="5rf1:7ij$Ne_EBvN" resolve="via" />
-          </node>
-        </node>
-      </node>
-      <node concept="l2Vlx" id="7ij$Ne_VeVu" role="2iSdaV" />
-    </node>
-  </node>
   <node concept="24kQdi" id="7ij$NeCS0Bo">
     <property role="3GE5qa" value="behavior" />
     <property role="TrG5h" value="SysMLv2ThenMember_Editor" />

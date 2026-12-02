@@ -75,6 +75,10 @@ Language version 10 supplies `OwnTransitionEndpoints`, migrating from version 9.
 The historical source and target slots are optional and annotated deprecated
 since 2026-11-14. They remain solely to read and migrate old storage.
 
+**Removed 2026-12-02.** Both slots are deleted. `OwnTransitionEndpoints` is kept
+with an empty `execute()`; its support class is deleted. Models still at version 9
+are no longer migrated.
+
 Migration moves the original endpoint objects into the new wrappers, preserving
 reference nodes and their identities. It preflights both historical/current
 conflicts before moving either endpoint; repeated execution is harmless.

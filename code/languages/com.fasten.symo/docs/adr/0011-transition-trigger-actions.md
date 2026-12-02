@@ -69,6 +69,13 @@ finding 10. Guard and endpoint semantics remain later increments of finding 8.
 ## Migration
 
 Language version 8 supplies `OwnTransitionTriggerActions`, migrating from version 7.
+
+**Removed 2026-12-02.** The `trigger` slot and `SysMLv2AcceptTrigger` (with its
+editor and textgen) are deleted. `OwnTransitionTriggerActions` is kept with an
+empty `execute()` so the version chain stays intact; its support class is deleted.
+Models still at version 7 are no longer migrated. The paragraphs below describe the
+migration as it ran.
+
 The retired `SysMLv2AcceptTrigger`, its `types`, `multiplicity` and `via` fields,
 and the transition `trigger` slot are annotated deprecated since 2026-11-13 and
 retained for migration.

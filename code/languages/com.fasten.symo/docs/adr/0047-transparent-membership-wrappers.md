@@ -128,9 +128,9 @@ Chosen option: **2**.
   user; `put` replaces a child that a constructor already placed in a single-valued slot.
   Skipped, each with its reason in the test: unnamed namespaces, which own their members and are
   checked as owners themselves; shorthand-succession ends, owned by the anonymous succession; and
-  annotations of imports and exposes, owned by the relationship. The deprecated transition slots are
-  **not** skipped: until they are removed, the guard reports `SysMLv2TransitionUsage.target` and
-  `.trigger` (ADR 0011/0013). The guard lists all violations at once. Its first run found 737; they
+  annotations of imports and exposes, owned by the relationship. There are no skips for deprecated
+  links: the guard reported the deprecated transition slots `target` and `trigger` until they were
+  removed (2026-12-02, ADR 0010–0013); it is green since. The guard lists all violations at once. Its first run found 737; they
   were fixed by the header members above. Mutation checks: with the header append in
   `HeaderMembers.append` disabled, the guard reports 87 violations, and the binding, flow and for-loop
   scope tests fail too. Without the single-slot replacement in `put`, it reports the loop `bodyAction`

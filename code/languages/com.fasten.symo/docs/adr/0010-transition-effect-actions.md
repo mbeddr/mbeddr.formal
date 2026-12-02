@@ -70,6 +70,9 @@ The old `effect` role remains applicable for migration and is annotated deprecat
 since `2026-11-13`, following repository ADR 0007. New importer/editor paths use
 `transitionFeatures` exclusively.
 
+**Removed 2026-12-02.** The `effect` slot is deleted; `OwnTransitionEffectActions`
+already had an empty `execute()`.
+
 The migration captures the old qualified spelling, transforms the legacy
 definition wrapper into a usage reference using the platform's ID-preserving
 transform, and owns it under a perform action and effect membership. Wrapper
