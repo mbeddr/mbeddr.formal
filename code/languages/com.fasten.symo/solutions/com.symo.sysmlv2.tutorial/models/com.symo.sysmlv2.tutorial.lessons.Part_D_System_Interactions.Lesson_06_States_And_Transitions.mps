@@ -1,0 +1,1054 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model ref="r:6be21cd8-dceb-4733-bf08-7378f0c3046d(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_06_States_And_Transitions)">
+  <persistence version="9" />
+  <languages>
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="16" />
+  </languages>
+  <imports />
+  <registry>
+    <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
+      <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
+      <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J">
+        <property id="4117158836682288044" name="isParallel" index="31rvQ9" />
+      </concept>
+      <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
+        <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
+      </concept>
+      <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
+        <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
+      <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
+      </concept>
+      <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
+        <reference id="8642959026948349261" name="target" index="AsIwW" />
+      </concept>
+      <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
+        <child id="8642959026948349263" name="segments" index="AsIwY" />
+      </concept>
+      <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
+      <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
+      <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
+        <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="6353433212932081538" name="content" index="SPUDq" />
+      </concept>
+      <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
+        <child id="6353433212885159902" name="content" index="66U86" />
+      </concept>
+      <concept id="7243625513291015250" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionSourceMembership" flags="ng" index="31b6dk">
+        <child id="7243625513291015253" name="reference" index="31b6dj" />
+      </concept>
+      <concept id="7243625513291015251" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionSuccession" flags="ng" index="31b6dl">
+        <child id="7243625513291015254" name="target" index="31b6dg" />
+      </concept>
+      <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
+      <concept id="9009971474269510567" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainEnd" flags="ng" index="3ldkbQ" />
+      <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
+        <child id="3407750889245047224" name="reference" index="3rczFo" />
+      </concept>
+      <concept id="9009971474229543187" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionUsage" flags="ng" index="3oOLx2">
+        <child id="7243625513291015286" name="sourceMembership" index="31b6dK" />
+        <child id="7243625513291015290" name="succession" index="31b6dW" />
+      </concept>
+      <concept id="9009971474163998581" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateActionMember" flags="ng" index="3sYOo$">
+        <child id="9009971474163998585" name="action" index="3sYOoC" />
+      </concept>
+      <concept id="9009971474163998583" name="com.symo.sysmlv2.baselan.structure.SysMLv2DoActionMember" flags="ng" index="3sYOoA" />
+      <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB">
+        <child id="5477295978606528944" name="transitions" index="1yxWCs" />
+      </concept>
+      <concept id="9009971474163998584" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExitActionMember" flags="ng" index="3sYOoD" />
+      <concept id="8400219580107005962" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExhibitStateUsage" flags="ng" index="3v7bcT" />
+      <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
+        <child id="7140692429574298128" name="content" index="3w00ZY" />
+      </concept>
+      <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
+        <child id="5477295978641539419" name="target" index="1WAobR" />
+      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
+        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      </concept>
+      <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
+        <child id="4430087627523173912" name="content" index="3Z9vGx" />
+      </concept>
+      <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
+    </language>
+    <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+        <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+  </registry>
+  <node concept="2h0jOr" id="QOfra7OIg">
+    <property role="TrG5h" value="_010_lesson_scope" />
+    <node concept="3HG_t4" id="QOfra7OIh" role="2h0jOs">
+      <property role="3HG_t5" value="Lesson 6 - Operating modes: states and transitions (about 30 minutes)&#10;&#10;Goal: describe the modes in which the drone can be, and how it gets from one mode to the next.&#10;You will learn:&#10;- state def: the kinds of mode a system has, for example DroneMode&#10;- state: one mode inside a state def, for example grounded, armed, flying&#10;- entry; then grounded; - the mode in which the system starts&#10;- transition arm first grounded then armed; - a named step from one mode to the next&#10;- entry, do and exit actions: what the drone does when it enters a mode, while it is in it, and when it leaves it&#10;- states inside a state: flying has the modes cruising and hovering&#10;- exhibit state: a part such as the drone is in the modes of a state def; parallel: modes that are active at the same time&#10;Not in this lesson: what makes a transition fire, with a signal, a time or a condition (Lesson 7).&#10;Roots in this model:&#10;_020_states_of_the_drone - the state def DroneMode with its states and its start mode&#10;_030_transitions - the steps between the states&#10;_040_actions_in_states - entry, do and exit actions&#10;_050_modes_of_a_part - substates, the drone exhibits its modes, parallel modes&#10;_060_exercise - your turn: the modes of the inspection drone&#10;_070_exercise_solution - one possible solution&#10;Next lesson: triggers and effects of transitions." />
+      <property role="TrG5h" value="scope" />
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfra7OIi">
+    <property role="TrG5h" value="_020_states_of_the_drone" />
+    <node concept="3Z9vzX" id="QOfra7OIj" role="2h0jOs">
+      <property role="TrG5h" value="DroneStates" />
+      <node concept="3HG_t4" id="QOfra7OIk" role="3Z9vGx">
+        <property role="3HG_t5" value="A state def lists the modes of a kind of system. The drone is on the ground, armed for take-off, flying or landing. Which mode comes first is said by entry; then ..." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="66U8J" id="QOfra7OIl" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfra7OIm" role="66U86">
+          <property role="3HG_t5" value="The operating modes of the delivery drone." />
+        </node>
+        <node concept="3sYOoB" id="QOfra7OIn" role="66U86">
+          <node concept="1yxWCt" id="QOfra7OIo" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfra7OIp" role="1WAobR">
+              <node concept="fooMJ" id="2XaKQ3Q9fgu" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fgs" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fgt" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIr" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OIr" role="66U86">
+          <property role="TrG5h" value="grounded" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OIs" role="66U86">
+          <property role="TrG5h" value="armed" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OIt" role="66U86">
+          <property role="TrG5h" value="flying" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OIu" role="66U86">
+          <property role="TrG5h" value="landing" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfra7OIv">
+    <property role="TrG5h" value="_030_transitions" />
+    <node concept="3Z9vzX" id="QOfra7OIw" role="2h0jOs">
+      <property role="TrG5h" value="DroneTransitions" />
+      <node concept="3HG_t4" id="QOfra7OIx" role="3Z9vGx">
+        <property role="3HG_t5" value="A transition leads from one state to the next: transition arm first grounded then armed; The name is optional; give one when you want to talk about the step. Several transitions may leave the same state. Without a trigger or a guard each of them is always possible, so the model does not yet say which one is taken; Lesson 7 adds what makes the choice." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="66U8J" id="QOfra7OIy" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfra7OIz" role="66U86">
+          <property role="3HG_t5" value="The modes of the drone, now with the steps between them." />
+        </node>
+        <node concept="3sYOoB" id="QOfra7OI$" role="66U86">
+          <node concept="1yxWCt" id="QOfra7OI_" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfra7OIA" role="1WAobR">
+              <node concept="fooMJ" id="2XaKQ3Q9fg_" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fgz" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fg$" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIC" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OIC" role="66U86">
+          <property role="TrG5h" value="grounded" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OID" role="66U86">
+          <property role="TrG5h" value="armed" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OIE" role="66U86">
+          <property role="TrG5h" value="flying" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OIF" role="66U86">
+          <property role="TrG5h" value="landing" />
+        </node>
+        <node concept="3oOLx2" id="QOfra7OIK" role="66U86">
+          <property role="TrG5h" value="arm" />
+          <node concept="31b6dk" id="QOfra7OIL" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OIG" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fPF" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fPD" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fPE" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIC" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OIO" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OII" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fgG" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fgE" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fgF" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OID" resolve="armed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OIV" role="66U86">
+          <property role="TrG5h" value="takeOff" />
+          <node concept="31b6dk" id="QOfra7OIW" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OIR" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fPM" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fPK" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fPL" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OID" resolve="armed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OIZ" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OIT" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fgN" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fgL" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fgM" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIE" resolve="flying" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OJ6" role="66U86">
+          <property role="TrG5h" value="touchDown" />
+          <node concept="31b6dk" id="QOfra7OJ7" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OJ2" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fPT" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fPR" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fPS" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIE" resolve="flying" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OJa" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OJ4" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fgU" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fgS" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fgT" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIF" resolve="landing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OJh" role="66U86">
+          <property role="TrG5h" value="shutDown" />
+          <node concept="31b6dk" id="QOfra7OJi" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OJd" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQ0" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fPY" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fPZ" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIF" resolve="landing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OJl" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OJf" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fh1" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fgZ" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fh0" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIC" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OJs" role="66U86">
+          <property role="TrG5h" value="abort" />
+          <node concept="31b6dk" id="QOfra7OJt" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OJo" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQ7" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fQ5" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fQ6" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OID" resolve="armed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OJw" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OJq" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fh8" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fh6" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fh7" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OIC" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfra7OJz">
+    <property role="TrG5h" value="_040_actions_in_states" />
+    <node concept="3Z9vzX" id="QOfra7OJ$" role="2h0jOs">
+      <property role="TrG5h" value="DroneStateActions" />
+      <node concept="3HG_t4" id="QOfra7OJ_" role="3Z9vGx">
+        <property role="3HG_t5" value="A state can own actions. An entry action runs when the state is entered, a do action while the drone stays in it, an exit action whenever it leaves, whichever transition is taken. The actions are used like the steps in Lesson 3: with a name and an action def as type." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="66U8D" id="QOfra7OJA" role="3Z9vGx">
+        <property role="TrG5h" value="SelfTest" />
+        <node concept="3HG_t4" id="QOfra7OJB" role="66U86">
+          <property role="3HG_t5" value="Checks sensors and motors before the drone may arm." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfra7OJC" role="3Z9vGx">
+        <property role="TrG5h" value="LockMotors" />
+        <node concept="3HG_t4" id="QOfra7OJD" role="66U86">
+          <property role="3HG_t5" value="Stops the motors and locks them." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfra7OJE" role="3Z9vGx">
+        <property role="TrG5h" value="FollowPlan" />
+        <node concept="3HG_t4" id="QOfra7OJF" role="66U86">
+          <property role="3HG_t5" value="Flies along the approved flight plan." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfra7OJG" role="3Z9vGx">
+        <property role="TrG5h" value="MonitorBattery" />
+        <node concept="3HG_t4" id="QOfra7OJH" role="66U86">
+          <property role="3HG_t5" value="Watches the battery charge during the flight." />
+        </node>
+      </node>
+      <node concept="66U8J" id="QOfra7OJI" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfra7OJJ" role="66U86">
+          <property role="3HG_t5" value="The drone modes, with what the drone does in them." />
+        </node>
+        <node concept="3sYOoB" id="QOfra7OJK" role="66U86">
+          <node concept="1yxWCt" id="QOfra7OJL" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfra7OJM" role="1WAobR">
+              <node concept="fooMJ" id="2XaKQ3Q9fhf" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fhd" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fhe" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJO" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OJO" role="66U86">
+          <property role="TrG5h" value="grounded" />
+          <node concept="3HG_t4" id="QOfra7OJP" role="SPUDq">
+            <property role="3HG_t5" value="On the ground. The self test runs when the drone arrives here." />
+          </node>
+          <node concept="3sYOoB" id="QOfra7OJQ" role="SPUDq">
+            <node concept="SPUEF" id="QOfra7OJR" role="3sYOoC">
+              <property role="TrG5h" value="selfTest" />
+              <node concept="35c6Ng" id="QOfra7OJS" role="SPUDp">
+                <node concept="AsIwX" id="QOfra7OJT" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfra7OO5" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJA" resolve="SelfTest" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OJU" role="66U86">
+          <property role="TrG5h" value="armed" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OJV" role="66U86">
+          <property role="TrG5h" value="flying" />
+          <node concept="3HG_t4" id="QOfra7OJW" role="SPUDq">
+            <property role="3HG_t5" value="While the drone flies it follows the plan and watches the battery." />
+          </node>
+          <node concept="3sYOoA" id="QOfra7OJX" role="SPUDq">
+            <node concept="SPUEF" id="QOfra7OJY" role="3sYOoC">
+              <property role="TrG5h" value="followPlan" />
+              <node concept="35c6Ng" id="QOfra7OJZ" role="SPUDp">
+                <node concept="AsIwX" id="QOfra7OK0" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfra7OO6" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJE" resolve="FollowPlan" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OK1" role="66U86">
+          <property role="TrG5h" value="landing" />
+          <node concept="3HG_t4" id="QOfra7OK2" role="SPUDq">
+            <property role="3HG_t5" value="The only way out of landing is shutDown, so the motors are locked exactly when the drone has landed and shuts down. An exit action runs on every exit, so use it only for what is true for all of them." />
+          </node>
+          <node concept="3sYOoD" id="QOfra7OK3" role="SPUDq">
+            <node concept="SPUEF" id="QOfra7OK4" role="3sYOoC">
+              <property role="TrG5h" value="lockMotors" />
+              <node concept="35c6Ng" id="QOfra7OK5" role="SPUDp">
+                <node concept="AsIwX" id="QOfra7OK6" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfra7OO7" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJC" resolve="LockMotors" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OKb" role="66U86">
+          <property role="TrG5h" value="arm" />
+          <node concept="31b6dk" id="QOfra7OKc" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OK7" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQe" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fQc" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fQd" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJO" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OKf" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OK9" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fhm" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fhk" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fhl" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJU" resolve="armed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OKm" role="66U86">
+          <property role="TrG5h" value="takeOff" />
+          <node concept="31b6dk" id="QOfra7OKn" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OKi" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQl" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fQj" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fQk" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJU" resolve="armed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OKq" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OKk" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fht" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fhr" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fhs" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJV" resolve="flying" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OKx" role="66U86">
+          <property role="TrG5h" value="touchDown" />
+          <node concept="31b6dk" id="QOfra7OKy" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OKt" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQs" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fQq" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fQr" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJV" resolve="flying" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OK_" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OKv" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fh$" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fhy" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fhz" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OK1" resolve="landing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OKG" role="66U86">
+          <property role="TrG5h" value="shutDown" />
+          <node concept="31b6dk" id="QOfra7OKH" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OKC" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQz" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fQx" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fQy" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OK1" resolve="landing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OKK" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OKE" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fhF" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fhD" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fhE" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OJO" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfra7OKN">
+    <property role="TrG5h" value="_050_modes_of_a_part" />
+    <node concept="3Z9vzX" id="QOfra7OKO" role="2h0jOs">
+      <property role="TrG5h" value="DroneModes" />
+      <node concept="3HG_t4" id="QOfra7OKP" role="3Z9vGx">
+        <property role="3HG_t5" value="A state can contain states: flying is cruising or hovering. A part is in the modes of a state def when it exhibits it. Modes that are active at the same time are parallel states: whatever the flight mode is, the payload bay is closed or open." />
+        <property role="TrG5h" value="intro" />
+      </node>
+      <node concept="66U8J" id="QOfra7OKQ" role="3Z9vGx">
+        <property role="TrG5h" value="DroneMode" />
+        <node concept="3HG_t4" id="QOfra7OKR" role="66U86">
+          <property role="3HG_t5" value="The drone modes, with two modes inside flying." />
+        </node>
+        <node concept="3sYOoB" id="QOfra7OKS" role="66U86">
+          <node concept="1yxWCt" id="QOfra7OKT" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfra7OKU" role="1WAobR">
+              <node concept="fooMJ" id="2XaKQ3Q9fhM" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fhK" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fhL" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OKW" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OKW" role="66U86">
+          <property role="TrG5h" value="grounded" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OKX" role="66U86">
+          <property role="TrG5h" value="armed" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OKY" role="66U86">
+          <property role="TrG5h" value="flying" />
+          <node concept="3HG_t4" id="QOfra7OKZ" role="SPUDq">
+            <property role="3HG_t5" value="A state inside a state: once its entry has completed, the drone is in flying and in exactly one of its modes." />
+          </node>
+          <node concept="3sYOoB" id="QOfra7OL0" role="SPUDq">
+            <node concept="1yxWCt" id="QOfra7OL1" role="1yxWCs">
+              <node concept="2uUmlD" id="QOfra7OL2" role="1WAobR">
+                <node concept="fooMJ" id="2XaKQ3Q9fhT" role="3rczFo">
+                  <node concept="AsIwX" id="2XaKQ3Q9fhR" role="fooMH">
+                    <node concept="AsIwU" id="2XaKQ3Q9fhS" role="AsIwY">
+                      <ref role="AsIwW" node="QOfra7OL4" resolve="cruising" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="SPUEG" id="QOfra7OL4" role="SPUDq">
+            <property role="TrG5h" value="cruising" />
+          </node>
+          <node concept="SPUEG" id="QOfra7OL5" role="SPUDq">
+            <property role="TrG5h" value="hovering" />
+          </node>
+          <node concept="3oOLx2" id="QOfra7OLa" role="SPUDq">
+            <property role="TrG5h" value="slowDown" />
+            <node concept="31b6dk" id="QOfra7OLb" role="31b6dK">
+              <node concept="3ldkbQ" id="QOfra7OL6" role="31b6dj">
+                <node concept="fooMJ" id="2XaKQ3Q9fQE" role="3rczFo">
+                  <node concept="AsIwX" id="2XaKQ3Q9fQC" role="fooMH">
+                    <node concept="AsIwU" id="2XaKQ3Q9fQD" role="AsIwY">
+                      <ref role="AsIwW" node="QOfra7OL4" resolve="cruising" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="31b6dl" id="QOfra7OLe" role="31b6dW">
+              <node concept="2uUmlD" id="QOfra7OL8" role="31b6dg">
+                <node concept="fooMJ" id="2XaKQ3Q9fi0" role="3rczFo">
+                  <node concept="AsIwX" id="2XaKQ3Q9fhY" role="fooMH">
+                    <node concept="AsIwU" id="2XaKQ3Q9fhZ" role="AsIwY">
+                      <ref role="AsIwW" node="QOfra7OL5" resolve="hovering" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3oOLx2" id="QOfra7OLl" role="SPUDq">
+            <property role="TrG5h" value="speedUp" />
+            <node concept="31b6dk" id="QOfra7OLm" role="31b6dK">
+              <node concept="3ldkbQ" id="QOfra7OLh" role="31b6dj">
+                <node concept="fooMJ" id="2XaKQ3Q9fQL" role="3rczFo">
+                  <node concept="AsIwX" id="2XaKQ3Q9fQJ" role="fooMH">
+                    <node concept="AsIwU" id="2XaKQ3Q9fQK" role="AsIwY">
+                      <ref role="AsIwW" node="QOfra7OL5" resolve="hovering" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="31b6dl" id="QOfra7OLp" role="31b6dW">
+              <node concept="2uUmlD" id="QOfra7OLj" role="31b6dg">
+                <node concept="fooMJ" id="2XaKQ3Q9fi7" role="3rczFo">
+                  <node concept="AsIwX" id="2XaKQ3Q9fi5" role="fooMH">
+                    <node concept="AsIwU" id="2XaKQ3Q9fi6" role="AsIwY">
+                      <ref role="AsIwW" node="QOfra7OL4" resolve="cruising" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OLs" role="66U86">
+          <property role="TrG5h" value="landing" />
+        </node>
+        <node concept="3oOLx2" id="QOfra7OLx" role="66U86">
+          <property role="TrG5h" value="arm" />
+          <node concept="31b6dk" id="QOfra7OLy" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OLt" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQS" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fQQ" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fQR" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OKW" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OL_" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OLv" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fie" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fic" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fid" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OKX" resolve="armed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OLG" role="66U86">
+          <property role="TrG5h" value="takeOff" />
+          <node concept="31b6dk" id="QOfra7OLH" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OLC" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fQZ" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fQX" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fQY" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OKX" resolve="armed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OLK" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OLE" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fil" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fij" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fik" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OKY" resolve="flying" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OLR" role="66U86">
+          <property role="TrG5h" value="touchDown" />
+          <node concept="31b6dk" id="QOfra7OLS" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OLN" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fR6" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fR4" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fR5" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OKY" resolve="flying" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OLV" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OLP" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fis" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fiq" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fir" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OLs" resolve="landing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OM2" role="66U86">
+          <property role="TrG5h" value="shutDown" />
+          <node concept="31b6dk" id="QOfra7OM3" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OLY" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fRd" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fRb" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fRc" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OLs" resolve="landing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OM6" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OM0" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fiz" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fix" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fiy" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OKW" resolve="grounded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66U8J" id="QOfra7OM9" role="3Z9vGx">
+        <property role="TrG5h" value="PayloadMode" />
+        <node concept="3HG_t4" id="QOfra7OMa" role="66U86">
+          <property role="3HG_t5" value="The two modes of the payload bay. Only one of them is active at a time." />
+        </node>
+        <node concept="3sYOoB" id="QOfra7OMb" role="66U86">
+          <node concept="1yxWCt" id="QOfra7OMc" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfra7OMd" role="1WAobR">
+              <node concept="fooMJ" id="2XaKQ3Q9fiE" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fiC" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fiD" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OMf" resolve="bayClosed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OMf" role="66U86">
+          <property role="TrG5h" value="bayClosed" />
+        </node>
+        <node concept="SPUEG" id="QOfra7OMg" role="66U86">
+          <property role="TrG5h" value="bayOpen" />
+        </node>
+        <node concept="3oOLx2" id="QOfra7OMl" role="66U86">
+          <property role="TrG5h" value="open" />
+          <node concept="31b6dk" id="QOfra7OMm" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OMh" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fRk" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fRi" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fRj" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OMf" resolve="bayClosed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OMp" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OMj" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fiL" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fiJ" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fiK" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OMg" resolve="bayOpen" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7OMw" role="66U86">
+          <property role="TrG5h" value="close" />
+          <node concept="31b6dk" id="QOfra7OMx" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7OMs" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fRr" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fRp" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fRq" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OMg" resolve="bayOpen" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7OM$" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7OMu" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fiS" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fiQ" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fiR" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OMf" resolve="bayClosed" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66U8J" id="QOfra7OMB" role="3Z9vGx">
+        <property role="TrG5h" value="DroneOperation" />
+        <property role="31rvQ9" value="true" />
+        <node concept="3HG_t4" id="QOfra7OMC" role="66U86">
+          <property role="3HG_t5" value="Parallel: both states below are active at the same time. The drone is always in a flight mode and in a payload mode; neither excludes the other." />
+        </node>
+        <node concept="SPUEG" id="QOfra7OMD" role="66U86">
+          <property role="TrG5h" value="flight" />
+          <node concept="35c6Ng" id="QOfra7OME" role="SPUDp">
+            <node concept="AsIwX" id="QOfra7OMF" role="2_tBl3">
+              <node concept="AsIwU" id="QOfra7OO8" role="AsIwY">
+                <ref role="AsIwW" node="QOfra7OKQ" resolve="DroneMode" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7OMG" role="66U86">
+          <property role="TrG5h" value="payload" />
+          <node concept="35c6Ng" id="QOfra7OMH" role="SPUDp">
+            <node concept="AsIwX" id="QOfra7OMI" role="2_tBl3">
+              <node concept="AsIwU" id="QOfra7OO9" role="AsIwY">
+                <ref role="AsIwW" node="QOfra7OM9" resolve="PayloadMode" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="QOfra7OMJ" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+        <node concept="3HG_t4" id="QOfra7OMK" role="3w00ZY">
+          <property role="3HG_t5" value="The drone exhibits DroneOperation: in each moment it is in one flight mode and one payload mode." />
+        </node>
+        <node concept="3v7bcT" id="QOfra7OML" role="3w00ZY">
+          <property role="TrG5h" value="operation" />
+          <node concept="35c6Ng" id="QOfra7OMM" role="SPUDp">
+            <node concept="AsIwX" id="QOfra7OMN" role="2_tBl3">
+              <node concept="AsIwU" id="QOfra7OOa" role="AsIwY">
+                <ref role="AsIwW" node="QOfra7OMB" resolve="DroneOperation" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfra7OMO">
+    <property role="TrG5h" value="_060_exercise" />
+    <node concept="3Z9vzX" id="QOfra7OMP" role="2h0jOs">
+      <property role="TrG5h" value="InspectionModesExercise" />
+      <node concept="3HG_t4" id="QOfra7OMQ" role="3Z9vGx">
+        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection drone from Lessons 4 and 5. It waits in the depot, flies to the site, photographs it and flies back. The action defs are given below. Complete the model:&#10;1. Write a state def InspectionMode with the states idle, outbound, photographing and returning. The drone starts in idle.&#10;2. Add the four transitions of the round trip: from idle to outbound, from outbound to photographing, from photographing to returning and from returning back to idle. Give them names.&#10;3. The drone takes the photo while it is in photographing: give that state a do action takePhoto of type CapturePhoto. When it leaves outbound, it runs the action switchOnCamera of type PowerCamera as an exit action.&#10;4. Write a part def InspectionDrone that exhibits InspectionMode as state mode." />
+        <property role="TrG5h" value="task" />
+      </node>
+      <node concept="66U8D" id="QOfra7OMR" role="3Z9vGx">
+        <property role="TrG5h" value="CapturePhoto" />
+        <node concept="3HG_t4" id="QOfra7OMS" role="66U86">
+          <property role="3HG_t5" value="Takes photos of the site." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfra7OMT" role="3Z9vGx">
+        <property role="TrG5h" value="PowerCamera" />
+        <node concept="3HG_t4" id="QOfra7OMU" role="66U86">
+          <property role="3HG_t5" value="Switches the camera on and lets it warm up." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="QOfra7OMV">
+    <property role="TrG5h" value="_070_exercise_solution" />
+    <node concept="3Z9vzX" id="QOfra7OMW" role="2h0jOs">
+      <property role="TrG5h" value="InspectionModesSolution" />
+      <node concept="3HG_t4" id="QOfra7OMX" role="3Z9vGx">
+        <property role="3HG_t5" value="One possible solution. Idle is the start mode. The camera is switched on by an exit action of outbound, which runs on every exit from it (here there is only one), so it is ready on arrival; the photo is a do action because it takes as long as the drone stays in photographing. The part exhibits the state def, it does not repeat the states." />
+        <property role="TrG5h" value="solution" />
+      </node>
+      <node concept="66U8D" id="QOfra7OMY" role="3Z9vGx">
+        <property role="TrG5h" value="CapturePhoto" />
+        <node concept="3HG_t4" id="QOfra7OMZ" role="66U86">
+          <property role="3HG_t5" value="Takes photos of the site." />
+        </node>
+      </node>
+      <node concept="66U8D" id="QOfra7ON0" role="3Z9vGx">
+        <property role="TrG5h" value="PowerCamera" />
+        <node concept="3HG_t4" id="QOfra7ON1" role="66U86">
+          <property role="3HG_t5" value="Switches the camera on and lets it warm up." />
+        </node>
+      </node>
+      <node concept="66U8J" id="QOfra7ON2" role="3Z9vGx">
+        <property role="TrG5h" value="InspectionMode" />
+        <node concept="3HG_t4" id="QOfra7ON3" role="66U86">
+          <property role="3HG_t5" value="The modes of the inspection drone." />
+        </node>
+        <node concept="3sYOoB" id="QOfra7ON4" role="66U86">
+          <node concept="1yxWCt" id="QOfra7ON5" role="1yxWCs">
+            <node concept="2uUmlD" id="QOfra7ON6" role="1WAobR">
+              <node concept="fooMJ" id="2XaKQ3Q9fiZ" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fiX" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fiY" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ON8" resolve="idle" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7ON8" role="66U86">
+          <property role="TrG5h" value="idle" />
+        </node>
+        <node concept="SPUEG" id="QOfra7ON9" role="66U86">
+          <property role="TrG5h" value="outbound" />
+          <node concept="3sYOoD" id="QOfra7ONa" role="SPUDq">
+            <node concept="SPUEF" id="QOfra7ONb" role="3sYOoC">
+              <property role="TrG5h" value="switchOnCamera" />
+              <node concept="35c6Ng" id="QOfra7ONc" role="SPUDp">
+                <node concept="AsIwX" id="QOfra7ONd" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfra7OOb" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ON0" resolve="PowerCamera" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7ONe" role="66U86">
+          <property role="TrG5h" value="photographing" />
+          <node concept="3sYOoA" id="QOfra7ONf" role="SPUDq">
+            <node concept="SPUEF" id="QOfra7ONg" role="3sYOoC">
+              <property role="TrG5h" value="takePhoto" />
+              <node concept="35c6Ng" id="QOfra7ONh" role="SPUDp">
+                <node concept="AsIwX" id="QOfra7ONi" role="2_tBl3">
+                  <node concept="AsIwU" id="QOfra7OOc" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OMY" resolve="CapturePhoto" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEG" id="QOfra7ONj" role="66U86">
+          <property role="TrG5h" value="returning" />
+        </node>
+        <node concept="3oOLx2" id="QOfra7ONo" role="66U86">
+          <property role="TrG5h" value="depart" />
+          <node concept="31b6dk" id="QOfra7ONp" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7ONk" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fRy" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fRw" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fRx" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ON8" resolve="idle" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7ONs" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7ONm" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fj6" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fj4" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fj5" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ON9" resolve="outbound" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7ONz" role="66U86">
+          <property role="TrG5h" value="arrive" />
+          <node concept="31b6dk" id="QOfra7ON$" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7ONv" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fRD" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fRB" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fRC" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ON9" resolve="outbound" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7ONB" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7ONx" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fjd" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fjb" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fjc" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ONe" resolve="photographing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7ONI" role="66U86">
+          <property role="TrG5h" value="finish" />
+          <node concept="31b6dk" id="QOfra7ONJ" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7ONE" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fRK" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fRI" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fRJ" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ONe" resolve="photographing" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7ONM" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7ONG" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fjk" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fji" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fjj" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ONj" resolve="returning" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3oOLx2" id="QOfra7ONT" role="66U86">
+          <property role="TrG5h" value="land" />
+          <node concept="31b6dk" id="QOfra7ONU" role="31b6dK">
+            <node concept="3ldkbQ" id="QOfra7ONP" role="31b6dj">
+              <node concept="fooMJ" id="2XaKQ3Q9fRR" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fRP" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fRQ" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ONj" resolve="returning" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="31b6dl" id="QOfra7ONX" role="31b6dW">
+            <node concept="2uUmlD" id="QOfra7ONR" role="31b6dg">
+              <node concept="fooMJ" id="2XaKQ3Q9fjr" role="3rczFo">
+                <node concept="AsIwX" id="2XaKQ3Q9fjp" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fjq" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7ON8" resolve="idle" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="QOfra7OO0" role="3Z9vGx">
+        <property role="TrG5h" value="InspectionDrone" />
+        <node concept="3HG_t4" id="QOfra7OO1" role="3w00ZY">
+          <property role="3HG_t5" value="The inspection drone is in the modes of InspectionMode." />
+        </node>
+        <node concept="3v7bcT" id="QOfra7OO2" role="3w00ZY">
+          <property role="TrG5h" value="mode" />
+          <node concept="35c6Ng" id="QOfra7OO3" role="SPUDp">
+            <node concept="AsIwX" id="QOfra7OO4" role="2_tBl3">
+              <node concept="AsIwU" id="QOfra7OOd" role="AsIwY">
+                <ref role="AsIwW" node="QOfra7ON2" resolve="InspectionMode" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</model>
+
