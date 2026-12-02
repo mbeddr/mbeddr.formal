@@ -415,7 +415,7 @@ tasks {
         exclude("com.mbeddr.platform/com.mbeddr.mpsutil.ecore/**")
         exclude("com.mbeddr.platform/org.mockito/**")
         exclude("com.mbeddr.platform/org.modelix.model.api/**")
-        exclude("com.mbeddr.platform/com.mbeddr.mpsutil.jfreechart/**")
+        // The bundled mbeddr.mpsutil plugin requires com.mbeddr.mpsutil.jfreechart.
     }
 
     // "com.fasten.safety.rcp.pluginSolution" makes use of the mbeddr actionsfilter plugin.
@@ -663,6 +663,8 @@ tasks {
 
     val produce_fasten_distribution_linux by registering(Tar::class) {
         dependsOn(package_fasten_distribution_for_specific_platforms)
+        // Preserve the executable modes assigned by the MPS build layout.
+        useFileSystemPermissions()
         compression = Compression.GZIP
         from(tarTree(artifactsDir.file("com.mbeddr.formal.safetyDistribution.platforms/fasten-${version}-Linux.tar.gz")))
         destinationDirectory = artifactsDir
@@ -671,6 +673,7 @@ tasks {
 
     val produce_fasten_distribution_macos by registering(Zip::class) {
 	    dependsOn(package_fasten_distribution_for_specific_platforms)
+        useFileSystemPermissions()
         from(zipTree(artifactsDir.file("com.mbeddr.formal.safetyDistribution.platforms/fasten-${version}-Macos.zip")))
         destinationDirectory = artifactsDir
         archiveFileName.set("fasten-${version}-Macos.zip")

@@ -84,6 +84,14 @@
   </node>
   <node concept="2wR3oc" id="6wRVFFwyqlM">
     <ref role="2wR3oD" to="wpu7:3jiJ$OUGH7s" resolve="modules_in_same_project_with_same_IDs" />
+    <node concept="2j1LYv" id="vB3P6xCHAm" role="2j1YRv">
+      <node concept="2j1LYi" id="vB3P6xCHAn" role="2j1YQj">
+        <ref role="2j1LYj" to="wpu7:2CaUdg_VvlT" resolve="ignoredPathsRegex" />
+      </node>
+      <node concept="Xl_RD" id="vB3P6xCHAw" role="2j1LYg">
+        <property role="Xl_RC" value="^.*build/.*$" />
+      </node>
+    </node>
   </node>
   <node concept="2wR3oc" id="4lfwJVE_q9k">
     <property role="3dJkfZ" value="true" />
@@ -112,6 +120,21 @@
       <property role="3dgnlN" value="The Script is not re-used" />
       <property role="3qxsY3" value="5052464840671276581" />
       <property role="3qxsSb" value="r:3e5efb66-1a16-46d1-89d2-26142a5dcdaa(org.mpsqa.lint.generic.linters_library.meta)" />
+    </node>
+    <node concept="3dgnlM" id="vB3P6xDcua" role="3dgnlQ">
+      <property role="3dgnlN" value="The Script is not re-used" />
+      <property role="3qxsY3" value="3398751545329445289" />
+      <property role="3qxsSb" value="r:cadc46fc-2365-43d7-bda1-08e980cf970d(org.mpsqa.lint.generic.linters_library.modules)" />
+    </node>
+    <node concept="3dgnlM" id="vB3P6xDcub" role="3dgnlQ">
+      <property role="3dgnlN" value="The Script is not re-used" />
+      <property role="3qxsY3" value="6567136689810211906" />
+      <property role="3qxsSb" value="r:cadc46fc-2365-43d7-bda1-08e980cf970d(org.mpsqa.lint.generic.linters_library.modules)" />
+    </node>
+    <node concept="3dgnlM" id="vB3P6xDcuc" role="3dgnlQ">
+      <property role="3dgnlN" value="The Script is not re-used" />
+      <property role="3qxsY3" value="2387883973358170326" />
+      <property role="3qxsSb" value="r:cadc46fc-2365-43d7-bda1-08e980cf970d(org.mpsqa.lint.generic.linters_library.modules)" />
     </node>
   </node>
   <node concept="2wR3oc" id="33N0Tlwri2j">
@@ -181,6 +204,18 @@
       <property role="3qxsY3" value="3527166873264091765" />
       <property role="3qxsSb" value="r:54059a0b-024a-42ab-b8cd-2453fed4f7ff(com.fasten.meta.linters.module_level)" />
       <property role="2hbMIX" value="51f69ce3-7fa9-4277-b3f5-a74cd93a920b(com.fasten.safety.bowtie)" />
+    </node>
+    <node concept="3dgnlM" id="vB3P6xDc3J" role="3dgnlQ">
+      <property role="3dgnlN" value="Language is not part of any devkit" />
+      <property role="3qxsY3" value="3527166873264091765" />
+      <property role="3qxsSb" value="r:54059a0b-024a-42ab-b8cd-2453fed4f7ff(com.fasten.meta.linters.module_level)" />
+      <property role="2hbMIX" value="7f01a836-f049-4bcd-b088-277c30f5a7be(com.mbeddr.formal.safety.argument.genai)" />
+    </node>
+    <node concept="3dgnlM" id="vB3P6xDc3L" role="3dgnlQ">
+      <property role="3dgnlN" value="Language is not part of any devkit" />
+      <property role="3qxsY3" value="3527166873264091765" />
+      <property role="3qxsSb" value="r:54059a0b-024a-42ab-b8cd-2453fed4f7ff(com.fasten.meta.linters.module_level)" />
+      <property role="2hbMIX" value="0287acbd-2731-49b7-bf78-2cb9d3a929e3(com.mbeddr.formal.safety.genai)" />
     </node>
   </node>
   <node concept="2wR3oc" id="33N0TlwrBrE">
