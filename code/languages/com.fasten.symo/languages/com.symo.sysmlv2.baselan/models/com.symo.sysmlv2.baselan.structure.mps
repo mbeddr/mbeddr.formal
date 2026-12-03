@@ -18,10 +18,6 @@
         <reference id="1075010451642646892" name="defaultMember" index="1H5jkz" />
         <child id="3348158742936976577" name="members" index="25R1y" />
       </concept>
-      <concept id="1224240836180" name="jetbrains.mps.lang.structure.structure.DeprecatedNodeAnnotation" flags="ig" index="asaX9">
-        <property id="1225118929411" name="build" index="YLPcu" />
-        <property id="1225118933224" name="comment" index="YLQ7P" />
-      </concept>
       <concept id="7862711839422615209" name="jetbrains.mps.lang.structure.structure.DocumentedNodeAnnotation" flags="ng" index="t5JxF">
         <property id="7862711839422615217" name="text" index="t5JxN" />
       </concept>
@@ -1594,27 +1590,6 @@
       <ref role="PrY4T" node="QOfrkleBr" resolve="ISysMLv2InvocableCalculation" />
     </node>
   </node>
-  <node concept="1TIwiD" id="5wFVtxuc4Zo">
-    <property role="EcuMT" value="6353433212885159896" />
-    <property role="R5$K7" value="true" />
-    <property role="R4oN_" value="SysML v2 definition with a plain body: specializations and body content (shared by action, state, requirement, case, view ... definitions)" />
-    <property role="3GE5qa" value="definitions" />
-    <property role="TrG5h" value="SysMLv2BodiedDefinition" />
-    <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
-    <node concept="PrWs8" id="5wFVtxuc4Zq" role="PzmwI">
-      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
-    </node>
-    <node concept="PrWs8" id="4QEfSMBnOH9" role="PzmwI">
-      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
-    </node>
-    <node concept="PrWs8" id="34Y23q8z9Hi" role="PzmwI">
-      <ref role="PrY4T" node="34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
-    </node>
-    <node concept="asaX9" id="61dxE2mwkeh" role="lGtFl">
-      <property role="YLPcu" value="2026-11-13" />
-      <property role="YLQ7P" value="Do not introduce new semantic inheritance through this syntax-only base. Use the appropriate semantic superclass and the ISysMLv2BodiedDefinition shared syntax interface. Retained for existing descendants pending hierarchy cleanup." />
-    </node>
-  </node>
   <node concept="1TIwiD" id="5wFVtxuc4ZL">
     <property role="EcuMT" value="6353433212885159921" />
     <property role="34LRSv" value="action def" />
@@ -1648,12 +1623,21 @@
     <property role="R4oN_" value="constraint def with a plain body (no expression yet)" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ConstraintDefinition" />
-    <ref role="1TJDcQ" node="5wFVtxuc4Zo" resolve="SysMLv2BodiedDefinition" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
     <node concept="1TJgyj" id="5wFVtxwZa5i" role="1TKVEi">
       <property role="IQ2ns" value="6353433212932104530" />
       <property role="20kJfa" value="result" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8o2M3" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8o4He" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8o6By" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
     </node>
     <node concept="PrWs8" id="3Igz0sRBrHh" role="PzmwI">
       <ref role="PrY4T" node="3Igz0sRBrH8" resolve="ISysMLv2SemanticPredicate" />
@@ -1747,45 +1731,6 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2AllocationDefinition" />
     <ref role="1TJDcQ" node="BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
-  </node>
-  <node concept="1TIwiD" id="5wFVtxwZ4tM">
-    <property role="EcuMT" value="6353433212932081522" />
-    <property role="TrG5h" value="SysMLv2BodiedUsage" />
-    <property role="R4oN_" value="SysML v2 usage with a plain body (action, state, constraint, requirement, case ... usages): direction, multiplicity, typing and body content" />
-    <property role="R5$K7" value="true" />
-    <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
-    <node concept="PrWs8" id="5wFVtxwZ4u3" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
-    <node concept="PrWs8" id="5wFVtxwZ4u4" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
-    </node>
-    <node concept="PrWs8" id="5wFVtxwZ4u5" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
-    </node>
-    <node concept="PrWs8" id="5wFVtxwZ4u6" role="PzmwI">
-      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
-    </node>
-    <node concept="PrWs8" id="5wFVtxwZ4u7" role="PzmwI">
-      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
-    </node>
-    <node concept="PrWs8" id="5wFVtxwZ4u8" role="PzmwI">
-      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
-    </node>
-    <node concept="PrWs8" id="6jBzJlwvP6w" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU2Bx1M" resolve="ISysMLv2AttributeBodyContent" />
-    </node>
-    <node concept="PrWs8" id="4QEfSMBnOHv" role="PzmwI">
-      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
-    </node>
-    <node concept="PrWs8" id="34Y23q8z9HK" role="PzmwI">
-      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
-    </node>
-    <node concept="asaX9" id="61dxE2mwkel" role="lGtFl">
-      <property role="YLPcu" value="2026-11-13" />
-      <property role="YLQ7P" value="Do not introduce new semantic inheritance through this syntax-only base. Use the appropriate semantic superclass and the ISysMLv2BodiedUsage shared syntax interface. Retained for existing descendants pending hierarchy cleanup." />
-    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tN">
     <property role="EcuMT" value="6353433212932081523" />
@@ -1908,12 +1853,36 @@
     <property role="34LRSv" value="constraint" />
     <property role="R4oN_" value="SysML v2 ConstraintUsage (8.3.19): body items plus optional result expression" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tM" resolve="SysMLv2BodiedUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="1TJgyj" id="5wFVtxwZ4ua" role="1TKVEi">
       <property role="IQ2ns" value="6353433212932081546" />
       <property role="20kJfa" value="result" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8o8_E" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8objk" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8ocDo" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oeYK" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8ogS9" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8ojv1" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8olvc" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8onTP" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
     <node concept="PrWs8" id="3Igz0sRBrHm" role="PzmwI">
       <ref role="PrY4T" node="3Igz0sRBrH9" resolve="ISysMLv2SemanticBooleanExpression" />
@@ -1936,11 +1905,35 @@
     <property role="34LRSv" value="occurrence" />
     <property role="R4oN_" value="SysML v2 OccurrenceUsage (8.3.9.3) written with the occurrence keyword: occurrence name : Type = value { body }" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tM" resolve="SysMLv2BodiedUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="1TJgyi" id="44nD5HqNSlX" role="1TKVEl">
       <property role="IQ2nx" value="4690398249202189693" />
       <property role="TrG5h" value="isMultiplicityAfterTyping" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oqqq" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8os_m" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8ouJQ" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oxDA" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8o$_C" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oAB0" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oCRS" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oEQN" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="6jBzJlBLx4b">
@@ -1996,7 +1989,7 @@
     <property role="TrG5h" value="SysMLv2MessageUsage" />
     <property role="R4oN_" value="SysML v2 message, declaration form without from/to" />
     <property role="34LRSv" value="message" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tM" resolve="SysMLv2BodiedUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="1TJgyj" id="3$z5ynW8BxW" role="1TKVEi">
       <property role="IQ2ns" value="4117158836746483836" />
       <property role="20kJfa" value="target" />
@@ -2015,13 +2008,61 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
     </node>
+    <node concept="PrWs8" id="2yFW2a8oHb6" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oJEg" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oLQG" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oNQm" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oQ1O" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oRFT" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oTQ6" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8oVQm" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLR_">
     <property role="EcuMT" value="4544097993703497189" />
     <property role="TrG5h" value="SysMLv2EventOccurrenceUsage" />
     <property role="R4oN_" value="SysML v2 EventOccurrenceUsage (8.3.9), declaration form" />
     <property role="34LRSv" value="event occurrence" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tM" resolve="SysMLv2BodiedUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
+    <node concept="PrWs8" id="2yFW2a8oY5Y" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8p04f" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8p2YO" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8p5lX" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8p7w8" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8pazL" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8pbWY" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8peaU" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
     <node concept="PrWs8" id="61dxE2jvYUQ" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUJ" resolve="ISysMLv2EventOccurrenceUsage" />
     </node>
@@ -2087,11 +2128,35 @@
     <property role="R4oN_" value="succession usage: [succession [name] ...] first a then b { body } (spec: SuccessionAsUsage)" />
     <property role="3GE5qa" value="succession" />
     <property role="OYnhT" value="succession usage: [succession [name] ...] first a then b { body } (spec: SuccessionAsUsage). The name is only shown and written with the succession keyword (withKeyword). Inherited feature parts (direction, multiplicity, types, value, subsets, redefines, flags) are deliberately hidden in editor and text: the spec's SuccessionAsUsage takes no specialization part and its multiplicities sit on the ends; the importer rejects specialization." />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tM" resolve="SysMLv2BodiedUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="1TJgyi" id="7O9Ql6$x0kD" role="1TKVEl">
       <property role="IQ2nx" value="9009971474207081769" />
       <property role="TrG5h" value="withKeyword" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8pg6n" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8piy0" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8pkro" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8pn2P" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8poUD" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8prGA" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8ptI$" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="2yFW2a8pvVL" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
     <node concept="PrWs8" id="7O9Ql6$x0kE" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />

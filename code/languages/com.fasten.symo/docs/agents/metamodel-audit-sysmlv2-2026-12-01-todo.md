@@ -505,14 +505,23 @@ Node counts are from the audit snapshot and indicate migration cost.
 - [ ] **D25 — Documentation does not specialize Comment.**
   - `SysMLv2Documentation` should be a subconcept of `SysMLv2Comment`.
   - Neither is an `ISysMLv2Member`, so visibility on a comment member is lost.
-- [ ] **D26 — Deprecated legacy remains in the baselan.**
+- [x] **D26 — Deprecated legacy remains in the baselan.** Closed 2026-12-03: the baselan structure
+  model has no deprecated concepts or links left.
   - [x] ~~`SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).~~
     Removed 2026-12-02; the three migrations that read them now have an empty `execute()`.
   - [x] ~~The deprecated `SysMLv2AcceptTrigger` remains (0 instances).~~ Removed 2026-12-02.
   - [x] ~~The deprecated `SysMLv2ReturnParameter` and `SysMLv2ReturnAttributeUsage` remain (0 instances
     after `WrapReturnParameters`).~~ Removed 2026-12-03; the migration now has an empty `execute()`.
-  - The deprecated `SysMLv2BodiedDefinition`/`BodiedUsage` are still superconcepts of live concepts
-    (Constraint, EventOccurrence, Message, PlainOccurrence, Succession).
+  - [x] ~~The deprecated `SysMLv2BodiedDefinition`/`BodiedUsage` are still superconcepts of live concepts
+    (Constraint, EventOccurrence, Message, PlainOccurrence, Succession).~~ Removed 2026-12-03.
+    - `ConstraintDefinition` now extends `SysMLv2OccurrenceDefinition`. The five usages now extend
+      `SysMLv2OccurrenceUsage`.
+    - The interfaces the removed concepts implemented are carried over explicitly, placed before each
+      concept's own interfaces so behavior dispatch order is unchanged.
+    - The removed concepts declared no features of their own, so no instance migration was needed.
+    - `ExtractBodiedSyntaxContracts` and `ShareCalculationDefinitionBody` keep working through reflection
+      references.
+    - The six `isInstanceOf(SysMLv2Bodied…)` asserts in `_230_StructuralSemanticContracts` were dropped.
 - [ ] **D27 — KerML-internal problems.**
   - `KerMLSpecialization.general/specific`, `KerMLAnnotation.annotatedElement` and the `KerMLDisjoining`
     ends are [0..1]; spec [1..1].
