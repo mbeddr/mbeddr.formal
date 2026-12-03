@@ -295,7 +295,17 @@ Node counts are from the audit snapshot and indicate migration cost.
     moves stored directions onto the property. The importer sets the direction on every usage it builds, including
     connector, accept and action usages. Pinned (mutation-checked) by `_420_UsageFeaturePrefixTest.testDirectionOnUsages` /
     `…testDirectionOnConnectorsAndAccept`.
-  - `multiplicity`: 7.
+  - [x] ~~`multiplicity`: 7.~~ Done 2026-12-04: one `ISysMLv2Usage.multiplicity : SysMLv2Multiplicity [0..1]`
+    link (spec `Type./multiplicity [0..1]`) replaces the seven per-concept declarations. One declaration was moved
+    and the six duplicates were deleted. Language references and the `MetaAdapterFactory` ids in the migration
+    support classes were repointed. The declarative migration `HoistMultiplicityToUsage` (language version 19→20,
+    seven `MoveContainmentLink` parts) moves stored multiplicities. Accept-action and transition usages, which had no
+    multiplicity before, now support it in the editor (optional cell after the name), textgen and importer
+    (`SysMLv2ImportBehavior.applyDeclarationMultiplicity`). The accept importer used to drop the declaration's
+    feature-specialization part silently. It now imports the multiplicity and rejects any other feature specialization
+    (typing, subsetting, ordered, nonunique) as an unsupported construct. Pinned (mutation-checked on both
+    textgens) by `_420_UsageFeaturePrefixTest.testMultiplicityOnAcceptAndTransition`. Connector-end and
+    end-cross-feature multiplicities stay where they are (see D4 / D24).
   - `types`: 7, with 6 different reference concepts (`DefinitionRef`, `AttributeDefinitionRef`,
     `ItemDefinitionRef`, `PortDefinitionRef`, `FlowDefinitionRef`, plus subclasses).
   - `specializes`: 6. `PlainOccurrenceDefinition.specializes` is typed `ItemDefinitionRef`.

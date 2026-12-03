@@ -12,6 +12,14 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Replacing one local-variable declaration with `parse_java_and_insert` orphans its uses (2026-12-04)
+
+- `parse_java_and_insert` in replace mode on a single `LocalVariableDeclarationStatement` creates a new
+  declaration node. The `VariableReference`s to it in later statements still point at the old, deleted
+  declaration. Model checking shows them as broken references, and make fails.
+- Run `mps_mcp_alter_nodes FIX_REFERENCES` on the method afterwards: it rebinds them by name. Alternatively,
+  replace the statements that use the variable in the same call.
+
 ## Turning a child link into a property silently breaks by-name reflective lookups (2026-12-03)
 
 - Code that finds a link by its name at runtime (e.g. iterating `concept.getContainmentLinks()` and comparing
