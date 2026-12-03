@@ -2,7 +2,7 @@
 <model ref="r:b4656560-8642-45c9-a27e-574c6982c1c0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_05_Variants_of_a_Component)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -46,6 +46,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+        <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
@@ -60,7 +61,6 @@
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
         <child id="7140692429574298135" name="types" index="3w00ZT" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -231,7 +231,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="6p3MfvoMe96" role="3w00ZS">
+          <node concept="8EhVq" id="6p3MfvoMe96" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
@@ -436,7 +436,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="6p3MfvoMeam" role="3w00ZS">
+          <node concept="8EhVq" id="6p3MfvoMeam" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
@@ -1033,7 +1033,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="6p3MfvoMedZ" role="3w00ZS">
+          <node concept="8EhVq" id="6p3MfvoMedZ" role="SPUDo">
             <property role="8EhVr" value="4" />
             <property role="8EhVk" value="4" />
           </node>

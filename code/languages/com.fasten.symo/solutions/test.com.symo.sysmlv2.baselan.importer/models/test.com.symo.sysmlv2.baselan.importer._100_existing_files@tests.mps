@@ -12,7 +12,7 @@
     <use id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core" version="2" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
   </languages>
   <imports>
     <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
@@ -186,6 +186,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+        <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
@@ -218,7 +219,6 @@
         <property id="5477295978551104337" name="isImplicitRef" index="1Bdp3X" />
         <child id="284754763120096648" name="value" index="34b1dU" />
         <child id="284754763101489703" name="types" index="35c6Nl" />
-        <child id="284754763101489704" name="multiplicity" index="35c6Nq" />
       </concept>
       <concept id="15429407122859739" name="com.symo.sysmlv2.baselan.structure.SysMLv2TriggerInvocationExpression" flags="ng" index="3a$voH">
         <property id="15429407122859740" name="kind" index="3a$voE" />
@@ -248,7 +248,6 @@
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
         <child id="7140692429574298135" name="types" index="3w00ZT" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -12927,7 +12926,7 @@
                   </node>
                 </node>
               </node>
-              <node concept="8EhVq" id="5Z2_GkYlZqV" role="3w00ZS">
+              <node concept="8EhVq" id="5Z2_GkYlZqV" role="SPUDo">
                 <property role="8EhVr" value="4" />
                 <property role="8EhVk" value="4" />
               </node>
@@ -12946,7 +12945,7 @@
                   </node>
                 </node>
               </node>
-              <node concept="8EhVq" id="5Z2_GkYlZr3" role="35c6Nq">
+              <node concept="8EhVq" id="5Z2_GkYlZr3" role="SPUDo">
                 <property role="8EhVr" value="0" />
                 <property role="8EhVk" value="*" />
               </node>

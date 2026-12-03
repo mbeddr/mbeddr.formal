@@ -2,7 +2,7 @@
 <model ref="r:5a2823b9-85c6-49a5-8dfe-94de35cadcb8(com.symo.sysmlv2.tutorial.lessons.Part_H_Variability_And_System_Configurations.Lesson_01_Define_Permitted_Alternatives)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -44,6 +44,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="4117158836588424507" name="isVariant" index="3b_rGu" />
+        <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
@@ -65,7 +66,6 @@
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
         <child id="7140692429574298135" name="types" index="3w00ZT" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -352,7 +352,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="4WRUqFfWGHT" role="3w00ZS">
+          <node concept="8EhVq" id="4WRUqFfWGHT" role="SPUDo">
             <property role="8EhVr" value="1" />
             <property role="8EhVk" value="1" />
           </node>
@@ -706,7 +706,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="4WRUqFfWGJt" role="3w00ZS">
+          <node concept="8EhVq" id="4WRUqFfWGJt" role="SPUDo">
             <property role="8EhVr" value="1" />
             <property role="8EhVk" value="1" />
           </node>

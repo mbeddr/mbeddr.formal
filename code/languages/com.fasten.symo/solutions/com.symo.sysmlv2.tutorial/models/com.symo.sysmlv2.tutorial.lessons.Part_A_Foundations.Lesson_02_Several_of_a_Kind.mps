@@ -2,7 +2,7 @@
 <model ref="r:f08f5305-c96a-4794-8ece-3b1aaece3075(com.symo.sysmlv2.tutorial.lessons.Part_A_Foundations.Lesson_02_Several_of_a_Kind)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
   </languages>
   <imports />
   <registry>
@@ -25,12 +25,12 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
+        <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
       </concept>
       <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
         <child id="7140692429574298135" name="types" index="3w00ZT" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -120,7 +120,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="7vLXn591EUq" role="3w00ZS">
+          <node concept="8EhVq" id="7vLXn591EUq" role="SPUDo">
             <property role="8EhVr" value="4" />
             <property role="8EhVk" value="4" />
           </node>
@@ -222,7 +222,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="7vLXn591EUI" role="3w00ZS">
+          <node concept="8EhVq" id="7vLXn591EUI" role="SPUDo">
             <property role="8EhVr" value="0" />
             <property role="8EhVk" value="1" />
           </node>
@@ -240,7 +240,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="7vLXn591EUL" role="3w00ZS">
+          <node concept="8EhVq" id="7vLXn591EUL" role="SPUDo">
             <property role="8EhVr" value="6" />
             <property role="8EhVk" value="6" />
           </node>

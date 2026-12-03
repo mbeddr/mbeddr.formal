@@ -2,7 +2,7 @@
 <model ref="r:b72c5de8-703c-4579-b9f4-0ac2015a7bfe(com.symo.sysmlv2.tutorial.lessons.Part_E_Linking_the_Model.Lesson_01_Assign_Functions_to_Parts)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
   </languages>
   <imports />
   <registry>
@@ -45,6 +45,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
+        <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
@@ -65,7 +66,6 @@
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="8930763252716192330" name="content" index="8GFem" />
-        <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
         <child id="7140692429574298135" name="types" index="3w00ZT" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -149,16 +149,16 @@
         </node>
         <node concept="8GF0z" id="5Y_BWoWFiGf" role="3w00ZY">
           <property role="TrG5h" value="motors" />
-          <node concept="8EhVq" id="5Y_BWoWFiGg" role="3w00ZS">
-            <property role="8EhVr" value="4" />
-            <property role="8EhVk" value="4" />
-          </node>
           <node concept="8CKM2" id="5Y_BWoWFiGh" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFiGi" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFiJO" role="AsIwY">
                 <ref role="AsIwW" node="5Y_BWoWFiG9" resolve="Motor" />
               </node>
             </node>
+          </node>
+          <node concept="8EhVq" id="5Y_BWoWFiGg" role="SPUDo">
+            <property role="8EhVr" value="4" />
+            <property role="8EhVk" value="4" />
           </node>
         </node>
         <node concept="8GF0z" id="5Y_BWoWFiGj" role="3w00ZY">

@@ -2,7 +2,7 @@
 <model ref="r:1a1c8a6d-da0c-4eb7-8aac-11f080110708(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_03_Connect_the_Ports)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
   </languages>
   <imports />
   <registry>
@@ -61,6 +61,7 @@
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+        <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
@@ -72,7 +73,6 @@
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
         <child id="7140692429574298135" name="types" index="3w00ZT" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -81,7 +81,6 @@
       <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
         <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-        <child id="7140692429570900100" name="multiplicity" index="3xZtlE" />
         <child id="7140692429570900101" name="types" index="3xZtlF" />
       </concept>
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
@@ -523,7 +522,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="dFZSsh_dFN" role="3w00ZS">
+          <node concept="8EhVq" id="dFZSsh_dFN" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
@@ -545,7 +544,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="dFZSsh_dFV" role="3xZtlE">
+          <node concept="8EhVq" id="dFZSsh_dFV" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
@@ -826,7 +825,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="4WRUqFfWH7C" role="3w00ZS">
+          <node concept="8EhVq" id="4WRUqFfWH7C" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
@@ -847,7 +846,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="4WRUqFfWH7D" role="3xZtlE">
+          <node concept="8EhVq" id="4WRUqFfWH7D" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
@@ -969,7 +968,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="4WRUqFfWH7P" role="3w00ZS">
+          <node concept="8EhVq" id="4WRUqFfWH7P" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
@@ -991,7 +990,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="4WRUqFfWH7Q" role="3xZtlE">
+          <node concept="8EhVq" id="4WRUqFfWH7Q" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
