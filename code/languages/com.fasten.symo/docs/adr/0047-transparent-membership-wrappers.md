@@ -1,8 +1,8 @@
 # 47. Membership wrappers are transparent members
 
 * Status: accepted, implemented. The interface, both projections, wrapper visibility, header
-  members, the coverage guard and the `return` wrapper are done; `canBeChild` of wrapped usages
-  judging the semantic owner is partly done (see Consequences). Tracked as D2 in the
+  members, the coverage guard, the `return` wrapper and the placement of wrapped usages are done.
+  Tracked as D2 in the
   [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md).
 * Date: 2026-12-02
 
@@ -127,7 +127,7 @@ Chosen option: **2**.
     and wraps it (`newReturnParameterMember`, which rejects a non-usage). The reference-member
     fallback and the `asReturn` flag of `buildAttributeUsage` are gone.
   - **Placement.** `canBeChild` of the structural usages judges `semanticOwner`, the owner behind the
-    wrapper. The other usage kinds follow (see Consequences).
+    wrapper (see Placement below).
   - **Fix found on the way.** The reference-usage textgen printed `isImplicitRef ? "<" : " <" + name + ">"`,
     so an implicit `ref` with a short name lost it (`return <res> r` came out as `return < r`). It is
     parenthesized now.
@@ -135,6 +135,26 @@ Chosen option: **2**.
     `return part spare : Drone;` and `protected return port p : DataPort;`. Mutation check: with
     `newReturnParameterMember` accepting only reference usages, it and 11 other importer tests fail.
     `_220` and `_230` build their fixtures with the wrapper.
+* **Placement (implemented 2026-12-03).** A `canBeChild` rule that asks which owner a usage may have
+  passes its `parentNode` through `SysMLv2NamespaceMembers.semanticOwner`, so it judges the owner
+  behind a wrapper, not the wrapper. Audit of every `canBeChild` in the language:
+  - `ISysMLv2StructuralUsage` (part, port, connection, … usages): judges `semanticOwner`. Before, a
+    structural usage after `then` or behind `return` was rejected, because the wrapper is no
+    `ISysMLv2StructuralUsageOwner`.
+  - `SysMLv2TransitionUsage` keeps the raw parent on purpose. The only wrapper that can hold a
+    transition is `return`, whose owner is never a state, so both readings reject it.
+  - Subject, actor, objective and the other feature memberships (`Memberships.placementAllowed`)
+    keep the raw parent on purpose: the grammar never wraps these roles, so the node must sit
+    directly in its owner's body link.
+  - `SysMLv2EnumeratedValue` and `SysMLv2ItemDefinitionRef` hold no wrapped usages.
+  - The `canBeParent` rules (calculation and requirement definitions/usages, state-action members)
+    restrict the wrapper or the owner body, not a wrapped usage, and need no change.
+
+  Test: `_260_UsageNamespaceContracts.testWrappedUsageIsPlacedByItsSemanticOwner` asks the
+  constraints facade whether a part may stand where `return part spare;` stands in a calculation
+  definition (yes) and where `then attribute x;` stands in a reference usage (no). Mutation check:
+  with `semanticOwner(parentNode)` replaced by `parentNode`, it is the only failing test of the scopes
+  suite.
 * **Coverage guard (implemented).** `_260_UsageNamespaceContracts.testEveryMemberLinkGoesThroughTheProjections`
   enumerates at runtime the concrete sub-concepts of `ISysMLv2Namespace` (`sub-concepts`). For each of
   them and each of its containment links (attributes excluded):
@@ -175,5 +195,6 @@ Chosen option: **2**.
 * Negative: traversal discipline. Raw walks to the parent or into a container's links bypass the
   projections; the upward sweep and the coverage guard must catch them.
 * Negative: placement constraints (`canBeChild`) of wrapped usages must judge the effective owner, not
-  the wrapper. Only the structural-usage constraint does so today; the rest is open (audit D2).
+  the wrapper. A new owner-dependent `canBeChild` rule has to pass its parent through
+  `semanticOwner`; nothing checks this automatically.
 * ADR 0023 stays valid for its semantics; its `ThenMember` special case is generalized by this ADR.

@@ -159,8 +159,10 @@ Node counts are from the audit snapshot and indicate migration cost.
 >     above import (`_490.testReturnOfAnyUsageKind`, mutation-checked). The return walks unwrap
 >     (ADR 0047). Fixed on the way: the reference-usage textgen dropped the short name of an implicit
 >     `ref` (`return <res> r` came out as `return < r`).
->   - [ ] `canBeChild` of every wrapped usage judges the semantic owner, not the wrapper (only the
->     structural-usage constraint does today).
+>   - [x] `canBeChild` of every wrapped usage judges the semantic owner, not the wrapper (2026-12-03).
+>     Only the structural-usage rule depends on the owner of a wrappable usage; it uses
+>     `semanticOwner`. The other rules keep the raw parent on purpose (ADR 0047, Placement).
+>     Test: `_260.testWrappedUsageIsPlacedByItsSemanticOwner`, mutation-checked.
 >
 >   The options as weighed:
 >
