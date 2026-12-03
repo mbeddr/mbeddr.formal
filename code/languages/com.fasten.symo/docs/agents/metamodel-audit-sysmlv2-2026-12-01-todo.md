@@ -122,8 +122,37 @@ Node counts are from the audit snapshot and indicate migration cost.
 > **Score-1 leftovers (same information, different shape):**
 > - [ ] Entry/do/exit and trigger/guard/effect are subclasses instead of `kind` enums. Cosmetic; no
 >   action unless these concepts are touched anyway.
-> - [ ] `isVariant` is a flag instead of `VariantMembership`. Equivalent for text. Verify that a constraint
->   limits it to variation bodies.
+>   **Analysis 2026-12-03 (decision pending):**
+>   - Instances: 27 entry, 6 do, 5 exit, 42 trigger, 37 guard, 16 effect (133 nodes).
+>   - The subclasses are not interchangeable shapes:
+>     - Trigger owns an `AcceptActionUsage` [1].
+>     - Guard owns an `ISysMLv2SemanticExpression` [1].
+>     - Effect owns an `ActionUsage` [1].
+>     - Entry also owns the entry `transitions` (D5).
+>   - The spec has a single `transitionFeature : Step`. OCL constraints then narrow it per `kind`
+>     (8.3.18.8 `validateTransitionFeatureMembership…`). The MPS subclasses express those constraints as
+>     child types.
+>   - A single `kind`-carrying concept would need one child typed by the common supertype. Checking
+>     rules would have to replace that typing, and the grammar-cell editors would need a per-kind
+>     switch.
+>   - Generated code that names the subclasses: about 20 files (editor, textgen, the
+>     `Memberships`/`TransitionTriggers`/`TransitionGuards`/`TransitionEffects` behaviors, the importer
+>     and typesystem checks), plus the tests `_190`, `_230`, `_250`, `_640` and `_650`.
+>   - Proposal: keep the subclasses and document them as a deliberate type-level encoding of the
+>     per-kind constraints (ADR 0010/0011/0012 already chose specialization for transitions). An
+>     optional cheap alignment would add a derived `kind()` behavior returning the spec enum, without a
+>     migration.
+> - [x] `isVariant` is a flag instead of `VariantMembership`. Equivalent for text. Verify that a constraint
+>   limits it to variation bodies. **Done 2026-12-03:** the grammar accepts `variant` in any body, and
+>   placement is a validation constraint on `VariantMembership` (8.3.6.5, the owning namespace must be a
+>   variation definition or usage). `check_SysMLv2Usage_variantInVariation` was a warning that looked
+>   the flags up by name through `VariationPolicy`. It is now an error with typed access to
+>   `isVariant`/`isVariation`. It judges the semantic owner via `owningNamespace()`, so a variant
+>   behind a transparent wrapper is placed correctly (ADR 0047). `VariationPolicy` is deleted (it had
+>   no other users). Test: `_520_VariantPlacementCheck` covers a variant in a variation definition, in
+>   a variation usage, in a plain definition and in a plain package. Mutation-checked: dropping the
+>   `isVariation` conjunct fails exactly the plain-definition case. Existing variants (tutorial
+>   part H, sandbox `_330`, editor test `_132`) stay free of the error.
 >
 > **Remaining real gap (score 2): `return` owning a non-reference/non-attribute usage.**
 > - Grammar: `ReturnParameterMember : ReturnParameterMembership = MemberPrefix? 'return' ownedRelatedElement += UsageElement`,
