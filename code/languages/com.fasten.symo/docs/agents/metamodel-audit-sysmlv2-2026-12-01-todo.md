@@ -155,7 +155,7 @@ Node counts are from the audit snapshot and indicate migration cost.
 >     transition features), else-body and loop-body content were not owned members (ADR 0047).
 >   - [x] `SysMLv2ReturnParameterMember` (2026-12-02), with editor, textgen, constraints and the
 >     `WrapReturnParameters` migration (language version 17; 192 returns wrapped). The two old concepts
->     are deprecated and their aspect roots deleted. The importer wraps any usage kind, so both examples
+>     were deprecated and are removed since 2026-12-03 (D26). The importer wraps any usage kind, so both examples
 >     above import (`_490.testReturnOfAnyUsageKind`, mutation-checked). The return walks unwrap
 >     (ADR 0047). Fixed on the way: the reference-usage textgen dropped the short name of an implicit
 >     `ref` (`return <res> r` came out as `return < r`).
@@ -458,6 +458,8 @@ Node counts are from the audit snapshot and indicate migration cost.
   - [x] ~~`SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).~~
     Removed 2026-12-02; the three migrations that read them now have an empty `execute()`.
   - [x] ~~The deprecated `SysMLv2AcceptTrigger` remains (0 instances).~~ Removed 2026-12-02.
+  - [x] ~~The deprecated `SysMLv2ReturnParameter` and `SysMLv2ReturnAttributeUsage` remain (0 instances
+    after `WrapReturnParameters`).~~ Removed 2026-12-03; the migration now has an empty `execute()`.
   - The deprecated `SysMLv2BodiedDefinition`/`BodiedUsage` are still superconcepts of live concepts
     (Constraint, EventOccurrence, Message, PlainOccurrence, Succession).
 - [ ] **D27 — KerML-internal problems.**

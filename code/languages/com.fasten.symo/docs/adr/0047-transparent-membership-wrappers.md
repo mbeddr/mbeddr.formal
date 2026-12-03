@@ -121,8 +121,11 @@ Chosen option: **2**.
   - **Migration.** `WrapReturnParameters` (language version 16 → 17) wraps every
     `SysMLv2ReturnParameter` and `SysMLv2ReturnAttributeUsage`: 192 returns across the library,
     tutorial, sandbox and tests. The transform keeps the original node ID on the new usage, so the
-    wrapper is created after it. The two old concepts carry `@deprecated` (2026-12-02); their editor,
-    constraints and textgen roots are deleted.
+    wrapper is created after it. The two old concepts carried `@deprecated` (2026-12-02); their editor,
+    constraints and textgen roots were deleted.
+  - **Old concepts removed (2026-12-03).** With no instances left, `SysMLv2ReturnParameter`,
+    `SysMLv2ReturnAttributeUsage` and the migration's support class are deleted.
+    `WrapReturnParameters` keeps an empty `execute()` so the version chain stays intact.
   - **Importer.** `importReturnParameter` imports the `UsageElement` with the regular usage visitor
     and wraps it (`newReturnParameterMember`, which rejects a non-usage). The reference-member
     fallback and the `asReturn` flag of `buildAttributeUsage` are gone.

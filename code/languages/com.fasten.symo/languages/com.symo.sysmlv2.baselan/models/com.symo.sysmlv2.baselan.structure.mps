@@ -1594,18 +1594,6 @@
       <ref role="PrY4T" node="QOfrkleBr" resolve="ISysMLv2InvocableCalculation" />
     </node>
   </node>
-  <node concept="1TIwiD" id="5wFVtxsPPNz">
-    <property role="EcuMT" value="6353433212862553315" />
-    <property role="TrG5h" value="SysMLv2ReturnParameter" />
-    <property role="34LRSv" value="return" />
-    <property role="R4oN_" value="SysML v2 return parameter (returnParameterMember): the result feature of a calculation" />
-    <property role="3GE5qa" value="calc" />
-    <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-    <node concept="asaX9" id="3aEYHDlPUkg" role="lGtFl">
-      <property role="YLPcu" value="2026-12-02" />
-      <property role="YLQ7P" value="use SysMLv2ReturnParameterMember owning a SysMLv2ReferenceUsage (ADR 0047); kept only for the WrapReturnParameters migration" />
-    </node>
-  </node>
   <node concept="1TIwiD" id="5wFVtxuc4Zo">
     <property role="EcuMT" value="6353433212885159896" />
     <property role="R5$K7" value="true" />
@@ -2036,21 +2024,6 @@
     <ref role="1TJDcQ" node="5wFVtxwZ4tM" resolve="SysMLv2BodiedUsage" />
     <node concept="PrWs8" id="61dxE2jvYUQ" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUJ" resolve="ISysMLv2EventOccurrenceUsage" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="7O9Ql6wW85t">
-    <property role="EcuMT" value="9009971474147082589" />
-    <property role="TrG5h" value="SysMLv2ReturnAttributeUsage" />
-    <property role="34LRSv" value="return attribute" />
-    <property role="R4oN_" value="SysML v2 return parameter that is an attribute usage (returnParameterMember with an attribute usage element)" />
-    <property role="3GE5qa" value="calc" />
-    <ref role="1TJDcQ" node="7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
-    <node concept="t5JxF" id="7O9Ql6wW85u" role="lGtFl">
-      <property role="t5JxN" value="return attribute x : T; the result feature of a calculation or case, declared as an attribute usage. Inherits all features of the attribute usage." />
-    </node>
-    <node concept="asaX9" id="3aEYHDlPUuv" role="lGtFl">
-      <property role="YLPcu" value="2026-12-02" />
-      <property role="YLQ7P" value="use SysMLv2ReturnParameterMember owning a SysMLv2AttributeUsage (ADR 0047); kept only for the WrapReturnParameters migration" />
     </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXP">

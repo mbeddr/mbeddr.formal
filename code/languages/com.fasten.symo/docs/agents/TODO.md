@@ -1480,8 +1480,9 @@ Editors written before this rule are not checked. Known gaps found while adding 
   requirement and objective usage in step 15.)
 - `isDerived`, `isConstant` and `declaredShortName` have no cell in several usage editors (seen in
   `SysMLv2ReferenceUsage`, `SysMLv2PartUsage`); check all usages and definitions.
-- `SysMLv2ReturnParameter` has no cell for direction, `isAbstract`, `isEnd`, `isDefaultValue`,
-  `isInitialValue`.
+- ~~`SysMLv2ReturnParameter` has no cell for direction, `isAbstract`, `isEnd`, `isDefaultValue`,
+  `isInitialValue`.~~ Obsolete: the concept was removed on 2026-12-03 (ADR 0047). A return now wraps an
+  ordinary usage, which uses its own editor.
 
 Plan: (1) list for every concept the structure features (`get_concept_details`) and the editor cells,
 and diff them; (2) diff editor keywords and order against the textgen; (3) fix the editors and add
