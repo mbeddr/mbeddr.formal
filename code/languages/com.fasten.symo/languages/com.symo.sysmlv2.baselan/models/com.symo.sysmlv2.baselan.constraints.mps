@@ -151,10 +151,10 @@
       <node concept="3clFbS" id="6coPuU3aqOH" role="2VODD2">
         <node concept="3clFbF" id="6coPuU3bujT" role="3cqZAp">
           <node concept="2OqwBi" id="4QEfSMBnOI3" role="3clFbG">
-            <node concept="2YIFZM" id="3aEYHDlfe2W" role="2Oq$k0">
+            <node concept="2YIFZM" id="2yFW2a73k63" role="2Oq$k0">
               <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
               <ref role="37wK5l" to="5wt7:3aEYHDlfcQ1" resolve="semanticOwner" />
-              <node concept="nLn13" id="3aEYHDlfe2X" role="37wK5m" />
+              <node concept="nLn13" id="2yFW2a73k64" role="37wK5m" />
             </node>
             <node concept="1mIQ4w" id="4QEfSMBnOI5" role="2OqNvi">
               <node concept="chp4Y" id="4QEfSMBnOI6" role="cj9EA">
