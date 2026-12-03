@@ -2,7 +2,7 @@
 <model ref="r:cf55aa73-873a-4dee-81df-29167b7b20f2(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_09_Update_Properties_During_Behavior)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -48,6 +48,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
+        <property id="1849796887714507073" name="direction" index="3BsQkQ" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
@@ -81,12 +82,10 @@
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="7140692429574298135" name="types" index="3w00ZT" />
-        <child id="7140692429574298133" name="direction" index="3w00ZV" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk" />
       <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
         <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
@@ -220,6 +219,7 @@
         <node concept="3w00Zz" id="4WRUqFfWH3M" role="3xZtmj">
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="4WRUqFfWH3N" role="3w00ZT">
             <node concept="AsIwX" id="4WRUqFfWH3O" role="1MHwYB">
               <node concept="AsIwU" id="4WRUqFfWH3P" role="AsIwY">
@@ -227,7 +227,6 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="4WRUqFfWH3Q" role="3w00ZV" />
         </node>
       </node>
       <node concept="66U8D" id="4WRUqFfWH3R" role="3Z9vGx">
@@ -451,6 +450,7 @@
         <node concept="3w00Zz" id="4WRUqFfWH4Q" role="3xZtmj">
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="4WRUqFfWH4R" role="3w00ZT">
             <node concept="AsIwX" id="4WRUqFfWH4S" role="1MHwYB">
               <node concept="AsIwU" id="4WRUqFfWH4T" role="AsIwY">
@@ -458,7 +458,6 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="4WRUqFfWH4U" role="3w00ZV" />
         </node>
       </node>
       <node concept="66U8D" id="4WRUqFfWH4V" role="3Z9vGx">
@@ -605,6 +604,7 @@
         <node concept="3w00Zz" id="4WRUqFfWH5E" role="3xZtmj">
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="4WRUqFfWH5F" role="3w00ZT">
             <node concept="AsIwX" id="4WRUqFfWH5G" role="1MHwYB">
               <node concept="AsIwU" id="4WRUqFfWH5H" role="AsIwY">
@@ -612,7 +612,6 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="4WRUqFfWH5I" role="3w00ZV" />
         </node>
       </node>
       <node concept="66U8D" id="4WRUqFfWH5J" role="3Z9vGx">

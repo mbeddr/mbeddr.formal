@@ -2,7 +2,7 @@
 <model ref="r:1b158135-05d7-4c53-8f45-fe6bb6bb7a83(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_09_Connect_The_Boundary_To_Its_Internals)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -39,6 +39,7 @@
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
+        <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
@@ -52,14 +53,10 @@
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="7140692429574298135" name="types" index="3w00ZT" />
-        <child id="7140692429574298133" name="direction" index="3w00ZV" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
-        <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
       <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
@@ -114,6 +111,7 @@
         <node concept="3w00Zz" id="4WRUqFfWGWy" role="3xZtmj">
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="4WRUqFfWGWz" role="3w00ZT">
             <node concept="AsIwX" id="4WRUqFfWGW$" role="1MHwYB">
               <node concept="AsIwU" id="4WRUqFfWGW_" role="AsIwY">
@@ -121,7 +119,6 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="4WRUqFfWGWA" role="3w00ZV" />
         </node>
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGWB" role="3Z9vGx">
@@ -363,15 +360,13 @@
         <node concept="3w00Zz" id="4WRUqFfWGXO" role="3xZtmj">
           <property role="TrG5h" value="data" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="4WRUqFfWGXP" role="3w00ZT">
             <node concept="AsIwX" id="4WRUqFfWGXQ" role="1MHwYB">
               <node concept="AsIwU" id="4WRUqFfWGXR" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGXM" resolve="Telemetry" />
               </node>
             </node>
-          </node>
-          <node concept="3xZtmk" id="4WRUqFfWGXS" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
           </node>
         </node>
       </node>
@@ -487,15 +482,13 @@
         <node concept="3w00Zz" id="4WRUqFfWGYt" role="3xZtmj">
           <property role="TrG5h" value="data" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="4WRUqFfWGYu" role="3w00ZT">
             <node concept="AsIwX" id="4WRUqFfWGYv" role="1MHwYB">
               <node concept="AsIwU" id="4WRUqFfWGYw" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYr" resolve="Telemetry" />
               </node>
             </node>
-          </node>
-          <node concept="3xZtmk" id="4WRUqFfWGYx" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
           </node>
         </node>
       </node>

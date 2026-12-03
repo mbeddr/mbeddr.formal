@@ -2,7 +2,7 @@
 <model ref="r:b4656560-8642-45c9-a27e-574c6982c1c0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_05_Variants_of_a_Component)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -44,6 +44,9 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+      </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
@@ -59,14 +62,10 @@
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="7140692429574298134" name="multiplicity" index="3w00ZS" />
         <child id="7140692429574298135" name="types" index="3w00ZT" />
-        <child id="7140692429574298133" name="direction" index="3w00ZV" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
-        <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
       <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
@@ -142,6 +141,7 @@
         </node>
         <node concept="3w00Zz" id="6p3MfvoMe8w" role="3xZtmj">
           <property role="TrG5h" value="command" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="6p3MfvoMe8x" role="3w00ZT">
             <node concept="AsIwX" id="6p3MfvoMe8y" role="1MHwYB">
               <node concept="AsIwU" id="6p3MfvoMe8z" role="AsIwY">
@@ -149,7 +149,6 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="6p3MfvoMe8$" role="3w00ZV" />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMe8_" role="3Z9vGx">
@@ -259,15 +258,13 @@
         </node>
         <node concept="3w00Zz" id="6p3MfvoMe9f" role="3xZtmj">
           <property role="TrG5h" value="temperature" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="6p3MfvoMe9g" role="3w00ZT">
             <node concept="AsIwX" id="6p3MfvoMe9h" role="1MHwYB">
               <node concept="AsIwU" id="6p3MfvoMe9i" role="AsIwY">
                 <ref role="AsIwW" node="6p3MfvoMe9b" resolve="Temperature" />
               </node>
             </node>
-          </node>
-          <node concept="3xZtmk" id="6p3MfvoMe9j" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
           </node>
         </node>
       </node>
@@ -349,6 +346,7 @@
         </node>
         <node concept="3w00Zz" id="6p3MfvoMe9K" role="3xZtmj">
           <property role="TrG5h" value="command" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="6p3MfvoMe9L" role="3w00ZT">
             <node concept="AsIwX" id="6p3MfvoMe9M" role="1MHwYB">
               <node concept="AsIwU" id="6p3MfvoMe9N" role="AsIwY">
@@ -356,7 +354,6 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="6p3MfvoMe9O" role="3w00ZV" />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMe9P" role="3Z9vGx">
@@ -616,15 +613,13 @@
         </node>
         <node concept="3w00Zz" id="6p3MfvoMebo" role="3xZtmj">
           <property role="TrG5h" value="charge" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="6p3MfvoMebp" role="3w00ZT">
             <node concept="AsIwX" id="6p3MfvoMebq" role="1MHwYB">
               <node concept="AsIwU" id="6p3MfvoMebr" role="AsIwY">
                 <ref role="AsIwW" node="6p3MfvoMebd" resolve="Charge" />
               </node>
             </node>
-          </node>
-          <node concept="3xZtmk" id="6p3MfvoMebs" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
           </node>
         </node>
       </node>
@@ -635,15 +630,13 @@
         </node>
         <node concept="3w00Zz" id="6p3MfvoMebv" role="3xZtmj">
           <property role="TrG5h" value="status" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="6p3MfvoMebw" role="3w00ZT">
             <node concept="AsIwX" id="6p3MfvoMebx" role="1MHwYB">
               <node concept="AsIwU" id="6p3MfvoMeby" role="AsIwY">
                 <ref role="AsIwW" node="6p3MfvoMebk" resolve="BatteryStatus" />
               </node>
             </node>
-          </node>
-          <node concept="3xZtmk" id="6p3MfvoMebz" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
           </node>
         </node>
         <node concept="3xZtmm" id="6p3MfvoMeb$" role="3xZtmi">
@@ -864,15 +857,13 @@
         </node>
         <node concept="3w00Zz" id="6p3MfvoMecS" role="3xZtmj">
           <property role="TrG5h" value="charge" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="6p3MfvoMecT" role="3w00ZT">
             <node concept="AsIwX" id="6p3MfvoMecU" role="1MHwYB">
               <node concept="AsIwU" id="6p3MfvoMecV" role="AsIwY">
                 <ref role="AsIwW" node="6p3MfvoMecO" resolve="Charge" />
               </node>
             </node>
-          </node>
-          <node concept="3xZtmk" id="6p3MfvoMecW" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
           </node>
         </node>
       </node>
@@ -961,15 +952,13 @@
         </node>
         <node concept="3w00Zz" id="6p3MfvoMeds" role="3xZtmj">
           <property role="TrG5h" value="charge" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="6p3MfvoMedt" role="3w00ZT">
             <node concept="AsIwX" id="6p3MfvoMedu" role="1MHwYB">
               <node concept="AsIwU" id="6p3MfvoMedv" role="AsIwY">
                 <ref role="AsIwW" node="6p3MfvoMedo" resolve="Charge" />
               </node>
             </node>
-          </node>
-          <node concept="3xZtmk" id="6p3MfvoMedw" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
           </node>
         </node>
       </node>

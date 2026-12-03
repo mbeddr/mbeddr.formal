@@ -2,7 +2,7 @@
 <model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -62,6 +62,7 @@
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081533" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintUsage" flags="ng" index="SPUE_">
@@ -78,7 +79,6 @@
       <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
         <property id="5477295978551104337" name="isImplicitRef" index="1Bdp3X" />
         <child id="284754763101489703" name="types" index="35c6Nl" />
-        <child id="284754763101489705" name="direction" index="35c6Nr" />
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
@@ -99,9 +99,6 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
-        <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
       <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
@@ -178,9 +175,7 @@
         <node concept="35c6Nh" id="QOfrm8z8s" role="3xZtmj">
           <property role="TrG5h" value="image" />
           <property role="1Bdp3X" value="true" />
-          <node concept="3xZtmk" id="QOfrm8z8t" role="35c6Nr">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="35c6Ng" id="QOfrm8z8u" role="35c6Nl">
             <node concept="AsIwX" id="QOfrm8z8v" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8zbl" role="AsIwY">
@@ -578,9 +573,7 @@
         <node concept="35c6Nh" id="QOfrm8z9X" role="3xZtmj">
           <property role="TrG5h" value="command" />
           <property role="1Bdp3X" value="true" />
-          <node concept="3xZtmk" id="QOfrm8z9Y" role="35c6Nr">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="35c6Ng" id="QOfrm8z9Z" role="35c6Nl">
             <node concept="AsIwX" id="QOfrm8za0" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8zbH" role="AsIwY">
@@ -662,9 +655,7 @@
         <node concept="35c6Nh" id="QOfrm8zak" role="3xZtmj">
           <property role="TrG5h" value="command" />
           <property role="1Bdp3X" value="true" />
-          <node concept="3xZtmk" id="QOfrm8zal" role="35c6Nr">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="35c6Ng" id="QOfrm8zam" role="35c6Nl">
             <node concept="AsIwX" id="QOfrm8zan" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8zbO" role="AsIwY">

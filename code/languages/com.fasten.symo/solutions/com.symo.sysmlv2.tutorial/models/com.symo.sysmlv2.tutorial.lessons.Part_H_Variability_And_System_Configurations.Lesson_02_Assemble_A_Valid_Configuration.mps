@@ -2,7 +2,7 @@
 <model ref="r:336ecb09-ecc3-4745-9a6c-81417905561f(com.symo.sysmlv2.tutorial.lessons.Part_H_Variability_And_System_Configurations.Lesson_02_Assemble_A_Valid_Configuration)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -76,6 +76,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="4117158836588424507" name="isVariant" index="3b_rGu" />
+        <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081532" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationUsage" flags="ng" index="SPUE$" />
@@ -94,7 +95,6 @@
         <property id="5477295978551104337" name="isImplicitRef" index="1Bdp3X" />
         <child id="284754763120096648" name="value" index="34b1dU" />
         <child id="284754763101489703" name="types" index="35c6Nl" />
-        <child id="284754763101489705" name="direction" index="35c6Nr" />
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
@@ -118,7 +118,6 @@
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk" />
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
@@ -525,6 +524,7 @@
           <property role="1Bdp3X" value="true" />
           <property role="TrG5h" value="airframeMass" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="35c6Ng" id="4WRUqFfWGQg" role="35c6Nl">
             <node concept="AsIwX" id="4WRUqFfWGQi" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGQj" role="AsIwY">
@@ -535,12 +535,12 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="4WRUqFfWGQl" role="35c6Nr" />
         </node>
         <node concept="35c6Nh" id="4WRUqFfWGQm" role="66U86">
           <property role="1Bdp3X" value="true" />
           <property role="TrG5h" value="batteryMass" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="35c6Ng" id="4WRUqFfWGQn" role="35c6Nl">
             <node concept="AsIwX" id="4WRUqFfWGQp" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGQq" role="AsIwY">
@@ -551,12 +551,12 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="4WRUqFfWGQs" role="35c6Nr" />
         </node>
         <node concept="35c6Nh" id="4WRUqFfWGQt" role="66U86">
           <property role="1Bdp3X" value="true" />
           <property role="TrG5h" value="payloadMass" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="35c6Ng" id="4WRUqFfWGQu" role="35c6Nl">
             <node concept="AsIwX" id="4WRUqFfWGQw" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGQx" role="AsIwY">
@@ -567,7 +567,6 @@
               </node>
             </node>
           </node>
-          <node concept="3xZtmk" id="4WRUqFfWGQz" role="35c6Nr" />
         </node>
         <node concept="1B_F36" id="3aEYHDlLnly" role="66U86">
           <property role="3815tZ" value="6mYk_gjY8wN/public" />

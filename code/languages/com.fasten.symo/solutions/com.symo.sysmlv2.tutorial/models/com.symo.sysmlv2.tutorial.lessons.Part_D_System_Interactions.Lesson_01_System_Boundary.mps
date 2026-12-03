@@ -2,7 +2,7 @@
 <model ref="r:c5270148-6d7e-4114-882a-f9d76502f9e3(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_01_System_Boundary)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="19" />
   </languages>
   <imports />
   <registry>
@@ -33,6 +33,9 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+      </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
@@ -51,13 +54,9 @@
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="7140692429574298135" name="types" index="3w00ZT" />
-        <child id="7140692429574298133" name="direction" index="3w00ZV" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
-      </concept>
-      <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
-        <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
       <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
@@ -127,7 +126,7 @@
         <property role="TrG5h" value="OrderPort" />
         <node concept="3w00Zz" id="5Y_BWoWFqXa" role="3xZtmj">
           <property role="TrG5h" value="order" />
-          <node concept="3xZtmk" id="5Y_BWoWFqXb" role="3w00ZV" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="5Y_BWoWFqXc" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFqXd" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr1A" role="AsIwY">
@@ -141,9 +140,7 @@
         <property role="TrG5h" value="HandoverPort" />
         <node concept="3w00Zz" id="5Y_BWoWFqXf" role="3xZtmj">
           <property role="TrG5h" value="parcel" />
-          <node concept="3xZtmk" id="5Y_BWoWFqXg" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="5Y_BWoWFqXh" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFqXi" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr1B" role="AsIwY">
@@ -157,9 +154,7 @@
         <property role="TrG5h" value="FlightPlanPort" />
         <node concept="3w00Zz" id="5Y_BWoWFqXk" role="3xZtmj">
           <property role="TrG5h" value="plan" />
-          <node concept="3xZtmk" id="5Y_BWoWFqXl" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="5Y_BWoWFqXm" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFqXn" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr1C" role="AsIwY">
@@ -173,9 +168,7 @@
         <property role="TrG5h" value="TelemetryPort" />
         <node concept="3w00Zz" id="5Y_BWoWFqXp" role="3xZtmj">
           <property role="TrG5h" value="telemetry" />
-          <node concept="3xZtmk" id="5Y_BWoWFqXq" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="5Y_BWoWFqXr" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFqXs" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr1D" role="AsIwY">
@@ -630,7 +623,7 @@
         <property role="TrG5h" value="BookingPort" />
         <node concept="3w00Zz" id="5Y_BWoWFqZD" role="3xZtmj">
           <property role="TrG5h" value="booking" />
-          <node concept="3xZtmk" id="5Y_BWoWFqZE" role="3w00ZV" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="5Y_BWoWFqZF" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFqZG" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr21" role="AsIwY">
@@ -644,9 +637,7 @@
         <property role="TrG5h" value="ImagesPort" />
         <node concept="3w00Zz" id="5Y_BWoWFqZI" role="3xZtmj">
           <property role="TrG5h" value="images" />
-          <node concept="3xZtmk" id="5Y_BWoWFqZJ" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="5Y_BWoWFqZK" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFqZL" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr22" role="AsIwY">
@@ -660,7 +651,7 @@
         <property role="TrG5h" value="ManualControlPort" />
         <node concept="3w00Zz" id="5Y_BWoWFqZN" role="3xZtmj">
           <property role="TrG5h" value="command" />
-          <node concept="3xZtmk" id="5Y_BWoWFqZO" role="3w00ZV" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="5Y_BWoWFqZP" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFqZQ" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr23" role="AsIwY">
@@ -729,7 +720,7 @@
         <property role="TrG5h" value="BookingPort" />
         <node concept="3w00Zz" id="5Y_BWoWFr09" role="3xZtmj">
           <property role="TrG5h" value="booking" />
-          <node concept="3xZtmk" id="5Y_BWoWFr0a" role="3w00ZV" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="5Y_BWoWFr0b" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFr0c" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr27" role="AsIwY">
@@ -743,9 +734,7 @@
         <property role="TrG5h" value="ImagesPort" />
         <node concept="3w00Zz" id="5Y_BWoWFr0e" role="3xZtmj">
           <property role="TrG5h" value="images" />
-          <node concept="3xZtmk" id="5Y_BWoWFr0f" role="3w00ZV">
-            <property role="3xZtlB" value="3th7jSwWnJl/out" />
-          </node>
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
           <node concept="3w00Zy" id="5Y_BWoWFr0g" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFr0h" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr28" role="AsIwY">
@@ -759,7 +748,7 @@
         <property role="TrG5h" value="ManualControlPort" />
         <node concept="3w00Zz" id="5Y_BWoWFr0j" role="3xZtmj">
           <property role="TrG5h" value="command" />
-          <node concept="3xZtmk" id="5Y_BWoWFr0k" role="3w00ZV" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="3w00Zy" id="5Y_BWoWFr0l" role="3w00ZT">
             <node concept="AsIwX" id="5Y_BWoWFr0m" role="1MHwYB">
               <node concept="AsIwU" id="5Y_BWoWFr29" role="AsIwY">
