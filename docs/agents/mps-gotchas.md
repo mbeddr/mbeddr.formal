@@ -12,6 +12,18 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Moving a property to a superconcept: migration pre-check, and uncommitted editor tests fail (2026-12-03)
+
+- When a property moves up to a superconcept, it gets a new property ID. Stored values need a
+  `PureMigrationScript` with `MoveNodeMigrationPart` + `MoveProperty` (see `ShareAssertionNegation`).
+- `mps_mcp_run_migrations` APPLY halts on its pre-check ("Property X.p does not belong to the concept X"),
+  which is the very problem the migration fixes. Run it with `haltOnPrecheckFailure=false`.
+- Until the migrated models are committed, in-process editor tests (and opening editors) can fail with
+  `UncleanTestExecutionException`: the mps-extensions `EditorCell_Multiline.paintDiff` paints the VCS
+  diff against git HEAD, finds no HEAD value for the new property ID and throws
+  `IllegalArgumentException: Null inputs. (diff_main)`. If there are no assertion failures, this is
+  environmental. Re-run the editor suite after committing.
+
 ## Wrapping nodes in a migration; typed smodel on Java `SNode`; deleting roots via MCP (2026-12-02)
 
 - `applyTransormMigration` (migration support) gives the new node the origin's node ID. So you cannot
