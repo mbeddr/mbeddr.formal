@@ -120,9 +120,22 @@ Node counts are from the audit snapshot and indicate migration cost.
 >   `entry send …` and `do accept …` fit. `[0..1]` covers `entry;`.
 >
 > **Score-1 leftovers (same information, different shape):**
-> - [ ] Entry/do/exit and trigger/guard/effect are subclasses instead of `kind` enums. Cosmetic; no
+> - [x] Entry/do/exit and trigger/guard/effect are subclasses instead of `kind` enums. Cosmetic; no
 >   action unless these concepts are touched anyway.
->   **Analysis 2026-12-03 (decision pending):**
+>   **Decided 2026-12-03: keep the subclasses.**
+>   - Each ontological kind is an explicit concept. There is no merging into one `kind`-carrying
+>     concept, and no derived `kind()` method.
+>   - Commonalities live in the super-concept:
+>     - `SysMLv2StateActionMember` declares `action` and implements `member()` once for entry/do/exit.
+>     - `ISysMLv2TransparentMember` declares `member()` once for the transition memberships.
+>     - Trigger, guard and effect implement `member()` per concept because they own different
+>       children. There is no common slot to hoist.
+>   - The only per-subclass repetition left is in the entry/do/exit editors and textgens. Each repeats
+>     `[visibility] <keyword> (action | ;)` with its own keyword constant. Grammar cells take keywords
+>     from constants and do not tolerate an `OptionalCell` at a component root (gotchas), so this stays
+>     until the editors are touched anyway.
+>
+>   **Analysis 2026-12-03:**
 >   - Instances: 27 entry, 6 do, 5 exit, 42 trigger, 37 guard, 16 effect (133 nodes).
 >   - The subclasses are not interchangeable shapes:
 >     - Trigger owns an `AcceptActionUsage` [1].
