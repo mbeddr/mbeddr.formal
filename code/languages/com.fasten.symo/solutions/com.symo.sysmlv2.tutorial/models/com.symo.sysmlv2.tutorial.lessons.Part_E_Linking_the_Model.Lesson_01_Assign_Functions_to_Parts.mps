@@ -2,7 +2,7 @@
 <model ref="r:b72c5de8-703c-4579-b9f4-0ac2015a7bfe(com.symo.sysmlv2.tutorial.lessons.Part_E_Linking_the_Model.Lesson_01_Assign_Functions_to_Parts)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -71,9 +71,10 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -92,8 +93,8 @@
   <node concept="2h0jOr" id="5Y_BWoWFiFW">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="5Y_BWoWFiFX" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 1 - Assign functions to parts: allocation (about 30 minutes)&#10;Goal: say which part of the design performs which function, so that every function has an owner and every part has a reason to exist.&#10;You will learn:&#10;- allocate: the statement 'this function is done by that part', read as 'allocate function to part'&#10;- the ends of an allocation are paths to features, as for connections: deliver.navigate, drone.flightComputer&#10;- an allocation links a function and a part; it does not move the function into the part&#10;- refinement: a coarse allocation holds the finer allocations in its body&#10;- allocation def: the kind of an allocation, with an end for each side; a named allocation usage typed by it&#10;Roots in this model:&#10;_020_drone_design - the functions of a delivery and the parts that can perform them&#10;_030_allocate - each function assigned to a part&#10;_040_allocation_def - the same as named, refined allocations of a defined kind&#10;_050_exercise - your turn: the inspection payload&#10;_060_exercise_solution - one possible solution&#10;Next lesson: show that a part satisfies a requirement." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 1 - Assign functions to parts: allocation (about 30 minutes)&#10;Goal: say which part of the design performs which function, so that every function has an owner and every part has a reason to exist.&#10;You will learn:&#10;- allocate: the statement 'this function is done by that part', read as 'allocate function to part'&#10;- the ends of an allocation are paths to features, as for connections: deliver.navigate, drone.flightComputer&#10;- an allocation links a function and a part; it does not move the function into the part&#10;- refinement: a coarse allocation holds the finer allocations in its body&#10;- allocation def: the kind of an allocation, with an end for each side; a named allocation usage typed by it&#10;Roots in this model:&#10;_020_drone_design - the functions of a delivery and the parts that can perform them&#10;_030_allocate - each function assigned to a part&#10;_040_allocation_def - the same as named, refined allocations of a defined kind&#10;_050_exercise - your turn: the inspection payload&#10;_060_exercise_solution - one possible solution&#10;Next lesson: show that a part satisfies a requirement." />
     </node>
   </node>
   <node concept="2h0jOr" id="5Y_BWoWFiFY">
@@ -101,19 +102,19 @@
     <node concept="3Z9vzX" id="5Y_BWoWFiFZ" role="2h0jOs">
       <property role="TrG5h" value="DroneDesign" />
       <node concept="3HG_t4" id="5Y_BWoWFiG0" role="3Z9vGx">
-        <property role="3HG_t5" value="The functions come from the mission: what has to happen for a parcel to arrive. They are actions. Part D shows how to order actions and pass items between them; in this lesson an action is only the name of a function. The parts come from the architecture of Part C." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The functions come from the mission: what has to happen for a parcel to arrive. They are actions. Part D shows how to order actions and pass items between them; in this lesson an action is only the name of a function. The parts come from the architecture of Part C." />
       </node>
       <node concept="66U8D" id="5Y_BWoWFiG1" role="3Z9vGx">
         <property role="TrG5h" value="PlanRoute" />
         <node concept="3HG_t4" id="5Y_BWoWFiG2" role="66U86">
-          <property role="3HG_t5" value="Compute the route from the depot to the customer." />
+          <property role="1_pRss" value="Compute the route from the depot to the customer." />
         </node>
       </node>
       <node concept="66U8D" id="5Y_BWoWFiG3" role="3Z9vGx">
         <property role="TrG5h" value="DeliverParcel" />
         <node concept="3HG_t4" id="5Y_BWoWFiG4" role="66U86">
-          <property role="3HG_t5" value="The functions needed in flight to deliver one parcel." />
+          <property role="1_pRss" value="The functions needed in flight to deliver one parcel." />
         </node>
         <node concept="SPUEF" id="5Y_BWoWFiG5" role="66U86">
           <property role="TrG5h" value="navigate" />
@@ -181,8 +182,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFiGo" role="2h0jOs">
       <property role="TrG5h" value="FunctionAllocation" />
       <node concept="3HG_t4" id="5Y_BWoWFiGp" role="3Z9vGx">
-        <property role="3HG_t5" value="The delivery system holds both views side by side: the functions it performs and the parts it is made of. Each allocate statement links one function to the part that performs it. The function stays where it is, in the action; the part stays where it is, in the drone or the ground station. The allocation is the link between them." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The delivery system holds both views side by side: the functions it performs and the parts it is made of. Each allocate statement links one function to the part that performs it. The function stays where it is, in the action; the part stays where it is, in the drone or the ground station. The allocation is the link between them." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFiGq" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -353,8 +354,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFiHk" role="2h0jOs">
       <property role="TrG5h" value="RefinedAllocation" />
       <node concept="3HG_t4" id="5Y_BWoWFiHl" role="3Z9vGx">
-        <property role="3HG_t5" value="Two steps for a larger model. First, say once what kind of link an allocation is: an allocation def with one end for the function and one for the part that performs it. Second, write the coarse decision first, the delivery is done by the drone, and refine it inside: the allocations in the body say which part of the drone does which step. Name an allocation when you want to refer to it later, for example in a review or from a requirement." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Two steps for a larger model. First, say once what kind of link an allocation is: an allocation def with one end for the function and one for the part that performs it. Second, write the coarse decision first, the delivery is done by the drone, and refine it inside: the allocations in the body say which part of the drone does which step. Name an allocation when you want to refer to it later, for example in a review or from a requirement." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFiHm" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -368,7 +369,7 @@
       <node concept="66VQu" id="5Y_BWoWFiHo" role="3Z9vGx">
         <property role="TrG5h" value="FunctionToComponent" />
         <node concept="3HG_t4" id="5Y_BWoWFiHp" role="3w00ZY">
-          <property role="3HG_t5" value="Assigns a function to the component that performs it: the function end comes first, the component end second." />
+          <property role="1_pRss" value="Assigns a function to the component that performs it: the function end comes first, the component end second." />
         </node>
         <node concept="SPUEF" id="5Y_BWoWFiHq" role="3w00ZY">
           <property role="TrG5h" value="function" />
@@ -577,8 +578,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFiIx" role="2h0jOs">
       <property role="TrG5h" value="InspectionExercise" />
       <node concept="3HG_t4" id="5Y_BWoWFiIy" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The drone gets an inspection payload. The definitions below are given. Complete the InspectionSystem:&#10;1. Allocate takePhotos to the camera and sendImages to the radio.&#10;2. Then write the same as one named allocation of kind FunctionToComponent from inspect to the drone, with the two allocations of step 1 in its body.&#10;Each end is a path that starts at a usage inside InspectionSystem." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The drone gets an inspection payload. The definitions below are given. Complete the InspectionSystem:&#10;1. Allocate takePhotos to the camera and sendImages to the radio.&#10;2. Then write the same as one named allocation of kind FunctionToComponent from inspect to the drone, with the two allocations of step 1 in its body.&#10;Each end is a path that starts at a usage inside InspectionSystem." />
       </node>
       <node concept="66U8D" id="5Y_BWoWFiIz" role="3Z9vGx">
         <property role="TrG5h" value="Inspect" />
@@ -659,8 +660,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFiIU" role="2h0jOs">
       <property role="TrG5h" value="InspectionSolution" />
       <node concept="3HG_t4" id="5Y_BWoWFiIV" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The coarse allocation says that the drone performs the inspection; the two allocations in its body say which part does which step." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. The coarse allocation says that the drone performs the inspection; the two allocations in its body say which part does which step." />
       </node>
       <node concept="66U8D" id="5Y_BWoWFiIW" role="3Z9vGx">
         <property role="TrG5h" value="Inspect" />

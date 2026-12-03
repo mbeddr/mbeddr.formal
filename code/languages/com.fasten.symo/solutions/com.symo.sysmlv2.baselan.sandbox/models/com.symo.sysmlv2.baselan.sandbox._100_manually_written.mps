@@ -2,7 +2,7 @@
 <model ref="r:a1f9689b-c876-4199-b55d-ec3e97a5383c(com.symo.sysmlv2.baselan.sandbox._100_manually_written)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -394,9 +394,7 @@
         <property id="6900243352872429223" name="isExplicitAction" index="1Ctb1y" />
       </concept>
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="8910126785829468666" name="com.symo.sysmlv2.baselan.structure.SysMLv2Expose" flags="ng" index="3IEtzw" />
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
@@ -440,8 +438,8 @@
   <node concept="2h0jOr" id="3kx1GVowZzr">
     <property role="TrG5h" value="_010_simple_parts_and_usages" />
     <node concept="3HG_t4" id="5oZmK$NFhx5" role="2h0jOs">
-      <property role="3HG_t5" value="some single line doc" />
       <property role="TrG5h" value="doc_name" />
+      <property role="1_pRss" value="some single line doc" />
     </node>
     <node concept="1_WVX2" id="5oZmK$Pb1me" role="2h0jOs">
       <property role="TrG5h" value="SafetyRelevance" />
@@ -1098,7 +1096,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="7ij$NeCQ3AV" role="3jh06U">
-        <property role="3HG_t5" value="" />
+        <property role="1_pRss" value="" />
       </node>
     </node>
     <node concept="2hSLRH" id="fNDJb63GgX" role="2h0jOs">
@@ -1424,7 +1422,7 @@
         <property role="TrG5h" value="Duration" />
         <property role="6zCXJ" value="t" />
         <node concept="3HG_t4" id="7PctyxXx$kN" role="3XVScD">
-          <property role="3HG_t5" value="A duration, given in seconds" />
+          <property role="1_pRss" value="A duration, given in seconds" />
         </node>
         <node concept="AsIwX" id="6p3MfvqJBir" role="2Z$kEI">
           <property role="AsIwZ" value="TimeValue" />
@@ -1439,7 +1437,7 @@
       <node concept="0AGBL" id="5wFVtxsNHRw" role="3Z9vGx">
         <property role="TrG5h" value="TrafficLight" />
         <node concept="3HG_t4" id="5wFVtxsNHRx" role="8EhVZ">
-          <property role="3HG_t5" value="The states of a traffic light" />
+          <property role="1_pRss" value="The states of a traffic light" />
         </node>
         <node concept="0AGBM" id="5wFVtxsNHRy" role="8EhVZ">
           <property role="TrG5h" value="red" />
@@ -1448,7 +1446,7 @@
           <property role="TrG5h" value="amber" />
           <property role="6zCXJ" value="a" />
           <node concept="3HG_t4" id="5wFVtxsNHR$" role="8EhU4">
-            <property role="3HG_t5" value="Shown between red and green" />
+            <property role="1_pRss" value="Shown between red and green" />
           </node>
         </node>
         <node concept="0AGBM" id="5wFVtxsNHR_" role="8EhVZ">
@@ -1497,7 +1495,7 @@
           <property role="3bnkR9" value="x + y" />
         </node>
         <node concept="3HG_t4" id="5wFVtxuaT4G" role="66U86">
-          <property role="3HG_t5" value="Adds two lengths" />
+          <property role="1_pRss" value="Adds two lengths" />
         </node>
         <node concept="35c6Nh" id="5wFVtxuaT4H" role="66U86">
           <property role="TrG5h" value="x" />
@@ -1662,38 +1660,38 @@
       <node concept="66U8D" id="5wFVtxwTIGx" role="3Z9vGx">
         <property role="TrG5h" value="Drive" />
         <node concept="3HG_t4" id="5wFVtxwTIGy" role="66U86">
-          <property role="3HG_t5" value="Moves the vehicle along a route" />
+          <property role="1_pRss" value="Moves the vehicle along a route" />
         </node>
       </node>
       <node concept="66U8J" id="5wFVtxwTIGz" role="3Z9vGx">
         <property role="TrG5h" value="EngineStates" />
         <node concept="3HG_t4" id="5wFVtxwTIG$" role="66U86">
-          <property role="3HG_t5" value="On, off and idling" />
+          <property role="1_pRss" value="On, off and idling" />
         </node>
       </node>
       <node concept="66U8_" id="5wFVtxwTIG_" role="3Z9vGx">
         <property role="TrG5h" value="MassLimit" />
         <node concept="3HG_t4" id="5wFVtxwTIGA" role="66U86">
-          <property role="3HG_t5" value="The vehicle stays below the permitted mass" />
+          <property role="1_pRss" value="The vehicle stays below the permitted mass" />
         </node>
       </node>
       <node concept="66VRr" id="5wFVtxwTIGB" role="3Z9vGx">
         <property role="TrG5h" value="MaxMass" />
         <property role="6zCXJ" value="R1" />
         <node concept="3HG_t4" id="5wFVtxwTIGC" role="66U86">
-          <property role="3HG_t5" value="The vehicle mass shall not exceed 2000 kg" />
+          <property role="1_pRss" value="The vehicle mass shall not exceed 2000 kg" />
         </node>
       </node>
       <node concept="66VRh" id="5wFVtxwTIGD" role="3Z9vGx">
         <property role="TrG5h" value="Safety" />
         <node concept="3HG_t4" id="5wFVtxwTIGE" role="66U86">
-          <property role="3HG_t5" value="Occupant safety" />
+          <property role="1_pRss" value="Occupant safety" />
         </node>
       </node>
       <node concept="66VR4" id="5wFVtxwTIGF" role="3Z9vGx">
         <property role="TrG5h" value="Evaluation" />
         <node concept="3HG_t4" id="5wFVtxwTIGG" role="66U86">
-          <property role="3HG_t5" value="Generic evaluation case" />
+          <property role="1_pRss" value="Generic evaluation case" />
         </node>
       </node>
       <node concept="66VRU" id="5wFVtxwTIGH" role="3Z9vGx">
@@ -1706,31 +1704,31 @@
           </node>
         </node>
         <node concept="3HG_t4" id="5wFVtxwTIGJ" role="66U86">
-          <property role="3HG_t5" value="Estimates fuel consumption" />
+          <property role="1_pRss" value="Estimates fuel consumption" />
         </node>
       </node>
       <node concept="66VRK" id="5wFVtxwTIGK" role="3Z9vGx">
         <property role="TrG5h" value="MassCheck" />
         <node concept="3HG_t4" id="5wFVtxwTIGL" role="66U86">
-          <property role="3HG_t5" value="Weighs the vehicle" />
+          <property role="1_pRss" value="Weighs the vehicle" />
         </node>
       </node>
       <node concept="66VRQ" id="5wFVtxwTIGM" role="3Z9vGx">
         <property role="TrG5h" value="Commute" />
         <node concept="3HG_t4" id="5wFVtxwTIGN" role="66U86">
-          <property role="3HG_t5" value="Drive to work and back" />
+          <property role="1_pRss" value="Drive to work and back" />
         </node>
       </node>
       <node concept="66VRG" id="5wFVtxwTIGO" role="3Z9vGx">
         <property role="TrG5h" value="VehicleView" />
         <node concept="3HG_t4" id="5wFVtxwTIGP" role="3w00ZY">
-          <property role="3HG_t5" value="Shows the vehicle structure" />
+          <property role="1_pRss" value="Shows the vehicle structure" />
         </node>
       </node>
       <node concept="66VRy" id="5wFVtxwTIGQ" role="3Z9vGx">
         <property role="TrG5h" value="MaintenanceView" />
         <node concept="3HG_t4" id="5wFVtxwTIGR" role="66U86">
-          <property role="3HG_t5" value="Concerns of the maintainer" />
+          <property role="1_pRss" value="Concerns of the maintainer" />
         </node>
       </node>
       <node concept="66VQo" id="5wFVtxwTIGS" role="3Z9vGx">
@@ -1739,7 +1737,7 @@
       <node concept="66VQu" id="5wFVtxwTIGT" role="3Z9vGx">
         <property role="TrG5h" value="EngineAllocation" />
         <node concept="3HG_t4" id="5wFVtxwTIGU" role="3w00ZY">
-          <property role="3HG_t5" value="Allocates functions to hardware" />
+          <property role="1_pRss" value="Allocates functions to hardware" />
         </node>
       </node>
       <node concept="66VRr" id="5wFVtxwTIGV" role="3Z9vGx">
@@ -1809,7 +1807,7 @@
           </node>
         </node>
         <node concept="3HG_t4" id="5wFVtxyeiX$" role="SPUDs">
-          <property role="3HG_t5" value="Moves the vehicle along a route" />
+          <property role="1_pRss" value="Moves the vehicle along a route" />
         </node>
       </node>
       <node concept="SPUEG" id="5wFVtxyeiX_" role="3Z9vGx">
@@ -1822,7 +1820,7 @@
           </node>
         </node>
         <node concept="3HG_t4" id="5wFVtxyeiXB" role="SPUDs">
-          <property role="3HG_t5" value="On, off and idling" />
+          <property role="1_pRss" value="On, off and idling" />
         </node>
       </node>
       <node concept="SPUEH" id="5wFVtxyeiXC" role="3Z9vGx">
@@ -1836,7 +1834,7 @@
           </node>
         </node>
         <node concept="3HG_t4" id="5wFVtxyeiXE" role="SPUDs">
-          <property role="3HG_t5" value="The vehicle mass shall not exceed 2000 kg" />
+          <property role="1_pRss" value="The vehicle mass shall not exceed 2000 kg" />
         </node>
       </node>
       <node concept="SPUEI" id="5wFVtxyeiXF" role="3Z9vGx">
@@ -1869,7 +1867,7 @@
           </node>
         </node>
         <node concept="3HG_t4" id="5wFVtxyeiXL" role="SPUDs">
-          <property role="3HG_t5" value="Estimates fuel consumption" />
+          <property role="1_pRss" value="Estimates fuel consumption" />
         </node>
       </node>
       <node concept="SPUEx" id="5wFVtxyeiXM" role="3Z9vGx">
@@ -2108,7 +2106,7 @@
             </node>
           </node>
           <node concept="3HG_t4" id="6jBzJlwGYn_" role="SPUDs">
-            <property role="3HG_t5" value="Tracks whether the vehicle moves" />
+            <property role="1_pRss" value="Tracks whether the vehicle moves" />
           </node>
         </node>
         <node concept="SPUE$" id="6jBzJlwGYnA" role="66U86">
@@ -4093,7 +4091,7 @@
         </node>
       </node>
       <node concept="3HG_t4" id="3Igz0sWmdJH" role="3Z9vGx">
-        <property role="3HG_t5" value="Part B of the tutorial: requirements for the delivery drone." />
+        <property role="1_pRss" value="Part B of the tutorial: requirements for the delivery drone." />
       </node>
       <node concept="3ZUotO" id="3Igz0sWmdJI" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -4128,7 +4126,7 @@
         <property role="TrG5h" value="MaxTakeOffMass" />
         <property role="6zCXJ" value="R" />
         <node concept="3HG_t4" id="3Igz0sWmdJW" role="66U86">
-          <property role="3HG_t5" value="The drone shall not exceed its maximum take-off mass." />
+          <property role="1_pRss" value="The drone shall not exceed its maximum take-off mass." />
         </node>
         <node concept="38pZY" id="3Igz0sWmdJX" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -4162,7 +4160,7 @@
       <node concept="66VRr" id="3Igz0sWmdKa" role="3Z9vGx">
         <property role="TrG5h" value="MinFlightTime" />
         <node concept="3HG_t4" id="3Igz0sWmdKb" role="66U86">
-          <property role="3HG_t5" value="The drone shall be able to fly at least the required time." />
+          <property role="1_pRss" value="The drone shall be able to fly at least the required time." />
         </node>
         <node concept="38pZY" id="3Igz0sWmdKc" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -4204,7 +4202,7 @@
           </node>
         </node>
         <node concept="3HG_t4" id="3Igz0sWmdKu" role="SPUDs">
-          <property role="3HG_t5" value="Take-off mass shall not exceed 25 kg." />
+          <property role="1_pRss" value="Take-off mass shall not exceed 25 kg." />
         </node>
         <node concept="8EhU9" id="3Igz0sWmdKv" role="SPUDs">
           <property role="TrG5h" value="massLimit" />
@@ -4224,7 +4222,7 @@
         <property role="TrG5h" value="deliveryMission" />
         <property role="6zCXJ" value="R2" />
         <node concept="3HG_t4" id="3Igz0sWmdKz" role="SPUDs">
-          <property role="3HG_t5" value="The drone shall deliver a parcel within the mission limits." />
+          <property role="1_pRss" value="The drone shall deliver a parcel within the mission limits." />
         </node>
         <node concept="SPUEH" id="3Igz0sWmdK$" role="SPUDs">
           <property role="TrG5h" value="flightTime" />
@@ -4237,14 +4235,14 @@
             </node>
           </node>
           <node concept="3HG_t4" id="3Igz0sWmdKD" role="SPUDs">
-            <property role="3HG_t5" value="Flight time shall be at least 30 minutes." />
+            <property role="1_pRss" value="Flight time shall be at least 30 minutes." />
           </node>
         </node>
         <node concept="SPUEH" id="3Igz0sWmdKE" role="SPUDs">
           <property role="TrG5h" value="range" />
           <property role="6zCXJ" value="R2.2" />
           <node concept="3HG_t4" id="3Igz0sWmdKF" role="SPUDs">
-            <property role="3HG_t5" value="The drone shall fly at least 10 km." />
+            <property role="1_pRss" value="The drone shall fly at least 10 km." />
           </node>
         </node>
       </node>
@@ -4279,7 +4277,7 @@
       <node concept="SPUEH" id="3Igz0sWmr_4" role="3Z9vGx">
         <property role="TrG5h" value="r1" />
         <node concept="3HG_t4" id="3Igz0sWmr_5" role="SPUDs">
-          <property role="3HG_t5" value="Package-level requirement." />
+          <property role="1_pRss" value="Package-level requirement." />
         </node>
       </node>
       <node concept="8GF0z" id="3Igz0sWmr_6" role="3Z9vGx">
@@ -4476,7 +4474,7 @@
           <property role="1_pRss" value="Retain this source dependency for traceability." />
         </node>
         <node concept="3HG_t4" id="7IB8hEmItz4" role="3JEBcD">
-          <property role="3HG_t5" value="The view exposes selected members from the imported package." />
+          <property role="1_pRss" value="The view exposes selected members from the imported package." />
         </node>
       </node>
       <node concept="3Z0THl" id="7IB8hEmItz5" role="3Z9vGx">
@@ -5960,8 +5958,8 @@
     <node concept="3Z9vzX" id="27CACigNYbu" role="2h0jOs">
       <property role="TrG5h" value="DroneMotorBench" />
       <node concept="3HG_t4" id="27CACigNYbv" role="3Z9vGx">
-        <property role="3HG_t5" value="A drone motor bench checks an installed motor and a replacement motor, then reads a short RPM test profile.&#10;(1200, 1800, 2400) constructs an ordered sequence. () is empty; (1800,) explicitly constructs a singleton. Nested sequence elements concatenate their values, so ((1200, 1800), 2400) has three values.&#10;1 .. 3 includes both integer bounds; 3 .. 1 is empty. Sequence indices start at one. Indexing returns zero or one value, so its result usages below have multiplicity [0..1]. An index past the end gives no value.&#10;The first loop infers Motor as the common type of the installed and replacement motors, allowing motor.ratedPower. The range loop infers Integer for sampleNumber and uses it as an index. The final loop visits at most one motor because its iterable is an index expression.&#10;These are modeling examples; the sandbox does not execute the inspection or evaluate the profile." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="A drone motor bench checks an installed motor and a replacement motor, then reads a short RPM test profile.&#10;(1200, 1800, 2400) constructs an ordered sequence. () is empty; (1800,) explicitly constructs a singleton. Nested sequence elements concatenate their values, so ((1200, 1800), 2400) has three values.&#10;1 .. 3 includes both integer bounds; 3 .. 1 is empty. Sequence indices start at one. Indexing returns zero or one value, so its result usages below have multiplicity [0..1]. An index past the end gives no value.&#10;The first loop infers Motor as the common type of the installed and replacement motors, allowing motor.ratedPower. The range loop infers Integer for sampleNumber and uses it as an index. The final loop visits at most one motor because its iterable is an index expression.&#10;These are modeling examples; the sandbox does not execute the inspection or evaluate the profile." />
       </node>
       <node concept="3ZUotO" id="27CACigNYbw" role="3Z9vGx">
         <property role="TrG5h" value="Motor" />
@@ -6469,8 +6467,8 @@
     <node concept="3Z9vzX" id="zudXjQaktQ" role="2h0jOs">
       <property role="TrG5h" value="DroneMotorInventory" />
       <node concept="3HG_t4" id="zudXjQaktR" role="3Z9vGx">
-        <property role="3HG_t5" value="Count a drone's installed motors and inspect their positions. The private import makes size and isEmpty available as unqualified calculation names.&#10;drone.motors-&gt;size() supplies drone.motors as the first argument; SequenceFunctions::size(drone.motors) writes that same argument explicitly. size has a single Natural result, and isEmpty has a single Boolean result. An optional indexed value can be the input of isEmpty too.&#10;The range loop uses the count as its inclusive upper bound. The when accept describes waiting until no motors remain installed. The literal profiles illustrate a three-value sequence and an empty sequence; their sizes are three and zero respectively. The sandbox models these expressions without executing them." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="Count a drone's installed motors and inspect their positions. The private import makes size and isEmpty available as unqualified calculation names.&#10;drone.motors-&gt;size() supplies drone.motors as the first argument; SequenceFunctions::size(drone.motors) writes that same argument explicitly. size has a single Natural result, and isEmpty has a single Boolean result. An optional indexed value can be the input of isEmpty too.&#10;The range loop uses the count as its inclusive upper bound. The when accept describes waiting until no motors remain installed. The literal profiles illustrate a three-value sequence and an empty sequence; their sizes are three and zero respectively. The sandbox models these expressions without executing them." />
       </node>
       <node concept="3Z0THl" id="zudXjQaktS" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
@@ -6905,8 +6903,8 @@
     <node concept="3Z9vzX" id="1xZ6N05Ctvz" role="2h0jOs">
       <property role="TrG5h" value="DroneInlineBodies" />
       <node concept="3HG_t4" id="1xZ6N05Ctv$" role="3Z9vGx">
-        <property role="3HG_t5" value="Inline expression bodies are callable values. EvaluateAvailability and EvaluateDemand declare ordinary calculation-usage input parameters with their own signatures and invoke them on a motor. Their inline arguments use the same parameter, declaration and result concepts as calculations.&#10;The explicit body declares its motor type. The other bodies infer candidate : Motor from the enclosing callback signature. The demand body introduces a local intermediate value; the bounded check captures powerLimit from the surrounding package. In the nested check, the inner candidate refers to the backup motor and shadows the outer candidate.&#10;The model describes these calls and checks their signatures; baselan does not execute the calculations. Standard select and collect operations will reuse this body support in the next increment." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="Inline expression bodies are callable values. EvaluateAvailability and EvaluateDemand declare ordinary calculation-usage input parameters with their own signatures and invoke them on a motor. Their inline arguments use the same parameter, declaration and result concepts as calculations.&#10;The explicit body declares its motor type. The other bodies infer candidate : Motor from the enclosing callback signature. The demand body introduces a local intermediate value; the bounded check captures powerLimit from the surrounding package. In the nested check, the inner candidate refers to the backup motor and shadows the outer candidate.&#10;The model describes these calls and checks their signatures; baselan does not execute the calculations. Standard select and collect operations will reuse this body support in the next increment." />
       </node>
       <node concept="3ZUotO" id="1xZ6N05Ctv_" role="3Z9vGx">
         <property role="TrG5h" value="Motor" />
@@ -7463,8 +7461,8 @@
     <node concept="3Z9vzX" id="1xZ6N06rS6X" role="2h0jOs">
       <property role="TrG5h" value="DroneSelectCollect" />
       <node concept="3HG_t4" id="1xZ6N06rS6Y" role="3Z9vGx">
-        <property role="3HG_t5" value="select retains the motors whose predicate is true; collect maps every input motor to the values returned by its body. Each untyped motor input is inferred as Motor from the receiver. The first predicate captures powerLimit from the package; the local-sample mapper introduces a body-local value.&#10;The dot-question and dot examples are the standard shorthand forms of select and collect. Mapping backup[0..1] flattens the optional backup motor values into one result sequence, whose members can be referenced directly. InspectAvailable shows that a for variable over a selection keeps the Motor type.&#10;With at most four source motors, a selection has 0..4 results. Mapping one ratedPower per motor has 0..4 results; mapping two samples per motor has 0..8. The empty source produces no mapped values. Baselan checks these bounds and callable signatures; it does not execute these expressions." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="select retains the motors whose predicate is true; collect maps every input motor to the values returned by its body. Each untyped motor input is inferred as Motor from the receiver. The first predicate captures powerLimit from the package; the local-sample mapper introduces a body-local value.&#10;The dot-question and dot examples are the standard shorthand forms of select and collect. Mapping backup[0..1] flattens the optional backup motor values into one result sequence, whose members can be referenced directly. InspectAvailable shows that a for variable over a selection keeps the Motor type.&#10;With at most four source motors, a selection has 0..4 results. Mapping one ratedPower per motor has 0..4 results; mapping two samples per motor has 0..8. The empty source produces no mapped values. Baselan checks these bounds and callable signatures; it does not execute these expressions." />
       </node>
       <node concept="3Z0THl" id="1xZ6N06rS6Z" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
@@ -8152,8 +8150,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N08SJRS" role="3Z9vGx">
-        <property role="3HG_t5" value="Three active drone motors have recorded power samples of 120, 80 and 100 watts. Every numeric value here is a Real sample in watts. Standard RealFunctions::sum accepts the collection and declares a single Real result; the predicted total is 300.0. Its empty-input default is 0.0. Qualified and receiver calls denote the same standard operation. These models expose signatures and static result information; baselan does not execute the calculations." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="Three active drone motors have recorded power samples of 120, 80 and 100 watts. Every numeric value here is a Real sample in watts. Standard RealFunctions::sum accepts the collection and declares a single Real result; the predicted total is 300.0. Its empty-input default is 0.0. Qualified and receiver calls denote the same standard operation. These models expose signatures and static result information; baselan does not execute the calculations." />
       </node>
       <node concept="8EhU9" id="1xZ6N08SJRT" role="3Z9vGx">
         <property role="TrG5h" value="activeMotorPower" />
@@ -8290,8 +8288,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1xZ6N08SJT1" role="3Z9vGx">
-        <property role="3HG_t5" value="The inline body combines an accumulated numeric power and the next sample. Both inputs are inferred as Real. AddPower names the same combination with explicitly typed inputs, and CombinePower aliases that calculation. The standard named RealFunctions::'+' is another reducer. Each named callback is a callable reference, not an invocation performed when it is supplied.&#10;&#10;For the three supplied samples, the predicted result is 300.0 W. Empty reduction produces no value, whereas standard sum returns 0.0. A reduction over a possibly empty source therefore has a 0..1 result in these single-reducer examples. The standard general reducer signature remains 0..*. No seed input or stored syntax flag is added.&#10;&#10;To enter a named callback in a receiver call's argument slot, choose function reference and complete its calculation name. The editor and TextGen derive the trailing callable notation from the call structure. The examples describe computations; they do not execute them." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="The inline body combines an accumulated numeric power and the next sample. Both inputs are inferred as Real. AddPower names the same combination with explicitly typed inputs, and CombinePower aliases that calculation. The standard named RealFunctions::'+' is another reducer. Each named callback is a callable reference, not an invocation performed when it is supplied.&#10;&#10;For the three supplied samples, the predicted result is 300.0 W. Empty reduction produces no value, whereas standard sum returns 0.0. A reduction over a possibly empty source therefore has a 0..1 result in these single-reducer examples. The standard general reducer signature remains 0..*. No seed input or stored syntax flag is added.&#10;&#10;To enter a named callback in a receiver call's argument slot, choose function reference and complete its calculation name. The editor and TextGen derive the trailing callable notation from the call structure. The examples describe computations; they do not execute them." />
       </node>
       <node concept="8EhU9" id="1xZ6N08SJT2" role="3Z9vGx">
         <property role="TrG5h" value="activeMotorPower" />
@@ -8647,8 +8645,8 @@
     <node concept="3Z9vzX" id="1xZ6N0aNhzU" role="2h0jOs">
       <property role="TrG5h" value="DroneArithmetic" />
       <node concept="3HG_t4" id="1xZ6N0aNhzV" role="3Z9vGx">
-        <property role="3HG_t5" value="Scalar calculations for a drone design review. Mass samples are in kilograms, motor power samples in watts, and altitude corrections in metres. The examples describe expressions; baselan does not execute them.&#10;&#10;Read maximumMass - emptyMass as the remaining payload allowance, motorPower * motorCount as the combined motor demand, and 7 / 4 as a Rational result. Remainder rotates a zero-based motor index; powers describe a quadratic scaling factor. Unary minus reverses an altitude correction. Use explicit parentheses when grouping differs from the standard precedence. Arithmetic over unit-bearing quantities is outside this scalar example." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="Scalar calculations for a drone design review. Mass samples are in kilograms, motor power samples in watts, and altitude corrections in metres. The examples describe expressions; baselan does not execute them.&#10;&#10;Read maximumMass - emptyMass as the remaining payload allowance, motorPower * motorCount as the combined motor demand, and 7 / 4 as a Rational result. Remainder rotates a zero-based motor index; powers describe a quadratic scaling factor. Unary minus reverses an altitude correction. Use explicit parentheses when grouping differs from the standard precedence. Arithmetic over unit-bearing quantities is outside this scalar example." />
       </node>
       <node concept="8EhU9" id="1xZ6N0aNhzW" role="3Z9vGx">
         <property role="TrG5h" value="maximumMass" />
@@ -8870,8 +8868,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="VFfRM1z47K" role="3Z9vGx">
-        <property role="3HG_t5" value="Collection-wide conditions for a drone ground check. frontMotor is available and rearMotor is unavailable, so allAvailable denotes false and anyAvailable denotes true. Both operations return one Boolean; they do not return selected motor references.&#10;&#10;Read motors-&gt;forAll { in motor; motor.available } as every motor satisfies the condition, and exists as at least one motor satisfies it. Each untyped input follows the collection element type and is local to its body. The ordinary call, alias and named predicate express the same checks through reusable call machinery.&#10;&#10;For an empty collection, forAll is true and exists is false. Thus allAvailable alone does not establish that any motor is installed. requireAvailableMotors combines both checks to avoid accepting an empty installation. Compare an empty source, all available motors, and a mixture of available and unavailable motors by hand. This sandbox does not execute the predicates or authorize flight." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="Collection-wide conditions for a drone ground check. frontMotor is available and rearMotor is unavailable, so allAvailable denotes false and anyAvailable denotes true. Both operations return one Boolean; they do not return selected motor references.&#10;&#10;Read motors-&gt;forAll { in motor; motor.available } as every motor satisfies the condition, and exists as at least one motor satisfies it. Each untyped input follows the collection element type and is local to its body. The ordinary call, alias and named predicate express the same checks through reusable call machinery.&#10;&#10;For an empty collection, forAll is true and exists is false. Thus allAvailable alone does not establish that any motor is installed. requireAvailableMotors combines both checks to avoid accepting an empty installation. Compare an empty source, all available motors, and a mixture of available and unavailable motors by hand. This sandbox does not execute the predicates or authorize flight." />
       </node>
       <node concept="3ZUotO" id="VFfRM1z47L" role="3Z9vGx">
         <property role="TrG5h" value="Motor" />
@@ -9386,8 +9384,8 @@
     <node concept="3Z9vzX" id="VFfRM3PJbj" role="2h0jOs">
       <property role="TrG5h" value="DroneConditionalReserve" />
       <node concept="3HG_t4" id="VFfRM3PJbk" role="3Z9vGx">
-        <property role="3HG_t5" value="F1 language support: conditional reserves, quantities and nested range calculations. ChooseReserve returns 600 seconds for a high-reserve mission and 300 seconds otherwise. Its condition is one Boolean; both alternatives produce a DurationValue.&#10;&#10;MissionRange invokes ChooseReserve inside its usableTime expression, subtracts that duration from flightTime, and multiplies speed by usableTime to obtain a LengthValue. At 15 m/s and 1500 seconds, the nominal reserve gives 18000 m; the high reserve gives 13500 m. The unit expression metre / second denotes a measurement reference, not a division of measured distances and durations.&#10;&#10;The component masses total 2.3 kg; adding the separate 0.4 kg parcel gives 2.7 kg. These are native quantity literals and arithmetic expressions, preserving their quantity kinds. Read the generated notation and inspect completion and reference targets. The model describes the calculations; the sandbox does not evaluate them. Supported quantity inference covers mass, duration, length and speed; other dimensions remain conservative." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="F1 language support: conditional reserves, quantities and nested range calculations. ChooseReserve returns 600 seconds for a high-reserve mission and 300 seconds otherwise. Its condition is one Boolean; both alternatives produce a DurationValue.&#10;&#10;MissionRange invokes ChooseReserve inside its usableTime expression, subtracts that duration from flightTime, and multiplies speed by usableTime to obtain a LengthValue. At 15 m/s and 1500 seconds, the nominal reserve gives 18000 m; the high reserve gives 13500 m. The unit expression metre / second denotes a measurement reference, not a division of measured distances and durations.&#10;&#10;The component masses total 2.3 kg; adding the separate 0.4 kg parcel gives 2.7 kg. These are native quantity literals and arithmetic expressions, preserving their quantity kinds. Read the generated notation and inspect completion and reference targets. The model describes the calculations; the sandbox does not evaluate them. Supported quantity inference covers mass, duration, length and speed; other dimensions remain conservative." />
       </node>
       <node concept="4Zb4U" id="VFfRM3PJbl" role="3Z9vGx">
         <property role="TrG5h" value="ChooseReserve" />
@@ -9836,8 +9834,8 @@
     <node concept="3Z9vzX" id="VFfRM5PgmH" role="2h0jOs">
       <property role="TrG5h" value="DroneLifecycle" />
       <node concept="3HG_t4" id="VFfRM5PgmI" role="3Z9vGx">
-        <property role="3HG_t5" value="An individual aircraft and temporal portions of its lifetime. DeliveryDrone is reusable; individual part def Drone17 represents the lifetime of one identifiable aircraft. aircraft is explicitly individual and is typed by Drone17. deliveryRecord is implicitly individual because its definition Delivery42 is individual.&#10;&#10;readyOnPad is a snapshot of aircraft: a portion at one instant. deliveryFlight is a time slice: a portion over an interval. touchdown is a nested snapshot within that flight. These are portions of the same aircraft, not additional owned aircraft. Their omitted types follow the containing occurrence, so charge can be redefined without declaring another drone type. charge is an illustrative integer percentage: 95 on the pad and 25 at touchdown. The flight slice leaves charge unconstrained, allowing it to differ at its snapshots. These bindings are illustrative descriptions; no battery dynamics or timeline is executed.&#10;&#10;The separate Delivery definition shows generic occurrence syntax. The importer accepts individual def, individual, timeslice and snapshot shorthand and normalizes it to explicit occurrence keywords. The editor uses the explicit forms. To add a modifier, type individual, snapshot or timeslice at the left of the occurrence keyword and complete. A temporal portion must be nested in an occurrence; an explicitly individual usage needs one individual definition. Multiple distinct individual types are rejected; an alias to the same definition does not create another identity.&#10;&#10;This sandbox demonstrates modeling, reference scope and validation. It does not construct the full KerML Occurrences library closure or execute time." />
         <property role="TrG5h" value="overview" />
+        <property role="1_pRss" value="An individual aircraft and temporal portions of its lifetime. DeliveryDrone is reusable; individual part def Drone17 represents the lifetime of one identifiable aircraft. aircraft is explicitly individual and is typed by Drone17. deliveryRecord is implicitly individual because its definition Delivery42 is individual.&#10;&#10;readyOnPad is a snapshot of aircraft: a portion at one instant. deliveryFlight is a time slice: a portion over an interval. touchdown is a nested snapshot within that flight. These are portions of the same aircraft, not additional owned aircraft. Their omitted types follow the containing occurrence, so charge can be redefined without declaring another drone type. charge is an illustrative integer percentage: 95 on the pad and 25 at touchdown. The flight slice leaves charge unconstrained, allowing it to differ at its snapshots. These bindings are illustrative descriptions; no battery dynamics or timeline is executed.&#10;&#10;The separate Delivery definition shows generic occurrence syntax. The importer accepts individual def, individual, timeslice and snapshot shorthand and normalizes it to explicit occurrence keywords. The editor uses the explicit forms. To add a modifier, type individual, snapshot or timeslice at the left of the occurrence keyword and complete. A temporal portion must be nested in an occurrence; an explicitly individual usage needs one individual definition. Multiple distinct individual types are rejected; an alias to the same definition does not create another identity.&#10;&#10;This sandbox demonstrates modeling, reference scope and validation. It does not construct the full KerML Occurrences library closure or execute time." />
       </node>
       <node concept="3ZUotO" id="VFfRM5PgmJ" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryDrone" />

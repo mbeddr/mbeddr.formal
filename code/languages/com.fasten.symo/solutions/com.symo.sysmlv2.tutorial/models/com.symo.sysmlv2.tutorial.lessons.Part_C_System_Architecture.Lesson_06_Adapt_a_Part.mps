@@ -2,7 +2,7 @@
 <model ref="r:0f879c24-5668-4904-a1f0-e18937fcb9e9(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_06_Adapt_a_Part)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -87,12 +87,13 @@
         <child id="7140692429570900092" name="specializes" index="3xZtmi" />
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -111,8 +112,8 @@
   <node concept="2h0jOr" id="6p3MfvoQTVe">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="6p3MfvoQTVf" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 6 - Adapt a part: redefinition (about 30 minutes)&#10;Goal: change a feature that a variant inherits - give it a value, or make it more specific - for all parts of a definition, or for a single part of the drone.&#10;You will learn:&#10;- redefinition: attribute mass :&gt;&gt; mass = 0.08 [kg] - read ':&gt;&gt;' as 'replaces'; the variant keeps the inherited feature, but with its own value or type&#10;- the short form: attribute :&gt;&gt; mass = 0.08 [kg] - without a new name the redefinition keeps the inherited name&#10;- narrowing a type: port commandIn : FastCommandPort :&gt;&gt; commandIn - the new type must be the inherited type or a specialization of it&#10;- adapting a single part: part frontMotor : BrushlessMotor { attribute :&gt;&gt; mass = 0.06 [kg]; } changes only this motor, without a new part def&#10;Common mistakes:&#10;- redefining with an unrelated type: port commandIn : TelemetryPort :&gt;&gt; commandIn is reported as &quot;[redefinition-type] 'commandIn' is redefined with type TelemetryPort, but the redefined feature is typed by MotorCommandPort; a redefinition may only narrow the type&quot;&#10;- redefining with another kind of feature: part mass : Rotor :&gt;&gt; mass is reported as &quot;[redefinition-kind] part cannot redefine attribute 'mass'&quot;&#10;- redefining something that is not inherited: the name after ':&gt;&gt;' does not resolve&#10;- writing attribute mass again without ':&gt;&gt;': this adds a second feature next to the inherited one instead of replacing it&#10;Roots in this model:&#10;_020_set_values - each motor variant gives the inherited mass its own value&#10;_030_narrow_types - a racing motor with a faster command port and a carbon rotor&#10;_040_adapt_one_part - two motors of the same variant, adapted in the drone itself&#10;_050_exercise - your turn: adapt a battery family&#10;_060_exercise_solution - one possible solution&#10;Next lesson: C7, describe subsets of a collection; then C8, organize a larger model with packages and libraries." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 6 - Adapt a part: redefinition (about 30 minutes)&#10;Goal: change a feature that a variant inherits - give it a value, or make it more specific - for all parts of a definition, or for a single part of the drone.&#10;You will learn:&#10;- redefinition: attribute mass :&gt;&gt; mass = 0.08 [kg] - read ':&gt;&gt;' as 'replaces'; the variant keeps the inherited feature, but with its own value or type&#10;- the short form: attribute :&gt;&gt; mass = 0.08 [kg] - without a new name the redefinition keeps the inherited name&#10;- narrowing a type: port commandIn : FastCommandPort :&gt;&gt; commandIn - the new type must be the inherited type or a specialization of it&#10;- adapting a single part: part frontMotor : BrushlessMotor { attribute :&gt;&gt; mass = 0.06 [kg]; } changes only this motor, without a new part def&#10;Common mistakes:&#10;- redefining with an unrelated type: port commandIn : TelemetryPort :&gt;&gt; commandIn is reported as &quot;[redefinition-type] 'commandIn' is redefined with type TelemetryPort, but the redefined feature is typed by MotorCommandPort; a redefinition may only narrow the type&quot;&#10;- redefining with another kind of feature: part mass : Rotor :&gt;&gt; mass is reported as &quot;[redefinition-kind] part cannot redefine attribute 'mass'&quot;&#10;- redefining something that is not inherited: the name after ':&gt;&gt;' does not resolve&#10;- writing attribute mass again without ':&gt;&gt;': this adds a second feature next to the inherited one instead of replacing it&#10;Roots in this model:&#10;_020_set_values - each motor variant gives the inherited mass its own value&#10;_030_narrow_types - a racing motor with a faster command port and a carbon rotor&#10;_040_adapt_one_part - two motors of the same variant, adapted in the drone itself&#10;_050_exercise - your turn: adapt a battery family&#10;_060_exercise_solution - one possible solution&#10;Next lesson: C7, describe subsets of a collection; then C8, organize a larger model with packages and libraries." />
     </node>
   </node>
   <node concept="2h0jOr" id="6p3MfvoQTVg">
@@ -120,8 +121,8 @@
     <node concept="3Z9vzX" id="6p3MfvoQUbH" role="2h0jOs">
       <property role="TrG5h" value="SetValues" />
       <node concept="3HG_t4" id="6p3MfvoQUbI" role="3Z9vGx">
-        <property role="3HG_t5" value="Motor declares that every motor has a mass, but not how heavy it is: that differs per variant. Each variant redefines the inherited mass and gives it a value. BrushlessMotor uses the long form with a name, CoaxialMotor the short form without one - both replace the same inherited feature." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Motor declares that every motor has a mass, but not how heavy it is: that differs per variant. Each variant redefines the inherited mass and gives it a value. BrushlessMotor uses the long form with a name, CoaxialMotor the short form without one - both replace the same inherited feature." />
       </node>
       <node concept="3Z0THl" id="6p3MfvoQUbJ" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -144,13 +145,13 @@
       <node concept="3w00Z_" id="6p3MfvoQUbP" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommand" />
         <node concept="3HG_t4" id="6p3MfvoQUbQ" role="3w00ZY">
-          <property role="3HG_t5" value="A command to a motor: how fast it shall turn." />
+          <property role="1_pRss" value="A command to a motor: how fast it shall turn." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoQUbR" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommandPort" />
         <node concept="3HG_t4" id="6p3MfvoQUbS" role="3xZtmj">
-          <property role="3HG_t5" value="Receives a motor command." />
+          <property role="1_pRss" value="Receives a motor command." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQUbT" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -167,13 +168,13 @@
       <node concept="3ZUotO" id="6p3MfvoQUbY" role="3Z9vGx">
         <property role="TrG5h" value="SpeedController" />
         <node concept="3HG_t4" id="6p3MfvoQUbZ" role="3w00ZY">
-          <property role="3HG_t5" value="Drives a brushless motor." />
+          <property role="1_pRss" value="Drives a brushless motor." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoQUc0" role="3Z9vGx">
         <property role="TrG5h" value="Rotor" />
         <node concept="3HG_t4" id="6p3MfvoQUc1" role="3w00ZY">
-          <property role="3HG_t5" value="One propeller with its hub." />
+          <property role="1_pRss" value="One propeller with its hub." />
         </node>
       </node>
       <node concept="2h0jOo" id="6p3MfvoQUc2" role="3Z9vGx" />
@@ -181,7 +182,7 @@
         <property role="TrG5h" value="Motor" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoQUc4" role="3w00ZY">
-          <property role="3HG_t5" value="What every motor of the drone has: a mass and a port for its commands." />
+          <property role="1_pRss" value="What every motor of the drone has: a mass and a port for its commands." />
         </node>
         <node concept="8EhU9" id="6p3MfvoQUc5" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -210,7 +211,7 @@
       <node concept="3ZUotO" id="6p3MfvoQUcg" role="3Z9vGx">
         <property role="TrG5h" value="BrushlessMotor" />
         <node concept="3HG_t4" id="6p3MfvoQUch" role="3w00ZY">
-          <property role="3HG_t5" value="Weighs 80 g." />
+          <property role="1_pRss" value="Weighs 80 g." />
         </node>
         <node concept="8GF0z" id="6p3MfvoQUci" role="3w00ZY">
           <property role="TrG5h" value="esc" />
@@ -259,7 +260,7 @@
       <node concept="3ZUotO" id="6p3MfvoQUcs" role="3Z9vGx">
         <property role="TrG5h" value="CoaxialMotor" />
         <node concept="3HG_t4" id="6p3MfvoQUct" role="3w00ZY">
-          <property role="3HG_t5" value="Two rotors on one axis, 120 g." />
+          <property role="1_pRss" value="Two rotors on one axis, 120 g." />
         </node>
         <node concept="8GF0z" id="6p3MfvoQUcu" role="3w00ZY">
           <property role="TrG5h" value="rotors" />
@@ -315,8 +316,8 @@
     <node concept="3Z9vzX" id="6p3MfvoQU5z" role="2h0jOs">
       <property role="TrG5h" value="NarrowTypes" />
       <node concept="3HG_t4" id="6p3MfvoQU5$" role="3Z9vGx">
-        <property role="3HG_t5" value="A racing motor accepts faster commands and carries a lighter rotor. It does not add a second port or a second rotor; it redefines the inherited ones with more specific types. FastCommandPort is a kind of MotorCommandPort and CarbonRotor a kind of Rotor, so everything that works with a Motor still works with a RacingMotor: a flight controller that sends a MotorCommand can still be connected to its command port." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A racing motor accepts faster commands and carries a lighter rotor. It does not add a second port or a second rotor; it redefines the inherited ones with more specific types. FastCommandPort is a kind of MotorCommandPort and CarbonRotor a kind of Rotor, so everything that works with a Motor still works with a RacingMotor: a flight controller that sends a MotorCommand can still be connected to its command port." />
       </node>
       <node concept="3Z0THl" id="6p3MfvoQU5_" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -339,13 +340,13 @@
       <node concept="3w00Z_" id="6p3MfvoQU5F" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommand" />
         <node concept="3HG_t4" id="6p3MfvoQU5G" role="3w00ZY">
-          <property role="3HG_t5" value="A command to a motor: how fast it shall turn." />
+          <property role="1_pRss" value="A command to a motor: how fast it shall turn." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoQU5H" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommandPort" />
         <node concept="3HG_t4" id="6p3MfvoQU5I" role="3xZtmj">
-          <property role="3HG_t5" value="Receives a motor command." />
+          <property role="1_pRss" value="Receives a motor command." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQU5J" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -362,13 +363,13 @@
       <node concept="3ZUotO" id="6p3MfvoQU5O" role="3Z9vGx">
         <property role="TrG5h" value="SpeedController" />
         <node concept="3HG_t4" id="6p3MfvoQU5P" role="3w00ZY">
-          <property role="3HG_t5" value="Drives a brushless motor." />
+          <property role="1_pRss" value="Drives a brushless motor." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoQU5Q" role="3Z9vGx">
         <property role="TrG5h" value="Rotor" />
         <node concept="3HG_t4" id="6p3MfvoQU5R" role="3w00ZY">
-          <property role="3HG_t5" value="One propeller with its hub." />
+          <property role="1_pRss" value="One propeller with its hub." />
         </node>
       </node>
       <node concept="2h0jOo" id="6p3MfvoQU5S" role="3Z9vGx" />
@@ -376,7 +377,7 @@
         <property role="TrG5h" value="Motor" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoQU5U" role="3w00ZY">
-          <property role="3HG_t5" value="What every motor of the drone has: a mass, a port for its commands and a rotor." />
+          <property role="1_pRss" value="What every motor of the drone has: a mass, a port for its commands and a rotor." />
         </node>
         <node concept="8EhU9" id="6p3MfvoQU5V" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -415,7 +416,7 @@
       <node concept="3ZUotO" id="6p3MfvoQU6a" role="3Z9vGx">
         <property role="TrG5h" value="BrushlessMotor" />
         <node concept="3HG_t4" id="6p3MfvoQU6b" role="3w00ZY">
-          <property role="3HG_t5" value="A Motor with its own speed controller." />
+          <property role="1_pRss" value="A Motor with its own speed controller." />
         </node>
         <node concept="8GF0z" id="6p3MfvoQU6c" role="3w00ZY">
           <property role="TrG5h" value="esc" />
@@ -446,13 +447,13 @@
           </node>
         </node>
         <node concept="3HG_t4" id="6p3MfvoQU6o" role="3w00ZY">
-          <property role="3HG_t5" value="A short burst above the nominal speed." />
+          <property role="1_pRss" value="A short burst above the nominal speed." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoQU6p" role="3Z9vGx">
         <property role="TrG5h" value="FastCommandPort" />
         <node concept="3HG_t4" id="6p3MfvoQU6q" role="3xZtmj">
-          <property role="3HG_t5" value="A MotorCommandPort that also accepts boost commands." />
+          <property role="1_pRss" value="A MotorCommandPort that also accepts boost commands." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQU6r" role="3xZtmj">
           <property role="TrG5h" value="boost" />
@@ -476,7 +477,7 @@
       <node concept="3ZUotO" id="6p3MfvoQU6$" role="3Z9vGx">
         <property role="TrG5h" value="CarbonRotor" />
         <node concept="3HG_t4" id="6p3MfvoQU6_" role="3w00ZY">
-          <property role="3HG_t5" value="A lighter rotor made of carbon fibre." />
+          <property role="1_pRss" value="A lighter rotor made of carbon fibre." />
         </node>
         <node concept="8CKM2" id="6p3MfvoQU6A" role="3w00Zx">
           <node concept="AsIwX" id="6p3MfvoQU6B" role="1MHwYB">
@@ -490,7 +491,7 @@
       <node concept="3ZUotO" id="6p3MfvoQU6E" role="3Z9vGx">
         <property role="TrG5h" value="RacingMotor" />
         <node concept="3HG_t4" id="6p3MfvoQU6F" role="3w00ZY">
-          <property role="3HG_t5" value="A brushless motor for racing drones." />
+          <property role="1_pRss" value="A brushless motor for racing drones." />
         </node>
         <node concept="8EhU9" id="6p3MfvoQU6G" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -635,8 +636,8 @@
     <node concept="3Z9vzX" id="6p3MfvoQU7S" role="2h0jOs">
       <property role="TrG5h" value="AdaptOnePart" />
       <node concept="3HG_t4" id="6p3MfvoQU7T" role="3Z9vGx">
-        <property role="3HG_t5" value="Sometimes only one part of the drone is different: the front motor is a lighter build of the same BrushlessMotor. A new part def for one part would be too much. Instead, redefine the feature in the body of the part usage. The redefinition applies to this motor only; the rear motor keeps the definition as it is, and a variant definition is still the better choice when the same change is needed in several places." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Sometimes only one part of the drone is different: the front motor is a lighter build of the same BrushlessMotor. A new part def for one part would be too much. Instead, redefine the feature in the body of the part usage. The redefinition applies to this motor only; the rear motor keeps the definition as it is, and a variant definition is still the better choice when the same change is needed in several places." />
       </node>
       <node concept="3Z0THl" id="6p3MfvoQU7U" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -659,13 +660,13 @@
       <node concept="3w00Z_" id="6p3MfvoQU80" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommand" />
         <node concept="3HG_t4" id="6p3MfvoQU81" role="3w00ZY">
-          <property role="3HG_t5" value="A command to a motor: how fast it shall turn." />
+          <property role="1_pRss" value="A command to a motor: how fast it shall turn." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoQU82" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommandPort" />
         <node concept="3HG_t4" id="6p3MfvoQU83" role="3xZtmj">
-          <property role="3HG_t5" value="Receives a motor command." />
+          <property role="1_pRss" value="Receives a motor command." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQU84" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -682,13 +683,13 @@
       <node concept="3ZUotO" id="6p3MfvoQU89" role="3Z9vGx">
         <property role="TrG5h" value="SpeedController" />
         <node concept="3HG_t4" id="6p3MfvoQU8a" role="3w00ZY">
-          <property role="3HG_t5" value="Drives a brushless motor." />
+          <property role="1_pRss" value="Drives a brushless motor." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoQU8b" role="3Z9vGx">
         <property role="TrG5h" value="Rotor" />
         <node concept="3HG_t4" id="6p3MfvoQU8c" role="3w00ZY">
-          <property role="3HG_t5" value="One propeller with its hub." />
+          <property role="1_pRss" value="One propeller with its hub." />
         </node>
       </node>
       <node concept="2h0jOo" id="6p3MfvoQU8d" role="3Z9vGx" />
@@ -696,7 +697,7 @@
         <property role="TrG5h" value="Motor" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoQU8f" role="3w00ZY">
-          <property role="3HG_t5" value="What every motor of the drone has: a mass, a port for its commands and a rotor." />
+          <property role="1_pRss" value="What every motor of the drone has: a mass, a port for its commands and a rotor." />
         </node>
         <node concept="8EhU9" id="6p3MfvoQU8g" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -735,7 +736,7 @@
       <node concept="3ZUotO" id="6p3MfvoQU8v" role="3Z9vGx">
         <property role="TrG5h" value="BrushlessMotor" />
         <node concept="3HG_t4" id="6p3MfvoQU8w" role="3w00ZY">
-          <property role="3HG_t5" value="A Motor with its own speed controller." />
+          <property role="1_pRss" value="A Motor with its own speed controller." />
         </node>
         <node concept="8GF0z" id="6p3MfvoQU8x" role="3w00ZY">
           <property role="TrG5h" value="esc" />
@@ -759,7 +760,7 @@
       <node concept="3ZUotO" id="6p3MfvoQU8D" role="3Z9vGx">
         <property role="TrG5h" value="CarbonRotor" />
         <node concept="3HG_t4" id="6p3MfvoQU8E" role="3w00ZY">
-          <property role="3HG_t5" value="A lighter rotor made of carbon fibre." />
+          <property role="1_pRss" value="A lighter rotor made of carbon fibre." />
         </node>
         <node concept="8CKM2" id="6p3MfvoQU8F" role="3w00Zx">
           <node concept="AsIwX" id="6p3MfvoQU8G" role="1MHwYB">
@@ -867,8 +868,8 @@
     <node concept="3Z9vzX" id="6p3MfvoQU0H" role="2h0jOs">
       <property role="TrG5h" value="AdaptBatteryExercise" />
       <node concept="3HG_t4" id="6p3MfvoQU0I" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). Battery is given.&#10;1. Write a part def LiPoBattery :&gt; Battery that weighs 0.35 kg and has exactly four cells.&#10;2. Write a part def SmartBattery :&gt; LiPoBattery whose power port also reports the battery status.&#10;3. The drone carries a SmartBattery that is lighter than usual: 0.3 kg. Adapt only this battery, then connect it to the power board.&#10;What would be reported if SmartBattery redefined the power port with a port def that is not a kind of PowerPort?" />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). Battery is given.&#10;1. Write a part def LiPoBattery :&gt; Battery that weighs 0.35 kg and has exactly four cells.&#10;2. Write a part def SmartBattery :&gt; LiPoBattery whose power port also reports the battery status.&#10;3. The drone carries a SmartBattery that is lighter than usual: 0.3 kg. Adapt only this battery, then connect it to the power board.&#10;What would be reported if SmartBattery redefined the power port with a port def that is not a kind of PowerPort?" />
       </node>
       <node concept="3Z0THl" id="6p3MfvoQU0J" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -891,19 +892,19 @@
       <node concept="3w00Z_" id="6p3MfvoQU0P" role="3Z9vGx">
         <property role="TrG5h" value="Charge" />
         <node concept="3HG_t4" id="6p3MfvoQU0Q" role="3w00ZY">
-          <property role="3HG_t5" value="Electrical energy delivered by a battery." />
+          <property role="1_pRss" value="Electrical energy delivered by a battery." />
         </node>
       </node>
       <node concept="3w00Z_" id="6p3MfvoQU0R" role="3Z9vGx">
         <property role="TrG5h" value="BatteryStatus" />
         <node concept="3HG_t4" id="6p3MfvoQU0S" role="3w00ZY">
-          <property role="3HG_t5" value="State of charge and health of a battery." />
+          <property role="1_pRss" value="State of charge and health of a battery." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoQU0T" role="3Z9vGx">
         <property role="TrG5h" value="PowerPort" />
         <node concept="3HG_t4" id="6p3MfvoQU0U" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out electrical energy." />
+          <property role="1_pRss" value="Gives out electrical energy." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQU0V" role="3xZtmj">
           <property role="TrG5h" value="charge" />
@@ -922,7 +923,7 @@
       <node concept="3xZtmp" id="6p3MfvoQU10" role="3Z9vGx">
         <property role="TrG5h" value="SmartPowerPort" />
         <node concept="3HG_t4" id="6p3MfvoQU11" role="3xZtmj">
-          <property role="3HG_t5" value="A PowerPort that also reports the battery status." />
+          <property role="1_pRss" value="A PowerPort that also reports the battery status." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQU12" role="3xZtmj">
           <property role="TrG5h" value="status" />
@@ -948,13 +949,13 @@
       <node concept="3ZUotO" id="6p3MfvoQU1b" role="3Z9vGx">
         <property role="TrG5h" value="Cell" />
         <node concept="3HG_t4" id="6p3MfvoQU1c" role="3w00ZY">
-          <property role="3HG_t5" value="One battery cell." />
+          <property role="1_pRss" value="One battery cell." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoQU1d" role="3Z9vGx">
         <property role="TrG5h" value="PowerBoard" />
         <node concept="3HG_t4" id="6p3MfvoQU1e" role="3w00ZY">
-          <property role="3HG_t5" value="Distributes power." />
+          <property role="1_pRss" value="Distributes power." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoQU1f" role="3w00ZY">
           <property role="TrG5h" value="powerIn" />
@@ -973,7 +974,7 @@
         <property role="TrG5h" value="Battery" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoQU1m" role="3w00ZY">
-          <property role="3HG_t5" value="What every battery of the drone has." />
+          <property role="1_pRss" value="What every battery of the drone has." />
         </node>
         <node concept="8EhU9" id="6p3MfvoQU1n" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -1035,8 +1036,8 @@
     <node concept="3Z9vzX" id="6p3MfvoQU93" role="2h0jOs">
       <property role="TrG5h" value="AdaptBatterySolution" />
       <node concept="3HG_t4" id="6p3MfvoQU94" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. LiPoBattery sets the mass and narrows the multiplicity of the inherited cells to exactly four. SmartBattery narrows the inherited port to SmartPowerPort, which is a kind of PowerPort - so the connection to the board is still valid. The drone adapts its own battery in the part body; SmartBattery itself stays at 0.35 kg. A port of an unrelated type would be reported as [redefinition-type]." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. LiPoBattery sets the mass and narrows the multiplicity of the inherited cells to exactly four. SmartBattery narrows the inherited port to SmartPowerPort, which is a kind of PowerPort - so the connection to the board is still valid. The drone adapts its own battery in the part body; SmartBattery itself stays at 0.35 kg. A port of an unrelated type would be reported as [redefinition-type]." />
       </node>
       <node concept="3Z0THl" id="6p3MfvoQU95" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -1059,19 +1060,19 @@
       <node concept="3w00Z_" id="6p3MfvoQU9b" role="3Z9vGx">
         <property role="TrG5h" value="Charge" />
         <node concept="3HG_t4" id="6p3MfvoQU9c" role="3w00ZY">
-          <property role="3HG_t5" value="Electrical energy delivered by a battery." />
+          <property role="1_pRss" value="Electrical energy delivered by a battery." />
         </node>
       </node>
       <node concept="3w00Z_" id="6p3MfvoQU9d" role="3Z9vGx">
         <property role="TrG5h" value="BatteryStatus" />
         <node concept="3HG_t4" id="6p3MfvoQU9e" role="3w00ZY">
-          <property role="3HG_t5" value="State of charge and health of a battery." />
+          <property role="1_pRss" value="State of charge and health of a battery." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoQU9f" role="3Z9vGx">
         <property role="TrG5h" value="PowerPort" />
         <node concept="3HG_t4" id="6p3MfvoQU9g" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out electrical energy." />
+          <property role="1_pRss" value="Gives out electrical energy." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQU9h" role="3xZtmj">
           <property role="TrG5h" value="charge" />
@@ -1090,7 +1091,7 @@
       <node concept="3xZtmp" id="6p3MfvoQU9m" role="3Z9vGx">
         <property role="TrG5h" value="SmartPowerPort" />
         <node concept="3HG_t4" id="6p3MfvoQU9n" role="3xZtmj">
-          <property role="3HG_t5" value="A PowerPort that also reports the battery status." />
+          <property role="1_pRss" value="A PowerPort that also reports the battery status." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoQU9o" role="3xZtmj">
           <property role="TrG5h" value="status" />
@@ -1116,13 +1117,13 @@
       <node concept="3ZUotO" id="6p3MfvoQU9x" role="3Z9vGx">
         <property role="TrG5h" value="Cell" />
         <node concept="3HG_t4" id="6p3MfvoQU9y" role="3w00ZY">
-          <property role="3HG_t5" value="One battery cell." />
+          <property role="1_pRss" value="One battery cell." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoQU9z" role="3Z9vGx">
         <property role="TrG5h" value="PowerBoard" />
         <node concept="3HG_t4" id="6p3MfvoQU9$" role="3w00ZY">
-          <property role="3HG_t5" value="Distributes power." />
+          <property role="1_pRss" value="Distributes power." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoQU9_" role="3w00ZY">
           <property role="TrG5h" value="powerIn" />
@@ -1141,7 +1142,7 @@
         <property role="TrG5h" value="Battery" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoQU9G" role="3w00ZY">
-          <property role="3HG_t5" value="What every battery of the drone has." />
+          <property role="1_pRss" value="What every battery of the drone has." />
         </node>
         <node concept="8EhU9" id="6p3MfvoQU9H" role="3w00ZY">
           <property role="TrG5h" value="mass" />

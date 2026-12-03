@@ -2,7 +2,7 @@
 <model ref="r:bd92b617-a3e0-4186-9caf-10002013d0d9(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_02_Add_Behavior_And_Verification)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -111,15 +111,16 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3651006263577037340" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameterMember" flags="ng" index="1B_F36">
         <child id="3651006263577037341" name="member" index="1B_F37" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET">
         <child id="7406476705817406960" name="referenced" index="3TIFEy" />
       </concept>
@@ -144,8 +145,8 @@
     <node concept="3Z9vzX" id="QOfrm8GL9" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrm8GLa" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 2 of Part I, the capstone: add the behavior and the verification of the camera. Lesson 1 gave the survey drone a camera: a requirement, a part, a port and a satisfy. A part that only exists is not yet a part that does something, and a requirement that is only satisfied is not yet checked. In this lesson the camera gets a function, taking a picture, which it performs, and the camera mass requirement gets a verification case that weighs the camera and produces a verdict. Then the campaign puts everything together: the claim, the evidence and the behavior of the drone in one place. After that you do the same for the gimbal on your own. Roots: _020_context, _030_camera_behavior, _040_camera_verification, _050_campaign, _060_exercise and _070_exercise_solution. Time: about 30 minutes.&#10;&#10;Next: Part J, J1 - define and apply project metadata. Part J extends the completed capstone with a domain/project vocabulary; J2 covers reuse, inheritance and applicability restrictions; J3 selects model elements using metadata values and filtered imports." />
         <property role="TrG5h" value="scope" />
+        <property role="1_pRss" value="Lesson 2 of Part I, the capstone: add the behavior and the verification of the camera. Lesson 1 gave the survey drone a camera: a requirement, a part, a port and a satisfy. A part that only exists is not yet a part that does something, and a requirement that is only satisfied is not yet checked. In this lesson the camera gets a function, taking a picture, which it performs, and the camera mass requirement gets a verification case that weighs the camera and produces a verdict. Then the campaign puts everything together: the claim, the evidence and the behavior of the drone in one place. After that you do the same for the gimbal on your own. Roots: _020_context, _030_camera_behavior, _040_camera_verification, _050_campaign, _060_exercise and _070_exercise_solution. Time: about 30 minutes.&#10;&#10;Next: Part J, J1 - define and apply project metadata. Part J extends the completed capstone with a domain/project vocabulary; J2 covers reuse, inheritance and applicability restrictions; J3 selects model elements using metadata values and filtered imports." />
       </node>
     </node>
   </node>
@@ -172,8 +173,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GLh" role="3Z9vGx">
-        <property role="3HG_t5" value="The result of Lesson 1, shortened to what this lesson needs: the camera mass requirement, the camera part with its mass and its video port, and the survey drone with the camera as a part. The connection to the avionics is left out, it does not matter here." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The result of Lesson 1, shortened to what this lesson needs: the camera mass requirement, the camera part with its mass and its video port, and the survey drone with the camera as a part. The connection to the avionics is left out, it does not matter here." />
       </node>
       <node concept="3w00Z_" id="QOfrm8GLi" role="3Z9vGx">
         <property role="TrG5h" value="VideoFrame" />
@@ -346,8 +347,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GLQ" role="3Z9vGx">
-        <property role="3HG_t5" value="The behavior comes in two steps, as in Part D. First the function: the action definition TakePicture says what happens, one video frame comes out. It is a definition, so it can be used by every part that takes pictures. Second the assignment: a part performs an action with perform. ImagingCamera specializes CameraModule and performs takePicture, so it is now clear which part of the drone is responsible for the function. The function itself knows nothing about the camera." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The behavior comes in two steps, as in Part D. First the function: the action definition TakePicture says what happens, one video frame comes out. It is a definition, so it can be used by every part that takes pictures. Second the assignment: a part performs an action with perform. ImagingCamera specializes CameraModule and performs takePicture, so it is now clear which part of the drone is responsible for the function. The function itself knows nothing about the camera." />
       </node>
       <node concept="66U8D" id="QOfrm8GLR" role="3Z9vGx">
         <property role="TrG5h" value="TakePicture" />
@@ -429,8 +430,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GMc" role="3Z9vGx">
-        <property role="3HG_t5" value="The verification case for the camera mass, built like the one for the drone in Part G. The subject is the camera that is tested. The objective verifies cameraMassReq. The action weigh delivers the measured mass, and the return parameter verdict turns it into a pass or a fail: PassIf is a calculation from the standard library package VerificationCases, and the call is a reference to it. The comparison argument is structured and refers to the measured mass. Trace its result manually; this tutorial does not execute the verification case." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The verification case for the camera mass, built like the one for the drone in Part G. The subject is the camera that is tested. The objective verifies cameraMassReq. The action weigh delivers the measured mass, and the return parameter verdict turns it into a pass or a fail: PassIf is a calculation from the standard library package VerificationCases, and the call is a reference to it. The comparison argument is structured and refers to the measured mass. Trace its result manually; this tutorial does not execute the verification case." />
       </node>
       <node concept="66VRK" id="QOfrm8GMd" role="3Z9vGx">
         <property role="TrG5h" value="CameraMassVerification" />
@@ -570,8 +571,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GMD" role="3Z9vGx">
-        <property role="3HG_t5" value="The campaign brings the parts of the capstone together. The drone has an imaging camera. satisfy cameraMassReq by drone.camera is the claim: the camera of this drone meets the requirement. The verification usage massCheck is the evidence: it runs CameraMassVerification for exactly that camera, and its verdict is available as massCheck.verdict. The same camera performs takePicture, so one model answers three questions about the camera: what it must satisfy, what it does, and how it is checked." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The campaign brings the parts of the capstone together. The drone has an imaging camera. satisfy cameraMassReq by drone.camera is the claim: the camera of this drone meets the requirement. The verification usage massCheck is the evidence: it runs CameraMassVerification for exactly that camera, and its verdict is available as massCheck.verdict. The same camera performs takePicture, so one model answers three questions about the camera: what it must satisfy, what it does, and how it is checked." />
       </node>
       <node concept="3ZUotO" id="QOfrm8GME" role="3Z9vGx">
         <property role="TrG5h" value="ImagingDrone" />
@@ -693,8 +694,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GN7" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: behavior and verification for the gimbal. The gimbal, its mass requirement gimbalMassReq (at most 0.2 kg) and the stabilized gimbal are given. 1. Write the action definition Stabilize with the in parameter command typed by GimbalCommand. 2. Write the part definition WorkingGimbal that specializes StabilizedGimbal and performs an action stabilize typed by Stabilize. 3. Write the verification case definition GimbalMassVerification with the subject testGimbal typed by Gimbal, the objective gimbalObjective that verifies gimbalMassReq, an action weigh with the out parameter measuredMass typed by ISQBase::MassValue, and the return parameter verdict of type VerificationCases::VerdictKind, computed as PassIf(weigh.measuredMass &lt;= 0.2 [kg]). 4. Write the part definition GimbalCampaign with a part gimbal typed by WorkingGimbal, the satisfy of gimbalMassReq by gimbal, and a verification usage massCheck of GimbalMassVerification that has gimbal as its subject." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: behavior and verification for the gimbal. The gimbal, its mass requirement gimbalMassReq (at most 0.2 kg) and the stabilized gimbal are given. 1. Write the action definition Stabilize with the in parameter command typed by GimbalCommand. 2. Write the part definition WorkingGimbal that specializes StabilizedGimbal and performs an action stabilize typed by Stabilize. 3. Write the verification case definition GimbalMassVerification with the subject testGimbal typed by Gimbal, the objective gimbalObjective that verifies gimbalMassReq, an action weigh with the out parameter measuredMass typed by ISQBase::MassValue, and the return parameter verdict of type VerificationCases::VerdictKind, computed as PassIf(weigh.measuredMass &lt;= 0.2 [kg]). 4. Write the part definition GimbalCampaign with a part gimbal typed by WorkingGimbal, the satisfy of gimbalMassReq by gimbal, and a verification usage massCheck of GimbalMassVerification that has gimbal as its subject." />
       </node>
       <node concept="3w00Z_" id="QOfrm8GN8" role="3Z9vGx">
         <property role="TrG5h" value="GimbalCommand" />

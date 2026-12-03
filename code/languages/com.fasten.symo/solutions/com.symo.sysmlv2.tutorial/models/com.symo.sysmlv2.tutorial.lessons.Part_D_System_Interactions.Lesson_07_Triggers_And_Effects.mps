@@ -2,7 +2,7 @@
 <model ref="r:1bf1db0a-f02d-4738-9ad1-c96d805eb558(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_07_Triggers_And_Effects)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -103,12 +103,13 @@
       <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
         <child id="5477295978641539419" name="target" index="1WAobR" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="6939350625132162848" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionEffectMembership" flags="ng" index="3QFEA0">
         <child id="6939350625132162850" name="action" index="3QFEA2" />
       </concept>
@@ -129,8 +130,8 @@
   <node concept="2h0jOr" id="QOfraDEQ7">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="QOfraDEQ8" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 7 - Reacting to events: triggers and effects (about 30 minutes)&#10;&#10;Goal: say what makes the drone change its mode, and what it does on the way.&#10;You will learn:&#10;- accept ArmCommand - a transition that fires when the event ArmCommand arrives&#10;- if batteryOk - a guard: the transition is only possible while the condition holds&#10;- accept after 30 [s] - a time trigger: the transition fires after the given time in the source state&#10;- accept when altitude &lt; 1 - a change trigger: the transition fires when the condition becomes true&#10;- do action beep : Beep - an effect: what the drone does while it takes the transition&#10;- the order of events on a transition: leave the source state (exit action), run the effect, enter the target state (entry action)&#10;Guards and change-trigger arguments use structured Boolean expressions with references to their properties. The checker inspects comparison expressions, but currently reports &quot;guard result type or multiplicity cannot yet be verified&quot; on the two standalone batteryOk guards. These guards are structured references, not raw text. Follow the event traces manually; this lesson does not execute a state machine.&#10;Roots in this model:&#10;_020_events_of_the_drone - the commands and signals the drone reacts to&#10;_030_accept_triggers - transitions fired by events&#10;_040_guards - conditions on transitions&#10;_050_time_and_change_triggers - after and when&#10;_060_effects - what the drone does while it takes a transition&#10;_070_exercise - your turn: the inspection drone reacts to events&#10;_080_exercise_solution - one possible solution&#10;Next lesson: D8, send a command and receive a response." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 7 - Reacting to events: triggers and effects (about 30 minutes)&#10;&#10;Goal: say what makes the drone change its mode, and what it does on the way.&#10;You will learn:&#10;- accept ArmCommand - a transition that fires when the event ArmCommand arrives&#10;- if batteryOk - a guard: the transition is only possible while the condition holds&#10;- accept after 30 [s] - a time trigger: the transition fires after the given time in the source state&#10;- accept when altitude &lt; 1 - a change trigger: the transition fires when the condition becomes true&#10;- do action beep : Beep - an effect: what the drone does while it takes the transition&#10;- the order of events on a transition: leave the source state (exit action), run the effect, enter the target state (entry action)&#10;Guards and change-trigger arguments use structured Boolean expressions with references to their properties. The checker inspects comparison expressions, but currently reports &quot;guard result type or multiplicity cannot yet be verified&quot; on the two standalone batteryOk guards. These guards are structured references, not raw text. Follow the event traces manually; this lesson does not execute a state machine.&#10;Roots in this model:&#10;_020_events_of_the_drone - the commands and signals the drone reacts to&#10;_030_accept_triggers - transitions fired by events&#10;_040_guards - conditions on transitions&#10;_050_time_and_change_triggers - after and when&#10;_060_effects - what the drone does while it takes a transition&#10;_070_exercise - your turn: the inspection drone reacts to events&#10;_080_exercise_solution - one possible solution&#10;Next lesson: D8, send a command and receive a response." />
     </node>
   </node>
   <node concept="2h0jOr" id="QOfraDEQ9">
@@ -138,31 +139,31 @@
     <node concept="3Z9vzX" id="QOfraDEQa" role="2h0jOs">
       <property role="TrG5h" value="DroneEvents" />
       <node concept="3HG_t4" id="QOfraDEQb" role="3Z9vGx">
-        <property role="3HG_t5" value="A trigger names an event: something that arrives at the drone and that the drone reacts to. This tutorial calls it an event; strictly speaking it is an incoming message whose content is typed, usually by an item def, as for the things that flow in Lesson 5. The commands from the remote control and the warnings from the battery are the events of the drone. The state def DroneMode that uses them follows in the next roots." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A trigger names an event: something that arrives at the drone and that the drone reacts to. This tutorial calls it an event; strictly speaking it is an incoming message whose content is typed, usually by an item def, as for the things that flow in Lesson 5. The commands from the remote control and the warnings from the battery are the events of the drone. The state def DroneMode that uses them follows in the next roots." />
       </node>
       <node concept="3w00Z_" id="QOfraDEQc" role="3Z9vGx">
         <property role="TrG5h" value="ArmCommand" />
         <node concept="3HG_t4" id="QOfraDEQd" role="3w00ZY">
-          <property role="3HG_t5" value="The pilot asks the drone to arm." />
+          <property role="1_pRss" value="The pilot asks the drone to arm." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfraDEQe" role="3Z9vGx">
         <property role="TrG5h" value="TakeOffCommand" />
         <node concept="3HG_t4" id="QOfraDEQf" role="3w00ZY">
-          <property role="3HG_t5" value="The pilot asks the drone to take off." />
+          <property role="1_pRss" value="The pilot asks the drone to take off." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfraDEQg" role="3Z9vGx">
         <property role="TrG5h" value="LandCommand" />
         <node concept="3HG_t4" id="QOfraDEQh" role="3w00ZY">
-          <property role="3HG_t5" value="The pilot asks the drone to land." />
+          <property role="1_pRss" value="The pilot asks the drone to land." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfraDEQi" role="3Z9vGx">
         <property role="TrG5h" value="LowBattery" />
         <node concept="3HG_t4" id="QOfraDEQj" role="3w00ZY">
-          <property role="3HG_t5" value="The battery monitor reports that the charge is low." />
+          <property role="1_pRss" value="The battery monitor reports that the charge is low." />
         </node>
       </node>
     </node>
@@ -172,8 +173,8 @@
     <node concept="3Z9vzX" id="QOfraDEQl" role="2h0jOs">
       <property role="TrG5h" value="DroneAcceptTriggers" />
       <node concept="3HG_t4" id="QOfraDEQm" role="3Z9vGx">
-        <property role="3HG_t5" value="accept followed by an event type is a trigger: the transition fires when an event of that type arrives while the source state is active. Without a trigger, a transition needs no event (Lesson 6). With triggers the drone no longer jumps around by itself: arm only happens on an ArmCommand, and a different command does not trigger this transition." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="accept followed by an event type is a trigger: the transition fires when an event of that type arrives while the source state is active. Without a trigger, a transition needs no event (Lesson 6). With triggers the drone no longer jumps around by itself: arm only happens on an ArmCommand, and a different command does not trigger this transition." />
       </node>
       <node concept="3w00Z_" id="QOfraDEQn" role="3Z9vGx">
         <property role="TrG5h" value="ArmCommand" />
@@ -190,7 +191,7 @@
       <node concept="66U8J" id="QOfraDEQr" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfraDEQs" role="66U86">
-          <property role="3HG_t5" value="The drone modes, now driven by events." />
+          <property role="1_pRss" value="The drone modes, now driven by events." />
         </node>
         <node concept="3sYOoB" id="QOfraDEQt" role="66U86">
           <node concept="1yxWCt" id="QOfraDEQu" role="1yxWCs">
@@ -401,8 +402,8 @@
     <node concept="3Z9vzX" id="QOfraDES6" role="2h0jOs">
       <property role="TrG5h" value="DroneGuards" />
       <node concept="3HG_t4" id="QOfraDES7" role="3Z9vGx">
-        <property role="3HG_t5" value="A guard is a condition after if. It is checked when the trigger event arrives, and the transition only fires if it holds. Here the drone takes off on a TakeOffCommand only when the battery is good enough. A guard can also stand alone, without a trigger: the transition then needs no event, only the condition (a simplification: the exact moment of the check is not covered here). The attribute batteryOk is a Boolean value of the state def. Note: the checker warns on each guard, see the lesson scope." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A guard is a condition after if. It is checked when the trigger event arrives, and the transition only fires if it holds. Here the drone takes off on a TakeOffCommand only when the battery is good enough. A guard can also stand alone, without a trigger: the transition then needs no event, only the condition (a simplification: the exact moment of the check is not covered here). The attribute batteryOk is a Boolean value of the state def. Note: the checker warns on each guard, see the lesson scope." />
       </node>
       <node concept="3w00Z_" id="QOfraDES8" role="3Z9vGx">
         <property role="TrG5h" value="ArmCommand" />
@@ -413,7 +414,7 @@
       <node concept="66U8J" id="QOfraDESa" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfraDESb" role="66U86">
-          <property role="3HG_t5" value="The drone modes with a guarded take-off." />
+          <property role="1_pRss" value="The drone modes with a guarded take-off." />
         </node>
         <node concept="8EhU9" id="QOfraDESc" role="66U86">
           <property role="TrG5h" value="batteryOk" />
@@ -565,8 +566,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfraDETe" role="3Z9vGx">
-        <property role="3HG_t5" value="Not every reason to change the mode is a message. accept after 30 [s] is a time trigger: the transition fires when the drone has been in the source state for 30 seconds. accept when altitude &lt; 1 is a change trigger: the transition fires at the moment the condition becomes true. after counts from the moment the drone enters the source state; at (not used here) names an absolute point in time. when reacts to the change from false to true, not to a condition that is already true when the state is entered. Use after for time-outs and when for things the drone measures itself." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Not every reason to change the mode is a message. accept after 30 [s] is a time trigger: the transition fires when the drone has been in the source state for 30 seconds. accept when altitude &lt; 1 is a change trigger: the transition fires at the moment the condition becomes true. after counts from the moment the drone enters the source state; at (not used here) names an absolute point in time. when reacts to the change from false to true, not to a condition that is already true when the state is entered. Use after for time-outs and when for things the drone measures itself." />
       </node>
       <node concept="3w00Z_" id="QOfraDETf" role="3Z9vGx">
         <property role="TrG5h" value="ArmCommand" />
@@ -577,7 +578,7 @@
       <node concept="66U8J" id="QOfraDETh" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfraDETi" role="66U86">
-          <property role="3HG_t5" value="The drone modes with a time-out and a measured touchdown." />
+          <property role="1_pRss" value="The drone modes with a time-out and a measured touchdown." />
         </node>
         <node concept="8EhU9" id="QOfraDETj" role="66U86">
           <property role="TrG5h" value="altitude" />
@@ -823,8 +824,8 @@
     <node concept="3Z9vzX" id="QOfraDEUX" role="2h0jOs">
       <property role="TrG5h" value="DroneEffects" />
       <node concept="3HG_t4" id="QOfraDEUY" role="3Z9vGx">
-        <property role="3HG_t5" value="An effect is what the drone does while it takes the transition, written after do. It is an action used like in Lesson 3: with a name and an action def as type. When the transition fires, the drone leaves the source state (its exit action runs) and then the effect runs; the target state's entry action runs after that. Here the beep sounds after grounded is left (it has no exit action) and before the self test of armed starts." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="An effect is what the drone does while it takes the transition, written after do. It is an action used like in Lesson 3: with a name and an action def as type. When the transition fires, the drone leaves the source state (its exit action runs) and then the effect runs; the target state's entry action runs after that. Here the beep sounds after grounded is left (it has no exit action) and before the self test of armed starts." />
       </node>
       <node concept="3w00Z_" id="QOfraDEUZ" role="3Z9vGx">
         <property role="TrG5h" value="ArmCommand" />
@@ -832,19 +833,19 @@
       <node concept="66U8D" id="QOfraDEV0" role="3Z9vGx">
         <property role="TrG5h" value="Beep" />
         <node concept="3HG_t4" id="QOfraDEV1" role="66U86">
-          <property role="3HG_t5" value="Sounds the arming signal." />
+          <property role="1_pRss" value="Sounds the arming signal." />
         </node>
       </node>
       <node concept="66U8D" id="QOfraDEV2" role="3Z9vGx">
         <property role="TrG5h" value="SelfTest" />
         <node concept="3HG_t4" id="QOfraDEV3" role="66U86">
-          <property role="3HG_t5" value="Checks sensors and motors." />
+          <property role="1_pRss" value="Checks sensors and motors." />
         </node>
       </node>
       <node concept="66U8J" id="QOfraDEV4" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfraDEV5" role="66U86">
-          <property role="3HG_t5" value="Arming beeps." />
+          <property role="1_pRss" value="Arming beeps." />
         </node>
         <node concept="3sYOoB" id="QOfraDEV6" role="66U86">
           <node concept="1yxWCt" id="QOfraDEV7" role="1yxWCs">
@@ -941,25 +942,25 @@
     <node concept="3Z9vzX" id="QOfraDEVI" role="2h0jOs">
       <property role="TrG5h" value="InspectionEventsExercise" />
       <node concept="3HG_t4" id="QOfraDEVJ" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection drone from Lesson 6, now driven by events. The events and the action def are given below. Complete the model:&#10;1. Write a state def InspectionMode with the states idle, outbound, photographing and returning. The drone starts in idle (entry; then idle;). Give the state def a Boolean attribute batteryOk.&#10;2. The drone leaves idle when it receives StartInspection, but only if batteryOk holds. It then enters outbound. Name the transition depart.&#10;3. The drone arrives at the site when it has been in outbound for 120 seconds. Name the transition arrive; it enters photographing.&#10;4. It leaves photographing when the event PhotoDone arrives and enters returning. The drone switches the camera off while it takes this transition: use the effect do action powerDown : PowerCamera. Name the transition finish.&#10;5. From returning, the drone lands in idle when the altitude drops below 1 metre. Add the attribute altitude (a plain Real number of metres) and name the transition land." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The inspection drone from Lesson 6, now driven by events. The events and the action def are given below. Complete the model:&#10;1. Write a state def InspectionMode with the states idle, outbound, photographing and returning. The drone starts in idle (entry; then idle;). Give the state def a Boolean attribute batteryOk.&#10;2. The drone leaves idle when it receives StartInspection, but only if batteryOk holds. It then enters outbound. Name the transition depart.&#10;3. The drone arrives at the site when it has been in outbound for 120 seconds. Name the transition arrive; it enters photographing.&#10;4. It leaves photographing when the event PhotoDone arrives and enters returning. The drone switches the camera off while it takes this transition: use the effect do action powerDown : PowerCamera. Name the transition finish.&#10;5. From returning, the drone lands in idle when the altitude drops below 1 metre. Add the attribute altitude (a plain Real number of metres) and name the transition land." />
       </node>
       <node concept="3w00Z_" id="QOfraDEVK" role="3Z9vGx">
         <property role="TrG5h" value="StartInspection" />
         <node concept="3HG_t4" id="QOfraDEVL" role="3w00ZY">
-          <property role="3HG_t5" value="The operator starts the inspection." />
+          <property role="1_pRss" value="The operator starts the inspection." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfraDEVM" role="3Z9vGx">
         <property role="TrG5h" value="PhotoDone" />
         <node concept="3HG_t4" id="QOfraDEVN" role="3w00ZY">
-          <property role="3HG_t5" value="The camera reports that the photos are taken." />
+          <property role="1_pRss" value="The camera reports that the photos are taken." />
         </node>
       </node>
       <node concept="66U8D" id="QOfraDEVO" role="3Z9vGx">
         <property role="TrG5h" value="PowerCamera" />
         <node concept="3HG_t4" id="QOfraDEVP" role="66U86">
-          <property role="3HG_t5" value="Switches the camera on or off." />
+          <property role="1_pRss" value="Switches the camera on or off." />
         </node>
       </node>
     </node>
@@ -977,31 +978,31 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfraDEVU" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The start needs both a trigger and a guard. The arrival is a time trigger because nothing arrives to tell the drone it is there; the end of the photo session is an event. The effect on finish runs while the drone moves from photographing to returning. The landing is a change trigger on a measured value." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. The start needs both a trigger and a guard. The arrival is a time trigger because nothing arrives to tell the drone it is there; the end of the photo session is an event. The effect on finish runs while the drone moves from photographing to returning. The landing is a change trigger on a measured value." />
       </node>
       <node concept="3w00Z_" id="QOfraDEVV" role="3Z9vGx">
         <property role="TrG5h" value="StartInspection" />
         <node concept="3HG_t4" id="QOfraDEVW" role="3w00ZY">
-          <property role="3HG_t5" value="The operator starts the inspection." />
+          <property role="1_pRss" value="The operator starts the inspection." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfraDEVX" role="3Z9vGx">
         <property role="TrG5h" value="PhotoDone" />
         <node concept="3HG_t4" id="QOfraDEVY" role="3w00ZY">
-          <property role="3HG_t5" value="The camera reports that the photos are taken." />
+          <property role="1_pRss" value="The camera reports that the photos are taken." />
         </node>
       </node>
       <node concept="66U8D" id="QOfraDEVZ" role="3Z9vGx">
         <property role="TrG5h" value="PowerCamera" />
         <node concept="3HG_t4" id="QOfraDEW0" role="66U86">
-          <property role="3HG_t5" value="Switches the camera on or off." />
+          <property role="1_pRss" value="Switches the camera on or off." />
         </node>
       </node>
       <node concept="66U8J" id="QOfraDEW1" role="3Z9vGx">
         <property role="TrG5h" value="InspectionMode" />
         <node concept="3HG_t4" id="QOfraDEW2" role="66U86">
-          <property role="3HG_t5" value="The modes of the inspection drone and what makes it change them." />
+          <property role="1_pRss" value="The modes of the inspection drone and what makes it change them." />
         </node>
         <node concept="8EhU9" id="QOfraDEW3" role="66U86">
           <property role="TrG5h" value="batteryOk" />

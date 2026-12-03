@@ -2,7 +2,7 @@
 <model ref="r:e2aef3d1-62cc-44d9-86f2-9ff0bb08be70(com.symo.sysmlv2.tutorial.lessons.Part_F_Analysis.Lesson_02_A_Mass_Budget)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -105,15 +105,16 @@
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3651006263577037340" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameterMember" flags="ng" index="1B_F36">
         <child id="3651006263577037341" name="member" index="1B_F37" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -134,8 +135,8 @@
     <node concept="3Z9vzX" id="QOfrlWmcS" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrlWmcT" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 2 - Apply a mass budget (about 30 minutes)&#10;&#10;Goal: state whether a computed design value stays within an engineering budget. F1 taught calculations, nesting and input binding; here the same binding mechanism connects design properties to constraint inputs.&#10;&#10;You will learn:&#10;- a reusable constraint definition with typed inputs and a Boolean rule&#10;- an asserted constraint usage that states the rule must hold&#10;- explicit bind statements linking the design value and its budget to the constraint inputs&#10;- the equivalent parameter-value shorthand, and reusing the rule with different limits&#10;&#10;Time box: 5 minutes for the budget problem, 10 minutes for the worked model, 10 minutes for a range-budget exercise and 5 minutes for review.&#10;&#10;Roots:&#10;_020_drone_mass - the loaded-mass calculation from F1, repeated here&#10;_030_budget_rule - the reusable MassBudget constraint&#10;_040_assert_budget - assert the budget and explicitly bind its inputs&#10;_050_one_rule_two_budgets - reuse the rule with two limits and the binding shorthand&#10;_060_exercise - assert and bind a range budget&#10;_070_exercise_solution - one possible solution&#10;&#10;The arithmetic and Boolean expressions are structured and refer to their declared inputs. Compare the small numbers by hand; the assertion does not run a solver.&#10;&#10;Next lesson: F3, compare two designs." />
         <property role="TrG5h" value="scope" />
+        <property role="1_pRss" value="Lesson 2 - Apply a mass budget (about 30 minutes)&#10;&#10;Goal: state whether a computed design value stays within an engineering budget. F1 taught calculations, nesting and input binding; here the same binding mechanism connects design properties to constraint inputs.&#10;&#10;You will learn:&#10;- a reusable constraint definition with typed inputs and a Boolean rule&#10;- an asserted constraint usage that states the rule must hold&#10;- explicit bind statements linking the design value and its budget to the constraint inputs&#10;- the equivalent parameter-value shorthand, and reusing the rule with different limits&#10;&#10;Time box: 5 minutes for the budget problem, 10 minutes for the worked model, 10 minutes for a range-budget exercise and 5 minutes for review.&#10;&#10;Roots:&#10;_020_drone_mass - the loaded-mass calculation from F1, repeated here&#10;_030_budget_rule - the reusable MassBudget constraint&#10;_040_assert_budget - assert the budget and explicitly bind its inputs&#10;_050_one_rule_two_budgets - reuse the rule with two limits and the binding shorthand&#10;_060_exercise - assert and bind a range budget&#10;_070_exercise_solution - one possible solution&#10;&#10;The arithmetic and Boolean expressions are structured and refer to their declared inputs. Compare the small numbers by hand; the assertion does not run a solver.&#10;&#10;Next lesson: F3, compare two designs." />
       </node>
     </node>
   </node>
@@ -162,8 +163,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmd0" role="3Z9vGx">
-        <property role="3HG_t5" value="The self-contained starting point repeats the mass example from F1: airframe, battery and empty payload hardware, plus a carried parcel recorded as cargoMass. TotalMass adds the component masses and LoadedMass reuses it to include the parcel. DroneWithMass invokes LoadedMass, giving takeOffMass of 2.7 kg. This is the value that the budget will constrain." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The self-contained starting point repeats the mass example from F1: airframe, battery and empty payload hardware, plus a carried parcel recorded as cargoMass. TotalMass adds the component masses and LoadedMass reuses it to include the parcel. DroneWithMass invokes LoadedMass, giving takeOffMass of 2.7 kg. This is the value that the budget will constrain." />
       </node>
       <node concept="3ZUotO" id="QOfrlWmd1" role="3Z9vGx">
         <property role="TrG5h" value="Airframe" />
@@ -668,8 +669,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWme4" role="3Z9vGx">
-        <property role="3HG_t5" value="A constraint definition is a rule that is either true or false. Like a calculation definition it has in parameters, but instead of a return value its body is a Boolean expression. MassBudget has two inputs, a mass and a limit, and holds when the mass does not exceed the limit. The definition knows nothing about drones, so the same rule can serve any mass budget." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A constraint definition is a rule that is either true or false. Like a calculation definition it has in parameters, but instead of a return value its body is a Boolean expression. MassBudget has two inputs, a mass and a limit, and holds when the mass does not exceed the limit. The definition knows nothing about drones, so the same rule can serve any mass budget." />
       </node>
       <node concept="66U8_" id="QOfrlWme5" role="3Z9vGx">
         <property role="TrG5h" value="MassBudget" />
@@ -767,8 +768,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmep" role="3Z9vGx">
-        <property role="3HG_t5" value="massWithinBudget is an asserted usage of MassBudget. The explicit bind statements connect the design values to its inputs: takeOffMass equals massWithinBudget.totalMass, and massLimit equals massWithinBudget.limit. This is the same equality mechanism used for calculation inputs in F1. An item flow would describe transfer instead.&#10;&#10;assert states that the rule must hold; declaring a constraint without assert only describes the rule. By hand, the 2.7 kg loaded drone is within its 3.0 kg limit. A 2.5 kg limit would violate the asserted rule. The model records the condition; this lesson does not run a solver." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="massWithinBudget is an asserted usage of MassBudget. The explicit bind statements connect the design values to its inputs: takeOffMass equals massWithinBudget.totalMass, and massLimit equals massWithinBudget.limit. This is the same equality mechanism used for calculation inputs in F1. An item flow would describe transfer instead.&#10;&#10;assert states that the rule must hold; declaring a constraint without assert only describes the rule. By hand, the 2.7 kg loaded drone is within its 3.0 kg limit. A 2.5 kg limit would violate the asserted rule. The model records the condition; this lesson does not run a solver." />
       </node>
       <node concept="3ZUotO" id="QOfrlWmeq" role="3Z9vGx">
         <property role="TrG5h" value="BudgetedDrone" />
@@ -914,8 +915,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmeQ" role="3Z9vGx">
-        <property role="3HG_t5" value="One MassBudget rule serves two designs with different limits: 3.0 kg for the survey design and 4 kg for the heavy-lift design. Both use the same 2.7 kg starting model here so the effect of the different budgets is easy to compare. These usages show the parameter-value shorthand: in totalMass = takeOffMass and in limit = massLimit. They bind the same inputs as the explicit bind statements in _040_assert_budget. The rule is reused; the limit is supplied by each design." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="One MassBudget rule serves two designs with different limits: 3.0 kg for the survey design and 4 kg for the heavy-lift design. Both use the same 2.7 kg starting model here so the effect of the different budgets is easy to compare. These usages show the parameter-value shorthand: in totalMass = takeOffMass and in limit = massLimit. They bind the same inputs as the explicit bind statements in _040_assert_budget. The rule is reused; the limit is supplied by each design." />
       </node>
       <node concept="3ZUotO" id="QOfrlWmeR" role="3Z9vGx">
         <property role="TrG5h" value="SurveyDrone" />
@@ -1096,8 +1097,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmfx" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes): apply a range budget. The supplied drone computes its range with FlightRange; its customer needs at least 20 km.&#10;1. Define RangeBudget with inputs achievedRange and requiredRange, holding when achievedRange &gt;= requiredRange.&#10;2. Add an asserted constraint usage rangeWithinBudget to SurveyDrone, typed by RangeBudget.&#10;3. Use explicit bind statements to equate range with rangeWithinBudget.achievedRange, and minimumRange with rangeWithinBudget.requiredRange.&#10;4. Check the numbers by hand and explain the difference between the rule, its assertion and the bindings that supply its inputs. This example uses the full supplied flight time; unlike the reserve-range exercise in F1, it does not subtract a time reserve." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes): apply a range budget. The supplied drone computes its range with FlightRange; its customer needs at least 20 km.&#10;1. Define RangeBudget with inputs achievedRange and requiredRange, holding when achievedRange &gt;= requiredRange.&#10;2. Add an asserted constraint usage rangeWithinBudget to SurveyDrone, typed by RangeBudget.&#10;3. Use explicit bind statements to equate range with rangeWithinBudget.achievedRange, and minimumRange with rangeWithinBudget.requiredRange.&#10;4. Check the numbers by hand and explain the difference between the rule, its assertion and the bindings that supply its inputs. This example uses the full supplied flight time; unlike the reserve-range exercise in F1, it does not subtract a time reserve." />
       </node>
       <node concept="4Zb4U" id="QOfrlWmfy" role="3Z9vGx">
         <property role="TrG5h" value="FlightRange" />
@@ -1333,8 +1334,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWmgd" role="3Z9vGx">
-        <property role="3HG_t5" value="Solution. RangeBudget compares a range with a minimum, so its inequality is reversed relative to the mass budget. The explicit bindings equate range with rangeWithinBudget.achievedRange and minimumRange with rangeWithinBudget.requiredRange. At 15 m/s for the full 1500 s, the range is 22.5 km, meeting the 20 km minimum. The assertion states what must hold; the bindings supply the inputs. The values are checked by hand, not by executing a solver." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Solution. RangeBudget compares a range with a minimum, so its inequality is reversed relative to the mass budget. The explicit bindings equate range with rangeWithinBudget.achievedRange and minimumRange with rangeWithinBudget.requiredRange. At 15 m/s for the full 1500 s, the range is 22.5 km, meeting the 20 km minimum. The assertion states what must hold; the bindings supply the inputs. The values are checked by hand, not by executing a solver." />
       </node>
       <node concept="4Zb4U" id="QOfrlWmge" role="3Z9vGx">
         <property role="TrG5h" value="FlightRange" />

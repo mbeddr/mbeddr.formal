@@ -2,7 +2,7 @@
 <model ref="r:f3e887d5-2d64-410f-8e5d-3e9e9f35f7fb(com.symo.sysmlv2.tutorial.lessons.Part_B_Requirements.Lesson_02_Make_it_Measurable)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -85,12 +85,13 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV">
         <property id="7587487524690947777" name="kind" index="1ZDklP" />
       </concept>
@@ -112,8 +113,8 @@
   <node concept="2h0jOr" id="1GUTkSnqlyh">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="1GUTkSnqlyi" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 2 - Make it measurable (about 30 minutes)&#10;Goal: turn the sentence of a requirement into a check that can be decided with numbers.&#10;You will learn:&#10;- attribute in a requirement: the limit or target value, such as massLimit = 5 [kg], is stated once and can be read by everybody&#10;- require constraint: the condition that the subject must satisfy, written over the subject's attributes and the limits&#10;- assume constraint: the condition under which the requirement is valid, for example the payload the drone carries&#10;- tolerance: a target value with an allowed deviation, written as two attributes and a constraint&#10;- redefining a limit in a requirement usage: the project sets its own value for a limit that the definition leaves open&#10;Constraint conditions use structured expressions that refer to model properties. Trace the numbers manually; the tutorial does not run a solver.&#10;Roots in this model:&#10;_020_measurable_requirement - the take-off mass requirement made measurable&#10;_030_flight_time_and_speed - assumption, tolerance and project values&#10;_040_exercise - your turn: measurable cargo requirements&#10;_050_exercise_solution - one possible solution&#10;Next lesson: breaking a requirement down into a hierarchy." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 2 - Make it measurable (about 30 minutes)&#10;Goal: turn the sentence of a requirement into a check that can be decided with numbers.&#10;You will learn:&#10;- attribute in a requirement: the limit or target value, such as massLimit = 5 [kg], is stated once and can be read by everybody&#10;- require constraint: the condition that the subject must satisfy, written over the subject's attributes and the limits&#10;- assume constraint: the condition under which the requirement is valid, for example the payload the drone carries&#10;- tolerance: a target value with an allowed deviation, written as two attributes and a constraint&#10;- redefining a limit in a requirement usage: the project sets its own value for a limit that the definition leaves open&#10;Constraint conditions use structured expressions that refer to model properties. Trace the numbers manually; the tutorial does not run a solver.&#10;Roots in this model:&#10;_020_measurable_requirement - the take-off mass requirement made measurable&#10;_030_flight_time_and_speed - assumption, tolerance and project values&#10;_040_exercise - your turn: measurable cargo requirements&#10;_050_exercise_solution - one possible solution&#10;Next lesson: breaking a requirement down into a hierarchy." />
     </node>
   </node>
   <node concept="2h0jOr" id="1GUTkSnqlyJ">
@@ -139,13 +140,13 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSnqlyR" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 1 gave R1 a sentence only. Here the sentence gets a number and a check: massLimit is the limit, and the require constraint says what must hold for the subject. 'drone.mass &lt;= massLimit' reads: the mass of the drone is at most the limit." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Lesson 1 gave R1 a sentence only. Here the sentence gets a number and a check: massLimit is the limit, and the require constraint says what must hold for the subject. 'drone.mass &lt;= massLimit' reads: the mass of the drone is at most the limit." />
       </node>
       <node concept="3ZUotO" id="1GUTkSnqlyS" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="1GUTkSnqlyT" role="3w00ZY">
-          <property role="3HG_t5" value="The subject of the requirements. Its measurable properties are attributes." />
+          <property role="1_pRss" value="The subject of the requirements. Its measurable properties are attributes." />
         </node>
         <node concept="8EhU9" id="1GUTkSnqlyU" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -205,7 +206,7 @@
         <property role="TrG5h" value="MaxTakeOffMass" />
         <property role="6zCXJ" value="R1" />
         <node concept="3HG_t4" id="1GUTkSnqlzk" role="66U86">
-          <property role="3HG_t5" value="The drone shall not exceed a take-off mass of 5 kg." />
+          <property role="1_pRss" value="The drone shall not exceed a take-off mass of 5 kg." />
         </node>
         <node concept="38pZY" id="1GUTkSnqlzl" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -303,13 +304,13 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSnql$7" role="3Z9vGx">
-        <property role="3HG_t5" value="Three ways to make a requirement measurable. R2 is only valid under an assumption (assume constraint). R6 allows a deviation around a target value (tolerance). The usage at the end gives the limit of R2 its project value." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Three ways to make a requirement measurable. R2 is only valid under an assumption (assume constraint). R6 allows a deviation around a target value (tolerance). The usage at the end gives the limit of R2 its project value." />
       </node>
       <node concept="3ZUotO" id="1GUTkSnql$8" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="1GUTkSnql$9" role="3w00ZY">
-          <property role="3HG_t5" value="The subject of the requirements. Its measurable properties are attributes." />
+          <property role="1_pRss" value="The subject of the requirements. Its measurable properties are attributes." />
         </node>
         <node concept="8EhU9" id="1GUTkSnql$a" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -369,7 +370,7 @@
         <property role="TrG5h" value="MinFlightTime" />
         <property role="6zCXJ" value="R2" />
         <node concept="3HG_t4" id="1GUTkSnql$$" role="66U86">
-          <property role="3HG_t5" value="With a payload of up to 1.2 kg, the drone shall fly for at least 25 minutes." />
+          <property role="1_pRss" value="With a payload of up to 1.2 kg, the drone shall fly for at least 25 minutes." />
         </node>
         <node concept="38pZY" id="1GUTkSnql$_" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -485,7 +486,7 @@
         <property role="TrG5h" value="CruiseSpeed" />
         <property role="6zCXJ" value="R6" />
         <node concept="3HG_t4" id="1GUTkSnql$Q" role="66U86">
-          <property role="3HG_t5" value="The drone shall cruise at 10 m/s, with a deviation of at most 1 m/s." />
+          <property role="1_pRss" value="The drone shall cruise at 10 m/s, with a deviation of at most 1 m/s." />
         </node>
         <node concept="38pZY" id="1GUTkSnql$R" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -676,8 +677,8 @@
       </node>
       <node concept="2h0jOo" id="1GUTkSnql_c" role="3Z9vGx" />
       <node concept="3HG_t4" id="1GUTkSnql_d" role="3Z9vGx">
-        <property role="3HG_t5" value="In this project a longer flight time is needed: the usage redefines the limit minTime of the definition with its own value. The definition itself is unchanged and can be reused elsewhere." />
         <property role="TrG5h" value="projectNote" />
+        <property role="1_pRss" value="In this project a longer flight time is needed: the usage redefines the limit minTime of the definition with its own value. The definition itself is unchanged and can be reused elsewhere." />
       </node>
       <node concept="SPUEH" id="1GUTkSnql_e" role="3Z9vGx">
         <property role="TrG5h" value="flightTimeReq" />
@@ -739,8 +740,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSnql_U" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). Continue with the cargo requirement R4 of lesson 1. The hexacopter has a parcelMass and a hoverAltitude.&#10;1. Give MaxParcelMass a limit parcelLimit of 1.2 kg and a require constraint that the parcelMass of the hexacopter is at most the limit.&#10;2. Add a requirement def HoverAltitude with the identifier R7: the drone shall hover at 20 m, with a deviation of at most 0.5 m. Write target and tolerance as attributes and add a require constraint.&#10;3. R7 is valid only when the hexacopter carries no parcel: add an assume constraint.&#10;4. Add a requirement usage of MaxParcelMass and redefine its limit with 0.8 kg for a small version of the project." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). Continue with the cargo requirement R4 of lesson 1. The hexacopter has a parcelMass and a hoverAltitude.&#10;1. Give MaxParcelMass a limit parcelLimit of 1.2 kg and a require constraint that the parcelMass of the hexacopter is at most the limit.&#10;2. Add a requirement def HoverAltitude with the identifier R7: the drone shall hover at 20 m, with a deviation of at most 0.5 m. Write target and tolerance as attributes and add a require constraint.&#10;3. R7 is valid only when the hexacopter carries no parcel: add an assume constraint.&#10;4. Add a requirement usage of MaxParcelMass and redefine its limit with 0.8 kg for a small version of the project." />
       </node>
       <node concept="3ZUotO" id="1GUTkSnql_V" role="3Z9vGx">
         <property role="TrG5h" value="Hexacopter" />
@@ -776,7 +777,7 @@
         <property role="TrG5h" value="MaxParcelMass" />
         <property role="6zCXJ" value="R4" />
         <node concept="3HG_t4" id="1GUTkSnqlAa" role="66U86">
-          <property role="3HG_t5" value="The drone shall carry a parcel of up to 1.2 kg." />
+          <property role="1_pRss" value="The drone shall carry a parcel of up to 1.2 kg." />
         </node>
         <node concept="38pZY" id="1GUTkSnqlAb" role="66U86">
           <property role="TrG5h" value="hexacopter" />
@@ -815,8 +816,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSnqlAP" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The tolerance is two attributes (target and deviation) and one constraint; the assumption is a second constraint of kind assume." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. The tolerance is two attributes (target and deviation) and one constraint; the assumption is a second constraint of kind assume." />
       </node>
       <node concept="3ZUotO" id="1GUTkSnqlAQ" role="3Z9vGx">
         <property role="TrG5h" value="Hexacopter" />
@@ -851,7 +852,7 @@
         <property role="TrG5h" value="MaxParcelMass" />
         <property role="6zCXJ" value="R4" />
         <node concept="3HG_t4" id="1GUTkSnqlB4" role="66U86">
-          <property role="3HG_t5" value="The drone shall carry a parcel of up to 1.2 kg." />
+          <property role="1_pRss" value="The drone shall carry a parcel of up to 1.2 kg." />
         </node>
         <node concept="38pZY" id="1GUTkSnqlB5" role="66U86">
           <property role="TrG5h" value="hexacopter" />
@@ -928,7 +929,7 @@
         <property role="TrG5h" value="HoverAltitude" />
         <property role="6zCXJ" value="R7" />
         <node concept="3HG_t4" id="1GUTkSnqlBk" role="66U86">
-          <property role="3HG_t5" value="The drone shall hover at 20 m, with a deviation of at most 0.5 m." />
+          <property role="1_pRss" value="The drone shall hover at 20 m, with a deviation of at most 0.5 m." />
         </node>
         <node concept="38pZY" id="1GUTkSnqlBl" role="66U86">
           <property role="TrG5h" value="hexacopter" />

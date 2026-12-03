@@ -2,7 +2,7 @@
 <model ref="r:1a1c8a6d-da0c-4eb7-8aac-11f080110708(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_03_Connect_the_Ports)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -90,12 +90,13 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -110,8 +111,8 @@
   <node concept="2h0jOr" id="dFZSsh_dDi">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="dFZSsh_dDj" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 3 - Connect the ports (about 30 minutes)&#10;Goal: say which part talks to which, by joining the ports that lesson 2 gave them.&#10;You will learn:&#10;- ordered collections: multiplicity specifies how many, while ordered establishes the positions used by #(1), #(2), ...&#10;- connect: joins two ports, read as 'from ... to ...'; the connection lives in the part that contains both ends&#10;- reaching a port: a path of names, one per level, for example drone.flightController.telemetryOut&#10;- what fits together: the same port def, one end plain and the other conjugated&#10;- a named connection with its own type: a connection def, and a connection usage that is typed by it&#10;- one of several: a part or port that exists several times is picked by giving the chosen one a name of its own: ref part latch1 : Latch = latches#(1);&#10;Roots in this model:&#10;_020_telemetry_link - the drone reports to the ground station through one connection&#10;_030_named_links - the same link, with a name and a connection def&#10;_040_pick_one - the two latches of the payload bay, each with its own connection&#10;_050_exercise - your turn: select and connect two ordered weight sensors&#10;_060_exercise_solution - one possible solution&#10;The exercise supplies WeightLink and its supporting definitions to keep the read-and-practice lesson within about 30 minutes. Positional selection and explicit named roles are compared in the review.&#10;&#10;Next lesson: flows of items between ports." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 3 - Connect the ports (about 30 minutes)&#10;Goal: say which part talks to which, by joining the ports that lesson 2 gave them.&#10;You will learn:&#10;- ordered collections: multiplicity specifies how many, while ordered establishes the positions used by #(1), #(2), ...&#10;- connect: joins two ports, read as 'from ... to ...'; the connection lives in the part that contains both ends&#10;- reaching a port: a path of names, one per level, for example drone.flightController.telemetryOut&#10;- what fits together: the same port def, one end plain and the other conjugated&#10;- a named connection with its own type: a connection def, and a connection usage that is typed by it&#10;- one of several: a part or port that exists several times is picked by giving the chosen one a name of its own: ref part latch1 : Latch = latches#(1);&#10;Roots in this model:&#10;_020_telemetry_link - the drone reports to the ground station through one connection&#10;_030_named_links - the same link, with a name and a connection def&#10;_040_pick_one - the two latches of the payload bay, each with its own connection&#10;_050_exercise - your turn: select and connect two ordered weight sensors&#10;_060_exercise_solution - one possible solution&#10;The exercise supplies WeightLink and its supporting definitions to keep the read-and-practice lesson within about 30 minutes. Positional selection and explicit named roles are compared in the review.&#10;&#10;Next lesson: flows of items between ports." />
     </node>
   </node>
   <node concept="2h0jOr" id="dFZSsh_dDk">
@@ -119,19 +120,19 @@
     <node concept="3Z9vzX" id="dFZSsh_dDl" role="2h0jOs">
       <property role="TrG5h" value="TelemetryLink" />
       <node concept="3HG_t4" id="dFZSsh_dDm" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone gives out telemetry; the ground station radio receives it. Both ends are ports of the same port def: the flight controller owns TelemetryPort as defined (it gives out), the radio owns the conjugate (it takes in). The connection is declared in DeliverySystem because that part contains both ends. The path drone.flightController.telemetryOut walks down one level at a time: the drone, its flight controller, its port. Rules checked for you: both ends are ports of the same port def, and exactly one of them is conjugated." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The drone gives out telemetry; the ground station radio receives it. Both ends are ports of the same port def: the flight controller owns TelemetryPort as defined (it gives out), the radio owns the conjugate (it takes in). The connection is declared in DeliverySystem because that part contains both ends. The path drone.flightController.telemetryOut walks down one level at a time: the drone, its flight controller, its port. Rules checked for you: both ends are ports of the same port def, and exactly one of them is conjugated." />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dDn" role="3Z9vGx">
         <property role="TrG5h" value="Telemetry" />
         <node concept="3HG_t4" id="dFZSsh_dDo" role="3w00ZY">
-          <property role="3HG_t5" value="Measured state of the drone, for the ground station." />
+          <property role="1_pRss" value="Measured state of the drone, for the ground station." />
         </node>
       </node>
       <node concept="3xZtmp" id="dFZSsh_dDp" role="3Z9vGx">
         <property role="TrG5h" value="TelemetryPort" />
         <node concept="3HG_t4" id="dFZSsh_dDq" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out telemetry. Seen from the part that owns the port." />
+          <property role="1_pRss" value="Gives out telemetry. Seen from the part that owns the port." />
         </node>
         <node concept="3w00Zz" id="dFZSsh_dDr" role="3xZtmj">
           <property role="TrG5h" value="data" />
@@ -151,7 +152,7 @@
       <node concept="3ZUotO" id="dFZSsh_dDx" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="dFZSsh_dDy" role="3w00ZY">
-          <property role="3HG_t5" value="Owns the telemetry port as defined." />
+          <property role="1_pRss" value="Owns the telemetry port as defined." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dDz" role="3w00ZY">
           <property role="TrG5h" value="telemetryOut" />
@@ -180,7 +181,7 @@
       <node concept="3ZUotO" id="dFZSsh_dDH" role="3Z9vGx">
         <property role="TrG5h" value="Radio" />
         <node concept="3HG_t4" id="dFZSsh_dDI" role="3w00ZY">
-          <property role="3HG_t5" value="Owns the conjugate: it takes telemetry in." />
+          <property role="1_pRss" value="Owns the conjugate: it takes telemetry in." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dDJ" role="3w00ZY">
           <property role="TrG5h" value="telemetryIn" />
@@ -211,7 +212,7 @@
       <node concept="3ZUotO" id="dFZSsh_dDU" role="3Z9vGx">
         <property role="TrG5h" value="DeliverySystem" />
         <node concept="3HG_t4" id="dFZSsh_dDV" role="3w00ZY">
-          <property role="3HG_t5" value="Contains both ends, so the connection is declared here." />
+          <property role="1_pRss" value="Contains both ends, so the connection is declared here." />
         </node>
         <node concept="8GF0z" id="dFZSsh_dDW" role="3w00ZY">
           <property role="TrG5h" value="drone" />
@@ -281,19 +282,19 @@
     <node concept="3Z9vzX" id="dFZSsh_dEi" role="2h0jOs">
       <property role="TrG5h" value="NamedLinks" />
       <node concept="3HG_t4" id="dFZSsh_dEj" role="3Z9vGx">
-        <property role="3HG_t5" value="A plain connect is anonymous and has no type. When the link itself matters - another team owns it, or it has its own properties - give it a name and a type. The type is a connection def: its ends are the two sides of the link, written as end ports, again one plain and one conjugated. The connection usage then says which connection def it is an instance of." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A plain connect is anonymous and has no type. When the link itself matters - another team owns it, or it has its own properties - give it a name and a type. The type is a connection def: its ends are the two sides of the link, written as end ports, again one plain and one conjugated. The connection usage then says which connection def it is an instance of." />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dEk" role="3Z9vGx">
         <property role="TrG5h" value="Telemetry" />
         <node concept="3HG_t4" id="dFZSsh_dEl" role="3w00ZY">
-          <property role="3HG_t5" value="Measured state of the drone, for the ground station." />
+          <property role="1_pRss" value="Measured state of the drone, for the ground station." />
         </node>
       </node>
       <node concept="3xZtmp" id="dFZSsh_dEm" role="3Z9vGx">
         <property role="TrG5h" value="TelemetryPort" />
         <node concept="3HG_t4" id="dFZSsh_dEn" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out telemetry." />
+          <property role="1_pRss" value="Gives out telemetry." />
         </node>
         <node concept="3w00Zz" id="dFZSsh_dEo" role="3xZtmj">
           <property role="TrG5h" value="data" />
@@ -312,7 +313,7 @@
       <node concept="2uUmlJ" id="dFZSsh_dEt" role="3Z9vGx">
         <property role="TrG5h" value="TelemetryLink" />
         <node concept="3HG_t4" id="dFZSsh_dEu" role="3w00ZY">
-          <property role="3HG_t5" value="The radio link that carries telemetry from the drone to the ground station." />
+          <property role="1_pRss" value="The radio link that carries telemetry from the drone to the ground station." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dEv" role="3w00ZY">
           <property role="TrG5h" value="sender" />
@@ -396,7 +397,7 @@
       <node concept="3ZUotO" id="dFZSsh_dF1" role="3Z9vGx">
         <property role="TrG5h" value="DeliverySystem" />
         <node concept="3HG_t4" id="dFZSsh_dF2" role="3w00ZY">
-          <property role="3HG_t5" value="The named link: telemetryLink is a TelemetryLink between the two ports." />
+          <property role="1_pRss" value="The named link: telemetryLink is a TelemetryLink between the two ports." />
         </node>
         <node concept="8GF0z" id="dFZSsh_dF3" role="3w00ZY">
           <property role="TrG5h" value="drone" />
@@ -475,19 +476,19 @@
     <node concept="3Z9vzX" id="dFZSsh_dFs" role="2h0jOs">
       <property role="TrG5h" value="PickOne" />
       <node concept="3HG_t4" id="dFZSsh_dFt" role="3Z9vGx">
-        <property role="3HG_t5" value="The payload bay holds two latches; the flight controller has one release port for each. A connection joins single ports, so each connection must say which latch and which port. In SysML v2 you do that by giving the chosen element a name of its own: a reference usage, written ref, whose value picks the element by its position - #(1) is the first. The connection then uses that name. Positions start at 1. The latches and releaseOut port collections are explicitly ordered. Multiplicity alone says how many, not their order. An index identifies a position in that ordering; it is not a permanent physical identity if the ordering changes. When left and right are engineering roles, separate named part usages can express those roles directly without positional selection.&#10;&#10;Recall A2's independent choices. latches and releaseOut are ordered and unique: two positions denote two distinct members. Identical part or port types do not make those members identical. nonunique would permit a repeated member; it would not establish a stable left/right engineering role.&#10;&#10;If the latch ordering is reversed, latch1 still selects position one, which can now contain the other latch. A reference name does not freeze the position's former occupant. Use explicit leftLatch and rightLatch roles when the wiring contract depends on those roles." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The payload bay holds two latches; the flight controller has one release port for each. A connection joins single ports, so each connection must say which latch and which port. In SysML v2 you do that by giving the chosen element a name of its own: a reference usage, written ref, whose value picks the element by its position - #(1) is the first. The connection then uses that name. Positions start at 1. The latches and releaseOut port collections are explicitly ordered. Multiplicity alone says how many, not their order. An index identifies a position in that ordering; it is not a permanent physical identity if the ordering changes. When left and right are engineering roles, separate named part usages can express those roles directly without positional selection.&#10;&#10;Recall A2's independent choices. latches and releaseOut are ordered and unique: two positions denote two distinct members. Identical part or port types do not make those members identical. nonunique would permit a repeated member; it would not establish a stable left/right engineering role.&#10;&#10;If the latch ordering is reversed, latch1 still selects position one, which can now contain the other latch. A reference name does not freeze the position's former occupant. Use explicit leftLatch and rightLatch roles when the wiring contract depends on those roles." />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dFu" role="3Z9vGx">
         <property role="TrG5h" value="ReleaseCommand" />
         <node concept="3HG_t4" id="dFZSsh_dFv" role="3w00ZY">
-          <property role="3HG_t5" value="The command to open a latch." />
+          <property role="1_pRss" value="The command to open a latch." />
         </node>
       </node>
       <node concept="3xZtmp" id="dFZSsh_dFw" role="3Z9vGx">
         <property role="TrG5h" value="ReleasePort" />
         <node concept="3HG_t4" id="dFZSsh_dFx" role="3xZtmj">
-          <property role="3HG_t5" value="Receives a release command." />
+          <property role="1_pRss" value="Receives a release command." />
         </node>
         <node concept="3w00Zz" id="dFZSsh_dFy" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -504,7 +505,7 @@
       <node concept="3ZUotO" id="dFZSsh_dFB" role="3Z9vGx">
         <property role="TrG5h" value="Latch" />
         <node concept="3HG_t4" id="dFZSsh_dFC" role="3w00ZY">
-          <property role="3HG_t5" value="Holds the parcel until it is released." />
+          <property role="1_pRss" value="Holds the parcel until it is released." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dFD" role="3w00ZY">
           <property role="TrG5h" value="commandIn" />
@@ -538,7 +539,7 @@
       <node concept="3ZUotO" id="dFZSsh_dFO" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="dFZSsh_dFP" role="3w00ZY">
-          <property role="3HG_t5" value="Sends one release command to each latch: it owns the conjugate, twice." />
+          <property role="1_pRss" value="Sends one release command to each latch: it owns the conjugate, twice." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dFQ" role="3w00ZY">
           <property role="TrG5h" value="releaseOut" />
@@ -561,7 +562,7 @@
       <node concept="3ZUotO" id="dFZSsh_dFX" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="dFZSsh_dFY" role="3w00ZY">
-          <property role="3HG_t5" value="Each latch and each release port gets a name; the two connections use these names." />
+          <property role="1_pRss" value="Each latch and each release port gets a name; the two connections use these names." />
         </node>
         <node concept="8GF0z" id="dFZSsh_dFZ" role="3w00ZY">
           <property role="TrG5h" value="flightController" />
@@ -779,19 +780,19 @@
     <node concept="3Z9vzX" id="dFZSsh_dGM" role="2h0jOs">
       <property role="TrG5h" value="WeightLinkExercise" />
       <node concept="3HG_t4" id="dFZSsh_dGN" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The payload bay has two weightSensors, and the controller has two weightIn ports. The item, port and WeightLink connection definitions are supplied.&#10;1. Declare both collections ordered so positional selection is intentional.&#10;2. Inside Drone, add reference parts sensor1 and sensor2 typed by WeightSensor, with values payloadBay.weightSensors#(1) and payloadBay.weightSensors#(2).&#10;3. Add reference ports input1 and input2 typed by the conjugate of WeightPort, selecting flightController.weightIn#(1) and #(2).&#10;4. Add named connections firstWeightLink and secondWeightLink, typed by the supplied WeightLink. Connect each sensor reference's weightOut port to the corresponding input reference.&#10;5. Explain what an index means here and why declaring multiplicity two alone does not establish an ordering. Why are these two-member collections still unique? If their ordering is reversed, does sensor1 necessarily denote the former first sensor? When would explicit leftSensor and rightSensor roles be clearer?&#10;&#10;Review: ordering selects positions; the references identify the selected existing elements, and the connections relate their ports." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The payload bay has two weightSensors, and the controller has two weightIn ports. The item, port and WeightLink connection definitions are supplied.&#10;1. Declare both collections ordered so positional selection is intentional.&#10;2. Inside Drone, add reference parts sensor1 and sensor2 typed by WeightSensor, with values payloadBay.weightSensors#(1) and payloadBay.weightSensors#(2).&#10;3. Add reference ports input1 and input2 typed by the conjugate of WeightPort, selecting flightController.weightIn#(1) and #(2).&#10;4. Add named connections firstWeightLink and secondWeightLink, typed by the supplied WeightLink. Connect each sensor reference's weightOut port to the corresponding input reference.&#10;5. Explain what an index means here and why declaring multiplicity two alone does not establish an ordering. Why are these two-member collections still unique? If their ordering is reversed, does sensor1 necessarily denote the former first sensor? When would explicit leftSensor and rightSensor roles be clearer?&#10;&#10;Review: ordering selects positions; the references identify the selected existing elements, and the connections relate their ports." />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dGO" role="3Z9vGx">
         <property role="TrG5h" value="WeightReading" />
         <node concept="3HG_t4" id="dFZSsh_dGP" role="3w00ZY">
-          <property role="3HG_t5" value="The measured weight of the parcel." />
+          <property role="1_pRss" value="The measured weight of the parcel." />
         </node>
       </node>
       <node concept="3xZtmp" id="dFZSsh_dGQ" role="3Z9vGx">
         <property role="TrG5h" value="WeightPort" />
         <node concept="3HG_t4" id="dFZSsh_dGR" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out a weight reading." />
+          <property role="1_pRss" value="Gives out a weight reading." />
         </node>
         <node concept="3w00Zz" id="dFZSsh_dGS" role="3xZtmj">
           <property role="TrG5h" value="reading" />
@@ -810,7 +811,7 @@
       <node concept="3ZUotO" id="dFZSsh_dGX" role="3Z9vGx">
         <property role="TrG5h" value="WeightSensor" />
         <node concept="3HG_t4" id="dFZSsh_dGY" role="3w00ZY">
-          <property role="3HG_t5" value="Measures the parcel." />
+          <property role="1_pRss" value="Measures the parcel." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dGZ" role="3w00ZY">
           <property role="TrG5h" value="weightOut" />
@@ -843,7 +844,7 @@
       <node concept="3ZUotO" id="dFZSsh_dH9" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="dFZSsh_dHa" role="3w00ZY">
-          <property role="3HG_t5" value="Takes the weight in: it owns the conjugate." />
+          <property role="1_pRss" value="Takes the weight in: it owns the conjugate." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dHb" role="3w00ZY">
           <property role="TrG5h" value="weightIn" />
@@ -923,19 +924,19 @@
     <node concept="3Z9vzX" id="dFZSsh_dHs" role="2h0jOs">
       <property role="TrG5h" value="WeightLinkSolution" />
       <node concept="3HG_t4" id="dFZSsh_dHt" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. weightSensors and weightIn are ordered collections of two elements, with positions starting at one. The typed references select the existing sensors and controller inputs; they do not add sensors or ports. The first and second WeightLink instances connect matching positions. WeightLink is supplied so the exercise concentrates on selection and wiring. If left and right are design roles that must survive reordering, model those roles explicitly instead of relying on an index.&#10;&#10;Both collections remain unique because nonunique is absent. Two sensors with identical specifications are still distinct members. Reversing the ordering can change which sensor sensor1 selects; #(1) expresses a position, not a serial number or a persistent left-hand role." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. weightSensors and weightIn are ordered collections of two elements, with positions starting at one. The typed references select the existing sensors and controller inputs; they do not add sensors or ports. The first and second WeightLink instances connect matching positions. WeightLink is supplied so the exercise concentrates on selection and wiring. If left and right are design roles that must survive reordering, model those roles explicitly instead of relying on an index.&#10;&#10;Both collections remain unique because nonunique is absent. Two sensors with identical specifications are still distinct members. Reversing the ordering can change which sensor sensor1 selects; #(1) expresses a position, not a serial number or a persistent left-hand role." />
       </node>
       <node concept="3w00Z_" id="dFZSsh_dHu" role="3Z9vGx">
         <property role="TrG5h" value="WeightReading" />
         <node concept="3HG_t4" id="dFZSsh_dHv" role="3w00ZY">
-          <property role="3HG_t5" value="The measured weight of the parcel." />
+          <property role="1_pRss" value="The measured weight of the parcel." />
         </node>
       </node>
       <node concept="3xZtmp" id="dFZSsh_dHw" role="3Z9vGx">
         <property role="TrG5h" value="WeightPort" />
         <node concept="3HG_t4" id="dFZSsh_dHx" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out a weight reading." />
+          <property role="1_pRss" value="Gives out a weight reading." />
         </node>
         <node concept="3w00Zz" id="dFZSsh_dHy" role="3xZtmj">
           <property role="TrG5h" value="reading" />
@@ -954,7 +955,7 @@
       <node concept="3ZUotO" id="dFZSsh_dHB" role="3Z9vGx">
         <property role="TrG5h" value="WeightSensor" />
         <node concept="3HG_t4" id="dFZSsh_dHC" role="3w00ZY">
-          <property role="3HG_t5" value="Measures the parcel." />
+          <property role="1_pRss" value="Measures the parcel." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dHD" role="3w00ZY">
           <property role="TrG5h" value="weightOut" />
@@ -988,7 +989,7 @@
       <node concept="3ZUotO" id="dFZSsh_dHN" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="dFZSsh_dHO" role="3w00ZY">
-          <property role="3HG_t5" value="Takes the weight in: it owns the conjugate." />
+          <property role="1_pRss" value="Takes the weight in: it owns the conjugate." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dHP" role="3w00ZY">
           <property role="TrG5h" value="weightIn" />
@@ -1010,7 +1011,7 @@
       <node concept="2uUmlJ" id="dFZSsh_dHU" role="3Z9vGx">
         <property role="TrG5h" value="WeightLink" />
         <node concept="3HG_t4" id="dFZSsh_dHV" role="3w00ZY">
-          <property role="3HG_t5" value="The wire between the weight sensor and the flight controller." />
+          <property role="1_pRss" value="The wire between the weight sensor and the flight controller." />
         </node>
         <node concept="3xZtmn" id="dFZSsh_dHW" role="3w00ZY">
           <property role="TrG5h" value="sender" />

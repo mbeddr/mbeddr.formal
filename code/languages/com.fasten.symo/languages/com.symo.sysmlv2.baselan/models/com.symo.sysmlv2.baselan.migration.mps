@@ -6230,5 +6230,86 @@
       <ref role="3uigEE" to="slm6:5TUCQr2ybBO" resolve="HasMigrationScriptReference" />
     </node>
   </node>
+  <node concept="Z5qvL" id="2yFW2ac2wfs">
+    <property role="Z5qvQ" value="17" />
+    <property role="TrG5h" value="DocumentationInheritsCommentText" />
+    <property role="1AQGQl" value="Documentation now specializes Comment: move documentation body and locale onto the inherited comment properties, preserving existing text." />
+    <node concept="Z4OXk" id="2yFW2ac2wft" role="Z5rET">
+      <node concept="2pBcaW" id="2yFW2ac2wfu" role="Z5P1v">
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+        <property role="2pBcoG" value="3828348643708195211" />
+        <property role="2pBc3U" value="SysMLv2Documentation.body" />
+      </node>
+      <node concept="Z4PCV" id="2yFW2ac2wfv" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:5oZmK$Nm2Kl" resolve="body" />
+      </node>
+      <node concept="7a1rK" id="2yFW2ac2wfw" role="7agGg">
+        <node concept="2x5zR_" id="2yFW2ac2wfx" role="HTpAA">
+          <property role="2x5zRo" value="t33gbziv1wgb" />
+          <property role="2x5zRA" value="body" />
+          <node concept="2x4n5u" id="2yFW2ac2wfy" role="2x5zRt">
+            <property role="2x4n5l" value="t33gbziv1wga" />
+            <property role="2x4mPI" value="SysMLv2Documentation" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="2yFW2ac2wfz" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="2x5zR_" id="2yFW2ac2wf$" role="HTpA_">
+          <property role="2x5zRo" value="1b7t9t6uk59n9" />
+          <property role="2x5zRA" value="body" />
+          <node concept="2x4n5u" id="2yFW2ac2wf_" role="2x5zRt">
+            <property role="2x4n5l" value="1b7t9t6uk59n5" />
+            <property role="2x4mPI" value="SysMLv2Comment" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="2yFW2ac2wfA" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="2yFW2ac2wfB" role="Z5rET">
+      <node concept="2pBcaW" id="2yFW2ac2wfC" role="Z5P1v">
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+        <property role="2pBcoG" value="6214786105868823585" />
+        <property role="2pBc3U" value="SysMLv2Documentation.locale" />
+      </node>
+      <node concept="Z4PCV" id="2yFW2ac2wfD" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:5oZmK$Nm2Km" resolve="locale" />
+      </node>
+      <node concept="7a1rK" id="2yFW2ac2wfE" role="7agGg">
+        <node concept="2x5zR_" id="2yFW2ac2wfF" role="HTpAA">
+          <property role="2x5zRo" value="1b7t9t6uk59nl" />
+          <property role="2x5zRA" value="locale" />
+          <node concept="2x4n5u" id="2yFW2ac2wfG" role="2x5zRt">
+            <property role="2x4n5l" value="t33gbziv1wga" />
+            <property role="2x4mPI" value="SysMLv2Documentation" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="2yFW2ac2wfH" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="2x5zR_" id="2yFW2ac2wfI" role="HTpA_">
+          <property role="2x5zRo" value="1b7t9t6uk59na" />
+          <property role="2x5zRA" value="locale" />
+          <node concept="2x4n5u" id="2yFW2ac2wfJ" role="2x5zRt">
+            <property role="2x4n5l" value="1b7t9t6uk59n5" />
+            <property role="2x4mPI" value="SysMLv2Comment" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="2yFW2ac2wfK" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

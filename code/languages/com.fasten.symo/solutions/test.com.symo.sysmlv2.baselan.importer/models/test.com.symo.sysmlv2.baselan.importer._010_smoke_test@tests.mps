@@ -8,7 +8,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
@@ -611,10 +611,7 @@
       </concept>
       <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="6214786105868823585" name="locale" index="1_pRsC" />
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="6939350625132162848" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionEffectMembership" flags="ng" index="3QFEA0">
         <child id="6939350625132162850" name="action" index="3QFEA2" />
       </concept>
@@ -14961,35 +14958,35 @@
       <node concept="2h0jOr" id="5PKUUe1v6YD" role="1qenE9">
         <property role="TrG5h" value="DocFile" />
         <node concept="3HG_t4" id="5PKUUe1v6YE" role="2h0jOs">
-          <property role="3HG_t5" value="File doc" />
+          <property role="1_pRss" value="File doc" />
         </node>
         <node concept="3Z9vzX" id="5PKUUe1v6YF" role="2h0jOs">
           <property role="TrG5h" value="P" />
           <node concept="3HG_t4" id="5PKUUe1v6YG" role="3Z9vGx">
-            <property role="3HG_t5" value="Package doc" />
+            <property role="1_pRss" value="Package doc" />
           </node>
           <node concept="3ZUotO" id="5PKUUe1v6YH" role="3Z9vGx">
             <property role="TrG5h" value="A" />
             <node concept="3HG_t4" id="5PKUUe1v6YI" role="3w00ZY">
-              <property role="3HG_t5" value="Part doc" />
+              <property role="1_pRss" value="Part doc" />
             </node>
           </node>
           <node concept="8EhVW" id="5PKUUe1v6YJ" role="3Z9vGx">
             <property role="TrG5h" value="Mass" />
             <node concept="3HG_t4" id="5PKUUe1v6YK" role="8EhVZ">
-              <property role="3HG_t5" value="Attribute doc" />
+              <property role="1_pRss" value="Attribute doc" />
             </node>
           </node>
           <node concept="3xZtmp" id="5PKUUe1v6YL" role="3Z9vGx">
             <property role="TrG5h" value="FuelPort" />
             <node concept="3HG_t4" id="5PKUUe1v6YM" role="3xZtmj">
-              <property role="3HG_t5" value="Port doc" />
+              <property role="1_pRss" value="Port doc" />
             </node>
           </node>
           <node concept="3w00Z_" id="5PKUUe1v6YN" role="3Z9vGx">
             <property role="TrG5h" value="Fuel" />
             <node concept="3HG_t4" id="5PKUUe1v6YO" role="3w00ZY">
-              <property role="3HG_t5" value="Item doc" />
+              <property role="1_pRss" value="Item doc" />
             </node>
           </node>
         </node>
@@ -15002,12 +14999,12 @@
       <node concept="2h0jOr" id="5PKUUe1v6YR" role="1qenE9">
         <property role="TrG5h" value="MultiDocFile" />
         <node concept="3HG_t4" id="5PKUUe1v6YS" role="2h0jOs">
-          <property role="3HG_t5" value="Line one&#10;Line two" />
+          <property role="1_pRss" value="Line one&#10;Line two" />
         </node>
         <node concept="3Z9vzX" id="5PKUUe1v6YT" role="2h0jOs">
           <property role="TrG5h" value="P" />
           <node concept="3HG_t4" id="5PKUUe1v6YU" role="3Z9vGx">
-            <property role="3HG_t5" value="First line&#10;Second line&#10;Third line" />
+            <property role="1_pRss" value="First line&#10;Second line&#10;Third line" />
           </node>
         </node>
         <node concept="3xLA65" id="5PKUUe1v6YV" role="lGtFl">
@@ -15788,9 +15785,9 @@
             <property role="1_pRsv" value="en_US" />
           </node>
           <node concept="3HG_t4" id="5PKUUe1v6Sb" role="3Z9vGx">
-            <property role="3HG_t5" value="Named doc" />
             <property role="TrG5h" value="D1" />
-            <property role="1_pRsC" value="de" />
+            <property role="1_pRss" value="Named doc" />
+            <property role="1_pRsv" value="de" />
           </node>
           <node concept="3ZUotO" id="5PKUUe1v6Sc" role="3Z9vGx">
             <property role="TrG5h" value="A" />
@@ -15806,7 +15803,7 @@
           <node concept="3ZUotO" id="5PKUUe1v6Sg" role="3Z9vGx">
             <property role="TrG5h" value="B" />
             <node concept="3HG_t4" id="5PKUUe1v6Sh" role="3w00ZY">
-              <property role="3HG_t5" value="B doc" />
+              <property role="1_pRss" value="B doc" />
             </node>
           </node>
           <node concept="1_pRso" id="5PKUUe1v6Si" role="3Z9vGx">
@@ -18849,7 +18846,7 @@
                 <property role="TrG5h" value="latency" />
               </node>
               <node concept="3HG_t4" id="4QEfSMFan3n" role="8GFem">
-                <property role="3HG_t5" value="uplink" />
+                <property role="1_pRss" value="uplink" />
               </node>
             </node>
             <node concept="2uUmlE" id="3MUZSeFU7uu" role="3w00ZY">

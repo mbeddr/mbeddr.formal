@@ -2,7 +2,7 @@
 <model ref="r:63361c71-2acd-427e-a38f-ce38b7415ba0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_04_Define_the_Interface)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -66,9 +66,10 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -83,8 +84,8 @@
   <node concept="2h0jOr" id="6p3MfvoKll2">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="6p3MfvoKll3" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 4 - Define the interface: what flows across (about 30 minutes)&#10;Goal: say not only that two parts are connected, but what travels over the connection, and write that down once as an interface.&#10;You will learn:&#10;- flow: a connection that also names what travels, read as 'of payload from ... to ...'&#10;- the ends of a flow are the items inside the ports, not the ports: drone.flightController.telemetryOut.data&#10;- direction is checked: a flow starts at an out item and ends at an in item; a conjugated port swaps the two&#10;- interface def: the contract of a link, with an end port for each side and the flows between them, in both directions if needed&#10;- interface usage: a link that is an instance of an interface def; its ends must fit the contract (same port def or a specialization, same conjugation)&#10;Roots in this model:&#10;_020_telemetry_flow - telemetry flows from the drone to the ground station&#10;_030_interface - the same link as a reusable interface def with a flow each way&#10;_040_exercise - your turn: the command uplink&#10;_050_exercise_solution - one possible solution&#10;Next lesson: make variants by specialization." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 4 - Define the interface: what flows across (about 30 minutes)&#10;Goal: say not only that two parts are connected, but what travels over the connection, and write that down once as an interface.&#10;You will learn:&#10;- flow: a connection that also names what travels, read as 'of payload from ... to ...'&#10;- the ends of a flow are the items inside the ports, not the ports: drone.flightController.telemetryOut.data&#10;- direction is checked: a flow starts at an out item and ends at an in item; a conjugated port swaps the two&#10;- interface def: the contract of a link, with an end port for each side and the flows between them, in both directions if needed&#10;- interface usage: a link that is an instance of an interface def; its ends must fit the contract (same port def or a specialization, same conjugation)&#10;Roots in this model:&#10;_020_telemetry_flow - telemetry flows from the drone to the ground station&#10;_030_interface - the same link as a reusable interface def with a flow each way&#10;_040_exercise - your turn: the command uplink&#10;_050_exercise_solution - one possible solution&#10;Next lesson: make variants by specialization." />
     </node>
   </node>
   <node concept="2h0jOr" id="6p3MfvoKll4">
@@ -92,19 +93,19 @@
     <node concept="3Z9vzX" id="6p3MfvoKll5" role="2h0jOs">
       <property role="TrG5h" value="TelemetryFlow" />
       <node concept="3HG_t4" id="6p3MfvoKll6" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 3 joined two ports with connect. A flow does the same and adds what travels: the payload, here Telemetry. The two ends of a flow are not the ports but the items inside them, so the path goes one step further, to data. Read it from the source to the target: the drone gives out, the ground station takes in." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Lesson 3 joined two ports with connect. A flow does the same and adds what travels: the payload, here Telemetry. The two ends of a flow are not the ports but the items inside them, so the path goes one step further, to data. Read it from the source to the target: the drone gives out, the ground station takes in." />
       </node>
       <node concept="3w00Z_" id="6p3MfvoKll7" role="3Z9vGx">
         <property role="TrG5h" value="Telemetry" />
         <node concept="3HG_t4" id="6p3MfvoKll8" role="3w00ZY">
-          <property role="3HG_t5" value="Measured state of the drone, for the ground station." />
+          <property role="1_pRss" value="Measured state of the drone, for the ground station." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoKll9" role="3Z9vGx">
         <property role="TrG5h" value="TelemetryPort" />
         <node concept="3HG_t4" id="6p3MfvoKlla" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out telemetry." />
+          <property role="1_pRss" value="Gives out telemetry." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoKllb" role="3xZtmj">
           <property role="TrG5h" value="data" />
@@ -124,7 +125,7 @@
       <node concept="3ZUotO" id="6p3MfvoKllh" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="6p3MfvoKlli" role="3w00ZY">
-          <property role="3HG_t5" value="Owns the telemetry port as defined." />
+          <property role="1_pRss" value="Owns the telemetry port as defined." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKllj" role="3w00ZY">
           <property role="TrG5h" value="telemetryOut" />
@@ -153,7 +154,7 @@
       <node concept="3ZUotO" id="6p3MfvoKllt" role="3Z9vGx">
         <property role="TrG5h" value="Radio" />
         <node concept="3HG_t4" id="6p3MfvoKllu" role="3w00ZY">
-          <property role="3HG_t5" value="Owns the conjugate: telemetry comes in." />
+          <property role="1_pRss" value="Owns the conjugate: telemetry comes in." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKllv" role="3w00ZY">
           <property role="TrG5h" value="telemetryIn" />
@@ -184,7 +185,7 @@
       <node concept="3ZUotO" id="6p3MfvoKllE" role="3Z9vGx">
         <property role="TrG5h" value="DeliverySystem" />
         <node concept="3HG_t4" id="6p3MfvoKllF" role="3w00ZY">
-          <property role="3HG_t5" value="The flow replaces the plain connect. data is an out item of the plain port; seen through the conjugated port it is an in item, so the direction is right." />
+          <property role="1_pRss" value="The flow replaces the plain connect. data is an out item of the plain port; seen through the conjugated port it is an in item, so the direction is right." />
         </node>
         <node concept="8GF0z" id="6p3MfvoKllG" role="3w00ZY">
           <property role="TrG5h" value="drone" />
@@ -271,25 +272,25 @@
     <node concept="3Z9vzX" id="6p3MfvoKlm7" role="2h0jOs">
       <property role="TrG5h" value="DataLink" />
       <node concept="3HG_t4" id="6p3MfvoKlm8" role="3Z9vGx">
-        <property role="3HG_t5" value="When the same kind of link appears again and again, write the contract once. An interface def has one end port for each side, one plain and one conjugated, and the flows between its ends. A port def that carries items in both directions gives a flow each way: telemetry from the sender, an acknowledgement back. An interface usage then says which two ports are joined by this contract." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="When the same kind of link appears again and again, write the contract once. An interface def has one end port for each side, one plain and one conjugated, and the flows between its ends. A port def that carries items in both directions gives a flow each way: telemetry from the sender, an acknowledgement back. An interface usage then says which two ports are joined by this contract." />
       </node>
       <node concept="3w00Z_" id="6p3MfvoKlm9" role="3Z9vGx">
         <property role="TrG5h" value="Telemetry" />
         <node concept="3HG_t4" id="6p3MfvoKlma" role="3w00ZY">
-          <property role="3HG_t5" value="Measured state of the drone, for the ground station." />
+          <property role="1_pRss" value="Measured state of the drone, for the ground station." />
         </node>
       </node>
       <node concept="3w00Z_" id="6p3MfvoKlmb" role="3Z9vGx">
         <property role="TrG5h" value="Ack" />
         <node concept="3HG_t4" id="6p3MfvoKlmc" role="3w00ZY">
-          <property role="3HG_t5" value="Receipt of a telemetry message." />
+          <property role="1_pRss" value="Receipt of a telemetry message." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoKlmd" role="3Z9vGx">
         <property role="TrG5h" value="TelemetryPort" />
         <node concept="3HG_t4" id="6p3MfvoKlme" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out telemetry and takes in the acknowledgement." />
+          <property role="1_pRss" value="Gives out telemetry and takes in the acknowledgement." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoKlmf" role="3xZtmj">
           <property role="TrG5h" value="data" />
@@ -319,7 +320,7 @@
       <node concept="2gGTne" id="6p3MfvoKlmp" role="3Z9vGx">
         <property role="TrG5h" value="Datalink" />
         <node concept="3HG_t4" id="6p3MfvoKlmq" role="3w00ZY">
-          <property role="3HG_t5" value="The radio link between the drone and the ground station. The flows run between the end ports, so they name the ends, not parts of the drone." />
+          <property role="1_pRss" value="The radio link between the drone and the ground station. The flows run between the end ports, so they name the ends, not parts of the drone." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKlmr" role="3w00ZY">
           <property role="TrG5h" value="src" />
@@ -479,7 +480,7 @@
       <node concept="3ZUotO" id="6p3MfvoKlnp" role="3Z9vGx">
         <property role="TrG5h" value="DeliverySystem" />
         <node concept="3HG_t4" id="6p3MfvoKlnq" role="3w00ZY">
-          <property role="3HG_t5" value="link is a Datalink: the drone port is the source end, the ground station port the target end. Swap them and the check reports that the ends do not match the interface def." />
+          <property role="1_pRss" value="link is a Datalink: the drone port is the source end, the ground station port the target end. Swap them and the check reports that the ends do not match the interface def." />
         </node>
         <node concept="8GF0z" id="6p3MfvoKlnr" role="3w00ZY">
           <property role="TrG5h" value="drone" />
@@ -558,19 +559,19 @@
     <node concept="3Z9vzX" id="6p3MfvoKlnO" role="2h0jOs">
       <property role="TrG5h" value="CommandUplinkExercise" />
       <node concept="3HG_t4" id="6p3MfvoKlnP" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The definitions below are given. Complete the Mission:&#10;1. Let the command flow from the operator to the flight controller. Mind the paths and end each one at the item.&#10;2. Write the link as an interface def CommandLink with a plain and a conjugated end port and the flow between them, and use it as an interface usage.&#10;Think about which end of the interface is plain and which one is conjugated." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The definitions below are given. Complete the Mission:&#10;1. Let the command flow from the operator to the flight controller. Mind the paths and end each one at the item.&#10;2. Write the link as an interface def CommandLink with a plain and a conjugated end port and the flow between them, and use it as an interface usage.&#10;Think about which end of the interface is plain and which one is conjugated." />
       </node>
       <node concept="3w00Z_" id="6p3MfvoKlnQ" role="3Z9vGx">
         <property role="TrG5h" value="Command" />
         <node concept="3HG_t4" id="6p3MfvoKlnR" role="3w00ZY">
-          <property role="3HG_t5" value="A command from the ground station to the drone." />
+          <property role="1_pRss" value="A command from the ground station to the drone." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoKlnS" role="3Z9vGx">
         <property role="TrG5h" value="CommandPort" />
         <node concept="3HG_t4" id="6p3MfvoKlnT" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out commands." />
+          <property role="1_pRss" value="Gives out commands." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoKlnU" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -589,7 +590,7 @@
       <node concept="3ZUotO" id="6p3MfvoKlnZ" role="3Z9vGx">
         <property role="TrG5h" value="Operator" />
         <node concept="3HG_t4" id="6p3MfvoKlo0" role="3w00ZY">
-          <property role="3HG_t5" value="Sends commands." />
+          <property role="1_pRss" value="Sends commands." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKlo1" role="3w00ZY">
           <property role="TrG5h" value="commandOut" />
@@ -618,7 +619,7 @@
       <node concept="3ZUotO" id="6p3MfvoKlob" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="6p3MfvoKloc" role="3w00ZY">
-          <property role="3HG_t5" value="Takes commands in: it owns the conjugate." />
+          <property role="1_pRss" value="Takes commands in: it owns the conjugate." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKlod" role="3w00ZY">
           <property role="TrG5h" value="commandIn" />
@@ -677,19 +678,19 @@
     <node concept="3Z9vzX" id="6p3MfvoKloz" role="2h0jOs">
       <property role="TrG5h" value="CommandUplinkSolution" />
       <node concept="3HG_t4" id="6p3MfvoKlo$" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The operator gives out, so its port is the plain end; the flight controller owns the conjugate. In the interface def the flow runs from the plain end to the conjugated one, and the interface usage lists the operator port first." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. The operator gives out, so its port is the plain end; the flight controller owns the conjugate. In the interface def the flow runs from the plain end to the conjugated one, and the interface usage lists the operator port first." />
       </node>
       <node concept="3w00Z_" id="6p3MfvoKlo_" role="3Z9vGx">
         <property role="TrG5h" value="Command" />
         <node concept="3HG_t4" id="6p3MfvoKloA" role="3w00ZY">
-          <property role="3HG_t5" value="A command from the ground station to the drone." />
+          <property role="1_pRss" value="A command from the ground station to the drone." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoKloB" role="3Z9vGx">
         <property role="TrG5h" value="CommandPort" />
         <node concept="3HG_t4" id="6p3MfvoKloC" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out commands." />
+          <property role="1_pRss" value="Gives out commands." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoKloD" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -708,7 +709,7 @@
       <node concept="3ZUotO" id="6p3MfvoKloI" role="3Z9vGx">
         <property role="TrG5h" value="Operator" />
         <node concept="3HG_t4" id="6p3MfvoKloJ" role="3w00ZY">
-          <property role="3HG_t5" value="Sends commands." />
+          <property role="1_pRss" value="Sends commands." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKloK" role="3w00ZY">
           <property role="TrG5h" value="commandOut" />
@@ -737,7 +738,7 @@
       <node concept="3ZUotO" id="6p3MfvoKloU" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="6p3MfvoKloV" role="3w00ZY">
-          <property role="3HG_t5" value="Takes commands in: it owns the conjugate." />
+          <property role="1_pRss" value="Takes commands in: it owns the conjugate." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKloW" role="3w00ZY">
           <property role="TrG5h" value="commandIn" />
@@ -767,7 +768,7 @@
       <node concept="2gGTne" id="6p3MfvoKlp6" role="3Z9vGx">
         <property role="TrG5h" value="CommandLink" />
         <node concept="3HG_t4" id="6p3MfvoKlp7" role="3w00ZY">
-          <property role="3HG_t5" value="The uplink from the ground station to the drone." />
+          <property role="1_pRss" value="The uplink from the ground station to the drone." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoKlp8" role="3w00ZY">
           <property role="TrG5h" value="src" />

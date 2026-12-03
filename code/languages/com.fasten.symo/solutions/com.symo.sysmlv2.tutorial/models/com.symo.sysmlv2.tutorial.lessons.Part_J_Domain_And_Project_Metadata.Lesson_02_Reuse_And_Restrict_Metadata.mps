@@ -2,7 +2,7 @@
 <model ref="r:da387516-5be4-4159-abd8-d326e850d9ed(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_02_Reuse_And_Restrict_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -67,6 +67,9 @@
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472907" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinition" flags="ng" index="1_WVX2" />
       <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
         <property id="6214786105876472920" name="atSign" index="1_WVXh" />
@@ -80,9 +83,7 @@
         <child id="6214786105876472931" name="value" index="1_WVXE" />
         <child id="6214786105876472930" name="feature" index="1_WVXF" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -101,8 +102,8 @@
   <node concept="2h0jOr" id="5GrCtd940ma">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="5GrCtd940mb" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson J2 - Reuse metadata and restrict applicability (about 30 minutes)&#10;&#10;Goal: publish a reusable metadata vocabulary and specialize it for the model elements your project intends to review.&#10;&#10;Before you start: J1 metadata values and targets, C5 specialization, C7 subsetting, and C8 packages. Part J follows the capstone as an extension track. Each lesson supplies its own model context.&#10;&#10;You will learn:&#10;- reuse metadata definitions from a library package&#10;- specialize metadata while retaining inherited fields&#10;- restrict annotatedElement using reflective metaclasses&#10;- check inherited applicability on nested and explicit annotations&#10;&#10;Time box: 5 minutes for the engineering question and vocabulary, 10 minutes for the worked models, 10 minutes for the exercise, and 5 minutes to compare and explain the solution.&#10;&#10;Roots in this model:&#10;_020_reusable_review_library - a reusable definition specialized for action reviews&#10;_030_review_definitions_and_usages - valid annotations on two kinds of action element&#10;_040_read_the_applicability_rule - inheritance, alternatives, and a controlled negative check&#10;_050_exercise - your turn: specialize a flight-command review&#10;_060_exercise_solution - one possible solution&#10;&#10;Next: J3, filter model elements using metadata presence, field values, and filtered imports." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson J2 - Reuse metadata and restrict applicability (about 30 minutes)&#10;&#10;Goal: publish a reusable metadata vocabulary and specialize it for the model elements your project intends to review.&#10;&#10;Before you start: J1 metadata values and targets, C5 specialization, C7 subsetting, and C8 packages. Part J follows the capstone as an extension track. Each lesson supplies its own model context.&#10;&#10;You will learn:&#10;- reuse metadata definitions from a library package&#10;- specialize metadata while retaining inherited fields&#10;- restrict annotatedElement using reflective metaclasses&#10;- check inherited applicability on nested and explicit annotations&#10;&#10;Time box: 5 minutes for the engineering question and vocabulary, 10 minutes for the worked models, 10 minutes for the exercise, and 5 minutes to compare and explain the solution.&#10;&#10;Roots in this model:&#10;_020_reusable_review_library - a reusable definition specialized for action reviews&#10;_030_review_definitions_and_usages - valid annotations on two kinds of action element&#10;_040_read_the_applicability_rule - inheritance, alternatives, and a controlled negative check&#10;_050_exercise - your turn: specialize a flight-command review&#10;_060_exercise_solution - one possible solution&#10;&#10;Next: J3, filter model elements using metadata presence, field values, and filtered imports." />
     </node>
   </node>
   <node concept="2h0jOr" id="5GrCtd940mc">
@@ -111,8 +112,8 @@
       <property role="TrG5h" value="ReviewLibrary" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="5GrCtd940me" role="3Z9vGx">
-        <property role="3HG_t5" value="A project vocabulary is easier to reuse when it has one library owner. ReviewLibrary repeats the J1 vocabulary so this lesson is self-contained. ReviewRecord remains the general record. ActionReview specializes it, inherits reviewer, status and safetyRelevant, and adds evidenceId.&#10;&#10;The two anonymous reference features subset annotatedElement, the feature inherited through the standard metadata base type. Each is typed by a reflective metaclass: SysML::ActionDefinition describes action definitions in the model; SysML::ActionUsage describes action usages. These are metaclasses, not the project action definitions being annotated. The two restrictions permit either kind of target." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A project vocabulary is easier to reuse when it has one library owner. ReviewLibrary repeats the J1 vocabulary so this lesson is self-contained. ReviewRecord remains the general record. ActionReview specializes it, inherits reviewer, status and safetyRelevant, and adds evidenceId.&#10;&#10;The two anonymous reference features subset annotatedElement, the feature inherited through the standard metadata base type. Each is typed by a reflective metaclass: SysML::ActionDefinition describes action definitions in the model; SysML::ActionUsage describes action usages. These are metaclasses, not the project action definitions being annotated. The two restrictions permit either kind of target." />
       </node>
       <node concept="3Z0THl" id="5GrCtd940mf" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -256,8 +257,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940n0" role="3Z9vGx">
-        <property role="3HG_t5" value="Read : SysML::ActionDefinition :&gt; annotatedElement as a typed subset of the model elements that this metadata can annotate. The second declaration adds ActionUsage as another permitted metaclass. This does not create two physical parts, and it does not require one target to be both a definition and a usage.&#10;&#10;Keep the common fields in ReviewRecord and the action-specific additions in ActionReview. Another project package can import this library without copying its definitions." />
         <property role="TrG5h" value="read_the_library" />
+        <property role="1_pRss" value="Read : SysML::ActionDefinition :&gt; annotatedElement as a typed subset of the model elements that this metadata can annotate. The second declaration adds ActionUsage as another permitted metaclass. This does not create two physical parts, and it does not require one target to be both a definition and a usage.&#10;&#10;Keep the common fields in ReviewRecord and the action-specific additions in ActionReview. Another project package can import this library without copying its definitions." />
       </node>
     </node>
   </node>
@@ -276,8 +277,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940n6" role="3Z9vGx">
-        <property role="3HG_t5" value="Both annotations use ActionReview from the library. ReleasePayload is an action definition; preflightCheck is an action usage. Each target satisfies one of the permitted metaclasses. The inherited fields are available alongside evidenceId, so the annotation values still use reviewer, status and safetyRelevant from ReviewRecord.&#10;&#10;The evidence identifier names the team record associated with the review; it does not itself create a verification case or prove a requirement. The annotations describe these model elements without changing their action behavior." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Both annotations use ActionReview from the library. ReleasePayload is an action definition; preflightCheck is an action usage. Each target satisfies one of the permitted metaclasses. The inherited fields are available alongside evidenceId, so the annotation values still use reviewer, status and safetyRelevant from ReviewRecord.&#10;&#10;The evidence identifier names the team record associated with the review; it does not itself create a verification case or prove a requirement. The annotations describe these model elements without changing their action behavior." />
       </node>
       <node concept="66U8D" id="5GrCtd940n7" role="3Z9vGx">
         <property role="TrG5h" value="ReleasePayload" />
@@ -484,16 +485,16 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940oc" role="3Z9vGx">
-        <property role="3HG_t5" value="PayloadBay can carry the unrestricted ReviewRecord. It cannot carry ActionReview, because it is a part definition. Use the common record for that purpose or deliberately define another metadata specialization with the applicability your project requires. An about declaration must satisfy the same target restrictions as a nested @ annotation." />
         <property role="TrG5h" value="compare_the_targets" />
+        <property role="1_pRss" value="PayloadBay can carry the unrestricted ReviewRecord. It cannot carry ActionReview, because it is a part definition. Use the common record for that purpose or deliberately define another metadata specialization with the applicability your project requires. An about declaration must satisfy the same target restrictions as a nested @ annotation." />
       </node>
     </node>
   </node>
   <node concept="2h0jOr" id="5GrCtd940od">
     <property role="TrG5h" value="_040_read_the_applicability_rule" />
     <node concept="3HG_t4" id="5GrCtd940oe" role="2h0jOs">
-      <property role="3HG_t5" value="Check the rule in the worked model (about 5 minutes within the example time).&#10;1. Trace ActionReview -&gt; ReviewRecord and identify which fields are inherited.&#10;2. Trace each typed subset to the standard annotatedElement feature. A field merely named annotatedElement without that relationship would not establish the restriction.&#10;3. Identify which of the two permitted metaclasses describes ReleasePayload and which describes preflightCheck.&#10;4. Temporarily add @ActionReview inside PayloadBay. Observe the applicability error, then remove that annotation so the worked model is valid again. Keep its ReviewRecord annotation.&#10;&#10;Specializing ActionReview also inherits its target restrictions. Subsetting annotatedElement constrains where an annotation may be applied; it does not specialize the annotated action into another project action type. The target remains the same action element. Semantic metadata that introduces implicit specialization is a separate topic." />
       <property role="TrG5h" value="walkthrough" />
+      <property role="1_pRss" value="Check the rule in the worked model (about 5 minutes within the example time).&#10;1. Trace ActionReview -&gt; ReviewRecord and identify which fields are inherited.&#10;2. Trace each typed subset to the standard annotatedElement feature. A field merely named annotatedElement without that relationship would not establish the restriction.&#10;3. Identify which of the two permitted metaclasses describes ReleasePayload and which describes preflightCheck.&#10;4. Temporarily add @ActionReview inside PayloadBay. Observe the applicability error, then remove that annotation so the worked model is valid again. Keep its ReviewRecord annotation.&#10;&#10;Specializing ActionReview also inherits its target restrictions. Subsetting annotatedElement constrains where an annotation may be applied; it does not specialize the annotated action into another project action type. The target remains the same action element. Semantic metadata that introduces implicit specialization is a separate topic." />
     </node>
   </node>
   <node concept="2h0jOr" id="5GrCtd940of">
@@ -511,8 +512,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940ok" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). ReviewLibrary is supplied in _020; FlightCommandReview already specializes ActionReview.&#10;1. Add an attribute issueId : ScalarValues::String to FlightCommandReview. Do not copy the inherited fields or the annotatedElement restrictions.&#10;2. Add @FlightCommandReview inside ReturnHome. Bind reviewer to &quot;Alex&quot;, status to ReviewStatus::approved, safetyRelevant to true, evidenceId to &quot;RV-42&quot;, and issueId to &quot;CMD-42&quot;.&#10;3. Add a named metadata usage executionReview typed by FlightCommandReview in this package, with about sendReturnHome. Use reviewer &quot;Mira&quot;, status ReviewStatus::reviewed, safetyRelevant true, evidenceId &quot;RV-43&quot;, and issueId &quot;CMD-43&quot;.&#10;4. Explain why both target kinds are permitted even though FlightCommandReview declares no new restrictions. Temporarily try this metadata on GroundStation, observe the error, and remove that incompatible annotation.&#10;&#10;Review: identify the library import, specialization chain, inherited fields, new field, and the two target links." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). ReviewLibrary is supplied in _020; FlightCommandReview already specializes ActionReview.&#10;1. Add an attribute issueId : ScalarValues::String to FlightCommandReview. Do not copy the inherited fields or the annotatedElement restrictions.&#10;2. Add @FlightCommandReview inside ReturnHome. Bind reviewer to &quot;Alex&quot;, status to ReviewStatus::approved, safetyRelevant to true, evidenceId to &quot;RV-42&quot;, and issueId to &quot;CMD-42&quot;.&#10;3. Add a named metadata usage executionReview typed by FlightCommandReview in this package, with about sendReturnHome. Use reviewer &quot;Mira&quot;, status ReviewStatus::reviewed, safetyRelevant true, evidenceId &quot;RV-43&quot;, and issueId &quot;CMD-43&quot;.&#10;4. Explain why both target kinds are permitted even though FlightCommandReview declares no new restrictions. Temporarily try this metadata on GroundStation, observe the error, and remove that incompatible annotation.&#10;&#10;Review: identify the library import, specialization chain, inherited fields, new field, and the two target links." />
       </node>
       <node concept="1_WVX2" id="5GrCtd940ol" role="3Z9vGx">
         <property role="TrG5h" value="FlightCommandReview" />
@@ -554,8 +555,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940ox" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. FlightCommandReview specializes ActionReview and adds issueId. Its five value fields are reviewer, status, safetyRelevant, evidenceId and issueId; the first three come from ReviewRecord. The ActionDefinition/ActionUsage alternatives are inherited from ActionReview. ReturnHome receives a nested annotation, while executionReview explicitly targets sendReturnHome. An annotation of this type on GroundStation would fail the inherited applicability check." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. FlightCommandReview specializes ActionReview and adds issueId. Its five value fields are reviewer, status, safetyRelevant, evidenceId and issueId; the first three come from ReviewRecord. The ActionDefinition/ActionUsage alternatives are inherited from ActionReview. ReturnHome receives a nested annotation, while executionReview explicitly targets sendReturnHome. An annotation of this type on GroundStation would fail the inherited applicability check." />
       </node>
       <node concept="1_WVX2" id="5GrCtd940oy" role="3Z9vGx">
         <property role="TrG5h" value="FlightCommandReview" />

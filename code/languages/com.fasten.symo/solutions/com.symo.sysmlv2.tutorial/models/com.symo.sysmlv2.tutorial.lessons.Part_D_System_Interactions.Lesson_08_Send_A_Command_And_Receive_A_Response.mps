@@ -2,7 +2,7 @@
 <model ref="r:1deab527-8e7b-443a-b0ae-8d7edf0ec0a2(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_08_Send_A_Command_And_Receive_A_Response)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -100,9 +100,10 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -117,8 +118,8 @@
   <node concept="2h0jOr" id="4WRUqFfVGa_">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfVGaA" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 8 - Send a command and receive a response (about 30 minutes)&#10;&#10;Goal: connect structural interfaces to the actions that exchange commands and acknowledgements.&#10;&#10;Before you start: C4 interfaces, D4 control flow and D7 triggers. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- send an existing payload via a connected port&#10;- accept a typed payload via a port as a step in an action&#10;- order each participant separately with first/then&#10;- relate the exchange to conjugated ports and two-way interfaces&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_and_response - a complete release-command exchange over a two-way interface&#10;_030_read_the_exchange - follow the two independently ordered behaviors&#10;_040_exercise - your turn: command the camera and receive its acknowledgement&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: D9, update properties during behavior." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 8 - Send a command and receive a response (about 30 minutes)&#10;&#10;Goal: connect structural interfaces to the actions that exchange commands and acknowledgements.&#10;&#10;Before you start: C4 interfaces, D4 control flow and D7 triggers. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- send an existing payload via a connected port&#10;- accept a typed payload via a port as a step in an action&#10;- order each participant separately with first/then&#10;- relate the exchange to conjugated ports and two-way interfaces&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_and_response - a complete release-command exchange over a two-way interface&#10;_030_read_the_exchange - follow the two independently ordered behaviors&#10;_040_exercise - your turn: command the camera and receive its acknowledgement&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: D9, update properties during behavior." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfVGaB">
@@ -127,8 +128,8 @@
       <property role="TrG5h" value="ReleaseCommandExchange" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfVGaD" role="3Z9vGx">
-        <property role="3HG_t5" value="C4 said what can cross an interface; D7 showed a transition reacting to a command. Here the sender is part of the model too. ReleaseExchangePort is written from the ground station: command is out and acknowledgement is in. The payload bay owns its conjugate. ReleaseExchange carries both messages. Each part performs its own action: the station sends and waits; the payload bay accepts, opens the latch and acknowledges. The interface connects their ports, while send and accept describe the exchanges that happen during behavior." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="C4 said what can cross an interface; D7 showed a transition reacting to a command. Here the sender is part of the model too. ReleaseExchangePort is written from the ground station: command is out and acknowledgement is in. The payload bay owns its conjugate. ReleaseExchange carries both messages. Each part performs its own action: the station sends and waits; the payload bay accepts, opens the latch and acknowledges. The interface connects their ports, while send and accept describe the exchanges that happen during behavior." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfVGaE" role="3Z9vGx">
         <property role="TrG5h" value="ReleaseCommand" />
@@ -475,8 +476,8 @@
             <property role="TrG5h" value="openLatch" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="3HG_t4" id="4WRUqFfVGcw" role="SPUDq">
-              <property role="3HG_t5" value="Perform the physical operation and produce its acknowledgement." />
               <property role="TrG5h" value="note" />
+              <property role="1_pRss" value="Perform the physical operation and produce its acknowledgement." />
             </node>
             <node concept="3w00Zz" id="4WRUqFfVGcx" role="SPUDq">
               <property role="TrG5h" value="ack" />
@@ -684,8 +685,8 @@
   <node concept="2h0jOr" id="4WRUqFfVGdn">
     <property role="TrG5h" value="_030_read_the_exchange" />
     <node concept="3HG_t4" id="4WRUqFfVGdo" role="2h0jOs">
-      <property role="3HG_t5" value="Read the two action sequences separately. At the ground station, sendCommand transfers the request via exchangePort; waitForAck then waits for a matching ReleaseAcknowledgement. At the bay, receiveCommand waits for ReleaseCommand, openLatch produces an acknowledgement, and sendAcknowledgement transfers that output.&#10;&#10;The value request is an input supplied when requestAndWait is performed; no command is fabricated by the interface. The openLatch action abstracts the physical mechanism; it is not an executable implementation. The received payload is available as receiveCommand.command or waitForAck.ack.&#10;&#10;The send via port relies on the connected interface to identify the receiving port. accept ... via exchangePort restricts reception to that port. A compatible port type alone does not connect the two parts.&#10;&#10;A plain flow states a transfer relationship. An explicit send and accept also locate the exchange in the action behavior. The local then relationships order each participant. No global sequence between participants is needed. Acceptance as a transition trigger in D7 follows the same receiving idea.&#10;&#10;This lesson describes one request/acknowledgement exchange. D10 adds bounded retry attempts, and D11 models acknowledgement-versus-timeout transitions. Those lessons distinguish the attempt budget from the waiting limit for one attempt. The model is not executed by this exercise." />
       <property role="TrG5h" value="walkthrough" />
+      <property role="1_pRss" value="Read the two action sequences separately. At the ground station, sendCommand transfers the request via exchangePort; waitForAck then waits for a matching ReleaseAcknowledgement. At the bay, receiveCommand waits for ReleaseCommand, openLatch produces an acknowledgement, and sendAcknowledgement transfers that output.&#10;&#10;The value request is an input supplied when requestAndWait is performed; no command is fabricated by the interface. The openLatch action abstracts the physical mechanism; it is not an executable implementation. The received payload is available as receiveCommand.command or waitForAck.ack.&#10;&#10;The send via port relies on the connected interface to identify the receiving port. accept ... via exchangePort restricts reception to that port. A compatible port type alone does not connect the two parts.&#10;&#10;A plain flow states a transfer relationship. An explicit send and accept also locate the exchange in the action behavior. The local then relationships order each participant. No global sequence between participants is needed. Acceptance as a transition trigger in D7 follows the same receiving idea.&#10;&#10;This lesson describes one request/acknowledgement exchange. D10 adds bounded retry attempts, and D11 models acknowledgement-versus-timeout transitions. Those lessons distinguish the attempt budget from the waiting limit for one attempt. The model is not executed by this exercise." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfVGdp">
@@ -694,8 +695,8 @@
       <property role="TrG5h" value="CameraExchangeExercise" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfVGdr" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (10 minutes). A ground station commands a camera to take a picture and waits for PictureTaken. The item definitions, port definition, interface and connected parts are supplied.&#10;1. In CameraController add perform action requestAndWait with in item request : TakePictureCommand. Sequence it from start: send request via exchangePort, accept ack : PictureTaken via exchangePort, then done.&#10;2. In Camera add perform action handleRequest. Sequence it from start: accept command : TakePictureCommand via exchangePort, action capture with out item ack : PictureTaken, send capture.ack via exchangePort, then done.&#10;3. Explain which accept blocks waiting for a message and why an interface by itself does not send one.&#10;Review: the two parts have separate sequences; do not place a succession from an action in one part directly to an action in the other." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (10 minutes). A ground station commands a camera to take a picture and waits for PictureTaken. The item definitions, port definition, interface and connected parts are supplied.&#10;1. In CameraController add perform action requestAndWait with in item request : TakePictureCommand. Sequence it from start: send request via exchangePort, accept ack : PictureTaken via exchangePort, then done.&#10;2. In Camera add perform action handleRequest. Sequence it from start: accept command : TakePictureCommand via exchangePort, action capture with out item ack : PictureTaken, send capture.ack via exchangePort, then done.&#10;3. Explain which accept blocks waiting for a message and why an interface by itself does not send one.&#10;Review: the two parts have separate sequences; do not place a succession from an action in one part directly to an action in the other." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfVGds" role="3Z9vGx">
         <property role="TrG5h" value="TakePictureCommand" />
@@ -858,8 +859,8 @@
           </node>
         </node>
         <node concept="3HG_t4" id="4WRUqFfVGem" role="3w00ZY">
-          <property role="3HG_t5" value="Add the requestAndWait performed action here." />
           <property role="TrG5h" value="note" />
+          <property role="1_pRss" value="Add the requestAndWait performed action here." />
         </node>
       </node>
       <node concept="3ZUotO" id="4WRUqFfVGen" role="3Z9vGx">
@@ -879,8 +880,8 @@
           </node>
         </node>
         <node concept="3HG_t4" id="4WRUqFfVGet" role="3w00ZY">
-          <property role="3HG_t5" value="Add the handleRequest performed action here." />
           <property role="TrG5h" value="note" />
+          <property role="1_pRss" value="Add the handleRequest performed action here." />
         </node>
       </node>
       <node concept="3ZUotO" id="4WRUqFfVGeu" role="3Z9vGx">
@@ -959,8 +960,8 @@
       <property role="TrG5h" value="CameraExchangeSolution" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfVGeR" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The controller sends its input command and waits. The camera accepts the command before capturing; its response is produced by capture and sent back over the same conjugated interface. Each accept supplies an output payload available to subsequent steps." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. The controller sends its input command and waits. The camera accepts the command before capturing; its response is produced by capture and sent back over the same conjugated interface. Each accept supplies an output payload available to subsequent steps." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfVGeS" role="3Z9vGx">
         <property role="TrG5h" value="TakePictureCommand" />
@@ -1307,8 +1308,8 @@
             <property role="TrG5h" value="capture" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="3HG_t4" id="4WRUqFfVGgI" role="SPUDq">
-              <property role="3HG_t5" value="Perform the physical operation and produce its acknowledgement." />
               <property role="TrG5h" value="note" />
+              <property role="1_pRss" value="Perform the physical operation and produce its acknowledgement." />
             </node>
             <node concept="3w00Zz" id="4WRUqFfVGgJ" role="SPUDq">
               <property role="TrG5h" value="ack" />

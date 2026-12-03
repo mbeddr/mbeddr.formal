@@ -2,7 +2,7 @@
 <model ref="r:5a2823b9-85c6-49a5-8dfe-94de35cadcb8(com.symo.sysmlv2.tutorial.lessons.Part_H_Variability_And_System_Configurations.Lesson_01_Define_Permitted_Alternatives)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -72,12 +72,13 @@
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -96,8 +97,8 @@
   <node concept="2h0jOr" id="4WRUqFfWGGE">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfWGGF" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 1 - Define permitted alternatives (about 30 minutes)&#10;&#10;Goal: describe the permitted design alternatives without selecting a particular configuration.&#10;&#10;Before you start: C5 specialization, C6 redefinition, C7 subsetting, and the behavior and analysis lessons. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- variation part def declares a reusable set of allowed alternatives&#10;- variant part names each permitted choice, typed by a component definition&#10;- variation part uses that choice set in a system family&#10;- specialization describes a kind; a variation explicitly lists the choices permitted here&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_payload_types - the common payload kind and the reusable component definitions&#10;_030_payload_choices - declare the allowed variants and a variation usage&#10;_040_exercise - your turn: permit two battery alternatives&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: H2, assemble a valid configuration." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 1 - Define permitted alternatives (about 30 minutes)&#10;&#10;Goal: describe the permitted design alternatives without selecting a particular configuration.&#10;&#10;Before you start: C5 specialization, C6 redefinition, C7 subsetting, and the behavior and analysis lessons. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- variation part def declares a reusable set of allowed alternatives&#10;- variant part names each permitted choice, typed by a component definition&#10;- variation part uses that choice set in a system family&#10;- specialization describes a kind; a variation explicitly lists the choices permitted here&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_payload_types - the common payload kind and the reusable component definitions&#10;_030_payload_choices - declare the allowed variants and a variation usage&#10;_040_exercise - your turn: permit two battery alternatives&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: H2, assemble a valid configuration." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWGGG">
@@ -124,8 +125,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGGO" role="3Z9vGx">
-        <property role="3HG_t5" value="Part H treats variability as a concern across the model. A payload choice affects the component installed, the function it performs, and the mass available to analysis. Begin with reusable definitions: Payload declares mass; CameraPayload and ParcelPayload specialize it with their specified masses and performed actions. These are examples for this drone family, not universal payload specifications. The alternatives do not yet say which payloads the family permits or which one a configuration selects." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Part H treats variability as a concern across the model. A payload choice affects the component installed, the function it performs, and the mass available to analysis. Begin with reusable definitions: Payload declares mass; CameraPayload and ParcelPayload specialize it with their specified masses and performed actions. These are examples for this drone family, not universal payload specifications. The alternatives do not yet say which payloads the family permits or which one a configuration selects." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGGP" role="3Z9vGx">
         <property role="TrG5h" value="Payload" />
@@ -150,16 +151,16 @@
         <property role="TrG5h" value="CaptureImage" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="3HG_t4" id="4WRUqFfWGGX" role="66U86">
-          <property role="3HG_t5" value="Capture an image for a survey mission." />
           <property role="TrG5h" value="purpose" />
+          <property role="1_pRss" value="Capture an image for a survey mission." />
         </node>
       </node>
       <node concept="66U8D" id="4WRUqFfWGGY" role="3Z9vGx">
         <property role="TrG5h" value="ReleaseParcel" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="3HG_t4" id="4WRUqFfWGGZ" role="66U86">
-          <property role="3HG_t5" value="Release the delivery parcel at its destination." />
           <property role="TrG5h" value="purpose" />
+          <property role="1_pRss" value="Release the delivery parcel at its destination." />
         </node>
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGH0" role="3Z9vGx">
@@ -297,8 +298,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGHB" role="3Z9vGx">
-        <property role="3HG_t5" value="PayloadChoices is a variation definition specializing the common Payload kind. Its two variant usages, camera and parcel, are the permitted alternatives. A variation is abstract by its meaning; do not add the abstract keyword to its declaration. Only variant usages are declared as owned usages inside this variation definition. Each variant uses an existing component definition, so its mass and performed action follow that definition." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="PayloadChoices is a variation definition specializing the common Payload kind. Its two variant usages, camera and parcel, are the permitted alternatives. A variation is abstract by its meaning; do not add the abstract keyword to its declaration. Only variant usages are declared as owned usages inside this variation definition. Each variant uses an existing component definition, so its mass and performed action follow that definition." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGHC" role="3Z9vGx">
         <property role="3b_rGi" value="true" />
@@ -358,8 +359,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGHU" role="3Z9vGx">
-        <property role="3HG_t5" value="DroneFamily has a variation usage payload typed by PayloadChoices. The multiplicity [1] says a configuration has one payload. It does not install both alternatives as two ordinary owned components. PayloadChoices lists the permitted choices; this family still leaves the choice open. An additional specialization of Payload is not automatically added to that list. H2 makes a selection by binding the variation role to one of its declared variants.&#10;&#10;This is a design choice. Operating modes and transitions describe what a configured system does over time; selecting a design alternative does not by itself model replacing a payload during a mission.&#10;&#10;The common language mechanism can also describe alternatives for other model elements, including attributes, actions and requirements. The payload example keeps this first lesson focused, while its performed actions and H2 mass calculation show the effect across concerns." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="DroneFamily has a variation usage payload typed by PayloadChoices. The multiplicity [1] says a configuration has one payload. It does not install both alternatives as two ordinary owned components. PayloadChoices lists the permitted choices; this family still leaves the choice open. An additional specialization of Payload is not automatically added to that list. H2 makes a selection by binding the variation role to one of its declared variants.&#10;&#10;This is a design choice. Operating modes and transitions describe what a configured system does over time; selecting a design alternative does not by itself model replacing a payload during a mission.&#10;&#10;The common language mechanism can also describe alternatives for other model elements, including attributes, actions and requirements. The payload example keeps this first lesson focused, while its performed actions and H2 mass calculation show the effect across concerns." />
       </node>
     </node>
   </node>
@@ -387,8 +388,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGI3" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The battery kinds and their masses are supplied.&#10;1. Declare variation part def BatteryChoices specializing Battery.&#10;2. Inside it, declare variant part lipo typed by LiPoBattery and variant part solidState typed by SolidStateBattery.&#10;3. Give the supplied abstract DroneFamily a variation part battery typed by BatteryChoices, with multiplicity one.&#10;4. Explain why the model does not install both batteries, and why adding another specialization of Battery would not automatically make it an allowed choice.&#10;&#10;Review: identify a common kind, two variant usages, their variation definition and the variation usage in the family. H2 will make a selection." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The battery kinds and their masses are supplied.&#10;1. Declare variation part def BatteryChoices specializing Battery.&#10;2. Inside it, declare variant part lipo typed by LiPoBattery and variant part solidState typed by SolidStateBattery.&#10;3. Give the supplied abstract DroneFamily a variation part battery typed by BatteryChoices, with multiplicity one.&#10;4. Explain why the model does not install both batteries, and why adding another specialization of Battery would not automatically make it an allowed choice.&#10;&#10;Review: identify a common kind, two variant usages, their variation definition and the variation usage in the family. H2 will make a selection." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGI4" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
@@ -536,8 +537,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGIG" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. BatteryChoices specializes Battery and declares exactly two named alternatives: lipo : LiPoBattery and solidState : SolidStateBattery. The abstract DroneFamily uses that set through variation part battery : BatteryChoices [1]. No battery configuration is selected yet. Declaring two plain battery parts would describe two installed components instead of this choice." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. BatteryChoices specializes Battery and declares exactly two named alternatives: lipo : LiPoBattery and solidState : SolidStateBattery. The abstract DroneFamily uses that set through variation part battery : BatteryChoices [1]. No battery configuration is selected yet. Declaring two plain battery parts would describe two installed components instead of this choice." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGIH" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />

@@ -2,7 +2,7 @@
 <model ref="r:b4656560-8642-45c9-a27e-574c6982c1c0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_05_Variants_of_a_Component)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -77,9 +77,10 @@
         <child id="7140692429570900092" name="specializes" index="3xZtmi" />
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -98,8 +99,8 @@
   <node concept="2h0jOr" id="6p3MfvoMe8h">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="6p3MfvoMe8i" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 5 - Variants of a component: specialization (about 30 minutes)&#10;Goal: write what all variants of a component have in common once, in a general definition, and define each variant as a specialization that inherits all of it and adds what is its own.&#10;You will learn:&#10;- abstract part def: a definition that only collects what the variants share; nothing is built from it directly&#10;- specialization: part def BrushlessMotor :&gt; Motor - read ':&gt;' as 'is a kind of'; the variant inherits every feature of Motor&#10;- inherited features are there: a motor typed by BrushlessMotor has the command port declared in Motor, and a connection reaches it as frontMotor.commandIn&#10;- several generals: part def SmartMotor :&gt; BrushlessMotor, TemperatureReporter combines two definitions&#10;- a specialization fits where the general one is expected: a SmartPowerPort connects where a PowerPort is expected, and a flow of LiPoCharge goes where Charge is expected&#10;Common mistakes:&#10;- the wrong direction: the general definition is on the right of ':&gt;', the specific one on the left&#10;- repeating an inherited feature in the variant: it is already there; changing an inherited feature is redefinition, the topic of the next lesson&#10;Roots in this model:&#10;_020_motor_family - the general motor and its variants&#10;_030_use_a_variant - a drone with two different motors, connected through the inherited port&#10;_040_compatible_by_specialization - specialized items and ports fit where the general ones are expected&#10;_050_exercise - your turn: a battery family&#10;_060_exercise_solution - one possible solution&#10;Next lesson: adapt a part by redefinition." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 5 - Variants of a component: specialization (about 30 minutes)&#10;Goal: write what all variants of a component have in common once, in a general definition, and define each variant as a specialization that inherits all of it and adds what is its own.&#10;You will learn:&#10;- abstract part def: a definition that only collects what the variants share; nothing is built from it directly&#10;- specialization: part def BrushlessMotor :&gt; Motor - read ':&gt;' as 'is a kind of'; the variant inherits every feature of Motor&#10;- inherited features are there: a motor typed by BrushlessMotor has the command port declared in Motor, and a connection reaches it as frontMotor.commandIn&#10;- several generals: part def SmartMotor :&gt; BrushlessMotor, TemperatureReporter combines two definitions&#10;- a specialization fits where the general one is expected: a SmartPowerPort connects where a PowerPort is expected, and a flow of LiPoCharge goes where Charge is expected&#10;Common mistakes:&#10;- the wrong direction: the general definition is on the right of ':&gt;', the specific one on the left&#10;- repeating an inherited feature in the variant: it is already there; changing an inherited feature is redefinition, the topic of the next lesson&#10;Roots in this model:&#10;_020_motor_family - the general motor and its variants&#10;_030_use_a_variant - a drone with two different motors, connected through the inherited port&#10;_040_compatible_by_specialization - specialized items and ports fit where the general ones are expected&#10;_050_exercise - your turn: a battery family&#10;_060_exercise_solution - one possible solution&#10;Next lesson: adapt a part by redefinition." />
     </node>
   </node>
   <node concept="2h0jOr" id="6p3MfvoMe8j">
@@ -107,8 +108,8 @@
     <node concept="3Z9vzX" id="6p3MfvoMe8k" role="2h0jOs">
       <property role="TrG5h" value="MotorFamily" />
       <node concept="3HG_t4" id="6p3MfvoMe8l" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone can be built with different motors. Instead of writing three unrelated part defs, write the common part once: an abstract part def Motor. Each variant specializes it with ':&gt;' and adds only what is its own. A variant can itself be specialized, and a definition can have several generals: SmartMotor is a BrushlessMotor and a TemperatureReporter." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The drone can be built with different motors. Instead of writing three unrelated part defs, write the common part once: an abstract part def Motor. Each variant specializes it with ':&gt;' and adds only what is its own. A variant can itself be specialized, and a definition can have several generals: SmartMotor is a BrushlessMotor and a TemperatureReporter." />
       </node>
       <node concept="3Z0THl" id="6p3MfvoMe8m" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -131,13 +132,13 @@
       <node concept="3w00Z_" id="6p3MfvoMe8s" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommand" />
         <node concept="3HG_t4" id="6p3MfvoMe8t" role="3w00ZY">
-          <property role="3HG_t5" value="A command to a motor: how fast it shall turn." />
+          <property role="1_pRss" value="A command to a motor: how fast it shall turn." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoMe8u" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommandPort" />
         <node concept="3HG_t4" id="6p3MfvoMe8v" role="3xZtmj">
-          <property role="3HG_t5" value="Receives a motor command." />
+          <property role="1_pRss" value="Receives a motor command." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoMe8w" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -154,13 +155,13 @@
       <node concept="3ZUotO" id="6p3MfvoMe8_" role="3Z9vGx">
         <property role="TrG5h" value="SpeedController" />
         <node concept="3HG_t4" id="6p3MfvoMe8A" role="3w00ZY">
-          <property role="3HG_t5" value="Drives a brushless motor." />
+          <property role="1_pRss" value="Drives a brushless motor." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMe8B" role="3Z9vGx">
         <property role="TrG5h" value="Rotor" />
         <node concept="3HG_t4" id="6p3MfvoMe8C" role="3w00ZY">
-          <property role="3HG_t5" value="One propeller with its hub." />
+          <property role="1_pRss" value="One propeller with its hub." />
         </node>
       </node>
       <node concept="2h0jOo" id="6p3MfvoMe8D" role="3Z9vGx" />
@@ -168,7 +169,7 @@
         <property role="TrG5h" value="Motor" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoMe8F" role="3w00ZY">
-          <property role="3HG_t5" value="What every motor of the drone has: a mass and a port for its commands. It is abstract: the drone is built with one of the variants below, never with a plain Motor." />
+          <property role="1_pRss" value="What every motor of the drone has: a mass and a port for its commands. It is abstract: the drone is built with one of the variants below, never with a plain Motor." />
         </node>
         <node concept="8EhU9" id="6p3MfvoMe8G" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -197,7 +198,7 @@
       <node concept="3ZUotO" id="6p3MfvoMe8R" role="3Z9vGx">
         <property role="TrG5h" value="BrushlessMotor" />
         <node concept="3HG_t4" id="6p3MfvoMe8S" role="3w00ZY">
-          <property role="3HG_t5" value="A Motor with its own speed controller. Mass and command port are inherited." />
+          <property role="1_pRss" value="A Motor with its own speed controller. Mass and command port are inherited." />
         </node>
         <node concept="8GF0z" id="6p3MfvoMe8T" role="3w00ZY">
           <property role="TrG5h" value="esc" />
@@ -220,7 +221,7 @@
       <node concept="3ZUotO" id="6p3MfvoMe90" role="3Z9vGx">
         <property role="TrG5h" value="CoaxialMotor" />
         <node concept="3HG_t4" id="6p3MfvoMe91" role="3w00ZY">
-          <property role="3HG_t5" value="A Motor that drives two rotors on one axis." />
+          <property role="1_pRss" value="A Motor that drives two rotors on one axis." />
         </node>
         <node concept="8GF0z" id="6p3MfvoMe92" role="3w00ZY">
           <property role="TrG5h" value="rotors" />
@@ -248,13 +249,13 @@
       <node concept="3w00Z_" id="6p3MfvoMe9b" role="3Z9vGx">
         <property role="TrG5h" value="Temperature" />
         <node concept="3HG_t4" id="6p3MfvoMe9c" role="3w00ZY">
-          <property role="3HG_t5" value="A measured temperature." />
+          <property role="1_pRss" value="A measured temperature." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoMe9d" role="3Z9vGx">
         <property role="TrG5h" value="TemperaturePort" />
         <node concept="3HG_t4" id="6p3MfvoMe9e" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out a temperature." />
+          <property role="1_pRss" value="Gives out a temperature." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoMe9f" role="3xZtmj">
           <property role="TrG5h" value="temperature" />
@@ -274,7 +275,7 @@
         <property role="TrG5h" value="TemperatureReporter" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoMe9l" role="3w00ZY">
-          <property role="3HG_t5" value="Anything that reports its temperature." />
+          <property role="1_pRss" value="Anything that reports its temperature." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoMe9m" role="3w00ZY">
           <property role="TrG5h" value="temperatureOut" />
@@ -290,7 +291,7 @@
       <node concept="3ZUotO" id="6p3MfvoMe9r" role="3Z9vGx">
         <property role="TrG5h" value="SmartMotor" />
         <node concept="3HG_t4" id="6p3MfvoMe9s" role="3w00ZY">
-          <property role="3HG_t5" value="A brushless motor that also reports its temperature. It inherits from both generals: mass, command port, speed controller and temperature port." />
+          <property role="1_pRss" value="A brushless motor that also reports its temperature. It inherits from both generals: mass, command port, speed controller and temperature port." />
         </node>
         <node concept="8CKM2" id="6p3MfvoMe9t" role="3w00Zx">
           <node concept="AsIwX" id="6p3MfvoMe9u" role="1MHwYB">
@@ -314,8 +315,8 @@
     <node concept="3Z9vzX" id="6p3MfvoMe9$" role="2h0jOs">
       <property role="TrG5h" value="UseAVariant" />
       <node concept="3HG_t4" id="6p3MfvoMe9_" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone uses the variants, not the abstract Motor. The front motor is a BrushlessMotor, the rear motor a CoaxialMotor. Neither definition declares commandIn itself - it is inherited from Motor - and still the connections reach it. The flight controller does not care which variant is fitted: both have the same command port." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The drone uses the variants, not the abstract Motor. The front motor is a BrushlessMotor, the rear motor a CoaxialMotor. Neither definition declares commandIn itself - it is inherited from Motor - and still the connections reach it. The flight controller does not care which variant is fitted: both have the same command port." />
       </node>
       <node concept="3Z0THl" id="6p3MfvoMe9A" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -338,13 +339,13 @@
       <node concept="3w00Z_" id="6p3MfvoMe9G" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommand" />
         <node concept="3HG_t4" id="6p3MfvoMe9H" role="3w00ZY">
-          <property role="3HG_t5" value="A command to a motor: how fast it shall turn." />
+          <property role="1_pRss" value="A command to a motor: how fast it shall turn." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoMe9I" role="3Z9vGx">
         <property role="TrG5h" value="MotorCommandPort" />
         <node concept="3HG_t4" id="6p3MfvoMe9J" role="3xZtmj">
-          <property role="3HG_t5" value="Receives a motor command." />
+          <property role="1_pRss" value="Receives a motor command." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoMe9K" role="3xZtmj">
           <property role="TrG5h" value="command" />
@@ -361,13 +362,13 @@
       <node concept="3ZUotO" id="6p3MfvoMe9P" role="3Z9vGx">
         <property role="TrG5h" value="SpeedController" />
         <node concept="3HG_t4" id="6p3MfvoMe9Q" role="3w00ZY">
-          <property role="3HG_t5" value="Drives a brushless motor." />
+          <property role="1_pRss" value="Drives a brushless motor." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMe9R" role="3Z9vGx">
         <property role="TrG5h" value="Rotor" />
         <node concept="3HG_t4" id="6p3MfvoMe9S" role="3w00ZY">
-          <property role="3HG_t5" value="One propeller with its hub." />
+          <property role="1_pRss" value="One propeller with its hub." />
         </node>
       </node>
       <node concept="2h0jOo" id="6p3MfvoMe9T" role="3Z9vGx" />
@@ -375,7 +376,7 @@
         <property role="TrG5h" value="Motor" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoMe9V" role="3w00ZY">
-          <property role="3HG_t5" value="What every motor of the drone has: a mass and a port for its commands. It is abstract: the drone is built with one of the variants below, never with a plain Motor." />
+          <property role="1_pRss" value="What every motor of the drone has: a mass and a port for its commands. It is abstract: the drone is built with one of the variants below, never with a plain Motor." />
         </node>
         <node concept="8EhU9" id="6p3MfvoMe9W" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -404,7 +405,7 @@
       <node concept="3ZUotO" id="6p3MfvoMea7" role="3Z9vGx">
         <property role="TrG5h" value="BrushlessMotor" />
         <node concept="3HG_t4" id="6p3MfvoMea8" role="3w00ZY">
-          <property role="3HG_t5" value="A Motor with its own speed controller. Mass and command port are inherited." />
+          <property role="1_pRss" value="A Motor with its own speed controller. Mass and command port are inherited." />
         </node>
         <node concept="8GF0z" id="6p3MfvoMea9" role="3w00ZY">
           <property role="TrG5h" value="esc" />
@@ -427,7 +428,7 @@
       <node concept="3ZUotO" id="6p3MfvoMeag" role="3Z9vGx">
         <property role="TrG5h" value="CoaxialMotor" />
         <node concept="3HG_t4" id="6p3MfvoMeah" role="3w00ZY">
-          <property role="3HG_t5" value="A Motor that drives two rotors on one axis." />
+          <property role="1_pRss" value="A Motor that drives two rotors on one axis." />
         </node>
         <node concept="8GF0z" id="6p3MfvoMeai" role="3w00ZY">
           <property role="TrG5h" value="rotors" />
@@ -455,7 +456,7 @@
       <node concept="3ZUotO" id="6p3MfvoMear" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="6p3MfvoMeas" role="3w00ZY">
-          <property role="3HG_t5" value="Sends a command to each motor: it owns the conjugate, once per motor." />
+          <property role="1_pRss" value="Sends a command to each motor: it owns the conjugate, once per motor." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoMeat" role="3w00ZY">
           <property role="TrG5h" value="frontOut" />
@@ -580,13 +581,13 @@
     <node concept="3Z9vzX" id="6p3MfvoMebb" role="2h0jOs">
       <property role="TrG5h" value="CompatibleBySpecialization" />
       <node concept="3HG_t4" id="6p3MfvoMebc" role="3Z9vGx">
-        <property role="3HG_t5" value="A specialization can be used wherever its general definition is expected. This also holds for items and ports, and the checks of lessons 3 and 4 know it. LiPoCharge is a kind of Charge, so a flow of LiPoCharge may end at an item typed by Charge. SmartPowerPort is a kind of PowerPort, so the backup battery connects to a board port that expects a PowerPort." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A specialization can be used wherever its general definition is expected. This also holds for items and ports, and the checks of lessons 3 and 4 know it. LiPoCharge is a kind of Charge, so a flow of LiPoCharge may end at an item typed by Charge. SmartPowerPort is a kind of PowerPort, so the backup battery connects to a board port that expects a PowerPort." />
       </node>
       <node concept="3w00Z_" id="6p3MfvoMebd" role="3Z9vGx">
         <property role="TrG5h" value="Charge" />
         <node concept="3HG_t4" id="6p3MfvoMebe" role="3w00ZY">
-          <property role="3HG_t5" value="Electrical energy delivered by a battery." />
+          <property role="1_pRss" value="Electrical energy delivered by a battery." />
         </node>
       </node>
       <node concept="3w00Z_" id="6p3MfvoMebf" role="3Z9vGx">
@@ -599,19 +600,19 @@
           </node>
         </node>
         <node concept="3HG_t4" id="6p3MfvoMebj" role="3w00ZY">
-          <property role="3HG_t5" value="Energy from a lithium-polymer cell." />
+          <property role="1_pRss" value="Energy from a lithium-polymer cell." />
         </node>
       </node>
       <node concept="3w00Z_" id="6p3MfvoMebk" role="3Z9vGx">
         <property role="TrG5h" value="BatteryStatus" />
         <node concept="3HG_t4" id="6p3MfvoMebl" role="3w00ZY">
-          <property role="3HG_t5" value="State of charge and health of a battery." />
+          <property role="1_pRss" value="State of charge and health of a battery." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoMebm" role="3Z9vGx">
         <property role="TrG5h" value="PowerPort" />
         <node concept="3HG_t4" id="6p3MfvoMebn" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out electrical energy." />
+          <property role="1_pRss" value="Gives out electrical energy." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoMebo" role="3xZtmj">
           <property role="TrG5h" value="charge" />
@@ -630,7 +631,7 @@
       <node concept="3xZtmp" id="6p3MfvoMebt" role="3Z9vGx">
         <property role="TrG5h" value="SmartPowerPort" />
         <node concept="3HG_t4" id="6p3MfvoMebu" role="3xZtmj">
-          <property role="3HG_t5" value="A PowerPort that also reports the battery status." />
+          <property role="1_pRss" value="A PowerPort that also reports the battery status." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoMebv" role="3xZtmj">
           <property role="TrG5h" value="status" />
@@ -683,7 +684,7 @@
       <node concept="3ZUotO" id="6p3MfvoMebP" role="3Z9vGx">
         <property role="TrG5h" value="PowerBoard" />
         <node concept="3HG_t4" id="6p3MfvoMebQ" role="3w00ZY">
-          <property role="3HG_t5" value="Distributes power. Both inputs expect a PowerPort." />
+          <property role="1_pRss" value="Distributes power. Both inputs expect a PowerPort." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoMebR" role="3w00ZY">
           <property role="TrG5h" value="mainIn" />
@@ -712,7 +713,7 @@
       <node concept="3ZUotO" id="6p3MfvoMec2" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="6p3MfvoMec3" role="3w00ZY">
-          <property role="3HG_t5" value="The flow carries the specific item, the connection joins the specific port to the general one." />
+          <property role="1_pRss" value="The flow carries the specific item, the connection joins the specific port to the general one." />
         </node>
         <node concept="8GF0z" id="6p3MfvoMec4" role="3w00ZY">
           <property role="TrG5h" value="mainBattery" />
@@ -829,8 +830,8 @@
     <node concept="3Z9vzX" id="6p3MfvoMecG" role="2h0jOs">
       <property role="TrG5h" value="BatteryFamilyExercise" />
       <node concept="3HG_t4" id="6p3MfvoMecH" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The definitions below are given. The drone shall be built with one of two batteries.&#10;1. Write an abstract part def Battery with a mass and a power port.&#10;2. Write two variants: LiPoBattery with four cells, and SolidStateBattery with a battery management unit.&#10;3. Give the drone a LiPoBattery and connect it to the power board.&#10;Which definition owns the power port, and which path does the connection use?" />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The definitions below are given. The drone shall be built with one of two batteries.&#10;1. Write an abstract part def Battery with a mass and a power port.&#10;2. Write two variants: LiPoBattery with four cells, and SolidStateBattery with a battery management unit.&#10;3. Give the drone a LiPoBattery and connect it to the power board.&#10;Which definition owns the power port, and which path does the connection use?" />
       </node>
       <node concept="3Z0THl" id="6p3MfvoMecI" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -853,13 +854,13 @@
       <node concept="3w00Z_" id="6p3MfvoMecO" role="3Z9vGx">
         <property role="TrG5h" value="Charge" />
         <node concept="3HG_t4" id="6p3MfvoMecP" role="3w00ZY">
-          <property role="3HG_t5" value="Electrical energy delivered by a battery." />
+          <property role="1_pRss" value="Electrical energy delivered by a battery." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoMecQ" role="3Z9vGx">
         <property role="TrG5h" value="PowerPort" />
         <node concept="3HG_t4" id="6p3MfvoMecR" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out electrical energy." />
+          <property role="1_pRss" value="Gives out electrical energy." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoMecS" role="3xZtmj">
           <property role="TrG5h" value="charge" />
@@ -878,19 +879,19 @@
       <node concept="3ZUotO" id="6p3MfvoMecX" role="3Z9vGx">
         <property role="TrG5h" value="Cell" />
         <node concept="3HG_t4" id="6p3MfvoMecY" role="3w00ZY">
-          <property role="3HG_t5" value="One battery cell." />
+          <property role="1_pRss" value="One battery cell." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMecZ" role="3Z9vGx">
         <property role="TrG5h" value="BatteryManagement" />
         <node concept="3HG_t4" id="6p3MfvoMed0" role="3w00ZY">
-          <property role="3HG_t5" value="Watches the cells of a battery." />
+          <property role="1_pRss" value="Watches the cells of a battery." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMed1" role="3Z9vGx">
         <property role="TrG5h" value="PowerBoard" />
         <node concept="3HG_t4" id="6p3MfvoMed2" role="3w00ZY">
-          <property role="3HG_t5" value="Distributes power." />
+          <property role="1_pRss" value="Distributes power." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoMed3" role="3w00ZY">
           <property role="TrG5h" value="powerIn" />
@@ -926,8 +927,8 @@
     <node concept="3Z9vzX" id="6p3MfvoMedg" role="2h0jOs">
       <property role="TrG5h" value="BatteryFamilySolution" />
       <node concept="3HG_t4" id="6p3MfvoMedh" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The power port is declared once, in Battery; both variants inherit it, so the connection reaches battery.powerOut although LiPoBattery does not declare it. Neither variant repeats the mass or the port." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. The power port is declared once, in Battery; both variants inherit it, so the connection reaches battery.powerOut although LiPoBattery does not declare it. Neither variant repeats the mass or the port." />
       </node>
       <node concept="3Z0THl" id="6p3MfvoMedi" role="3Z9vGx">
         <property role="3d8W_D" value="true" />
@@ -950,13 +951,13 @@
       <node concept="3w00Z_" id="6p3MfvoMedo" role="3Z9vGx">
         <property role="TrG5h" value="Charge" />
         <node concept="3HG_t4" id="6p3MfvoMedp" role="3w00ZY">
-          <property role="3HG_t5" value="Electrical energy delivered by a battery." />
+          <property role="1_pRss" value="Electrical energy delivered by a battery." />
         </node>
       </node>
       <node concept="3xZtmp" id="6p3MfvoMedq" role="3Z9vGx">
         <property role="TrG5h" value="PowerPort" />
         <node concept="3HG_t4" id="6p3MfvoMedr" role="3xZtmj">
-          <property role="3HG_t5" value="Gives out electrical energy." />
+          <property role="1_pRss" value="Gives out electrical energy." />
         </node>
         <node concept="3w00Zz" id="6p3MfvoMeds" role="3xZtmj">
           <property role="TrG5h" value="charge" />
@@ -975,19 +976,19 @@
       <node concept="3ZUotO" id="6p3MfvoMedx" role="3Z9vGx">
         <property role="TrG5h" value="Cell" />
         <node concept="3HG_t4" id="6p3MfvoMedy" role="3w00ZY">
-          <property role="3HG_t5" value="One battery cell." />
+          <property role="1_pRss" value="One battery cell." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMedz" role="3Z9vGx">
         <property role="TrG5h" value="BatteryManagement" />
         <node concept="3HG_t4" id="6p3MfvoMed$" role="3w00ZY">
-          <property role="3HG_t5" value="Watches the cells of a battery." />
+          <property role="1_pRss" value="Watches the cells of a battery." />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvoMed_" role="3Z9vGx">
         <property role="TrG5h" value="PowerBoard" />
         <node concept="3HG_t4" id="6p3MfvoMedA" role="3w00ZY">
-          <property role="3HG_t5" value="Distributes power." />
+          <property role="1_pRss" value="Distributes power." />
         </node>
         <node concept="3xZtmn" id="6p3MfvoMedB" role="3w00ZY">
           <property role="TrG5h" value="powerIn" />
@@ -1006,7 +1007,7 @@
         <property role="TrG5h" value="Battery" />
         <property role="3eyS6o" value="true" />
         <node concept="3HG_t4" id="6p3MfvoMedI" role="3w00ZY">
-          <property role="3HG_t5" value="What every battery of the drone has." />
+          <property role="1_pRss" value="What every battery of the drone has." />
         </node>
         <node concept="8EhU9" id="6p3MfvoMedJ" role="3w00ZY">
           <property role="TrG5h" value="mass" />

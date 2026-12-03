@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin" version="6" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
@@ -365,9 +365,7 @@
       </concept>
       <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
       </concept>
@@ -1208,7 +1206,7 @@
         <node concept="3Z9vzX" id="3kx1GVoJKJU" role="2h0jOs">
           <property role="TrG5h" value="pack_060" />
           <node concept="3HG_t4" id="3kx1GVoJKJV" role="3Z9vGx">
-            <property role="3HG_t5" value="Hello world" />
+            <property role="1_pRss" value="Hello world" />
           </node>
         </node>
       </node>
@@ -1263,7 +1261,7 @@
           <node concept="3ZUotO" id="3kx1GVoJKKb" role="3Z9vGx">
             <property role="TrG5h" value="Car" />
             <node concept="3HG_t4" id="3kx1GVoJKKc" role="3w00ZY">
-              <property role="3HG_t5" value="Hello world" />
+              <property role="1_pRss" value="Hello world" />
             </node>
           </node>
         </node>
@@ -1314,7 +1312,7 @@
         <node concept="3Z9vzX" id="5oZmK$NiZiF" role="2h0jOs">
           <property role="TrG5h" value="pack_060" />
           <node concept="3HG_t4" id="5oZmK$NiZiG" role="3Z9vGx">
-            <property role="3HG_t5" value="First line&#10;Second line&#10;Third line" />
+            <property role="1_pRss" value="First line&#10;Second line&#10;Third line" />
           </node>
         </node>
       </node>

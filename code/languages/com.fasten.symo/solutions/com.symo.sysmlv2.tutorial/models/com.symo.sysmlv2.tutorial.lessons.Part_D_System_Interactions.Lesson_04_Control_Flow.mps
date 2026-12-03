@@ -2,7 +2,7 @@
 <model ref="r:e9f4aced-40bd-455d-b45b-d9a6a0c648d5(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_04_Control_Flow)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
@@ -74,9 +74,10 @@
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7511367916003627991" name="com.symo.sysmlv2.baselan.structure.SysMLv2MergeNode" flags="ng" index="3M_2U5" />
       <concept id="7511367916003627994" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForkNode" flags="ng" index="3M_2U8" />
       <concept id="7511367916003627992" name="com.symo.sysmlv2.baselan.structure.SysMLv2DecisionNode" flags="ng" index="3M_2Ua" />
@@ -111,8 +112,8 @@
   <node concept="2h0jOr" id="44cY$cw6xog">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="44cY$cw6xoh" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 4 - Order the actions: control flow (about 30 minutes)&#10;Goal: say in which order the delivery system does its actions, which actions run at the same time, and where the mission takes one way or another.&#10;You will learn:&#10;- start and done: every action begins at start and ends at done; both come from the standard library, you do not declare them&#10;- a sequence: first start; then action planFlight : PlanFlight; declares a step and says that it comes next&#10;- the long form first a then b; for steps that are already declared&#10;- fork and join: actions that run at the same time, and the point where all of them must be finished&#10;- decide and merge: a decision with a guard (if ... then ...; else ...;), and the point where the ways meet again&#10;Not in this lesson: the things passed from one action to the next (Lesson 5). This lesson repeats steps with control-flow back edges; D10 introduces structured for, while and loop ... until actions.&#10;Roots in this model:&#10;_020_mission_recap - the items and action defs from Lesson 3, plus four new action defs used here&#10;_030_sequence - the delivery mission as a sequence, in the short and in the long form&#10;_040_parallel - charging the battery and picking up the parcel at the same time&#10;_050_decision - fly only if the wind allows it, otherwise postpone; both ways end with a message to the customer&#10;_060_exercise - your turn: the order of the inspection steps&#10;_070_exercise_solution - one possible solution&#10;Next lesson: pass items from one action to the next." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 4 - Order the actions: control flow (about 30 minutes)&#10;Goal: say in which order the delivery system does its actions, which actions run at the same time, and where the mission takes one way or another.&#10;You will learn:&#10;- start and done: every action begins at start and ends at done; both come from the standard library, you do not declare them&#10;- a sequence: first start; then action planFlight : PlanFlight; declares a step and says that it comes next&#10;- the long form first a then b; for steps that are already declared&#10;- fork and join: actions that run at the same time, and the point where all of them must be finished&#10;- decide and merge: a decision with a guard (if ... then ...; else ...;), and the point where the ways meet again&#10;Not in this lesson: the things passed from one action to the next (Lesson 5). This lesson repeats steps with control-flow back edges; D10 introduces structured for, while and loop ... until actions.&#10;Roots in this model:&#10;_020_mission_recap - the items and action defs from Lesson 3, plus four new action defs used here&#10;_030_sequence - the delivery mission as a sequence, in the short and in the long form&#10;_040_parallel - charging the battery and picking up the parcel at the same time&#10;_050_decision - fly only if the wind allows it, otherwise postpone; both ways end with a message to the customer&#10;_060_exercise - your turn: the order of the inspection steps&#10;_070_exercise_solution - one possible solution&#10;Next lesson: pass items from one action to the next." />
     </node>
   </node>
   <node concept="2h0jOr" id="44cY$cw6xoi">
@@ -120,31 +121,31 @@
     <node concept="3Z9vzX" id="44cY$cw6xoj" role="2h0jOs">
       <property role="TrG5h" value="MissionRecap" />
       <node concept="3HG_t4" id="44cY$cw6xok" role="3Z9vGx">
-        <property role="3HG_t5" value="The items and the four action defs of the delivery mission from Lesson 3, repeated here so that this lesson stands on its own. Four action defs are new: ChargeBattery, CheckWind, Postpone and NotifyCustomer." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The items and the four action defs of the delivery mission from Lesson 3, repeated here so that this lesson stands on its own. Four action defs are new: ChargeBattery, CheckWind, Postpone and NotifyCustomer." />
       </node>
       <node concept="3w00Z_" id="44cY$cw6xol" role="3Z9vGx">
         <property role="TrG5h" value="Order" />
         <node concept="3HG_t4" id="44cY$cw6xom" role="3w00ZY">
-          <property role="3HG_t5" value="A customer's order: which parcel, to which doorstep, in which time window." />
+          <property role="1_pRss" value="A customer's order: which parcel, to which doorstep, in which time window." />
         </node>
       </node>
       <node concept="3w00Z_" id="44cY$cw6xon" role="3Z9vGx">
         <property role="TrG5h" value="FlightPlan" />
         <node concept="3HG_t4" id="44cY$cw6xoo" role="3w00ZY">
-          <property role="3HG_t5" value="The route of one delivery flight, approved for the airspace." />
+          <property role="1_pRss" value="The route of one delivery flight, approved for the airspace." />
         </node>
       </node>
       <node concept="3w00Z_" id="44cY$cw6xop" role="3Z9vGx">
         <property role="TrG5h" value="Parcel" />
         <node concept="3HG_t4" id="44cY$cw6xoq" role="3w00ZY">
-          <property role="3HG_t5" value="The parcel that is flown to the customer." />
+          <property role="1_pRss" value="The parcel that is flown to the customer." />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xor" role="3Z9vGx">
         <property role="TrG5h" value="PlanFlight" />
         <node concept="3HG_t4" id="44cY$cw6xos" role="66U86">
-          <property role="3HG_t5" value="Turns an order into a flight plan from the depot to the doorstep." />
+          <property role="1_pRss" value="Turns an order into a flight plan from the depot to the doorstep." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xot" role="66U86">
           <property role="TrG5h" value="order" />
@@ -174,7 +175,7 @@
       <node concept="66U8D" id="44cY$cw6xo_" role="3Z9vGx">
         <property role="TrG5h" value="PickUp" />
         <node concept="3HG_t4" id="44cY$cw6xoA" role="66U86">
-          <property role="3HG_t5" value="Loads the ordered parcel into the drone at the depot." />
+          <property role="1_pRss" value="Loads the ordered parcel into the drone at the depot." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xoB" role="66U86">
           <property role="TrG5h" value="order" />
@@ -204,7 +205,7 @@
       <node concept="66U8D" id="44cY$cw6xoJ" role="3Z9vGx">
         <property role="TrG5h" value="Fly" />
         <node concept="3HG_t4" id="44cY$cw6xoK" role="66U86">
-          <property role="3HG_t5" value="Flies the drone along the flight plan, with the parcel on board." />
+          <property role="1_pRss" value="Flies the drone along the flight plan, with the parcel on board." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xoL" role="66U86">
           <property role="TrG5h" value="plan" />
@@ -232,7 +233,7 @@
       <node concept="66U8D" id="44cY$cw6xoT" role="3Z9vGx">
         <property role="TrG5h" value="HandOver" />
         <node concept="3HG_t4" id="44cY$cw6xoU" role="66U86">
-          <property role="3HG_t5" value="Puts the parcel down at the doorstep." />
+          <property role="1_pRss" value="Puts the parcel down at the doorstep." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xoV" role="66U86">
           <property role="TrG5h" value="parcel" />
@@ -249,13 +250,13 @@
       <node concept="66U8D" id="44cY$cw6xoZ" role="3Z9vGx">
         <property role="TrG5h" value="ChargeBattery" />
         <node concept="3HG_t4" id="44cY$cw6xp0" role="66U86">
-          <property role="3HG_t5" value="New: charges the drone's battery for the next flight." />
+          <property role="1_pRss" value="New: charges the drone's battery for the next flight." />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xp1" role="3Z9vGx">
         <property role="TrG5h" value="CheckWind" />
         <node concept="3HG_t4" id="44cY$cw6xp2" role="66U86">
-          <property role="3HG_t5" value="New: asks the weather service whether the wind allows a flight. calm is true when it does." />
+          <property role="1_pRss" value="New: asks the weather service whether the wind allows a flight. calm is true when it does." />
         </node>
         <node concept="8EhU9" id="44cY$cw6xp3" role="66U86">
           <property role="TrG5h" value="calm" />
@@ -277,13 +278,13 @@
       <node concept="66U8D" id="44cY$cw6xp7" role="3Z9vGx">
         <property role="TrG5h" value="Postpone" />
         <node concept="3HG_t4" id="44cY$cw6xp8" role="66U86">
-          <property role="3HG_t5" value="New: moves the delivery to a later time window." />
+          <property role="1_pRss" value="New: moves the delivery to a later time window." />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xp9" role="3Z9vGx">
         <property role="TrG5h" value="NotifyCustomer" />
         <node concept="3HG_t4" id="44cY$cw6xpa" role="66U86">
-          <property role="3HG_t5" value="New: tells the customer that the parcel was delivered or that the delivery was postponed." />
+          <property role="1_pRss" value="New: tells the customer that the parcel was delivered or that the delivery was postponed." />
         </node>
       </node>
     </node>
@@ -293,8 +294,8 @@
     <node concept="3Z9vzX" id="44cY$cw6xpc" role="2h0jOs">
       <property role="TrG5h" value="MissionSequence" />
       <node concept="3HG_t4" id="44cY$cw6xpd" role="3Z9vGx">
-        <property role="3HG_t5" value="In Lesson 3 the sub-actions of the mission were only listed. Now they get an order. Every action begins at start and ends at done. You do not declare them: every action def inherits them from the standard library. first start; marks where the mission begins. then action planFlight : PlanFlight; does two things at once: it declares the step planFlight and says that it comes right after the item before it. The last line, then done;, says that the mission is finished after the hand-over." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="In Lesson 3 the sub-actions of the mission were only listed. Now they get an order. Every action begins at start and ends at done. You do not declare them: every action def inherits them from the standard library. first start; marks where the mission begins. then action planFlight : PlanFlight; does two things at once: it declares the step planFlight and says that it comes right after the item before it. The last line, then done;, says that the mission is finished after the hand-over." />
       </node>
       <node concept="3Z0THl" id="44cY$cw6xpe" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -308,7 +309,7 @@
       <node concept="66U8D" id="44cY$cw6xpg" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryMission" />
         <node concept="3HG_t4" id="44cY$cw6xph" role="66U86">
-          <property role="3HG_t5" value="The mission from Lesson 3, now in order: plan, pick up, fly, hand over." />
+          <property role="1_pRss" value="The mission from Lesson 3, now in order: plan, pick up, fly, hand over." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xpi" role="66U86">
           <property role="TrG5h" value="order" />
@@ -395,7 +396,7 @@
       <node concept="66U8D" id="44cY$cw6xpG" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryMissionLongForm" />
         <node concept="3HG_t4" id="44cY$cw6xpH" role="66U86">
-          <property role="3HG_t5" value="The same order, written in the long form. The steps are declared first, as in Lesson 3. Each first a then b; is a succession: b may start only when a has finished. Use this form when the steps already exist, for example when you add the order to a model that only lists them." />
+          <property role="1_pRss" value="The same order, written in the long form. The steps are declared first, as in Lesson 3. Each first a then b; is a succession: b may start only when a has finished. Use this form when the steps already exist, for example when you add the order to a model that only lists them." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xpI" role="66U86">
           <property role="TrG5h" value="order" />
@@ -556,8 +557,8 @@
     <node concept="3Z9vzX" id="44cY$cw6xqo" role="2h0jOs">
       <property role="TrG5h" value="MissionParallel" />
       <node concept="3HG_t4" id="44cY$cw6xqp" role="3Z9vGx">
-        <property role="3HG_t5" value="Charging the battery and picking up the parcel do not depend on each other, so the drone does both at the same time. fork prepare; splits the flow: each then after the fork starts one branch. join ready; waits until all branches have finished. Each branch ends with then ready;. Only after the join does the drone fly." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Charging the battery and picking up the parcel do not depend on each other, so the drone does both at the same time. fork prepare; splits the flow: each then after the fork starts one branch. join ready; waits until all branches have finished. Each branch ends with then ready;. Only after the join does the drone fly." />
       </node>
       <node concept="3Z0THl" id="44cY$cw6xqq" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -571,7 +572,7 @@
       <node concept="66U8D" id="44cY$cw6xqs" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryMission" />
         <node concept="3HG_t4" id="44cY$cw6xqt" role="66U86">
-          <property role="3HG_t5" value="Plan the flight, then charge and pick up at the same time, then fly and hand over." />
+          <property role="1_pRss" value="Plan the flight, then charge and pick up at the same time, then fly and hand over." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xqu" role="66U86">
           <property role="TrG5h" value="order" />
@@ -722,8 +723,8 @@
     <node concept="3Z9vzX" id="44cY$cw6xra" role="2h0jOs">
       <property role="TrG5h" value="MissionDecision" />
       <node concept="3HG_t4" id="44cY$cw6xrb" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone flies only when the wind allows it. decide windCheck; is a decision: exactly one of the ways after it is taken. if checkWind.calm then fly; is taken when the guard checkWind.calm is true; else postpone; is taken otherwise. The guard is a structured reference to the Boolean output of checkWind. Trace which branch is enabled; the tutorial does not execute the action. Both ways meet again at merge finish;, and the customer gets a message in either case. A merge is also how a loop is written with control nodes: a then back to a merge before an earlier step repeats that step. D10 develops structured for, while and loop ... until actions, including scoped loop variables and named bodies. D11 then adds timing and bounded acknowledgement waits." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The drone flies only when the wind allows it. decide windCheck; is a decision: exactly one of the ways after it is taken. if checkWind.calm then fly; is taken when the guard checkWind.calm is true; else postpone; is taken otherwise. The guard is a structured reference to the Boolean output of checkWind. Trace which branch is enabled; the tutorial does not execute the action. Both ways meet again at merge finish;, and the customer gets a message in either case. A merge is also how a loop is written with control nodes: a then back to a merge before an earlier step repeats that step. D10 develops structured for, while and loop ... until actions, including scoped loop variables and named bodies. D11 then adds timing and bounded acknowledgement waits." />
       </node>
       <node concept="3Z0THl" id="44cY$cw6xrc" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -737,7 +738,7 @@
       <node concept="66U8D" id="44cY$cw6xre" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryMission" />
         <node concept="3HG_t4" id="44cY$cw6xrf" role="66U86">
-          <property role="3HG_t5" value="Plan, pick up, check the wind; fly and hand over, or postpone; then tell the customer." />
+          <property role="1_pRss" value="Plan, pick up, check the wind; fly and hand over, or postpone; then tell the customer." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xrg" role="66U86">
           <property role="TrG5h" value="order" />
@@ -939,31 +940,31 @@
     <node concept="3Z9vzX" id="44cY$cw6xs7" role="2h0jOs">
       <property role="TrG5h" value="InspectionFlowExercise" />
       <node concept="3HG_t4" id="44cY$cw6xs8" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection service from Lesson 3. The drone flies to the site, takes a photo and, at the same time, logs its position. If the photo is blurred, it takes the photo again. When the photo is sharp, the server writes the report. The items and the action defs are given below. Complete the model:&#10;1. Write an action def TakeImages with in item site : Site and out item report : Report.&#10;2. Inside it, order the steps: first start, then flyToSite, then photograph and logPosition at the same time (fork and join), then writeReport, then done.&#10;3. Add a decision after the join: if photograph.blurred, go back and photograph again; else write the report. Hint: put a merge before the fork, so that the way back has a place to go to." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The inspection service from Lesson 3. The drone flies to the site, takes a photo and, at the same time, logs its position. If the photo is blurred, it takes the photo again. When the photo is sharp, the server writes the report. The items and the action defs are given below. Complete the model:&#10;1. Write an action def TakeImages with in item site : Site and out item report : Report.&#10;2. Inside it, order the steps: first start, then flyToSite, then photograph and logPosition at the same time (fork and join), then writeReport, then done.&#10;3. Add a decision after the join: if photograph.blurred, go back and photograph again; else write the report. Hint: put a merge before the fork, so that the way back has a place to go to." />
       </node>
       <node concept="3w00Z_" id="44cY$cw6xs9" role="3Z9vGx">
         <property role="TrG5h" value="Site" />
         <node concept="3HG_t4" id="44cY$cw6xsa" role="3w00ZY">
-          <property role="3HG_t5" value="A roof or a bridge to be inspected." />
+          <property role="1_pRss" value="A roof or a bridge to be inspected." />
         </node>
       </node>
       <node concept="3w00Z_" id="44cY$cw6xsb" role="3Z9vGx">
         <property role="TrG5h" value="Image" />
         <node concept="3HG_t4" id="44cY$cw6xsc" role="3w00ZY">
-          <property role="3HG_t5" value="One photo taken by the drone." />
+          <property role="1_pRss" value="One photo taken by the drone." />
         </node>
       </node>
       <node concept="3w00Z_" id="44cY$cw6xsd" role="3Z9vGx">
         <property role="TrG5h" value="Report" />
         <node concept="3HG_t4" id="44cY$cw6xse" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection report for the client." />
+          <property role="1_pRss" value="The inspection report for the client." />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xsf" role="3Z9vGx">
         <property role="TrG5h" value="FlyToSite" />
         <node concept="3HG_t4" id="44cY$cw6xsg" role="66U86">
-          <property role="3HG_t5" value="Flies the drone from the depot to the site." />
+          <property role="1_pRss" value="Flies the drone from the depot to the site." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xsh" role="66U86">
           <property role="TrG5h" value="site" />
@@ -980,7 +981,7 @@
       <node concept="66U8D" id="44cY$cw6xsl" role="3Z9vGx">
         <property role="TrG5h" value="Photograph" />
         <node concept="3HG_t4" id="44cY$cw6xsm" role="66U86">
-          <property role="3HG_t5" value="Takes one photo of the site. blurred is true when the photo cannot be used." />
+          <property role="1_pRss" value="Takes one photo of the site. blurred is true when the photo cannot be used." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xsn" role="66U86">
           <property role="TrG5h" value="image" />
@@ -1015,13 +1016,13 @@
       <node concept="66U8D" id="44cY$cw6xsv" role="3Z9vGx">
         <property role="TrG5h" value="LogPosition" />
         <node concept="3HG_t4" id="44cY$cw6xsw" role="66U86">
-          <property role="3HG_t5" value="Writes down where the drone was when the photo was taken." />
+          <property role="1_pRss" value="Writes down where the drone was when the photo was taken." />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xsx" role="3Z9vGx">
         <property role="TrG5h" value="WriteReport" />
         <node concept="3HG_t4" id="44cY$cw6xsy" role="66U86">
-          <property role="3HG_t5" value="Writes the report from the photos of one inspection." />
+          <property role="1_pRss" value="Writes the report from the photos of one inspection." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xsz" role="66U86">
           <property role="TrG5h" value="report" />
@@ -1044,31 +1045,31 @@
     <node concept="3Z9vzX" id="44cY$cw6xsC" role="2h0jOs">
       <property role="TrG5h" value="InspectionFlowSolution" />
       <node concept="3HG_t4" id="44cY$cw6xsD" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The merge retry comes before the fork, so the way back from the decision repeats both the photo and the position log." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. The merge retry comes before the fork, so the way back from the decision repeats both the photo and the position log." />
       </node>
       <node concept="3w00Z_" id="44cY$cw6xsE" role="3Z9vGx">
         <property role="TrG5h" value="Site" />
         <node concept="3HG_t4" id="44cY$cw6xsF" role="3w00ZY">
-          <property role="3HG_t5" value="A roof or a bridge to be inspected." />
+          <property role="1_pRss" value="A roof or a bridge to be inspected." />
         </node>
       </node>
       <node concept="3w00Z_" id="44cY$cw6xsG" role="3Z9vGx">
         <property role="TrG5h" value="Image" />
         <node concept="3HG_t4" id="44cY$cw6xsH" role="3w00ZY">
-          <property role="3HG_t5" value="One photo taken by the drone." />
+          <property role="1_pRss" value="One photo taken by the drone." />
         </node>
       </node>
       <node concept="3w00Z_" id="44cY$cw6xsI" role="3Z9vGx">
         <property role="TrG5h" value="Report" />
         <node concept="3HG_t4" id="44cY$cw6xsJ" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection report for the client." />
+          <property role="1_pRss" value="The inspection report for the client." />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xsK" role="3Z9vGx">
         <property role="TrG5h" value="FlyToSite" />
         <node concept="3HG_t4" id="44cY$cw6xsL" role="66U86">
-          <property role="3HG_t5" value="Flies the drone from the depot to the site." />
+          <property role="1_pRss" value="Flies the drone from the depot to the site." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xsM" role="66U86">
           <property role="TrG5h" value="site" />
@@ -1085,7 +1086,7 @@
       <node concept="66U8D" id="44cY$cw6xsQ" role="3Z9vGx">
         <property role="TrG5h" value="Photograph" />
         <node concept="3HG_t4" id="44cY$cw6xsR" role="66U86">
-          <property role="3HG_t5" value="Takes one photo of the site. blurred is true when the photo cannot be used." />
+          <property role="1_pRss" value="Takes one photo of the site. blurred is true when the photo cannot be used." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xsS" role="66U86">
           <property role="TrG5h" value="image" />
@@ -1120,13 +1121,13 @@
       <node concept="66U8D" id="44cY$cw6xt0" role="3Z9vGx">
         <property role="TrG5h" value="LogPosition" />
         <node concept="3HG_t4" id="44cY$cw6xt1" role="66U86">
-          <property role="3HG_t5" value="Writes down where the drone was when the photo was taken." />
+          <property role="1_pRss" value="Writes down where the drone was when the photo was taken." />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xt2" role="3Z9vGx">
         <property role="TrG5h" value="WriteReport" />
         <node concept="3HG_t4" id="44cY$cw6xt3" role="66U86">
-          <property role="3HG_t5" value="Writes the report from the photos of one inspection." />
+          <property role="1_pRss" value="Writes the report from the photos of one inspection." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xt4" role="66U86">
           <property role="TrG5h" value="report" />
@@ -1145,7 +1146,7 @@
       <node concept="66U8D" id="44cY$cw6xt8" role="3Z9vGx">
         <property role="TrG5h" value="TakeImages" />
         <node concept="3HG_t4" id="44cY$cw6xt9" role="66U86">
-          <property role="3HG_t5" value="One inspection: fly, photograph and log the position until the photo is sharp, then write the report." />
+          <property role="1_pRss" value="One inspection: fly, photograph and log the position until the photo is sharp, then write the report." />
         </node>
         <node concept="3w00Zz" id="44cY$cw6xta" role="66U86">
           <property role="TrG5h" value="site" />

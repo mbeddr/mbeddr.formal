@@ -2,7 +2,7 @@
 <model ref="r:5eef87de-afbd-4d8e-bab9-8c225ed5715c(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_01_Decompose_the_System)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -53,9 +53,10 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -70,8 +71,8 @@
   <node concept="2h0jOr" id="dFZSseEfO1">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="dFZSseEfO2" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 1 - Decompose the system: owned parts and references (about 30 minutes)&#10;&#10;Goal: describe what a system contains and distinguish those owned components from existing things it refers to.&#10;&#10;You will learn:&#10;- decomposition: part usages describe owned components, with another level inside a propulsion unit&#10;- inline parts: a component used only here can be declared directly inside its owner&#10;- ref part: a non-composite reference to an existing part&#10;- identity: the ground station and two pilots can refer to one aircraft, and two aircraft can refer to one charger; using the same type alone does not establish identity&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the combined exercise and 5 minutes for review. Multiplicity is recalled from A2. Some starter components are supplied to keep the exercise focused.&#10;&#10;Roots in this model:&#10;_020_drone_structure - the drone and its subsystems, including motor and propeller inside a propulsion unit&#10;_030_inline_parts - a payload bay with inline components&#10;_030_reference_an_existing_drone - the ground station, primary pilot and backup pilot all reference one aircraft&#10;_040_exercise - decompose the ground station, assign both pilots to the active drone and let two drones reference one depot-owned charger&#10;_050_exercise_solution - one possible solution&#10;&#10;Adding storage to the computer and antennas to the radio is optional, outside the core time box.&#10;&#10;Review: what does the system contain, what does it refer to, and why does sharing a type not imply sharing the same thing?&#10;&#10;Next lesson: C2, give parts ports." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 1 - Decompose the system: owned parts and references (about 30 minutes)&#10;&#10;Goal: describe what a system contains and distinguish those owned components from existing things it refers to.&#10;&#10;You will learn:&#10;- decomposition: part usages describe owned components, with another level inside a propulsion unit&#10;- inline parts: a component used only here can be declared directly inside its owner&#10;- ref part: a non-composite reference to an existing part&#10;- identity: the ground station and two pilots can refer to one aircraft, and two aircraft can refer to one charger; using the same type alone does not establish identity&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the combined exercise and 5 minutes for review. Multiplicity is recalled from A2. Some starter components are supplied to keep the exercise focused.&#10;&#10;Roots in this model:&#10;_020_drone_structure - the drone and its subsystems, including motor and propeller inside a propulsion unit&#10;_030_inline_parts - a payload bay with inline components&#10;_030_reference_an_existing_drone - the ground station, primary pilot and backup pilot all reference one aircraft&#10;_040_exercise - decompose the ground station, assign both pilots to the active drone and let two drones reference one depot-owned charger&#10;_050_exercise_solution - one possible solution&#10;&#10;Adding storage to the computer and antennas to the radio is optional, outside the core time box.&#10;&#10;Review: what does the system contain, what does it refer to, and why does sharing a type not imply sharing the same thing?&#10;&#10;Next lesson: C2, give parts ports." />
     </node>
   </node>
   <node concept="2h0jOr" id="dFZSseEfOv">
@@ -79,50 +80,50 @@
     <node concept="3Z9vzX" id="dFZSseEfOw" role="2h0jOs">
       <property role="TrG5h" value="DroneStructure" />
       <node concept="3HG_t4" id="dFZSseEfOx" role="3Z9vGx">
-        <property role="3HG_t5" value="Read the model from the bottom: Drone contains an airframe, a battery, a flight controller, a payload bay and six propulsion units. Each propulsion unit contains its motor and propeller. These plain part usages describe composition: the component belongs to its containing part. A part definition can be reused, but each composed usage describes components of its own containing system. The reference example in _030_reference_an_existing_drone points to an existing aircraft instead of composing another one." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Read the model from the bottom: Drone contains an airframe, a battery, a flight controller, a payload bay and six propulsion units. Each propulsion unit contains its motor and propeller. These plain part usages describe composition: the component belongs to its containing part. A part definition can be reused, but each composed usage describes components of its own containing system. The reference example in _030_reference_an_existing_drone points to an existing aircraft instead of composing another one." />
       </node>
       <node concept="3ZUotO" id="dFZSseEfOy" role="3Z9vGx">
         <property role="TrG5h" value="Airframe" />
         <node concept="3HG_t4" id="dFZSseEfOz" role="3w00ZY">
-          <property role="3HG_t5" value="The structure that carries everything else." />
+          <property role="1_pRss" value="The structure that carries everything else." />
         </node>
       </node>
       <node concept="3ZUotO" id="dFZSseEfO$" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
         <node concept="3HG_t4" id="dFZSseEfO_" role="3w00ZY">
-          <property role="3HG_t5" value="The energy source." />
+          <property role="1_pRss" value="The energy source." />
         </node>
       </node>
       <node concept="3ZUotO" id="dFZSseEfOA" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <node concept="3HG_t4" id="dFZSseEfOB" role="3w00ZY">
-          <property role="3HG_t5" value="Computes the commands for the motors." />
+          <property role="1_pRss" value="Computes the commands for the motors." />
         </node>
       </node>
       <node concept="3ZUotO" id="dFZSseEfOC" role="3Z9vGx">
         <property role="TrG5h" value="PayloadBay" />
         <node concept="3HG_t4" id="dFZSseEfOD" role="3w00ZY">
-          <property role="3HG_t5" value="Holds the parcel." />
+          <property role="1_pRss" value="Holds the parcel." />
         </node>
       </node>
       <node concept="3ZUotO" id="dFZSseEfOE" role="3Z9vGx">
         <property role="TrG5h" value="Motor" />
         <node concept="3HG_t4" id="dFZSseEfOF" role="3w00ZY">
-          <property role="3HG_t5" value="Turns one propeller." />
+          <property role="1_pRss" value="Turns one propeller." />
         </node>
       </node>
       <node concept="3ZUotO" id="dFZSseEfOG" role="3Z9vGx">
         <property role="TrG5h" value="Propeller" />
         <node concept="3HG_t4" id="dFZSseEfOH" role="3w00ZY">
-          <property role="3HG_t5" value="Creates the thrust." />
+          <property role="1_pRss" value="Creates the thrust." />
         </node>
       </node>
       <node concept="2h0jOo" id="dFZSseEfOI" role="3Z9vGx" />
       <node concept="3ZUotO" id="dFZSseEfOJ" role="3Z9vGx">
         <property role="TrG5h" value="PropulsionUnit" />
         <node concept="3HG_t4" id="dFZSseEfOK" role="3w00ZY">
-          <property role="3HG_t5" value="One lifting unit of the drone: a motor with its propeller." />
+          <property role="1_pRss" value="One lifting unit of the drone: a motor with its propeller." />
         </node>
         <node concept="8GF0z" id="dFZSseEfOL" role="3w00ZY">
           <property role="TrG5h" value="motor" />
@@ -149,7 +150,7 @@
       <node concept="3ZUotO" id="dFZSseEfOU" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="dFZSseEfOV" role="3w00ZY">
-          <property role="3HG_t5" value="The system. Its direct subsystems are the first level of the decomposition." />
+          <property role="1_pRss" value="The system. Its direct subsystems are the first level of the decomposition." />
         </node>
         <node concept="8GF0z" id="dFZSseEfOW" role="3w00ZY">
           <property role="TrG5h" value="airframe" />
@@ -213,13 +214,13 @@
     <node concept="3Z9vzX" id="dFZSseEfPi" role="2h0jOs">
       <property role="TrG5h" value="InlineParts" />
       <node concept="3HG_t4" id="dFZSseEfPj" role="3Z9vGx">
-        <property role="3HG_t5" value="The payload bay has a latch and a sensor that no other part uses. They do not get a part def: they are declared inside PayloadBay, with a name and without a type. Choose a part def when the same kind of part is used in several places or designed by someone else; declare the part inline when it exists only here." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The payload bay has a latch and a sensor that no other part uses. They do not get a part def: they are declared inside PayloadBay, with a name and without a type. Choose a part def when the same kind of part is used in several places or designed by someone else; declare the part inline when it exists only here." />
       </node>
       <node concept="3ZUotO" id="dFZSseEfPk" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="dFZSseEfPl" role="3w00ZY">
-          <property role="3HG_t5" value="The system." />
+          <property role="1_pRss" value="The system." />
         </node>
         <node concept="8GF0z" id="dFZSseEfPm" role="3w00ZY">
           <property role="TrG5h" value="payloadBay" />
@@ -238,8 +239,8 @@
     <node concept="3Z9vzX" id="dFZSseEfPq" role="2h0jOs">
       <property role="TrG5h" value="GroundStationExercise" />
       <node concept="3HG_t4" id="dFZSseEfPr" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). Complete one operating context: an active drone, a reserve drone, a ground station, two pilots and a depot with one shared charger. The definitions and context parts are given. Radio and powerSupply are already composed into GroundStation so you can focus on the remaining decomposition and references.&#10;&#10;1. Add owned controlPanel and computer parts to GroundStation, using the supplied definitions. Give Computer an inline display.&#10;2. Inside the station usage, add ref part supervisedDrone : DroneStructure::Drone = drone. Inside primaryPilot and backupPilot, add ref part assignedDrone of the same type, also bound to drone. Follow _030_reference_an_existing_drone.&#10;3. Inside each of drone and reserveDrone, add ref part charger : Charger [0..1] = depot.sharedCharger. Both aircraft must refer to the same depot-owned charger.&#10;4. Explain the result: how many aircraft and chargers are owned by the context and its depot? Why do the station and pilot roles not add aircraft? What would change if each aircraft instead composed a plain charger part?&#10;&#10;Review: identify an owned component, an inline component and two different roles referring to the same thing.&#10;&#10;Optional, outside the time box: add inline storage to Computer and two antennas to Radio using the supplied Antenna definition." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). Complete one operating context: an active drone, a reserve drone, a ground station, two pilots and a depot with one shared charger. The definitions and context parts are given. Radio and powerSupply are already composed into GroundStation so you can focus on the remaining decomposition and references.&#10;&#10;1. Add owned controlPanel and computer parts to GroundStation, using the supplied definitions. Give Computer an inline display.&#10;2. Inside the station usage, add ref part supervisedDrone : DroneStructure::Drone = drone. Inside primaryPilot and backupPilot, add ref part assignedDrone of the same type, also bound to drone. Follow _030_reference_an_existing_drone.&#10;3. Inside each of drone and reserveDrone, add ref part charger : Charger [0..1] = depot.sharedCharger. Both aircraft must refer to the same depot-owned charger.&#10;4. Explain the result: how many aircraft and chargers are owned by the context and its depot? Why do the station and pilot roles not add aircraft? What would change if each aircraft instead composed a plain charger part?&#10;&#10;Review: identify an owned component, an inline component and two different roles referring to the same thing.&#10;&#10;Optional, outside the time box: add inline storage to Computer and two antennas to Radio using the supplied Antenna definition." />
       </node>
       <node concept="3ZUotO" id="dFZSseEfPs" role="3Z9vGx">
         <property role="TrG5h" value="ControlPanel" />
@@ -398,8 +399,8 @@
     <node concept="3Z9vzX" id="dFZSseEfQ1" role="2h0jOs">
       <property role="TrG5h" value="GroundStationSolution" />
       <node concept="3HG_t4" id="dFZSseEfQ2" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. GroundStation owns controlPanel, radio, computer and powerSupply, and Computer.display is inline. OperatingContext owns two aircraft: drone and reserveDrone. The station and both pilots all reference drone, so their roles introduce no additional aircraft. Depot owns one sharedCharger; both aircraft reference that charger. The charger references have multiplicity 0..1, and each bound value here selects the one depot-owned charger. Sharing a type describes a common kind; binding the references to the same existing part establishes shared identity. Radio.antennas and Computer.storage show the optional decomposition additions." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. GroundStation owns controlPanel, radio, computer and powerSupply, and Computer.display is inline. OperatingContext owns two aircraft: drone and reserveDrone. The station and both pilots all reference drone, so their roles introduce no additional aircraft. Depot owns one sharedCharger; both aircraft reference that charger. The charger references have multiplicity 0..1, and each bound value here selects the one depot-owned charger. Sharing a type describes a common kind; binding the references to the same existing part establishes shared identity. Radio.antennas and Computer.storage show the optional decomposition additions." />
       </node>
       <node concept="3ZUotO" id="dFZSseEfQ3" role="3Z9vGx">
         <property role="TrG5h" value="ControlPanel" />
@@ -734,8 +735,8 @@
       <property role="TrG5h" value="DroneReferences" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfVGXr" role="3Z9vGx">
-        <property role="3HG_t5" value="The operating context owns one drone, a ground station and two operators. The drone has the structure defined in DroneStructure; a qualified name reuses that definition from _020. The station supervises the drone, and primaryPilot and backupPilot are both assigned to that same aircraft. Each ref part role is declared inside its containing usage and bound with = drone to the aircraft already owned by the context. These three references do not add any aircraft." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The operating context owns one drone, a ground station and two operators. The drone has the structure defined in DroneStructure; a qualified name reuses that definition from _020. The station supervises the drone, and primaryPilot and backupPilot are both assigned to that same aircraft. Each ref part role is declared inside its containing usage and bound with = drone to the aircraft already owned by the context. These three references do not add any aircraft." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfVGXs" role="3Z9vGx">
         <property role="TrG5h" value="GroundStation" />
@@ -873,8 +874,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfVGXI" role="3Z9vGx">
-        <property role="3HG_t5" value="drone, station.supervisedDrone, primaryPilot.assignedDrone and backupPilot.assignedDrone all denote the same aircraft, with the same battery and propulsion units. DroneStructure::Drone specifies the kind; = drone identifies the existing aircraft. Using the same type alone does not establish identity. The context composes the drone, station and operators; the reference roles identify things outside their containing parts. A reference alone does not create a communication link or send commands; ports and connections follow in the next lessons." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="drone, station.supervisedDrone, primaryPilot.assignedDrone and backupPilot.assignedDrone all denote the same aircraft, with the same battery and propulsion units. DroneStructure::Drone specifies the kind; = drone identifies the existing aircraft. Using the same type alone does not establish identity. The context composes the drone, station and operators; the reference roles identify things outside their containing parts. A reference alone does not create a communication link or send commands; ports and connections follow in the next lessons." />
       </node>
     </node>
   </node>

@@ -2,7 +2,7 @@
 <model ref="r:ec6342d4-f483-459a-a35f-b3bd92dcff25(com.symo.sysmlv2.tutorial.lessons.Part_G_Verification.Lesson_03_A_View_For_A_Stakeholder)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -90,13 +90,14 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472908" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinitionRef" flags="ng" index="1_WVX5" />
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="8910126785829468666" name="com.symo.sysmlv2.baselan.structure.SysMLv2Expose" flags="ng" index="3IEtzw" />
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
@@ -127,8 +128,8 @@
     <node concept="3Z9vzX" id="QOfrm7MFl" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrm7MFm" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 3 of Part G: a view for a stakeholder. A model holds everything: parts, requirements, verification cases. No stakeholder wants to read all of it. A view picks out the elements one stakeholder cares about. In this lesson you declare a viewpoint that names the stakeholder and the concern they have, define a view that exposes the model and keeps only the requirements, and use it for the certification authority. Then you do the same for a verification report on your own. Roots: _020_context, _030_viewpoint, _040_view, _050_exercise and _060_exercise_solution. Time: about 30 minutes.&#10;&#10;Next lesson: Part H, define permitted alternatives and assemble a valid configuration." />
         <property role="TrG5h" value="scope" />
+        <property role="1_pRss" value="Lesson 3 of Part G: a view for a stakeholder. A model holds everything: parts, requirements, verification cases. No stakeholder wants to read all of it. A view picks out the elements one stakeholder cares about. In this lesson you declare a viewpoint that names the stakeholder and the concern they have, define a view that exposes the model and keeps only the requirements, and use it for the certification authority. Then you do the same for a verification report on your own. Roots: _020_context, _030_viewpoint, _040_view, _050_exercise and _060_exercise_solution. Time: about 30 minutes.&#10;&#10;Next lesson: Part H, define permitted alternatives and assemble a valid configuration." />
       </node>
     </node>
   </node>
@@ -155,8 +156,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm7MFt" role="3Z9vGx">
-        <property role="3HG_t5" value="The starting point: a drone model with parts, a requirement and a verification case, all in one package. The certification authority will only read the requirements." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The starting point: a drone model with parts, a requirement and a verification case, all in one package. The certification authority will only read the requirements." />
       </node>
       <node concept="3ZUotO" id="QOfrm7MFu" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -283,8 +284,8 @@
     <node concept="3Z9vzX" id="QOfrm7MFR" role="2h0jOs">
       <property role="TrG5h" value="Viewpoints" />
       <node concept="3HG_t4" id="QOfrm7MFS" role="3Z9vGx">
-        <property role="3HG_t5" value="A viewpoint states who looks at the model and what they want to know. It does not select elements, that is the job of the view. A viewpoint definition can contain three things. The stakeholder is the person or role whose interest it is, declared with stakeholder and typed by a part definition. A concern is a topic the stakeholder cares about, a concern definition with a doc that says what the question is; the viewpoint takes it up with frame concern. Conditions on what a view must show can be added as require constraints. A doc comment describes the viewpoint in prose. CertificationViewpoint stands for the certification authority: its stakeholder is the authority, and it frames one concern, that every requirement is traceable. The usage certification at the end is what a view definition refers to with satisfy." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A viewpoint states who looks at the model and what they want to know. It does not select elements, that is the job of the view. A viewpoint definition can contain three things. The stakeholder is the person or role whose interest it is, declared with stakeholder and typed by a part definition. A concern is a topic the stakeholder cares about, a concern definition with a doc that says what the question is; the viewpoint takes it up with frame concern. Conditions on what a view must show can be added as require constraints. A doc comment describes the viewpoint in prose. CertificationViewpoint stands for the certification authority: its stakeholder is the authority, and it frames one concern, that every requirement is traceable. The usage certification at the end is what a view definition refers to with satisfy." />
       </node>
       <node concept="3ZUotO" id="QOfrm7MFT" role="3Z9vGx">
         <property role="TrG5h" value="CertificationAuthority" />
@@ -292,13 +293,13 @@
       <node concept="66VRh" id="QOfrm7MFU" role="3Z9vGx">
         <property role="TrG5h" value="Traceability" />
         <node concept="3HG_t4" id="QOfrm7MFV" role="66U86">
-          <property role="3HG_t5" value="Every requirement can be found and followed to the element that satisfies it." />
+          <property role="1_pRss" value="Every requirement can be found and followed to the element that satisfies it." />
         </node>
       </node>
       <node concept="66VRy" id="QOfrm7MFW" role="3Z9vGx">
         <property role="TrG5h" value="CertificationViewpoint" />
         <node concept="3HG_t4" id="QOfrm7MFX" role="66U86">
-          <property role="3HG_t5" value="The certification authority checks that the requirements are complete and traceable." />
+          <property role="1_pRss" value="The certification authority checks that the requirements are complete and traceable." />
         </node>
         <node concept="3TIFEY" id="QOfrm7MFY" role="66U86">
           <property role="TrG5h" value="authority" />
@@ -356,8 +357,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm7MGd" role="3Z9vGx">
-        <property role="3HG_t5" value="A view definition fixes the kind of view and a view usage fills it for one model. The usage certificationView exposes everything in DroneModel with expose DroneModel::*, which imports all members, and then keeps only the requirements with filter @SysML::RequirementUsage. The filter is a condition on the exposed elements: here it tests the metadata type, so parts and verification cases drop out and maxMassReq remains. The view does not copy anything. It is a lens on the model, so a change to a requirement shows up in the view at once. The view definition says satisfy certification: every view of this kind is made for the certification authority and answers its interest." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A view definition fixes the kind of view and a view usage fills it for one model. The usage certificationView exposes everything in DroneModel with expose DroneModel::*, which imports all members, and then keeps only the requirements with filter @SysML::RequirementUsage. The filter is a condition on the exposed elements: here it tests the metadata type, so parts and verification cases drop out and maxMassReq remains. The view does not copy anything. It is a lens on the model, so a change to a requirement shows up in the view at once. The view definition says satisfy certification: every view of this kind is made for the certification authority and answers its interest." />
       </node>
       <node concept="66VRG" id="QOfrm7MGe" role="3Z9vGx">
         <property role="TrG5h" value="RequirementsView" />
@@ -410,8 +411,8 @@
     <node concept="3Z9vzX" id="QOfrm7MGp" role="2h0jOs">
       <property role="TrG5h" value="VerificationReportExercise" />
       <node concept="3HG_t4" id="QOfrm7MGq" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: a view for the test engineer. The package below is given. 1. Declare a part definition TestEngineer and a concern definition Coverage with a doc that says every requirement has a verification case. Declare a viewpoint definition TestViewpoint with a doc that says the test engineer wants every verification case, the stakeholder engineer typed by TestEngineer, and the framed concern coverage typed by Coverage. Add a viewpoint usage test of it. 2. Define a view definition VerificationView that satisfies test. 3. Add a view usage testView of VerificationView that exposes VerificationReportExercise::* and keeps only verification cases with filter @SysML::VerificationCaseUsage." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: a view for the test engineer. The package below is given. 1. Declare a part definition TestEngineer and a concern definition Coverage with a doc that says every requirement has a verification case. Declare a viewpoint definition TestViewpoint with a doc that says the test engineer wants every verification case, the stakeholder engineer typed by TestEngineer, and the framed concern coverage typed by Coverage. Add a viewpoint usage test of it. 2. Define a view definition VerificationView that satisfies test. 3. Add a view usage testView of VerificationView that exposes VerificationReportExercise::* and keeps only verification cases with filter @SysML::VerificationCaseUsage." />
       </node>
       <node concept="3ZUotO" id="QOfrm7MGr" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -457,13 +458,13 @@
       <node concept="66VRh" id="QOfrm7MGC" role="3Z9vGx">
         <property role="TrG5h" value="Coverage" />
         <node concept="3HG_t4" id="QOfrm7MGD" role="66U86">
-          <property role="3HG_t5" value="Every requirement has a verification case." />
+          <property role="1_pRss" value="Every requirement has a verification case." />
         </node>
       </node>
       <node concept="66VRy" id="QOfrm7MGE" role="3Z9vGx">
         <property role="TrG5h" value="TestViewpoint" />
         <node concept="3HG_t4" id="QOfrm7MGF" role="66U86">
-          <property role="3HG_t5" value="The test engineer wants every verification case." />
+          <property role="1_pRss" value="The test engineer wants every verification case." />
         </node>
         <node concept="3TIFEY" id="QOfrm7MGG" role="66U86">
           <property role="TrG5h" value="engineer" />

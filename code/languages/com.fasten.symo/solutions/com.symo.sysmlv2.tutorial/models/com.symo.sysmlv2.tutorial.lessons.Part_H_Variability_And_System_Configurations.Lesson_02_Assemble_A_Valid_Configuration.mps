@@ -2,7 +2,7 @@
 <model ref="r:336ecb09-ecc3-4745-9a6c-81417905561f(com.symo.sysmlv2.tutorial.lessons.Part_H_Variability_And_System_Configurations.Lesson_02_Assemble_A_Valid_Configuration)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -119,15 +119,16 @@
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3651006263577037340" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameterMember" flags="ng" index="1B_F36">
         <child id="3651006263577037341" name="member" index="1B_F37" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -146,8 +147,8 @@
   <node concept="2h0jOr" id="4WRUqFfWGOv">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfWGOw" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 2 - Assemble a valid configuration (about 30 minutes)&#10;&#10;Goal: select permitted variants, respect a compatibility rule and inspect the consequences through an existing calculation.&#10;&#10;Before you start: H1 permitted alternatives, C6 redefinition, F1 calculations and bindings, and F2 budgets. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- specialize the system family into a configuration definition&#10;- redefine each variation role and bind it to a named permitted variant&#10;- check a compatibility constraint linking two variation points&#10;- reuse component properties, performed actions and the mass calculation after selection&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_drone_family - the supplied family, compatibility rule and mass calculation&#10;_030_survey_configuration - select camera and LiPo battery for a survey design&#10;_040_check_the_configuration - trace the rule and the mass result by hand&#10;_050_exercise - your turn: configure a delivery design&#10;_060_exercise_solution - one possible solution&#10;&#10;Next lesson: Part I, the capstone: add a new payload." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 2 - Assemble a valid configuration (about 30 minutes)&#10;&#10;Goal: select permitted variants, respect a compatibility rule and inspect the consequences through an existing calculation.&#10;&#10;Before you start: H1 permitted alternatives, C6 redefinition, F1 calculations and bindings, and F2 budgets. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- specialize the system family into a configuration definition&#10;- redefine each variation role and bind it to a named permitted variant&#10;- check a compatibility constraint linking two variation points&#10;- reuse component properties, performed actions and the mass calculation after selection&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_drone_family - the supplied family, compatibility rule and mass calculation&#10;_030_survey_configuration - select camera and LiPo battery for a survey design&#10;_040_check_the_configuration - trace the rule and the mass result by hand&#10;_050_exercise - your turn: configure a delivery design&#10;_060_exercise_solution - one possible solution&#10;&#10;Next lesson: Part I, the capstone: add a new payload." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWGOx">
@@ -174,8 +175,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGOD" role="3Z9vGx">
-        <property role="3HG_t5" value="This self-contained catalogue repeats the payload and battery alternatives from H1 and supplies the calculation and constraints. Concentrate on selecting and checking a configuration. Payload masses are the complete installed payload masses assumed for this example. The camera has mass 0.4 kg and performs captureImage; the parcel payload has mass 1.1 kg and performs releaseParcel. The two battery packs specified here have masses 0.6 kg and 1.0 kg." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="This self-contained catalogue repeats the payload and battery alternatives from H1 and supplies the calculation and constraints. Concentrate on selecting and checking a configuration. Payload masses are the complete installed payload masses assumed for this example. The camera has mass 0.4 kg and performs captureImage; the parcel payload has mass 1.1 kg and performs releaseParcel. The two battery packs specified here have masses 0.6 kg and 1.0 kg." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGOE" role="3Z9vGx">
         <property role="TrG5h" value="Payload" />
@@ -200,16 +201,16 @@
         <property role="TrG5h" value="CaptureImage" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="3HG_t4" id="4WRUqFfWGOM" role="66U86">
-          <property role="3HG_t5" value="Capture an image for a survey mission." />
           <property role="TrG5h" value="purpose" />
+          <property role="1_pRss" value="Capture an image for a survey mission." />
         </node>
       </node>
       <node concept="66U8D" id="4WRUqFfWGON" role="3Z9vGx">
         <property role="TrG5h" value="ReleaseParcel" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="3HG_t4" id="4WRUqFfWGOO" role="66U86">
-          <property role="3HG_t5" value="Release the delivery parcel at its destination." />
           <property role="TrG5h" value="purpose" />
+          <property role="1_pRss" value="Release the delivery parcel at its destination." />
         </node>
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGOP" role="3Z9vGx">
@@ -929,8 +930,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGRQ" role="3Z9vGx">
-        <property role="3HG_t5" value="The family rule is specific to this example: the parcel payload requires the solid-state pack; the camera may use either listed pack. payloadBatteryCompatible expresses that rule: camera is allowed, or the selected battery must be solidState. The separate massWithinBudget assertion limits take-off mass to 3.5 kg. The TotalMass rule and its three input bindings are supplied as a recap of Part F. The selected payload also determines which performed action belongs to the design.&#10;&#10;The Boolean and arithmetic expressions are structured and refer to the selected components and declared inputs. They state the model rules but are not evaluated by the checker. Use the following small cases to check compatibility and mass by hand; this lesson does not claim to execute a configuration solver." />
         <property role="TrG5h" value="rules" />
+        <property role="1_pRss" value="The family rule is specific to this example: the parcel payload requires the solid-state pack; the camera may use either listed pack. payloadBatteryCompatible expresses that rule: camera is allowed, or the selected battery must be solidState. The separate massWithinBudget assertion limits take-off mass to 3.5 kg. The TotalMass rule and its three input bindings are supplied as a recap of Part F. The selected payload also determines which performed action belongs to the design.&#10;&#10;The Boolean and arithmetic expressions are structured and refer to the selected components and declared inputs. They state the model rules but are not evaluated by the checker. Use the following small cases to check compatibility and mass by hand; this lesson does not claim to execute a configuration solver." />
       </node>
     </node>
   </node>
@@ -949,8 +950,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGRW" role="3Z9vGx">
-        <property role="3HG_t5" value="SurveyDrone specializes the common DroneFamily. Each selection redefines an inherited variation role and binds its value to a variant declared by the corresponding variation definition: payload = PayloadChoices::camera and battery = BatteryChoices::lipo. The variants are named usages, not just the CameraPayload and LiPoBattery types. Both variation points are now selected; the family still keeps the other permitted choices for other configurations." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="SurveyDrone specializes the common DroneFamily. Each selection redefines an inherited variation role and binds its value to a variant declared by the corresponding variation definition: payload = PayloadChoices::camera and battery = BatteryChoices::lipo. The variants are named usages, not just the CameraPayload and LiPoBattery types. Both variation points are now selected; the family still keeps the other permitted choices for other configurations." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGRX" role="3Z9vGx">
         <property role="TrG5h" value="SurveyDrone" />
@@ -1010,16 +1011,16 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGSl" role="3Z9vGx">
-        <property role="3HG_t5" value="This is a reusable design configuration, not the serial identity of a manufactured aircraft. It inherits the family rules and calculation. The selected payload contributes 0.4 kg and its captureImage behavior; the selected battery contributes 0.6 kg. Configuration-management practices such as revisions, baselines and approval workflows surround these model definitions, but are not introduced as language mechanisms here." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="This is a reusable design configuration, not the serial identity of a manufactured aircraft. It inherits the family rules and calculation. The selected payload contributes 0.4 kg and its captureImage behavior; the selected battery contributes 0.6 kg. Configuration-management practices such as revisions, baselines and approval workflows surround these model definitions, but are not introduced as language mechanisms here." />
       </node>
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWGSm">
     <property role="TrG5h" value="_040_check_the_configuration" />
     <node concept="3HG_t4" id="4WRUqFfWGSn" role="2h0jOs">
-      <property role="3HG_t5" value="Check the survey configuration by hand.&#10;1. The camera variant is one of the declared payload alternatives and the LiPo variant is one of the declared battery alternatives.&#10;2. The compatibility rule allows a camera with either listed battery.&#10;3. The inherited input bindings supply 1.2 kg, 0.6 kg and 0.4 kg to TotalMass, giving 2.2 kg.&#10;4. The result is within the 3.5 kg budget.&#10;&#10;Check a proposed parcel-plus-LiPo combination before modeling it as an accepted configuration: its mass would be only 2.9 kg, but it violates the family compatibility rule. A mass check alone therefore does not establish that a configuration is valid.&#10;&#10;There are three separate questions: is each alternative permitted, is their combination compatible, and does the resulting design satisfy the budget? Selecting variants fixes the configuration; evaluating their consequences reuses the rest of the model." />
       <property role="TrG5h" value="walkthrough" />
+      <property role="1_pRss" value="Check the survey configuration by hand.&#10;1. The camera variant is one of the declared payload alternatives and the LiPo variant is one of the declared battery alternatives.&#10;2. The compatibility rule allows a camera with either listed battery.&#10;3. The inherited input bindings supply 1.2 kg, 0.6 kg and 0.4 kg to TotalMass, giving 2.2 kg.&#10;4. The result is within the 3.5 kg budget.&#10;&#10;Check a proposed parcel-plus-LiPo combination before modeling it as an accepted configuration: its mass would be only 2.9 kg, but it violates the family compatibility rule. A mass check alone therefore does not establish that a configuration is valid.&#10;&#10;There are three separate questions: is each alternative permitted, is their combination compatible, and does the resulting design satisfy the budget? Selecting variants fixes the configuration; evaluating their consequences reuses the rest of the model." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWGSo">
@@ -1037,8 +1038,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGSt" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The family, variant definitions, compatibility rule, mass calculation and budget are supplied in _020.&#10;1. Complete DeliveryDrone, which already specializes DroneFamily. Redefine payload and bind it to PayloadChoices::parcel.&#10;2. Redefine battery and bind it to BatteryChoices::solidState. Follow the survey selection pattern.&#10;3. Identify the behavior supplied by the selected payload.&#10;4. Calculate the take-off mass by hand and compare it with 3.5 kg.&#10;5. Explain why choosing the LiPo battery instead would not produce an accepted delivery configuration even though its mass would be lower.&#10;&#10;Review: point to the permitted alternatives, the two selections, the compatibility rule and the inherited calculation. Keep these definitions distinct from the revision or baseline in which your team records the design." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The family, variant definitions, compatibility rule, mass calculation and budget are supplied in _020.&#10;1. Complete DeliveryDrone, which already specializes DroneFamily. Redefine payload and bind it to PayloadChoices::parcel.&#10;2. Redefine battery and bind it to BatteryChoices::solidState. Follow the survey selection pattern.&#10;3. Identify the behavior supplied by the selected payload.&#10;4. Calculate the take-off mass by hand and compare it with 3.5 kg.&#10;5. Explain why choosing the LiPo battery instead would not produce an accepted delivery configuration even though its mass would be lower.&#10;&#10;Review: point to the permitted alternatives, the two selections, the compatibility rule and the inherited calculation. Keep these definitions distinct from the revision or baseline in which your team records the design." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGSu" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryDrone" />
@@ -1068,8 +1069,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGSB" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The parcel selection and solidState battery selection are both permitted. Their combination satisfies the family compatibility rule. The parcel payload supplies releaseParcel. The inherited calculation gives 1.2 kg + 1.0 kg + 1.1 kg = 3.3 kg, within the 3.5 kg budget. Replacing the selected battery with lipo would give 2.9 kg but violate the compatibility assertion. The calculation definition is unchanged: its inputs follow the selected components through the inherited bindings. These checks are manual because this tutorial does not execute a configuration solver." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. The parcel selection and solidState battery selection are both permitted. Their combination satisfies the family compatibility rule. The parcel payload supplies releaseParcel. The inherited calculation gives 1.2 kg + 1.0 kg + 1.1 kg = 3.3 kg, within the 3.5 kg budget. Replacing the selected battery with lipo would give 2.9 kg but violate the compatibility assertion. The calculation definition is unchanged: its inputs follow the selected components through the inherited bindings. These checks are manual because this tutorial does not execute a configuration solver." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGSC" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryDrone" />

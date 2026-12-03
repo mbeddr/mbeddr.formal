@@ -2,7 +2,7 @@
 <model ref="r:59543e9d-f164-47b4-bc4b-f1f011dd4d1e(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_05_Item_Flow)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
@@ -74,9 +74,10 @@
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7511367916042485162" name="com.symo.sysmlv2.baselan.structure.SysMLv2TargetSuccession" flags="ng" index="3OLW3S">
         <child id="7511367916042485166" name="target" index="3OLW3W" />
       </concept>
@@ -100,8 +101,8 @@
   <node concept="2h0jOr" id="QOfr92JqO">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="QOfr92JqP" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 5 - Pass things between actions: item flow (about 30 minutes)&#10;&#10;Goal: say which things travel from one action to the next, so that the order of the steps from Lesson 4 gets its content.&#10;You will learn:&#10;- flow of Parcel from pickUp.parcel to fly.parcel; - an item flow: it says what is passed, from which output to which input&#10;- the source is an out item of one step, the target is an in item of another step; the item types must fit&#10;- a name and a type for the flow itself: flow planToFly : Transfer of FlightPlan from ...; and flow all, which carries every item&#10;- succession flow: a flow that also orders its two steps, so that you do not need an extra then&#10;Not in this lesson: states and transitions (Lesson 6), signals and events that start a transition (Lesson 7).&#10;Roots in this model:&#10;_020_mission_recap - the items and action defs from Lesson 4, plus a flow def and a second inspection item&#10;_030_flow_between_steps - the delivery mission with the flows between its steps&#10;_040_named_and_typed_flows - naming a flow and typing it with a flow def&#10;_050_flow_and_sequence_together - succession flow instead of then plus flow&#10;_060_exercise - your turn: pass the images of the inspection to the report&#10;_070_exercise_solution - one possible solution&#10;Next lesson: operating modes, states and transitions." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 5 - Pass things between actions: item flow (about 30 minutes)&#10;&#10;Goal: say which things travel from one action to the next, so that the order of the steps from Lesson 4 gets its content.&#10;You will learn:&#10;- flow of Parcel from pickUp.parcel to fly.parcel; - an item flow: it says what is passed, from which output to which input&#10;- the source is an out item of one step, the target is an in item of another step; the item types must fit&#10;- a name and a type for the flow itself: flow planToFly : Transfer of FlightPlan from ...; and flow all, which carries every item&#10;- succession flow: a flow that also orders its two steps, so that you do not need an extra then&#10;Not in this lesson: states and transitions (Lesson 6), signals and events that start a transition (Lesson 7).&#10;Roots in this model:&#10;_020_mission_recap - the items and action defs from Lesson 4, plus a flow def and a second inspection item&#10;_030_flow_between_steps - the delivery mission with the flows between its steps&#10;_040_named_and_typed_flows - naming a flow and typing it with a flow def&#10;_050_flow_and_sequence_together - succession flow instead of then plus flow&#10;_060_exercise - your turn: pass the images of the inspection to the report&#10;_070_exercise_solution - one possible solution&#10;Next lesson: operating modes, states and transitions." />
     </node>
   </node>
   <node concept="2h0jOr" id="QOfr92JqQ">
@@ -109,31 +110,31 @@
     <node concept="3Z9vzX" id="QOfr92JqR" role="2h0jOs">
       <property role="TrG5h" value="ItemFlowRecap" />
       <node concept="3HG_t4" id="QOfr92JqS" role="3Z9vGx">
-        <property role="3HG_t5" value="The items and the four action defs of the delivery mission, repeated here so that this lesson stands on its own. One flow def is new: ParcelTransfer, used in _040_named_and_typed_flows." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The items and the four action defs of the delivery mission, repeated here so that this lesson stands on its own. One flow def is new: ParcelTransfer, used in _040_named_and_typed_flows." />
       </node>
       <node concept="3w00Z_" id="QOfr92JqT" role="3Z9vGx">
         <property role="TrG5h" value="Order" />
         <node concept="3HG_t4" id="QOfr92JqU" role="3w00ZY">
-          <property role="3HG_t5" value="A customer's order: which parcel, to which doorstep, in which time window." />
+          <property role="1_pRss" value="A customer's order: which parcel, to which doorstep, in which time window." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfr92JqV" role="3Z9vGx">
         <property role="TrG5h" value="FlightPlan" />
         <node concept="3HG_t4" id="QOfr92JqW" role="3w00ZY">
-          <property role="3HG_t5" value="The route of one delivery flight, approved for the airspace." />
+          <property role="1_pRss" value="The route of one delivery flight, approved for the airspace." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfr92JqX" role="3Z9vGx">
         <property role="TrG5h" value="Parcel" />
         <node concept="3HG_t4" id="QOfr92JqY" role="3w00ZY">
-          <property role="3HG_t5" value="The parcel that is flown to the customer." />
+          <property role="1_pRss" value="The parcel that is flown to the customer." />
         </node>
       </node>
       <node concept="66U8D" id="QOfr92JqZ" role="3Z9vGx">
         <property role="TrG5h" value="PlanFlight" />
         <node concept="3HG_t4" id="QOfr92Jr0" role="66U86">
-          <property role="3HG_t5" value="Turns an order into a flight plan from the depot to the doorstep." />
+          <property role="1_pRss" value="Turns an order into a flight plan from the depot to the doorstep." />
         </node>
         <node concept="3w00Zz" id="QOfr92Jr1" role="66U86">
           <property role="TrG5h" value="order" />
@@ -163,7 +164,7 @@
       <node concept="66U8D" id="QOfr92Jr9" role="3Z9vGx">
         <property role="TrG5h" value="PickUp" />
         <node concept="3HG_t4" id="QOfr92Jra" role="66U86">
-          <property role="3HG_t5" value="Loads the ordered parcel into the drone at the depot." />
+          <property role="1_pRss" value="Loads the ordered parcel into the drone at the depot." />
         </node>
         <node concept="3w00Zz" id="QOfr92Jrb" role="66U86">
           <property role="TrG5h" value="order" />
@@ -193,7 +194,7 @@
       <node concept="66U8D" id="QOfr92Jrj" role="3Z9vGx">
         <property role="TrG5h" value="Fly" />
         <node concept="3HG_t4" id="QOfr92Jrk" role="66U86">
-          <property role="3HG_t5" value="Flies the drone along the flight plan, with the parcel on board." />
+          <property role="1_pRss" value="Flies the drone along the flight plan, with the parcel on board." />
         </node>
         <node concept="3w00Zz" id="QOfr92Jrl" role="66U86">
           <property role="TrG5h" value="plan" />
@@ -221,7 +222,7 @@
       <node concept="66U8D" id="QOfr92Jrt" role="3Z9vGx">
         <property role="TrG5h" value="HandOver" />
         <node concept="3HG_t4" id="QOfr92Jru" role="66U86">
-          <property role="3HG_t5" value="Puts the parcel down at the doorstep." />
+          <property role="1_pRss" value="Puts the parcel down at the doorstep." />
         </node>
         <node concept="3w00Zz" id="QOfr92Jrv" role="66U86">
           <property role="TrG5h" value="parcel" />
@@ -238,7 +239,7 @@
       <node concept="2hSLRI" id="QOfr92Jrz" role="3Z9vGx">
         <property role="TrG5h" value="ParcelTransfer" />
         <node concept="3HG_t4" id="QOfr92Jr$" role="2hs9UQ">
-          <property role="3HG_t5" value="New: the kind of flow that moves a parcel from one action to another." />
+          <property role="1_pRss" value="New: the kind of flow that moves a parcel from one action to another." />
         </node>
       </node>
     </node>
@@ -248,8 +249,8 @@
     <node concept="3Z9vzX" id="QOfr92JrA" role="2h0jOs">
       <property role="TrG5h" value="FlowBetweenSteps" />
       <node concept="3HG_t4" id="QOfr92JrB" role="3Z9vGx">
-        <property role="3HG_t5" value="In Lesson 4 the steps of the mission got an order. Now they get content: a flow says which item travels from one step to the next. The source is an out item of an earlier step, the target is an in item of a later step. The words of tell the type of the item that is passed; it must fit both ends. A flow does not order the steps. The order comes from first and then, as before." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="In Lesson 4 the steps of the mission got an order. Now they get content: a flow says which item travels from one step to the next. The source is an out item of an earlier step, the target is an in item of a later step. The words of tell the type of the item that is passed; it must fit both ends. A flow does not order the steps. The order comes from first and then, as before." />
       </node>
       <node concept="3Z0THl" id="QOfr92JrC" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -263,7 +264,7 @@
       <node concept="66U8D" id="QOfr92JrE" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryMission" />
         <node concept="3HG_t4" id="QOfr92JrF" role="66U86">
-          <property role="3HG_t5" value="The mission in order, with three flows: the flight plan goes to the flight, the parcel goes to the flight and to the hand-over." />
+          <property role="1_pRss" value="The mission in order, with three flows: the flight plan goes to the flight, the parcel goes to the flight and to the hand-over." />
         </node>
         <node concept="3w00Zz" id="QOfr92JrG" role="66U86">
           <property role="TrG5h" value="order" />
@@ -465,8 +466,8 @@
     <node concept="3Z9vzX" id="QOfr92JsI" role="2h0jOs">
       <property role="TrG5h" value="NamedAndTypedFlows" />
       <node concept="3HG_t4" id="QOfr92JsJ" role="3Z9vGx">
-        <property role="3HG_t5" value="A flow can have a name, so that other parts of the model can refer to it, and a type, a flow def that says what kind of transfer it is. The name comes right after the word flow, the type after a colon: flow parcelToFly : ParcelTransfer of Parcel from ... The words of Parcel may stay, they make the item visible at a glance. flow from ... to ... without of leaves the item type open; use it only for a first sketch. flow all carries every item that the source offers." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A flow can have a name, so that other parts of the model can refer to it, and a type, a flow def that says what kind of transfer it is. The name comes right after the word flow, the type after a colon: flow parcelToFly : ParcelTransfer of Parcel from ... The words of Parcel may stay, they make the item visible at a glance. flow from ... to ... without of leaves the item type open; use it only for a first sketch. flow all carries every item that the source offers." />
       </node>
       <node concept="3Z0THl" id="QOfr92JsK" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -480,7 +481,7 @@
       <node concept="66U8D" id="QOfr92JsM" role="3Z9vGx">
         <property role="TrG5h" value="NamedMission" />
         <node concept="3HG_t4" id="QOfr92JsN" role="66U86">
-          <property role="3HG_t5" value="The same three flows as in _030_flow_between_steps, now with names and a type." />
+          <property role="1_pRss" value="The same three flows as in _030_flow_between_steps, now with names and a type." />
         </node>
         <node concept="3w00Zz" id="QOfr92JsO" role="66U86">
           <property role="TrG5h" value="order" />
@@ -765,7 +766,7 @@
       <node concept="66U8D" id="QOfr92Ju8" role="3Z9vGx">
         <property role="TrG5h" value="SketchMission" />
         <node concept="3HG_t4" id="QOfr92Ju9" role="66U86">
-          <property role="3HG_t5" value="A first sketch: the flow from the pick-up to the flight without a named item." />
+          <property role="1_pRss" value="A first sketch: the flow from the pick-up to the flight without a named item." />
         </node>
         <node concept="3w00Zz" id="QOfr92Jua" role="66U86">
           <property role="TrG5h" value="order" />
@@ -836,31 +837,31 @@
     <node concept="3Z9vzX" id="QOfr92Juw" role="2h0jOs">
       <property role="TrG5h" value="InspectionItemFlowExercise" />
       <node concept="3HG_t4" id="QOfr92Jux" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection service from Lesson 4. The drone flies to the site, takes a photo and the server writes the report from the photo. The items and the action defs are given below. Complete the model:&#10;1. Write an action def Inspect with in item site : Site and out item report : Report.&#10;2. Inside it declare the steps flyToSite, photograph and writeReport and order them: first start, then the three steps, then done.&#10;3. Pass the site to flyToSite and to photograph. Pass the image from photograph to writeReport; use a succession flow for it. Give the flow a name." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The inspection service from Lesson 4. The drone flies to the site, takes a photo and the server writes the report from the photo. The items and the action defs are given below. Complete the model:&#10;1. Write an action def Inspect with in item site : Site and out item report : Report.&#10;2. Inside it declare the steps flyToSite, photograph and writeReport and order them: first start, then the three steps, then done.&#10;3. Pass the site to flyToSite and to photograph. Pass the image from photograph to writeReport; use a succession flow for it. Give the flow a name." />
       </node>
       <node concept="3w00Z_" id="QOfr92Juy" role="3Z9vGx">
         <property role="TrG5h" value="Site" />
         <node concept="3HG_t4" id="QOfr92Juz" role="3w00ZY">
-          <property role="3HG_t5" value="A roof or a bridge to be inspected." />
+          <property role="1_pRss" value="A roof or a bridge to be inspected." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfr92Ju$" role="3Z9vGx">
         <property role="TrG5h" value="Image" />
         <node concept="3HG_t4" id="QOfr92Ju_" role="3w00ZY">
-          <property role="3HG_t5" value="One photo taken by the drone." />
+          <property role="1_pRss" value="One photo taken by the drone." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfr92JuA" role="3Z9vGx">
         <property role="TrG5h" value="Report" />
         <node concept="3HG_t4" id="QOfr92JuB" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection report for the client." />
+          <property role="1_pRss" value="The inspection report for the client." />
         </node>
       </node>
       <node concept="66U8D" id="QOfr92JuC" role="3Z9vGx">
         <property role="TrG5h" value="FlyToSite" />
         <node concept="3HG_t4" id="QOfr92JuD" role="66U86">
-          <property role="3HG_t5" value="Flies the drone from the depot to the site." />
+          <property role="1_pRss" value="Flies the drone from the depot to the site." />
         </node>
         <node concept="3w00Zz" id="QOfr92JuE" role="66U86">
           <property role="TrG5h" value="site" />
@@ -877,7 +878,7 @@
       <node concept="66U8D" id="QOfr92JuI" role="3Z9vGx">
         <property role="TrG5h" value="Photograph" />
         <node concept="3HG_t4" id="QOfr92JuJ" role="66U86">
-          <property role="3HG_t5" value="Takes one photo of the site." />
+          <property role="1_pRss" value="Takes one photo of the site." />
         </node>
         <node concept="3w00Zz" id="QOfr92JuK" role="66U86">
           <property role="TrG5h" value="site" />
@@ -907,7 +908,7 @@
       <node concept="66U8D" id="QOfr92JuS" role="3Z9vGx">
         <property role="TrG5h" value="WriteReport" />
         <node concept="3HG_t4" id="QOfr92JuT" role="66U86">
-          <property role="3HG_t5" value="Writes the report from the photo of one inspection." />
+          <property role="1_pRss" value="Writes the report from the photo of one inspection." />
         </node>
         <node concept="3w00Zz" id="QOfr92JuU" role="66U86">
           <property role="TrG5h" value="image" />
@@ -941,8 +942,8 @@
     <node concept="3Z9vzX" id="QOfr93bsG" role="2h0jOs">
       <property role="TrG5h" value="FlowAndSequenceTogether" />
       <node concept="3HG_t4" id="QOfr93bsH" role="3Z9vGx">
-        <property role="3HG_t5" value="Often a step may start only after the item has arrived. Then the flow and the order say the same thing twice: first pickUp then fly; and flow of Parcel from pickUp.parcel to fly.parcel;. A succession flow says both at once: it is a flow, and its source step must finish before its target step starts. Use it where the item is the reason for the order. Keep plain then for steps that follow each other without passing anything." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Often a step may start only after the item has arrived. Then the flow and the order say the same thing twice: first pickUp then fly; and flow of Parcel from pickUp.parcel to fly.parcel;. A succession flow says both at once: it is a flow, and its source step must finish before its target step starts. Use it where the item is the reason for the order. Keep plain then for steps that follow each other without passing anything." />
       </node>
       <node concept="3Z0THl" id="QOfr93bsI" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -956,7 +957,7 @@
       <node concept="66U8D" id="QOfr93bsK" role="3Z9vGx">
         <property role="TrG5h" value="CompactMission" />
         <node concept="3HG_t4" id="QOfr93bsL" role="66U86">
-          <property role="3HG_t5" value="The pick-up and the flight are linked by one succession flow. The other steps keep then, because the flight plan arrives long before it is needed and the hand-over takes nothing new." />
+          <property role="1_pRss" value="The pick-up and the flight are linked by one succession flow. The other steps keep then, because the flight plan arrives long before it is needed and the hand-over takes nothing new." />
         </node>
         <node concept="3w00Zz" id="QOfr93bsM" role="66U86">
           <property role="TrG5h" value="order" />
@@ -1158,31 +1159,31 @@
     <node concept="3Z9vzX" id="QOfr93btN" role="2h0jOs">
       <property role="TrG5h" value="InspectionItemFlowSolution" />
       <node concept="3HG_t4" id="QOfr93btO" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The site goes to two steps, so it is passed twice. The image is the reason why the report can only be written after the photo: a succession flow says both. The report leaves the action through a flow to its own out item." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. The site goes to two steps, so it is passed twice. The image is the reason why the report can only be written after the photo: a succession flow says both. The report leaves the action through a flow to its own out item." />
       </node>
       <node concept="3w00Z_" id="QOfr93btP" role="3Z9vGx">
         <property role="TrG5h" value="Site" />
         <node concept="3HG_t4" id="QOfr93btQ" role="3w00ZY">
-          <property role="3HG_t5" value="A roof or a bridge to be inspected." />
+          <property role="1_pRss" value="A roof or a bridge to be inspected." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfr93btR" role="3Z9vGx">
         <property role="TrG5h" value="Image" />
         <node concept="3HG_t4" id="QOfr93btS" role="3w00ZY">
-          <property role="3HG_t5" value="One photo taken by the drone." />
+          <property role="1_pRss" value="One photo taken by the drone." />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfr93btT" role="3Z9vGx">
         <property role="TrG5h" value="Report" />
         <node concept="3HG_t4" id="QOfr93btU" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection report for the client." />
+          <property role="1_pRss" value="The inspection report for the client." />
         </node>
       </node>
       <node concept="66U8D" id="QOfr93btV" role="3Z9vGx">
         <property role="TrG5h" value="FlyToSite" />
         <node concept="3HG_t4" id="QOfr93btW" role="66U86">
-          <property role="3HG_t5" value="Flies the drone from the depot to the site." />
+          <property role="1_pRss" value="Flies the drone from the depot to the site." />
         </node>
         <node concept="3w00Zz" id="QOfr93btX" role="66U86">
           <property role="TrG5h" value="site" />
@@ -1199,7 +1200,7 @@
       <node concept="66U8D" id="QOfr93bu1" role="3Z9vGx">
         <property role="TrG5h" value="Photograph" />
         <node concept="3HG_t4" id="QOfr93bu2" role="66U86">
-          <property role="3HG_t5" value="Takes one photo of the site." />
+          <property role="1_pRss" value="Takes one photo of the site." />
         </node>
         <node concept="3w00Zz" id="QOfr93bu3" role="66U86">
           <property role="TrG5h" value="site" />
@@ -1229,7 +1230,7 @@
       <node concept="66U8D" id="QOfr93bub" role="3Z9vGx">
         <property role="TrG5h" value="WriteReport" />
         <node concept="3HG_t4" id="QOfr93buc" role="66U86">
-          <property role="3HG_t5" value="Writes the report from the photo of one inspection." />
+          <property role="1_pRss" value="Writes the report from the photo of one inspection." />
         </node>
         <node concept="3w00Zz" id="QOfr93bud" role="66U86">
           <property role="TrG5h" value="image" />
@@ -1259,7 +1260,7 @@
       <node concept="66U8D" id="QOfr93bul" role="3Z9vGx">
         <property role="TrG5h" value="Inspect" />
         <node concept="3HG_t4" id="QOfr93bum" role="66U86">
-          <property role="3HG_t5" value="One inspection: fly to the site, photograph it, write the report." />
+          <property role="1_pRss" value="One inspection: fly to the site, photograph it, write the report." />
         </node>
         <node concept="3w00Zz" id="QOfr93bun" role="66U86">
           <property role="TrG5h" value="site" />

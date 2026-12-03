@@ -2,7 +2,7 @@
 <model ref="r:3e0f1f0c-8ad4-4279-ae00-0c3b8f7de626(com.symo.sysmlv2.tutorial.lessons.Part_G_Verification.Lesson_02_A_Verification_Case_End_To_End)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -100,15 +100,16 @@
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3651006263577037340" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameterMember" flags="ng" index="1B_F36">
         <child id="3651006263577037341" name="member" index="1B_F37" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET">
         <child id="7406476705817406960" name="referenced" index="3TIFEy" />
       </concept>
@@ -133,8 +134,8 @@
     <node concept="3Z9vzX" id="QOfrm8SSF" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrm8SSG" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 2 of Part G: a verification case end to end. In Lesson 1 a verification case only named the requirement it checks. A complete case also says how the check is carried out and what it delivers: steps that produce a measurement, and a verdict, pass or fail, computed from the measurement. In this lesson you extend the mass verification with a weighing step and a verdict, run it for the prototype, and put the claim and the evidence side by side: the prototype satisfies the requirement, and the verification case is the evidence. Then you do the same for the flight time on your own. Roots: _020_context, _030_case_definition, _040_claim_and_evidence, _050_exercise and _060_exercise_solution. Time: about 30 minutes." />
         <property role="TrG5h" value="scope" />
+        <property role="1_pRss" value="Lesson 2 of Part G: a verification case end to end. In Lesson 1 a verification case only named the requirement it checks. A complete case also says how the check is carried out and what it delivers: steps that produce a measurement, and a verdict, pass or fail, computed from the measurement. In this lesson you extend the mass verification with a weighing step and a verdict, run it for the prototype, and put the claim and the evidence side by side: the prototype satisfies the requirement, and the verification case is the evidence. Then you do the same for the flight time on your own. Roots: _020_context, _030_case_definition, _040_claim_and_evidence, _050_exercise and _060_exercise_solution. Time: about 30 minutes." />
       </node>
     </node>
   </node>
@@ -161,8 +162,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8SSN" role="3Z9vGx">
-        <property role="3HG_t5" value="The starting point, as in Part E and Lesson 1: a drone with a mass, a maximum-mass requirement, and the survey design with a concrete mass. The requirement usage maxMassReq is what has to be satisfied and verified." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The starting point, as in Part E and Lesson 1: a drone with a mass, a maximum-mass requirement, and the survey design with a concrete mass. The requirement usage maxMassReq is what has to be satisfied and verified." />
       </node>
       <node concept="3ZUotO" id="QOfrm8SSO" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -319,8 +320,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8STh" role="3Z9vGx">
-        <property role="3HG_t5" value="A complete verification case definition has three parts. The objective names the requirement with verify. The steps say how the check is done: the action weigh puts the drone on a scale and delivers the measured mass as its out parameter. The return parameter is the verdict, a pass or a fail, computed from the measurement. PassIf is a calculation from the standard library package VerificationCases: it turns a Boolean into a VerdictKind, so the verdict is pass when the measured mass is within the limit and fail otherwise. The call to PassIf is a reference to that calculation, so the tool checks that it exists. Its comparison argument is structured and refers to the measured mass; trace its Boolean result manually. The definition works for any drone, it does not know the prototype." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A complete verification case definition has three parts. The objective names the requirement with verify. The steps say how the check is done: the action weigh puts the drone on a scale and delivers the measured mass as its out parameter. The return parameter is the verdict, a pass or a fail, computed from the measurement. PassIf is a calculation from the standard library package VerificationCases: it turns a Boolean into a VerdictKind, so the verdict is pass when the measured mass is within the limit and fail otherwise. The call to PassIf is a reference to that calculation, so the tool checks that it exists. Its comparison argument is structured and refers to the measured mass; trace its Boolean result manually. The definition works for any drone, it does not know the prototype." />
       </node>
       <node concept="66VRK" id="QOfrm8STi" role="3Z9vGx">
         <property role="TrG5h" value="MassVerification" />
@@ -469,8 +470,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8STK" role="3Z9vGx">
-        <property role="3HG_t5" value="The claim and the evidence in one place. The part satisfy says that the prototype meets maxMassReq: this is the claim of the design. The verification usage runs MassVerification for the prototype: this is the evidence that will support or refute the claim. The verdict of the run is available as massCheck.verdict, for instance to be reported. Claim and evidence refer to the same requirement and to the same part, which is what makes the model traceable." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The claim and the evidence in one place. The part satisfy says that the prototype meets maxMassReq: this is the claim of the design. The verification usage runs MassVerification for the prototype: this is the evidence that will support or refute the claim. The verdict of the run is available as massCheck.verdict, for instance to be reported. Claim and evidence refer to the same requirement and to the same part, which is what makes the model traceable." />
       </node>
       <node concept="3ZUotO" id="QOfrm8STL" role="3Z9vGx">
         <property role="TrG5h" value="Campaign" />
@@ -565,8 +566,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8SU8" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: a flight-time case end to end. The drone, the requirement minFlightTimeReq and the survey design are given. 1. Write a verification case definition FlightTimeVerification with the subject testDrone (typed by Drone), the objective flightTimeObjective that verifies minFlightTimeReq, an action fly with the out parameter measuredTime typed by ISQBase::DurationValue, and the return parameter verdict of type VerificationCases::VerdictKind, computed as PassIf(fly.measuredTime &gt;= 1200 [s]). 2. In Campaign, state that the prototype satisfies minFlightTimeReq, and add a verification usage flightTimeCheck for the prototype." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: a flight-time case end to end. The drone, the requirement minFlightTimeReq and the survey design are given. 1. Write a verification case definition FlightTimeVerification with the subject testDrone (typed by Drone), the objective flightTimeObjective that verifies minFlightTimeReq, an action fly with the out parameter measuredTime typed by ISQBase::DurationValue, and the return parameter verdict of type VerificationCases::VerdictKind, computed as PassIf(fly.measuredTime &gt;= 1200 [s]). 2. In Campaign, state that the prototype satisfies minFlightTimeReq, and add a verification usage flightTimeCheck for the prototype." />
       </node>
       <node concept="3ZUotO" id="QOfrm8SU9" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -727,8 +728,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8SUC" role="3Z9vGx">
-        <property role="3HG_t5" value="Solution. The case has the same three parts as MassVerification: objective, step, verdict. Campaign holds the claim, satisfy, and the evidence, the verification usage." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Solution. The case has the same three parts as MassVerification: objective, step, verdict. Campaign holds the claim, satisfy, and the evidence, the verification usage." />
       </node>
       <node concept="3ZUotO" id="QOfrm8SUD" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />

@@ -2,7 +2,7 @@
 <model ref="r:1b158135-05d7-4c53-8f45-fe6bb6bb7a83(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_09_Connect_The_Boundary_To_Its_Internals)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -69,9 +69,10 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -90,8 +91,8 @@
   <node concept="2h0jOr" id="4WRUqFfWGWr">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfWGWs" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 9 - Connect the system boundary to its internals (about 30 minutes)&#10;&#10;Goal: make an external system interface reach the internal component responsible for it.&#10;&#10;Before you start: C2 ports, C3 connections, C4 interfaces and C6 redefinition; port binding is introduced here. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- connect compatible ports between the ground station and the drone&#10;- bind an external port to the corresponding internal controller port&#10;- read directions from the owner of each port at both levels&#10;- keep the external interface while specializing the internal controller&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_boundary - connect the ground station to an external port and bind that port to the controller&#10;_030_preserve_the_contract - replace the controller while keeping the external port&#10;_040_exercise - your turn: carry telemetry out through the system boundary&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: Part D, the system boundary and its actors." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 9 - Connect the system boundary to its internals (about 30 minutes)&#10;&#10;Goal: make an external system interface reach the internal component responsible for it.&#10;&#10;Before you start: C2 ports, C3 connections, C4 interfaces and C6 redefinition; port binding is introduced here. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- connect compatible ports between the ground station and the drone&#10;- bind an external port to the corresponding internal controller port&#10;- read directions from the owner of each port at both levels&#10;- keep the external interface while specializing the internal controller&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_boundary - connect the ground station to an external port and bind that port to the controller&#10;_030_preserve_the_contract - replace the controller while keeping the external port&#10;_040_exercise - your turn: carry telemetry out through the system boundary&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: Part D, the system boundary and its actors." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWGWt">
@@ -100,8 +101,8 @@
       <property role="TrG5h" value="CommandBoundary" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWGWv" role="3Z9vGx">
-        <property role="3HG_t5" value="The ground station sends a command to the drone, while the internal flight controller is responsible for accepting it. CommandPort is written from the receiving owner: command is in. Both the external drone port and the controller port use this receiving definition. The station owns its conjugate so it sends. The external connect joins the station and drone. Inside Drone, bind commandIn = flightController.commandIn identifies the external and internal interaction points; this is boundary delegation." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The ground station sends a command to the drone, while the internal flight controller is responsible for accepting it. CommandPort is written from the receiving owner: command is in. Both the external drone port and the controller port use this receiving definition. The station owns its conjugate so it sends. The external connect joins the station and drone. Inside Drone, bind commandIn = flightController.commandIn identifies the external and internal interaction points; this is boundary delegation." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfWGWw" role="3Z9vGx">
         <property role="TrG5h" value="FlightCommand" />
@@ -272,8 +273,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGXr" role="3Z9vGx">
-        <property role="3HG_t5" value="Trace station.commandOut to drone.commandIn, then the binding to drone.flightController.commandIn. The two bound ports have the same receiving direction: they expose the same interaction at different levels. Do not reverse the controller port merely to fit the opposite-conjugation pattern of a connection between separate communicating parts. A binding expresses identity; a connection enables interaction between its ends. Neither declaration, by itself, sends a command. D8 supplies send and accept behavior." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Trace station.commandOut to drone.commandIn, then the binding to drone.flightController.commandIn. The two bound ports have the same receiving direction: they expose the same interaction at different levels. Do not reverse the controller port merely to fit the opposite-conjugation pattern of a connection between separate communicating parts. A binding expresses identity; a connection enables interaction between its ends. Neither declaration, by itself, sends a command. D8 supplies send and accept behavior." />
       </node>
     </node>
   </node>
@@ -292,8 +293,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGXx" role="3Z9vGx">
-        <property role="3HG_t5" value="An UpdatedController specializes FlightController and inherits commandIn, adding an internal healthMonitor. UpdatedDrone narrows its inherited flightController part to this replacement. The external commandIn port and the inherited boundary binding are retained. The ground station can use the same external contract without knowing which internal controller is installed. This model changes the implementation type; it does not change the port definition or introduce another external interface." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="An UpdatedController specializes FlightController and inherits commandIn, adding an internal healthMonitor. UpdatedDrone narrows its inherited flightController part to this replacement. The external commandIn port and the inherited boundary binding are retained. The ground station can use the same external contract without knowing which internal controller is installed. This model changes the implementation type; it does not change the port definition or introduce another external interface." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGXy" role="3Z9vGx">
         <property role="TrG5h" value="UpdatedController" />
@@ -349,8 +350,8 @@
       <property role="TrG5h" value="TelemetryBoundaryExercise" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWGXL" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The telemetry item, ports, controller, drone and ground station are given.&#10;1. Inside Drone, bind its telemetryOut port to flightController.telemetryOut. Both ports use TelemetryPort without conjugation.&#10;2. Inside MissionContext, connect drone.telemetryOut to station.telemetryIn.&#10;3. Trace one telemetry exchange from the controller through the boundary to the station. Explain why the internal binding uses the same port orientation while the external connection uses opposite orientations.&#10;4. Explain which external declarations would change if the controller were replaced by a specialization that inherits the same port.&#10;&#10;Review: identify the exposed system port, its internal counterpart, their binding and the external connection." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The telemetry item, ports, controller, drone and ground station are given.&#10;1. Inside Drone, bind its telemetryOut port to flightController.telemetryOut. Both ports use TelemetryPort without conjugation.&#10;2. Inside MissionContext, connect drone.telemetryOut to station.telemetryIn.&#10;3. Trace one telemetry exchange from the controller through the boundary to the station. Explain why the internal binding uses the same port orientation while the external connection uses opposite orientations.&#10;4. Explain which external declarations would change if the controller were replaced by a specialization that inherits the same port.&#10;&#10;Review: identify the exposed system port, its internal counterpart, their binding and the external connection." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfWGXM" role="3Z9vGx">
         <property role="TrG5h" value="Telemetry" />
@@ -473,8 +474,8 @@
       <property role="TrG5h" value="TelemetryBoundarySolution" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWGYq" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. bind telemetryOut = flightController.telemetryOut exposes the controller telemetry at the drone boundary. Both are outgoing ports of the same definition. The external connect joins drone.telemetryOut to station.telemetryIn, which is conjugated and therefore receives. A specialized controller inheriting telemetryOut preserves this arrangement." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. bind telemetryOut = flightController.telemetryOut exposes the controller telemetry at the drone boundary. Both are outgoing ports of the same definition. The external connect joins drone.telemetryOut to station.telemetryIn, which is conjugated and therefore receives. A specialized controller inheriting telemetryOut preserves this arrangement." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfWGYr" role="3Z9vGx">
         <property role="TrG5h" value="Telemetry" />

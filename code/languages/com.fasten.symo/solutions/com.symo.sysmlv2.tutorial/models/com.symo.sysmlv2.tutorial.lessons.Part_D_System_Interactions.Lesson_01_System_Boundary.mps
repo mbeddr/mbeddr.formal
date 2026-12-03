@@ -2,7 +2,7 @@
 <model ref="r:c5270148-6d7e-4114-882a-f9d76502f9e3(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_01_System_Boundary)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -67,9 +67,10 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406956" name="com.symo.sysmlv2.baselan.structure.SysMLv2StakeholderUsage" flags="ng" index="3TIFEY" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -89,8 +90,8 @@
   <node concept="2h0jOr" id="5Y_BWoWFqWX">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="5Y_BWoWFqWY" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 1 - The system boundary: context and actors (about 30 minutes)&#10;Goal: before describing what the system does, draw the line between the system you build and the world it works in, and name everyone and everything on the other side.&#10;You will learn:&#10;- the system of interest as a black box: a part def that shows only its ports, not its inner parts&#10;- the context: a part def that holds the system and its surroundings side by side, as parts&#10;- the boundary: the connections between the system's ports and the parts outside it; whatever crosses the boundary crosses it through a port&#10;- external parts: people (customer, operator), other systems (air traffic service), and the environment (weather)&#10;- subject, actor and stakeholder in a requirement: the system the requirement is about, who takes part, and who has a concern&#10;Roots in this model:&#10;_020_black_box - the delivery system seen from outside: only its ports&#10;_030_context - the delivery system in its context, connected to the parts around it&#10;_040_actors - requirements that name their subject, actors and stakeholders&#10;_050_exercise - your turn: the context of the inspection service&#10;_060_exercise_solution - one possible solution&#10;Next lesson: what the system is used for: use cases." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 1 - The system boundary: context and actors (about 30 minutes)&#10;Goal: before describing what the system does, draw the line between the system you build and the world it works in, and name everyone and everything on the other side.&#10;You will learn:&#10;- the system of interest as a black box: a part def that shows only its ports, not its inner parts&#10;- the context: a part def that holds the system and its surroundings side by side, as parts&#10;- the boundary: the connections between the system's ports and the parts outside it; whatever crosses the boundary crosses it through a port&#10;- external parts: people (customer, operator), other systems (air traffic service), and the environment (weather)&#10;- subject, actor and stakeholder in a requirement: the system the requirement is about, who takes part, and who has a concern&#10;Roots in this model:&#10;_020_black_box - the delivery system seen from outside: only its ports&#10;_030_context - the delivery system in its context, connected to the parts around it&#10;_040_actors - requirements that name their subject, actors and stakeholders&#10;_050_exercise - your turn: the context of the inspection service&#10;_060_exercise_solution - one possible solution&#10;Next lesson: what the system is used for: use cases." />
     </node>
   </node>
   <node concept="2h0jOr" id="5Y_BWoWFqWZ">
@@ -98,13 +99,13 @@
     <node concept="3Z9vzX" id="5Y_BWoWFqX0" role="2h0jOs">
       <property role="TrG5h" value="DeliveryBoundary" />
       <node concept="3HG_t4" id="5Y_BWoWFqX1" role="3Z9vGx">
-        <property role="3HG_t5" value="In Part C the delivery system was opened up into drone, ground station and their parts. For the system boundary it is closed again: the black box shows only what the outside world can see, the ports. Each port says what crosses the boundary and in which direction, seen from the system." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="In Part C the delivery system was opened up into drone, ground station and their parts. For the system boundary it is closed again: the black box shows only what the outside world can see, the ports. Each port says what crosses the boundary and in which direction, seen from the system." />
       </node>
       <node concept="3w00Z_" id="5Y_BWoWFqX2" role="3Z9vGx">
         <property role="TrG5h" value="Order" />
         <node concept="3HG_t4" id="5Y_BWoWFqX3" role="3w00ZY">
-          <property role="3HG_t5" value="What the customer wants delivered, and where to." />
+          <property role="1_pRss" value="What the customer wants delivered, and where to." />
         </node>
       </node>
       <node concept="3w00Z_" id="5Y_BWoWFqX4" role="3Z9vGx">
@@ -113,13 +114,13 @@
       <node concept="3w00Z_" id="5Y_BWoWFqX5" role="3Z9vGx">
         <property role="TrG5h" value="FlightPlan" />
         <node concept="3HG_t4" id="5Y_BWoWFqX6" role="3w00ZY">
-          <property role="3HG_t5" value="The planned route and time window of one flight." />
+          <property role="1_pRss" value="The planned route and time window of one flight." />
         </node>
       </node>
       <node concept="3w00Z_" id="5Y_BWoWFqX7" role="3Z9vGx">
         <property role="TrG5h" value="Telemetry" />
         <node concept="3HG_t4" id="5Y_BWoWFqX8" role="3w00ZY">
-          <property role="3HG_t5" value="Position, battery state and delivery status." />
+          <property role="1_pRss" value="Position, battery state and delivery status." />
         </node>
       </node>
       <node concept="3xZtmp" id="5Y_BWoWFqX9" role="3Z9vGx">
@@ -187,7 +188,7 @@
       <node concept="3ZUotO" id="5Y_BWoWFqXt" role="3Z9vGx">
         <property role="TrG5h" value="DeliverySystem" />
         <node concept="3HG_t4" id="5Y_BWoWFqXu" role="3w00ZY">
-          <property role="3HG_t5" value="The system of interest. Its inner parts are hidden here; only the ports are part of the boundary." />
+          <property role="1_pRss" value="The system of interest. Its inner parts are hidden here; only the ports are part of the boundary." />
         </node>
         <node concept="3xZtmn" id="5Y_BWoWFqXv" role="3w00ZY">
           <property role="TrG5h" value="orderIn" />
@@ -237,8 +238,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFqXG" role="2h0jOs">
       <property role="TrG5h" value="OperationalContext" />
       <node concept="3HG_t4" id="5Y_BWoWFqXH" role="3Z9vGx">
-        <property role="3HG_t5" value="The context is a part def like any other. It holds the system of interest and the parts around it, side by side. The external parts get the conjugated ports (~) of the system's ports, so that what goes out of one comes into the other. The connections are the boundary: everything the system exchanges with its surroundings goes through one of them." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The context is a part def like any other. It holds the system of interest and the parts around it, side by side. The external parts get the conjugated ports (~) of the system's ports, so that what goes out of one comes into the other. The connections are the boundary: everything the system exchanges with its surroundings goes through one of them." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFqXI" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -252,7 +253,7 @@
       <node concept="3ZUotO" id="5Y_BWoWFqXK" role="3Z9vGx">
         <property role="TrG5h" value="Customer" />
         <node concept="3HG_t4" id="5Y_BWoWFqXL" role="3w00ZY">
-          <property role="3HG_t5" value="Orders a parcel and receives it at the doorstep." />
+          <property role="1_pRss" value="Orders a parcel and receives it at the doorstep." />
         </node>
         <node concept="3xZtmn" id="5Y_BWoWFqXM" role="3w00ZY">
           <property role="TrG5h" value="app" />
@@ -280,7 +281,7 @@
       <node concept="3ZUotO" id="5Y_BWoWFqXS" role="3Z9vGx">
         <property role="TrG5h" value="Operator" />
         <node concept="3HG_t4" id="5Y_BWoWFqXT" role="3w00ZY">
-          <property role="3HG_t5" value="Supervises the flights from the control room." />
+          <property role="1_pRss" value="Supervises the flights from the control room." />
         </node>
         <node concept="3xZtmn" id="5Y_BWoWFqXU" role="3w00ZY">
           <property role="TrG5h" value="console" />
@@ -297,7 +298,7 @@
       <node concept="3ZUotO" id="5Y_BWoWFqXX" role="3Z9vGx">
         <property role="TrG5h" value="AirTrafficService" />
         <node concept="3HG_t4" id="5Y_BWoWFqXY" role="3w00ZY">
-          <property role="3HG_t5" value="The external service that approves flight plans in the airspace." />
+          <property role="1_pRss" value="The external service that approves flight plans in the airspace." />
         </node>
         <node concept="3xZtmn" id="5Y_BWoWFqXZ" role="3w00ZY">
           <property role="TrG5h" value="planIn" />
@@ -314,7 +315,7 @@
       <node concept="3ZUotO" id="5Y_BWoWFqY2" role="3Z9vGx">
         <property role="TrG5h" value="Weather" />
         <node concept="3HG_t4" id="5Y_BWoWFqY3" role="3w00ZY">
-          <property role="3HG_t5" value="Wind and rain act on the drone in flight, but not through a port we design. The weather is part of the context, so it is not forgotten, but it has no connection." />
+          <property role="1_pRss" value="Wind and rain act on the drone in flight, but not through a port we design. The weather is part of the context, so it is not forgotten, but it has no connection." />
         </node>
       </node>
       <node concept="3ZUotO" id="5Y_BWoWFqY4" role="3Z9vGx">
@@ -497,8 +498,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFqZ1" role="2h0jOs">
       <property role="TrG5h" value="DeliveryNeeds" />
       <node concept="3HG_t4" id="5Y_BWoWFqZ2" role="3Z9vGx">
-        <property role="3HG_t5" value="A requirement is always about one system: its subject. It can also name the parties outside the system that take part in it, its actors, and the parties that have a concern about it without taking part, its stakeholders. Actors and stakeholders are typed by the external parts of the context, so the requirement and the context use the same names. The next lesson uses actors again, in use cases." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A requirement is always about one system: its subject. It can also name the parties outside the system that take part in it, its actors, and the parties that have a concern about it without taking part, its stakeholders. Actors and stakeholders are typed by the external parts of the context, so the requirement and the context use the same names. The next lesson uses actors again, in use cases." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFqZ3" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -521,7 +522,7 @@
       <node concept="66VRr" id="5Y_BWoWFqZ7" role="3Z9vGx">
         <property role="TrG5h" value="OrderedParcelDelivered" />
         <node concept="3HG_t4" id="5Y_BWoWFqZ8" role="66U86">
-          <property role="3HG_t5" value="The system shall deliver an ordered parcel to the doorstep given in the order." />
+          <property role="1_pRss" value="The system shall deliver an ordered parcel to the doorstep given in the order." />
         </node>
         <node concept="38pZY" id="5Y_BWoWFqZ9" role="66U86">
           <property role="TrG5h" value="system" />
@@ -547,7 +548,7 @@
       <node concept="66VRr" id="5Y_BWoWFqZf" role="3Z9vGx">
         <property role="TrG5h" value="FlightApproved" />
         <node concept="3HG_t4" id="5Y_BWoWFqZg" role="66U86">
-          <property role="3HG_t5" value="The system shall start a delivery flight only after the air traffic service has approved its flight plan." />
+          <property role="1_pRss" value="The system shall start a delivery flight only after the air traffic service has approved its flight plan." />
         </node>
         <node concept="38pZY" id="5Y_BWoWFqZh" role="66U86">
           <property role="TrG5h" value="system" />
@@ -583,7 +584,7 @@
       <node concept="66VRr" id="5Y_BWoWFqZq" role="3Z9vGx">
         <property role="TrG5h" value="FlightsSupervised" />
         <node concept="3HG_t4" id="5Y_BWoWFqZr" role="66U86">
-          <property role="3HG_t5" value="The system shall report position, battery state and delivery status to the operator at least once per second during a flight." />
+          <property role="1_pRss" value="The system shall report position, battery state and delivery status to the operator at least once per second during a flight." />
         </node>
         <node concept="38pZY" id="5Y_BWoWFqZs" role="66U86">
           <property role="TrG5h" value="system" />
@@ -613,8 +614,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFqZz" role="2h0jOs">
       <property role="TrG5h" value="InspectionExercise" />
       <node concept="3HG_t4" id="5Y_BWoWFqZ$" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The drone company also offers an inspection service: a client books an inspection of a roof or a bridge and gets the photos back. The black box below is given. Complete the model:&#10;1. Write part defs Client and Pilot. The client books the inspection and receives the images; the pilot must be able to take over control of the drone. Give them the matching conjugated ports.&#10;2. Write a part def InspectionContext with the system, the client, the pilot and the weather, and connect them across the boundary.&#10;3. Write a requirement def ImagesDelivered: the system shall deliver the images to the client within one day. Its subject is the system, the client is an actor, and the pilot is a stakeholder." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The drone company also offers an inspection service: a client books an inspection of a roof or a bridge and gets the photos back. The black box below is given. Complete the model:&#10;1. Write part defs Client and Pilot. The client books the inspection and receives the images; the pilot must be able to take over control of the drone. Give them the matching conjugated ports.&#10;2. Write a part def InspectionContext with the system, the client, the pilot and the weather, and connect them across the boundary.&#10;3. Write a requirement def ImagesDelivered: the system shall deliver the images to the client within one day. Its subject is the system, the client is an actor, and the pilot is a stakeholder." />
       </node>
       <node concept="3w00Z_" id="5Y_BWoWFqZ_" role="3Z9vGx">
         <property role="TrG5h" value="InspectionOrder" />
@@ -712,8 +713,8 @@
     <node concept="3Z9vzX" id="5Y_BWoWFr03" role="2h0jOs">
       <property role="TrG5h" value="InspectionSolution" />
       <node concept="3HG_t4" id="5Y_BWoWFr04" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The client is connected through two ports, the pilot through one; the weather is in the context without a connection." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. The client is connected through two ports, the pilot through one; the weather is in the context without a connection." />
       </node>
       <node concept="3w00Z_" id="5Y_BWoWFr05" role="3Z9vGx">
         <property role="TrG5h" value="InspectionOrder" />
@@ -979,7 +980,7 @@
       <node concept="66VRr" id="5Y_BWoWFr1r" role="3Z9vGx">
         <property role="TrG5h" value="ImagesDelivered" />
         <node concept="3HG_t4" id="5Y_BWoWFr1s" role="66U86">
-          <property role="3HG_t5" value="The system shall deliver the images to the client within one day of the inspection." />
+          <property role="1_pRss" value="The system shall deliver the images to the client within one day of the inspection." />
         </node>
         <node concept="38pZY" id="5Y_BWoWFr1t" role="66U86">
           <property role="TrG5h" value="system" />

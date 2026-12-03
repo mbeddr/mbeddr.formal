@@ -2,7 +2,7 @@
 <model ref="r:34b1b448-ef65-4629-81f4-94978c8bd8d3(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_11_Timing_And_Timeout_Behavior)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -106,12 +106,13 @@
       <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
         <child id="5477295978641539419" name="target" index="1WAobR" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -125,8 +126,8 @@
   <node concept="2h0jOr" id="cHHaqNGnnD">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="cHHaqNGnnE" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 11 - Timing and timeout behavior (about 30 minutes)&#10;&#10;Goal: give a drone behavior a waiting limit and distinguish elapsed time from a scheduled time instant.&#10;&#10;Before you start: A3 quantities and units, D4 action ordering, D6 states, D7 transition triggers, D8 command/response exchanges and D10 structured loops. This model repeats its small definitions and can be read independently of the earlier model files.&#10;&#10;You will learn:&#10;- accept after waits for a duration measured from activation of its time trigger&#10;- accept at waits for a supplied time instant on the accepting context's clock&#10;- DurationValue and TimeInstantValue express different engineering meanings&#10;- acknowledgement and timeout transitions compete to leave one waiting state&#10;- a timeout bounds one wait; a retry budget limits how often that wait is attempted&#10;&#10;Time box: 3 minutes for the problem, 12 minutes for the worked models, 10 minutes for the required exercise and 5 minutes to compare the traces and explain your answer. All three worked roots and the exercise are required.&#10;&#10;Roots in this model:&#10;_020_wait_for_a_duration - let the drone's rotors settle for a fixed duration&#10;_030_wait_until_a_time - start a survey check at a supplied mission time&#10;_040_receive_ack_or_timeout - bound the radio acknowledgement wait&#10;_050_exercise - add a deadline to the camera acknowledgement wait&#10;_060_exercise_solution - one solution and its manual traces&#10;&#10;The traces use one clock and assume the scheduled time is still in the future. Read and trace the behavior by hand; the tutorial does not execute a scheduler or communicate with a physical drone.&#10;&#10;Next lesson: Part E, assign functions to parts." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 11 - Timing and timeout behavior (about 30 minutes)&#10;&#10;Goal: give a drone behavior a waiting limit and distinguish elapsed time from a scheduled time instant.&#10;&#10;Before you start: A3 quantities and units, D4 action ordering, D6 states, D7 transition triggers, D8 command/response exchanges and D10 structured loops. This model repeats its small definitions and can be read independently of the earlier model files.&#10;&#10;You will learn:&#10;- accept after waits for a duration measured from activation of its time trigger&#10;- accept at waits for a supplied time instant on the accepting context's clock&#10;- DurationValue and TimeInstantValue express different engineering meanings&#10;- acknowledgement and timeout transitions compete to leave one waiting state&#10;- a timeout bounds one wait; a retry budget limits how often that wait is attempted&#10;&#10;Time box: 3 minutes for the problem, 12 minutes for the worked models, 10 minutes for the required exercise and 5 minutes to compare the traces and explain your answer. All three worked roots and the exercise are required.&#10;&#10;Roots in this model:&#10;_020_wait_for_a_duration - let the drone's rotors settle for a fixed duration&#10;_030_wait_until_a_time - start a survey check at a supplied mission time&#10;_040_receive_ack_or_timeout - bound the radio acknowledgement wait&#10;_050_exercise - add a deadline to the camera acknowledgement wait&#10;_060_exercise_solution - one solution and its manual traces&#10;&#10;The traces use one clock and assume the scheduled time is still in the future. Read and trace the behavior by hand; the tutorial does not execute a scheduler or communicate with a physical drone.&#10;&#10;Next lesson: Part E, assign functions to parts." />
     </node>
   </node>
   <node concept="2h0jOr" id="cHHaqNGnnF">
@@ -134,8 +135,8 @@
     <node concept="3Z9vzX" id="cHHaqNGnnG" role="2h0jOs">
       <property role="TrG5h" value="RotorSettlingDelay" />
       <node concept="3HG_t4" id="cHHaqNGnnH" role="3Z9vGx">
-        <property role="3HG_t5" value="After stopping the rotors, allow two seconds for them to settle before the next maintenance step. WaitForRotorSettling has a configured settlingDelay with type ISQBase::DurationValue and value 2 [SI::s]. The unit reference SI::s uses the short name of SI::second. The value is a duration, so the bound value uses =; no changing counter is initialized here.&#10;&#10;The successions activate settle from start and reach done only after the accept completes. after measures from evaluation of that accept's time trigger. If this wait starts at clock time 100 s, it completes at 102 s. A fresh wait starting at 110 s completes at 112 s." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="After stopping the rotors, allow two seconds for them to settle before the next maintenance step. WaitForRotorSettling has a configured settlingDelay with type ISQBase::DurationValue and value 2 [SI::s]. The unit reference SI::s uses the short name of SI::second. The value is a duration, so the bound value uses =; no changing counter is initialized here.&#10;&#10;The successions activate settle from start and reach done only after the accept completes. after measures from evaluation of that accept's time trigger. If this wait starts at clock time 100 s, it completes at 102 s. A fresh wait starting at 110 s completes at 112 s." />
       </node>
       <node concept="66U8D" id="cHHaqNGnnI" role="3Z9vGx">
         <property role="TrG5h" value="WaitForRotorSettling" />
@@ -233,8 +234,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="cHHaqNGnoH" role="3Z9vGx">
-        <property role="3HG_t5" value="The shorter accept after 2 [SI::s] has the same relative-time meaning. Naming the duration lets the design reuse and review its value. In the editor, choose accept after, enter the argument, and use [ to add a measurement reference after a numeric magnitude; the closing bracket is displayed for you.&#10;&#10;Read the type as part of the statement: a duration has time units. The bare number 2 or a quantity 2 [SI::kg] is not a suitable delay. D7's accept when instead reacts to a Boolean condition; its condition does not specify elapsed time. Review: what starts this two-second wait, and why does repeating it later give a different completion time?" />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="The shorter accept after 2 [SI::s] has the same relative-time meaning. Naming the duration lets the design reuse and review its value. In the editor, choose accept after, enter the argument, and use [ to add a measurement reference after a numeric magnitude; the closing bracket is displayed for you.&#10;&#10;Read the type as part of the statement: a duration has time units. The bare number 2 or a quantity 2 [SI::kg] is not a suitable delay. D7's accept when instead reacts to a Boolean condition; its condition does not specify elapsed time. Review: what starts this two-second wait, and why does repeating it later give a different completion time?" />
       </node>
     </node>
   </node>
@@ -243,8 +244,8 @@
     <node concept="3Z9vzX" id="cHHaqNGnoJ" role="2h0jOs">
       <property role="TrG5h" value="ScheduledSurveyCheck" />
       <node concept="3HG_t4" id="cHHaqNGnoK" role="3Z9vGx">
-        <property role="3HG_t5" value="The mission schedule supplies surveyCheckAt as a Time::TimeInstantValue. WaitForSurveySlot waits for that instant before the survey check may begin. The caller supplies the value relative to the same clock used by the accepting behavior. It is an input, so this reusable action does not choose a particular calendar date or create a clock.&#10;&#10;For a hand trace, let the supplied instant be 120 s from the mission clock's origin. Activating waitForSlot at clock time 100 s leaves 20 s to wait; activating it at 110 s leaves 10 s. Both waits target the same scheduled instant, 120 s. Assume the slot is still in the future in these traces." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The mission schedule supplies surveyCheckAt as a Time::TimeInstantValue. WaitForSurveySlot waits for that instant before the survey check may begin. The caller supplies the value relative to the same clock used by the accepting behavior. It is an input, so this reusable action does not choose a particular calendar date or create a clock.&#10;&#10;For a hand trace, let the supplied instant be 120 s from the mission clock's origin. Activating waitForSlot at clock time 100 s leaves 20 s to wait; activating it at 110 s leaves 10 s. Both waits target the same scheduled instant, 120 s. Assume the slot is still in the future in these traces." />
       </node>
       <node concept="66U8D" id="cHHaqNGnoL" role="3Z9vGx">
         <property role="TrG5h" value="WaitForSurveySlot" />
@@ -328,8 +329,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="cHHaqNGnpC" role="3Z9vGx">
-        <property role="3HG_t5" value="Compare the declarations: after takes a DurationValue; at takes a TimeInstantValue. A duration such as 2 [SI::s] alone does not identify an absolute instant: a time instant also has a clock reference and origin. Use after for a maximum response interval and at for a schedule expressed against a clock.&#10;&#10;Review: if the survey check is activated ten seconds later, which example still targets the same instant, and which starts a new relative delay? Keep the scheduling input distinct from a timeout duration even when both are displayed using seconds." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Compare the declarations: after takes a DurationValue; at takes a TimeInstantValue. A duration such as 2 [SI::s] alone does not identify an absolute instant: a time instant also has a clock reference and origin. Use after for a maximum response interval and at for a schedule expressed against a clock.&#10;&#10;Review: if the survey check is activated ten seconds later, which example still targets the same instant, and which starts a new relative delay? Keep the scheduling input distinct from a timeout duration even when both are displayed using seconds." />
       </node>
     </node>
   </node>
@@ -338,8 +339,8 @@
     <node concept="3Z9vzX" id="cHHaqNGnpE" role="2h0jOs">
       <property role="TrG5h" value="RadioAcknowledgementDeadline" />
       <node concept="3HG_t4" id="cHHaqNGnpF" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone has sent one radio-link request and now waits for its acknowledgement. WaitForRadioAcknowledgement models that waiting phase. It repeats the acknowledgement item and receiving port contract needed to read the behavior; sending, the connected peer and its response behavior follow the exchange pattern from D8. responseIn is the accepting interaction point of this state definition.&#10;&#10;Entering waiting enables two alternative exits. acknowledgementReceived accepts RadioAcknowledgement via responseIn and enters acknowledged. acknowledgementExpired accepts after acknowledgementLimit and enters timedOut. The two transitions have the same source state. With this unguarded timeout, the two-second window starts when the waiting state's time trigger is activated." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The drone has sent one radio-link request and now waits for its acknowledgement. WaitForRadioAcknowledgement models that waiting phase. It repeats the acknowledgement item and receiving port contract needed to read the behavior; sending, the connected peer and its response behavior follow the exchange pattern from D8. responseIn is the accepting interaction point of this state definition.&#10;&#10;Entering waiting enables two alternative exits. acknowledgementReceived accepts RadioAcknowledgement via responseIn and enters acknowledged. acknowledgementExpired accepts after acknowledgementLimit and enters timedOut. The two transitions have the same source state. With this unguarded timeout, the two-second window starts when the waiting state's time trigger is activated." />
       </node>
       <node concept="3w00Z_" id="cHHaqNGnpG" role="3Z9vGx">
         <property role="TrG5h" value="RadioAcknowledgement" />
@@ -526,8 +527,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="cHHaqNGnsr" role="3Z9vGx">
-        <property role="3HG_t5" value="Trace from entry into waiting at t = 0. An acknowledgement at t = 1.2 s takes acknowledgementReceived and leaves waiting. Its timeout transition is then no longer enabled from that state. With no acknowledgement, acknowledgementExpired takes the timedOut path at t = 2 s. A later acknowledgement does not cause either of these transitions to leave timedOut: both have waiting as their source.&#10;&#10;Placing a delay after a blocking acknowledgement accept would start that delay only after reception. The two outgoing transitions express the bounded wait. This example assumes a single outstanding request and that an accepted acknowledgement belongs to it. It does not specify how a transport queues or discards late replies.&#10;&#10;D10 limits the number of attempts; this pattern bounds one attempt's acknowledgement wait. A new attempt needs a fresh wait and a policy for matching replies to requests. Keep retry counting in D10 for this lesson's time box. The two traced cases place reception strictly before the deadline or omit it; an arrival exactly at the deadline needs an explicit boundary policy and is not assigned an outcome here. Review: point to the common source, the two triggers and the two outcomes." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Trace from entry into waiting at t = 0. An acknowledgement at t = 1.2 s takes acknowledgementReceived and leaves waiting. Its timeout transition is then no longer enabled from that state. With no acknowledgement, acknowledgementExpired takes the timedOut path at t = 2 s. A later acknowledgement does not cause either of these transitions to leave timedOut: both have waiting as their source.&#10;&#10;Placing a delay after a blocking acknowledgement accept would start that delay only after reception. The two outgoing transitions express the bounded wait. This example assumes a single outstanding request and that an accepted acknowledgement belongs to it. It does not specify how a transport queues or discards late replies.&#10;&#10;D10 limits the number of attempts; this pattern bounds one attempt's acknowledgement wait. A new attempt needs a fresh wait and a policy for matching replies to requests. Keep retry counting in D10 for this lesson's time box. The two traced cases place reception strictly before the deadline or omit it; an arrival exactly at the deadline needs an explicit boundary policy and is not assigned an outcome here. Review: point to the common source, the two triggers and the two outcomes." />
       </node>
     </node>
   </node>
@@ -536,8 +537,8 @@
     <node concept="3Z9vzX" id="cHHaqNGnst" role="2h0jOs">
       <property role="TrG5h" value="CameraTimeoutExercise" />
       <node concept="3HG_t4" id="cHHaqNGnsu" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). Extend the camera-command exchange from D8 with a bounded waiting phase at the controller. Assume one capture request has just been sent and that PictureTaken is its matching acknowledgement. The item, receiving port, entry into awaitingPicture, success transition and outcome states are supplied here.&#10;1. In WaitForPictureTaken, add attribute captureLimit typed by ISQBase::DurationValue and bind it to 1.5 [SI::s].&#10;2. Add transition captureExpired from awaitingPicture to failed. Give it an accept after captureLimit trigger. Keep pictureReceived as the alternative exit to completed.&#10;3. Trace a wait beginning at clock time 10 s: a reply at 11.0 s; no reply; a late reply at 11.7 s. State the outcome and the time at which awaitingPicture is left in each case. Explain whether the timeout can still leave awaitingPicture after success.&#10;4. Move the start of waiting to clock time 20 s. Give the new expiry time. Explain which argument type and clock information would instead be needed for accept at.&#10;5. Identify what D10's retry limit would control and what captureLimit controls. Do not add a retry loop in this exercise.&#10;&#10;Compare with _060 only after writing the traces. The two exits must share awaitingPicture as their source. The starter intentionally has no timeout yet, so without your added transition a missing acknowledgement leaves the behavior waiting." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). Extend the camera-command exchange from D8 with a bounded waiting phase at the controller. Assume one capture request has just been sent and that PictureTaken is its matching acknowledgement. The item, receiving port, entry into awaitingPicture, success transition and outcome states are supplied here.&#10;1. In WaitForPictureTaken, add attribute captureLimit typed by ISQBase::DurationValue and bind it to 1.5 [SI::s].&#10;2. Add transition captureExpired from awaitingPicture to failed. Give it an accept after captureLimit trigger. Keep pictureReceived as the alternative exit to completed.&#10;3. Trace a wait beginning at clock time 10 s: a reply at 11.0 s; no reply; a late reply at 11.7 s. State the outcome and the time at which awaitingPicture is left in each case. Explain whether the timeout can still leave awaitingPicture after success.&#10;4. Move the start of waiting to clock time 20 s. Give the new expiry time. Explain which argument type and clock information would instead be needed for accept at.&#10;5. Identify what D10's retry limit would control and what captureLimit controls. Do not add a retry loop in this exercise.&#10;&#10;Compare with _060 only after writing the traces. The two exits must share awaitingPicture as their source. The starter intentionally has no timeout yet, so without your added transition a missing acknowledgement leaves the behavior waiting." />
       </node>
       <node concept="3w00Z_" id="cHHaqNGnsv" role="3Z9vGx">
         <property role="TrG5h" value="PictureTaken" />
@@ -652,8 +653,8 @@
     <node concept="3Z9vzX" id="cHHaqNGntY" role="2h0jOs">
       <property role="TrG5h" value="CameraTimeoutSolution" />
       <node concept="3HG_t4" id="cHHaqNGntZ" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. captureLimit is a DurationValue bound to 1.5 [SI::s]. pictureReceived and captureExpired both leave awaitingPicture. A PictureTaken acknowledgement takes completed; expiry of the relative delay takes failed.&#10;&#10;At clock time 10 s the waiting phase begins. A matching PictureTaken at 11.0 s completes the wait after 1.0 s. With no reply, expiry is at 11.5 s and the state becomes failed. A reply at 11.7 s cannot take pictureReceived from failed. Once completed is entered at 11.0 s, captureExpired is no longer enabled from awaitingPicture at 11.5 s.&#10;&#10;If waiting begins at 20 s, this after trigger expires at 21.5 s. Replacing it with at would require a TimeInstantValue supplied against the chosen clock. The duration 1.5 [SI::s] alone cannot specify that scheduled instant. A retry loop could repeat a bounded attempt, but neither the loop counter nor the port definition creates the timeout.&#10;&#10;The model describes one outstanding capture request and its waiting phase. Exact-deadline reception and transport handling of late messages need a separate policy." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. captureLimit is a DurationValue bound to 1.5 [SI::s]. pictureReceived and captureExpired both leave awaitingPicture. A PictureTaken acknowledgement takes completed; expiry of the relative delay takes failed.&#10;&#10;At clock time 10 s the waiting phase begins. A matching PictureTaken at 11.0 s completes the wait after 1.0 s. With no reply, expiry is at 11.5 s and the state becomes failed. A reply at 11.7 s cannot take pictureReceived from failed. Once completed is entered at 11.0 s, captureExpired is no longer enabled from awaitingPicture at 11.5 s.&#10;&#10;If waiting begins at 20 s, this after trigger expires at 21.5 s. Replacing it with at would require a TimeInstantValue supplied against the chosen clock. The duration 1.5 [SI::s] alone cannot specify that scheduled instant. A retry loop could repeat a bounded attempt, but neither the loop counter nor the port definition creates the timeout.&#10;&#10;The model describes one outstanding capture request and its waiting phase. Exact-deadline reception and transport handling of late messages need a separate policy." />
       </node>
       <node concept="3w00Z_" id="cHHaqNGnu0" role="3Z9vGx">
         <property role="TrG5h" value="PictureTaken" />

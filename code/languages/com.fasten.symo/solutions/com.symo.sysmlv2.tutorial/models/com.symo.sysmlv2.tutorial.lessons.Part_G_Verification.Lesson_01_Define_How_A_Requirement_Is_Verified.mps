@@ -2,7 +2,7 @@
 <model ref="r:40e2c444-9487-4036-a73f-94fc6925dd3f(com.symo.sysmlv2.tutorial.lessons.Part_G_Verification.Lesson_01_Define_How_A_Requirement_Is_Verified)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -84,12 +84,13 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET">
         <child id="7406476705817406960" name="referenced" index="3TIFEy" />
       </concept>
@@ -114,8 +115,8 @@
     <node concept="3Z9vzX" id="QOfrkkSrS" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrkkSrT" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 1 of Part G: how a requirement is verified. Part E connected requirements to the design with satisfy: the design is claimed to meet a requirement. A claim is not yet evidence. Verification is the planned activity that produces the evidence: a test, an inspection, an analysis. In SysML v2 a verification case definition describes such an activity, and a verify statement in its objective says which requirement it checks. In this lesson you start from a requirement, define a verification case for it, and run the case for a concrete drone. Then you do the same for a second requirement on your own. Roots: _020_requirements, _030_verification_def, _040_verification_usage, _050_two_requirements, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
         <property role="TrG5h" value="scope" />
+        <property role="1_pRss" value="Lesson 1 of Part G: how a requirement is verified. Part E connected requirements to the design with satisfy: the design is claimed to meet a requirement. A claim is not yet evidence. Verification is the planned activity that produces the evidence: a test, an inspection, an analysis. In SysML v2 a verification case definition describes such an activity, and a verify statement in its objective says which requirement it checks. In this lesson you start from a requirement, define a verification case for it, and run the case for a concrete drone. Then you do the same for a second requirement on your own. Roots: _020_requirements, _030_verification_def, _040_verification_usage, _050_two_requirements, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
       </node>
     </node>
   </node>
@@ -142,8 +143,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkSs0" role="3Z9vGx">
-        <property role="3HG_t5" value="The starting point, as in Part E: a drone with a mass and a flight time, and two requirements about it. Each requirement definition has a subject, the drone it talks about, and a required constraint. The two requirement usages are the project's concrete requirements: these are what has to be verified." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The starting point, as in Part E: a drone with a mass and a flight time, and two requirements about it. Each requirement definition has a subject, the drone it talks about, and a required constraint. The two requirement usages are the project's concrete requirements: these are what has to be verified." />
       </node>
       <node concept="3ZUotO" id="QOfrkkSs1" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -312,8 +313,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkSsu" role="3Z9vGx">
-        <property role="3HG_t5" value="A verification case definition describes how a requirement is checked. Its subject is the thing that is verified, here a drone. Its objective says what the case is for, and the verify statement inside the objective names the requirement. A verification case does not state whether the requirement holds. It is the procedure that will find out: measure the mass, run the flight, and produce a verdict." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A verification case definition describes how a requirement is checked. Its subject is the thing that is verified, here a drone. Its objective says what the case is for, and the verify statement inside the objective names the requirement. A verification case does not state whether the requirement holds. It is the procedure that will find out: measure the mass, run the flight, and produce a verdict." />
       </node>
       <node concept="66VRK" id="QOfrkkSsv" role="3Z9vGx">
         <property role="TrG5h" value="MassVerification" />
@@ -365,8 +366,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkSsG" role="3Z9vGx">
-        <property role="3HG_t5" value="A verification case usage carries the case out for a concrete drone. It is typed by the definition, and subject :&gt;&gt; testDrone = prototype says that the drone under test is the part prototype. The usage lives in the part that owns the drone, so the model keeps the design and its verification together." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A verification case usage carries the case out for a concrete drone. It is typed by the definition, and subject :&gt;&gt; testDrone = prototype says that the drone under test is the part prototype. The usage lives in the part that owns the drone, so the model keeps the design and its verification together." />
       </node>
       <node concept="3ZUotO" id="QOfrkkSsH" role="3Z9vGx">
         <property role="TrG5h" value="TestCampaign" />
@@ -425,8 +426,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkSsW" role="3Z9vGx">
-        <property role="3HG_t5" value="One verification case can check several requirements: each verify statement in the objective names one of them. A case for the drone in the field would measure the mass on the scale and the flight time in the air in the same campaign. The alternative is one case per requirement, which keeps each procedure short. Both are legitimate, the choice depends on whether the checks are done together." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="One verification case can check several requirements: each verify statement in the objective names one of them. A case for the drone in the field would measure the mass on the scale and the flight time in the air in the same campaign. The alternative is one case per requirement, which keeps each procedure short. Both are legitimate, the choice depends on whether the checks are done together." />
       </node>
       <node concept="66VRK" id="QOfrkkSsX" role="3Z9vGx">
         <property role="TrG5h" value="FieldVerification" />
@@ -487,8 +488,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkStc" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: verify the flight time. The drone and the requirement minFlightTimeReq are given. Write a verification case definition FlightTimeVerification with the subject testDrone, typed by Drone, and an objective flightTimeObjective that verifies minFlightTimeReq. Then add a verification usage flightTimeCheck, typed by FlightTimeVerification, to TestCampaign, with the subject bound to the part prototype." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: verify the flight time. The drone and the requirement minFlightTimeReq are given. Write a verification case definition FlightTimeVerification with the subject testDrone, typed by Drone, and an objective flightTimeObjective that verifies minFlightTimeReq. Then add a verification usage flightTimeCheck, typed by FlightTimeVerification, to TestCampaign, with the subject bound to the part prototype." />
       </node>
       <node concept="3ZUotO" id="QOfrkkStd" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -618,8 +619,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkStB" role="3Z9vGx">
-        <property role="3HG_t5" value="Solution. The definition has the same shape as MassVerification. The verify statement names the requirement, the usage binds the subject to the prototype." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Solution. The definition has the same shape as MassVerification. The verify statement names the requirement, the usage binds the subject to the prototype." />
       </node>
       <node concept="3ZUotO" id="QOfrkkStC" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />

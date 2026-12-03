@@ -2,7 +2,7 @@
 <model ref="r:9e97a9ea-e0b7-435c-a36d-33648a6207f8(com.symo.sysmlv2.tutorial.lessons.Part_B_Requirements.Lesson_03_Break_it_Down)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -112,12 +112,13 @@
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
@@ -138,8 +139,8 @@
   <node concept="2h0jOr" id="1GUTkSopKs7">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="1GUTkSopKs8" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 3 - Break it down: requirement hierarchy and derivation (about 30 minutes)&#10;Goal: split a system requirement into manageable requirements and record explicit derivation between requirement usages.&#10;Prerequisites: Part A lessons 1-3 and Part B lessons 1-2. The small amount of connection notation needed for requirement derivation is introduced here.&#10;You will learn:&#10;- nested requirement usages, their shared subject and hierarchical identifiers&#10;- using a requirement tree in a project and changing a nested limit&#10;- explicit original and derived requirement roles using DerivationConnections::Derivation&#10;- distinguishing decomposition from derivation, and explaining the derivation rationale&#10;Time box: 4 minutes for scope and hierarchy, 12 minutes for the project tree and worked derivation, 10 minutes for the combined exercise, 4 minutes to review the solution and rationale. All exercise steps belong to the lesson.&#10;Roots in this model:&#10;_020_requirement_tree - the delivery requirement split into flight time and speed&#10;_030_project_tree - the tree used in a project, with a changed value&#10;_035_trace_requirement_derivation - mission readiness traced to battery energy and propulsion power requirements&#10;_040_exercise - build the cargo requirement tree and add explicit derivation&#10;_050_exercise_solution - one possible solution&#10;Next part: system architecture." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 3 - Break it down: requirement hierarchy and derivation (about 30 minutes)&#10;Goal: split a system requirement into manageable requirements and record explicit derivation between requirement usages.&#10;Prerequisites: Part A lessons 1-3 and Part B lessons 1-2. The small amount of connection notation needed for requirement derivation is introduced here.&#10;You will learn:&#10;- nested requirement usages, their shared subject and hierarchical identifiers&#10;- using a requirement tree in a project and changing a nested limit&#10;- explicit original and derived requirement roles using DerivationConnections::Derivation&#10;- distinguishing decomposition from derivation, and explaining the derivation rationale&#10;Time box: 4 minutes for scope and hierarchy, 12 minutes for the project tree and worked derivation, 10 minutes for the combined exercise, 4 minutes to review the solution and rationale. All exercise steps belong to the lesson.&#10;Roots in this model:&#10;_020_requirement_tree - the delivery requirement split into flight time and speed&#10;_030_project_tree - the tree used in a project, with a changed value&#10;_035_trace_requirement_derivation - mission readiness traced to battery energy and propulsion power requirements&#10;_040_exercise - build the cargo requirement tree and add explicit derivation&#10;_050_exercise_solution - one possible solution&#10;Next part: system architecture." />
     </node>
   </node>
   <node concept="2h0jOr" id="1GUTkSopKs9">
@@ -165,13 +166,13 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSopKsh" role="3Z9vGx">
-        <property role="3HG_t5" value="A requirement on the whole mission is too coarse to design against. R10 is split into two requirements that each constrain one property. The sub-requirements are requirement usages inside R10: each is typed by its own requirement def, so it can also be used on its own. The subject drone is declared once, in R10; the nested requirements are about the same drone.&#10;Nesting expresses the breakdown and its subject context. An explicit derivation connection additionally identifies an original requirement and the requirements derived from it; those requirements can also live in separate trees. The distance alone does not establish the chosen flight-time or speed limits: their allocation needs an engineering rationale." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A requirement on the whole mission is too coarse to design against. R10 is split into two requirements that each constrain one property. The sub-requirements are requirement usages inside R10: each is typed by its own requirement def, so it can also be used on its own. The subject drone is declared once, in R10; the nested requirements are about the same drone.&#10;Nesting expresses the breakdown and its subject context. An explicit derivation connection additionally identifies an original requirement and the requirements derived from it; those requirements can also live in separate trees. The distance alone does not establish the chosen flight-time or speed limits: their allocation needs an engineering rationale." />
       </node>
       <node concept="3ZUotO" id="1GUTkSopKsi" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="1GUTkSopKsj" role="3w00ZY">
-          <property role="3HG_t5" value="The subject of the requirements. Its measurable properties are attributes." />
+          <property role="1_pRss" value="The subject of the requirements. Its measurable properties are attributes." />
         </node>
         <node concept="8EhU9" id="1GUTkSopKsk" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -231,7 +232,7 @@
         <property role="TrG5h" value="MinFlightTime" />
         <property role="6zCXJ" value="R10.1" />
         <node concept="3HG_t4" id="1GUTkSopKsI" role="66U86">
-          <property role="3HG_t5" value="The drone shall fly for at least 25 minutes." />
+          <property role="1_pRss" value="The drone shall fly for at least 25 minutes." />
         </node>
         <node concept="38pZY" id="1GUTkSopKsJ" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -308,7 +309,7 @@
         <property role="TrG5h" value="CruiseSpeed" />
         <property role="6zCXJ" value="R10.2" />
         <node concept="3HG_t4" id="1GUTkSopKsY" role="66U86">
-          <property role="3HG_t5" value="The drone shall cruise at no less than 10 m/s." />
+          <property role="1_pRss" value="The drone shall cruise at no less than 10 m/s." />
         </node>
         <node concept="38pZY" id="1GUTkSopKsZ" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -403,7 +404,7 @@
         <property role="TrG5h" value="DeliveryMission" />
         <property role="6zCXJ" value="R10" />
         <node concept="3HG_t4" id="1GUTkSopKtf" role="66U86">
-          <property role="3HG_t5" value="The drone shall deliver a parcel to a location 5 km away." />
+          <property role="1_pRss" value="The drone shall deliver a parcel to a location 5 km away." />
         </node>
         <node concept="38pZY" id="1GUTkSopKtg" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -461,13 +462,13 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSopKu3" role="3Z9vGx">
-        <property role="3HG_t5" value="The requirement usage deliveryReq takes over the whole tree of DeliveryMission. For this project the flight time is longer: the nested requirement flightTime is redefined, and inside it the limit minTime gets the project value." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The requirement usage deliveryReq takes over the whole tree of DeliveryMission. For this project the flight time is longer: the nested requirement flightTime is redefined, and inside it the limit minTime gets the project value." />
       </node>
       <node concept="3ZUotO" id="1GUTkSopKu4" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="1GUTkSopKu5" role="3w00ZY">
-          <property role="3HG_t5" value="The subject of the requirements. Its measurable properties are attributes." />
+          <property role="1_pRss" value="The subject of the requirements. Its measurable properties are attributes." />
         </node>
         <node concept="8EhU9" id="1GUTkSopKu6" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -527,7 +528,7 @@
         <property role="TrG5h" value="MinFlightTime" />
         <property role="6zCXJ" value="R10.1" />
         <node concept="3HG_t4" id="1GUTkSopKuw" role="66U86">
-          <property role="3HG_t5" value="The drone shall fly for at least 25 minutes." />
+          <property role="1_pRss" value="The drone shall fly for at least 25 minutes." />
         </node>
         <node concept="38pZY" id="1GUTkSopKux" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -604,7 +605,7 @@
         <property role="TrG5h" value="CruiseSpeed" />
         <property role="6zCXJ" value="R10.2" />
         <node concept="3HG_t4" id="1GUTkSopKuK" role="66U86">
-          <property role="3HG_t5" value="The drone shall cruise at no less than 10 m/s." />
+          <property role="1_pRss" value="The drone shall cruise at no less than 10 m/s." />
         </node>
         <node concept="38pZY" id="1GUTkSopKuL" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -698,7 +699,7 @@
         <property role="TrG5h" value="DeliveryMission" />
         <property role="6zCXJ" value="R10" />
         <node concept="3HG_t4" id="1GUTkSopKv0" role="66U86">
-          <property role="3HG_t5" value="The drone shall deliver a parcel to a location 5 km away." />
+          <property role="1_pRss" value="The drone shall deliver a parcel to a location 5 km away." />
         </node>
         <node concept="38pZY" id="1GUTkSopKv1" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -810,8 +811,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSopKvz" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The parcel must arrive in time. Complete the tree and record its derivation:&#10;1. Add a requirement def MaxDeliveryTime with the identifier R11.2: delivery shall take at most 15 minutes. Give it a limit deliveryLimit and a require constraint on the hexacopter's deliveryTime.&#10;2. Add a requirement def CargoDelivery with the identifier R11: the drone shall deliver a parcel of up to 1.2 kg within 15 minutes. Declare its subject hexacopter once. Add nested requirement usages parcelMass : MaxParcelMass and deliveryTime : MaxDeliveryTime.&#10;3. Add a requirement usage cargoReq of CargoDelivery.&#10;4. Use the supplied CargoDerivation definition to add a connection cargoDerivation connecting (cargoReq, cargoReq.parcelMass, cargoReq.deliveryTime), in that order. The first end is original; the two others are derived. Use the actual nested usages, not their definitions.&#10;5. Explain the rationale: CargoDelivery requires both parcel-mass and delivery-time conditions on the same subject, so each nested condition follows from the original. Identify what the tree expresses and what the explicit derivation adds. The connection itself does not calculate limits or prove the implication." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The parcel must arrive in time. Complete the tree and record its derivation:&#10;1. Add a requirement def MaxDeliveryTime with the identifier R11.2: delivery shall take at most 15 minutes. Give it a limit deliveryLimit and a require constraint on the hexacopter's deliveryTime.&#10;2. Add a requirement def CargoDelivery with the identifier R11: the drone shall deliver a parcel of up to 1.2 kg within 15 minutes. Declare its subject hexacopter once. Add nested requirement usages parcelMass : MaxParcelMass and deliveryTime : MaxDeliveryTime.&#10;3. Add a requirement usage cargoReq of CargoDelivery.&#10;4. Use the supplied CargoDerivation definition to add a connection cargoDerivation connecting (cargoReq, cargoReq.parcelMass, cargoReq.deliveryTime), in that order. The first end is original; the two others are derived. Use the actual nested usages, not their definitions.&#10;5. Explain the rationale: CargoDelivery requires both parcel-mass and delivery-time conditions on the same subject, so each nested condition follows from the original. Identify what the tree expresses and what the explicit derivation adds. The connection itself does not calculate limits or prove the implication." />
       </node>
       <node concept="3ZUotO" id="1GUTkSopKv$" role="3Z9vGx">
         <property role="TrG5h" value="Hexacopter" />
@@ -847,7 +848,7 @@
         <property role="TrG5h" value="MaxParcelMass" />
         <property role="6zCXJ" value="R11.1" />
         <node concept="3HG_t4" id="1GUTkSopKvN" role="66U86">
-          <property role="3HG_t5" value="The drone shall carry a parcel of up to 1.2 kg." />
+          <property role="1_pRss" value="The drone shall carry a parcel of up to 1.2 kg." />
         </node>
         <node concept="38pZY" id="1GUTkSopKvO" role="66U86">
           <property role="TrG5h" value="hexacopter" />
@@ -1004,8 +1005,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="1GUTkSopKwb" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The nested requirements do not repeat the subject: hexacopter is declared in CargoDelivery only. The original cargoReq combines the parcel-mass and delivery-time conditions, so it implies each derived condition.&#10;CargoDerivation is supplied in the exercise so the new task is to create its usage. missionEnd subsets originalRequirement; parcelEnd and deliveryEnd subset derivedRequirements. cargoDerivation links cargoReq to its actual nested requirement usages using feature chains. This explicit trace complements the hierarchy; the requirement definitions are reusable types, not the connection participants." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. The nested requirements do not repeat the subject: hexacopter is declared in CargoDelivery only. The original cargoReq combines the parcel-mass and delivery-time conditions, so it implies each derived condition.&#10;CargoDerivation is supplied in the exercise so the new task is to create its usage. missionEnd subsets originalRequirement; parcelEnd and deliveryEnd subset derivedRequirements. cargoDerivation links cargoReq to its actual nested requirement usages using feature chains. This explicit trace complements the hierarchy; the requirement definitions are reusable types, not the connection participants." />
       </node>
       <node concept="3ZUotO" id="1GUTkSopKwc" role="3Z9vGx">
         <property role="TrG5h" value="Hexacopter" />
@@ -1040,7 +1041,7 @@
         <property role="TrG5h" value="MaxParcelMass" />
         <property role="6zCXJ" value="R11.1" />
         <node concept="3HG_t4" id="1GUTkSopKwq" role="66U86">
-          <property role="3HG_t5" value="The drone shall carry a parcel of up to 1.2 kg." />
+          <property role="1_pRss" value="The drone shall carry a parcel of up to 1.2 kg." />
         </node>
         <node concept="38pZY" id="1GUTkSopKwr" role="66U86">
           <property role="TrG5h" value="hexacopter" />
@@ -1117,7 +1118,7 @@
         <property role="TrG5h" value="MaxDeliveryTime" />
         <property role="6zCXJ" value="R11.2" />
         <node concept="3HG_t4" id="1GUTkSopKwE" role="66U86">
-          <property role="3HG_t5" value="The delivery shall take at most 15 minutes." />
+          <property role="1_pRss" value="The delivery shall take at most 15 minutes." />
         </node>
         <node concept="38pZY" id="1GUTkSopKwF" role="66U86">
           <property role="TrG5h" value="hexacopter" />
@@ -1194,7 +1195,7 @@
         <property role="TrG5h" value="CargoDelivery" />
         <property role="6zCXJ" value="R11" />
         <node concept="3HG_t4" id="1GUTkSopKwU" role="66U86">
-          <property role="3HG_t5" value="The drone shall deliver a parcel of up to 1.2 kg within 15 minutes." />
+          <property role="1_pRss" value="The drone shall deliver a parcel of up to 1.2 kg within 15 minutes." />
         </node>
         <node concept="38pZY" id="1GUTkSopKwV" role="66U86">
           <property role="TrG5h" value="hexacopter" />
@@ -1368,8 +1369,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="VFfRMbEUnb" role="3Z9vGx">
-        <property role="3HG_t5" value="Derivation records why one requirement leads to others. Here the delivery team has agreed two capability limits for a particular 5 km mission envelope: at least 360000 J of usable battery energy and 600 W of continuous propulsion power. These are illustrative allocations, not a calculation of flight range.&#10;MissionReadiness explicitly requires both limits. BatteryEnergyCapability and PropulsionPowerCapability state the two checks separately. The original condition therefore implies both derived conditions by construction. All three requirement usages bind their subject to the same aircraft; sharing a type alone would not establish that identity.&#10;MissionDerivation specializes the library connection Derivation. Its first end subsets originalRequirement; its other two ends subset derivedRequirements. The connection capabilityDerivation links the three requirement usages, rather than their definitions. These are logical requirement relationships, not physical connections between drone components. The explicit form is introduced here; no architecture or metadata lesson is a prerequisite.&#10;A derivation has exactly one original and at least one derived requirement, and a requirement cannot derive itself. The model checks endpoints and roles; it does not prove the logical implication. That justification remains part of the engineering work.&#10;Compare the roots: nesting in RequirementTree builds a requirement hierarchy; this example links separate requirements without placing them inside one another. Nesting alone does not declare this explicit derivation connection. Satisfaction and verification are different relationships, introduced later.&#10;Read the example: with 400000 J and 650 W, both capability checks and mission readiness hold. If usable energy were 300000 J, readiness and the battery check would fail, while the propulsion check would still hold. Neither result proves that a real aircraft can complete the flight." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Derivation records why one requirement leads to others. Here the delivery team has agreed two capability limits for a particular 5 km mission envelope: at least 360000 J of usable battery energy and 600 W of continuous propulsion power. These are illustrative allocations, not a calculation of flight range.&#10;MissionReadiness explicitly requires both limits. BatteryEnergyCapability and PropulsionPowerCapability state the two checks separately. The original condition therefore implies both derived conditions by construction. All three requirement usages bind their subject to the same aircraft; sharing a type alone would not establish that identity.&#10;MissionDerivation specializes the library connection Derivation. Its first end subsets originalRequirement; its other two ends subset derivedRequirements. The connection capabilityDerivation links the three requirement usages, rather than their definitions. These are logical requirement relationships, not physical connections between drone components. The explicit form is introduced here; no architecture or metadata lesson is a prerequisite.&#10;A derivation has exactly one original and at least one derived requirement, and a requirement cannot derive itself. The model checks endpoints and roles; it does not prove the logical implication. That justification remains part of the engineering work.&#10;Compare the roots: nesting in RequirementTree builds a requirement hierarchy; this example links separate requirements without placing them inside one another. Nesting alone does not declare this explicit derivation connection. Satisfaction and verification are different relationships, introduced later.&#10;Read the example: with 400000 J and 650 W, both capability checks and mission readiness hold. If usable energy were 300000 J, readiness and the battery check would fail, while the propulsion check would still hold. Neither result proves that a real aircraft can complete the flight." />
       </node>
       <node concept="2h0jOo" id="VFfRMbEUwi" role="3Z9vGx" />
       <node concept="3ZUotO" id="VFfRMbEUnc" role="3Z9vGx">
@@ -1446,8 +1447,8 @@
         <property role="6zCXJ" value="R12" />
         <property role="TrG5h" value="MissionReadiness" />
         <node concept="3HG_t4" id="VFfRMbEUnM" role="66U86">
-          <property role="3HG_t5" value="The aircraft shall meet the allocated energy and propulsion capability limits for the delivery mission." />
           <property role="TrG5h" value="description" />
+          <property role="1_pRss" value="The aircraft shall meet the allocated energy and propulsion capability limits for the delivery mission." />
         </node>
         <node concept="38pZY" id="VFfRMbEUnN" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -1527,8 +1528,8 @@
         <property role="6zCXJ" value="R12.1" />
         <property role="TrG5h" value="BatteryEnergyCapability" />
         <node concept="3HG_t4" id="VFfRMbEUoB" role="66U86">
-          <property role="3HG_t5" value="The aircraft shall provide at least the allocated usable battery energy." />
           <property role="TrG5h" value="description" />
+          <property role="1_pRss" value="The aircraft shall provide at least the allocated usable battery energy." />
         </node>
         <node concept="38pZY" id="VFfRMbEUoC" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -1577,8 +1578,8 @@
         <property role="6zCXJ" value="R12.2" />
         <property role="TrG5h" value="PropulsionPowerCapability" />
         <node concept="3HG_t4" id="VFfRMbEUp5" role="66U86">
-          <property role="3HG_t5" value="The aircraft shall provide at least the allocated continuous propulsion power." />
           <property role="TrG5h" value="description" />
+          <property role="1_pRss" value="The aircraft shall provide at least the allocated continuous propulsion power." />
         </node>
         <node concept="38pZY" id="VFfRMbEUp6" role="66U86">
           <property role="TrG5h" value="drone" />

@@ -2,7 +2,7 @@
 <model ref="r:cf55aa73-873a-4dee-81df-29167b7b20f2(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_09_Update_Properties_During_Behavior)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -95,12 +95,13 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -115,8 +116,8 @@
   <node concept="2h0jOr" id="4WRUqFfWH3f">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfWH3g" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 9 - Update properties during behavior (about 30 minutes)&#10;&#10;Goal: give a property an initial value and explicitly change it during an ordered action.&#10;&#10;Before you start: A3 properties, D4 control flow and D8 command/response actions. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- an initial value uses := and applies at the start of its owning occurrence&#10;- a value bound with =, including a default binding, is different from initialization&#10;- an assign action changes a target feature to its assigned value&#10;- order the assignment after the event-driven operation it records&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_initial_and_bound_values - compare an initial value with a bound value and a default binding&#10;_030_update_after_a_release - receive a command, release one parcel and change the count&#10;_040_exercise - your turn: increment an image counter&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: D10, structured loops." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 9 - Update properties during behavior (about 30 minutes)&#10;&#10;Goal: give a property an initial value and explicitly change it during an ordered action.&#10;&#10;Before you start: A3 properties, D4 control flow and D8 command/response actions. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- an initial value uses := and applies at the start of its owning occurrence&#10;- a value bound with =, including a default binding, is different from initialization&#10;- an assign action changes a target feature to its assigned value&#10;- order the assignment after the event-driven operation it records&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_initial_and_bound_values - compare an initial value with a bound value and a default binding&#10;_030_update_after_a_release - receive a command, release one parcel and change the count&#10;_040_exercise - your turn: increment an image counter&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: D10, structured loops." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWH3h">
@@ -125,8 +126,8 @@
       <property role="TrG5h" value="CounterValues" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWH3j" role="3Z9vGx">
-        <property role="3HG_t5" value="ParcelCounter.remainingParcels starts at one because its value uses :=. This is the starting value for that counter occurrence; a later assign action can change it. BoundCount binds its count to the value one using =. DefaultCount supplies an overridable default binding using default =. Neither binding form is an imperative initialization. An assignment does not override a persistent equality to the literal one." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="ParcelCounter.remainingParcels starts at one because its value uses :=. This is the starting value for that counter occurrence; a later assign action can change it. BoundCount binds its count to the value one using =. DefaultCount supplies an overridable default binding using default =. Neither binding form is an imperative initialization. An assignment does not override a persistent equality to the literal one." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWH3k" role="3Z9vGx">
         <property role="TrG5h" value="ParcelCounter" />
@@ -195,8 +196,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWH3G" role="3Z9vGx">
-        <property role="3HG_t5" value="The initialized property belongs to the part, so it keeps its value between operations on that same occurrence. Placing a new initialized counter inside each action would give each action occurrence its own starting value. Keep the property with the component whose changing condition it describes." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="The initialized property belongs to the part, so it keeps its value between operations on that same occurrence. Placing a new initialized counter inside each action would give each action occurrence its own starting value. Keep the property with the component whose changing condition it describes." />
       </node>
     </node>
   </node>
@@ -206,8 +207,8 @@
       <property role="TrG5h" value="ReleaseCounter" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWH3J" role="3Z9vGx">
-        <property role="3HG_t5" value="This example handles one release command for a bay initially carrying one parcel. releaseOnce accepts the command via releaseIn, performs releaseParcel, and only then decrements remainingParcels. An assign action states the update explicitly; the local first/then successions establish when it follows the operation. The command exchange itself follows the pattern from D8." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="This example handles one release command for a bay initially carrying one parcel. releaseOnce accepts the command via releaseIn, performs releaseParcel, and only then decrements remainingParcels. An assign action states the update explicitly; the local first/then successions establish when it follows the operation. The command exchange itself follows the pattern from D8." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfWH3K" role="3Z9vGx">
         <property role="TrG5h" value="ReleaseCommand" />
@@ -426,8 +427,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWH4K" role="3Z9vGx">
-        <property role="3HG_t5" value="Trace the one operation by hand: the bay starts with remainingParcels = 1; accepting the command does not change the count; after releasing, decrement assigns zero. The initial := belongs to PayloadBay, while assign belongs to its performed action. The assigned arithmetic expression refers to remainingParcels and subtracts one. This exercise does not execute the behavior or claim that the checker evaluates the count." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Trace the one operation by hand: the bay starts with remainingParcels = 1; accepting the command does not change the count; after releasing, decrement assigns zero. The initial := belongs to PayloadBay, while assign belongs to its performed action. The assigned arithmetic expression refers to remainingParcels and subtracts one. This exercise does not execute the behavior or claim that the checker evaluates the count." />
       </node>
     </node>
   </node>
@@ -437,8 +438,8 @@
       <property role="TrG5h" value="ImageCounterExercise" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWH4N" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The camera, command, capture action and first two successions are supplied. Complete the camera counter.&#10;1. Initialize Camera.imageCount to zero using :=. Keep the counter on Camera.&#10;2. Inside captureOnce, add an assign action named increment that targets imageCount and assigns imageCount + 1.&#10;3. Add the successions from captureImage to increment, then from increment to done.&#10;4. Trace one accepted capture command by hand: give the count before capture and after increment. Explain why = 0 would not express the intended initialization, and why the counter is not declared inside captureOnce.&#10;&#10;Review: distinguish a bound value, an initial value and an assignment action." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The camera, command, capture action and first two successions are supplied. Complete the camera counter.&#10;1. Initialize Camera.imageCount to zero using :=. Keep the counter on Camera.&#10;2. Inside captureOnce, add an assign action named increment that targets imageCount and assigns imageCount + 1.&#10;3. Add the successions from captureImage to increment, then from increment to done.&#10;4. Trace one accepted capture command by hand: give the count before capture and after increment. Explain why = 0 would not express the intended initialization, and why the counter is not declared inside captureOnce.&#10;&#10;Review: distinguish a bound value, an initial value and an assignment action." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfWH4O" role="3Z9vGx">
         <property role="TrG5h" value="CaptureCommand" />
@@ -591,8 +592,8 @@
       <property role="TrG5h" value="ImageCounterSolution" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWH5B" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. imageCount is initialized to zero on the Camera occurrence. After the accepted command and captureImage complete, increment assigns imageCount + 1. The first completion therefore leaves imageCount at one. The same camera retains this value for a later operation; it is not reinitialized just because captureOnce is performed again. Binding imageCount permanently to zero with = would conflict with incrementing it." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. imageCount is initialized to zero on the Camera occurrence. After the accepted command and captureImage complete, increment assigns imageCount + 1. The first completion therefore leaves imageCount at one. The same camera retains this value for a later operation; it is not reinitialized just because captureOnce is performed again. Binding imageCount permanently to zero with = would conflict with incrementing it." />
       </node>
       <node concept="3w00Z_" id="4WRUqFfWH5C" role="3Z9vGx">
         <property role="TrG5h" value="CaptureCommand" />

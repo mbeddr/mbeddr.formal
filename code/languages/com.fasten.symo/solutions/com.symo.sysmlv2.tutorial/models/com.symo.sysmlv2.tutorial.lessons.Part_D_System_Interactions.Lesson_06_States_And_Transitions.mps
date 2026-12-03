@@ -2,7 +2,7 @@
 <model ref="r:6be21cd8-dceb-4733-bf08-7378f0c3046d(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_06_States_And_Transitions)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -66,9 +66,10 @@
       <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
         <child id="5477295978641539419" name="target" index="1WAobR" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -83,8 +84,8 @@
   <node concept="2h0jOr" id="QOfra7OIg">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="QOfra7OIh" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 6 - Operating modes: states and transitions (about 30 minutes)&#10;&#10;Goal: describe the modes in which the drone can be, and how it gets from one mode to the next.&#10;You will learn:&#10;- state def: the kinds of mode a system has, for example DroneMode&#10;- state: one mode inside a state def, for example grounded, armed, flying&#10;- entry; then grounded; - the mode in which the system starts&#10;- transition arm first grounded then armed; - a named step from one mode to the next&#10;- entry, do and exit actions: what the drone does when it enters a mode, while it is in it, and when it leaves it&#10;- states inside a state: flying has the modes cruising and hovering&#10;- exhibit state: a part such as the drone is in the modes of a state def; parallel: modes that are active at the same time&#10;Not in this lesson: what makes a transition fire, with a signal, a time or a condition (Lesson 7).&#10;Roots in this model:&#10;_020_states_of_the_drone - the state def DroneMode with its states and its start mode&#10;_030_transitions - the steps between the states&#10;_040_actions_in_states - entry, do and exit actions&#10;_050_modes_of_a_part - substates, the drone exhibits its modes, parallel modes&#10;_060_exercise - your turn: the modes of the inspection drone&#10;_070_exercise_solution - one possible solution&#10;Next lesson: triggers and effects of transitions." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 6 - Operating modes: states and transitions (about 30 minutes)&#10;&#10;Goal: describe the modes in which the drone can be, and how it gets from one mode to the next.&#10;You will learn:&#10;- state def: the kinds of mode a system has, for example DroneMode&#10;- state: one mode inside a state def, for example grounded, armed, flying&#10;- entry; then grounded; - the mode in which the system starts&#10;- transition arm first grounded then armed; - a named step from one mode to the next&#10;- entry, do and exit actions: what the drone does when it enters a mode, while it is in it, and when it leaves it&#10;- states inside a state: flying has the modes cruising and hovering&#10;- exhibit state: a part such as the drone is in the modes of a state def; parallel: modes that are active at the same time&#10;Not in this lesson: what makes a transition fire, with a signal, a time or a condition (Lesson 7).&#10;Roots in this model:&#10;_020_states_of_the_drone - the state def DroneMode with its states and its start mode&#10;_030_transitions - the steps between the states&#10;_040_actions_in_states - entry, do and exit actions&#10;_050_modes_of_a_part - substates, the drone exhibits its modes, parallel modes&#10;_060_exercise - your turn: the modes of the inspection drone&#10;_070_exercise_solution - one possible solution&#10;Next lesson: triggers and effects of transitions." />
     </node>
   </node>
   <node concept="2h0jOr" id="QOfra7OIi">
@@ -92,13 +93,13 @@
     <node concept="3Z9vzX" id="QOfra7OIj" role="2h0jOs">
       <property role="TrG5h" value="DroneStates" />
       <node concept="3HG_t4" id="QOfra7OIk" role="3Z9vGx">
-        <property role="3HG_t5" value="A state def lists the modes of a kind of system. The drone is on the ground, armed for take-off, flying or landing. Which mode comes first is said by entry; then ..." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A state def lists the modes of a kind of system. The drone is on the ground, armed for take-off, flying or landing. Which mode comes first is said by entry; then ..." />
       </node>
       <node concept="66U8J" id="QOfra7OIl" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfra7OIm" role="66U86">
-          <property role="3HG_t5" value="The operating modes of the delivery drone." />
+          <property role="1_pRss" value="The operating modes of the delivery drone." />
         </node>
         <node concept="3sYOoB" id="QOfra7OIn" role="66U86">
           <node concept="1yxWCt" id="QOfra7OIo" role="1yxWCs">
@@ -133,13 +134,13 @@
     <node concept="3Z9vzX" id="QOfra7OIw" role="2h0jOs">
       <property role="TrG5h" value="DroneTransitions" />
       <node concept="3HG_t4" id="QOfra7OIx" role="3Z9vGx">
-        <property role="3HG_t5" value="A transition leads from one state to the next: transition arm first grounded then armed; The name is optional; give one when you want to talk about the step. Several transitions may leave the same state. Without a trigger or a guard each of them is always possible, so the model does not yet say which one is taken; Lesson 7 adds what makes the choice." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A transition leads from one state to the next: transition arm first grounded then armed; The name is optional; give one when you want to talk about the step. Several transitions may leave the same state. Without a trigger or a guard each of them is always possible, so the model does not yet say which one is taken; Lesson 7 adds what makes the choice." />
       </node>
       <node concept="66U8J" id="QOfra7OIy" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfra7OIz" role="66U86">
-          <property role="3HG_t5" value="The modes of the drone, now with the steps between them." />
+          <property role="1_pRss" value="The modes of the drone, now with the steps between them." />
         </node>
         <node concept="3sYOoB" id="QOfra7OI$" role="66U86">
           <node concept="1yxWCt" id="QOfra7OI_" role="1yxWCs">
@@ -299,37 +300,37 @@
     <node concept="3Z9vzX" id="QOfra7OJ$" role="2h0jOs">
       <property role="TrG5h" value="DroneStateActions" />
       <node concept="3HG_t4" id="QOfra7OJ_" role="3Z9vGx">
-        <property role="3HG_t5" value="A state can own actions. An entry action runs when the state is entered, a do action while the drone stays in it, an exit action whenever it leaves, whichever transition is taken. The actions are used like the steps in Lesson 3: with a name and an action def as type." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A state can own actions. An entry action runs when the state is entered, a do action while the drone stays in it, an exit action whenever it leaves, whichever transition is taken. The actions are used like the steps in Lesson 3: with a name and an action def as type." />
       </node>
       <node concept="66U8D" id="QOfra7OJA" role="3Z9vGx">
         <property role="TrG5h" value="SelfTest" />
         <node concept="3HG_t4" id="QOfra7OJB" role="66U86">
-          <property role="3HG_t5" value="Checks sensors and motors before the drone may arm." />
+          <property role="1_pRss" value="Checks sensors and motors before the drone may arm." />
         </node>
       </node>
       <node concept="66U8D" id="QOfra7OJC" role="3Z9vGx">
         <property role="TrG5h" value="LockMotors" />
         <node concept="3HG_t4" id="QOfra7OJD" role="66U86">
-          <property role="3HG_t5" value="Stops the motors and locks them." />
+          <property role="1_pRss" value="Stops the motors and locks them." />
         </node>
       </node>
       <node concept="66U8D" id="QOfra7OJE" role="3Z9vGx">
         <property role="TrG5h" value="FollowPlan" />
         <node concept="3HG_t4" id="QOfra7OJF" role="66U86">
-          <property role="3HG_t5" value="Flies along the approved flight plan." />
+          <property role="1_pRss" value="Flies along the approved flight plan." />
         </node>
       </node>
       <node concept="66U8D" id="QOfra7OJG" role="3Z9vGx">
         <property role="TrG5h" value="MonitorBattery" />
         <node concept="3HG_t4" id="QOfra7OJH" role="66U86">
-          <property role="3HG_t5" value="Watches the battery charge during the flight." />
+          <property role="1_pRss" value="Watches the battery charge during the flight." />
         </node>
       </node>
       <node concept="66U8J" id="QOfra7OJI" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfra7OJJ" role="66U86">
-          <property role="3HG_t5" value="The drone modes, with what the drone does in them." />
+          <property role="1_pRss" value="The drone modes, with what the drone does in them." />
         </node>
         <node concept="3sYOoB" id="QOfra7OJK" role="66U86">
           <node concept="1yxWCt" id="QOfra7OJL" role="1yxWCs">
@@ -347,7 +348,7 @@
         <node concept="SPUEG" id="QOfra7OJO" role="66U86">
           <property role="TrG5h" value="grounded" />
           <node concept="3HG_t4" id="QOfra7OJP" role="SPUDq">
-            <property role="3HG_t5" value="On the ground. The self test runs when the drone arrives here." />
+            <property role="1_pRss" value="On the ground. The self test runs when the drone arrives here." />
           </node>
           <node concept="3sYOoB" id="QOfra7OJQ" role="SPUDq">
             <node concept="SPUEF" id="QOfra7OJR" role="3sYOoC">
@@ -368,7 +369,7 @@
         <node concept="SPUEG" id="QOfra7OJV" role="66U86">
           <property role="TrG5h" value="flying" />
           <node concept="3HG_t4" id="QOfra7OJW" role="SPUDq">
-            <property role="3HG_t5" value="While the drone flies it follows the plan and watches the battery." />
+            <property role="1_pRss" value="While the drone flies it follows the plan and watches the battery." />
           </node>
           <node concept="3sYOoA" id="QOfra7OJX" role="SPUDq">
             <node concept="SPUEF" id="QOfra7OJY" role="3sYOoC">
@@ -386,7 +387,7 @@
         <node concept="SPUEG" id="QOfra7OK1" role="66U86">
           <property role="TrG5h" value="landing" />
           <node concept="3HG_t4" id="QOfra7OK2" role="SPUDq">
-            <property role="3HG_t5" value="The only way out of landing is shutDown, so the motors are locked exactly when the drone has landed and shuts down. An exit action runs on every exit, so use it only for what is true for all of them." />
+            <property role="1_pRss" value="The only way out of landing is shutDown, so the motors are locked exactly when the drone has landed and shuts down. An exit action runs on every exit, so use it only for what is true for all of them." />
           </node>
           <node concept="3sYOoD" id="QOfra7OK3" role="SPUDq">
             <node concept="SPUEF" id="QOfra7OK4" role="3sYOoC">
@@ -509,13 +510,13 @@
     <node concept="3Z9vzX" id="QOfra7OKO" role="2h0jOs">
       <property role="TrG5h" value="DroneModes" />
       <node concept="3HG_t4" id="QOfra7OKP" role="3Z9vGx">
-        <property role="3HG_t5" value="A state can contain states: flying is cruising or hovering. A part is in the modes of a state def when it exhibits it. Modes that are active at the same time are parallel states: whatever the flight mode is, the payload bay is closed or open." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A state can contain states: flying is cruising or hovering. A part is in the modes of a state def when it exhibits it. Modes that are active at the same time are parallel states: whatever the flight mode is, the payload bay is closed or open." />
       </node>
       <node concept="66U8J" id="QOfra7OKQ" role="3Z9vGx">
         <property role="TrG5h" value="DroneMode" />
         <node concept="3HG_t4" id="QOfra7OKR" role="66U86">
-          <property role="3HG_t5" value="The drone modes, with two modes inside flying." />
+          <property role="1_pRss" value="The drone modes, with two modes inside flying." />
         </node>
         <node concept="3sYOoB" id="QOfra7OKS" role="66U86">
           <node concept="1yxWCt" id="QOfra7OKT" role="1yxWCs">
@@ -539,7 +540,7 @@
         <node concept="SPUEG" id="QOfra7OKY" role="66U86">
           <property role="TrG5h" value="flying" />
           <node concept="3HG_t4" id="QOfra7OKZ" role="SPUDq">
-            <property role="3HG_t5" value="A state inside a state: once its entry has completed, the drone is in flying and in exactly one of its modes." />
+            <property role="1_pRss" value="A state inside a state: once its entry has completed, the drone is in flying and in exactly one of its modes." />
           </node>
           <node concept="3sYOoB" id="QOfra7OL0" role="SPUDq">
             <node concept="1yxWCt" id="QOfra7OL1" role="1yxWCs">
@@ -718,7 +719,7 @@
       <node concept="66U8J" id="QOfra7OM9" role="3Z9vGx">
         <property role="TrG5h" value="PayloadMode" />
         <node concept="3HG_t4" id="QOfra7OMa" role="66U86">
-          <property role="3HG_t5" value="The two modes of the payload bay. Only one of them is active at a time." />
+          <property role="1_pRss" value="The two modes of the payload bay. Only one of them is active at a time." />
         </node>
         <node concept="3sYOoB" id="QOfra7OMb" role="66U86">
           <node concept="1yxWCt" id="QOfra7OMc" role="1yxWCs">
@@ -794,7 +795,7 @@
         <property role="TrG5h" value="DroneOperation" />
         <property role="31rvQ9" value="true" />
         <node concept="3HG_t4" id="QOfra7OMC" role="66U86">
-          <property role="3HG_t5" value="Parallel: both states below are active at the same time. The drone is always in a flight mode and in a payload mode; neither excludes the other." />
+          <property role="1_pRss" value="Parallel: both states below are active at the same time. The drone is always in a flight mode and in a payload mode; neither excludes the other." />
         </node>
         <node concept="SPUEG" id="QOfra7OMD" role="66U86">
           <property role="TrG5h" value="flight" />
@@ -820,7 +821,7 @@
       <node concept="3ZUotO" id="QOfra7OMJ" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="QOfra7OMK" role="3w00ZY">
-          <property role="3HG_t5" value="The drone exhibits DroneOperation: in each moment it is in one flight mode and one payload mode." />
+          <property role="1_pRss" value="The drone exhibits DroneOperation: in each moment it is in one flight mode and one payload mode." />
         </node>
         <node concept="3v7bcT" id="QOfra7OML" role="3w00ZY">
           <property role="TrG5h" value="operation" />
@@ -840,19 +841,19 @@
     <node concept="3Z9vzX" id="QOfra7OMP" role="2h0jOs">
       <property role="TrG5h" value="InspectionModesExercise" />
       <node concept="3HG_t4" id="QOfra7OMQ" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection drone from Lessons 4 and 5. It waits in the depot, flies to the site, photographs it and flies back. The action defs are given below. Complete the model:&#10;1. Write a state def InspectionMode with the states idle, outbound, photographing and returning. The drone starts in idle.&#10;2. Add the four transitions of the round trip: from idle to outbound, from outbound to photographing, from photographing to returning and from returning back to idle. Give them names.&#10;3. The drone takes the photo while it is in photographing: give that state a do action takePhoto of type CapturePhoto. When it leaves outbound, it runs the action switchOnCamera of type PowerCamera as an exit action.&#10;4. Write a part def InspectionDrone that exhibits InspectionMode as state mode." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The inspection drone from Lessons 4 and 5. It waits in the depot, flies to the site, photographs it and flies back. The action defs are given below. Complete the model:&#10;1. Write a state def InspectionMode with the states idle, outbound, photographing and returning. The drone starts in idle.&#10;2. Add the four transitions of the round trip: from idle to outbound, from outbound to photographing, from photographing to returning and from returning back to idle. Give them names.&#10;3. The drone takes the photo while it is in photographing: give that state a do action takePhoto of type CapturePhoto. When it leaves outbound, it runs the action switchOnCamera of type PowerCamera as an exit action.&#10;4. Write a part def InspectionDrone that exhibits InspectionMode as state mode." />
       </node>
       <node concept="66U8D" id="QOfra7OMR" role="3Z9vGx">
         <property role="TrG5h" value="CapturePhoto" />
         <node concept="3HG_t4" id="QOfra7OMS" role="66U86">
-          <property role="3HG_t5" value="Takes photos of the site." />
+          <property role="1_pRss" value="Takes photos of the site." />
         </node>
       </node>
       <node concept="66U8D" id="QOfra7OMT" role="3Z9vGx">
         <property role="TrG5h" value="PowerCamera" />
         <node concept="3HG_t4" id="QOfra7OMU" role="66U86">
-          <property role="3HG_t5" value="Switches the camera on and lets it warm up." />
+          <property role="1_pRss" value="Switches the camera on and lets it warm up." />
         </node>
       </node>
     </node>
@@ -862,25 +863,25 @@
     <node concept="3Z9vzX" id="QOfra7OMW" role="2h0jOs">
       <property role="TrG5h" value="InspectionModesSolution" />
       <node concept="3HG_t4" id="QOfra7OMX" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. Idle is the start mode. The camera is switched on by an exit action of outbound, which runs on every exit from it (here there is only one), so it is ready on arrival; the photo is a do action because it takes as long as the drone stays in photographing. The part exhibits the state def, it does not repeat the states." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. Idle is the start mode. The camera is switched on by an exit action of outbound, which runs on every exit from it (here there is only one), so it is ready on arrival; the photo is a do action because it takes as long as the drone stays in photographing. The part exhibits the state def, it does not repeat the states." />
       </node>
       <node concept="66U8D" id="QOfra7OMY" role="3Z9vGx">
         <property role="TrG5h" value="CapturePhoto" />
         <node concept="3HG_t4" id="QOfra7OMZ" role="66U86">
-          <property role="3HG_t5" value="Takes photos of the site." />
+          <property role="1_pRss" value="Takes photos of the site." />
         </node>
       </node>
       <node concept="66U8D" id="QOfra7ON0" role="3Z9vGx">
         <property role="TrG5h" value="PowerCamera" />
         <node concept="3HG_t4" id="QOfra7ON1" role="66U86">
-          <property role="3HG_t5" value="Switches the camera on and lets it warm up." />
+          <property role="1_pRss" value="Switches the camera on and lets it warm up." />
         </node>
       </node>
       <node concept="66U8J" id="QOfra7ON2" role="3Z9vGx">
         <property role="TrG5h" value="InspectionMode" />
         <node concept="3HG_t4" id="QOfra7ON3" role="66U86">
-          <property role="3HG_t5" value="The modes of the inspection drone." />
+          <property role="1_pRss" value="The modes of the inspection drone." />
         </node>
         <node concept="3sYOoB" id="QOfra7ON4" role="66U86">
           <node concept="1yxWCt" id="QOfra7ON5" role="1yxWCs">
@@ -1035,7 +1036,7 @@
       <node concept="3ZUotO" id="QOfra7OO0" role="3Z9vGx">
         <property role="TrG5h" value="InspectionDrone" />
         <node concept="3HG_t4" id="QOfra7OO1" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection drone is in the modes of InspectionMode." />
+          <property role="1_pRss" value="The inspection drone is in the modes of InspectionMode." />
         </node>
         <node concept="3v7bcT" id="QOfra7OO2" role="3w00ZY">
           <property role="TrG5h" value="mode" />

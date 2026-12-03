@@ -2,7 +2,7 @@
 <model ref="r:ee18d8ff-3be6-4ac1-aae3-11604a42efb2(com.symo.sysmlv2.tutorial.lessons.Part_A_Foundations.Lesson_01_Definitions_and_Usages)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -28,9 +28,10 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -45,8 +46,8 @@
   <node concept="2h0jOr" id="4d8bkNHOor1">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7vLXn591EMs" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 1 - Definitions and usages (about 30 minutes)&#10;&#10;Goal: describe the parts of a delivery drone, using the one idea that all of SysML v2 is built on: define a kind of thing once, then use it.&#10;&#10;You will learn:&#10;- a part def describes a kind of part (Battery, FlightController, Drone)&#10;- a part usage uses such a kind inside another part (a Drone has a battery)&#10;- a package groups related definitions&#10;&#10;Running example: the delivery drone that grows in every following lesson.&#10;&#10;Roots in this model:&#10;_020_drone_definitions - the model to read and understand&#10;_030_exercise - your turn: a second kind of drone&#10;_040_exercise_solution - one possible solution&#10;&#10;Next lesson: several of a kind - multiplicity, and a concrete drone." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 1 - Definitions and usages (about 30 minutes)&#10;&#10;Goal: describe the parts of a delivery drone, using the one idea that all of SysML v2 is built on: define a kind of thing once, then use it.&#10;&#10;You will learn:&#10;- a part def describes a kind of part (Battery, FlightController, Drone)&#10;- a part usage uses such a kind inside another part (a Drone has a battery)&#10;- a package groups related definitions&#10;&#10;Running example: the delivery drone that grows in every following lesson.&#10;&#10;Roots in this model:&#10;_020_drone_definitions - the model to read and understand&#10;_030_exercise - your turn: a second kind of drone&#10;_040_exercise_solution - one possible solution&#10;&#10;Next lesson: several of a kind - multiplicity, and a concrete drone." />
     </node>
   </node>
   <node concept="2h0jOr" id="4d8bkNHOor3">
@@ -54,8 +55,8 @@
     <node concept="3Z9vzX" id="7vLXn591EMt" role="2h0jOs">
       <property role="TrG5h" value="DroneDefinitions" />
       <node concept="3HG_t4" id="7vLXn591EMu" role="3Z9vGx">
-        <property role="3HG_t5" value="Building blocks of the delivery drone. Each part def describes a kind of part once." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Building blocks of the delivery drone. Each part def describes a kind of part once." />
       </node>
       <node concept="3ZUotO" id="7vLXn591EMv" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
@@ -68,8 +69,8 @@
       <node concept="3ZUotO" id="7vLXn591EMz" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="7vLXn591EM_" role="3w00ZY">
-          <property role="3HG_t5" value="The parts of a Drone are usages: they say where the definitions above are used. battery is a Battery, flightController is a FlightController." />
           <property role="TrG5h" value="droneDoc" />
+          <property role="1_pRss" value="The parts of a Drone are usages: they say where the definitions above are used. battery is a Battery, flightController is a FlightController." />
         </node>
         <node concept="8GF0z" id="7vLXn591EMA" role="3w00ZY">
           <property role="TrG5h" value="battery" />
@@ -99,8 +100,8 @@
     <node concept="3Z9vzX" id="7vLXn591EMR" role="2h0jOs">
       <property role="TrG5h" value="DroneExercise" />
       <node concept="3HG_t4" id="7vLXn591EMS" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: define an inspection drone.&#10;1. Add a part def Camera.&#10;2. Add a part def InspectionDrone with three part usages: battery (a Battery), flightController (a FlightController) and camera (a Camera).&#10;Hint: look at Drone in _020_drone_definitions." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: define an inspection drone.&#10;1. Add a part def Camera.&#10;2. Add a part def InspectionDrone with three part usages: battery (a Battery), flightController (a FlightController) and camera (a Camera).&#10;Hint: look at Drone in _020_drone_definitions." />
       </node>
     </node>
   </node>
@@ -109,8 +110,8 @@
     <node concept="3Z9vzX" id="7vLXn591EMT" role="2h0jOs">
       <property role="TrG5h" value="DroneExerciseSolution" />
       <node concept="3HG_t4" id="7vLXn591EMU" role="3Z9vGx">
-        <property role="3HG_t5" value="Camera is a new definition. InspectionDrone uses the existing Battery and FlightController from DroneDefinitions and the new Camera." />
         <property role="TrG5h" value="solutionDoc" />
+        <property role="1_pRss" value="Camera is a new definition. InspectionDrone uses the existing Battery and FlightController from DroneDefinitions and the new Camera." />
       </node>
       <node concept="3ZUotO" id="7vLXn591EMV" role="3Z9vGx">
         <property role="TrG5h" value="Camera" />

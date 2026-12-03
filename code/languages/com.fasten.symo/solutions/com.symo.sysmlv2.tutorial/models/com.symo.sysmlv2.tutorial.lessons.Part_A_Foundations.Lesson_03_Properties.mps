@@ -2,7 +2,7 @@
 <model ref="r:bbf5b5e0-c1e8-4eb0-bb67-c87b7194f8c0(com.symo.sysmlv2.tutorial.lessons.Part_A_Foundations.Lesson_03_Properties)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -63,12 +63,13 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
         <property id="7267068243728800124" name="isRecursive" index="3d8W_G" />
@@ -89,8 +90,8 @@
   <node concept="2h0jOr" id="7vLXn5aNGFc">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7vLXn5aNGLx" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 3 - Properties: quantities and enumerated choices (about 30 minutes)&#10;&#10;Goal: give parts measurable properties and describe a choice from a fixed set of values.&#10;&#10;You will learn:&#10;- library quantity kinds from ISQ and units from SI, for example MassValue and kg&#10;- attribute values with = and overridable defaults with default =&#10;- enum def for a fixed vocabulary, enum members, and values such as PayloadKind::camera&#10;- an enumerated attribute describes a choice; a behavioral state describes activity and transitions (Part D)&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the quantity and enumeration models, 10 minutes for the exercise, 5 minutes for review.&#10;&#10;Roots in this model:&#10;_020_system_library - quantity kinds, units and imports&#10;_030_drone_properties - no value, bound value and default value; CargoBayDimensions is optional reading&#10;_035_choose_a_payload - define and use an enumeration&#10;_040_exercise - your turn: quantities and a payload choice for a hexacopter&#10;_050_exercise_solution - one possible solution&#10;&#10;For the first pass, read Battery and Drone in _030; the structured CargoBayDimensions attribute definition is optional extension material and is outside the time box. A default = is a default binding, not an imperative initialization; initialization and state changes are separate language mechanisms.&#10;&#10;Next lesson: B1, stating a requirement." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 3 - Properties: quantities and enumerated choices (about 30 minutes)&#10;&#10;Goal: give parts measurable properties and describe a choice from a fixed set of values.&#10;&#10;You will learn:&#10;- library quantity kinds from ISQ and units from SI, for example MassValue and kg&#10;- attribute values with = and overridable defaults with default =&#10;- enum def for a fixed vocabulary, enum members, and values such as PayloadKind::camera&#10;- an enumerated attribute describes a choice; a behavioral state describes activity and transitions (Part D)&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the quantity and enumeration models, 10 minutes for the exercise, 5 minutes for review.&#10;&#10;Roots in this model:&#10;_020_system_library - quantity kinds, units and imports&#10;_030_drone_properties - no value, bound value and default value; CargoBayDimensions is optional reading&#10;_035_choose_a_payload - define and use an enumeration&#10;_040_exercise - your turn: quantities and a payload choice for a hexacopter&#10;_050_exercise_solution - one possible solution&#10;&#10;For the first pass, read Battery and Drone in _030; the structured CargoBayDimensions attribute definition is optional extension material and is outside the time box. A default = is a default binding, not an imperative initialization; initialization and state changes are separate language mechanisms.&#10;&#10;Next lesson: B1, stating a requirement." />
     </node>
   </node>
   <node concept="2h0jOr" id="7vLXn5aNGFr">
@@ -118,14 +119,14 @@
         </node>
       </node>
       <node concept="3HG_t4" id="7vLXn5baoTO" role="3Z9vGx">
-        <property role="3HG_t5" value="The system library is part of SysML v2 itself: you never define Mass or Length yourself. Browse these packages in the model library:&#10;ISQ - International System of Quantities. Every kind of quantity is an attribute def named ...Value: MassValue, LengthValue, DurationValue, ThermodynamicTemperatureValue, ...&#10;SI - International System of Units. The units: kilogram &lt;kg&gt;, metre &lt;m&gt;, minute &lt;min&gt;, second &lt;s&gt;, ...&#10;The two imports above make both packages available in this package; the kinds of value (declared in ISQBase) and the units (kg, m, min) can then be used. In the editor a library type is shown with the package that declares it, for example ISQBase::MassValue." />
         <property role="TrG5h" value="tour" />
+        <property role="1_pRss" value="The system library is part of SysML v2 itself: you never define Mass or Length yourself. Browse these packages in the model library:&#10;ISQ - International System of Quantities. Every kind of quantity is an attribute def named ...Value: MassValue, LengthValue, DurationValue, ThermodynamicTemperatureValue, ...&#10;SI - International System of Units. The units: kilogram &lt;kg&gt;, metre &lt;m&gt;, minute &lt;min&gt;, second &lt;s&gt;, ...&#10;The two imports above make both packages available in this package; the kinds of value (declared in ISQBase) and the units (kg, m, min) can then be used. In the editor a library type is shown with the package that declares it, for example ISQBase::MassValue." />
       </node>
       <node concept="3ZUotO" id="7vLXn5baoTP" role="3Z9vGx">
         <property role="TrG5h" value="Payload" />
         <node concept="3HG_t4" id="7vLXn5baoTR" role="3w00ZY">
-          <property role="3HG_t5" value="A value is written as number [unit]. The kind of value (MassValue) tells which units are allowed." />
           <property role="TrG5h" value="payloadDoc" />
+          <property role="1_pRss" value="A value is written as number [unit]. The kind of value (MassValue) tells which units are allowed." />
         </node>
         <node concept="8EhU9" id="7vLXn5baoTS" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -185,14 +186,14 @@
       </node>
       <node concept="2h0jOo" id="7vLXn5bapGc" role="3Z9vGx" />
       <node concept="3HG_t4" id="7vLXn5baoTg" role="3Z9vGx">
-        <property role="3HG_t5" value="Compare no value (only a kind), a bound value with =, and an overridable default with default =. Focus on Battery and the mass and maxFlightTime of Drone. Optional extension: CargoBayDimensions shows a structured attribute definition built from three library quantity kinds; cargoBay uses it. You can skip that definition on the first pass to leave time for enumerations in _035_choose_a_payload." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Compare no value (only a kind), a bound value with =, and an overridable default with default =. Focus on Battery and the mass and maxFlightTime of Drone. Optional extension: CargoBayDimensions shows a structured attribute definition built from three library quantity kinds; cargoBay uses it. You can skip that definition on the first pass to leave time for enumerations in _035_choose_a_payload." />
       </node>
       <node concept="8EhVW" id="7vLXn5baoTh" role="3Z9vGx">
         <property role="TrG5h" value="CargoBayDimensions" />
         <node concept="3HG_t4" id="7vLXn5baoTi" role="8EhVZ">
-          <property role="3HG_t5" value="Optional extension outside the 30-minute core: our own attribute definition built from three library lengths." />
           <property role="TrG5h" value="dimsDoc" />
+          <property role="1_pRss" value="Optional extension outside the 30-minute core: our own attribute definition built from three library lengths." />
         </node>
         <node concept="8EhU9" id="7vLXn5baoTj" role="8EhVZ">
           <property role="TrG5h" value="length" />
@@ -238,8 +239,8 @@
       <node concept="3ZUotO" id="7vLXn5baoTp" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
         <node concept="3HG_t4" id="7vLXn5baoTr" role="3w00ZY">
-          <property role="3HG_t5" value="Fixed values: this battery weighs 0.45 kg and is 0.12 m long." />
           <property role="TrG5h" value="batteryDoc" />
+          <property role="1_pRss" value="Fixed values: this battery weighs 0.45 kg and is 0.12 m long." />
         </node>
         <node concept="8EhU9" id="7vLXn5baoTs" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -304,8 +305,8 @@
       <node concept="3ZUotO" id="7vLXn5baoTy" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="7vLXn5baoT$" role="3w00ZY">
-          <property role="3HG_t5" value="mass is a fixed value. maxFlightTime is a default value that a more specific drone may change later. cargoBay has our own kind of value and no value yet." />
           <property role="TrG5h" value="droneDoc" />
+          <property role="1_pRss" value="mass is a fixed value. maxFlightTime is a default value that a more specific drone may change later. cargoBay has our own kind of value and no value yet." />
         </node>
         <node concept="8EhU9" id="7vLXn5baoT_" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -417,8 +418,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="7vLXn5aNGLO" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). Propeller is completed as a reference example so there is time for one measured property and one enumerated choice. Complete Hexacopter:&#10;1. Give it a mass of 3.4 kg and a default maxFlightTime of 25 min. Give it six propellers.&#10;2. Add a payloadCapacity of 1.2 kg, choosing a suitable quantity kind from ISQ.&#10;3. In HexacopterExercise declare enum def PayloadKind with the values parcel and camera. Give Hexacopter an attribute payloadKind typed by PayloadKind and default it to PayloadKind::parcel.&#10;4. Explain why payloadKind is an enumeration, while flying and landing are better modeled as behavioral states when transitions and actions matter.&#10;Review: identify a quantity kind, a unit, an enumeration definition and an enumerated value in your model." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). Propeller is completed as a reference example so there is time for one measured property and one enumerated choice. Complete Hexacopter:&#10;1. Give it a mass of 3.4 kg and a default maxFlightTime of 25 min. Give it six propellers.&#10;2. Add a payloadCapacity of 1.2 kg, choosing a suitable quantity kind from ISQ.&#10;3. In HexacopterExercise declare enum def PayloadKind with the values parcel and camera. Give Hexacopter an attribute payloadKind typed by PayloadKind and default it to PayloadKind::parcel.&#10;4. Explain why payloadKind is an enumeration, while flying and landing are better modeled as behavioral states when transitions and actions matter.&#10;Review: identify a quantity kind, a unit, an enumeration definition and an enumerated value in your model." />
       </node>
       <node concept="3ZUotO" id="7vLXn5aNGLP" role="3Z9vGx">
         <property role="TrG5h" value="Propeller" />
@@ -514,8 +515,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="7vLXn5baoUd" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. MassValue also serves for payload capacity: capacity is a mass the drone can carry. PayloadKind restricts the design choice to parcel or camera, and payloadKind defaults to parcel. This value alone says nothing about the sequence of operating modes; Part D introduces states and transitions." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="One possible solution. MassValue also serves for payload capacity: capacity is a mass the drone can carry. PayloadKind restricts the design choice to parcel or camera, and payloadKind defaults to parcel. This value alone says nothing about the sequence of operating modes; Part D introduces states and transitions." />
       </node>
       <node concept="3ZUotO" id="7vLXn5baoUe" role="3Z9vGx">
         <property role="TrG5h" value="Propeller" />
@@ -727,8 +728,8 @@
       <property role="TrG5h" value="PayloadChoices" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfVGiE" role="3Z9vGx">
-        <property role="3HG_t5" value="A payload kind has a fixed set of allowed values, so define an enumeration rather than using strings such as &quot;camera&quot;. enum def PayloadKind declares the kind; parcel and camera are its enumerated values. A value is qualified by the definition: PayloadKind::camera. This follows the definition/usage idea from A1. A quantity measures how much; an enumeration selects one value from a vocabulary. Neither introduces a new physical part." />
         <property role="TrG5h" value="note" />
+        <property role="1_pRss" value="A payload kind has a fixed set of allowed values, so define an enumeration rather than using strings such as &quot;camera&quot;. enum def PayloadKind declares the kind; parcel and camera are its enumerated values. A value is qualified by the definition: PayloadKind::camera. This follows the definition/usage idea from A1. A quantity measures how much; an enumeration selects one value from a vocabulary. Neither introduces a new physical part." />
       </node>
       <node concept="0AGBL" id="4WRUqFfVGiF" role="3Z9vGx">
         <property role="TrG5h" value="PayloadKind" />
@@ -799,8 +800,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfVGja" role="3Z9vGx">
-        <property role="3HG_t5" value="DeliveryDrone defaults to parcel; InspectionDrone binds its payloadKind to camera. In a later requirement or decision you can compare this property with PayloadKind::camera. This classifies a design choice. It does not describe switching between operating modes, entry actions or transitions: those are behavioral states in D6. Review: why would the string &quot;camrea&quot; be harder to detect than selecting a value from PayloadKind?" />
         <property role="TrG5h" value="reviewNote" />
+        <property role="1_pRss" value="DeliveryDrone defaults to parcel; InspectionDrone binds its payloadKind to camera. In a later requirement or decision you can compare this property with PayloadKind::camera. This classifies a design choice. It does not describe switching between operating modes, entry actions or transitions: those are behavioral states in D6. Review: why would the string &quot;camrea&quot; be harder to detect than selecting a value from PayloadKind?" />
       </node>
     </node>
   </node>

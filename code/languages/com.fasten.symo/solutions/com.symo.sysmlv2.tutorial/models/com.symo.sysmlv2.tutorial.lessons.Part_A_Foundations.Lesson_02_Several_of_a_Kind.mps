@@ -2,7 +2,7 @@
 <model ref="r:f08f5305-c96a-4794-8ece-3b1aaece3075(com.symo.sysmlv2.tutorial.lessons.Part_A_Foundations.Lesson_02_Several_of_a_Kind)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -36,9 +36,10 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -53,8 +54,8 @@
   <node concept="2h0jOr" id="7vLXn591EU5">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7vLXn591EU6" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 2 - Several of a kind (about 30 minutes)&#10;&#10;Goal: say how many parts a system has, distinguish count, order and uniqueness, and create a concrete drone from a definition.&#10;&#10;You will learn:&#10;- multiplicity: propellers [4] means exactly four, spareBattery [0..1] means none or one&#10;- collection defaults: unique and unordered; ordered establishes positions, while nonunique permits repeated values&#10;- referring to a definition in another package with its qualified name, for example DroneParts::Battery&#10;- a usage directly in a package is a concrete thing: one particular drone&#10;&#10;Every lesson model is self-contained. The parts from lesson 1 are repeated in the first root, so you do not need to open lesson 1.&#10;&#10;Roots in this model:&#10;_020_drone_parts - the parts from lesson 1, plus a Propeller&#10;_030_quadcopter - a drone with four propellers&#10;_040_concrete_drones - one particular quadcopter&#10;_050_exercise - your turn: a hexacopter&#10;_060_exercise_solution - one possible solution&#10;&#10;Time box: 5 minutes for multiplicities and collection defaults, 10 minutes for the worked drone and fleet, 10 minutes for the exercise and 5 minutes for review. All exercise steps are required. Detailed positional selection follows in C3; F4 works through repeated telemetry readings.&#10;&#10;Next lesson: properties - giving parts values and units." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 2 - Several of a kind (about 30 minutes)&#10;&#10;Goal: say how many parts a system has, distinguish count, order and uniqueness, and create a concrete drone from a definition.&#10;&#10;You will learn:&#10;- multiplicity: propellers [4] means exactly four, spareBattery [0..1] means none or one&#10;- collection defaults: unique and unordered; ordered establishes positions, while nonunique permits repeated values&#10;- referring to a definition in another package with its qualified name, for example DroneParts::Battery&#10;- a usage directly in a package is a concrete thing: one particular drone&#10;&#10;Every lesson model is self-contained. The parts from lesson 1 are repeated in the first root, so you do not need to open lesson 1.&#10;&#10;Roots in this model:&#10;_020_drone_parts - the parts from lesson 1, plus a Propeller&#10;_030_quadcopter - a drone with four propellers&#10;_040_concrete_drones - one particular quadcopter&#10;_050_exercise - your turn: a hexacopter&#10;_060_exercise_solution - one possible solution&#10;&#10;Time box: 5 minutes for multiplicities and collection defaults, 10 minutes for the worked drone and fleet, 10 minutes for the exercise and 5 minutes for review. All exercise steps are required. Detailed positional selection follows in C3; F4 works through repeated telemetry readings.&#10;&#10;Next lesson: properties - giving parts values and units." />
     </node>
   </node>
   <node concept="2h0jOr" id="7vLXn591EU7">
@@ -62,8 +63,8 @@
     <node concept="3Z9vzX" id="7vLXn591EU8" role="2h0jOs">
       <property role="TrG5h" value="DroneParts" />
       <node concept="3HG_t4" id="7vLXn591EU9" role="3Z9vGx">
-        <property role="3HG_t5" value="The parts known from lesson 1, plus a Propeller." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The parts known from lesson 1, plus a Propeller." />
       </node>
       <node concept="3ZUotO" id="7vLXn591EUa" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
@@ -84,14 +85,14 @@
     <node concept="3Z9vzX" id="7vLXn591EUh" role="2h0jOs">
       <property role="TrG5h" value="Quadcopters" />
       <node concept="3HG_t4" id="7vLXn591EUi" role="3Z9vGx">
-        <property role="3HG_t5" value="A Quadcopter is built from the parts in DroneParts. Because they live in another package, their names are qualified." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A Quadcopter is built from the parts in DroneParts. Because they live in another package, their names are qualified." />
       </node>
       <node concept="3ZUotO" id="7vLXn591EUj" role="3Z9vGx">
         <property role="TrG5h" value="Quadcopter" />
         <node concept="3HG_t4" id="7vLXn591EUl" role="3w00ZY">
-          <property role="3HG_t5" value="propellers [4] is a multiplicity: this drone has exactly four propellers.&#10;&#10;Multiplicity constrains how many values a feature has. By default a collection is unique and unordered: the same member cannot occur twice, and no positions are established. Four interchangeable propellers are still four distinct physical parts.&#10;&#10;Here propellers is declared ordered as well as [4], so its four members have positions. It remains unique because nonunique is absent. ordered does not sort the members or give them permanent identities; C3 uses positions to select and connect parts.&#10;&#10;nonunique permits the same value to occur more than once. For example, a telemetry record may contain readings 120, 80 and 120: three entries even though two numeric values are equal. ordered and nonunique are independent: use both when positions matter and repeated values are valid. Repetition suits that reading record; it would not turn one physical propeller into four. Properties and actual reading expressions are introduced in A3 and F4." />
           <property role="TrG5h" value="multDoc" />
+          <property role="1_pRss" value="propellers [4] is a multiplicity: this drone has exactly four propellers.&#10;&#10;Multiplicity constrains how many values a feature has. By default a collection is unique and unordered: the same member cannot occur twice, and no positions are established. Four interchangeable propellers are still four distinct physical parts.&#10;&#10;Here propellers is declared ordered as well as [4], so its four members have positions. It remains unique because nonunique is absent. ordered does not sort the members or give them permanent identities; C3 uses positions to select and connect parts.&#10;&#10;nonunique permits the same value to occur more than once. For example, a telemetry record may contain readings 120, 80 and 120: three entries even though two numeric values are equal. ordered and nonunique are independent: use both when positions matter and repeated values are valid. Repetition suits that reading record; it would not turn one physical propeller into four. Properties and actual reading expressions are introduced in A3 and F4." />
         </node>
         <node concept="8GF0z" id="7vLXn591EUm" role="3w00ZY">
           <property role="TrG5h" value="battery" />
@@ -145,8 +146,8 @@
     <node concept="3Z9vzX" id="7vLXn591EUu" role="2h0jOs">
       <property role="TrG5h" value="DroneFleet" />
       <node concept="3HG_t4" id="7vLXn591EUv" role="3Z9vGx">
-        <property role="3HG_t5" value="A usage directly in a package is a concrete thing. inspectionDrone and deliveryDrone are two particular drones, both built from the definition Quadcopter: together they form a small fleet." />
         <property role="TrG5h" value="fleetDoc" />
+        <property role="1_pRss" value="A usage directly in a package is a concrete thing. inspectionDrone and deliveryDrone are two particular drones, both built from the definition Quadcopter: together they form a small fleet." />
       </node>
       <node concept="8GF0z" id="7vLXn591EUw" role="3Z9vGx">
         <property role="TrG5h" value="inspectionDrone" />
@@ -181,8 +182,8 @@
     <node concept="3Z9vzX" id="7vLXn591EUz" role="2h0jOs">
       <property role="TrG5h" value="HexacopterExercise" />
       <node concept="3HG_t4" id="7vLXn591EU$" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: a heavy-lift fleet.&#10;1. Add a part def Hexacopter with a battery, a flightController and six propellers. Declare propellers ordered and keep the collection unique.&#10;2. Give it an optional spare battery: spareBattery with multiplicity 0..1.&#10;3. Add a fleet of three concrete drones of type Hexacopter: cargoDrone, reliefDrone and rescueDrone.&#10;Hint: all parts are defined in the package DroneParts.&#10;4. Explain what [6], ordered and the absence of nonunique each say. Would six entries referring to the same physical propeller satisfy this collection?&#10;&#10;Every step is required. The review concerns the collection declaration; selecting individual positions is taught in C3." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: a heavy-lift fleet.&#10;1. Add a part def Hexacopter with a battery, a flightController and six propellers. Declare propellers ordered and keep the collection unique.&#10;2. Give it an optional spare battery: spareBattery with multiplicity 0..1.&#10;3. Add a fleet of three concrete drones of type Hexacopter: cargoDrone, reliefDrone and rescueDrone.&#10;Hint: all parts are defined in the package DroneParts.&#10;4. Explain what [6], ordered and the absence of nonunique each say. Would six entries referring to the same physical propeller satisfy this collection?&#10;&#10;Every step is required. The review concerns the collection declaration; selecting individual positions is taught in C3." />
       </node>
     </node>
   </node>
@@ -191,8 +192,8 @@
     <node concept="3Z9vzX" id="7vLXn591EUA" role="2h0jOs">
       <property role="TrG5h" value="HexacopterSolution" />
       <node concept="3HG_t4" id="7vLXn591EUB" role="3Z9vGx">
-        <property role="3HG_t5" value="Six propellers is a multiplicity of 6. The spare battery is optional, so its multiplicity is 0..1. The fleet is three usages of the same definition Hexacopter.&#10;&#10;propellers is ordered, so its six members have positions. It is still unique: six equal-looking propellers must be six distinct physical parts, not six occurrences of one part. [6] fixes the count; ordered establishes positions; omitting nonunique excludes repeated members. A telemetry sequence with equal readings would instead need nonunique, independently of whether it is ordered." />
         <property role="TrG5h" value="solutionDoc" />
+        <property role="1_pRss" value="Six propellers is a multiplicity of 6. The spare battery is optional, so its multiplicity is 0..1. The fleet is three usages of the same definition Hexacopter.&#10;&#10;propellers is ordered, so its six members have positions. It is still unique: six equal-looking propellers must be six distinct physical parts, not six occurrences of one part. [6] fixes the count; ordered establishes positions; omitting nonunique excludes repeated members. A telemetry sequence with equal readings would instead need nonunique, independently of whether it is ordered." />
       </node>
       <node concept="3ZUotO" id="7vLXn591EUC" role="3Z9vGx">
         <property role="TrG5h" value="Hexacopter" />

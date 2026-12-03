@@ -2,7 +2,7 @@
 <model ref="r:1a0f92ce-ea19-4853-b130-ed5d490a1350(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_03_Actions)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -71,9 +71,10 @@
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -92,8 +93,8 @@
   <node concept="2h0jOr" id="6wXJlaqE8tW">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="6wXJlaqE8tX" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 3 - Describe the mission as actions (about 30 minutes)&#10;Goal: say what the delivery system does to deliver a parcel, as actions with inputs and outputs, and which part of the system does which action.&#10;You will learn:&#10;- an action def: something the system does, written once and reused, with in and out parameters for the things it uses and produces&#10;- decomposition: a big action is made of smaller actions, each typed by its own action def&#10;- untyped sub-actions and a multiplicity on a sub-action, for a quick first sketch&#10;- specialization: an action def that does everything another one does, plus one more step&#10;- actions as the steps of a use case: the use case from Lesson 2 gets its steps&#10;- perform: a part says which action it carries out, down to a single sub-action of the mission&#10;Not in this lesson: the order of the actions (Lesson 4) and the things passed from one action to the next (Lesson 5). In this lesson the sub-actions are only listed; nothing says which one comes first.&#10;Roots in this model:&#10;_020_items - the things the actions use and produce, and the parts of the system&#10;_030_action_defs - four action defs with their in and out parameters&#10;_040_decomposition - the delivery mission made of the four actions, an inspection sketch and an express delivery&#10;_050_use_case_steps - the use case DeliverParcel gets the mission as its step&#10;_060_perform - the system performs the mission, the drone and the ground station perform its sub-actions&#10;_070_exercise - your turn: the actions of the inspection service&#10;_080_exercise_solution - one possible solution&#10;Next lesson: order the actions with control flow." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 3 - Describe the mission as actions (about 30 minutes)&#10;Goal: say what the delivery system does to deliver a parcel, as actions with inputs and outputs, and which part of the system does which action.&#10;You will learn:&#10;- an action def: something the system does, written once and reused, with in and out parameters for the things it uses and produces&#10;- decomposition: a big action is made of smaller actions, each typed by its own action def&#10;- untyped sub-actions and a multiplicity on a sub-action, for a quick first sketch&#10;- specialization: an action def that does everything another one does, plus one more step&#10;- actions as the steps of a use case: the use case from Lesson 2 gets its steps&#10;- perform: a part says which action it carries out, down to a single sub-action of the mission&#10;Not in this lesson: the order of the actions (Lesson 4) and the things passed from one action to the next (Lesson 5). In this lesson the sub-actions are only listed; nothing says which one comes first.&#10;Roots in this model:&#10;_020_items - the things the actions use and produce, and the parts of the system&#10;_030_action_defs - four action defs with their in and out parameters&#10;_040_decomposition - the delivery mission made of the four actions, an inspection sketch and an express delivery&#10;_050_use_case_steps - the use case DeliverParcel gets the mission as its step&#10;_060_perform - the system performs the mission, the drone and the ground station perform its sub-actions&#10;_070_exercise - your turn: the actions of the inspection service&#10;_080_exercise_solution - one possible solution&#10;Next lesson: order the actions with control flow." />
     </node>
   </node>
   <node concept="2h0jOr" id="6wXJlaqE8tY">
@@ -101,49 +102,49 @@
     <node concept="3Z9vzX" id="6wXJlaqE8tZ" role="2h0jOs">
       <property role="TrG5h" value="MissionItems" />
       <node concept="3HG_t4" id="6wXJlaqE8u0" role="3Z9vGx">
-        <property role="3HG_t5" value="Actions use things and produce things. In SysML v2 such things are items: an order, a flight plan, a parcel. The parts of the delivery system from Lesson 1 are repeated here in short, so that this lesson can say which part does which action." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Actions use things and produce things. In SysML v2 such things are items: an order, a flight plan, a parcel. The parts of the delivery system from Lesson 1 are repeated here in short, so that this lesson can say which part does which action." />
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8u1" role="3Z9vGx">
         <property role="TrG5h" value="Order" />
         <node concept="3HG_t4" id="6wXJlaqE8u2" role="3w00ZY">
-          <property role="3HG_t5" value="A customer's order: which parcel, to which doorstep, in which time window." />
+          <property role="1_pRss" value="A customer's order: which parcel, to which doorstep, in which time window." />
         </node>
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8u3" role="3Z9vGx">
         <property role="TrG5h" value="FlightPlan" />
         <node concept="3HG_t4" id="6wXJlaqE8u4" role="3w00ZY">
-          <property role="3HG_t5" value="The route of one delivery flight, approved for the airspace." />
+          <property role="1_pRss" value="The route of one delivery flight, approved for the airspace." />
         </node>
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8u5" role="3Z9vGx">
         <property role="TrG5h" value="Parcel" />
         <node concept="3HG_t4" id="6wXJlaqE8u6" role="3w00ZY">
-          <property role="3HG_t5" value="The parcel that is flown to the customer." />
+          <property role="1_pRss" value="The parcel that is flown to the customer." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8u7" role="3Z9vGx">
         <property role="TrG5h" value="DeliverySystem" />
         <node concept="3HG_t4" id="6wXJlaqE8u8" role="3w00ZY">
-          <property role="3HG_t5" value="The system of interest: drones, ground station and the software that plans the flights." />
+          <property role="1_pRss" value="The system of interest: drones, ground station and the software that plans the flights." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8u9" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="6wXJlaqE8ua" role="3w00ZY">
-          <property role="3HG_t5" value="Carries one parcel along a flight plan." />
+          <property role="1_pRss" value="Carries one parcel along a flight plan." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8ub" role="3Z9vGx">
         <property role="TrG5h" value="GroundStation" />
         <node concept="3HG_t4" id="6wXJlaqE8uc" role="3w00ZY">
-          <property role="3HG_t5" value="Receives the orders and plans the flights." />
+          <property role="1_pRss" value="Receives the orders and plans the flights." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8ud" role="3Z9vGx">
         <property role="TrG5h" value="Customer" />
         <node concept="3HG_t4" id="6wXJlaqE8ue" role="3w00ZY">
-          <property role="3HG_t5" value="Orders a parcel and receives it at the doorstep." />
+          <property role="1_pRss" value="Orders a parcel and receives it at the doorstep." />
         </node>
       </node>
     </node>
@@ -153,8 +154,8 @@
     <node concept="3Z9vzX" id="6wXJlaqE8ug" role="2h0jOs">
       <property role="TrG5h" value="MissionActions" />
       <node concept="3HG_t4" id="6wXJlaqE8uh" role="3Z9vGx">
-        <property role="3HG_t5" value="An action def describes something the system does. Like a part def, it is written once and used in many places. Its parameters say what goes in and what comes out: in item order : Order means the action needs an order, out item plan : FlightPlan means it produces a flight plan. The doc says in one sentence what the action does." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="An action def describes something the system does. Like a part def, it is written once and used in many places. Its parameters say what goes in and what comes out: in item order : Order means the action needs an order, out item plan : FlightPlan means it produces a flight plan. The doc says in one sentence what the action does." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8ui" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -168,7 +169,7 @@
       <node concept="66U8D" id="6wXJlaqE8uk" role="3Z9vGx">
         <property role="TrG5h" value="PlanFlight" />
         <node concept="3HG_t4" id="6wXJlaqE8ul" role="66U86">
-          <property role="3HG_t5" value="Turns an order into a flight plan from the depot to the doorstep." />
+          <property role="1_pRss" value="Turns an order into a flight plan from the depot to the doorstep." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8um" role="66U86">
           <property role="TrG5h" value="order" />
@@ -198,7 +199,7 @@
       <node concept="66U8D" id="6wXJlaqE8uu" role="3Z9vGx">
         <property role="TrG5h" value="PickUp" />
         <node concept="3HG_t4" id="6wXJlaqE8uv" role="66U86">
-          <property role="3HG_t5" value="Loads the ordered parcel into the drone at the depot." />
+          <property role="1_pRss" value="Loads the ordered parcel into the drone at the depot." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8uw" role="66U86">
           <property role="TrG5h" value="order" />
@@ -228,7 +229,7 @@
       <node concept="66U8D" id="6wXJlaqE8uC" role="3Z9vGx">
         <property role="TrG5h" value="Fly" />
         <node concept="3HG_t4" id="6wXJlaqE8uD" role="66U86">
-          <property role="3HG_t5" value="Flies the drone along the flight plan, with the parcel on board." />
+          <property role="1_pRss" value="Flies the drone along the flight plan, with the parcel on board." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8uE" role="66U86">
           <property role="TrG5h" value="plan" />
@@ -256,7 +257,7 @@
       <node concept="66U8D" id="6wXJlaqE8uM" role="3Z9vGx">
         <property role="TrG5h" value="HandOver" />
         <node concept="3HG_t4" id="6wXJlaqE8uN" role="66U86">
-          <property role="3HG_t5" value="Puts the parcel down at the doorstep." />
+          <property role="1_pRss" value="Puts the parcel down at the doorstep." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8uO" role="66U86">
           <property role="TrG5h" value="parcel" />
@@ -277,8 +278,8 @@
     <node concept="3Z9vzX" id="6wXJlaqE8uT" role="2h0jOs">
       <property role="TrG5h" value="Missions" />
       <node concept="3HG_t4" id="6wXJlaqE8uU" role="3Z9vGx">
-        <property role="3HG_t5" value="A big action is made of smaller ones. Inside an action def, action planFlight : PlanFlight; is a sub-action: one step of the mission, typed by the action def that says what it does. The order in which the sub-actions run is not said here; that is Lesson 4." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A big action is made of smaller ones. Inside an action def, action planFlight : PlanFlight; is a sub-action: one step of the mission, typed by the action def that says what it does. The order in which the sub-actions run is not said here; that is Lesson 4." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8uV" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -301,7 +302,7 @@
       <node concept="66U8D" id="6wXJlaqE8uZ" role="3Z9vGx">
         <property role="TrG5h" value="DeliveryMission" />
         <node concept="3HG_t4" id="6wXJlaqE8v0" role="66U86">
-          <property role="3HG_t5" value="Everything the system does from an order to a parcel at the doorstep." />
+          <property role="1_pRss" value="Everything the system does from an order to a parcel at the doorstep." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8v1" role="66U86">
           <property role="TrG5h" value="order" />
@@ -358,7 +359,7 @@
       <node concept="66U8D" id="6wXJlaqE8vh" role="3Z9vGx">
         <property role="TrG5h" value="InspectArea" />
         <node concept="3HG_t4" id="6wXJlaqE8vi" role="66U86">
-          <property role="3HG_t5" value="A first sketch of an inspection flight. The sub-actions have no action def yet: action takeOff; is enough to say that there is such a step. photograph[1..*] says that there is at least one photo, maybe many." />
+          <property role="1_pRss" value="A first sketch of an inspection flight. The sub-actions have no action def yet: action takeOff; is enough to say that there is such a step. photograph[1..*] says that there is at least one photo, maybe many." />
         </node>
         <node concept="SPUEF" id="6wXJlaqE8vj" role="66U86">
           <property role="TrG5h" value="takeOff" />
@@ -384,7 +385,7 @@
           </node>
         </node>
         <node concept="3HG_t4" id="6wXJlaqE8vq" role="66U86">
-          <property role="3HG_t5" value="An express delivery does everything a delivery mission does, and also tells the customer when the drone takes off. It inherits planFlight, pickUp, fly and handOver and adds one step." />
+          <property role="1_pRss" value="An express delivery does everything a delivery mission does, and also tells the customer when the drone takes off. It inherits planFlight, pickUp, fly and handOver and adds one step." />
         </node>
         <node concept="SPUEF" id="6wXJlaqE8vr" role="66U86">
           <property role="TrG5h" value="notify" />
@@ -397,8 +398,8 @@
     <node concept="3Z9vzX" id="6wXJlaqE8vt" role="2h0jOs">
       <property role="TrG5h" value="DeliveryUseCaseSteps" />
       <node concept="3HG_t4" id="6wXJlaqE8vu" role="3Z9vGx">
-        <property role="3HG_t5" value="In Lesson 2 the use case DeliverParcel said what the goal is, but not what the system does to reach it. An action inside a use case def is one of its steps. Here the whole delivery mission is the step. The use case says why and for whom; the action def DeliveryMission says what is done." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="In Lesson 2 the use case DeliverParcel said what the goal is, but not what the system does to reach it. An action inside a use case def is one of its steps. Here the whole delivery mission is the step. The use case says why and for whom; the action def DeliveryMission says what is done." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8vv" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -421,7 +422,7 @@
       <node concept="66VRQ" id="6wXJlaqE8vz" role="3Z9vGx">
         <property role="TrG5h" value="DeliverParcel" />
         <node concept="3HG_t4" id="6wXJlaqE8v$" role="66U86">
-          <property role="3HG_t5" value="The system flies an ordered parcel to the doorstep given in the order." />
+          <property role="1_pRss" value="The system flies an ordered parcel to the doorstep given in the order." />
         </node>
         <node concept="38pZY" id="6wXJlaqE8v_" role="66U86">
           <property role="TrG5h" value="system" />
@@ -445,7 +446,7 @@
         </node>
         <node concept="38pZS" id="6wXJlaqE8vF" role="66U86">
           <node concept="3HG_t4" id="6wXJlaqE8vG" role="SPUDq">
-            <property role="3HG_t5" value="The parcel is handed over at the doorstep within the promised time window." />
+            <property role="1_pRss" value="The parcel is handed over at the doorstep within the promised time window." />
           </node>
         </node>
         <node concept="SPUEF" id="6wXJlaqE8vH" role="66U86">
@@ -466,8 +467,8 @@
     <node concept="3Z9vzX" id="6wXJlaqE8vL" role="2h0jOs">
       <property role="TrG5h" value="MissionPerformers" />
       <node concept="3HG_t4" id="6wXJlaqE8vM" role="3Z9vGx">
-        <property role="3HG_t5" value="So far nothing says which part does an action. perform says it: perform deliveryMission; in the delivery system means the system carries out the whole mission. Inside it, the drone performs three sub-actions and the ground station one. A path such as deliveryMission.fly names the sub-action fly of this particular mission: each name after a dot is looked up inside the one before it." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="So far nothing says which part does an action. perform says it: perform deliveryMission; in the delivery system means the system carries out the whole mission. Inside it, the drone performs three sub-actions and the ground station one. A path such as deliveryMission.fly names the sub-action fly of this particular mission: each name after a dot is looked up inside the one before it." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8vN" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -599,43 +600,43 @@
     <node concept="3Z9vzX" id="6wXJlaqE8wi" role="2h0jOs">
       <property role="TrG5h" value="InspectionActionsExercise" />
       <node concept="3HG_t4" id="6wXJlaqE8wj" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection service from Lesson 1: the drone flies to a site, takes photos, and the server writes a report from the photos. The items and the parts are given below. Complete the model:&#10;1. Write action defs FlyToSite (in: a site), Photograph (out: an image) and WriteReport (in: one or more images, out: a report).&#10;2. Write an action def TakeImages with in item site and out item report, made of the sub-actions flyToSite, photograph (at least one) and writeReport.&#10;3. Add an action usage inspection : TakeImages and a part usage inspectionSystem : InspectionSystem that performs it. Inside it, the drone performs flying and photographing, and the server performs writing the report." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The inspection service from Lesson 1: the drone flies to a site, takes photos, and the server writes a report from the photos. The items and the parts are given below. Complete the model:&#10;1. Write action defs FlyToSite (in: a site), Photograph (out: an image) and WriteReport (in: one or more images, out: a report).&#10;2. Write an action def TakeImages with in item site and out item report, made of the sub-actions flyToSite, photograph (at least one) and writeReport.&#10;3. Add an action usage inspection : TakeImages and a part usage inspectionSystem : InspectionSystem that performs it. Inside it, the drone performs flying and photographing, and the server performs writing the report." />
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8wk" role="3Z9vGx">
         <property role="TrG5h" value="Site" />
         <node concept="3HG_t4" id="6wXJlaqE8wl" role="3w00ZY">
-          <property role="3HG_t5" value="A roof or a bridge to be inspected." />
+          <property role="1_pRss" value="A roof or a bridge to be inspected." />
         </node>
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8wm" role="3Z9vGx">
         <property role="TrG5h" value="Image" />
         <node concept="3HG_t4" id="6wXJlaqE8wn" role="3w00ZY">
-          <property role="3HG_t5" value="One photo taken by the drone." />
+          <property role="1_pRss" value="One photo taken by the drone." />
         </node>
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8wo" role="3Z9vGx">
         <property role="TrG5h" value="Report" />
         <node concept="3HG_t4" id="6wXJlaqE8wp" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection report for the client." />
+          <property role="1_pRss" value="The inspection report for the client." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8wq" role="3Z9vGx">
         <property role="TrG5h" value="InspectionSystem" />
         <node concept="3HG_t4" id="6wXJlaqE8wr" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection service: drones and the server that writes the reports." />
+          <property role="1_pRss" value="The inspection service: drones and the server that writes the reports." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8ws" role="3Z9vGx">
         <property role="TrG5h" value="InspectionDrone" />
         <node concept="3HG_t4" id="6wXJlaqE8wt" role="3w00ZY">
-          <property role="3HG_t5" value="Flies to the site and takes the photos." />
+          <property role="1_pRss" value="Flies to the site and takes the photos." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8wu" role="3Z9vGx">
         <property role="TrG5h" value="ReportServer" />
         <node concept="3HG_t4" id="6wXJlaqE8wv" role="3w00ZY">
-          <property role="3HG_t5" value="Writes the reports from the photos." />
+          <property role="1_pRss" value="Writes the reports from the photos." />
         </node>
       </node>
     </node>
@@ -645,49 +646,49 @@
     <node concept="3Z9vzX" id="6wXJlaqE8wx" role="2h0jOs">
       <property role="TrG5h" value="InspectionActionsSolution" />
       <node concept="3HG_t4" id="6wXJlaqE8wy" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The multiplicity [1..*] says at least one photo; the order of the steps is still open and comes in Lesson 4." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. The multiplicity [1..*] says at least one photo; the order of the steps is still open and comes in Lesson 4." />
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8wz" role="3Z9vGx">
         <property role="TrG5h" value="Site" />
         <node concept="3HG_t4" id="6wXJlaqE8w$" role="3w00ZY">
-          <property role="3HG_t5" value="A roof or a bridge to be inspected." />
+          <property role="1_pRss" value="A roof or a bridge to be inspected." />
         </node>
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8w_" role="3Z9vGx">
         <property role="TrG5h" value="Image" />
         <node concept="3HG_t4" id="6wXJlaqE8wA" role="3w00ZY">
-          <property role="3HG_t5" value="One photo taken by the drone." />
+          <property role="1_pRss" value="One photo taken by the drone." />
         </node>
       </node>
       <node concept="3w00Z_" id="6wXJlaqE8wB" role="3Z9vGx">
         <property role="TrG5h" value="Report" />
         <node concept="3HG_t4" id="6wXJlaqE8wC" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection report for the client." />
+          <property role="1_pRss" value="The inspection report for the client." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8wD" role="3Z9vGx">
         <property role="TrG5h" value="InspectionSystem" />
         <node concept="3HG_t4" id="6wXJlaqE8wE" role="3w00ZY">
-          <property role="3HG_t5" value="The inspection service: drones and the server that writes the reports." />
+          <property role="1_pRss" value="The inspection service: drones and the server that writes the reports." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8wF" role="3Z9vGx">
         <property role="TrG5h" value="InspectionDrone" />
         <node concept="3HG_t4" id="6wXJlaqE8wG" role="3w00ZY">
-          <property role="3HG_t5" value="Flies to the site and takes the photos." />
+          <property role="1_pRss" value="Flies to the site and takes the photos." />
         </node>
       </node>
       <node concept="3ZUotO" id="6wXJlaqE8wH" role="3Z9vGx">
         <property role="TrG5h" value="ReportServer" />
         <node concept="3HG_t4" id="6wXJlaqE8wI" role="3w00ZY">
-          <property role="3HG_t5" value="Writes the reports from the photos." />
+          <property role="1_pRss" value="Writes the reports from the photos." />
         </node>
       </node>
       <node concept="66U8D" id="6wXJlaqE8wJ" role="3Z9vGx">
         <property role="TrG5h" value="FlyToSite" />
         <node concept="3HG_t4" id="6wXJlaqE8wK" role="66U86">
-          <property role="3HG_t5" value="Flies the drone from the depot to the site." />
+          <property role="1_pRss" value="Flies the drone from the depot to the site." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8wL" role="66U86">
           <property role="TrG5h" value="site" />
@@ -704,7 +705,7 @@
       <node concept="66U8D" id="6wXJlaqE8wP" role="3Z9vGx">
         <property role="TrG5h" value="Photograph" />
         <node concept="3HG_t4" id="6wXJlaqE8wQ" role="66U86">
-          <property role="3HG_t5" value="Takes one photo of the site." />
+          <property role="1_pRss" value="Takes one photo of the site." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8wR" role="66U86">
           <property role="TrG5h" value="image" />
@@ -723,7 +724,7 @@
       <node concept="66U8D" id="6wXJlaqE8wV" role="3Z9vGx">
         <property role="TrG5h" value="WriteReport" />
         <node concept="3HG_t4" id="6wXJlaqE8wW" role="66U86">
-          <property role="3HG_t5" value="Writes the report from all photos of one inspection." />
+          <property role="1_pRss" value="Writes the report from all photos of one inspection." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8wX" role="66U86">
           <property role="TrG5h" value="images" />
@@ -757,7 +758,7 @@
       <node concept="66U8D" id="6wXJlaqE8x6" role="3Z9vGx">
         <property role="TrG5h" value="TakeImages" />
         <node concept="3HG_t4" id="6wXJlaqE8x7" role="66U86">
-          <property role="3HG_t5" value="One inspection, from the site to the report." />
+          <property role="1_pRss" value="One inspection, from the site to the report." />
         </node>
         <node concept="3w00Zz" id="6wXJlaqE8x8" role="66U86">
           <property role="TrG5h" value="site" />

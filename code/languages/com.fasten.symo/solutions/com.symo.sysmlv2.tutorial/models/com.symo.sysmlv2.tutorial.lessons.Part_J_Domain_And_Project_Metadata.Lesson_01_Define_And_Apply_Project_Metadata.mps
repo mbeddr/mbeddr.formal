@@ -2,7 +2,7 @@
 <model ref="r:09751805-42b6-4b78-90e8-7875a16380e0(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_01_Define_And_Apply_Project_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -50,6 +50,9 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472907" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinition" flags="ng" index="1_WVX2" />
       <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
         <property id="6214786105876472920" name="atSign" index="1_WVXh" />
@@ -63,9 +66,7 @@
         <child id="6214786105876472931" name="value" index="1_WVXE" />
         <child id="6214786105876472930" name="feature" index="1_WVXF" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -84,8 +85,8 @@
   <node concept="2h0jOr" id="5GrCtd93ZNK">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="5GrCtd93ZNL" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson J1 - Define and apply project metadata (about 30 minutes)&#10;&#10;Goal: record project review information about model elements using a shared vocabulary.&#10;&#10;Before you start: A3 properties and enumerations, C8 packages, and D3 actions. Part J follows the capstone as an extension track. Each lesson supplies its own model context.&#10;&#10;You will learn:&#10;- define metadata fields using scalar types and a project enumeration&#10;- apply metadata with @ inside the annotated element&#10;- bind field values and select an enumerated value&#10;- use a named metadata usage with explicit about targets&#10;&#10;Time box: 5 minutes for the engineering question and vocabulary, 10 minutes for the worked models, 10 minutes for the exercise, and 5 minutes to compare and explain the solution.&#10;&#10;Roots in this model:&#10;_020_define_the_review_vocabulary - a project metadata definition with typed fields&#10;_030_annotate_the_design - a nested @ annotation on a drone definition&#10;_040_identify_the_targets - one explicit metadata usage about existing design elements&#10;_050_exercise - your turn: review a camera design&#10;_060_exercise_solution - one possible solution&#10;&#10;Next: J2, reuse metadata definitions and restrict where they apply." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson J1 - Define and apply project metadata (about 30 minutes)&#10;&#10;Goal: record project review information about model elements using a shared vocabulary.&#10;&#10;Before you start: A3 properties and enumerations, C8 packages, and D3 actions. Part J follows the capstone as an extension track. Each lesson supplies its own model context.&#10;&#10;You will learn:&#10;- define metadata fields using scalar types and a project enumeration&#10;- apply metadata with @ inside the annotated element&#10;- bind field values and select an enumerated value&#10;- use a named metadata usage with explicit about targets&#10;&#10;Time box: 5 minutes for the engineering question and vocabulary, 10 minutes for the worked models, 10 minutes for the exercise, and 5 minutes to compare and explain the solution.&#10;&#10;Roots in this model:&#10;_020_define_the_review_vocabulary - a project metadata definition with typed fields&#10;_030_annotate_the_design - a nested @ annotation on a drone definition&#10;_040_identify_the_targets - one explicit metadata usage about existing design elements&#10;_050_exercise - your turn: review a camera design&#10;_060_exercise_solution - one possible solution&#10;&#10;Next: J2, reuse metadata definitions and restrict where they apply." />
     </node>
   </node>
   <node concept="2h0jOr" id="5GrCtd93ZNM">
@@ -94,8 +95,8 @@
       <property role="TrG5h" value="ReviewVocabulary" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="5GrCtd93ZNO" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone project needs to record who reviewed a model element, its review status, and whether it is safety relevant. These are facts about the model and its review process. They are different from engineering properties such as battery mass or camera resolution.&#10;&#10;ReviewRecord defines this project vocabulary. reviewer is a String, status uses the project enumeration ReviewStatus, and safetyRelevant is a Boolean. An enumeration gives the team agreed values rather than free text such as &quot;nearly approved&quot;. The three fields belong to a metadata definition; an annotation supplies their values for particular model elements." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The drone project needs to record who reviewed a model element, its review status, and whether it is safety relevant. These are facts about the model and its review process. They are different from engineering properties such as battery mass or camera resolution.&#10;&#10;ReviewRecord defines this project vocabulary. reviewer is a String, status uses the project enumeration ReviewStatus, and safetyRelevant is a Boolean. An enumeration gives the team agreed values rather than free text such as &quot;nearly approved&quot;. The three fields belong to a metadata definition; an annotation supplies their values for particular model elements." />
       </node>
       <node concept="3Z0THl" id="5GrCtd93ZNP" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -169,8 +170,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZOe" role="3Z9vGx">
-        <property role="3HG_t5" value="Read the definition before the examples. Which fields require a quoted string, an enumerated value, and a Boolean literal? ReviewStatus is an ordinary enumeration reused by the metadata definition. ScalarValues supplies String and Boolean. These definitions are public in ReviewVocabulary, so the following roots can import and reuse them." />
         <property role="TrG5h" value="read_the_definition" />
+        <property role="1_pRss" value="Read the definition before the examples. Which fields require a quoted string, an enumerated value, and a Boolean literal? ReviewStatus is an ordinary enumeration reused by the metadata definition. ScalarValues supplies String and Boolean. These definitions are public in ReviewVocabulary, so the following roots can import and reuse them." />
       </node>
     </node>
   </node>
@@ -189,8 +190,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZOk" role="3Z9vGx">
-        <property role="3HG_t5" value="Drone carries an @ReviewRecord annotation inside its body. The containing element is the annotation target: this record is about the Drone definition. The annotation values name the fields declared by ReviewRecord; they do not declare extra attributes on Drone. reviewer = &quot;Mira&quot; is a string value, status = ReviewStatus::reviewed selects an enumeration member, and safetyRelevant = true is a Boolean value.&#10;&#10;The annotation concerns the definition. It does not automatically annotate every usage typed by Drone, and it does not add equipment or change the drone behavior." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Drone carries an @ReviewRecord annotation inside its body. The containing element is the annotation target: this record is about the Drone definition. The annotation values name the fields declared by ReviewRecord; they do not declare extra attributes on Drone. reviewer = &quot;Mira&quot; is a string value, status = ReviewStatus::reviewed selects an enumeration member, and safetyRelevant = true is a Boolean value.&#10;&#10;The annotation concerns the definition. It does not automatically annotate every usage typed by Drone, and it does not add equipment or change the drone behavior." />
       </node>
       <node concept="3ZUotO" id="5GrCtd93ZOl" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
@@ -261,8 +262,8 @@
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZOG" role="3Z9vGx">
-        <property role="3HG_t5" value="Editor practice: open an element body, place the caret on an empty line, type @ and complete the metadata type. Supply the values in the annotation body, using field completion and the worked model as a guide.&#10;&#10;ReviewRecord is deliberately unrestricted in J1. It can describe a part definition or an action definition. J2 will restrict a specialized review record to actions. A recorded status describes a review decision; setting it to approved does not perform a review or supply verification evidence." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Editor practice: open an element body, place the caret on an empty line, type @ and complete the metadata type. Supply the values in the annotation body, using field completion and the worked model as a guide.&#10;&#10;ReviewRecord is deliberately unrestricted in J1. It can describe a part definition or an action definition. J2 will restrict a specialized review record to actions. A recorded status describes a review decision; setting it to approved does not perform a review or supply verification evidence." />
       </node>
     </node>
   </node>
@@ -281,8 +282,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZOM" role="3Z9vGx">
-        <property role="3HG_t5" value="An annotation can also be declared outside its targets. stationAndReleaseReview is a named metadata usage whose about list identifies GroundStation and ReleasePayload in ReviewedDroneDesign. There is one annotation with two targets and one set of values. Naming it makes the review record identifiable; the about list determines which model elements it describes.&#10;&#10;Compare the two forms: the nested @ annotation in _030 obtains its target from containment; the explicit metadata usage here names its targets. Neither form creates another ground station or another action. A multi-target annotation is appropriate only when the same review information applies to all its targets. Use separate annotations when their values differ." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="An annotation can also be declared outside its targets. stationAndReleaseReview is a named metadata usage whose about list identifies GroundStation and ReleasePayload in ReviewedDroneDesign. There is one annotation with two targets and one set of values. Naming it makes the review record identifiable; the about list determines which model elements it describes.&#10;&#10;Compare the two forms: the nested @ annotation in _030 obtains its target from containment; the explicit metadata usage here names its targets. Neither form creates another ground station or another action. A multi-target annotation is appropriate only when the same review information applies to all its targets. Use separate annotations when their values differ." />
       </node>
       <node concept="1_WVX4" id="5GrCtd93ZON" role="3Z9vGx">
         <property role="1_WVXh" value="false" />
@@ -358,8 +359,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZPd" role="3Z9vGx">
-        <property role="3HG_t5" value="Trace the links: metadata type -&gt; ReviewRecord, each field -&gt; its declaration, and each about entry -&gt; an existing model element. The annotation is owned by ExternalReviewRecords, but the two about targets receive the review information. Moving the annotation into another package would not change those explicit targets." />
         <property role="TrG5h" value="trace_the_links" />
+        <property role="1_pRss" value="Trace the links: metadata type -&gt; ReviewRecord, each field -&gt; its declaration, and each about entry -&gt; an existing model element. The annotation is owned by ExternalReviewRecords, but the two about targets receive the review information. Moving the annotation into another package would not change those explicit targets." />
       </node>
     </node>
   </node>
@@ -378,8 +379,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZPj" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). ReviewVocabulary is supplied in _020.&#10;1. Add @ReviewRecord inside Camera. Bind reviewer to &quot;Alex&quot;, status to ReviewStatus::planned, and safetyRelevant to false.&#10;2. In CameraReviewExercise add a named metadata usage controllerReview typed by ReviewRecord. Use about to target CameraController and CaptureImage in this package. Bind reviewer to &quot;Alex&quot;, status to ReviewStatus::reviewed, and safetyRelevant to true.&#10;3. Use completion to select the field declarations and the enumerated values. Compare the result with _030 and _040.&#10;4. Explain why the first annotation has one target and the second has two. Which annotations would need changing if the controller and the action had different reviewers?&#10;&#10;Review: distinguish the metadata definition, a metadata usage, a field value, and an annotated model element." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). ReviewVocabulary is supplied in _020.&#10;1. Add @ReviewRecord inside Camera. Bind reviewer to &quot;Alex&quot;, status to ReviewStatus::planned, and safetyRelevant to false.&#10;2. In CameraReviewExercise add a named metadata usage controllerReview typed by ReviewRecord. Use about to target CameraController and CaptureImage in this package. Bind reviewer to &quot;Alex&quot;, status to ReviewStatus::reviewed, and safetyRelevant to true.&#10;3. Use completion to select the field declarations and the enumerated values. Compare the result with _030 and _040.&#10;4. Explain why the first annotation has one target and the second has two. Which annotations would need changing if the controller and the action had different reviewers?&#10;&#10;Review: distinguish the metadata definition, a metadata usage, a field value, and an annotated model element." />
       </node>
       <node concept="3ZUotO" id="5GrCtd93ZPk" role="3Z9vGx">
         <property role="TrG5h" value="Camera" />
@@ -410,8 +411,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZPs" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. Camera has its own nested review annotation. controllerReview is one named annotation about CameraController and CaptureImage. The first status is planned; the shared controller/action status is reviewed. The records refer to existing definitions and use the common ReviewRecord fields. They do not change the camera structure or execute a review." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. Camera has its own nested review annotation. controllerReview is one named annotation about CameraController and CaptureImage. The first status is planned; the shared controller/action status is reviewed. The records refer to existing definitions and use the common ReviewRecord fields. They do not change the camera structure or execute a review." />
       </node>
       <node concept="3ZUotO" id="5GrCtd93ZPt" role="3Z9vGx">
         <property role="TrG5h" value="Camera" />

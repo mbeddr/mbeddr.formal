@@ -2,7 +2,7 @@
 <model ref="r:9bcdd646-fc9a-4708-aadb-bcea16a50d16(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_02_Use_Cases)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports />
   <registry>
@@ -63,9 +63,10 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -84,8 +85,8 @@
   <node concept="2h0jOr" id="7TWXuyi9eYH">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7TWXuyi9eYI" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 2 - What the system is used for: use cases (about 30 minutes)&#10;Goal: say what the delivery system is for, from the point of view of the people and systems around it, before saying how it works inside.&#10;You will learn:&#10;- a use case def: one goal that actors reach with the system, written once and reused&#10;- subject, actor and objective in a use case: the system it is about, who takes part, and what counts as reaching the goal&#10;- include: a step shared by several use cases is written once, as its own use case, and included where it is needed&#10;- use cases in the context: inside the context, a use case usage says which parts of the context play the subject and the actors&#10;Roots in this model:&#10;_020_context_recap - the system and the external parts from Lesson 1, shortened&#10;_030_use_cases - two use case defs with subject, actors and objective&#10;_040_include - a flight approval step, written once and included by two use cases&#10;_050_use_cases_in_context - the context, with the parts that play the roles of the use cases&#10;_060_exercise - your turn: use cases of the inspection service&#10;_070_exercise_solution - one possible solution&#10;Next lesson: describe the mission as actions." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 2 - What the system is used for: use cases (about 30 minutes)&#10;Goal: say what the delivery system is for, from the point of view of the people and systems around it, before saying how it works inside.&#10;You will learn:&#10;- a use case def: one goal that actors reach with the system, written once and reused&#10;- subject, actor and objective in a use case: the system it is about, who takes part, and what counts as reaching the goal&#10;- include: a step shared by several use cases is written once, as its own use case, and included where it is needed&#10;- use cases in the context: inside the context, a use case usage says which parts of the context play the subject and the actors&#10;Roots in this model:&#10;_020_context_recap - the system and the external parts from Lesson 1, shortened&#10;_030_use_cases - two use case defs with subject, actors and objective&#10;_040_include - a flight approval step, written once and included by two use cases&#10;_050_use_cases_in_context - the context, with the parts that play the roles of the use cases&#10;_060_exercise - your turn: use cases of the inspection service&#10;_070_exercise_solution - one possible solution&#10;Next lesson: describe the mission as actions." />
     </node>
   </node>
   <node concept="2h0jOr" id="7TWXuyi9eYJ">
@@ -93,31 +94,31 @@
     <node concept="3Z9vzX" id="7TWXuyi9eYK" role="2h0jOs">
       <property role="TrG5h" value="DeliveryActors" />
       <node concept="3HG_t4" id="7TWXuyi9eYL" role="3Z9vGx">
-        <property role="3HG_t5" value="The system of interest and the parts around it, from Lesson 1. The ports and connections are left out here: a use case says who takes part and what the goal is, not through which port something passes." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The system of interest and the parts around it, from Lesson 1. The ports and connections are left out here: a use case says who takes part and what the goal is, not through which port something passes." />
       </node>
       <node concept="3ZUotO" id="7TWXuyi9eYM" role="3Z9vGx">
         <property role="TrG5h" value="DeliverySystem" />
         <node concept="3HG_t4" id="7TWXuyi9eYN" role="3w00ZY">
-          <property role="3HG_t5" value="The system of interest: drones, ground station and the software that plans the flights." />
+          <property role="1_pRss" value="The system of interest: drones, ground station and the software that plans the flights." />
         </node>
       </node>
       <node concept="3ZUotO" id="7TWXuyi9eYO" role="3Z9vGx">
         <property role="TrG5h" value="Customer" />
         <node concept="3HG_t4" id="7TWXuyi9eYP" role="3w00ZY">
-          <property role="3HG_t5" value="Orders a parcel and receives it at the doorstep." />
+          <property role="1_pRss" value="Orders a parcel and receives it at the doorstep." />
         </node>
       </node>
       <node concept="3ZUotO" id="7TWXuyi9eYQ" role="3Z9vGx">
         <property role="TrG5h" value="Operator" />
         <node concept="3HG_t4" id="7TWXuyi9eYR" role="3w00ZY">
-          <property role="3HG_t5" value="Supervises the flights from the control room." />
+          <property role="1_pRss" value="Supervises the flights from the control room." />
         </node>
       </node>
       <node concept="3ZUotO" id="7TWXuyi9eYS" role="3Z9vGx">
         <property role="TrG5h" value="AirTrafficService" />
         <node concept="3HG_t4" id="7TWXuyi9eYT" role="3w00ZY">
-          <property role="3HG_t5" value="The external service that approves flight plans in the airspace." />
+          <property role="1_pRss" value="The external service that approves flight plans in the airspace." />
         </node>
       </node>
     </node>
@@ -127,8 +128,8 @@
     <node concept="3Z9vzX" id="7TWXuyi9eYV" role="2h0jOs">
       <property role="TrG5h" value="DeliveryUseCases" />
       <node concept="3HG_t4" id="7TWXuyi9eYW" role="3Z9vGx">
-        <property role="3HG_t5" value="A use case def describes one goal that is reached with the system. Its subject is the system the use case is about; there is exactly one. Its actors are the parties outside the system that take part. Its objective says when the goal counts as reached. The doc of the use case says in one sentence what happens; the steps themselves come in the next lessons, as actions." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A use case def describes one goal that is reached with the system. Its subject is the system the use case is about; there is exactly one. Its actors are the parties outside the system that take part. Its objective says when the goal counts as reached. The doc of the use case says in one sentence what happens; the steps themselves come in the next lessons, as actions." />
       </node>
       <node concept="3Z0THl" id="7TWXuyi9eYX" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -142,7 +143,7 @@
       <node concept="66VRQ" id="7TWXuyi9eYZ" role="3Z9vGx">
         <property role="TrG5h" value="TrackParcel" />
         <node concept="3HG_t4" id="7TWXuyi9eZ0" role="66U86">
-          <property role="3HG_t5" value="The customer follows the delivery of an ordered parcel on the way to the doorstep." />
+          <property role="1_pRss" value="The customer follows the delivery of an ordered parcel on the way to the doorstep." />
         </node>
         <node concept="38pZY" id="7TWXuyi9eZ1" role="66U86">
           <property role="TrG5h" value="system" />
@@ -166,14 +167,14 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9eZ7" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9eZ8" role="SPUDq">
-            <property role="3HG_t5" value="The customer sees the position of the parcel and the expected time of arrival until the parcel is handed over." />
+            <property role="1_pRss" value="The customer sees the position of the parcel and the expected time of arrival until the parcel is handed over." />
           </node>
         </node>
       </node>
       <node concept="66VRQ" id="7TWXuyi9eZ9" role="3Z9vGx">
         <property role="TrG5h" value="SuperviseFlights" />
         <node concept="3HG_t4" id="7TWXuyi9eZa" role="66U86">
-          <property role="3HG_t5" value="The operator watches all drones in flight and steps in when a flight does not go as planned." />
+          <property role="1_pRss" value="The operator watches all drones in flight and steps in when a flight does not go as planned." />
         </node>
         <node concept="38pZY" id="7TWXuyi9eZb" role="66U86">
           <property role="TrG5h" value="system" />
@@ -197,7 +198,7 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9eZh" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9eZi" role="SPUDq">
-            <property role="3HG_t5" value="The operator knows the position and battery state of every drone in flight at any time." />
+            <property role="1_pRss" value="The operator knows the position and battery state of every drone in flight at any time." />
           </node>
         </node>
       </node>
@@ -208,8 +209,8 @@
     <node concept="3Z9vzX" id="7TWXuyi9eZk" role="2h0jOs">
       <property role="TrG5h" value="SharedSteps" />
       <node concept="3HG_t4" id="7TWXuyi9eZl" role="3Z9vGx">
-        <property role="3HG_t5" value="Before any delivery flight, and before any flight that brings a parcel back, the air traffic service must approve the flight plan. Instead of describing this step twice, it is its own use case def, ApproveFlight, and both use cases include it. An include is a use case usage inside another use case: here it has a name (approve) and the use case def it stands for." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Before any delivery flight, and before any flight that brings a parcel back, the air traffic service must approve the flight plan. Instead of describing this step twice, it is its own use case def, ApproveFlight, and both use cases include it. An include is a use case usage inside another use case: here it has a name (approve) and the use case def it stands for." />
       </node>
       <node concept="3Z0THl" id="7TWXuyi9eZm" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -223,7 +224,7 @@
       <node concept="66VRQ" id="7TWXuyi9eZo" role="3Z9vGx">
         <property role="TrG5h" value="ApproveFlight" />
         <node concept="3HG_t4" id="7TWXuyi9eZp" role="66U86">
-          <property role="3HG_t5" value="The system sends the flight plan to the air traffic service and waits for the approval." />
+          <property role="1_pRss" value="The system sends the flight plan to the air traffic service and waits for the approval." />
         </node>
         <node concept="38pZY" id="7TWXuyi9eZq" role="66U86">
           <property role="TrG5h" value="system" />
@@ -247,14 +248,14 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9eZw" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9eZx" role="SPUDq">
-            <property role="3HG_t5" value="The flight plan is approved before the drone takes off." />
+            <property role="1_pRss" value="The flight plan is approved before the drone takes off." />
           </node>
         </node>
       </node>
       <node concept="66VRQ" id="7TWXuyi9eZy" role="3Z9vGx">
         <property role="TrG5h" value="DeliverParcel" />
         <node concept="3HG_t4" id="7TWXuyi9eZz" role="66U86">
-          <property role="3HG_t5" value="The system flies an ordered parcel to the doorstep given in the order." />
+          <property role="1_pRss" value="The system flies an ordered parcel to the doorstep given in the order." />
         </node>
         <node concept="38pZY" id="7TWXuyi9eZ$" role="66U86">
           <property role="TrG5h" value="system" />
@@ -288,7 +289,7 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9eZH" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9eZI" role="SPUDq">
-            <property role="3HG_t5" value="The parcel is handed over at the doorstep within the promised time window." />
+            <property role="1_pRss" value="The parcel is handed over at the doorstep within the promised time window." />
           </node>
         </node>
         <node concept="3v7bcS" id="7TWXuyi9eZJ" role="66U86">
@@ -305,7 +306,7 @@
       <node concept="66VRQ" id="7TWXuyi9eZM" role="3Z9vGx">
         <property role="TrG5h" value="ReturnParcel" />
         <node concept="3HG_t4" id="7TWXuyi9eZN" role="66U86">
-          <property role="3HG_t5" value="The system picks up a parcel the customer sends back and flies it to the depot." />
+          <property role="1_pRss" value="The system picks up a parcel the customer sends back and flies it to the depot." />
         </node>
         <node concept="38pZY" id="7TWXuyi9eZO" role="66U86">
           <property role="TrG5h" value="system" />
@@ -339,7 +340,7 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9eZX" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9eZY" role="SPUDq">
-            <property role="3HG_t5" value="The returned parcel arrives at the depot on the day it is picked up." />
+            <property role="1_pRss" value="The returned parcel arrives at the depot on the day it is picked up." />
           </node>
         </node>
         <node concept="3v7bcS" id="7TWXuyi9eZZ" role="66U86">
@@ -360,8 +361,8 @@
     <node concept="3Z9vzX" id="7TWXuyi9f03" role="2h0jOs">
       <property role="TrG5h" value="DeliveryOperations" />
       <node concept="3HG_t4" id="7TWXuyi9f04" role="3Z9vGx">
-        <property role="3HG_t5" value="The use case defs say which roles take part: a subject and some actors. In the context, a use case usage fills these roles with real parts. subject :&gt;&gt; system = deliverySystem reads: the subject of this use case is the part deliverySystem of the context. The role names (system, customer) and the part names (deliverySystem, recipient) are different on purpose: a role says what someone does in the use case, a part says who it is in the context." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The use case defs say which roles take part: a subject and some actors. In the context, a use case usage fills these roles with real parts. subject :&gt;&gt; system = deliverySystem reads: the subject of this use case is the part deliverySystem of the context. The role names (system, customer) and the part names (deliverySystem, recipient) are different on purpose: a role says what someone does in the use case, a part says who it is in the context." />
       </node>
       <node concept="3Z0THl" id="7TWXuyi9f05" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -660,8 +661,8 @@
     <node concept="3Z9vzX" id="7TWXuyi9f1d" role="2h0jOs">
       <property role="TrG5h" value="InspectionUseCasesExercise" />
       <node concept="3HG_t4" id="7TWXuyi9f1e" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection service from Lesson 1: a client books an inspection of a roof or a bridge, the drone takes the photos, and a pilot flies training flights to keep the licence. The system, the client and the pilot are given below, and so is the context. Complete the model:&#10;1. Write a use case def BookInspection: the client books an inspection for a site and a date. Give it a subject, an actor and an objective.&#10;2. Before any inspection flight, the system checks wind and rain at the site. Write this step once, as a use case def CheckFlightConditions with only a subject.&#10;3. Write use case defs InspectSite (actors: client and pilot) and FlyTrainingFlight (actor: pilot). Both include CheckFlightConditions.&#10;4. In InspectionContext, add a use case usage inspect : InspectSite and say which parts play the subject and the actors." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The inspection service from Lesson 1: a client books an inspection of a roof or a bridge, the drone takes the photos, and a pilot flies training flights to keep the licence. The system, the client and the pilot are given below, and so is the context. Complete the model:&#10;1. Write a use case def BookInspection: the client books an inspection for a site and a date. Give it a subject, an actor and an objective.&#10;2. Before any inspection flight, the system checks wind and rain at the site. Write this step once, as a use case def CheckFlightConditions with only a subject.&#10;3. Write use case defs InspectSite (actors: client and pilot) and FlyTrainingFlight (actor: pilot). Both include CheckFlightConditions.&#10;4. In InspectionContext, add a use case usage inspect : InspectSite and say which parts play the subject and the actors." />
       </node>
       <node concept="3ZUotO" id="7TWXuyi9f1f" role="3Z9vGx">
         <property role="TrG5h" value="InspectionSystem" />
@@ -712,8 +713,8 @@
     <node concept="3Z9vzX" id="7TWXuyi9f1t" role="2h0jOs">
       <property role="TrG5h" value="InspectionUseCasesSolution" />
       <node concept="3HG_t4" id="7TWXuyi9f1u" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. CheckFlightConditions has no actor: the system checks the conditions on its own." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. CheckFlightConditions has no actor: the system checks the conditions on its own." />
       </node>
       <node concept="3ZUotO" id="7TWXuyi9f1v" role="3Z9vGx">
         <property role="TrG5h" value="InspectionSystem" />
@@ -727,7 +728,7 @@
       <node concept="66VRQ" id="7TWXuyi9f1y" role="3Z9vGx">
         <property role="TrG5h" value="BookInspection" />
         <node concept="3HG_t4" id="7TWXuyi9f1z" role="66U86">
-          <property role="3HG_t5" value="The client books an inspection for a site and a date." />
+          <property role="1_pRss" value="The client books an inspection for a site and a date." />
         </node>
         <node concept="38pZY" id="7TWXuyi9f1$" role="66U86">
           <property role="TrG5h" value="system" />
@@ -751,14 +752,14 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9f1E" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9f1F" role="SPUDq">
-            <property role="3HG_t5" value="The client gets a confirmed date for the inspection." />
+            <property role="1_pRss" value="The client gets a confirmed date for the inspection." />
           </node>
         </node>
       </node>
       <node concept="66VRQ" id="7TWXuyi9f1G" role="3Z9vGx">
         <property role="TrG5h" value="CheckFlightConditions" />
         <node concept="3HG_t4" id="7TWXuyi9f1H" role="66U86">
-          <property role="3HG_t5" value="The system checks wind and rain at the site before the drone takes off." />
+          <property role="1_pRss" value="The system checks wind and rain at the site before the drone takes off." />
         </node>
         <node concept="38pZY" id="7TWXuyi9f1I" role="66U86">
           <property role="TrG5h" value="system" />
@@ -772,14 +773,14 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9f1L" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9f1M" role="SPUDq">
-            <property role="3HG_t5" value="The drone takes off only when wind and rain are within its limits." />
+            <property role="1_pRss" value="The drone takes off only when wind and rain are within its limits." />
           </node>
         </node>
       </node>
       <node concept="66VRQ" id="7TWXuyi9f1N" role="3Z9vGx">
         <property role="TrG5h" value="InspectSite" />
         <node concept="3HG_t4" id="7TWXuyi9f1O" role="66U86">
-          <property role="3HG_t5" value="The drone flies over the site and takes the photos the client ordered." />
+          <property role="1_pRss" value="The drone flies over the site and takes the photos the client ordered." />
         </node>
         <node concept="38pZY" id="7TWXuyi9f1P" role="66U86">
           <property role="TrG5h" value="system" />
@@ -813,7 +814,7 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9f1Y" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9f1Z" role="SPUDq">
-            <property role="3HG_t5" value="The client has the photos of the whole site." />
+            <property role="1_pRss" value="The client has the photos of the whole site." />
           </node>
         </node>
         <node concept="3v7bcS" id="7TWXuyi9f20" role="66U86">
@@ -830,7 +831,7 @@
       <node concept="66VRQ" id="7TWXuyi9f23" role="3Z9vGx">
         <property role="TrG5h" value="FlyTrainingFlight" />
         <node concept="3HG_t4" id="7TWXuyi9f24" role="66U86">
-          <property role="3HG_t5" value="The pilot flies the drone by hand over the training ground." />
+          <property role="1_pRss" value="The pilot flies the drone by hand over the training ground." />
         </node>
         <node concept="38pZY" id="7TWXuyi9f25" role="66U86">
           <property role="TrG5h" value="system" />
@@ -854,7 +855,7 @@
         </node>
         <node concept="38pZS" id="7TWXuyi9f2b" role="66U86">
           <node concept="3HG_t4" id="7TWXuyi9f2c" role="SPUDq">
-            <property role="3HG_t5" value="The pilot completes the training programme of the month." />
+            <property role="1_pRss" value="The pilot completes the training programme of the month." />
           </node>
         </node>
         <node concept="3v7bcS" id="7TWXuyi9f2d" role="66U86">

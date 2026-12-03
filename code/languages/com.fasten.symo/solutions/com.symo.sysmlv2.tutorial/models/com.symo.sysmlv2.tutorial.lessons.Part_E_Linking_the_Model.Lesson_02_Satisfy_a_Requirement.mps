@@ -2,7 +2,7 @@
 <model ref="r:283f07df-19ce-4879-9828-572c67cdce45(com.symo.sysmlv2.tutorial.lessons.Part_E_Linking_the_Model.Lesson_02_Satisfy_a_Requirement)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -96,12 +96,13 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -121,8 +122,8 @@
   <node concept="2h0jOr" id="QOfrfCNP6">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="QOfrfCNP7" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 2 - Show that a part satisfies a requirement (about 30 minutes)&#10;Goal: record which part of the design is meant to meet which requirement, so that every requirement has a responsible part.&#10;You will learn:&#10;- satisfy: the statement 'this part meets that requirement', read as 'satisfy requirement by part'&#10;- the requirement is a requirement usage from Part B; the part is its subject, the thing the requirement talks about&#10;- inside a part, satisfy without by: the enclosing part is the subject&#10;- assert not satisfy: record that a part is known not to meet a requirement&#10;- satisfy requirement: give the statement a name and a project value for a limit of the requirement&#10;- a satisfy statement is a claim in the model; checking the claim is a later step&#10;Roots in this model:&#10;_020_drone_requirements - the drone and two requirements about it&#10;_030_satisfy - the drone satisfies both requirements&#10;_040_satisfy_forms - satisfy inside a part, and assert not satisfy&#10;_050_named_satisfy - a named satisfy with a project value&#10;_060_exercise - your turn: the inspection drone&#10;_070_exercise_solution - one possible solution&#10;Next lesson: see the curriculum." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 2 - Show that a part satisfies a requirement (about 30 minutes)&#10;Goal: record which part of the design is meant to meet which requirement, so that every requirement has a responsible part.&#10;You will learn:&#10;- satisfy: the statement 'this part meets that requirement', read as 'satisfy requirement by part'&#10;- the requirement is a requirement usage from Part B; the part is its subject, the thing the requirement talks about&#10;- inside a part, satisfy without by: the enclosing part is the subject&#10;- assert not satisfy: record that a part is known not to meet a requirement&#10;- satisfy requirement: give the statement a name and a project value for a limit of the requirement&#10;- a satisfy statement is a claim in the model; checking the claim is a later step&#10;Roots in this model:&#10;_020_drone_requirements - the drone and two requirements about it&#10;_030_satisfy - the drone satisfies both requirements&#10;_040_satisfy_forms - satisfy inside a part, and assert not satisfy&#10;_050_named_satisfy - a named satisfy with a project value&#10;_060_exercise - your turn: the inspection drone&#10;_070_exercise_solution - one possible solution&#10;Next lesson: see the curriculum." />
     </node>
   </node>
   <node concept="2h0jOr" id="QOfrfCNP8">
@@ -148,8 +149,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrfCNPe" role="3Z9vGx">
-        <property role="3HG_t5" value="The starting point: a drone with measurable properties, and two requirements about it, written as in Part B. Each requirement definition has a subject, the drone it talks about. The requirement usages at the end are the project's concrete requirements: these are what a design has to satisfy." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The starting point: a drone with measurable properties, and two requirements about it, written as in Part B. Each requirement definition has a subject, the drone it talks about. The requirement usages at the end are the project's concrete requirements: these are what a design has to satisfy." />
       </node>
       <node concept="3ZUotO" id="QOfrfCNPf" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
@@ -157,7 +158,7 @@
       <node concept="3ZUotO" id="QOfrfCNPg" role="3Z9vGx">
         <property role="TrG5h" value="Drone" />
         <node concept="3HG_t4" id="QOfrfCNPh" role="3w00ZY">
-          <property role="3HG_t5" value="The subject of the requirements." />
+          <property role="1_pRss" value="The subject of the requirements." />
         </node>
         <node concept="8EhU9" id="QOfrfCNPi" role="3w00ZY">
           <property role="TrG5h" value="mass" />
@@ -200,7 +201,7 @@
         <property role="TrG5h" value="MaxTakeOffMass" />
         <property role="6zCXJ" value="R1" />
         <node concept="3HG_t4" id="QOfrfCNPs" role="66U86">
-          <property role="3HG_t5" value="The take-off mass of the drone shall not exceed 2.5 kg." />
+          <property role="1_pRss" value="The take-off mass of the drone shall not exceed 2.5 kg." />
         </node>
         <node concept="38pZY" id="QOfrfCNPt" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -277,7 +278,7 @@
         <property role="TrG5h" value="MinFlightTime" />
         <property role="6zCXJ" value="R2" />
         <node concept="3HG_t4" id="QOfrfCNPB" role="66U86">
-          <property role="3HG_t5" value="The drone shall fly for at least 25 minutes." />
+          <property role="1_pRss" value="The drone shall fly for at least 25 minutes." />
         </node>
         <node concept="38pZY" id="QOfrfCNPC" role="66U86">
           <property role="TrG5h" value="drone" />
@@ -377,8 +378,8 @@
     <node concept="3Z9vzX" id="QOfrfCNPS" role="2h0jOs">
       <property role="TrG5h" value="DroneSatisfaction" />
       <node concept="3HG_t4" id="QOfrfCNPT" role="3Z9vGx">
-        <property role="3HG_t5" value="A requirement says what must hold; a design says what the system is. The satisfy statement joins the two: it names a requirement and the part that has to meet it. The part takes the place of the requirement's subject, so drone.mass in MaxTakeOffMass means the mass of this drone. The statement is written in the part that owns the drone, here the delivery system." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A requirement says what must hold; a design says what the system is. The satisfy statement joins the two: it names a requirement and the part that has to meet it. The part takes the place of the requirement's subject, so drone.mass in MaxTakeOffMass means the mass of this drone. The statement is written in the part that owns the drone, here the delivery system." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNPU" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -446,8 +447,8 @@
     <node concept="3Z9vzX" id="QOfrfCNQ7" role="2h0jOs">
       <property role="TrG5h" value="SatisfyForms" />
       <node concept="3HG_t4" id="QOfrfCNQ8" role="3Z9vGx">
-        <property role="3HG_t5" value="Two more forms. Inside a part, satisfy without by says that this part meets the requirement: the enclosing part is the subject. Assert not satisfy records the opposite: the experimental drone is known to be too heavy, and the model says so openly instead of leaving it out." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Two more forms. Inside a part, satisfy without by says that this part meets the requirement: the enclosing part is the subject. Assert not satisfy records the opposite: the experimental drone is known to be too heavy, and the model says so openly instead of leaving it out." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNQ9" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -517,8 +518,8 @@
     <node concept="3Z9vzX" id="QOfrfCNQo" role="2h0jOs">
       <property role="TrG5h" value="NamedSatisfy" />
       <node concept="3HG_t4" id="QOfrfCNQp" role="3Z9vGx">
-        <property role="3HG_t5" value="The short form refers to a requirement usage that exists already. The long form, satisfy requirement, declares a new requirement usage of a requirement definition at the place where it is satisfied. It gets a name, so that it can be referred to, and its body can give a project value to a limit of the definition: here the heavy-lift variant is allowed 4 kg instead of 2.5 kg. The definition stays unchanged." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The short form refers to a requirement usage that exists already. The long form, satisfy requirement, declares a new requirement usage of a requirement definition at the place where it is satisfied. It gets a name, so that it can be referred to, and its body can give a project value to a limit of the definition: here the heavy-lift variant is allowed 4 kg instead of 2.5 kg. The definition stays unchanged." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNQq" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -611,8 +612,8 @@
     <node concept="3Z9vzX" id="QOfrfCNQG" role="2h0jOs">
       <property role="TrG5h" value="SatisfyExercise" />
       <node concept="3HG_t4" id="QOfrfCNQH" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). The inspection drone carries a camera. The requirement definitions and the requirement usages are given. Complete the InspectionSystem:&#10;1. Say that the drone satisfies cameraMassReq.&#10;2. Say that the camera of the drone satisfies exposureReq. The subject is the path drone.camera.&#10;3. The prototype is known to be too heavy: record that it does not satisfy cameraMassReq, with assert not satisfy." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The inspection drone carries a camera. The requirement definitions and the requirement usages are given. Complete the InspectionSystem:&#10;1. Say that the drone satisfies cameraMassReq.&#10;2. Say that the camera of the drone satisfies exposureReq. The subject is the path drone.camera.&#10;3. The prototype is known to be too heavy: record that it does not satisfy cameraMassReq, with assert not satisfy." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNQI" role="3Z9vGx">
         <property role="3d8W_J" value="true" />
@@ -892,8 +893,8 @@
     <node concept="3Z9vzX" id="QOfrfCNRy" role="2h0jOs">
       <property role="TrG5h" value="SatisfySolution" />
       <node concept="3HG_t4" id="QOfrfCNRz" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. The subject of a satisfy statement is given with by, as a part or as a path to a part: the first statement names the drone, the second the camera inside it, which is the subject of MaxExposureTime. The last statement records that the prototype does not meet the mass requirement." />
         <property role="TrG5h" value="solution" />
+        <property role="1_pRss" value="One possible solution. The subject of a satisfy statement is given with by, as a part or as a path to a part: the first statement names the drone, the second the camera inside it, which is the subject of MaxExposureTime. The last statement records that the prototype does not meet the mass requirement." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNR$" role="3Z9vGx">
         <property role="3d8W_J" value="true" />

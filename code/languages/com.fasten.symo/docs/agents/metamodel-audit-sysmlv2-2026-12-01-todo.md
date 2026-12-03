@@ -509,8 +509,14 @@ Node counts are from the audit snapshot and indicate migration cost.
 - [ ] **D24 — End cross features are not features.**
   - `SysMLv2EndCrossFeature` (`BaseConcept`) stands in for the owned cross feature or `ownedCrossSubsetting`.
 - [ ] **D25 — Documentation does not specialize Comment.**
-  - `SysMLv2Documentation` should be a subconcept of `SysMLv2Comment`.
-  - Neither is an `ISysMLv2Member`, so visibility on a comment member is lost.
+  - [x] ~~`SysMLv2Documentation` should be a subconcept of `SysMLv2Comment`.~~ Done 2026-12-03:
+    Documentation extends Comment and inherits `body`, `locale` and the 7 interfaces. Its own `body`/`locale`
+    and its behavior root are gone. The migration `DocumentationInheritsCommentText` (language version 17→18)
+    moves stored values onto the Comment properties. Comment's `about` and `bare` are deliberately hidden in the
+    Documentation editor and textgen, because the spec's `doc` grammar has neither. Pinned (mutation-checked) by
+    `_230.testDocumentationIsComment`.
+  - [ ] Neither is an `ISysMLv2Member`, so visibility on a comment member is lost. Still open: this needs a
+    structure change plus an editor visibility prefix, textgen and importer support.
 - [x] **D26 — Deprecated legacy remains in the baselan.** Closed 2026-12-03: the baselan structure
   model has no deprecated concepts or links left.
   - [x] ~~`SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).~~

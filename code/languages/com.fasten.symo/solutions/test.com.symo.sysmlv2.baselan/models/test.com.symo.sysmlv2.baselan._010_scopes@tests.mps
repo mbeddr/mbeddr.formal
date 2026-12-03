@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem" version="5" />
@@ -431,9 +431,7 @@
       </concept>
       <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
       </concept>
@@ -1941,8 +1939,8 @@
             <property role="TrG5h" value="ExcludedComment" />
           </node>
           <node concept="3HG_t4" id="6ohPCO2tF8K" role="3Z9vGx">
-            <property role="3HG_t5" value="scope fixture" />
             <property role="TrG5h" value="ExcludedDocumentation" />
+            <property role="1_pRss" value="scope fixture" />
           </node>
           <node concept="1_z1V1" id="6ohPCO2tF8L" role="3Z9vGx">
             <property role="1_z1V0" value="scope fixture" />
@@ -13374,6 +13372,56 @@
                 <node concept="chp4Y" id="2yFW2a9wn3t" role="cj9EA">
                   <ref role="cht4Q" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="2yFW2acxDJj" role="1SL9yI">
+      <property role="TrG5h" value="testDocumentationIsComment" />
+      <node concept="3cqZAl" id="2yFW2acxDJk" role="3clF45" />
+      <node concept="3clFbS" id="2yFW2acxGb6" role="3clF47">
+        <node concept="3cpWs8" id="2yFW2acxGb7" role="3cqZAp">
+          <node concept="3cpWsn" id="2yFW2acxGb8" role="3cpWs9">
+            <property role="TrG5h" value="documentation" />
+            <node concept="3Tqbb2" id="2yFW2acxGb9" role="1tU5fm" />
+            <node concept="2ShNRf" id="2yFW2acxGba" role="33vP2m">
+              <node concept="3zrR0B" id="2yFW2acxGbb" role="2ShVmc">
+                <node concept="3Tqbb2" id="2yFW2acxGbc" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:3kx1GVo$P6a" resolve="SysMLv2Documentation" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2yFW2acxGbd" role="3cqZAp">
+          <node concept="1PaTwC" id="2yFW2acxGbh" role="1aUNEU">
+            <node concept="3oM_SD" id="2yFW2acxGbj" role="1PaTwD">
+              <property role="3oM_SC" value="KerML" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2acxGbk" role="1PaTwD">
+              <property role="3oM_SC" value="Annotations:" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2acxGbl" role="1PaTwD">
+              <property role="3oM_SC" value="Documentation" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2acxGbm" role="1PaTwD">
+              <property role="3oM_SC" value="specializes" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2acxGbn" role="1PaTwD">
+              <property role="3oM_SC" value="Comment." />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="2yFW2acxGbo" role="3cqZAp">
+          <node concept="2OqwBi" id="2yFW2acxGbp" role="1gVkn0">
+            <node concept="37vLTw" id="2yFW2acxGbq" role="2Oq$k0">
+              <ref role="3cqZAo" node="2yFW2acxGb8" resolve="documentation" />
+            </node>
+            <node concept="1mIQ4w" id="2yFW2acxGbr" role="2OqNvi">
+              <node concept="chp4Y" id="2yFW2acxGbs" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
               </node>
             </node>
           </node>

@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
@@ -473,6 +473,9 @@
       <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
         <child id="5477295978641539419" name="target" index="1WAobR" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472907" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinition" flags="ng" index="1_WVX2" />
       <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
         <property id="6214786105876472920" name="atSign" index="1_WVXh" />
@@ -498,9 +501,7 @@
       </concept>
       <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
       </concept>
@@ -1766,7 +1767,7 @@
             <property role="TrG5h" value="Holder" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="3HG_t4" id="1AVz0_bK$9e" role="3w00ZY">
-              <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.17.4 and 8.3.18.6: action and state definitions are Behaviors; a state may use an ordinary action or a function." />
+              <property role="1_pRss" value="SysML 2.0 Part 1 8.3.17.4 and 8.3.18.6: action and state definitions are Behaviors; a state may use an ordinary action or a function." />
             </node>
             <node concept="SPUEF" id="1AVz0_bK$9f" role="3w00ZY">
               <property role="TrG5h" value="PlainActionBehavior" />
@@ -1869,7 +1870,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="1AVz0_bK$a1" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.19.3: calculations require Functions; Predicates are Functions, while ordinary Behaviors are not necessarily Functions." />
+              <property role="1_pRss" value="8.3.19.3: calculations require Functions; Predicates are Functions, while ordinary Behaviors are not necessarily Functions." />
             </node>
             <node concept="SPUE$" id="1AVz0_bK$a2" role="3w00ZY">
               <property role="TrG5h" value="calcFunction" />
@@ -1930,7 +1931,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="1AVz0_bK$as" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.20.4 and 8.3.21.4/.9, 8.3.26.9: constraint, requirement, concern and viewpoint typings use their corresponding semantic kinds." />
+              <property role="1_pRss" value="8.3.20.4 and 8.3.21.4/.9, 8.3.26.9: constraint, requirement, concern and viewpoint typings use their corresponding semantic kinds." />
             </node>
             <node concept="SPUE_" id="1AVz0_bK$at" role="3w00ZY">
               <property role="TrG5h" value="goodConstraint" />
@@ -2049,7 +2050,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="1AVz0_bK$bh" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.22.3, 8.3.23.3, 8.3.24.4 and 8.3.25.4: cases require Cases; analysis/use-case narrow the type. Verification caseDefinition is inherited (verificationCaseDefinition subsets it)." />
+              <property role="1_pRss" value="8.3.22.3, 8.3.23.3, 8.3.24.4 and 8.3.25.4: cases require Cases; analysis/use-case narrow the type. Verification caseDefinition is inherited (verificationCaseDefinition subsets it)." />
             </node>
             <node concept="SPUEJ" id="1AVz0_bK$bi" role="3w00ZY">
               <property role="TrG5h" value="goodCase" />
@@ -2297,7 +2298,7 @@
             <property role="TrG5h" value="Holder" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="3HG_t4" id="1AVz0_bK$cC" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.10.3 and 8.3.11.3: items and parts permit Structure co-types. No explicit typing is required when it can be inherited or implicit." />
+              <property role="1_pRss" value="8.3.10.3 and 8.3.11.3: items and parts permit Structure co-types. No explicit typing is required when it can be inherited or implicit." />
             </node>
             <node concept="3w00Zz" id="1AVz0_bK$cD" role="3w00ZY">
               <property role="TrG5h" value="itemStructure" />
@@ -2358,7 +2359,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="1AVz0_bK$cZ" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.14.3 and 8.3.15.3: interfaces and allocations require their own definition kinds; interfaces permit multiple types." />
+              <property role="1_pRss" value="8.3.14.3 and 8.3.15.3: interfaces and allocations require their own definition kinds; interfaces permit multiple types." />
             </node>
             <node concept="2gGTnd" id="1AVz0_bK$d0" role="3w00ZY">
               <property role="TrG5h" value="interfaceTypes" />
@@ -2491,7 +2492,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="1AVz0_bK$dL" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.27.3: metadata requires a Metaclass; ordinary Item/Part definitions are insufficient." />
+              <property role="1_pRss" value="8.3.27.3: metadata requires a Metaclass; ordinary Item/Part definitions are insufficient." />
             </node>
             <node concept="1_WVX4" id="1AVz0_bK$dM" role="3w00ZY">
               <property role="TrG5h" value="metadataType" />
@@ -2541,7 +2542,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="1AVz0_bK$e4" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.26.6/.11: rendering/view redefine the PartDefinition subset, permitting non-Part Structure co-types." />
+              <property role="1_pRss" value="8.3.26.6/.11: rendering/view redefine the PartDefinition subset, permitting non-Part Structure co-types." />
             </node>
             <node concept="2cjfNH" id="1AVz0_bK$e5" role="3w00ZY">
               <property role="TrG5h" value="goodView" />
@@ -2616,7 +2617,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="1AVz0_bK$ex" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.7.3, 8.3.12.6 and 8.3.16.3: attribute, port and flow typing categories remain distinct." />
+              <property role="1_pRss" value="8.3.7.3, 8.3.12.6 and 8.3.16.3: attribute, port and flow typing categories remain distinct." />
             </node>
             <node concept="8EhU9" id="1AVz0_bK$ey" role="3w00ZY">
               <property role="TrG5h" value="goodAttribute" />
@@ -3043,7 +3044,7 @@
             <property role="TrG5h" value="Holder" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="3HG_t4" id="1AVz0_c9MZw" role="3w00ZY">
-              <property role="3HG_t5" value="8.3.19.3, 8.3.20.4, 8.3.21, 8.3.22-25, 8.3.26 and 8.3.27.3: these usage kinds have a semantic upper bound of one; types are distinct classifier identities." />
+              <property role="1_pRss" value="8.3.19.3, 8.3.20.4, 8.3.21, 8.3.22-25, 8.3.26 and 8.3.27.3: these usage kinds have a semantic upper bound of one; types are distinct classifier identities." />
             </node>
             <node concept="SPUE$" id="1AVz0_c9MZx" role="3w00ZY">
               <property role="TrG5h" value="tooManyCalculation" />
@@ -3924,7 +3925,7 @@
             <property role="TrG5h" value="Holder" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="3HG_t4" id="1AVz0_c9N5l" role="3w00ZY">
-              <property role="3HG_t5" value="Usage typing does not replace definition specialization rules (8.3.5): broader semantic supertypes remain valid in definition specializes roles." />
+              <property role="1_pRss" value="Usage typing does not replace definition specialization rules (8.3.5): broader semantic supertypes remain valid in definition specializes roles." />
             </node>
           </node>
         </node>
@@ -5467,7 +5468,7 @@
             <property role="TrG5h" value="EnumA" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="3HG_t4" id="1AVz0_c$a54" role="8EhVZ">
-              <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.8.3: enumeration usages have a single EnumerationDefinition; enumerated values can obtain their type implicitly from their containing enumeration." />
+              <property role="1_pRss" value="SysML 2.0 Part 1 8.3.8.3: enumeration usages have a single EnumerationDefinition; enumerated values can obtain their type implicitly from their containing enumeration." />
             </node>
             <node concept="0AGBM" id="1AVz0_c$a55" role="8EhVZ">
               <property role="TrG5h" value="implicit" />
@@ -5551,7 +5552,7 @@
           <property role="TrG5h" value="members" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3HG_t4" id="1AVz0_dB7Rp" role="3Z9vGx">
-            <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.21.2/.5/.7/.11/.12, 8.3.22.4 and 8.3.24.2: actors and stakeholders are parts; subjects are usages; objectives and verification members are requirements. These roles are inherited by specialized owner families. Multiple actors, stakeholders and verification memberships are permitted." />
+            <property role="1_pRss" value="SysML 2.0 Part 1 8.3.21.2/.5/.7/.11/.12, 8.3.22.4 and 8.3.24.2: actors and stakeholders are parts; subjects are usages; objectives and verification members are requirements. These roles are inherited by specialized owner families. Multiple actors, stakeholders and verification memberships are permitted." />
           </node>
           <node concept="66VRr" id="1AVz0_dB7Rq" role="3Z9vGx">
             <property role="TrG5h" value="RequirementDefinitionOwner" />
@@ -6046,7 +6047,7 @@
           <property role="TrG5h" value="members" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3HG_t4" id="1AVz0_dB7Tl" role="3Z9vGx">
-            <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.21.2/.7/.11/.12, 8.3.22.4 and 8.3.24.2: membership placement is determined by its immediate owning type and membership role. A verify member belongs to an objective requirement, not directly to a case or an ordinary requirement." />
+            <property role="1_pRss" value="SysML 2.0 Part 1 8.3.21.2/.7/.11/.12, 8.3.22.4 and 8.3.24.2: membership placement is determined by its immediate owning type and membership role. A verify member belongs to an objective requirement, not directly to a case or an ordinary requirement." />
           </node>
           <node concept="3ZUotO" id="1AVz0_dB7Tm" role="3Z9vGx">
             <property role="TrG5h" value="InvalidSubject" />
@@ -6251,7 +6252,7 @@
           <property role="TrG5h" value="members" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3HG_t4" id="1AVz0_dB7Up" role="3Z9vGx">
-            <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.21.8/.9 and 8.3.22.2/.3: at most one subject, and at most one objective in a case. 8.3.21.7 and 8.3.22.4: required/assumed constraint members and objectives are composite. Nested owners have independent membership collections; membership counts are unrelated to feature multiplicity." />
+            <property role="1_pRss" value="SysML 2.0 Part 1 8.3.21.8/.9 and 8.3.22.2/.3: at most one subject, and at most one objective in a case. 8.3.21.7 and 8.3.22.4: required/assumed constraint members and objectives are composite. Nested owners have independent membership collections; membership counts are unrelated to feature multiplicity." />
           </node>
           <node concept="66VRr" id="1AVz0_dB7Uq" role="3Z9vGx">
             <property role="TrG5h" value="DuplicateSubjectsRequirement" />
@@ -7940,7 +7941,7 @@
           <property role="TrG5h" value="P" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3HG_t4" id="1AVz0_e2g08" role="3Z9vGx">
-            <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.21.2/.12 and 8.3.11.3: actors and stakeholders are PartUsages, permitting structural co-types and inherited/implicit typing, while DataTypes are incompatible. This checks the real reified type references through the owner-specific typing policy." />
+            <property role="1_pRss" value="SysML 2.0 Part 1 8.3.21.2/.12 and 8.3.11.3: actors and stakeholders are PartUsages, permitting structural co-types and inherited/implicit typing, while DataTypes are incompatible. This checks the real reified type references through the owner-specific typing policy." />
           </node>
           <node concept="3ZUotO" id="1AVz0_e2g09" role="3Z9vGx">
             <property role="TrG5h" value="Person" />
@@ -8079,7 +8080,7 @@
           <property role="TrG5h" value="P" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3HG_t4" id="61dxE2knBLp" role="3Z9vGx">
-            <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.17.14, 8.3.18.2, 8.3.25.2, 8.3.21.5/.7/.10 and 8.3.24.2: role-specific final usage kinds, local sibling scope and inherited action ancestry. Unknown text is a warning; a reified incompatible usage is an error." />
+            <property role="1_pRss" value="SysML 2.0 Part 1 8.3.17.14, 8.3.18.2, 8.3.25.2, 8.3.21.5/.7/.10 and 8.3.24.2: role-specific final usage kinds, local sibling scope and inherited action ancestry. Unknown text is a warning; a reified incompatible usage is an error." />
           </node>
           <node concept="3ZUotO" id="61dxE2knBLq" role="3Z9vGx">
             <property role="TrG5h" value="Holder" />
@@ -9956,7 +9957,7 @@
           <property role="TrG5h" value="P" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3HG_t4" id="61dxE2knLiL" role="3Z9vGx">
-            <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.17.14, 8.3.18.2, 8.3.25.2, 8.3.21.5/.7/.10 and 8.3.24.2: role-specific final usage kinds, local sibling scope and inherited action ancestry. Unknown text is a warning; a reified incompatible usage is an error." />
+            <property role="1_pRss" value="SysML 2.0 Part 1 8.3.17.14, 8.3.18.2, 8.3.25.2, 8.3.21.5/.7/.10 and 8.3.24.2: role-specific final usage kinds, local sibling scope and inherited action ancestry. Unknown text is a warning; a reified incompatible usage is an error." />
           </node>
           <node concept="3ZUotO" id="61dxE2knLiM" role="3Z9vGx">
             <property role="TrG5h" value="Holder" />
@@ -10191,7 +10192,7 @@
           <property role="TrG5h" value="P" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="3HG_t4" id="61dxE2knLjO" role="3Z9vGx">
-            <property role="3HG_t5" value="SysML 2.0 Part 1 8.3.17.14, 8.3.18.2, 8.3.25.2, 8.3.21.5/.7/.10 and 8.3.24.2: role-specific final usage kinds, local sibling scope and inherited action ancestry. Unknown text is a warning; a reified incompatible usage is an error." />
+            <property role="1_pRss" value="SysML 2.0 Part 1 8.3.17.14, 8.3.18.2, 8.3.25.2, 8.3.21.5/.7/.10 and 8.3.24.2: role-specific final usage kinds, local sibling scope and inherited action ancestry. Unknown text is a warning; a reified incompatible usage is an error." />
           </node>
           <node concept="3ZUotO" id="61dxE2knLjP" role="3Z9vGx">
             <property role="TrG5h" value="Holder" />
@@ -15578,13 +15579,13 @@
           <node concept="3w00Z_" id="dFZSsfs2U0" role="3Z9vGx">
             <property role="TrG5h" value="M" />
             <node concept="3HG_t4" id="dFZSsfs2U1" role="3w00ZY">
-              <property role="3HG_t5" value="c" />
+              <property role="1_pRss" value="c" />
             </node>
           </node>
           <node concept="3xZtmp" id="dFZSsfs2U2" role="3Z9vGx">
             <property role="TrG5h" value="P" />
             <node concept="3HG_t4" id="dFZSsfs2U3" role="3xZtmj">
-              <property role="3HG_t5" value="p" />
+              <property role="1_pRss" value="p" />
             </node>
             <node concept="3w00Zz" id="dFZSsfs2U4" role="3xZtmj">
               <property role="TrG5h" value="m" />
@@ -15601,7 +15602,7 @@
           <node concept="3xZtmp" id="dFZSsfs2U9" role="3Z9vGx">
             <property role="TrG5h" value="Q" />
             <node concept="3HG_t4" id="dFZSsfs2Ua" role="3xZtmj">
-              <property role="3HG_t5" value="p" />
+              <property role="1_pRss" value="p" />
             </node>
             <node concept="3w00Zz" id="dFZSsfs2Ub" role="3xZtmj">
               <property role="TrG5h" value="m" />
@@ -15618,7 +15619,7 @@
           <node concept="3xZtmp" id="dFZSsfs2Ug" role="3Z9vGx">
             <property role="TrG5h" value="Neutral" />
             <node concept="3HG_t4" id="dFZSsfs2Uh" role="3xZtmj">
-              <property role="3HG_t5" value="p" />
+              <property role="1_pRss" value="p" />
             </node>
           </node>
           <node concept="3ZUotO" id="dFZSsfs2Ui" role="3Z9vGx">
@@ -15957,13 +15958,13 @@
           <node concept="3w00Z_" id="dFZSskVUCv" role="3Z9vGx">
             <property role="TrG5h" value="M" />
             <node concept="3HG_t4" id="dFZSskVUCw" role="3w00ZY">
-              <property role="3HG_t5" value="c" />
+              <property role="1_pRss" value="c" />
             </node>
           </node>
           <node concept="3xZtmp" id="dFZSskVUCx" role="3Z9vGx">
             <property role="TrG5h" value="TelemetryPort" />
             <node concept="3HG_t4" id="dFZSskVUCy" role="3xZtmj">
-              <property role="3HG_t5" value="p" />
+              <property role="1_pRss" value="p" />
             </node>
             <node concept="3w00Zz" id="dFZSskVUCz" role="3xZtmj">
               <property role="TrG5h" value="data" />
@@ -16261,13 +16262,13 @@
           <node concept="3w00Z_" id="6p3MfvnzVEq" role="3Z9vGx">
             <property role="TrG5h" value="M" />
             <node concept="3HG_t4" id="6p3MfvnzVEr" role="3w00ZY">
-              <property role="3HG_t5" value="c" />
+              <property role="1_pRss" value="c" />
             </node>
           </node>
           <node concept="3xZtmp" id="6p3MfvnzVEs" role="3Z9vGx">
             <property role="TrG5h" value="BasePort" />
             <node concept="3HG_t4" id="6p3MfvnzVEt" role="3xZtmj">
-              <property role="3HG_t5" value="b" />
+              <property role="1_pRss" value="b" />
             </node>
           </node>
           <node concept="3xZtmp" id="6p3MfvnzVEu" role="3Z9vGx">
@@ -18002,13 +18003,13 @@
           <node concept="3ZUotO" id="44cY$cBABzG" role="3Z9vGx">
             <property role="TrG5h" value="Hardware" />
             <node concept="3HG_t4" id="44cY$cBABzH" role="3w00ZY">
-              <property role="3HG_t5" value="h" />
+              <property role="1_pRss" value="h" />
             </node>
           </node>
           <node concept="3ZUotO" id="44cY$cBABzI" role="3Z9vGx">
             <property role="TrG5h" value="Software" />
             <node concept="3HG_t4" id="44cY$cBABzJ" role="3w00ZY">
-              <property role="3HG_t5" value="s" />
+              <property role="1_pRss" value="s" />
             </node>
           </node>
           <node concept="3ZUotO" id="44cY$cBABzK" role="3Z9vGx">
@@ -18021,7 +18022,7 @@
               </node>
             </node>
             <node concept="3HG_t4" id="44cY$cBABzO" role="3w00ZY">
-              <property role="3HG_t5" value="g" />
+              <property role="1_pRss" value="g" />
             </node>
           </node>
           <node concept="66VQu" id="44cY$cBABzP" role="3Z9vGx">
@@ -18241,7 +18242,7 @@
           <node concept="3w00Z_" id="44cY$cBCDms" role="3Z9vGx">
             <property role="TrG5h" value="Parcel" />
             <node concept="3HG_t4" id="44cY$cBCDmt" role="3w00ZY">
-              <property role="3HG_t5" value="p" />
+              <property role="1_pRss" value="p" />
             </node>
           </node>
           <node concept="66U8D" id="44cY$cBCDmu" role="3Z9vGx">
@@ -18409,7 +18410,7 @@
           <node concept="3w00Z_" id="QOfr93sJM" role="3Z9vGx">
             <property role="TrG5h" value="M" />
             <node concept="3HG_t4" id="QOfr93sJN" role="3w00ZY">
-              <property role="3HG_t5" value="c" />
+              <property role="1_pRss" value="c" />
             </node>
           </node>
           <node concept="3ZUotO" id="QOfr93sJO" role="3Z9vGx">

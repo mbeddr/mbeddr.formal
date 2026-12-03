@@ -2,7 +2,7 @@
 <model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -111,12 +111,13 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -138,8 +139,8 @@
     <node concept="3Z9vzX" id="QOfrm8z8h" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrm8z8i" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 1 of Part I, the capstone: add a new payload to the drone, from requirement to architecture. The earlier parts taught one idea each. Here you use several of them together on one small change: the customer wants a camera on the survey drone. You start from the requirement, give the camera a part definition, put it into the drone, connect it to the avionics, and say which part satisfies the requirement. Then you do the same for a gimbal on your own. Roots: _020_starting_point, _030_camera_requirement, _040_camera_architecture, _050_satisfy_the_requirement, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
         <property role="TrG5h" value="scope" />
+        <property role="1_pRss" value="Lesson 1 of Part I, the capstone: add a new payload to the drone, from requirement to architecture. The earlier parts taught one idea each. Here you use several of them together on one small change: the customer wants a camera on the survey drone. You start from the requirement, give the camera a part definition, put it into the drone, connect it to the avionics, and say which part satisfies the requirement. Then you do the same for a gimbal on your own. Roots: _020_starting_point, _030_camera_requirement, _040_camera_architecture, _050_satisfy_the_requirement, _060_exercise and _070_exercise_solution. Time: about 30 minutes." />
       </node>
     </node>
   </node>
@@ -166,8 +167,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8z8p" role="3Z9vGx">
-        <property role="3HG_t5" value="The drone as it is today. The avionics board already has a port videoIn that accepts video frames: the port definition VideoPort says that a camera sends frames, and videoIn is its conjugate, written ~VideoPort, because the avionics receives what the camera sends. Nothing sends video yet. The drone has a mass and the avionics is one of its parts." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The drone as it is today. The avionics board already has a port videoIn that accepts video frames: the port definition VideoPort says that a camera sends frames, and videoIn is its conjugate, written ~VideoPort, because the avionics receives what the camera sends. Nothing sends video yet. The drone has a mass and the avionics is one of its parts." />
       </node>
       <node concept="3w00Z_" id="QOfrm8z8q" role="3Z9vGx">
         <property role="TrG5h" value="VideoFrame" />
@@ -254,8 +255,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8z8L" role="3Z9vGx">
-        <property role="3HG_t5" value="The change starts with a requirement, as in Part B. The customer wants a camera on board, and the camera must be light enough not to spoil the flight time. The part definition Camera only says that a camera has a mass. The requirement definition CameraMass limits that mass to 0.4 kg, and the requirement usage cameraMassReq is the instance that the rest of the model will point at." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The change starts with a requirement, as in Part B. The customer wants a camera on board, and the camera must be light enough not to spoil the flight time. The part definition Camera only says that a camera has a mass. The requirement definition CameraMass limits that mass to 0.4 kg, and the requirement usage cameraMassReq is the instance that the rest of the model will point at." />
       </node>
       <node concept="3ZUotO" id="QOfrm8z8M" role="3Z9vGx">
         <property role="TrG5h" value="Camera" />
@@ -377,8 +378,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8z99" role="3Z9vGx">
-        <property role="3HG_t5" value="Now the architecture, as in Part C. CameraModule is a kind of Camera: it specializes Camera, gives the mass a value of 0.35 kg, and adds the port videoOut typed by VideoPort, so it sends the frames that the avionics expects. SurveyDroneWithCamera is a kind of Drone with one more part, the camera. The connection videoLink joins the camera port to the avionics port. The avionics comes from the general Drone, so it does not have to be declared again." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Now the architecture, as in Part C. CameraModule is a kind of Camera: it specializes Camera, gives the mass a value of 0.35 kg, and adds the port videoOut typed by VideoPort, so it sends the frames that the avionics expects. SurveyDroneWithCamera is a kind of Drone with one more part, the camera. The connection videoLink joins the camera port to the avionics port. The avionics comes from the general Drone, so it does not have to be declared again." />
       </node>
       <node concept="3ZUotO" id="QOfrm8z9a" role="3Z9vGx">
         <property role="TrG5h" value="CameraModule" />
@@ -502,8 +503,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8z9E" role="3Z9vGx">
-        <property role="3HG_t5" value="The last link, as in Part E: the requirement is satisfied by a part. The part def Program holds the drone that is being built. satisfy cameraMassReq by drone.camera says that the camera of this drone meets the camera mass requirement, so the requirement, the camera and the drone are connected in the model. The check that the value really is within 0.4 kg is a verification case, as in Part G." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The last link, as in Part E: the requirement is satisfied by a part. The part def Program holds the drone that is being built. satisfy cameraMassReq by drone.camera says that the camera of this drone meets the camera mass requirement, so the requirement, the camera and the drone are connected in the model. The check that the value really is within 0.4 kg is a verification case, as in Part G." />
       </node>
       <node concept="3ZUotO" id="QOfrm8z9F" role="3Z9vGx">
         <property role="TrG5h" value="Program" />
@@ -566,8 +567,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8z9U" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: add a gimbal to the drone. The drone, its avionics and the port definition ControlPort are given: the avionics has a port gimbalControl, the conjugate of ControlPort, that accepts commands for a gimbal. 1. Write a part definition Gimbal with a mass and the requirement definition GimbalMass with a subject typed by Gimbal and a constraint that the mass is at most 0.2 kg. Add the requirement usage gimbalMassReq. 2. Write a part definition StabilizedGimbal that specializes Gimbal, with mass 0.18 kg and a port control typed by ControlPort. 3. Write the part definition StabilizedDrone that specializes Drone, adds a part gimbal typed by StabilizedGimbal, and connects the gimbal port control to avionics.gimbalControl. 4. Write the part definition GimbalProgram with a part drone typed by StabilizedDrone and a satisfy of gimbalMassReq by drone.gimbal." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: add a gimbal to the drone. The drone, its avionics and the port definition ControlPort are given: the avionics has a port gimbalControl, the conjugate of ControlPort, that accepts commands for a gimbal. 1. Write a part definition Gimbal with a mass and the requirement definition GimbalMass with a subject typed by Gimbal and a constraint that the mass is at most 0.2 kg. Add the requirement usage gimbalMassReq. 2. Write a part definition StabilizedGimbal that specializes Gimbal, with mass 0.18 kg and a port control typed by ControlPort. 3. Write the part definition StabilizedDrone that specializes Drone, adds a part gimbal typed by StabilizedGimbal, and connects the gimbal port control to avionics.gimbalControl. 4. Write the part definition GimbalProgram with a part drone typed by StabilizedDrone and a satisfy of gimbalMassReq by drone.gimbal." />
       </node>
       <node concept="3w00Z_" id="QOfrm8z9V" role="3Z9vGx">
         <property role="TrG5h" value="GimbalCommand" />

@@ -2,7 +2,7 @@
 <model ref="r:ea5f8043-5dd9-44e2-a354-c73f4848a7c7(com.symo.sysmlv2.tutorial.lessons.Part_F_Analysis.Lesson_03_Compare_Two_Designs)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -83,15 +83,16 @@
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk" />
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3651006263577037340" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReturnParameterMember" flags="ng" index="1B_F36">
         <child id="3651006263577037341" name="member" index="1B_F37" />
       </concept>
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
@@ -112,8 +113,8 @@
     <node concept="3Z9vzX" id="QOfrkkvYc" role="2h0jOs">
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrkkvYd" role="3Z9vGx">
-        <property role="3HG_t5" value="Lesson 3 of Part F: comparing two designs. Lesson 1 computed a value and Lesson 2 checked it against a budget. A real decision compares alternatives: which of two drone designs is better for the mission? In SysML v2 this is an analysis case. An analysis case definition says what is analysed (its subject), why (its objective) and what it produces (its result), and an analysis case usage runs it for concrete designs. In this lesson you describe two designs, define a MassComparison analysis, and run it for the two designs. Then you write a range comparison on your own. Roots: _020_two_designs, _030_analysis_def, _040_analysis_usage, _050_second_analysis, _060_exercise and _070_exercise_solution. Time: about 30 minutes.&#10;&#10;Next: F4 selects available motors, checks all/any conditions, maps power samples and totals the result." />
         <property role="TrG5h" value="scope" />
+        <property role="1_pRss" value="Lesson 3 of Part F: comparing two designs. Lesson 1 computed a value and Lesson 2 checked it against a budget. A real decision compares alternatives: which of two drone designs is better for the mission? In SysML v2 this is an analysis case. An analysis case definition says what is analysed (its subject), why (its objective) and what it produces (its result), and an analysis case usage runs it for concrete designs. In this lesson you describe two designs, define a MassComparison analysis, and run it for the two designs. Then you write a range comparison on your own. Roots: _020_two_designs, _030_analysis_def, _040_analysis_usage, _050_second_analysis, _060_exercise and _070_exercise_solution. Time: about 30 minutes.&#10;&#10;Next: F4 selects available motors, checks all/any conditions, maps power samples and totals the result." />
       </node>
     </node>
   </node>
@@ -140,8 +141,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvYk" role="3Z9vGx">
-        <property role="3HG_t5" value="Two competing designs of the same kind of drone. DroneDesign says what we want to compare: the take-off mass and the range. The survey design is light and flies far, the heavy lift design carries more but does not get far. Their values come from the earlier lessons of this part (a calculation of the mass, a calculation of the range) and are written down here as plain values to keep the focus on the comparison." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Two competing designs of the same kind of drone. DroneDesign says what we want to compare: the take-off mass and the range. The survey design is light and flies far, the heavy lift design carries more but does not get far. Their values come from the earlier lessons of this part (a calculation of the mass, a calculation of the range) and are written down here as plain values to keep the focus on the comparison." />
       </node>
       <node concept="3ZUotO" id="QOfrkkvYl" role="3Z9vGx">
         <property role="TrG5h" value="DroneDesign" />
@@ -326,8 +327,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvYQ" role="3Z9vGx">
-        <property role="3HG_t5" value="An analysis case definition is a calculation with a purpose. Its subject is the design under study, the candidate. A second in parameter, the reference, is the design it is compared with. The objective states what the analysis is for. The return parameter is the result: here the mass the candidate saves against the reference. A positive result means the candidate is lighter. Like a calculation definition, it knows nothing about concrete drones." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="An analysis case definition is a calculation with a purpose. Its subject is the design under study, the candidate. A second in parameter, the reference, is the design it is compared with. The objective states what the analysis is for. The return parameter is the result: here the mass the candidate saves against the reference. A positive result means the candidate is lighter. Like a calculation definition, it knows nothing about concrete drones." />
       </node>
       <node concept="66VRU" id="QOfrkkvYR" role="3Z9vGx">
         <property role="TrG5h" value="MassComparison" />
@@ -356,7 +357,7 @@
         <node concept="38pZS" id="QOfrkkvYZ" role="66U86">
           <property role="TrG5h" value="massObjective" />
           <node concept="3HG_t4" id="QOfrkkvZ0" role="SPUDq">
-            <property role="3HG_t5" value="Find out how much lighter the candidate is than the reference." />
+            <property role="1_pRss" value="Find out how much lighter the candidate is than the reference." />
           </node>
         </node>
         <node concept="1B_F36" id="3aEYHDlLnlq" role="66U86">
@@ -457,8 +458,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvZf" role="3Z9vGx">
-        <property role="3HG_t5" value="An analysis case usage runs the analysis for concrete designs. It is typed by MassComparison, its subject is bound to the survey design and its reference to the heavy lift design. The result is read like the result of a calculation: massStudy.massSaving. The study owns the designs it compares, so the model keeps designs, analysis and result together." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="An analysis case usage runs the analysis for concrete designs. It is typed by MassComparison, its subject is bound to the survey design and its reference to the heavy lift design. The result is read like the result of a calculation: massStudy.massSaving. The study owns the designs it compares, so the model keeps designs, analysis and result together." />
       </node>
       <node concept="3ZUotO" id="QOfrkkvZg" role="3Z9vGx">
         <property role="TrG5h" value="DesignStudy" />
@@ -599,8 +600,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvZM" role="3Z9vGx">
-        <property role="3HG_t5" value="The same analysis definition can be run again with the roles swapped. The result then has the opposite sign: the heavy lift design is not lighter than the survey design, it needs more mass, so the saving is negative. The definition stays the same, only the bound designs change. That is the point of separating the analysis from its use." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="The same analysis definition can be run again with the roles swapped. The result then has the opposite sign: the heavy lift design is not lighter than the survey design, it needs more mass, so the saving is negative. The definition stays the same, only the bound designs change. That is the point of separating the analysis from its use." />
       </node>
       <node concept="3ZUotO" id="QOfrkkvZN" role="3Z9vGx">
         <property role="TrG5h" value="ReverseStudy" />
@@ -692,8 +693,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkw0b" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise: compare the range of the two designs. Write an analysis case definition RangeComparison with the subject candidate, an in parameter reference (both typed by DroneDesign), an objective that says what the analysis is for, and the return parameter rangeGain, the extra range the candidate has over the reference: candidate.range minus reference.range. Then run it in DesignStudy as an analysis usage rangeStudy for the survey design against the heavy lift design." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise: compare the range of the two designs. Write an analysis case definition RangeComparison with the subject candidate, an in parameter reference (both typed by DroneDesign), an objective that says what the analysis is for, and the return parameter rangeGain, the extra range the candidate has over the reference: candidate.range minus reference.range. Then run it in DesignStudy as an analysis usage rangeStudy for the survey design against the heavy lift design." />
       </node>
       <node concept="3ZUotO" id="QOfrkkw0c" role="3Z9vGx">
         <property role="TrG5h" value="DroneDesign" />
@@ -892,8 +893,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkw0M" role="3Z9vGx">
-        <property role="3HG_t5" value="Solution. The definition has the same shape as MassComparison: a subject, a reference, an objective and a result. The usage binds the survey design as candidate. The extra range of the survey design is positive, 13 km." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Solution. The definition has the same shape as MassComparison: a subject, a reference, an objective and a result. The usage binds the survey design as candidate. The extra range of the survey design is positive, 13 km." />
       </node>
       <node concept="3ZUotO" id="QOfrkkw0N" role="3Z9vGx">
         <property role="TrG5h" value="DroneDesign" />
@@ -1071,7 +1072,7 @@
         <node concept="38pZS" id="QOfrkkw1k" role="66U86">
           <property role="TrG5h" value="rangeObjective" />
           <node concept="3HG_t4" id="QOfrkkw1l" role="SPUDq">
-            <property role="3HG_t5" value="Find out how much farther the candidate flies than the reference." />
+            <property role="1_pRss" value="Find out how much farther the candidate flies than the reference." />
           </node>
         </node>
         <node concept="1B_F36" id="3aEYHDlLnls" role="66U86">

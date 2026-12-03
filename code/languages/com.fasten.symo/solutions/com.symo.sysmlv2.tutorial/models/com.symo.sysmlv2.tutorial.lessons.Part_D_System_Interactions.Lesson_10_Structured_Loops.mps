@@ -2,7 +2,7 @@
 <model ref="r:2d02d26a-a4ba-4918-9685-e1750595c42f(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_10_Structured_Loops)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="17" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="18" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -108,6 +108,9 @@
       <concept id="7140692429570900090" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureDirection" flags="ng" index="3xZtmk">
         <property id="7140692429570900105" name="kind" index="3xZtlB" />
       </concept>
+      <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
+        <property id="6214786105868823573" name="body" index="1_pRss" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
@@ -118,9 +121,7 @@
         <property id="6900243352872429223" name="isExplicitAction" index="1Ctb1y" />
       </concept>
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
-      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4">
-        <property id="3828348643708195211" name="body" index="3HG_t5" />
-      </concept>
+      <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -135,8 +136,8 @@
   <node concept="2h0jOr" id="5Z2_GkYrOxj">
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="5Z2_GkYrOxk" role="2h0jOs">
-      <property role="3HG_t5" value="Lesson 10 - Structured loops (about 30 minutes)&#10;&#10;Goal: repeat drone behavior over a collection or until a changing condition is satisfied.&#10;&#10;Before you start: C1 parts and references, A3 properties, D3 actions, D4 successions and D9 initialization and assignment. This lesson repeats the small definitions it needs.&#10;&#10;You will learn:&#10;- for introduces a body-local variable whose type can follow the iterable&#10;- a loop action and its contained body action have distinct roles; the body may have a name and parameters&#10;- while checks its condition before each body occurrence and can execute zero times&#10;- loop ... until checks after the body and executes at least once&#10;- ordered assignments make progress toward termination; a retry limit does not create a timeout&#10;&#10;Time box: 3 minutes for the problem, 12 minutes for the three worked models, 10 minutes for the combined exercise and 5 minutes for tracing and review. All three loop forms and the exercise are required.&#10;&#10;Roots in this model:&#10;_020_inspect_each_motor - for, inferred variable type and a named body&#10;_030_retry_the_radio_link - a pre-test loop with a retry limit&#10;_040_calibrate_until_ready - a post-test loop with a changing condition&#10;_050_exercise - complete a drone ground-check sequence&#10;_060_exercise_solution - one solution and manual traces&#10;&#10;Next lesson: D11, timing and timeout behavior." />
       <property role="TrG5h" value="scope" />
+      <property role="1_pRss" value="Lesson 10 - Structured loops (about 30 minutes)&#10;&#10;Goal: repeat drone behavior over a collection or until a changing condition is satisfied.&#10;&#10;Before you start: C1 parts and references, A3 properties, D3 actions, D4 successions and D9 initialization and assignment. This lesson repeats the small definitions it needs.&#10;&#10;You will learn:&#10;- for introduces a body-local variable whose type can follow the iterable&#10;- a loop action and its contained body action have distinct roles; the body may have a name and parameters&#10;- while checks its condition before each body occurrence and can execute zero times&#10;- loop ... until checks after the body and executes at least once&#10;- ordered assignments make progress toward termination; a retry limit does not create a timeout&#10;&#10;Time box: 3 minutes for the problem, 12 minutes for the three worked models, 10 minutes for the combined exercise and 5 minutes for tracing and review. All three loop forms and the exercise are required.&#10;&#10;Roots in this model:&#10;_020_inspect_each_motor - for, inferred variable type and a named body&#10;_030_retry_the_radio_link - a pre-test loop with a retry limit&#10;_040_calibrate_until_ready - a post-test loop with a changing condition&#10;_050_exercise - complete a drone ground-check sequence&#10;_060_exercise_solution - one solution and manual traces&#10;&#10;Next lesson: D11, timing and timeout behavior." />
     </node>
   </node>
   <node concept="2h0jOr" id="5Z2_GkYrOxl">
@@ -144,8 +145,8 @@
     <node concept="3Z9vzX" id="5Z2_GkYrOxm" role="2h0jOs">
       <property role="TrG5h" value="MotorInspectionLoops" />
       <node concept="3HG_t4" id="5Z2_GkYrOxn" role="3Z9vGx">
-        <property role="3HG_t5" value="Before take-off, inspect the four motors of a drone. inspectAll is the for-loop action. Its contained action inspectMotor is the body, performed once for each motor in motors. The output observedRpm records the current motor speed; it is a parameter of that body occurrence, not a single report containing every motor result.&#10;&#10;The declaration for motor in motors introduces motor only inside inspectMotor. Its Motor type follows the declared type of motors, so motor.rpm can resolve without repeating : Motor. You may write for motor : Motor in motors explicitly; that annotation describes the variable type and does not filter the collection. Motor is a definition, motors is a collection role, and motor is the current value, not a new composed motor." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="Before take-off, inspect the four motors of a drone. inspectAll is the for-loop action. Its contained action inspectMotor is the body, performed once for each motor in motors. The output observedRpm records the current motor speed; it is a parameter of that body occurrence, not a single report containing every motor result.&#10;&#10;The declaration for motor in motors introduces motor only inside inspectMotor. Its Motor type follows the declared type of motors, so motor.rpm can resolve without repeating : Motor. You may write for motor : Motor in motors explicitly; that annotation describes the variable type and does not filter the collection. Motor is a definition, motors is a collection role, and motor is the current value, not a new composed motor." />
       </node>
       <node concept="3ZUotO" id="5Z2_GkYrOxo" role="3Z9vGx">
         <property role="TrG5h" value="Motor" />
@@ -280,8 +281,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5Z2_GkYrOy$" role="3Z9vGx">
-        <property role="3HG_t5" value="Read the for header and the named body separately. Naming inspectMotor makes the repeated work visible; its out parameter is declared in that body. inspectAll completes after its iteration work, and the enclosing succession then reaches done. A named body may also use a reusable action definition as its type, following the action-typing pattern from D3.&#10;&#10;Review: identify the collection, loop variable, loop action, body action and output parameter. motor is unavailable in a sibling action after inspectAll. An empty collection gives no body occurrences. This model does not choose a physical inspection order for the four motor positions. Trace one occurrence by supplying a current motor with rpm = 1200; observedRpm is 1200 for that occurrence." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Read the for header and the named body separately. Naming inspectMotor makes the repeated work visible; its out parameter is declared in that body. inspectAll completes after its iteration work, and the enclosing succession then reaches done. A named body may also use a reusable action definition as its type, following the action-typing pattern from D3.&#10;&#10;Review: identify the collection, loop variable, loop action, body action and output parameter. motor is unavailable in a sibling action after inspectAll. An empty collection gives no body occurrences. This model does not choose a physical inspection order for the four motor positions. Trace one occurrence by supplying a current motor with rpm = 1200; observedRpm is 1200 for that occurrence." />
       </node>
     </node>
   </node>
@@ -290,14 +291,14 @@
     <node concept="3Z9vzX" id="5Z2_GkYrOyA" role="2h0jOs">
       <property role="TrG5h" value="RadioRetryLoops" />
       <node concept="3HG_t4" id="5Z2_GkYrOyB" role="3Z9vGx">
-        <property role="3HG_t5" value="A drone tries to establish its radio link before take-off. attempts and linkReady belong to the Radio occurrence and have initial values; their assignments persist across loop iterations. Each TryHandshake occurrence finishes one bounded attempt and returns its Boolean outcome. It encapsulates the protocol and its timeout; simply placing a blocking accept in a loop would not make reception time out.&#10;&#10;while checks attempts &lt; 3 and not linkReady before the first attempt and again after each completed body. tryOnce orders attempt, recordOutcome and countAttempt. Even an unsuccessful attempt increments attempts, so the loop has a maximum of three body occurrences. The entire body must finish before the next condition test." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A drone tries to establish its radio link before take-off. attempts and linkReady belong to the Radio occurrence and have initial values; their assignments persist across loop iterations. Each TryHandshake occurrence finishes one bounded attempt and returns its Boolean outcome. It encapsulates the protocol and its timeout; simply placing a blocking accept in a loop would not make reception time out.&#10;&#10;while checks attempts &lt; 3 and not linkReady before the first attempt and again after each completed body. tryOnce orders attempt, recordOutcome and countAttempt. Even an unsuccessful attempt increments attempts, so the loop has a maximum of three body occurrences. The entire body must finish before the next condition test." />
       </node>
       <node concept="66U8D" id="5Z2_GkYrOyC" role="3Z9vGx">
         <property role="TrG5h" value="TryHandshake" />
         <node concept="3HG_t4" id="5Z2_GkYrOyD" role="66U86">
-          <property role="3HG_t5" value="One bounded radio-handshake attempt. Return acknowledged = true if an acknowledgement arrives within the attempt window; otherwise return false. This action abstracts sending, timeout detection and receiving. Its internal protocol is outside this lesson." />
           <property role="TrG5h" value="contract" />
+          <property role="1_pRss" value="One bounded radio-handshake attempt. Return acknowledged = true if an acknowledgement arrives within the attempt window; otherwise return false. This action abstracts sending, timeout detection and receiving. Its internal protocol is outside this lesson." />
         </node>
         <node concept="35c6Nh" id="5Z2_GkYrOyE" role="66U86">
           <property role="1Bdp3X" value="true" />
@@ -578,8 +579,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5Z2_GkYrO_k" role="3Z9vGx">
-        <property role="3HG_t5" value="Trace outcomes false, true: begin at (attempts, linkReady) = (0, false), then (1, false), then (2, true); the loop stops before a third attempt. Three false outcomes stop at (3, false). Completion of the loop therefore does not guarantee an established link; a following decision should handle success or failure before flight is allowed. If linkReady is already true, there are zero attempts.&#10;&#10;These initial values apply when the Radio occurrence starts, not whenever connectAtStartup is called. A policy that starts a fresh retry budget on each invocation must explicitly reset attempts at entry. The lesson traces one startup operation by hand; no radio or behavioral execution is performed by the tutorial." />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Trace outcomes false, true: begin at (attempts, linkReady) = (0, false), then (1, false), then (2, true); the loop stops before a third attempt. Three false outcomes stop at (3, false). Completion of the loop therefore does not guarantee an established link; a following decision should handle success or failure before flight is allowed. If linkReady is already true, there are zero attempts.&#10;&#10;These initial values apply when the Radio occurrence starts, not whenever connectAtStartup is called. A policy that starts a fresh retry budget on each invocation must explicitly reset attempts at entry. The lesson traces one startup operation by hand; no radio or behavioral execution is performed by the tutorial." />
       </node>
     </node>
   </node>
@@ -588,8 +589,8 @@
     <node concept="3Z9vzX" id="5Z2_GkYrO_m" role="2h0jOs">
       <property role="TrG5h" value="CalibrationLoops" />
       <node concept="3HG_t4" id="5Z2_GkYrO_n" role="3Z9vGx">
-        <property role="3HG_t5" value="A drone sensor performs at least one offset correction before it is accepted for use. residualError and allowedError are dimensionless normalized magnitudes, so they are Real values without physical units. For this worked trace, each correction halves the remaining error. allowedError is a fixed bound value; residualError is initialized and then assigned new values.&#10;&#10;loop ... until uses a postcondition: perform correctOffset, then test residualError &lt;= allowedError. The body repeats while that condition is false. Contrast while: its condition is a continuation condition checked before the body. Do not copy the same Boolean expression unchanged between the two forms." />
         <property role="TrG5h" value="intro" />
+        <property role="1_pRss" value="A drone sensor performs at least one offset correction before it is accepted for use. residualError and allowedError are dimensionless normalized magnitudes, so they are Real values without physical units. For this worked trace, each correction halves the remaining error. allowedError is a fixed bound value; residualError is initialized and then assigned new values.&#10;&#10;loop ... until uses a postcondition: perform correctOffset, then test residualError &lt;= allowedError. The body repeats while that condition is false. Contrast while: its condition is a continuation condition checked before the body. Do not copy the same Boolean expression unchanged between the two forms." />
       </node>
       <node concept="3ZUotO" id="5Z2_GkYrO_o" role="3Z9vGx">
         <property role="TrG5h" value="NavigationSensor" />
@@ -766,8 +767,8 @@
         </node>
       </node>
       <node concept="3HG_t4" id="5Z2_GkYrOAZ" role="3Z9vGx">
-        <property role="3HG_t5" value="Trace residualError: 8.0 -&gt; 4.0 -&gt; 2.0 -&gt; 1.0. The until condition is first true after the third correction. If the initial error were 0.5, this post-test loop would still perform one correction, reaching 0.25. A while residualError &gt; allowedError loop would perform none in that case.&#10;&#10;The halving rule is an illustrative calibration model, not a claim that every real sensor converges this way. A production calibration may need a failure bound if measurements do not improve. Our rule and positive threshold make progress visible for this hand trace. Review: where does each form test, what makes it terminate, and what happens when the target condition already holds?" />
         <property role="TrG5h" value="review" />
+        <property role="1_pRss" value="Trace residualError: 8.0 -&gt; 4.0 -&gt; 2.0 -&gt; 1.0. The until condition is first true after the third correction. If the initial error were 0.5, this post-test loop would still perform one correction, reaching 0.25. A while residualError &gt; allowedError loop would perform none in that case.&#10;&#10;The halving rule is an illustrative calibration model, not a claim that every real sensor converges this way. A production calibration may need a failure bound if measurements do not improve. Our rule and positive threshold make progress visible for this hand trace. Review: where does each form test, what makes it terminate, and what happens when the target condition already holds?" />
       </node>
     </node>
   </node>
@@ -776,8 +777,8 @@
     <node concept="3Z9vzX" id="5Z2_GkYrOB1" role="2h0jOs">
       <property role="TrG5h" value="GroundChecksExercise" />
       <node concept="3HG_t4" id="5Z2_GkYrOB2" role="3Z9vGx">
-        <property role="3HG_t5" value="Exercise (about 10 minutes). Complete the supplied drone ground checks. The action bodies, state and enclosing order are supplied, so concentrate on the loop semantics.&#10;1. In inspectMotor, bind observedRpm to motor.rpm. Identify where motor gets its type and where that variable goes out of scope.&#10;2. Replace the temporary false condition of establishLink with attempts &lt; 3 and not linkReady. Keep the ordered outcome recording and increment.&#10;3. Replace the temporary true until condition of calibrate with residualError &lt;= allowedError. Keep the correction before that test.&#10;4. Trace one groundChecks occurrence: four motors; handshake outcomes false, true; initial residualError = 8.0. State the number of occurrences of each body and the final state.&#10;5. Trace the boundary cases: linkReady initially true, and residualError initially 0.5. Explain why their body counts differ.&#10;&#10;The supplied false and true guards are starter values, not the intended policy. Do not move the changing state into the body: a fresh counter for each occurrence would not record progress. The radio protocol and correction rule are already supplied. Completing groundChecks records the checks; it does not grant permission to fly. Compare your answer with _060 only after the traces." />
         <property role="TrG5h" value="task" />
+        <property role="1_pRss" value="Exercise (about 10 minutes). Complete the supplied drone ground checks. The action bodies, state and enclosing order are supplied, so concentrate on the loop semantics.&#10;1. In inspectMotor, bind observedRpm to motor.rpm. Identify where motor gets its type and where that variable goes out of scope.&#10;2. Replace the temporary false condition of establishLink with attempts &lt; 3 and not linkReady. Keep the ordered outcome recording and increment.&#10;3. Replace the temporary true until condition of calibrate with residualError &lt;= allowedError. Keep the correction before that test.&#10;4. Trace one groundChecks occurrence: four motors; handshake outcomes false, true; initial residualError = 8.0. State the number of occurrences of each body and the final state.&#10;5. Trace the boundary cases: linkReady initially true, and residualError initially 0.5. Explain why their body counts differ.&#10;&#10;The supplied false and true guards are starter values, not the intended policy. Do not move the changing state into the body: a fresh counter for each occurrence would not record progress. The radio protocol and correction rule are already supplied. Completing groundChecks records the checks; it does not grant permission to fly. Compare your answer with _060 only after the traces." />
       </node>
       <node concept="3ZUotO" id="5Z2_GkYrOB3" role="3Z9vGx">
         <property role="TrG5h" value="Motor" />
@@ -799,8 +800,8 @@
       <node concept="66U8D" id="5Z2_GkYrOBa" role="3Z9vGx">
         <property role="TrG5h" value="TryHandshake" />
         <node concept="3HG_t4" id="5Z2_GkYrOBb" role="66U86">
-          <property role="3HG_t5" value="One bounded radio-handshake attempt. Return acknowledged = true if an acknowledgement arrives within the attempt window; otherwise return false. This action abstracts sending, timeout detection and receiving. Its internal protocol is outside this lesson." />
           <property role="TrG5h" value="contract" />
+          <property role="1_pRss" value="One bounded radio-handshake attempt. Return acknowledged = true if an acknowledgement arrives within the attempt window; otherwise return false. This action abstracts sending, timeout detection and receiving. Its internal protocol is outside this lesson." />
         </node>
         <node concept="35c6Nh" id="5Z2_GkYrOBc" role="66U86">
           <property role="1Bdp3X" value="true" />
@@ -1265,8 +1266,8 @@
     <node concept="3Z9vzX" id="5Z2_GkYrOFk" role="2h0jOs">
       <property role="TrG5h" value="GroundChecksSolution" />
       <node concept="3HG_t4" id="5Z2_GkYrOFl" role="3Z9vGx">
-        <property role="3HG_t5" value="One possible solution. observedRpm binds to motor.rpm. The retry condition is attempts &lt; 3 and not linkReady. The postcondition is residualError &lt;= allowedError. The enclosing successions order all motor inspections before the retry loop, then the calibration loop.&#10;&#10;Manual trace: all four motor bodies occur. With handshake outcomes false, true, the retry body occurs twice and leaves attempts = 2, linkReady = true. The calibration body occurs three times, leaving residualError = 1.0. If the link starts ready, the retry body occurs zero times. If residualError starts at 0.5, the post-test calibration still occurs once, leaving 0.25. motor is in scope only in inspectMotor.&#10;&#10;A failed radio startup still allows this ground-check procedure to complete its remaining checks. Completing groundChecks does not authorize take-off; a subsequent readiness decision must check the recorded outcomes. No motor order or aggregate motor report is specified here." />
         <property role="TrG5h" value="answer" />
+        <property role="1_pRss" value="One possible solution. observedRpm binds to motor.rpm. The retry condition is attempts &lt; 3 and not linkReady. The postcondition is residualError &lt;= allowedError. The enclosing successions order all motor inspections before the retry loop, then the calibration loop.&#10;&#10;Manual trace: all four motor bodies occur. With handshake outcomes false, true, the retry body occurs twice and leaves attempts = 2, linkReady = true. The calibration body occurs three times, leaving residualError = 1.0. If the link starts ready, the retry body occurs zero times. If residualError starts at 0.5, the post-test calibration still occurs once, leaving 0.25. motor is in scope only in inspectMotor.&#10;&#10;A failed radio startup still allows this ground-check procedure to complete its remaining checks. Completing groundChecks does not authorize take-off; a subsequent readiness decision must check the recorded outcomes. No motor order or aggregate motor report is specified here." />
       </node>
       <node concept="3ZUotO" id="5Z2_GkYrOFm" role="3Z9vGx">
         <property role="TrG5h" value="Motor" />
@@ -1288,8 +1289,8 @@
       <node concept="66U8D" id="5Z2_GkYrOFt" role="3Z9vGx">
         <property role="TrG5h" value="TryHandshake" />
         <node concept="3HG_t4" id="5Z2_GkYrOFu" role="66U86">
-          <property role="3HG_t5" value="One bounded radio-handshake attempt. Return acknowledged = true if an acknowledgement arrives within the attempt window; otherwise return false. This action abstracts sending, timeout detection and receiving. Its internal protocol is outside this lesson." />
           <property role="TrG5h" value="contract" />
+          <property role="1_pRss" value="One bounded radio-handshake attempt. Return acknowledged = true if an acknowledgement arrives within the attempt window; otherwise return false. This action abstracts sending, timeout detection and receiving. Its internal protocol is outside this lesson." />
         </node>
         <node concept="35c6Nh" id="5Z2_GkYrOFv" role="66U86">
           <property role="1Bdp3X" value="true" />
