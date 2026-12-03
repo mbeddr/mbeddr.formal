@@ -725,6 +725,7 @@
     <property role="34LRSv" value="doc" />
     <property role="R4oN_" value="documentation comment: doc [name] [locale &quot;..&quot;] /* ... */ (spec: Documentation, a Comment whose documented element is its owner). Inherited comment parts 'about' and 'bare' are deliberately hidden in editor and text: the spec's doc grammar has no about list and always uses the doc keyword." />
     <property role="3GE5qa" value="annotation" />
+    <property role="OYnhT" value="documentation comment: [visibility] doc [name] [locale &quot;..&quot;] /* ... */ (spec: Documentation, a Comment whose documented element is its owner). Inherited comment parts 'about' and 'bare' are deliberately hidden in editor and text: the spec's doc grammar has no about list and always uses the doc keyword." />
     <ref role="1TJDcQ" node="5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
   </node>
   <node concept="1TIwiD" id="5oZmK$Nm2Kh">
@@ -733,6 +734,7 @@
     <property role="34LRSv" value="comment /*" />
     <property role="R4oN_" value="SysML v2 comment: [comment [name] [about A, B] [locale &quot;..&quot;]] /* ... */" />
     <property role="3GE5qa" value="annotation" />
+    <property role="OYnhT" value="SysML v2 comment: [visibility] [comment [name] [about A, B] [locale &quot;..&quot;]] /* ... */" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="5oZmK$Nm2Kl" role="1TKVEl">
       <property role="IQ2nx" value="6214786105868823573" />
@@ -776,6 +778,9 @@
     </node>
     <node concept="PrWs8" id="7PctyxXA18o" role="PzmwI">
       <ref role="PrY4T" node="7PctyxXA185" resolve="ISysMLv2AnnotationContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2adMxUD" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NGOn8">

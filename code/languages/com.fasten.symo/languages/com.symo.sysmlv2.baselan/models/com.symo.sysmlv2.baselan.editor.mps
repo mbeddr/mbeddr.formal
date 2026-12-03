@@ -1975,6 +1975,9 @@
     <property role="TrG5h" value="SysMLv2Documentation_Editor" />
     <ref role="1XX52x" to="5rf1:3kx1GVo$P6a" resolve="SysMLv2Documentation" />
     <node concept="3EZMnI" id="3kx1GVo$Q99" role="2wV5jI">
+      <node concept="PMmxH" id="2yFW2adMDUb" role="3EZMnx">
+        <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
+      </node>
       <node concept="3F0ifn" id="3kx1GVo$Q9a" role="3EZMnx">
         <property role="3F0ifm" value="doc" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
@@ -2125,6 +2128,9 @@
     <property role="TrG5h" value="SysMLv2Comment_Editor" />
     <ref role="1XX52x" to="5rf1:5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
     <node concept="3EZMnI" id="5oZmK$NniM8" role="2wV5jI">
+      <node concept="PMmxH" id="2yFW2adMAR7" role="3EZMnx">
+        <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
+      </node>
       <node concept="3F0ifn" id="5oZmK$NniM9" role="3EZMnx">
         <property role="3F0ifm" value="comment" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />

@@ -508,15 +508,21 @@ Node counts are from the audit snapshot and indicate migration cost.
   - The name should be `AssignmentActionUsage`.
 - [ ] **D24 — End cross features are not features.**
   - `SysMLv2EndCrossFeature` (`BaseConcept`) stands in for the owned cross feature or `ownedCrossSubsetting`.
-- [ ] **D25 — Documentation does not specialize Comment.**
+- [x] **D25 — Documentation does not specialize Comment.** Closed 2026-12-03.
   - [x] ~~`SysMLv2Documentation` should be a subconcept of `SysMLv2Comment`.~~ Done 2026-12-03:
     Documentation extends Comment and inherits `body`, `locale` and the 7 interfaces. Its own `body`/`locale`
     and its behavior root are gone. The migration `DocumentationInheritsCommentText` (language version 17→18)
     moves stored values onto the Comment properties. Comment's `about` and `bare` are deliberately hidden in the
     Documentation editor and textgen, because the spec's `doc` grammar has neither. Pinned (mutation-checked) by
     `_230.testDocumentationIsComment`.
-  - [ ] Neither is an `ISysMLv2Member`, so visibility on a comment member is lost. Still open: this needs a
-    structure change plus an editor visibility prefix, textgen and importer support.
+  - [x] ~~Neither is an `ISysMLv2Member`, so visibility on a comment member is lost.~~ Done 2026-12-03:
+    `SysMLv2Comment` implements `ISysMLv2Member` (SysML `PackageMember`/`DefinitionMember` = `MemberPrefix`
+    + `AnnotatingElement`), and Documentation inherits it. Both editors show the shared `ISysMLv2Member_Visibility`
+    prefix, and both textgens print it. The importer needed no change, because its generic visibility helpers
+    accept any `ISysMLv2Member`. The obsolete `_130.testPrefixedCommentRejected` was removed. Pinned
+    (mutation-checked per textgen) by `_060.testRoundtripCommentAndDocVisibilityInBody` / `…InPackage`. They
+    include a bare `public /* … */`. Namespace lookup now honours `private` on named comments, as for other
+    members.
 - [x] **D26 — Deprecated legacy remains in the baselan.** Closed 2026-12-03: the baselan structure
   model has no deprecated concepts or links left.
   - [x] ~~`SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).~~
