@@ -13248,6 +13248,138 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="2yFW2a9wknM" role="1SL9yI">
+      <property role="TrG5h" value="testSuccessionIsConnectorAsUsageNotOccurrence" />
+      <node concept="3cqZAl" id="2yFW2a9wknN" role="3clF45" />
+      <node concept="3clFbS" id="2yFW2a9wn2w" role="3clF47">
+        <node concept="3cpWs8" id="2yFW2a9wn2x" role="3cqZAp">
+          <node concept="3cpWsn" id="2yFW2a9wn2y" role="3cpWs9">
+            <property role="TrG5h" value="succession" />
+            <node concept="3Tqbb2" id="2yFW2a9wn2z" role="1tU5fm" />
+            <node concept="2ShNRf" id="2yFW2a9wn2$" role="33vP2m">
+              <node concept="3zrR0B" id="2yFW2a9wn2_" role="2ShVmc">
+                <node concept="3Tqbb2" id="2yFW2a9wn2A" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2yFW2a9wn2B" role="3cqZAp">
+          <node concept="1PaTwC" id="2yFW2a9wn2F" role="1aUNEU">
+            <node concept="3oM_SD" id="2yFW2a9wn2H" role="1PaTwD">
+              <property role="3oM_SC" value="SysML" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn2I" role="1PaTwD">
+              <property role="3oM_SC" value="v2" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn2J" role="1PaTwD">
+              <property role="3oM_SC" value="8.3.13.6:" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn2K" role="1PaTwD">
+              <property role="3oM_SC" value="SuccessionAsUsage" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn2L" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn2M" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn2N" role="1PaTwD">
+              <property role="3oM_SC" value="Usage." />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="2yFW2a9wn2O" role="3cqZAp">
+          <node concept="2OqwBi" id="2yFW2a9wn2P" role="1gVkn0">
+            <node concept="37vLTw" id="2yFW2a9wn2Q" role="2Oq$k0">
+              <ref role="3cqZAo" node="2yFW2a9wn2y" resolve="succession" />
+            </node>
+            <node concept="1mIQ4w" id="2yFW2a9wn2R" role="2OqNvi">
+              <node concept="chp4Y" id="2yFW2a9wn2S" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:6coPuU3buuw" resolve="SysMLv2Usage" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2yFW2a9wn2T" role="3cqZAp">
+          <node concept="1PaTwC" id="2yFW2a9wn2X" role="1aUNEU">
+            <node concept="3oM_SD" id="2yFW2a9wn2Z" role="1PaTwD">
+              <property role="3oM_SC" value="SysML" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn30" role="1PaTwD">
+              <property role="3oM_SC" value="v2" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn31" role="1PaTwD">
+              <property role="3oM_SC" value="8.3.13.6:" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn32" role="1PaTwD">
+              <property role="3oM_SC" value="SuccessionAsUsage" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn33" role="1PaTwD">
+              <property role="3oM_SC" value="inherits" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn34" role="1PaTwD">
+              <property role="3oM_SC" value="ConnectorAsUsage." />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="2yFW2a9wn35" role="3cqZAp">
+          <node concept="2OqwBi" id="2yFW2a9wn36" role="1gVkn0">
+            <node concept="37vLTw" id="2yFW2a9wn37" role="2Oq$k0">
+              <ref role="3cqZAo" node="2yFW2a9wn2y" resolve="succession" />
+            </node>
+            <node concept="1mIQ4w" id="2yFW2a9wn38" role="2OqNvi">
+              <node concept="chp4Y" id="2yFW2a9wn39" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2yFW2a9wn3a" role="3cqZAp">
+          <node concept="1PaTwC" id="2yFW2a9wn3e" role="1aUNEU">
+            <node concept="3oM_SD" id="2yFW2a9wn3g" role="1PaTwD">
+              <property role="3oM_SC" value="SysML" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn3h" role="1PaTwD">
+              <property role="3oM_SC" value="v2" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn3i" role="1PaTwD">
+              <property role="3oM_SC" value="8.3.13.6:" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn3j" role="1PaTwD">
+              <property role="3oM_SC" value="SuccessionAsUsage" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn3k" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn3l" role="1PaTwD">
+              <property role="3oM_SC" value="not" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn3m" role="1PaTwD">
+              <property role="3oM_SC" value="an" />
+            </node>
+            <node concept="3oM_SD" id="2yFW2a9wn3n" role="1PaTwD">
+              <property role="3oM_SC" value="OccurrenceUsage." />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="2yFW2a9wn3o" role="3cqZAp">
+          <node concept="3fqX7Q" id="2yFW2a9wn3p" role="1gVkn0">
+            <node concept="2OqwBi" id="2yFW2a9wn3q" role="3fr31v">
+              <node concept="37vLTw" id="2yFW2a9wn3r" role="2Oq$k0">
+                <ref role="3cqZAo" node="2yFW2a9wn2y" resolve="succession" />
+              </node>
+              <node concept="1mIQ4w" id="2yFW2a9wn3s" role="2OqNvi">
+                <node concept="chp4Y" id="2yFW2a9wn3t" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="3Igz0sYDCeM">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />

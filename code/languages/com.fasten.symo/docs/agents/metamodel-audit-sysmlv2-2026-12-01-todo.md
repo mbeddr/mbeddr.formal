@@ -360,7 +360,7 @@ Node counts are from the audit snapshot and indicate migration cost.
 ### [ ] D6 — [4] Flow family distorted: invented `MessageUsage`, `SuccessionFlowUsage` merged into a flag, payload as a type reference
 
 - **MPS:**
-  - `SysMLv2MessageUsage` extends `BodiedUsage` extends `OccurrenceUsage`. Verified via GET_ALL_SUPERCONCEPTS:
+  - `SysMLv2MessageUsage` extends `OccurrenceUsage` (via `BodiedUsage` until D26). Verified via GET_ALL_SUPERCONCEPTS:
     not a FlowUsage, ActionUsage or ConnectorAsUsage. It has its own `source`, `target` and `payload` (3 nodes).
   - `SysMLv2FlowUsage.isSuccession : boolean`.
   - `FlowUsage.payload` and `MessageUsage.payload : SysMLv2ItemDefinitionRef[0..1]`.
@@ -381,7 +381,7 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **MPS:**
   - `SysMLv2Definition`, `SysMLv2Usage`, `OccurrenceDefinition`, `OccurrenceUsage`, `ActionDefinition`
     and `ActionUsage` are abstract.
-  - The twins are `PlainOccurrenceDefinition`, `PlainOccurrenceUsage` (extends the deprecated `BodiedUsage`),
+  - The twins are `PlainOccurrenceDefinition`, `PlainOccurrenceUsage` (extends `OccurrenceUsage` directly since D26),
     `PlainActionDefinition` and `PlainActionUsage`.
   - Action subtypes split inconsistently:
 
@@ -398,16 +398,22 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Fix direction:** make the base concepts concrete, merge the Plain* twins into them, and re-parent the
   action subtypes onto `ActionUsage`.
 
-### [ ] D8 — [3] `SysMLv2SuccessionUsage` has the wrong hierarchy and name
+### [x] D8 — [3] `SysMLv2SuccessionUsage` has the wrong hierarchy and name
 
-- **MPS:** `SysMLv2SuccessionUsage` extends the deprecated `SysMLv2BodiedUsage` → `OccurrenceUsage`, and
-  implements `ISysMLv2ConnectorAsUsage` (80 nodes).
+- **MPS (before):** `SysMLv2SuccessionUsage` extended the deprecated `SysMLv2BodiedUsage` → `OccurrenceUsage`,
+  and implemented `ISysMLv2ConnectorAsUsage` (80 nodes).
 - **OMG:** `SuccessionAsUsage : ConnectorAsUsage, Succession` (8.3.13.6). It is not an OccurrenceUsage.
 - **Risk:** successions pick up occurrence semantics they do not have (portion kind, individual, occurrence
   typing and values). The name differs. `SysMLv2BindingUsage` (spec `BindingConnectorAsUsage`) has the
   same naming problem.
 - **Fix direction:** re-parent to `SysMLv2Usage` plus the ConnectorAsUsage interface. Rename (or alias) to
   `SuccessionAsUsage` and `BindingConnectorAsUsage`.
+- **Done 2026-12-03 (hierarchy):** `SysMLv2SuccessionUsage` now extends `SysMLv2Usage` and keeps
+  `ISysMLv2ConnectorAsUsage`, so it is no longer an `OccurrenceUsage`. `OccurrenceSemantics.isUsage` no longer
+  needs its succession exclusion. `_230.testSuccessionIsConnectorAsUsageNotOccurrence` pins the
+  hierarchy (mutation-checked). All 80 instances (tutorial L04/L05/L08–L11, library, tests, sandbox)
+  check as before. The pre-existing library warning `Unresolved reference 'startShot'` in
+  `CausationConnections` appears with either superconcept, so it is unrelated. The rename moved to D29.
 
 ### [ ] D9 — [3] Reference subsetting stored in several places and with the wrong multiplicity
 
@@ -542,6 +548,7 @@ Node counts are from the audit snapshot and indicate migration cost.
   - `EnumeratedValue` → `EnumerationUsage`
   - `QualifiedCalcRef` → `InvocationExpression`
   - `SequenceExpression` (the spec's `,` operator)
+  - `SuccessionUsage` → `SuccessionAsUsage`, `BindingUsage` → `BindingConnectorAsUsage` (from D8)
 - [ ] **D30 — Feature names differ from the spec:**
   - `SendActionUsage.via` → `senderArgument`; its payload is [0..1] where the spec has [1].
   - `Dependency.sources/targets` → `client/supplier`.
