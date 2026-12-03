@@ -6000,22 +6000,69 @@
   <node concept="18kY7G" id="3$z5ynOk0A1">
     <property role="TrG5h" value="check_SysMLv2Usage_variantInVariation" />
     <property role="3GE5qa" value="variation" />
-    <node concept="3clFbS" id="3$z5ynOk0A2" role="18ibNy">
-      <node concept="3clFbJ" id="3$z5ynOk0A3" role="3cqZAp">
-        <node concept="2YIFZM" id="3$z5ynOk0A4" role="3clFbw">
-          <ref role="1Pybhc" to="5wt7:3$z5ynOjvaX" resolve="VariationPolicy" />
-          <ref role="37wK5l" to="5wt7:3$z5ynOjL5o" resolve="isVariantOutsideVariation" />
-          <node concept="1YBJjd" id="3$z5ynOk0A5" role="37wK5m">
+    <node concept="3clFbS" id="2yFW2a8ksMO" role="18ibNy">
+      <node concept="3clFbJ" id="2yFW2a8ksMP" role="3cqZAp">
+        <node concept="2OqwBi" id="2yFW2a8ksMQ" role="3clFbw">
+          <node concept="1YBJjd" id="2yFW2a8ksMR" role="2Oq$k0">
             <ref role="1YBMHb" node="3$z5ynOk0Aa" resolve="usage" />
           </node>
+          <node concept="3TrcHB" id="2yFW2a8ksMS" role="2OqNvi">
+            <ref role="3TsBF5" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+          </node>
         </node>
-        <node concept="3clFbS" id="3$z5ynOk0A6" role="3clFbx">
-          <node concept="a7r0C" id="3$z5ynOk0A7" role="3cqZAp">
-            <node concept="Xl_RD" id="3$z5ynOk0A8" role="a7wSD">
-              <property role="Xl_RC" value="[variant-outside-variation] A variant usage should be owned by a variation definition or usage" />
+        <node concept="3clFbS" id="2yFW2a8ksMT" role="3clFbx">
+          <node concept="3cpWs8" id="2yFW2a8ksMU" role="3cqZAp">
+            <node concept="3cpWsn" id="2yFW2a8ksMV" role="3cpWs9">
+              <property role="TrG5h" value="owner" />
+              <node concept="3Tqbb2" id="2yFW2a8ksMW" role="1tU5fm" />
+              <node concept="2YIFZM" id="2yFW2a8ksMX" role="33vP2m">
+                <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+                <ref role="37wK5l" to="5wt7:3aEYHD9EzLD" resolve="owningNamespace" />
+                <node concept="1YBJjd" id="2yFW2a8ksMY" role="37wK5m">
+                  <ref role="1YBMHb" node="3$z5ynOk0Aa" resolve="usage" />
+                </node>
+              </node>
             </node>
-            <node concept="1YBJjd" id="3$z5ynOk0A9" role="1urrMF">
-              <ref role="1YBMHb" node="3$z5ynOk0Aa" resolve="usage" />
+          </node>
+          <node concept="3clFbJ" id="2yFW2a8ksMZ" role="3cqZAp">
+            <node concept="3fqX7Q" id="2yFW2a8ksN0" role="3clFbw">
+              <node concept="1eOMI4" id="2yFW2a8ksN1" role="3fr31v">
+                <node concept="1Wc70l" id="2yFW2a8ndKV" role="1eOMHV">
+                  <node concept="2OqwBi" id="2yFW2a8ndKW" role="3uHU7B">
+                    <node concept="37vLTw" id="2yFW2a8ndKX" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2yFW2a8ksMV" resolve="owner" />
+                    </node>
+                    <node concept="1mIQ4w" id="2yFW2a8ndKY" role="2OqNvi">
+                      <node concept="chp4Y" id="2yFW2a8ndKZ" role="cj9EA">
+                        <ref role="cht4Q" to="5rf1:6jpO12Ek_66" resolve="ISysMLv2Type" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="2yFW2a8ndL0" role="3uHU7w">
+                    <node concept="1PxgMI" id="2yFW2a8ndL1" role="2Oq$k0">
+                      <node concept="37vLTw" id="2yFW2a8ndL2" role="1m5AlR">
+                        <ref role="3cqZAo" node="2yFW2a8ksMV" resolve="owner" />
+                      </node>
+                      <node concept="chp4Y" id="2yFW2a8ndL3" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:6jpO12Ek_66" resolve="ISysMLv2Type" />
+                      </node>
+                    </node>
+                    <node concept="3TrcHB" id="2yFW2a8ndL4" role="2OqNvi">
+                      <ref role="3TsBF5" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbS" id="2yFW2a8ksNc" role="3clFbx">
+              <node concept="2MkqsV" id="2yFW2a8ksNd" role="3cqZAp">
+                <node concept="Xl_RD" id="2yFW2a8ksNe" role="2MkJ7o">
+                  <property role="Xl_RC" value="[variant-outside-variation] A variant usage must be owned by a variation definition or usage (SysML v2 8.3.6.5, VariantMembership)" />
+                </node>
+                <node concept="1YBJjd" id="2yFW2a8ksNf" role="1urrMF">
+                  <ref role="1YBMHb" node="3$z5ynOk0Aa" resolve="usage" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
