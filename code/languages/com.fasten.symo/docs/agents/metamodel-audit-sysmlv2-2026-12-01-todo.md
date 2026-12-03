@@ -96,7 +96,16 @@ Node counts are from the audit snapshot and indicate migration cost.
   (respecting strict layering: KerML never depends on SysML) and a documented, total projection API.
   Then retire the wrapper links incrementally.
 
-### [ ] D2 — [2, re-rated from 4] Membership kinds encoded as usage subclasses, subclass splits or boolean flags instead of membership metaclasses with `kind` enums
+### [x] D2 — [2, re-rated from 4] Membership kinds encoded as usage subclasses, subclass splits or boolean flags instead of membership metaclasses with `kind` enums
+
+> **Closed 2026-12-03.**
+> - The role subclasses match the grammar.
+> - `return` owns any usage kind through `SysMLv2ReturnParameterMember` (ADR 0047).
+> - `isVariant` placement is checked as an error.
+> - The entry/do/exit and trigger/guard/effect subclasses are kept by decision. Their commonalities
+>   live in the super-concepts.
+>
+> Details below.
 
 > **Re-rated 2026-12-01** against the textual notation ([ADR 0046](../adr/0046-textual-notation-scope-memberships-not-reified.md)).
 > Checked against the live structure and the bundled 2.1 Beta 2 grammar.
