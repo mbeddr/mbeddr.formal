@@ -787,7 +787,7 @@
     <property role="EcuMT" value="6214786105874793928" />
     <property role="TrG5h" value="SysMLv2TextualRepresentation" />
     <property role="34LRSv" value="rep" />
-    <property role="R4oN_" value="SysML v2 textual representation: [rep [name]] language &quot;..&quot; /* ... */" />
+    <property role="R4oN_" value="SysML v2 textual representation: [visibility] [rep [name]] language &quot;..&quot; /* ... */" />
     <property role="3GE5qa" value="annotation" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="5oZmK$NGOn9" role="1TKVEl">
@@ -825,6 +825,9 @@
     </node>
     <node concept="PrWs8" id="7PctyxXA18Y" role="PzmwI">
       <ref role="PrY4T" node="7PctyxXA185" resolve="ISysMLv2AnnotationContent" />
+    </node>
+    <node concept="PrWs8" id="2yFW2agbXHE" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NNehb">

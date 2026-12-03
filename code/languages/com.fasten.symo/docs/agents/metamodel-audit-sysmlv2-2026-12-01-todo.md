@@ -523,6 +523,10 @@ Node counts are from the audit snapshot and indicate migration cost.
     (mutation-checked per textgen) by `_060.testRoundtripCommentAndDocVisibilityInBody` / `…InPackage`. They
     include a bare `public /* … */`. Namespace lookup now honours `private` on named comments, as for other
     members.
+  - [x] ~~`SysMLv2TextualRepresentation` had the same gap (`rep` is the third `AnnotatingElement`).~~ Done
+    2026-12-03 the same way: it implements `ISysMLv2Member`, and its editor and textgen show the visibility
+    prefix. Pinned (mutation-checked) by `_060.testRoundtripRepVisibilityInBody` / `…InPackage`, which cover
+    named, anonymous `rep` and bare `language "…"` forms.
 - [x] **D26 — Deprecated legacy remains in the baselan.** Closed 2026-12-03: the baselan structure
   model has no deprecated concepts or links left.
   - [x] ~~`SysMLv2TransitionUsage` keeps 5 deprecated children (`source`, `target`, `trigger`, `guard`, `effect`).~~

@@ -4158,6 +4158,35 @@
     <ref role="WuzLi" to="5rf1:5oZmK$NGOn8" resolve="SysMLv2TextualRepresentation" />
     <node concept="11bSqf" id="5oZmK$NGPAw" role="11c4hB">
       <node concept="3clFbS" id="5oZmK$NGPAy" role="2VODD2">
+        <node concept="3clFbJ" id="2yFW2ahoinD" role="3cqZAp">
+          <node concept="3y3z36" id="2yFW2ahoinE" role="3clFbw">
+            <node concept="2OqwBi" id="2yFW2ahoinF" role="3uHU7B">
+              <node concept="117lpO" id="2yFW2ahoinG" role="2Oq$k0" />
+              <node concept="3TrcHB" id="2yFW2ahoinH" role="2OqNvi">
+                <ref role="3TsBF5" to="5rf1:3VmcprQOArD" resolve="visibility" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="2yFW2ahoinI" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="2yFW2ahoinJ" role="3clFbx">
+            <node concept="lc7rE" id="2yFW2ahoinK" role="3cqZAp">
+              <node concept="l9hG8" id="2yFW2ahoinL" role="lcghm">
+                <node concept="2OqwBi" id="2yFW2ahoinM" role="lb14g">
+                  <node concept="2OqwBi" id="2yFW2ahoinN" role="2Oq$k0">
+                    <node concept="117lpO" id="2yFW2ahoinO" role="2Oq$k0" />
+                    <node concept="3TrcHB" id="2yFW2ahoinP" role="2OqNvi">
+                      <ref role="3TsBF5" to="5rf1:3VmcprQOArD" resolve="visibility" />
+                    </node>
+                  </node>
+                  <node concept="24Tkf9" id="2yFW2ahoinQ" role="2OqNvi" />
+                </node>
+              </node>
+              <node concept="la8eA" id="2yFW2ahoinR" role="lcghm">
+                <property role="lacIc" value=" " />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbJ" id="5oZmK$NGPAz" role="3cqZAp">
           <node concept="3fqX7Q" id="5oZmK$NGPAA" role="3clFbw">
             <node concept="2OqwBi" id="5oZmK$NGPAC" role="3fr31v">

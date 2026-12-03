@@ -2308,6 +2308,9 @@
     <property role="TrG5h" value="SysMLv2TextualRepresentation_Editor" />
     <ref role="1XX52x" to="5rf1:5oZmK$NGOn8" resolve="SysMLv2TextualRepresentation" />
     <node concept="3EZMnI" id="5oZmK$NGPz2" role="2wV5jI">
+      <node concept="PMmxH" id="2yFW2agc1M2" role="3EZMnx">
+        <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
+      </node>
       <node concept="3F0ifn" id="5oZmK$NGPz3" role="3EZMnx">
         <property role="3F0ifm" value="rep" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />

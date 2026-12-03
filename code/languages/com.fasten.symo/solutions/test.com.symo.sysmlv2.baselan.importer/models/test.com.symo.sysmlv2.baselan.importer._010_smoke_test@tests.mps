@@ -27371,6 +27371,188 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="2yFW2agEywy" role="1SL9yI">
+      <property role="TrG5h" value="testRoundtripRepVisibilityInPackage" />
+      <node concept="3cqZAl" id="2yFW2agEywz" role="3clF45" />
+      <node concept="3clFbS" id="2yFW2agEyw$" role="3clF47">
+        <node concept="3cpWs8" id="2yFW2agEyw_" role="3cqZAp">
+          <node concept="3cpWsn" id="2yFW2agEywA" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="2yFW2agEywB" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEywC" role="3cqZAp">
+          <node concept="37vLTI" id="2yFW2agEywD" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEywE" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEywA" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEywF" role="37vLTx">
+              <property role="Xl_RC" value="package P {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEywG" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEywH" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEywI" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEywA" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEywJ" role="37vLTx">
+              <property role="Xl_RC" value="  private rep R language \&quot;c\&quot; /* x */\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEywK" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEywL" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEywM" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEywA" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEywN" role="37vLTx">
+              <property role="Xl_RC" value="  protected language \&quot;python\&quot; /* y */\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEywO" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEywP" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEywQ" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEywA" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEywR" role="37vLTx">
+              <property role="Xl_RC" value="  public rep language \&quot;alf\&quot; /* z */\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEywS" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEywT" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEywU" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEywA" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEywV" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2yFW2agEywW" role="3cqZAp">
+          <node concept="3cpWsn" id="2yFW2agEywX" role="3cpWs9">
+            <property role="TrG5h" value="generateText" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="generateText" />
+            <node concept="2YIFZM" id="2yFW2agEywY" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="2yFW2agEywZ" role="37wK5m">
+                <ref role="3cqZAo" node="2yFW2agEywA" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="2yFW2agEyx0" role="37wK5m">
+                <property role="Xl_RC" value="PartDefFile" />
+              </node>
+              <node concept="1jxXqW" id="2yFW2agEyx1" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="2yFW2agEyx2" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3vlDli" id="2yFW2agEyx3" role="3cqZAp">
+          <node concept="37vLTw" id="2yFW2agEyx4" role="3tpDZB">
+            <ref role="3cqZAo" node="2yFW2agEywA" resolve="content" />
+          </node>
+          <node concept="37vLTw" id="2yFW2agEyx5" role="3tpDZA">
+            <ref role="3cqZAo" node="2yFW2agEywX" resolve="generateText" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="2yFW2agEwHW" role="1SL9yI">
+      <property role="TrG5h" value="testRoundtripRepVisibilityInBody" />
+      <node concept="3cqZAl" id="2yFW2agEwHX" role="3clF45" />
+      <node concept="3clFbS" id="2yFW2agEwHY" role="3clF47">
+        <node concept="3cpWs8" id="2yFW2agEwHZ" role="3cqZAp">
+          <node concept="3cpWsn" id="2yFW2agEwI0" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="2yFW2agEwI1" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEwI2" role="3cqZAp">
+          <node concept="37vLTI" id="2yFW2agEwI3" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEwI4" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEwI0" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEwI5" role="37vLTx">
+              <property role="Xl_RC" value="part def Car {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEwI6" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEwI7" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEwI8" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEwI0" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEwI9" role="37vLTx">
+              <property role="Xl_RC" value="  private rep R language \&quot;c\&quot; /* x = 1; */\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEwIa" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEwIb" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEwIc" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEwI0" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEwId" role="37vLTx">
+              <property role="Xl_RC" value="  protected language \&quot;python\&quot; /* print(1) */\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEwIe" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEwIf" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEwIg" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEwI0" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEwIh" role="37vLTx">
+              <property role="Xl_RC" value="  public rep language \&quot;alf\&quot; /* a */\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2yFW2agEwIi" role="3cqZAp">
+          <node concept="d57v9" id="2yFW2agEwIj" role="3clFbG">
+            <node concept="37vLTw" id="2yFW2agEwIk" role="37vLTJ">
+              <ref role="3cqZAo" node="2yFW2agEwI0" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="2yFW2agEwIl" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2yFW2agEwIm" role="3cqZAp">
+          <node concept="3cpWsn" id="2yFW2agEwIn" role="3cpWs9">
+            <property role="TrG5h" value="generateText" />
+            <property role="OYnhT" value="local variable" />
+            <property role="2Lvdk3" value="generateText" />
+            <node concept="2YIFZM" id="2yFW2agEwIo" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="2yFW2agEwIp" role="37wK5m">
+                <ref role="3cqZAo" node="2yFW2agEwI0" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="2yFW2agEwIq" role="37wK5m">
+                <property role="Xl_RC" value="PartDefFile" />
+              </node>
+              <node concept="1jxXqW" id="2yFW2agEwIr" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="2yFW2agEwIs" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3vlDli" id="2yFW2agEwIt" role="3cqZAp">
+          <node concept="37vLTw" id="2yFW2agEwIu" role="3tpDZB">
+            <ref role="3cqZAo" node="2yFW2agEwI0" resolve="content" />
+          </node>
+          <node concept="37vLTw" id="2yFW2agEwIv" role="3tpDZA">
+            <ref role="3cqZAo" node="2yFW2agEwIn" resolve="generateText" />
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="fNDJb5UdPF">
     <property role="TrG5h" value="_070_PackageLevelUsagesRoundtripTest" />
