@@ -340,12 +340,6 @@
       <property role="TrG5h" value="multiplicity" />
       <ref role="20lvS9" node="6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
     </node>
-    <node concept="1TJgyj" id="6coPuU2TgRm" role="1TKVEi">
-      <property role="IQ2ns" value="7140692429570903510" />
-      <property role="20kJfa" value="direction" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Tg1U" resolve="SysMLv2FeatureDirection" />
-    </node>
     <node concept="PrWs8" id="6coPuU2TgRp" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
     </node>
@@ -407,7 +401,6 @@
     <property role="3F6X1D" value="7140692429570899380" />
     <property role="TrG5h" value="SysMLv2FeatureDirectionKind" />
     <property role="3GE5qa" value="part.base" />
-    <ref role="1H5jkz" node="6coPuU2TfQQ" resolve="in" />
     <node concept="25R33" id="6coPuU2TfQQ" role="25R1y">
       <property role="3tVfz5" value="1236219083805608585" />
       <property role="TrG5h" value="in" />
@@ -471,12 +464,6 @@
       <property role="TrG5h" value="conjugated" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
-    <node concept="1TJgyj" id="6coPuU2Tg23" role="1TKVEi">
-      <property role="IQ2ns" value="7140692429570900099" />
-      <property role="20kJfa" value="direction" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Tg1U" resolve="SysMLv2FeatureDirection" />
-    </node>
     <node concept="1TJgyj" id="6coPuU2Tg24" role="1TKVEi">
       <property role="IQ2ns" value="7140692429570900100" />
       <property role="20kJfa" value="multiplicity" />
@@ -524,18 +511,6 @@
     </node>
     <node concept="PrWs8" id="4QEfSMBnOGQ" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="6coPuU2Tg1U">
-    <property role="EcuMT" value="7140692429570900090" />
-    <property role="TrG5h" value="SysMLv2FeatureDirection" />
-    <property role="R4oN_" value="feature direction (in / out / inout)" />
-    <property role="3GE5qa" value="part.base" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="6coPuU2Tg29" role="1TKVEl">
-      <property role="IQ2nx" value="7140692429570900105" />
-      <property role="TrG5h" value="kind" />
-      <ref role="AX2Wp" node="6coPuU2TfQO" resolve="SysMLv2FeatureDirectionKind" />
     </node>
   </node>
   <node concept="PlHQZ" id="6coPuU2Tg1V">
@@ -596,12 +571,6 @@
     <property role="R4oN_" value="SysML v2 item usage" />
     <property role="3GE5qa" value="part.item" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
-    <node concept="1TJgyj" id="6coPuU36dCl" role="1TKVEi">
-      <property role="IQ2ns" value="7140692429574298133" />
-      <property role="20kJfa" value="direction" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Tg1U" resolve="SysMLv2FeatureDirection" />
-    </node>
     <node concept="1TJgyj" id="6coPuU36dCm" role="1TKVEi">
       <property role="IQ2ns" value="7140692429574298134" />
       <property role="20kJfa" value="multiplicity" />
@@ -1438,12 +1407,6 @@
       <property role="20kJfa" value="multiplicity" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
-    </node>
-    <node concept="1TJgyj" id="fNDJb6KWCD" role="1TKVEi">
-      <property role="IQ2ns" value="284754763101489705" />
-      <property role="20kJfa" value="direction" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Tg1U" resolve="SysMLv2FeatureDirection" />
     </node>
     <node concept="PrWs8" id="fNDJb6KWCE" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
@@ -2591,12 +2554,6 @@
     <node concept="PrWs8" id="34Y23q8cBCF" role="PrDN$">
       <ref role="PrY4T" node="5oZmK$O6sP8" resolve="ISysMLv2PrefixMetadataOwner" />
     </node>
-    <node concept="1TJgyj" id="5wFVtxwZ4tZ" role="1TKVEi">
-      <property role="IQ2ns" value="6353433212932081535" />
-      <property role="20kJfa" value="direction" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Tg1U" resolve="SysMLv2FeatureDirection" />
-    </node>
     <node concept="1TJgyj" id="5wFVtxwZ4u0" role="1TKVEi">
       <property role="IQ2ns" value="6353433212932081536" />
       <property role="20kJfa" value="multiplicity" />
@@ -2719,6 +2676,11 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+    </node>
+    <node concept="1TJgyi" id="1AFN7vYQa_1" role="1TKVEl">
+      <property role="IQ2nx" value="1849796887714507073" />
+      <property role="TrG5h" value="direction" />
+      <ref role="AX2Wp" node="6coPuU2TfQO" resolve="SysMLv2FeatureDirectionKind" />
     </node>
   </node>
   <node concept="PlHQZ" id="3Igz0sRBrH8">

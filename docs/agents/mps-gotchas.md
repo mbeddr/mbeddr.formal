@@ -12,6 +12,17 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Turning a child link into a property silently breaks by-name reflective lookups (2026-12-03)
+
+- Code that finds a link by its name at runtime (e.g. iterating `concept.getContainmentLinks()` and comparing
+  `getName()` with `"direction"`) still compiles and runs after the link becomes a property. It simply finds
+  nothing and returns false/null. There is no make error, no model-check error and no unresolved reference.
+- It surfaced only as a behavior change much later. `NamespaceInheritance.isParameter` stopped recognizing
+  directed features as parameters, so a checking test failed with an unrelated-looking `[ambiguous-name] 'body'`.
+- Prefer typed smodel access (`member as ISysMLv2Usage.direction != null`), which breaks at make time when the
+  structure changes. Before changing a link or property, also search the language for the feature's name as a
+  string literal.
+
 ## Moving a property to a superconcept: migration pre-check, and uncommitted editor tests fail (2026-12-03)
 
 - When a property moves up to a superconcept, it gets a new property ID. Stored values need a

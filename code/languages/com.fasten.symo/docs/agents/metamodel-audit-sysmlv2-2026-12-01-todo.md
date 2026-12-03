@@ -286,8 +286,15 @@ Node counts are from the audit snapshot and indicate migration cost.
 ### [ ] D3 — [4] Core Feature/Type/Definition/Usage properties re-declared per concept instead of once on Usage/Definition
 
 - **MPS** (number of separate declaring concepts):
-  - `direction`: 5 (`ISysMLv2BodiedUsage`, `AttributeUsage`, `ItemUsage`, `PortUsage`, `ReferenceUsage`).
-    None on `BindingUsage` or `FlowUsage`.
+  - [x] ~~`direction`: 5 (`ISysMLv2BodiedUsage`, `AttributeUsage`, `ItemUsage`, `PortUsage`, `ReferenceUsage`).
+    None on `BindingUsage` or `FlowUsage`.~~ Done 2026-12-03 (together with the SysML part of D19): one
+    nullable enum property `ISysMLv2Usage.direction : SysMLv2FeatureDirectionKind` replaces the five
+    `SysMLv2FeatureDirection` child links and the wrapper concept. Every usage, including connectors, bindings,
+    flows and action usages, can now carry it. One shared editor component `ISysMLv2Usage_Direction` is used, and
+    textgen prints it after visibility. The migration `FeatureDirectionToProperty` (language version 18→19)
+    moves stored directions onto the property. The importer sets the direction on every usage it builds, including
+    connector, accept and action usages. Pinned (mutation-checked) by `_420_UsageFeaturePrefixTest.testDirectionOnUsages` /
+    `…testDirectionOnConnectorsAndAccept`.
   - `multiplicity`: 7.
   - `types`: 7, with 6 different reference concepts (`DefinitionRef`, `AttributeDefinitionRef`,
     `ItemDefinitionRef`, `PortDefinitionRef`, `FlowDefinitionRef`, plus subclasses).
@@ -492,7 +499,9 @@ Node counts are from the audit snapshot and indicate migration cost.
   - `portionKind` sits on `ISysMLv2Usage`. Spec: OccurrenceUsage only.
   - `isVariation` sits on Type rather than on Definition and Usage (harmless today).
 - [ ] **D19 — Feature direction wrapped in a node.**
-  - `SysMLv2FeatureDirection` (and `KerMLFeatureDirection`) wraps the enum.
+  - [x] ~~`SysMLv2FeatureDirection` wraps the enum.~~ Done 2026-12-03 as part of D3: it is now the nullable
+    property `ISysMLv2Usage.direction`, and the wrapper concept is gone.
+  - [ ] `KerMLFeatureDirection` still wraps the enum (KerML baselan, separate language).
   - Spec: `Feature.direction` is a nullable enum attribute. Visibility, by contrast, is already a nullable enum.
 - [ ] **D20 — Requirement-kind enum has the wrong name and literals.**
   - `SysMLv2RequirementKind {require, assume}` should be `RequirementConstraintKind {assumption, requirement}`.
