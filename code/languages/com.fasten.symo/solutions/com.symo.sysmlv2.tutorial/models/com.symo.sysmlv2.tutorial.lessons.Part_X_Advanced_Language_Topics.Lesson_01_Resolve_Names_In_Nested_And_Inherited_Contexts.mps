@@ -2,7 +2,7 @@
 <model ref="r:cc09ce32-7de6-443c-860a-397dcc146c86(com.symo.sysmlv2.tutorial.lessons.Part_X_Advanced_Language_Topics.Lesson_01_Resolve_Names_In_Nested_And_Inherited_Contexts)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -22,6 +22,9 @@
       </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
@@ -47,14 +50,10 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="8930763252716192330" name="content" index="8GFem" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
@@ -341,8 +340,8 @@
             </node>
           </node>
         </node>
-        <node concept="3w00Zy" id="2XaKQ3Vrc6M" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3Vrc6N" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3Vrc6M" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3Vrc6N" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VrfVu" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3Vrc6n" resolve="Drone" />
             </node>
@@ -499,8 +498,8 @@
             </node>
           </node>
         </node>
-        <node concept="3w00Zy" id="2XaKQ3Vrc7w" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3Vrc7x" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3Vrc7w" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3Vrc7x" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VrfVG" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3Vrc7c" resolve="Drone" />
             </node>
@@ -841,8 +840,8 @@
             </node>
           </node>
         </node>
-        <node concept="3w00Zy" id="2XaKQ3Vrc9x" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3Vrc9y" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3Vrc9x" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3Vrc9y" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VrfWf" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3Vrc9d" resolve="Drone" />
             </node>
@@ -1220,8 +1219,8 @@
             </node>
           </node>
         </node>
-        <node concept="3w00Zy" id="2XaKQ3VrcbE" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3VrcbF" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3VrcbE" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3VrcbF" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VrfWP" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3Vrcbm" resolve="Drone" />
             </node>

@@ -2,7 +2,7 @@
 <model ref="r:26ed52de-7e9c-4744-9f76-b75d1ae663a9(com.symo.sysmlv2.tutorial.lessons.Part_X_Advanced_Language_Topics.Lesson_02_Control_Visibility_Across_Drone_Libraries)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -16,10 +16,8 @@
         <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
         <child id="4376090928945101101" name="value" index="2gbwqI" />
       </concept>
-      <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252717678368" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinition" flags="ng" index="8EhVW">
         <child id="8930763252717678371" name="content" index="8EhVZ" />
-        <child id="7140692429570186950" name="specializes" index="3xKGGC" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
@@ -27,6 +25,9 @@
       </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -44,11 +45,7 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
@@ -211,8 +208,8 @@
             </node>
           </node>
         </node>
-        <node concept="3w00Zy" id="2XaKQ3VrnKQ" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3VrnKR" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3VrnKQ" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3VrnKR" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VrrxG" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3VrnKr" resolve="Battery" />
             </node>
@@ -287,7 +284,7 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVB" id="2XaKQ3VrnLb" role="3xKGGC">
+          <node concept="35c6Ng" id="2XaKQ3VrnLb" role="66U85">
             <node concept="AsIwX" id="2XaKQ3VrnLd" role="2_tBl3">
               <node concept="AsIwU" id="2XaKQ3VrrxN" role="AsIwY">
                 <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />

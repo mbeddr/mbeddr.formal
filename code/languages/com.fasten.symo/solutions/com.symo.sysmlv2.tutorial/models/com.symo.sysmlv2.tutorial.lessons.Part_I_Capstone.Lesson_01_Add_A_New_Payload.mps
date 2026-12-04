@@ -2,7 +2,7 @@
 <model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -14,7 +14,6 @@
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
-      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <child id="4376090928945101101" name="value" index="2gbwqI" />
       </concept>
@@ -33,6 +32,9 @@
       <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
         <child id="6565018810658700187" name="left" index="i2xD8" />
         <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
@@ -85,11 +87,7 @@
         <child id="8400219580107005971" name="subject" index="3v7bcw" />
         <child id="8400219580107005970" name="satisfied" index="3v7bcx" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
@@ -368,13 +366,6 @@
       </node>
       <node concept="3ZUotO" id="QOfrm8z9a" role="3Z9vGx">
         <property role="TrG5h" value="CameraModule" />
-        <node concept="8CKM2" id="QOfrm8z9b" role="3w00Zx">
-          <node concept="AsIwX" id="QOfrm8z9c" role="1MHwYB">
-            <node concept="AsIwU" id="QOfrm8zb$" role="AsIwY">
-              <ref role="AsIwW" node="QOfrm8z8M" resolve="Camera" />
-            </node>
-          </node>
-        </node>
         <node concept="8EhU9" id="QOfrm8z9d" role="3w00ZY">
           <node concept="fooMJ" id="1WalqIQBMdT" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMdX" role="fooMH">
@@ -410,16 +401,16 @@
             </node>
           </node>
         </node>
-      </node>
-      <node concept="3ZUotO" id="QOfrm8z9j" role="3Z9vGx">
-        <property role="TrG5h" value="SurveyDroneWithCamera" />
-        <node concept="8CKM2" id="QOfrm8z9k" role="3w00Zx">
-          <node concept="AsIwX" id="QOfrm8z9l" role="1MHwYB">
-            <node concept="AsIwU" id="QOfrm8zbA" role="AsIwY">
-              <ref role="AsIwW" node="QOfrm8z8$" resolve="Drone" />
+        <node concept="35c6Ng" id="QOfrm8z9b" role="66U85">
+          <node concept="AsIwX" id="QOfrm8z9c" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8zb$" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8z8M" resolve="Camera" />
             </node>
           </node>
         </node>
+      </node>
+      <node concept="3ZUotO" id="QOfrm8z9j" role="3Z9vGx">
+        <property role="TrG5h" value="SurveyDroneWithCamera" />
         <node concept="8GF0z" id="QOfrm8z9m" role="3w00ZY">
           <property role="TrG5h" value="camera" />
           <node concept="35c6Ng" id="QOfrm8z9n" role="SPUDp">
@@ -459,6 +450,13 @@
                   <ref role="AsIwW" node="QOfrm8z8x" resolve="videoIn" />
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="QOfrm8z9k" role="66U85">
+          <node concept="AsIwX" id="QOfrm8z9l" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8zbA" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8z8$" resolve="Drone" />
             </node>
           </node>
         </node>
@@ -774,13 +772,6 @@
       </node>
       <node concept="3ZUotO" id="QOfrm8zaK" role="3Z9vGx">
         <property role="TrG5h" value="StabilizedGimbal" />
-        <node concept="8CKM2" id="QOfrm8zaL" role="3w00Zx">
-          <node concept="AsIwX" id="QOfrm8zaM" role="1MHwYB">
-            <node concept="AsIwU" id="QOfrm8zbX" role="AsIwY">
-              <ref role="AsIwW" node="QOfrm8zaz" resolve="Gimbal" />
-            </node>
-          </node>
-        </node>
         <node concept="8EhU9" id="QOfrm8zaN" role="3w00ZY">
           <node concept="fooMJ" id="1WalqIQBMdZ" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMe3" role="fooMH">
@@ -816,16 +807,16 @@
             </node>
           </node>
         </node>
-      </node>
-      <node concept="3ZUotO" id="QOfrm8zaT" role="3Z9vGx">
-        <property role="TrG5h" value="StabilizedDrone" />
-        <node concept="8CKM2" id="QOfrm8zaU" role="3w00Zx">
-          <node concept="AsIwX" id="QOfrm8zaV" role="1MHwYB">
-            <node concept="AsIwU" id="QOfrm8zbZ" role="AsIwY">
-              <ref role="AsIwW" node="QOfrm8zas" resolve="Drone" />
+        <node concept="35c6Ng" id="QOfrm8zaL" role="66U85">
+          <node concept="AsIwX" id="QOfrm8zaM" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8zbX" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8zaz" resolve="Gimbal" />
             </node>
           </node>
         </node>
+      </node>
+      <node concept="3ZUotO" id="QOfrm8zaT" role="3Z9vGx">
+        <property role="TrG5h" value="StabilizedDrone" />
         <node concept="8GF0z" id="QOfrm8zaW" role="3w00ZY">
           <property role="TrG5h" value="gimbal" />
           <node concept="35c6Ng" id="QOfrm8zaX" role="SPUDp">
@@ -865,6 +856,13 @@
                   <ref role="AsIwW" node="QOfrm8zap" resolve="gimbalControl" />
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="QOfrm8zaU" role="66U85">
+          <node concept="AsIwX" id="QOfrm8zaV" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8zbZ" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8zas" resolve="Drone" />
             </node>
           </node>
         </node>

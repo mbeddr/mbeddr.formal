@@ -2,14 +2,13 @@
 <model ref="r:1b158135-05d7-4c53-8f45-fe6bb6bb7a83(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_09_Connect_The_Boundary_To_Its_Internals)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
   </imports>
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
-      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
@@ -21,6 +20,9 @@
       <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
+      </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE" />
@@ -50,12 +52,8 @@
       <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
         <child id="3407750889245047224" name="reference" index="3rczFo" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
@@ -294,17 +292,17 @@
       <node concept="3ZUotO" id="4WRUqFfWGXy" role="3Z9vGx">
         <property role="TrG5h" value="UpdatedController" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <node concept="8CKM2" id="4WRUqFfWGXz" role="3w00Zx">
-          <node concept="AsIwX" id="4WRUqFfWGX$" role="1MHwYB">
-            <node concept="AsIwU" id="4WRUqFfWGX_" role="AsIwY">
-              <ref role="AsIwW" node="4WRUqFfWGWB" resolve="FlightController" />
-            </node>
-          </node>
-        </node>
         <node concept="8GF0z" id="4WRUqFfWHe0" role="3w00ZY">
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="healthMonitor" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        </node>
+        <node concept="35c6Ng" id="4WRUqFfWGXz" role="66U85">
+          <node concept="AsIwX" id="4WRUqFfWGX$" role="2_tBl3">
+            <node concept="AsIwU" id="4WRUqFfWGX_" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfWGWB" resolve="FlightController" />
+            </node>
+          </node>
         </node>
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGXA" role="3Z9vGx">
@@ -329,8 +327,8 @@
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="4WRUqFfWGXG" role="3w00Zx">
-          <node concept="AsIwX" id="4WRUqFfWGXH" role="1MHwYB">
+        <node concept="35c6Ng" id="4WRUqFfWGXG" role="66U85">
+          <node concept="AsIwX" id="4WRUqFfWGXH" role="2_tBl3">
             <node concept="AsIwU" id="4WRUqFfWGXI" role="AsIwY">
               <ref role="AsIwW" node="4WRUqFfWGWH" resolve="Drone" />
             </node>

@@ -2,7 +2,7 @@
 <model ref="r:b7379b3f-6398-4e92-b67c-e27ffab19644(com.symo.sysmlv2.tutorial.lessons.Part_X_Advanced_Language_Topics.Lesson_03_Model_One_Drone_Across_Its_Lifetime)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -13,7 +13,6 @@
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
-      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
         <child id="4376090928945101101" name="value" index="2gbwqI" />
       </concept>
@@ -27,6 +26,9 @@
       </concept>
       <concept id="4376090928965370542" name="com.symo.sysmlv2.baselan.structure.SysMLv2OccurrenceUsage" flags="ng" index="2hsbOH">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
+      </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -54,14 +56,10 @@
       <concept id="7267068243734581638" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Type" flags="ngI" index="3eyS6m">
         <property id="4117158836588428177" name="isIndividual" index="3b_qQO" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="8930763252716192330" name="content" index="8GFem" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
@@ -142,13 +140,6 @@
       <node concept="3ZUotO" id="VFfRMaGPd$" role="3Z9vGx">
         <property role="3b_qQO" value="true" />
         <property role="TrG5h" value="Drone17" />
-        <node concept="8CKM2" id="VFfRMaGPd_" role="3w00Zx">
-          <node concept="AsIwX" id="VFfRMaGPdA" role="1MHwYB">
-            <node concept="AsIwU" id="VFfRMaGPdB" role="AsIwY">
-              <ref role="AsIwW" node="VFfRMaGPdd" resolve="DeliveryDrone" />
-            </node>
-          </node>
-        </node>
         <node concept="8EhU9" id="VFfRMaGPdD" role="3w00ZY">
           <property role="TrG5h" value="serialNumber" />
           <node concept="1_WVX6" id="VFfRMaGPdE" role="2gbwqI">
@@ -159,6 +150,13 @@
               <node concept="AsIwU" id="VFfRMaGPdK" role="AsIwY">
                 <ref role="AsIwW" node="VFfRMaGPde" resolve="serialNumber" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="VFfRMaGPd_" role="66U85">
+          <node concept="AsIwX" id="VFfRMaGPdA" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaGPdB" role="AsIwY">
+              <ref role="AsIwW" node="VFfRMaGPdd" resolve="DeliveryDrone" />
             </node>
           </node>
         </node>
@@ -528,13 +526,6 @@
       <node concept="3ZUotO" id="VFfRMaGPhB" role="3Z9vGx">
         <property role="3b_qQO" value="true" />
         <property role="TrG5h" value="Drone23" />
-        <node concept="8CKM2" id="VFfRMaGPhC" role="3w00Zx">
-          <node concept="AsIwX" id="VFfRMaGPhD" role="1MHwYB">
-            <node concept="AsIwU" id="VFfRMaGPhE" role="AsIwY">
-              <ref role="AsIwW" node="VFfRMaGPhi" resolve="InspectionDrone" />
-            </node>
-          </node>
-        </node>
         <node concept="8EhU9" id="VFfRMaGPhG" role="3w00ZY">
           <property role="TrG5h" value="serialNumber" />
           <node concept="1_WVX6" id="VFfRMaGPhH" role="2gbwqI">
@@ -545,6 +536,13 @@
               <node concept="AsIwU" id="VFfRMaGPhN" role="AsIwY">
                 <ref role="AsIwW" node="VFfRMaGPhj" resolve="serialNumber" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="VFfRMaGPhC" role="66U85">
+          <node concept="AsIwX" id="VFfRMaGPhD" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaGPhE" role="AsIwY">
+              <ref role="AsIwW" node="VFfRMaGPhi" resolve="InspectionDrone" />
             </node>
           </node>
         </node>
@@ -636,13 +634,6 @@
       <node concept="3ZUotO" id="VFfRMaGPi_" role="3Z9vGx">
         <property role="3b_qQO" value="true" />
         <property role="TrG5h" value="Drone23" />
-        <node concept="8CKM2" id="VFfRMaGPiA" role="3w00Zx">
-          <node concept="AsIwX" id="VFfRMaGPiB" role="1MHwYB">
-            <node concept="AsIwU" id="VFfRMaGPiC" role="AsIwY">
-              <ref role="AsIwW" node="VFfRMaGPie" resolve="InspectionDrone" />
-            </node>
-          </node>
-        </node>
         <node concept="8EhU9" id="VFfRMaGPiE" role="3w00ZY">
           <property role="TrG5h" value="serialNumber" />
           <node concept="1_WVX6" id="VFfRMaGPiF" role="2gbwqI">
@@ -653,6 +644,13 @@
               <node concept="AsIwU" id="VFfRMaGPiL" role="AsIwY">
                 <ref role="AsIwW" node="VFfRMaGPif" resolve="serialNumber" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="VFfRMaGPiA" role="66U85">
+          <node concept="AsIwX" id="VFfRMaGPiB" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMaGPiC" role="AsIwY">
+              <ref role="AsIwW" node="VFfRMaGPie" resolve="InspectionDrone" />
             </node>
           </node>
         </node>

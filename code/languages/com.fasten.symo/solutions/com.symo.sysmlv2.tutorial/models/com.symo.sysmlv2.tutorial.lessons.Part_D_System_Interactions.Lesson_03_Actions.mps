@@ -2,7 +2,7 @@
 <model ref="r:1a0f92ce-ea19-4853-b130-ed5d490a1350(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_03_Actions)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports />
   <registry>
@@ -22,6 +22,9 @@
       </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
@@ -45,7 +48,6 @@
         <child id="6353433212932081538" name="content" index="SPUDq" />
       </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
-        <child id="6353433212885159901" name="specializes" index="66U85" />
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
@@ -363,18 +365,18 @@
       </node>
       <node concept="66U8D" id="6wXJlaqE8vn" role="3Z9vGx">
         <property role="TrG5h" value="ExpressDelivery" />
+        <node concept="3HG_t4" id="6wXJlaqE8vq" role="66U86">
+          <property role="1_pRss" value="An express delivery does everything a delivery mission does, and also tells the customer when the drone takes off. It inherits planFlight, pickUp, fly and handOver and adds one step." />
+        </node>
+        <node concept="SPUEF" id="6wXJlaqE8vr" role="66U86">
+          <property role="TrG5h" value="notify" />
+        </node>
         <node concept="35c6Ng" id="6wXJlaqE8vo" role="66U85">
           <node concept="AsIwX" id="6wXJlaqE8vp" role="2_tBl3">
             <node concept="AsIwU" id="6wXJlaqE8y0" role="AsIwY">
               <ref role="AsIwW" node="6wXJlaqE8uZ" resolve="DeliveryMission" />
             </node>
           </node>
-        </node>
-        <node concept="3HG_t4" id="6wXJlaqE8vq" role="66U86">
-          <property role="1_pRss" value="An express delivery does everything a delivery mission does, and also tells the customer when the drone takes off. It inherits planFlight, pickUp, fly and handOver and adds one step." />
-        </node>
-        <node concept="SPUEF" id="6wXJlaqE8vr" role="66U86">
-          <property role="TrG5h" value="notify" />
         </node>
       </node>
     </node>

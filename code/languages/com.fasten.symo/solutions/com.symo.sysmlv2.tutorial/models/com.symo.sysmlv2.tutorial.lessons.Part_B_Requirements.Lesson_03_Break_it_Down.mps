@@ -2,7 +2,7 @@
 <model ref="r:9e97a9ea-e0b7-435c-a36d-33648a6207f8(com.symo.sysmlv2.tutorial.lessons.Part_B_Requirements.Lesson_03_Break_it_Down)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -40,10 +40,12 @@
         <child id="6565018810658700187" name="left" index="i2xD8" />
         <child id="6565018810658700188" name="right" index="i2xDf" />
       </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
+      </concept>
       <concept id="3997211576372409960" name="com.symo.sysmlv2.baselan.structure.ISysMLv2IdentifierNameConcept" flags="ngI" index="iIkiC">
         <property id="9028721269218146631" name="declaredShortName" index="6zCXJ" />
       </concept>
-      <concept id="717440187291777380" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinitionRef" flags="ng" index="2uUmlC" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
@@ -98,14 +100,10 @@
       <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
         <child id="3407750889245047224" name="reference" index="3rczFo" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="8930763252716192330" name="content" index="8GFem" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
@@ -920,16 +918,6 @@
       <node concept="2h0jOo" id="1GUTkSopKw2" role="3Z9vGx" />
       <node concept="2uUmlJ" id="VFfRMbEUti" role="3Z9vGx">
         <property role="TrG5h" value="CargoDerivation" />
-        <node concept="2uUmlC" id="VFfRMbEUtj" role="3w00Zx">
-          <node concept="AsIwX" id="VFfRMbEUtk" role="1MHwYB">
-            <node concept="AsIwU" id="VFfRMbEUtl" role="AsIwY">
-              <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
-            </node>
-            <node concept="AsIwU" id="VFfRMbEUtm" role="AsIwY">
-              <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
-            </node>
-          </node>
-        </node>
         <node concept="SPUEH" id="VFfRMbEUtn" role="3w00ZY">
           <property role="2uUgYw" value="true" />
           <property role="35c6MN" value="true" />
@@ -963,6 +951,16 @@
               <node concept="AsIwU" id="VFfRMbEUtF" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="VFfRMbEUtj" role="66U85">
+          <node concept="AsIwX" id="VFfRMbEUtk" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMbEUtl" role="AsIwY">
+              <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+            </node>
+            <node concept="AsIwU" id="VFfRMbEUtm" role="AsIwY">
+              <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
             </node>
           </node>
         </node>
@@ -1236,16 +1234,6 @@
       </node>
       <node concept="2uUmlJ" id="VFfRMbEUuh" role="3Z9vGx">
         <property role="TrG5h" value="CargoDerivation" />
-        <node concept="2uUmlC" id="VFfRMbEUui" role="3w00Zx">
-          <node concept="AsIwX" id="VFfRMbEUuj" role="1MHwYB">
-            <node concept="AsIwU" id="VFfRMbEUuk" role="AsIwY">
-              <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
-            </node>
-            <node concept="AsIwU" id="VFfRMbEUul" role="AsIwY">
-              <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
-            </node>
-          </node>
-        </node>
         <node concept="SPUEH" id="VFfRMbEUum" role="3w00ZY">
           <property role="2uUgYw" value="true" />
           <property role="35c6MN" value="true" />
@@ -1279,6 +1267,16 @@
               <node concept="AsIwU" id="VFfRMbEUuE" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5_mc" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="VFfRMbEUui" role="66U85">
+          <node concept="AsIwX" id="VFfRMbEUuj" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMbEUuk" role="AsIwY">
+              <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+            </node>
+            <node concept="AsIwU" id="VFfRMbEUul" role="AsIwY">
+              <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
             </node>
           </node>
         </node>
@@ -1767,16 +1765,6 @@
       <node concept="2h0jOo" id="VFfRMbEUwY" role="3Z9vGx" />
       <node concept="2uUmlJ" id="VFfRMbEUs4" role="3Z9vGx">
         <property role="TrG5h" value="MissionDerivation" />
-        <node concept="2uUmlC" id="VFfRMbEUs5" role="3w00Zx">
-          <node concept="AsIwX" id="VFfRMbEUs6" role="1MHwYB">
-            <node concept="AsIwU" id="VFfRMbEUs7" role="AsIwY">
-              <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
-            </node>
-            <node concept="AsIwU" id="VFfRMbEUs8" role="AsIwY">
-              <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
-            </node>
-          </node>
-        </node>
         <node concept="SPUEH" id="VFfRMbEUs9" role="3w00ZY">
           <property role="2uUgYw" value="true" />
           <property role="35c6MN" value="true" />
@@ -1831,6 +1819,16 @@
               <node concept="AsIwU" id="VFfRMbEUsD" role="AsIwY">
                 <ref role="AsIwW" node="VFfRMbEUp4" resolve="PropulsionPowerCapability" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="VFfRMbEUs5" role="66U85">
+          <node concept="AsIwX" id="VFfRMbEUs6" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMbEUs7" role="AsIwY">
+              <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+            </node>
+            <node concept="AsIwU" id="VFfRMbEUs8" role="AsIwY">
+              <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
             </node>
           </node>
         </node>

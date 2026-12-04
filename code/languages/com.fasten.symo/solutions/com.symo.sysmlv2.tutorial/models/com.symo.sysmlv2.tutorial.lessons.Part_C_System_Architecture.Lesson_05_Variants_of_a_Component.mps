@@ -2,14 +2,13 @@
 <model ref="r:b4656560-8642-45c9-a27e-574c6982c1c0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_05_Variants_of_a_Component)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
   </imports>
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
-      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9" />
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
         <property id="8930763252717678344" name="upper" index="8EhVk" />
@@ -26,6 +25,9 @@
       </concept>
       <concept id="4376090928958005870" name="com.symo.sysmlv2.baselan.structure.SysMLv2FlowUsage" flags="ng" index="2hSLRH">
         <child id="4376090928958005871" name="payload" index="2hSLRG" />
+      </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE" />
@@ -61,15 +63,12 @@
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
         <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
       </concept>
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
-        <child id="7140692429570900092" name="specializes" index="3xZtmi" />
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
@@ -205,8 +204,8 @@
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="6p3MfvoMe8X" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMe8Y" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMe8X" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMe8Y" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMe8Z" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMe8E" resolve="Motor" />
             </node>
@@ -232,8 +231,8 @@
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="6p3MfvoMe97" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMe98" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMe97" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMe98" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMe99" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMe8E" resolve="Motor" />
             </node>
@@ -286,15 +285,15 @@
         <node concept="3HG_t4" id="6p3MfvoMe9s" role="3w00ZY">
           <property role="1_pRss" value="A brushless motor that also reports its temperature. It inherits from both generals: mass, command port, speed controller and temperature port." />
         </node>
-        <node concept="8CKM2" id="6p3MfvoMe9t" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMe9u" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMe9t" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMe9u" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMe9v" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMe8R" resolve="BrushlessMotor" />
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="6p3MfvoMe9w" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMe9x" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMe9w" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMe9x" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMe9y" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMe9k" resolve="TemperatureReporter" />
             </node>
@@ -410,8 +409,8 @@
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="6p3MfvoMead" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMeae" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMead" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMeae" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMeaf" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMe9U" resolve="Motor" />
             </node>
@@ -437,8 +436,8 @@
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="6p3MfvoMean" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMeao" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMean" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMeao" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMeap" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMe9U" resolve="Motor" />
             </node>
@@ -585,15 +584,15 @@
       </node>
       <node concept="3w00Z_" id="6p3MfvoMebf" role="3Z9vGx">
         <property role="TrG5h" value="LiPoCharge" />
-        <node concept="3w00Zy" id="6p3MfvoMebg" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMebh" role="1MHwYB">
+        <node concept="3HG_t4" id="6p3MfvoMebj" role="3w00ZY">
+          <property role="1_pRss" value="Energy from a lithium-polymer cell." />
+        </node>
+        <node concept="35c6Ng" id="6p3MfvoMebg" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMebh" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMebi" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMebd" resolve="Charge" />
             </node>
           </node>
-        </node>
-        <node concept="3HG_t4" id="6p3MfvoMebj" role="3w00ZY">
-          <property role="1_pRss" value="Energy from a lithium-polymer cell." />
         </node>
       </node>
       <node concept="3w00Z_" id="6p3MfvoMebk" role="3Z9vGx">
@@ -635,7 +634,7 @@
             </node>
           </node>
         </node>
-        <node concept="3xZtmm" id="6p3MfvoMeb$" role="3xZtmi">
+        <node concept="35c6Ng" id="6p3MfvoMeb$" role="66U85">
           <node concept="AsIwX" id="6p3MfvoMebA" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMebB" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMebm" resolve="PowerPort" />
@@ -1034,8 +1033,8 @@
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="6p3MfvoMee0" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMee1" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMee0" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMee1" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMee2" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMedH" resolve="Battery" />
             </node>
@@ -1054,8 +1053,8 @@
             </node>
           </node>
         </node>
-        <node concept="8CKM2" id="6p3MfvoMee8" role="3w00Zx">
-          <node concept="AsIwX" id="6p3MfvoMee9" role="1MHwYB">
+        <node concept="35c6Ng" id="6p3MfvoMee8" role="66U85">
+          <node concept="AsIwX" id="6p3MfvoMee9" role="2_tBl3">
             <node concept="AsIwU" id="6p3MfvoMeea" role="AsIwY">
               <ref role="AsIwW" node="6p3MfvoMedH" resolve="Battery" />
             </node>

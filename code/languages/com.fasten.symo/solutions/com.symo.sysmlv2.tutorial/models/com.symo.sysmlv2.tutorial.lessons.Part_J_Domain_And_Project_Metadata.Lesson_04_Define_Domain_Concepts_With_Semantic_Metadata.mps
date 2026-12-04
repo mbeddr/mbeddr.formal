@@ -2,7 +2,7 @@
 <model ref="r:7c24c376-0540-4ba2-bd1d-71586919325f(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_04_Define_Domain_Concepts_With_Semantic_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -24,6 +24,9 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
+      </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -43,14 +46,10 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="8930763252716192330" name="content" index="8GFem" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
-        <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="6214786105881513288" name="com.symo.sysmlv2.baselan.structure.ISysMLv2PrefixMetadataOwner" flags="ngI" index="1y9Dp1">
@@ -208,8 +207,8 @@
       <node concept="3ZUotO" id="2XaKQ3VqGfs" role="3Z9vGx">
         <property role="TrG5h" value="FlightController" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <node concept="3w00Zy" id="2XaKQ3VqGft" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3VqGfu" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3VqGft" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3VqGfu" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VqJYE" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3VqGfi" resolve="MonitoredComponent" />
             </node>
@@ -367,8 +366,8 @@
       <node concept="3ZUotO" id="2XaKQ3VqGge" role="3Z9vGx">
         <property role="TrG5h" value="NavigationController" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <node concept="3w00Zy" id="2XaKQ3VqGgf" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3VqGgg" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3VqGgf" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3VqGgg" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VqJYP" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3VqGg8" resolve="AvionicsUnit" />
             </node>
@@ -468,15 +467,15 @@
       <node concept="3ZUotO" id="2XaKQ3VqGgD" role="3Z9vGx">
         <property role="TrG5h" value="NavigationController" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <node concept="3w00Zy" id="2XaKQ3VqGgE" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3VqGgF" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3VqGgE" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3VqGgF" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VqJYX" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3VqGgz" resolve="AvionicsUnit" />
             </node>
           </node>
         </node>
-        <node concept="3w00Zy" id="2XaKQ3VqGgG" role="3w00Zx">
-          <node concept="AsIwX" id="2XaKQ3VqGgH" role="1MHwYB">
+        <node concept="35c6Ng" id="2XaKQ3VqGgG" role="66U85">
+          <node concept="AsIwX" id="2XaKQ3VqGgH" role="2_tBl3">
             <node concept="AsIwU" id="2XaKQ3VqJYY" role="AsIwY">
               <ref role="AsIwW" node="2XaKQ3VqGgp" resolve="MonitoredComponent" />
             </node>
