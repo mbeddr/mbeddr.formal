@@ -585,8 +585,25 @@ Node counts are from the audit snapshot and indicate migration cost.
     - Conjugation now lives only on the typing ref (`DefinitionRef.conjugated`), as in `ConjugatedPortTyping`.
       `SysMLv2PortUsage.conjugated` is removed. Its only reader is the behavior method
       `SysMLv2PortUsage.isConjugated()`, which returns the first type's flag (consistent with
-      `typeDefinition()`). `ChainEnd.effectiveEndDirection`, `ConnectionUsageHelper` and
-      `InterfaceUsageHelper` call that method.
+      `typeDefinition()`). `ConnectionUsageHelper` and `InterfaceUsageHelper` call that method; they compare
+      the first types only, so pairing them with the first typing's `~` is consistent.
+    - Per-typing conjugation (follow-up, 2026-12-04). A port typed `P, ~Q` is conjugated for Q's features
+      only (8.3.12: each `ConjugatedPortTyping` is a typing of its own). The new behavior method
+      `SysMLv2PortUsage.isConjugatedFor(feature)` returns the `~` of the typing whose definition owns the
+      feature or specializes its owner, and falls back to `isConjugated()`. `ChainEnd.effectiveEndDirection`
+      now calls it for each port in the chain, with the next feature of the chain as the argument.
+      - Tests in `_031_FlowEndsConjugatedPorts`:
+        - `CmdPort` with `in cmd`, and `Hub` with `mixed : TelemetryPort, ~CmdPort` and
+          `reversed : ~CmdPort, TelemetryPort`;
+        - `okMixedConjSource` and `okReversedConjSource` (source `cmd`, flipped to out);
+        - `badMixedPlainSource` and `badReversedPlainSource` (source `ack`, still in).
+      - The root also gained a "no unexpected errors" check (`CheckNodeForErrorMessagesOperation`). Before,
+        nothing tested its `ok*` flows.
+      - Mutants:
+        - first typing only: the error-messages check fails;
+        - any conjugated typing counts (checked before the owner match): `badReversedPlainSource` fails.
+          With `TelemetryPort` listed first, this mutant is equivalent, which is why the `reversed` port
+          exists.
     - Migration `PortConjugationToTyping` (language version 28 → 29) moves a set port flag onto the first
       `types` child and drops the old property. 61 flags moved: the project went from 2 to 63 conjugated refs.
       It has to run with `haltOnPrecheckFailure:false`, because the undeclared property counts as a pre-check
@@ -792,10 +809,18 @@ Node counts are from the audit snapshot and indicate migration cost.
   - `all` appears in neither the 2.1 Beta 2 flow grammar nor the pilot master grammar; the formal 2.0 PDF
     was not checked.
   - If it came from 2.0, it is a misplaced `isSufficient` (B-2). Otherwise it is an extra feature (B-1).
-- [ ] **U4 — `SatisfyRequirementUsage.isAsserted`.**
+  - Update 2026-12-04: the importer's own ANTLR grammar (`SysMLv2Parser.g4`) does have it:
+    `flowDeclaration: … | ( ALL )? flowEndMember TO flowEndMember`. The KerML grammar has
+    `isSufficient='all'` in the same place on connectors. So it is B-2, a misplaced `isSufficient`, not an
+    extra feature. The importer reads it into `isAll`, so `flow all a to b` round-trips.
+  - Decision 2026-12-04: keep `isAll` on `FlowUsage` for now. Move it to `isSufficient` on Type once that
+    is modelled. A removal was tried and reverted, because it would have broken the round-trip.
+- [x] **U4 — `SatisfyRequirementUsage.isAsserted`.** Accepted 2026-12-04, no change.
   - The pilot grammar has `'assert'?`, which makes it syntax-only.
   - The 2.1 Beta 2 PDF extraction shows `'assert'` without `?`, possibly an extraction artifact.
   - Optionality could not be confirmed from the OMG text.
+  - Kept as an optional flag: the importer reads `assert` into it and the text generator writes it back.
+    This handles both readings and loses nothing.
 - [ ] **U5 — Per-operator expressions (D21).** B by definition, but they map mechanically onto
   `OperatorExpression.operator`, so the risk is low. Rated 2.
 - [ ] **U6 — Missing KerML inheritance (D1).**
