@@ -2,7 +2,7 @@
 <model ref="r:1b158135-05d7-4c53-8f45-fe6bb6bb7a83(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_09_Connect_The_Boundary_To_Its_Internals)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -40,8 +40,10 @@
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+        <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
+      <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
@@ -51,17 +53,13 @@
       <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
-      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298135" name="types" index="3w00ZT" />
-      </concept>
+      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
         <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-        <child id="7140692429570900101" name="types" index="3xZtlF" />
       </concept>
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
@@ -112,8 +110,8 @@
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-          <node concept="3w00Zy" id="4WRUqFfWGWz" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGW$" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGWz" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGW$" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGW_" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGWw" resolve="FlightCommand" />
               </node>
@@ -129,7 +127,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="commandIn" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGWD" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGWD" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGWF" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGWG" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGWx" resolve="CommandPort" />
@@ -146,7 +144,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="commandIn" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGWJ" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGWJ" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGWL" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGWM" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGWx" resolve="CommandPort" />
@@ -158,8 +156,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="flightController" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGWO" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGWP" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGWO" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGWP" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGWQ" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGWB" resolve="FlightController" />
               </node>
@@ -201,7 +199,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="commandOut" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGX3" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGX3" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGX5" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGX6" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGWx" resolve="CommandPort" />
@@ -217,8 +215,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="station" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGX9" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGXa" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGX9" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGXa" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGXb" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGX1" resolve="GroundStation" />
               </node>
@@ -229,8 +227,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="drone" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGXd" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGXe" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGXd" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGXe" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGXf" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGWH" resolve="Drone" />
               </node>
@@ -316,17 +314,17 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="flightController" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGXC" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGXD" role="1MHwYB">
-              <node concept="AsIwU" id="4WRUqFfWGXE" role="AsIwY">
-                <ref role="AsIwW" node="4WRUqFfWGXy" resolve="UpdatedController" />
-              </node>
-            </node>
-          </node>
           <node concept="fooMJ" id="1WalqIQBMeV" role="3wdj9d">
             <node concept="AsIwX" id="1WalqIQBMeZ" role="fooMH">
               <node concept="AsIwU" id="1WalqIQBMf0" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGWN" resolve="flightController" />
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="4WRUqFfWGXC" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGXD" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfWGXE" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfWGXy" resolve="UpdatedController" />
               </node>
             </node>
           </node>
@@ -361,8 +359,8 @@
           <property role="TrG5h" value="data" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-          <node concept="3w00Zy" id="4WRUqFfWGXP" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGXQ" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGXP" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGXQ" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGXR" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGXM" resolve="Telemetry" />
               </node>
@@ -378,7 +376,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="telemetryOut" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGXV" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGXV" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGXX" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGXY" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGXN" resolve="TelemetryPort" />
@@ -395,7 +393,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="telemetryOut" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGY1" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGY1" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGY3" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGY4" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGXN" resolve="TelemetryPort" />
@@ -407,8 +405,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="flightController" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGY6" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGY7" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGY6" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGY7" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGY8" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGXT" resolve="FlightController" />
               </node>
@@ -424,7 +422,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="telemetryIn" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGYb" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGYb" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGYd" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGYe" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGXN" resolve="TelemetryPort" />
@@ -440,8 +438,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="drone" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGYh" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGYi" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGYh" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGYi" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGYj" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGXZ" resolve="Drone" />
               </node>
@@ -452,8 +450,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="station" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGYl" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGYm" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGYl" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGYm" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGYn" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGY9" resolve="GroundStation" />
               </node>
@@ -483,8 +481,8 @@
           <property role="TrG5h" value="data" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-          <node concept="3w00Zy" id="4WRUqFfWGYu" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGYv" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGYu" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGYv" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGYw" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYr" resolve="Telemetry" />
               </node>
@@ -500,7 +498,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="telemetryOut" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGY$" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGY$" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGYA" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGYB" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYs" resolve="TelemetryPort" />
@@ -517,7 +515,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="telemetryOut" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGYE" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGYE" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGYG" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGYH" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYs" resolve="TelemetryPort" />
@@ -529,8 +527,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="flightController" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGYJ" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGYK" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGYJ" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGYK" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGYL" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYy" resolve="FlightController" />
               </node>
@@ -572,7 +570,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="telemetryIn" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfWGYY" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfWGYY" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfWGZ0" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGZ1" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYs" resolve="TelemetryPort" />
@@ -588,8 +586,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="drone" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGZ4" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGZ5" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGZ4" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGZ5" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGZ6" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYC" resolve="Drone" />
               </node>
@@ -600,8 +598,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="station" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfWGZ8" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfWGZ9" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfWGZ8" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfWGZ9" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWGZa" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfWGYW" resolve="GroundStation" />
               </node>

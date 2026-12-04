@@ -2,7 +2,7 @@
 <model ref="r:bd92b617-a3e0-4186-9caf-10002013d0d9(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_02_Add_Behavior_And_Verification)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -19,10 +19,8 @@
       </concept>
       <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
-        <child id="8930763252717678425" name="types" index="8EhU5" />
         <child id="4376090928945101101" name="value" index="2gbwqI" />
       </concept>
-      <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
@@ -58,6 +56,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+        <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081529" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseUsage" flags="ng" index="SPUEx" />
@@ -67,7 +66,6 @@
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081525" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementUsage" flags="ng" index="SPUEH" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
-        <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="6353433212932081538" name="content" index="SPUDq" />
       </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
@@ -77,7 +75,6 @@
       <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
         <property id="5477295978551104337" name="isImplicitRef" index="1Bdp3X" />
         <child id="284754763120096648" name="value" index="34b1dU" />
-        <child id="284754763101489703" name="types" index="35c6Nl" />
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
@@ -94,17 +91,11 @@
       <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
-      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298135" name="types" index="3w00ZT" />
-      </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298127" name="specializes" index="3w00Zx" />
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
-      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
-        <child id="7140692429570900101" name="types" index="3xZtlF" />
-      </concept>
+      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn" />
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
@@ -182,7 +173,7 @@
           <property role="TrG5h" value="image" />
           <property role="1Bdp3X" value="true" />
           <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-          <node concept="35c6Ng" id="QOfrm8GLm" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GLm" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GLn" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GOC" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GLi" resolve="VideoFrame" />
@@ -195,7 +186,7 @@
         <property role="TrG5h" value="Camera" />
         <node concept="8EhU9" id="QOfrm8GLp" role="3w00ZY">
           <property role="TrG5h" value="mass" />
-          <node concept="8EhVB" id="QOfrm8GLq" role="8EhU5">
+          <node concept="35c6Ng" id="QOfrm8GLq" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GLr" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GOD" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
@@ -211,7 +202,7 @@
         <property role="TrG5h" value="CameraMass" />
         <node concept="38pZY" id="QOfrm8GLt" role="66U86">
           <property role="TrG5h" value="camera" />
-          <node concept="35c6Ng" id="QOfrm8GLu" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GLu" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GLv" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GOF" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GLo" resolve="Camera" />
@@ -304,7 +295,7 @@
         </node>
         <node concept="3xZtmn" id="QOfrm8GLF" role="3w00ZY">
           <property role="TrG5h" value="videoOut" />
-          <node concept="3xZtmm" id="QOfrm8GLG" role="3xZtlF">
+          <node concept="35c6Ng" id="QOfrm8GLG" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GLH" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GOI" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GLj" resolve="VideoPort" />
@@ -317,8 +308,8 @@
         <property role="TrG5h" value="SurveyDrone" />
         <node concept="8GF0z" id="QOfrm8GLJ" role="3w00ZY">
           <property role="TrG5h" value="camera" />
-          <node concept="8CKM2" id="QOfrm8GLK" role="3w00ZT">
-            <node concept="AsIwX" id="QOfrm8GLL" role="1MHwYB">
+          <node concept="35c6Ng" id="QOfrm8GLK" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8GLL" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GOJ" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GL_" resolve="CameraModule" />
               </node>
@@ -351,7 +342,7 @@
           <property role="TrG5h" value="picture" />
           <property role="1Bdp3X" value="true" />
           <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-          <node concept="35c6Ng" id="QOfrm8GLU" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GLU" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GLV" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GOL" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GLi" resolve="VideoFrame" />
@@ -430,7 +421,7 @@
         <property role="TrG5h" value="CameraMassVerification" />
         <node concept="38pZY" id="QOfrm8GMe" role="66U86">
           <property role="TrG5h" value="testCamera" />
-          <node concept="35c6Ng" id="QOfrm8GMf" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GMf" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GMg" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GOS" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GLo" resolve="Camera" />
@@ -456,7 +447,7 @@
             <property role="TrG5h" value="measuredMass" />
             <property role="1Bdp3X" value="true" />
             <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-            <node concept="35c6Ng" id="QOfrm8GMn" role="35c6Nl">
+            <node concept="35c6Ng" id="QOfrm8GMn" role="SPUDp">
               <node concept="AsIwX" id="QOfrm8GMo" role="2_tBl3">
                 <node concept="AsIwU" id="QOfrm8GOT" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
@@ -472,16 +463,6 @@
           <node concept="35c6Nh" id="QOfrm8GMp" role="1B_F37">
             <property role="TrG5h" value="verdict" />
             <property role="1Bdp3X" value="true" />
-            <node concept="35c6Ng" id="QOfrm8GMq" role="35c6Nl">
-              <node concept="AsIwX" id="QOfrm8GMr" role="2_tBl3">
-                <node concept="AsIwU" id="QOfrm8GOV" role="AsIwY">
-                  <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
-                </node>
-                <node concept="AsIwU" id="QOfrm8GOW" role="AsIwY">
-                  <ref role="AsIwW" to="l681:4QEfSMD5A3i" resolve="VerdictKind" />
-                </node>
-              </node>
-            </node>
             <node concept="3koz$G" id="QOfrm8GMs" role="34b1dU">
               <node concept="AsIwX" id="QOfrm8GMv" role="3koz$E">
                 <node concept="AsIwU" id="QOfrm8GOX" role="AsIwY">
@@ -522,6 +503,16 @@
                       </node>
                     </node>
                   </node>
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Ng" id="QOfrm8GMq" role="SPUDp">
+              <node concept="AsIwX" id="QOfrm8GMr" role="2_tBl3">
+                <node concept="AsIwU" id="QOfrm8GOV" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
+                </node>
+                <node concept="AsIwU" id="QOfrm8GOW" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5A3i" resolve="VerdictKind" />
                 </node>
               </node>
             </node>
@@ -569,8 +560,8 @@
         <property role="TrG5h" value="ImagingDrone" />
         <node concept="8GF0z" id="QOfrm8GMF" role="3w00ZY">
           <property role="TrG5h" value="camera" />
-          <node concept="8CKM2" id="QOfrm8GMG" role="3w00ZT">
-            <node concept="AsIwX" id="QOfrm8GMH" role="1MHwYB">
+          <node concept="35c6Ng" id="QOfrm8GMG" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8GMH" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GP1" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GLW" resolve="ImagingCamera" />
               </node>
@@ -582,8 +573,8 @@
         <property role="TrG5h" value="Campaign" />
         <node concept="8GF0z" id="QOfrm8GMJ" role="3w00ZY">
           <property role="TrG5h" value="drone" />
-          <node concept="8CKM2" id="QOfrm8GMK" role="3w00ZT">
-            <node concept="AsIwX" id="QOfrm8GML" role="1MHwYB">
+          <node concept="35c6Ng" id="QOfrm8GMK" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8GML" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GP2" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GME" resolve="ImagingDrone" />
               </node>
@@ -615,13 +606,6 @@
         </node>
         <node concept="SPUEx" id="QOfrm8GMR" role="3w00ZY">
           <property role="TrG5h" value="massCheck" />
-          <node concept="35c6Ng" id="QOfrm8GMS" role="SPUDp">
-            <node concept="AsIwX" id="QOfrm8GMT" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrm8GP3" role="AsIwY">
-                <ref role="AsIwW" node="QOfrm8GMd" resolve="CameraMassVerification" />
-              </node>
-            </node>
-          </node>
           <node concept="38pZY" id="QOfrm8GMU" role="SPUDq">
             <node concept="fooMJ" id="1WalqIQBMjf" role="3wdj9d">
               <node concept="AsIwX" id="1WalqIQBMjj" role="fooMH">
@@ -646,6 +630,13 @@
                     <ref role="AsIwW" node="QOfrm8GMF" resolve="camera" />
                   </node>
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="QOfrm8GMS" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8GMT" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8GP3" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8GMd" resolve="CameraMassVerification" />
               </node>
             </node>
           </node>
@@ -695,7 +686,7 @@
         <property role="TrG5h" value="Gimbal" />
         <node concept="8EhU9" id="QOfrm8GNa" role="3w00ZY">
           <property role="TrG5h" value="mass" />
-          <node concept="8EhVB" id="QOfrm8GNb" role="8EhU5">
+          <node concept="35c6Ng" id="QOfrm8GNb" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GNc" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GP7" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
@@ -711,7 +702,7 @@
         <property role="TrG5h" value="GimbalMass" />
         <node concept="38pZY" id="QOfrm8GNe" role="66U86">
           <property role="TrG5h" value="gimbal" />
-          <node concept="35c6Ng" id="QOfrm8GNf" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GNf" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GNg" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GP9" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GN9" resolve="Gimbal" />
@@ -843,7 +834,7 @@
         <property role="TrG5h" value="Gimbal" />
         <node concept="8EhU9" id="QOfrm8GNA" role="3w00ZY">
           <property role="TrG5h" value="mass" />
-          <node concept="8EhVB" id="QOfrm8GNB" role="8EhU5">
+          <node concept="35c6Ng" id="QOfrm8GNB" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GNC" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GPf" role="AsIwY">
                 <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
@@ -859,7 +850,7 @@
         <property role="TrG5h" value="GimbalMass" />
         <node concept="38pZY" id="QOfrm8GNE" role="66U86">
           <property role="TrG5h" value="gimbal" />
-          <node concept="35c6Ng" id="QOfrm8GNF" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GNF" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GNG" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GPh" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GN_" resolve="Gimbal" />
@@ -957,7 +948,7 @@
           <property role="TrG5h" value="command" />
           <property role="1Bdp3X" value="true" />
           <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-          <node concept="35c6Ng" id="QOfrm8GNV" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GNV" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GNW" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GPk" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GN$" resolve="GimbalCommand" />
@@ -990,7 +981,7 @@
         <property role="TrG5h" value="GimbalMassVerification" />
         <node concept="38pZY" id="QOfrm8GO4" role="66U86">
           <property role="TrG5h" value="testGimbal" />
-          <node concept="35c6Ng" id="QOfrm8GO5" role="35c6Nl">
+          <node concept="35c6Ng" id="QOfrm8GO5" role="SPUDp">
             <node concept="AsIwX" id="QOfrm8GO6" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GPn" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GN_" resolve="Gimbal" />
@@ -1016,7 +1007,7 @@
             <property role="TrG5h" value="measuredMass" />
             <property role="1Bdp3X" value="true" />
             <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-            <node concept="35c6Ng" id="QOfrm8GOd" role="35c6Nl">
+            <node concept="35c6Ng" id="QOfrm8GOd" role="SPUDp">
               <node concept="AsIwX" id="QOfrm8GOe" role="2_tBl3">
                 <node concept="AsIwU" id="QOfrm8GPo" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
@@ -1032,16 +1023,6 @@
           <node concept="35c6Nh" id="QOfrm8GOf" role="1B_F37">
             <property role="TrG5h" value="verdict" />
             <property role="1Bdp3X" value="true" />
-            <node concept="35c6Ng" id="QOfrm8GOg" role="35c6Nl">
-              <node concept="AsIwX" id="QOfrm8GOh" role="2_tBl3">
-                <node concept="AsIwU" id="QOfrm8GPq" role="AsIwY">
-                  <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
-                </node>
-                <node concept="AsIwU" id="QOfrm8GPr" role="AsIwY">
-                  <ref role="AsIwW" to="l681:4QEfSMD5A3i" resolve="VerdictKind" />
-                </node>
-              </node>
-            </node>
             <node concept="3koz$G" id="QOfrm8GOi" role="34b1dU">
               <node concept="AsIwX" id="QOfrm8GOl" role="3koz$E">
                 <node concept="AsIwU" id="QOfrm8GPs" role="AsIwY">
@@ -1085,6 +1066,16 @@
                 </node>
               </node>
             </node>
+            <node concept="35c6Ng" id="QOfrm8GOg" role="SPUDp">
+              <node concept="AsIwX" id="QOfrm8GOh" role="2_tBl3">
+                <node concept="AsIwU" id="QOfrm8GPq" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
+                </node>
+                <node concept="AsIwU" id="QOfrm8GPr" role="AsIwY">
+                  <ref role="AsIwW" to="l681:4QEfSMD5A3i" resolve="VerdictKind" />
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -1092,8 +1083,8 @@
         <property role="TrG5h" value="GimbalCampaign" />
         <node concept="8GF0z" id="QOfrm8GOo" role="3w00ZY">
           <property role="TrG5h" value="gimbal" />
-          <node concept="8CKM2" id="QOfrm8GOp" role="3w00ZT">
-            <node concept="AsIwX" id="QOfrm8GOq" role="1MHwYB">
+          <node concept="35c6Ng" id="QOfrm8GOp" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8GOq" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8GPt" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8GNX" resolve="WorkingGimbal" />
               </node>
@@ -1120,13 +1111,6 @@
         </node>
         <node concept="SPUEx" id="QOfrm8GOv" role="3w00ZY">
           <property role="TrG5h" value="massCheck" />
-          <node concept="35c6Ng" id="QOfrm8GOw" role="SPUDp">
-            <node concept="AsIwX" id="QOfrm8GOx" role="2_tBl3">
-              <node concept="AsIwU" id="QOfrm8GPu" role="AsIwY">
-                <ref role="AsIwW" node="QOfrm8GO3" resolve="GimbalMassVerification" />
-              </node>
-            </node>
-          </node>
           <node concept="38pZY" id="QOfrm8GOy" role="SPUDq">
             <node concept="fooMJ" id="1WalqIQBMjl" role="3wdj9d">
               <node concept="AsIwX" id="1WalqIQBMjp" role="fooMH">
@@ -1142,6 +1126,13 @@
                     <ref role="AsIwW" node="QOfrm8GOo" resolve="gimbal" />
                   </node>
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="QOfrm8GOw" role="SPUDp">
+            <node concept="AsIwX" id="QOfrm8GOx" role="2_tBl3">
+              <node concept="AsIwU" id="QOfrm8GPu" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8GO3" resolve="GimbalMassVerification" />
               </node>
             </node>
           </node>

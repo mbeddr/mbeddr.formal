@@ -2,12 +2,11 @@
 <model ref="r:f08f5305-c96a-4794-8ece-3b1aaece3075(com.symo.sysmlv2.tutorial.lessons.Part_A_Foundations.Lesson_02_Several_of_a_Kind)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
   </languages>
   <imports />
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
-      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
         <property id="8930763252717678344" name="upper" index="8EhVk" />
         <property id="8930763252717678343" name="lower" index="8EhVr" />
@@ -16,6 +15,9 @@
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
         <reference id="8642959026948349261" name="target" index="AsIwW" />
@@ -26,13 +28,9 @@
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
+        <child id="6353433212932081537" name="types" index="SPUDp" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
-      </concept>
-      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298135" name="types" index="3w00ZT" />
-      </concept>
+      <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
@@ -96,8 +94,8 @@
         </node>
         <node concept="8GF0z" id="7vLXn591EUm" role="3w00ZY">
           <property role="TrG5h" value="battery" />
-          <node concept="8CKM2" id="7vLXn591EUn" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7djy" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EUn" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7djy" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7djz" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EU8" resolve="DroneParts" />
               </node>
@@ -110,8 +108,12 @@
         <node concept="8GF0z" id="7vLXn591EUo" role="3w00ZY">
           <property role="TrG5h" value="propellers" />
           <property role="4JrGu" value="true" />
-          <node concept="8CKM2" id="7vLXn591EUp" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7djv" role="1MHwYB">
+          <node concept="8EhVq" id="7vLXn591EUq" role="SPUDo">
+            <property role="8EhVr" value="4" />
+            <property role="8EhVk" value="4" />
+          </node>
+          <node concept="35c6Ng" id="7vLXn591EUp" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7djv" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7djw" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EU8" resolve="DroneParts" />
               </node>
@@ -120,15 +122,11 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="7vLXn591EUq" role="SPUDo">
-            <property role="8EhVr" value="4" />
-            <property role="8EhVk" value="4" />
-          </node>
         </node>
         <node concept="8GF0z" id="7vLXn591EUr" role="3w00ZY">
           <property role="TrG5h" value="flightController" />
-          <node concept="8CKM2" id="7vLXn591EUs" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7djs" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EUs" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7djs" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7djt" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EU8" resolve="DroneParts" />
               </node>
@@ -151,8 +149,8 @@
       </node>
       <node concept="8GF0z" id="7vLXn591EUw" role="3Z9vGx">
         <property role="TrG5h" value="inspectionDrone" />
-        <node concept="8CKM2" id="7vLXn591EUx" role="3w00ZT">
-          <node concept="AsIwX" id="4dRTMKM7djp" role="1MHwYB">
+        <node concept="35c6Ng" id="7vLXn591EUx" role="SPUDp">
+          <node concept="AsIwX" id="4dRTMKM7djp" role="2_tBl3">
             <node concept="AsIwU" id="4dRTMKM7djq" role="AsIwY">
               <ref role="AsIwW" node="7vLXn591EUh" resolve="Quadcopters" />
             </node>
@@ -164,8 +162,8 @@
       </node>
       <node concept="8GF0z" id="7vLXn591EYU" role="3Z9vGx">
         <property role="TrG5h" value="deliveryDrone" />
-        <node concept="8CKM2" id="7vLXn591EYV" role="3w00ZT">
-          <node concept="AsIwX" id="4dRTMKM7djm" role="1MHwYB">
+        <node concept="35c6Ng" id="7vLXn591EYV" role="SPUDp">
+          <node concept="AsIwX" id="4dRTMKM7djm" role="2_tBl3">
             <node concept="AsIwU" id="4dRTMKM7djn" role="AsIwY">
               <ref role="AsIwW" node="7vLXn591EUh" resolve="Quadcopters" />
             </node>
@@ -199,8 +197,8 @@
         <property role="TrG5h" value="Hexacopter" />
         <node concept="8GF0z" id="7vLXn591EUE" role="3w00ZY">
           <property role="TrG5h" value="battery" />
-          <node concept="8CKM2" id="7vLXn591EUF" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7djj" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EUF" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7djj" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7djk" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EU8" resolve="DroneParts" />
               </node>
@@ -212,8 +210,12 @@
         </node>
         <node concept="8GF0z" id="7vLXn591EUG" role="3w00ZY">
           <property role="TrG5h" value="spareBattery" />
-          <node concept="8CKM2" id="7vLXn591EUH" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7djg" role="1MHwYB">
+          <node concept="8EhVq" id="7vLXn591EUI" role="SPUDo">
+            <property role="8EhVr" value="0" />
+            <property role="8EhVk" value="1" />
+          </node>
+          <node concept="35c6Ng" id="7vLXn591EUH" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7djg" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7djh" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EU8" resolve="DroneParts" />
               </node>
@@ -222,16 +224,16 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="7vLXn591EUI" role="SPUDo">
-            <property role="8EhVr" value="0" />
-            <property role="8EhVk" value="1" />
-          </node>
         </node>
         <node concept="8GF0z" id="7vLXn591EUJ" role="3w00ZY">
           <property role="TrG5h" value="propellers" />
           <property role="4JrGu" value="true" />
-          <node concept="8CKM2" id="7vLXn591EUK" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7djd" role="1MHwYB">
+          <node concept="8EhVq" id="7vLXn591EUL" role="SPUDo">
+            <property role="8EhVr" value="6" />
+            <property role="8EhVk" value="6" />
+          </node>
+          <node concept="35c6Ng" id="7vLXn591EUK" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7djd" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7dje" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EU8" resolve="DroneParts" />
               </node>
@@ -240,15 +242,11 @@
               </node>
             </node>
           </node>
-          <node concept="8EhVq" id="7vLXn591EUL" role="SPUDo">
-            <property role="8EhVr" value="6" />
-            <property role="8EhVk" value="6" />
-          </node>
         </node>
         <node concept="8GF0z" id="7vLXn591EUM" role="3w00ZY">
           <property role="TrG5h" value="flightController" />
-          <node concept="8CKM2" id="7vLXn591EUN" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7dja" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EUN" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7dja" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7djb" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EU8" resolve="DroneParts" />
               </node>
@@ -261,8 +259,8 @@
       </node>
       <node concept="8GF0z" id="7vLXn591EUO" role="3Z9vGx">
         <property role="TrG5h" value="cargoDrone" />
-        <node concept="8CKM2" id="7vLXn591EUP" role="3w00ZT">
-          <node concept="AsIwX" id="4dRTMKM7dj8" role="1MHwYB">
+        <node concept="35c6Ng" id="7vLXn591EUP" role="SPUDp">
+          <node concept="AsIwX" id="4dRTMKM7dj8" role="2_tBl3">
             <node concept="AsIwU" id="4dRTMKM7dj9" role="AsIwY">
               <ref role="AsIwW" node="7vLXn591EUC" resolve="Hexacopter" />
             </node>
@@ -271,8 +269,8 @@
       </node>
       <node concept="8GF0z" id="7vLXn591F0a" role="3Z9vGx">
         <property role="TrG5h" value="reliefDrone" />
-        <node concept="8CKM2" id="7vLXn591F0b" role="3w00ZT">
-          <node concept="AsIwX" id="4dRTMKM7dj6" role="1MHwYB">
+        <node concept="35c6Ng" id="7vLXn591F0b" role="SPUDp">
+          <node concept="AsIwX" id="4dRTMKM7dj6" role="2_tBl3">
             <node concept="AsIwU" id="4dRTMKM7dj7" role="AsIwY">
               <ref role="AsIwW" node="7vLXn591EUC" resolve="Hexacopter" />
             </node>
@@ -281,8 +279,8 @@
       </node>
       <node concept="8GF0z" id="7vLXn591F0p" role="3Z9vGx">
         <property role="TrG5h" value="rescueDrone" />
-        <node concept="8CKM2" id="7vLXn591F0q" role="3w00ZT">
-          <node concept="AsIwX" id="4dRTMKM7dj4" role="1MHwYB">
+        <node concept="35c6Ng" id="7vLXn591F0q" role="SPUDp">
+          <node concept="AsIwX" id="4dRTMKM7dj4" role="2_tBl3">
             <node concept="AsIwU" id="4dRTMKM7dj5" role="AsIwY">
               <ref role="AsIwW" node="7vLXn591EUC" resolve="Hexacopter" />
             </node>

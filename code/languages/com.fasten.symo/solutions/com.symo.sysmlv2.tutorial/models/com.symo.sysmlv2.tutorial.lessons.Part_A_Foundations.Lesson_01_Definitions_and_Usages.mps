@@ -2,16 +2,18 @@
 <model ref="r:ee18d8ff-3be6-4ac1-aae3-11604a42efb2(com.symo.sysmlv2.tutorial.lessons.Part_A_Foundations.Lesson_01_Definitions_and_Usages)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
   </languages>
   <imports />
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
-      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
         <reference id="8642959026948349261" name="target" index="AsIwW" />
@@ -19,12 +21,10 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
+      <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <child id="6353433212932081537" name="types" index="SPUDp" />
       </concept>
-      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298135" name="types" index="3w00ZT" />
-      </concept>
+      <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
@@ -74,8 +74,8 @@
         </node>
         <node concept="8GF0z" id="7vLXn591EMA" role="3w00ZY">
           <property role="TrG5h" value="battery" />
-          <node concept="8CKM2" id="7vLXn591EMB" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7dj2" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EMB" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7dj2" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7dj3" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EMv" resolve="Battery" />
               </node>
@@ -84,8 +84,8 @@
         </node>
         <node concept="8GF0z" id="7vLXn591EMC" role="3w00ZY">
           <property role="TrG5h" value="flightController" />
-          <node concept="8CKM2" id="7vLXn591EMD" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7dj0" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EMD" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7dj0" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7dj1" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EMx" resolve="FlightController" />
               </node>
@@ -121,8 +121,8 @@
         <property role="TrG5h" value="InspectionDrone" />
         <node concept="8GF0z" id="7vLXn591EMZ" role="3w00ZY">
           <property role="TrG5h" value="battery" />
-          <node concept="8CKM2" id="7vLXn591EN0" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7diX" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EN0" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7diX" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7diY" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EMt" resolve="DroneDefinitions" />
               </node>
@@ -134,8 +134,8 @@
         </node>
         <node concept="8GF0z" id="7vLXn591EN1" role="3w00ZY">
           <property role="TrG5h" value="flightController" />
-          <node concept="8CKM2" id="7vLXn591EN2" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7diU" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EN2" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7diU" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7diV" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EMt" resolve="DroneDefinitions" />
               </node>
@@ -147,8 +147,8 @@
         </node>
         <node concept="8GF0z" id="7vLXn591EN3" role="3w00ZY">
           <property role="TrG5h" value="camera" />
-          <node concept="8CKM2" id="7vLXn591EN4" role="3w00ZT">
-            <node concept="AsIwX" id="4dRTMKM7diS" role="1MHwYB">
+          <node concept="35c6Ng" id="7vLXn591EN4" role="SPUDp">
+            <node concept="AsIwX" id="4dRTMKM7diS" role="2_tBl3">
               <node concept="AsIwU" id="4dRTMKM7diT" role="AsIwY">
                 <ref role="AsIwW" node="7vLXn591EMV" resolve="Camera" />
               </node>

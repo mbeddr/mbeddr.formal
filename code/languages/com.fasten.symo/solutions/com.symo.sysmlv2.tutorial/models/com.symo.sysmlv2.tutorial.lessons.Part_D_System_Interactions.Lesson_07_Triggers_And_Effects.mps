@@ -2,7 +2,7 @@
 <model ref="r:1bf1db0a-f02d-4738-9ad1-c96d805eb558(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_07_Triggers_And_Effects)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -14,10 +14,7 @@
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
-      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
-        <child id="8930763252717678425" name="types" index="8EhU5" />
-      </concept>
-      <concept id="8930763252717678395" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinitionRef" flags="ng" index="8EhVB" />
+      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
       </concept>
@@ -46,11 +43,11 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+        <child id="6353433212932081537" name="types" index="SPUDp" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
-        <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="6353433212932081538" name="content" index="SPUDq" />
       </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
@@ -72,7 +69,6 @@
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
         <child id="284754763120096648" name="value" index="34b1dU" />
-        <child id="284754763101489703" name="types" index="35c6Nl" />
       </concept>
       <concept id="7243625513254459054" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionGuardMembership" flags="ng" index="37YT6C">
         <child id="7243625513254459055" name="expression" index="37YT6D" />
@@ -245,7 +241,7 @@
             <node concept="34u_n2" id="QOfraDEQK" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEQL" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDEQP" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDEQP" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDEQQ" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEXS" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDEQn" resolve="ArmCommand" />
@@ -287,7 +283,7 @@
             <node concept="34u_n2" id="QOfraDER8" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDER9" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDERd" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDERd" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDERe" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEXT" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDEQo" resolve="TakeOffCommand" />
@@ -329,7 +325,7 @@
             <node concept="34u_n2" id="QOfraDERw" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDERx" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDER_" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDER_" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDERA" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEXU" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDEQp" resolve="LandCommand" />
@@ -371,7 +367,7 @@
             <node concept="34u_n2" id="QOfraDERS" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDERT" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDERX" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDERX" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDERY" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEXV" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDEQq" resolve="LowBattery" />
@@ -409,7 +405,7 @@
         </node>
         <node concept="8EhU9" id="QOfraDESc" role="66U86">
           <property role="TrG5h" value="batteryOk" />
-          <node concept="8EhVB" id="QOfraDESd" role="8EhU5">
+          <node concept="35c6Ng" id="QOfraDESd" role="SPUDp">
             <node concept="AsIwX" id="QOfraDESe" role="2_tBl3">
               <node concept="AsIwU" id="QOfraDEXW" role="AsIwY">
                 <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
@@ -470,7 +466,7 @@
             <node concept="34u_n2" id="QOfraDESx" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDESy" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDESA" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDESA" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDESB" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEXY" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDES8" resolve="ArmCommand" />
@@ -512,7 +508,7 @@
             <node concept="34u_n2" id="QOfraDEST" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDESU" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDESY" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDESY" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDESZ" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEXZ" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDES9" resolve="TakeOffCommand" />
@@ -569,7 +565,7 @@
         </node>
         <node concept="8EhU9" id="QOfraDETj" role="66U86">
           <property role="TrG5h" value="altitude" />
-          <node concept="8EhVB" id="QOfraDETk" role="8EhU5">
+          <node concept="35c6Ng" id="QOfraDETk" role="SPUDp">
             <node concept="AsIwX" id="QOfraDETl" role="2_tBl3">
               <node concept="AsIwU" id="QOfraDEY1" role="AsIwY">
                 <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
@@ -633,7 +629,7 @@
             <node concept="34u_n2" id="QOfraDETD" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDETE" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDETI" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDETI" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDETJ" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEY3" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDETf" resolve="ArmCommand" />
@@ -729,7 +725,7 @@
             <node concept="34u_n2" id="QOfraDEUo" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEUp" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDEUt" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDEUt" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDEUu" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEY4" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDETg" resolve="LandCommand" />
@@ -885,7 +881,7 @@
             <node concept="34u_n2" id="QOfraDEVr" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEVs" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDEVw" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDEVw" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDEVx" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEY6" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDEUZ" resolve="ArmCommand" />
@@ -983,7 +979,7 @@
         </node>
         <node concept="8EhU9" id="QOfraDEW3" role="66U86">
           <property role="TrG5h" value="batteryOk" />
-          <node concept="8EhVB" id="QOfraDEW4" role="8EhU5">
+          <node concept="35c6Ng" id="QOfraDEW4" role="SPUDp">
             <node concept="AsIwX" id="QOfraDEW5" role="2_tBl3">
               <node concept="AsIwU" id="QOfraDEY9" role="AsIwY">
                 <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
@@ -996,7 +992,7 @@
         </node>
         <node concept="8EhU9" id="QOfraDEW6" role="66U86">
           <property role="TrG5h" value="altitude" />
-          <node concept="8EhVB" id="QOfraDEW7" role="8EhU5">
+          <node concept="35c6Ng" id="QOfraDEW7" role="SPUDp">
             <node concept="AsIwX" id="QOfraDEW8" role="2_tBl3">
               <node concept="AsIwU" id="QOfraDEYb" role="AsIwY">
                 <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
@@ -1060,7 +1056,7 @@
             <node concept="34u_n2" id="QOfraDEWs" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEWt" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDEWx" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDEWx" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDEWy" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEYd" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDEVV" resolve="StartInspection" />
@@ -1167,7 +1163,7 @@
             <node concept="34u_n2" id="QOfraDEXf" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEXg" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="35c6Ng" id="QOfraDEXk" role="35c6Nl">
+                <node concept="35c6Ng" id="QOfraDEXk" role="SPUDp">
                   <node concept="AsIwX" id="QOfraDEXl" role="2_tBl3">
                     <node concept="AsIwU" id="QOfraDEYe" role="AsIwY">
                       <ref role="AsIwW" node="QOfraDEVX" resolve="PhotoDone" />

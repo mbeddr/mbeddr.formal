@@ -2,7 +2,7 @@
 <model ref="r:1deab527-8e7b-443a-b0ae-8d7edf0ec0a2(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_08_Send_A_Command_And_Receive_A_Response)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="20" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="22" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -12,7 +12,6 @@
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
-      <concept id="8930763252717288798" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinitionRef" flags="ng" index="8CKM2" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
@@ -53,6 +52,7 @@
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
+        <child id="6353433212932081537" name="types" index="SPUDp" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
@@ -70,7 +70,6 @@
       <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
         <property id="5477295978551104337" name="isImplicitRef" index="1Bdp3X" />
         <child id="284754763120096648" name="value" index="34b1dU" />
-        <child id="284754763101489703" name="types" index="35c6Nl" />
       </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
@@ -83,16 +82,12 @@
       <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
         <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
-      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
-        <child id="7140692429574298135" name="types" index="3w00ZT" />
-      </concept>
+      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900088" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinitionRef" flags="ng" index="3xZtmm" />
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
         <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-        <child id="7140692429570900101" name="types" index="3xZtlF" />
       </concept>
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
@@ -143,8 +138,8 @@
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-          <node concept="3w00Zy" id="4WRUqFfVGaI" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGaJ" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGaI" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGaJ" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGaK" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGaE" resolve="ReleaseCommand" />
               </node>
@@ -155,8 +150,8 @@
           <property role="TrG5h" value="acknowledgement" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-          <node concept="3w00Zy" id="4WRUqFfVGaN" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGaO" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGaN" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGaO" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGaP" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGaF" resolve="ReleaseAcknowledgement" />
               </node>
@@ -172,7 +167,7 @@
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="sender" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGaT" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGaT" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGaV" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGaW" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGaG" resolve="ReleaseExchangePort" />
@@ -185,7 +180,7 @@
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="receiver" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGaY" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGaY" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGb0" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGb1" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGaG" resolve="ReleaseExchangePort" />
@@ -278,7 +273,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="exchangePort" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGbw" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGbw" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGby" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGbz" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGaG" resolve="ReleaseExchangePort" />
@@ -293,8 +288,8 @@
             <property role="TrG5h" value="request" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-            <node concept="3w00Zy" id="4WRUqFfVGbA" role="3w00ZT">
-              <node concept="AsIwX" id="4WRUqFfVGbB" role="1MHwYB">
+            <node concept="35c6Ng" id="4WRUqFfVGbA" role="SPUDp">
+              <node concept="AsIwX" id="4WRUqFfVGbB" role="2_tBl3">
                 <node concept="AsIwU" id="4WRUqFfVGbC" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGaE" resolve="ReleaseCommand" />
                 </node>
@@ -330,7 +325,7 @@
               <property role="1Bdp3X" value="true" />
               <property role="TrG5h" value="ack" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
-              <node concept="35c6Ng" id="4WRUqFfVGbP" role="35c6Nl">
+              <node concept="35c6Ng" id="4WRUqFfVGbP" role="SPUDp">
                 <node concept="AsIwX" id="4WRUqFfVGbR" role="2_tBl3">
                   <node concept="AsIwU" id="4WRUqFfVGbS" role="AsIwY">
                     <ref role="AsIwW" node="4WRUqFfVGaF" resolve="ReleaseAcknowledgement" />
@@ -426,7 +421,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="exchangePort" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGcd" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGcd" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGcf" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGcg" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGaG" resolve="ReleaseExchangePort" />
@@ -444,7 +439,7 @@
               <property role="1Bdp3X" value="true" />
               <property role="TrG5h" value="command" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
-              <node concept="35c6Ng" id="4WRUqFfVGco" role="35c6Nl">
+              <node concept="35c6Ng" id="4WRUqFfVGco" role="SPUDp">
                 <node concept="AsIwX" id="4WRUqFfVGcq" role="2_tBl3">
                   <node concept="AsIwU" id="4WRUqFfVGcr" role="AsIwY">
                     <ref role="AsIwW" node="4WRUqFfVGaE" resolve="ReleaseCommand" />
@@ -478,8 +473,8 @@
               <property role="TrG5h" value="ack" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
               <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-              <node concept="3w00Zy" id="4WRUqFfVGcy" role="3w00ZT">
-                <node concept="AsIwX" id="4WRUqFfVGcz" role="1MHwYB">
+              <node concept="35c6Ng" id="4WRUqFfVGcy" role="SPUDp">
+                <node concept="AsIwX" id="4WRUqFfVGcz" role="2_tBl3">
                   <node concept="AsIwU" id="4WRUqFfVGc$" role="AsIwY">
                     <ref role="AsIwW" node="4WRUqFfVGaF" resolve="ReleaseAcknowledgement" />
                   </node>
@@ -612,8 +607,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="senderPart" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfVGd2" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGd3" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGd2" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGd3" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGd4" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGbu" resolve="GroundStation" />
               </node>
@@ -624,8 +619,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="receiverPart" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfVGd6" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGd7" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGd6" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGd7" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGd8" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGcb" resolve="PayloadBay" />
               </node>
@@ -636,13 +631,6 @@
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="exchange" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3w00Zy" id="4WRUqFfVGde" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGdf" role="1MHwYB">
-              <node concept="AsIwU" id="4WRUqFfVGdg" role="AsIwY">
-                <ref role="AsIwW" node="4WRUqFfVGaR" resolve="ReleaseExchange" />
-              </node>
-            </node>
-          </node>
           <node concept="2uUmlD" id="4WRUqFfVGdh" role="2uUmly">
             <node concept="2xFi1x" id="2XaKQ3Q9eI4" role="3rczFo">
               <node concept="AsIwX" id="2XaKQ3Q9eI5" role="2xFi1w">
@@ -668,6 +656,13 @@
                 <node concept="AsIwU" id="2XaKQ3Q9eId" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGcc" resolve="exchangePort" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="4WRUqFfVGde" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGdf" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGdg" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGaR" resolve="ReleaseExchange" />
               </node>
             </node>
           </node>
@@ -706,8 +701,8 @@
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-          <node concept="3w00Zy" id="4WRUqFfVGdw" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGdx" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGdw" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGdx" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGdy" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGds" resolve="TakePictureCommand" />
               </node>
@@ -718,8 +713,8 @@
           <property role="TrG5h" value="acknowledgement" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-          <node concept="3w00Zy" id="4WRUqFfVGd_" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGdA" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGd_" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGdA" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGdB" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGdt" resolve="PictureTaken" />
               </node>
@@ -735,7 +730,7 @@
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="sender" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGdF" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGdF" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGdH" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGdI" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGdu" resolve="CameraExchangePort" />
@@ -748,7 +743,7 @@
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="receiver" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGdK" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGdK" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGdM" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGdN" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGdu" resolve="CameraExchangePort" />
@@ -841,7 +836,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="exchangePort" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGei" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGei" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGek" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGel" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGdu" resolve="CameraExchangePort" />
@@ -862,7 +857,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="exchangePort" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGep" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGep" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGer" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGes" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGdu" resolve="CameraExchangePort" />
@@ -882,8 +877,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="senderPart" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfVGew" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGex" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGew" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGex" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGey" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGeg" resolve="CameraController" />
               </node>
@@ -894,8 +889,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="receiverPart" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfVGe$" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGe_" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGe$" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGe_" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGeA" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGen" resolve="Camera" />
               </node>
@@ -906,13 +901,6 @@
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="exchange" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3w00Zy" id="4WRUqFfVGeG" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGeH" role="1MHwYB">
-              <node concept="AsIwU" id="4WRUqFfVGeI" role="AsIwY">
-                <ref role="AsIwW" node="4WRUqFfVGdD" resolve="CameraExchange" />
-              </node>
-            </node>
-          </node>
           <node concept="2uUmlD" id="4WRUqFfVGeJ" role="2uUmly">
             <node concept="2xFi1x" id="2XaKQ3Q9eIy" role="3rczFo">
               <node concept="AsIwX" id="2XaKQ3Q9eIz" role="2xFi1w">
@@ -938,6 +926,13 @@
                 <node concept="AsIwU" id="2XaKQ3Q9eIF" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGeo" resolve="exchangePort" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="4WRUqFfVGeG" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGeH" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGeI" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGdD" resolve="CameraExchange" />
               </node>
             </node>
           </node>
@@ -969,8 +964,8 @@
           <property role="TrG5h" value="command" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-          <node concept="3w00Zy" id="4WRUqFfVGeW" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGeX" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGeW" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGeX" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGeY" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGeS" resolve="TakePictureCommand" />
               </node>
@@ -981,8 +976,8 @@
           <property role="TrG5h" value="acknowledgement" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-          <node concept="3w00Zy" id="4WRUqFfVGf1" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGf2" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGf1" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGf2" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGf3" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGeT" resolve="PictureTaken" />
               </node>
@@ -998,7 +993,7 @@
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="sender" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGf7" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGf7" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGf9" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGfa" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGeU" resolve="CameraExchangePort" />
@@ -1011,7 +1006,7 @@
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="receiver" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGfc" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGfc" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGfe" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGff" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGeU" resolve="CameraExchangePort" />
@@ -1104,7 +1099,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="exchangePort" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGfI" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGfI" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGfK" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGfL" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGeU" resolve="CameraExchangePort" />
@@ -1119,8 +1114,8 @@
             <property role="TrG5h" value="request" />
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-            <node concept="3w00Zy" id="4WRUqFfVGfO" role="3w00ZT">
-              <node concept="AsIwX" id="4WRUqFfVGfP" role="1MHwYB">
+            <node concept="35c6Ng" id="4WRUqFfVGfO" role="SPUDp">
+              <node concept="AsIwX" id="4WRUqFfVGfP" role="2_tBl3">
                 <node concept="AsIwU" id="4WRUqFfVGfQ" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGeS" resolve="TakePictureCommand" />
                 </node>
@@ -1156,7 +1151,7 @@
               <property role="1Bdp3X" value="true" />
               <property role="TrG5h" value="ack" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
-              <node concept="35c6Ng" id="4WRUqFfVGg3" role="35c6Nl">
+              <node concept="35c6Ng" id="4WRUqFfVGg3" role="SPUDp">
                 <node concept="AsIwX" id="4WRUqFfVGg5" role="2_tBl3">
                   <node concept="AsIwU" id="4WRUqFfVGg6" role="AsIwY">
                     <ref role="AsIwW" node="4WRUqFfVGeT" resolve="PictureTaken" />
@@ -1252,7 +1247,7 @@
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="exchangePort" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3xZtmm" id="4WRUqFfVGgr" role="3xZtlF">
+          <node concept="35c6Ng" id="4WRUqFfVGgr" role="SPUDp">
             <node concept="AsIwX" id="4WRUqFfVGgt" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGgu" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGeU" resolve="CameraExchangePort" />
@@ -1270,7 +1265,7 @@
               <property role="1Bdp3X" value="true" />
               <property role="TrG5h" value="command" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
-              <node concept="35c6Ng" id="4WRUqFfVGgA" role="35c6Nl">
+              <node concept="35c6Ng" id="4WRUqFfVGgA" role="SPUDp">
                 <node concept="AsIwX" id="4WRUqFfVGgC" role="2_tBl3">
                   <node concept="AsIwU" id="4WRUqFfVGgD" role="AsIwY">
                     <ref role="AsIwW" node="4WRUqFfVGeS" resolve="TakePictureCommand" />
@@ -1304,8 +1299,8 @@
               <property role="TrG5h" value="ack" />
               <property role="3815tZ" value="6mYk_gjY8wN/public" />
               <property role="3BsQkQ" value="3th7jSwWnJl/out" />
-              <node concept="3w00Zy" id="4WRUqFfVGgK" role="3w00ZT">
-                <node concept="AsIwX" id="4WRUqFfVGgL" role="1MHwYB">
+              <node concept="35c6Ng" id="4WRUqFfVGgK" role="SPUDp">
+                <node concept="AsIwX" id="4WRUqFfVGgL" role="2_tBl3">
                   <node concept="AsIwU" id="4WRUqFfVGgM" role="AsIwY">
                     <ref role="AsIwW" node="4WRUqFfVGeT" resolve="PictureTaken" />
                   </node>
@@ -1437,8 +1432,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="senderPart" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfVGhg" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGhh" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGhg" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGhh" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGhi" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGfG" resolve="CameraController" />
               </node>
@@ -1449,8 +1444,8 @@
           <property role="35c6MN" value="false" />
           <property role="TrG5h" value="receiverPart" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="8CKM2" id="4WRUqFfVGhk" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGhl" role="1MHwYB">
+          <node concept="35c6Ng" id="4WRUqFfVGhk" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGhl" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfVGhm" role="AsIwY">
                 <ref role="AsIwW" node="4WRUqFfVGgp" resolve="Camera" />
               </node>
@@ -1461,13 +1456,6 @@
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="exchange" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
-          <node concept="3w00Zy" id="4WRUqFfVGhs" role="3w00ZT">
-            <node concept="AsIwX" id="4WRUqFfVGht" role="1MHwYB">
-              <node concept="AsIwU" id="4WRUqFfVGhu" role="AsIwY">
-                <ref role="AsIwW" node="4WRUqFfVGf5" resolve="CameraExchange" />
-              </node>
-            </node>
-          </node>
           <node concept="2uUmlD" id="4WRUqFfVGhv" role="2uUmly">
             <node concept="2xFi1x" id="2XaKQ3Q9eKy" role="3rczFo">
               <node concept="AsIwX" id="2XaKQ3Q9eKz" role="2xFi1w">
@@ -1493,6 +1481,13 @@
                 <node concept="AsIwU" id="2XaKQ3Q9eKF" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGgq" resolve="exchangePort" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="4WRUqFfVGhs" role="SPUDp">
+            <node concept="AsIwX" id="4WRUqFfVGht" role="2_tBl3">
+              <node concept="AsIwU" id="4WRUqFfVGhu" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGf5" resolve="CameraExchange" />
               </node>
             </node>
           </node>
