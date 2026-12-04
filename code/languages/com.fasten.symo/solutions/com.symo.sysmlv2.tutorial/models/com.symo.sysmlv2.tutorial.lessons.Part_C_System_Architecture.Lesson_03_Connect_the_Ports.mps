@@ -2,7 +2,7 @@
 <model ref="r:1a1c8a6d-da0c-4eb7-8aac-11f080110708(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_03_Connect_the_Ports)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
   </languages>
   <imports />
   <registry>
@@ -38,6 +38,7 @@
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <property id="5477295978533512161" name="conjugated" index="1Aai1d" />
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
@@ -73,9 +74,7 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
-        <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-      </concept>
+      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn" />
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
@@ -172,8 +171,8 @@
         </node>
         <node concept="3xZtmn" id="dFZSsh_dDJ" role="3w00ZY">
           <property role="TrG5h" value="telemetryIn" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSsh_dDK" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dDM" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dDN" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dDp" resolve="TelemetryPort" />
@@ -314,8 +313,8 @@
         <node concept="3xZtmn" id="dFZSsh_dE$" role="3w00ZY">
           <property role="TrG5h" value="receiver" />
           <property role="2uUgYw" value="true" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSsh_dE_" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dEB" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dEC" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dEm" resolve="TelemetryPort" />
@@ -355,8 +354,8 @@
         <property role="TrG5h" value="Radio" />
         <node concept="3xZtmn" id="dFZSsh_dEQ" role="3w00ZY">
           <property role="TrG5h" value="telemetryIn" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSsh_dER" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dET" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dEU" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dEm" resolve="TelemetryPort" />
@@ -528,13 +527,13 @@
         </node>
         <node concept="3xZtmn" id="dFZSsh_dFQ" role="3w00ZY">
           <property role="TrG5h" value="releaseOut" />
-          <property role="3xZtlG" value="true" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="dFZSsh_dFV" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
           <node concept="35c6Ng" id="dFZSsh_dFR" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dFT" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dFU" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dFw" resolve="ReleasePort" />
@@ -640,8 +639,8 @@
         <node concept="3xZtmn" id="dFZSsh_dGh" role="3w00ZY">
           <property role="TrG5h" value="release1" />
           <property role="35c6MN" value="true" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSsh_dGi" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dGk" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dGl" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dFw" resolve="ReleasePort" />
@@ -675,8 +674,8 @@
         <node concept="3xZtmn" id="dFZSsh_dGn" role="3w00ZY">
           <property role="TrG5h" value="release2" />
           <property role="35c6MN" value="true" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSsh_dGo" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dGq" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dGr" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dFw" resolve="ReleasePort" />
@@ -831,12 +830,12 @@
         </node>
         <node concept="3xZtmn" id="dFZSsh_dHb" role="3w00ZY">
           <property role="TrG5h" value="weightIn" />
-          <property role="3xZtlG" value="true" />
           <node concept="8EhVq" id="4WRUqFfWH7D" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
           <node concept="35c6Ng" id="dFZSsh_dHc" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dHe" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dHf" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dGQ" resolve="WeightPort" />
@@ -874,7 +873,6 @@
         <property role="TrG5h" value="WeightLink" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="3xZtmn" id="4WRUqFfWH7F" role="3w00ZY">
-          <property role="3xZtlG" value="false" />
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="sender" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
@@ -887,11 +885,11 @@
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH7K" role="3w00ZY">
-          <property role="3xZtlG" value="true" />
           <property role="2uUgYw" value="true" />
           <property role="TrG5h" value="receiver" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="35c6Ng" id="4WRUqFfWH7L" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="4WRUqFfWH7N" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWH7O" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dGQ" resolve="WeightPort" />
@@ -974,13 +972,13 @@
         </node>
         <node concept="3xZtmn" id="dFZSsh_dHP" role="3w00ZY">
           <property role="TrG5h" value="weightIn" />
-          <property role="3xZtlG" value="true" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="4WRUqFfWH7Q" role="SPUDo">
             <property role="8EhVr" value="2" />
             <property role="8EhVk" value="2" />
           </node>
           <node concept="35c6Ng" id="dFZSsh_dHQ" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dHS" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dHT" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dHw" resolve="WeightPort" />
@@ -1008,8 +1006,8 @@
         <node concept="3xZtmn" id="dFZSsh_dI1" role="3w00ZY">
           <property role="TrG5h" value="receiver" />
           <property role="2uUgYw" value="true" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSsh_dI2" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSsh_dI4" role="2_tBl3">
               <node concept="AsIwU" id="dFZSsh_dI5" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dHw" resolve="WeightPort" />
@@ -1078,10 +1076,10 @@
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH8s" role="3w00ZY">
           <property role="35c6MN" value="true" />
-          <property role="3xZtlG" value="true" />
           <property role="TrG5h" value="input1" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="35c6Ng" id="4WRUqFfWH8t" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="4WRUqFfWH8v" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWH8w" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dHw" resolve="WeightPort" />
@@ -1149,10 +1147,10 @@
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH8B" role="3w00ZY">
           <property role="35c6MN" value="true" />
-          <property role="3xZtlG" value="true" />
           <property role="TrG5h" value="input2" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="35c6Ng" id="4WRUqFfWH8C" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="4WRUqFfWH8E" role="2_tBl3">
               <node concept="AsIwU" id="4WRUqFfWH8F" role="AsIwY">
                 <ref role="AsIwW" node="dFZSsh_dHw" resolve="WeightPort" />

@@ -2,7 +2,7 @@
 <model ref="r:708c74af-605a-46e8-bdb3-a328c56f6401(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_02_Give_Parts_Ports)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
   </languages>
   <imports />
   <registry>
@@ -16,6 +16,7 @@
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <property id="5477295978533512161" name="conjugated" index="1Aai1d" />
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
@@ -34,9 +35,7 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
-        <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-      </concept>
+      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn" />
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
@@ -141,12 +140,12 @@
         </node>
         <node concept="3xZtmn" id="dFZSseEfZn" role="3w00ZY">
           <property role="TrG5h" value="motorCommands" />
-          <property role="3xZtlG" value="true" />
           <node concept="8EhVq" id="dFZSseEfZs" role="SPUDo">
             <property role="8EhVr" value="6" />
             <property role="8EhVk" value="6" />
           </node>
           <node concept="35c6Ng" id="dFZSseEfZo" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSseEfZq" role="2_tBl3">
               <node concept="AsIwU" id="dFZSseEfZr" role="AsIwY">
                 <ref role="AsIwW" node="dFZSseEfYZ" resolve="MotorCommandPort" />
@@ -221,8 +220,8 @@
         </node>
         <node concept="3xZtmn" id="dFZSseEfZR" role="3w00ZY">
           <property role="TrG5h" value="tx" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSseEfZS" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSseEfZU" role="2_tBl3">
               <node concept="AsIwU" id="dFZSseEfZV" role="AsIwY">
                 <ref role="AsIwW" node="dFZSseEfZB" resolve="MotorCommandPort" />
@@ -332,8 +331,8 @@
         <property role="TrG5h" value="FlightController" />
         <node concept="3xZtmn" id="dFZSseEg10" role="3w00ZY">
           <property role="TrG5h" value="releaseOut" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSseEg11" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSseEg13" role="2_tBl3">
               <node concept="AsIwU" id="dFZSseEg14" role="AsIwY">
                 <ref role="AsIwW" node="dFZSseEg0A" resolve="ReleasePort" />
@@ -343,8 +342,8 @@
         </node>
         <node concept="3xZtmn" id="dFZSseEg15" role="3w00ZY">
           <property role="TrG5h" value="weightIn" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="dFZSseEg16" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="dFZSseEg18" role="2_tBl3">
               <node concept="AsIwU" id="dFZSseEg19" role="AsIwY">
                 <ref role="AsIwW" node="dFZSseEg0H" resolve="WeightPort" />

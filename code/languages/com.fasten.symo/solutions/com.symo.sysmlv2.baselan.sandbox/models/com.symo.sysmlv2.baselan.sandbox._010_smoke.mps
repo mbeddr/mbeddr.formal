@@ -2,7 +2,7 @@
 <model ref="r:6b9c9a05-eaf7-4cd4-9058-5bfb06c56127(com.symo.sysmlv2.baselan.sandbox._010_smoke)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
   </languages>
   <imports />
   <registry>
@@ -24,6 +24,7 @@
         <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <property id="5477295978533512161" name="conjugated" index="1Aai1d" />
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
@@ -45,9 +46,7 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
-        <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-      </concept>
+      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn" />
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
@@ -263,14 +262,13 @@
       <property role="TrG5h" value="Battery" />
       <node concept="3xZtmn" id="6coPuU2Zp9w" role="3w00ZY">
         <property role="TrG5h" value="supply" />
-        <property role="3xZtlG" value="true" />
         <property role="3BsQkQ" value="3th7jSwWnJl/out" />
       </node>
       <node concept="3xZtmn" id="6coPuU2Zp9z" role="3w00ZY">
         <property role="TrG5h" value="charge" />
-        <property role="3xZtlG" value="true" />
         <property role="3BsQkQ" value="14BVFjUMGE9/in" />
         <node concept="35c6Ng" id="6coPuU2Zp9_" role="SPUDp">
+          <property role="1Aai1d" value="true" />
           <node concept="AsIwX" id="3zOS9tKAV3E" role="2_tBl3">
             <node concept="AsIwU" id="3zOS9tKAV3F" role="AsIwY">
               <ref role="AsIwW" node="6coPuU2Zp9k" resolve="PowerPort" />

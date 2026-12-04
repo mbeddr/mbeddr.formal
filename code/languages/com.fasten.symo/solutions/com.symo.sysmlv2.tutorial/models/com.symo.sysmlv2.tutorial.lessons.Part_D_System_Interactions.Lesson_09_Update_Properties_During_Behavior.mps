@@ -2,7 +2,7 @@
 <model ref="r:cf55aa73-873a-4dee-81df-29167b7b20f2(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_09_Update_Properties_During_Behavior)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -78,9 +78,7 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
-        <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-      </concept>
+      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn" />
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
@@ -245,7 +243,6 @@
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH40" role="3w00ZY">
-          <property role="3xZtlG" value="false" />
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="releaseIn" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
@@ -473,7 +470,6 @@
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH53" role="3w00ZY">
-          <property role="3xZtlG" value="false" />
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="captureIn" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
@@ -630,7 +626,6 @@
           </node>
         </node>
         <node concept="3xZtmn" id="4WRUqFfWH5S" role="3w00ZY">
-          <property role="3xZtlG" value="false" />
           <property role="2uUgYw" value="false" />
           <property role="TrG5h" value="captureIn" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />

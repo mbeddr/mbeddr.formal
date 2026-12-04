@@ -2406,8 +2406,8 @@
                   <ref role="cht4Q" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
                 </node>
               </node>
-              <node concept="3TrcHB" id="dFZSseExYH" role="2OqNvi">
-                <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
+              <node concept="3zqWPK" id="36pb41w4yO5" role="2OqNvi">
+                <ref role="37wK5l" to="5wt7:36pb41w3Ygg" resolve="isConjugated" />
               </node>
             </node>
             <node concept="2OqwBi" id="dFZSseExYI" role="3uHU7w">
@@ -2419,8 +2419,8 @@
                   <ref role="cht4Q" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
                 </node>
               </node>
-              <node concept="3TrcHB" id="dFZSseExYM" role="2OqNvi">
-                <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
+              <node concept="3zqWPK" id="36pb41w4yO7" role="2OqNvi">
+                <ref role="37wK5l" to="5wt7:36pb41w3Ygg" resolve="isConjugated" />
               </node>
             </node>
           </node>
@@ -3008,8 +3008,8 @@
                   <ref role="cht4Q" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
                 </node>
               </node>
-              <node concept="3TrcHB" id="6p3MfvnzQJt" role="2OqNvi">
-                <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
+              <node concept="3zqWPK" id="36pb41w4KgT" role="2OqNvi">
+                <ref role="37wK5l" to="5wt7:36pb41w3Ygg" resolve="isConjugated" />
               </node>
             </node>
             <node concept="3fqX7Q" id="6p3MfvnzQJu" role="3uHU7w">
@@ -3017,8 +3017,8 @@
                 <node concept="37vLTw" id="6p3MfvnzQJw" role="2Oq$k0">
                   <ref role="3cqZAo" node="6p3MfvnzQHp" resolve="declared" />
                 </node>
-                <node concept="3TrcHB" id="6p3MfvnzQJx" role="2OqNvi">
-                  <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
+                <node concept="3zqWPK" id="36pb41w4KgR" role="2OqNvi">
+                  <ref role="37wK5l" to="5wt7:36pb41w3Ygg" resolve="isConjugated" />
                 </node>
               </node>
             </node>
@@ -3078,8 +3078,8 @@
                     <ref role="cht4Q" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
                   </node>
                 </node>
-                <node concept="3TrcHB" id="6p3MfvnzQJU" role="2OqNvi">
-                  <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
+                <node concept="3zqWPK" id="36pb41w4KgX" role="2OqNvi">
+                  <ref role="37wK5l" to="5wt7:36pb41w3Ygg" resolve="isConjugated" />
                 </node>
               </node>
             </node>
@@ -3087,8 +3087,8 @@
               <node concept="37vLTw" id="6p3MfvnzQJW" role="2Oq$k0">
                 <ref role="3cqZAo" node="6p3MfvnzQHp" resolve="declared" />
               </node>
-              <node concept="3TrcHB" id="6p3MfvnzQJX" role="2OqNvi">
-                <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
+              <node concept="3zqWPK" id="36pb41w4KgV" role="2OqNvi">
+                <ref role="37wK5l" to="5wt7:36pb41w3Ygg" resolve="isConjugated" />
               </node>
             </node>
           </node>
@@ -9379,6 +9379,98 @@
     <node concept="1YaCAy" id="1AFN7we3sm9" role="1YuTPh">
       <property role="TrG5h" value="valued" />
       <ref role="1YaFvo" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="36pb41wObK3">
+    <property role="TrG5h" value="check_SysMLv2QualifiedDefinitionRef_conjugation" />
+    <property role="3GE5qa" value="references" />
+    <node concept="3clFbS" id="36pb41wObK4" role="18ibNy">
+      <node concept="3clFbJ" id="36pb41wObK5" role="3cqZAp">
+        <node concept="3fqX7Q" id="36pb41wObK6" role="3clFbw">
+          <node concept="2OqwBi" id="36pb41wObK7" role="3fr31v">
+            <node concept="1YBJjd" id="36pb41wObK8" role="2Oq$k0">
+              <ref role="1YBMHb" node="36pb41wObKC" resolve="ref" />
+            </node>
+            <node concept="3TrcHB" id="36pb41wObK9" role="2OqNvi">
+              <ref role="3TsBF5" to="5rf1:4K3gUKEaAfx" resolve="conjugated" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="36pb41wObKa" role="3clFbx">
+          <node concept="3cpWs6" id="36pb41wObKb" role="3cqZAp" />
+        </node>
+      </node>
+      <node concept="3clFbJ" id="36pb41wObKc" role="3cqZAp">
+        <node concept="3fqX7Q" id="36pb41wObKd" role="3clFbw">
+          <node concept="2YIFZM" id="36pb41wObKe" role="3fr31v">
+            <ref role="1Pybhc" to="5wt7:1AVz0_bKk$h" resolve="DefinitionTypingPolicy" />
+            <ref role="37wK5l" to="5wt7:1AVz0_bKkDx" resolve="isUsageTyping" />
+            <node concept="1YBJjd" id="36pb41wObKf" role="37wK5m">
+              <ref role="1YBMHb" node="36pb41wObKC" resolve="ref" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="36pb41wObKg" role="3clFbx">
+          <node concept="2MkqsV" id="36pb41wObKh" role="3cqZAp">
+            <node concept="Xl_RD" id="36pb41wObKi" role="2MkJ7o">
+              <property role="Xl_RC" value="A conjugated typing (~) is only allowed on a feature typing" />
+            </node>
+            <node concept="1YBJjd" id="36pb41wObKj" role="1urrMF">
+              <ref role="1YBMHb" node="36pb41wObKC" resolve="ref" />
+            </node>
+          </node>
+          <node concept="3cpWs6" id="36pb41wObKk" role="3cqZAp" />
+        </node>
+      </node>
+      <node concept="3cpWs8" id="36pb41wObKl" role="3cqZAp">
+        <node concept="3cpWsn" id="36pb41wObKm" role="3cpWs9">
+          <property role="TrG5h" value="t" />
+          <node concept="3Tqbb2" id="36pb41wObKn" role="1tU5fm" />
+          <node concept="2YIFZM" id="36pb41wObKo" role="33vP2m">
+            <ref role="1Pybhc" to="5wt7:1AVz0_bKk$h" resolve="DefinitionTypingPolicy" />
+            <ref role="37wK5l" to="5wt7:1AVz0_bKkJ8" resolve="canonicalTarget" />
+            <node concept="1YBJjd" id="36pb41wObKp" role="37wK5m">
+              <ref role="1YBMHb" node="36pb41wObKC" resolve="ref" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbJ" id="36pb41wObKq" role="3cqZAp">
+        <node concept="1Wc70l" id="36pb41wObKr" role="3clFbw">
+          <node concept="3y3z36" id="36pb41wObKs" role="3uHU7B">
+            <node concept="37vLTw" id="36pb41wObKt" role="3uHU7B">
+              <ref role="3cqZAo" node="36pb41wObKm" resolve="t" />
+            </node>
+            <node concept="10Nm6u" id="36pb41wObKu" role="3uHU7w" />
+          </node>
+          <node concept="3fqX7Q" id="36pb41wObKv" role="3uHU7w">
+            <node concept="2OqwBi" id="36pb41wObKw" role="3fr31v">
+              <node concept="37vLTw" id="36pb41wObKx" role="2Oq$k0">
+                <ref role="3cqZAo" node="36pb41wObKm" resolve="t" />
+              </node>
+              <node concept="1mIQ4w" id="36pb41wObKy" role="2OqNvi">
+                <node concept="chp4Y" id="36pb41wObKz" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="36pb41wObK$" role="3clFbx">
+          <node concept="2MkqsV" id="36pb41wObK_" role="3cqZAp">
+            <node concept="Xl_RD" id="36pb41wObKA" role="2MkJ7o">
+              <property role="Xl_RC" value="A conjugated typing (~) must denote a port definition" />
+            </node>
+            <node concept="1YBJjd" id="36pb41wObKB" role="1urrMF">
+              <ref role="1YBMHb" node="36pb41wObKC" resolve="ref" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="36pb41wObKC" role="1YuTPh">
+      <property role="TrG5h" value="ref" />
+      <ref role="1YaFvo" to="5rf1:2Omrm_KyNP" resolve="SysMLv2QualifiedDefinitionRef" />
     </node>
   </node>
 </model>

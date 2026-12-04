@@ -2577,21 +2577,6 @@
                 <property role="lacIc" value=" : " />
               </node>
             </node>
-            <node concept="3clFbJ" id="7PctyxTfxIY" role="3cqZAp">
-              <node concept="2OqwBi" id="7PctyxTfxJ1" role="3clFbw">
-                <node concept="117lpO" id="7PctyxTfxJ4" role="2Oq$k0" />
-                <node concept="3TrcHB" id="7PctyxTfxJ5" role="2OqNvi">
-                  <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
-                </node>
-              </node>
-              <node concept="3clFbS" id="7PctyxTfxJ6" role="3clFbx">
-                <node concept="lc7rE" id="7PctyxTfxJ7" role="3cqZAp">
-                  <node concept="la8eA" id="7PctyxTfxJ9" role="lcghm">
-                    <property role="lacIc" value="~" />
-                  </node>
-                </node>
-              </node>
-            </node>
             <node concept="lc7rE" id="7PctyxTfxJa" role="3cqZAp">
               <node concept="l9S2W" id="7PctyxTfxJc" role="lcghm">
                 <property role="lbP0B" value=", " />

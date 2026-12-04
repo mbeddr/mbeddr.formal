@@ -8,7 +8,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
@@ -420,6 +420,7 @@
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <property id="5477295978533512161" name="conjugated" index="1Aai1d" />
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
@@ -532,7 +533,6 @@
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
-        <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
         <child id="4376090928935961761" name="content" index="2gGRGy" />
       </concept>
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
@@ -11388,9 +11388,9 @@
           </node>
           <node concept="3xZtmn" id="6coPuU2Zp9Y" role="3w00ZY">
             <property role="TrG5h" value="charge" />
-            <property role="3xZtlG" value="true" />
             <property role="3BsQkQ" value="14BVFjUMGE9/in" />
             <node concept="35c6Ng" id="6coPuU2Zpa0" role="SPUDp">
+              <property role="1Aai1d" value="true" />
               <node concept="AsIwX" id="3zOS9tK2$Wy" role="2_tBl3">
                 <node concept="AsIwU" id="2q56MXSyXq9" role="AsIwY">
                   <ref role="AsIwW" node="6coPuU2Zp9J" resolve="PowerPort" />
@@ -11800,6 +11800,133 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="36pb41ySXk5" role="1SL9yI">
+      <property role="TrG5h" value="testRoundtripConjugationPerTyping" />
+      <node concept="3cqZAl" id="36pb41ySXk6" role="3clF45" />
+      <node concept="3clFbS" id="36pb41ySXk7" role="3clF47">
+        <node concept="3cpWs8" id="36pb41ySXk8" role="3cqZAp">
+          <node concept="3cpWsn" id="36pb41ySXk9" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="17QB3L" id="36pb41ySXka" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkb" role="3cqZAp">
+          <node concept="37vLTI" id="36pb41ySXkc" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkd" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXke" role="37vLTx">
+              <property role="Xl_RC" value="port def P {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkf" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXkg" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkh" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXki" role="37vLTx">
+              <property role="Xl_RC" value="}&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkj" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXkk" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkl" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXkm" role="37vLTx">
+              <property role="Xl_RC" value="port def Q {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkn" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXko" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkp" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXkq" role="37vLTx">
+              <property role="Xl_RC" value="}&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkr" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXks" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkt" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXku" role="37vLTx">
+              <property role="Xl_RC" value="part def B {&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkv" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXkw" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkx" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXky" role="37vLTx">
+              <property role="Xl_RC" value="  port a : P, ~Q;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkz" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXk$" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXk_" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXkA" role="37vLTx">
+              <property role="Xl_RC" value="  port b : ~P, ~Q;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkB" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXkC" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkD" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXkE" role="37vLTx">
+              <property role="Xl_RC" value="  port c : P, Q;&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="36pb41ySXkF" role="3cqZAp">
+          <node concept="d57v9" id="36pb41ySXkG" role="3clFbG">
+            <node concept="37vLTw" id="36pb41ySXkH" role="37vLTJ">
+              <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="36pb41ySXkI" role="37vLTx">
+              <property role="Xl_RC" value="}&#10;" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="36pb41ySXl7" role="3cqZAp">
+          <node concept="3cpWsn" id="36pb41ySXl8" role="3cpWs9">
+            <property role="TrG5h" value="generateText" />
+            <node concept="2YIFZM" id="36pb41ySXl9" role="33vP2m">
+              <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <node concept="37vLTw" id="36pb41ySXla" role="37wK5m">
+                <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="36pb41ySXlb" role="37wK5m">
+                <property role="Xl_RC" value="ConjugatedTypingsFile" />
+              </node>
+              <node concept="1jxXqW" id="36pb41ySXlc" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="36pb41ySXld" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3vlDli" id="36pb41ySXle" role="3cqZAp">
+          <node concept="37vLTw" id="36pb41ySXlf" role="3tpDZB">
+            <ref role="3cqZAo" node="36pb41ySXk9" resolve="content" />
+          </node>
+          <node concept="37vLTw" id="36pb41ySXlg" role="3tpDZA">
+            <ref role="3cqZAo" node="36pb41ySXl8" resolve="generateText" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1LZb2c" id="6coPuU3oExz" role="1SL9yI">
       <property role="TrG5h" value="testReifyResolvesPortTypesAndSpecializations" />
       <node concept="3cqZAl" id="6coPuU3oExA" role="3clF45" />
@@ -11919,9 +12046,9 @@
           <property role="TrG5h" value="Battery" />
           <node concept="3xZtmn" id="6coPuU3oynR" role="3w00ZY">
             <property role="TrG5h" value="charge" />
-            <property role="3xZtlG" value="true" />
             <property role="3BsQkQ" value="14BVFjUMGE9/in" />
             <node concept="35c6Ng" id="6coPuU3oynT" role="SPUDp">
+              <property role="1Aai1d" value="true" />
               <node concept="AsIwX" id="3zOS9tK2$W$" role="2_tBl3">
                 <node concept="AsIwU" id="3zOS9tK2$W_" role="AsIwY">
                   <ref role="AsIwW" node="6coPuU3oynU" resolve="PowerPort" />
@@ -20139,9 +20266,9 @@
             </node>
             <node concept="3xZtmn" id="3MUZSeGxSVj" role="3w00ZY">
               <property role="TrG5h" value="sink" />
-              <property role="3xZtlG" value="true" />
               <property role="2uUgYw" value="true" />
               <node concept="35c6Ng" id="3MUZSeGxSVk" role="SPUDp">
+                <property role="1Aai1d" value="true" />
                 <node concept="AsIwX" id="3zOS9tK2$Xc" role="2_tBl3">
                   <node concept="AsIwU" id="3zOS9tK2$Xd" role="AsIwY">
                     <ref role="AsIwW" node="3MUZSeGxSVc" resolve="DataPort" />
@@ -20187,8 +20314,8 @@
             <property role="TrG5h" value="Controller" />
             <node concept="3xZtmn" id="3MUZSeGxSVt" role="3w00ZY">
               <property role="TrG5h" value="input" />
-              <property role="3xZtlG" value="true" />
               <node concept="35c6Ng" id="3MUZSeGxSVu" role="SPUDp">
+                <property role="1Aai1d" value="true" />
                 <node concept="AsIwX" id="3zOS9tK2$Xk" role="2_tBl3">
                   <node concept="AsIwU" id="3zOS9tK2$Xl" role="AsIwY">
                     <ref role="AsIwW" node="3MUZSeGxSVc" resolve="DataPort" />

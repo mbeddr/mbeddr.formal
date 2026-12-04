@@ -2,7 +2,7 @@
 <model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -48,6 +48,7 @@
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
+        <property id="5477295978533512161" name="conjugated" index="1Aai1d" />
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
       <concept id="8642959026948349259" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedNameSegment" flags="ng" index="AsIwU">
@@ -91,9 +92,7 @@
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn">
-        <property id="7140692429570900098" name="conjugated" index="3xZtlG" />
-      </concept>
+      <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn" />
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
@@ -178,8 +177,8 @@
         <property role="TrG5h" value="Avionics" />
         <node concept="3xZtmn" id="QOfrm8z8x" role="3w00ZY">
           <property role="TrG5h" value="videoIn" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="QOfrm8z8y" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="QOfrm8z8z" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8zbm" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8z8r" resolve="VideoPort" />
@@ -576,8 +575,8 @@
         <property role="TrG5h" value="Avionics" />
         <node concept="3xZtmn" id="QOfrm8za2" role="3w00ZY">
           <property role="TrG5h" value="gimbalControl" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="QOfrm8za3" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="QOfrm8za4" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8zbI" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8z9W" resolve="ControlPort" />
@@ -658,8 +657,8 @@
         <property role="TrG5h" value="Avionics" />
         <node concept="3xZtmn" id="QOfrm8zap" role="3w00ZY">
           <property role="TrG5h" value="gimbalControl" />
-          <property role="3xZtlG" value="true" />
           <node concept="35c6Ng" id="QOfrm8zaq" role="SPUDp">
+            <property role="1Aai1d" value="true" />
             <node concept="AsIwX" id="QOfrm8zar" role="2_tBl3">
               <node concept="AsIwU" id="QOfrm8zbP" role="AsIwY">
                 <ref role="AsIwW" node="QOfrm8zaj" resolve="ControlPort" />

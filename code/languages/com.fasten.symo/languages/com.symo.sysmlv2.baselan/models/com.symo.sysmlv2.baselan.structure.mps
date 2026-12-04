@@ -381,11 +381,6 @@
     <property role="R4oN_" value="SysML v2 port usage" />
     <property role="3GE5qa" value="part.port" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
-    <node concept="1TJgyi" id="6coPuU2Tg22" role="1TKVEl">
-      <property role="IQ2nx" value="7140692429570900098" />
-      <property role="TrG5h" value="conjugated" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
     <node concept="PrWs8" id="6coPuU2Tg26" role="PzmwI">
       <ref role="PrY4T" node="3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
     </node>

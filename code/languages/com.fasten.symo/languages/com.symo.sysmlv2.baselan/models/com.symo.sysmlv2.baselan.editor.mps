@@ -199,7 +199,6 @@
         <child id="1198512004906" name="focusPolicyApplicable" index="cStSX" />
         <child id="1142887637401" name="renderingCondition" index="pqm2j" />
         <child id="4323500428121274054" name="id" index="2SqHTX" />
-        <child id="4202667662392416064" name="transformationMenu" index="3vIgyS" />
       </concept>
       <concept id="1073389446423" name="jetbrains.mps.lang.editor.structure.CellModel_Collection" flags="sn" stub="3013115976261988961" index="3EZMnI">
         <child id="1106270802874" name="cellLayout" index="2iSdaV" />
@@ -1397,25 +1396,6 @@
         <node concept="3EZMnI" id="6coPuU2TGap" role="_tjki">
           <node concept="3F0ifn" id="6coPuU2TGaq" role="3EZMnx">
             <property role="3F0ifm" value=":" />
-            <node concept="A1WHr" id="6coPuU35Hcg" role="3vIgyS">
-              <ref role="2ZyFGn" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
-            </node>
-          </node>
-          <node concept="3F0ifn" id="6coPuU2Zrh9" role="3EZMnx">
-            <property role="3F0ifm" value="~" />
-            <ref role="34QXea" node="6coPuU356bH" resolve="SysMLv2PortUsage_ConjugatedKeymap" />
-            <node concept="pkWqt" id="6coPuU2Zrha" role="pqm2j">
-              <node concept="3clFbS" id="6coPuU2Zrhc" role="2VODD2">
-                <node concept="3cpWs6" id="6coPuU2Zrhd" role="3cqZAp">
-                  <node concept="2OqwBi" id="6coPuU2Zrhe" role="3cqZAk">
-                    <node concept="pncrf" id="6coPuU2Zrhh" role="2Oq$k0" />
-                    <node concept="3TrcHB" id="6coPuU2Zrhi" role="2OqNvi">
-                      <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
           </node>
           <node concept="3F2HdR" id="7PctyxTfxBo" role="3EZMnx">
             <property role="2czwfO" value="," />
@@ -1548,96 +1528,6 @@
       </node>
       <node concept="l2Vlx" id="6coPuU2TGaE" role="2iSdaV" />
     </node>
-    <node concept="3EZMnI" id="6coPuU2Zrht" role="6VMZX">
-      <node concept="3F0ifn" id="6coPuU2Zrhu" role="3EZMnx">
-        <property role="3F0ifm" value="conjugated:" />
-      </node>
-      <node concept="3F0A7n" id="6coPuU2Zrhv" role="3EZMnx">
-        <ref role="1NtTu8" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
-      </node>
-      <node concept="2iRfu4" id="6coPuU2Zrhw" role="2iSdaV" />
-    </node>
-  </node>
-  <node concept="325Ffw" id="6coPuU356bH">
-    <property role="TrG5h" value="SysMLv2PortUsage_ConjugatedKeymap" />
-    <property role="3GE5qa" value="part.port" />
-    <ref role="1chiOs" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
-    <node concept="2PxR9H" id="6coPuU356bI" role="2QnnpI">
-      <node concept="2Py5lD" id="6coPuU356bJ" role="2PyaAO">
-        <property role="2PWKIS" value="VK_BACK_SPACE" />
-      </node>
-      <node concept="2PzhpH" id="6coPuU356bK" role="2PL9iG">
-        <node concept="3clFbS" id="6coPuU356bL" role="2VODD2">
-          <node concept="3clFbF" id="6coPuU356c8" role="3cqZAp">
-            <node concept="37vLTI" id="6coPuU357$g" role="3clFbG">
-              <node concept="3clFbT" id="6coPuU357$A" role="37vLTx" />
-              <node concept="2OqwBi" id="6coPuU356nS" role="37vLTJ">
-                <node concept="0GJ7k" id="6coPuU356c7" role="2Oq$k0" />
-                <node concept="3TrcHB" id="6coPuU356Ro" role="2OqNvi">
-                  <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="2PxR9H" id="6coPuU35F1A" role="2QnnpI">
-      <node concept="2Py5lD" id="6coPuU35F1B" role="2PyaAO">
-        <property role="2PWKIS" value="VK_DELETE" />
-      </node>
-      <node concept="2PzhpH" id="6coPuU35F1C" role="2PL9iG">
-        <node concept="3clFbS" id="6coPuU35F1D" role="2VODD2">
-          <node concept="3clFbF" id="6coPuU35F1E" role="3cqZAp">
-            <node concept="37vLTI" id="6coPuU35F1F" role="3clFbG">
-              <node concept="3clFbT" id="6coPuU35F1G" role="37vLTx" />
-              <node concept="2OqwBi" id="6coPuU35F1H" role="37vLTJ">
-                <node concept="0GJ7k" id="6coPuU35F1I" role="2Oq$k0" />
-                <node concept="3TrcHB" id="6coPuU35F1J" role="2OqNvi">
-                  <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="3ICUPy" id="6coPuU35Fsn">
-    <property role="3GE5qa" value="part.port" />
-    <ref role="aqKnT" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
-    <node concept="1Qtc8_" id="6coPuU35Fso" role="IW6Ez">
-      <node concept="wWMZ_" id="6coPuU35Fsq" role="1Qtc8$" />
-      <node concept="IWgqT" id="6coPuU35Fss" role="1Qtc8A">
-        <node concept="1hCUdq" id="6coPuU35Fst" role="1hCUd6">
-          <node concept="3clFbS" id="6coPuU35Fsu" role="2VODD2">
-            <node concept="3clFbF" id="6coPuU35Fz3" role="3cqZAp">
-              <node concept="Xl_RD" id="6coPuU35Fz2" role="3clFbG">
-                <property role="Xl_RC" value="~" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="IWg2L" id="6coPuU35Fsv" role="IWgqQ">
-          <node concept="3clFbS" id="6coPuU35Fsw" role="2VODD2">
-            <node concept="3clFbF" id="6coPuU35F$v" role="3cqZAp">
-              <node concept="37vLTI" id="6coPuU35GHC" role="3clFbG">
-                <node concept="3clFbT" id="6coPuU35GVz" role="37vLTx">
-                  <property role="3clFbU" value="true" />
-                </node>
-                <node concept="2OqwBi" id="6coPuU35FKf" role="37vLTJ">
-                  <node concept="7Obwk" id="6coPuU35F$u" role="2Oq$k0" />
-                  <node concept="3TrcHB" id="6coPuU35GfJ" role="2OqNvi">
-                    <ref role="3TsBF5" to="5rf1:6coPuU2Tg22" resolve="conjugated" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="22hDWj" id="6coPuU35HbC" role="22hAXT" />
   </node>
   <node concept="24kQdi" id="6coPuU36OF4">
     <property role="3GE5qa" value="part.item" />
