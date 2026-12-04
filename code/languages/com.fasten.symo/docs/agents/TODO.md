@@ -1401,6 +1401,10 @@ baselan 45/45.
 Not done: payload multiplicity and named/typed payload features (`of weight : Mass[1]`), `flow all`, flows whose ends are ports (the checks read
 directions of item/port/attribute usages only, not the items inside a port type), `message`, flow definition ends, KerML-level
 `Flow`/`Interaction`, and the remaining items of the ADR's list of known deviations.
+*2026-12-04:* `FlowUsageHelper.payloadProblem` skips ends typed by a port definition. A port end carries the payload
+through its directed features, not as the port itself, so `flow of Gas from tank.p to engine.p` (`p : FuelPort`) was a
+false `[flow-payload-type]` error (sandbox `_350`). Payload-to-port-feature conformance is still not checked. Pinned by
+`_030_FlowEndsCheck.okPorts`, which carries a `check for error messages` (an unannotated node is not checked otherwise).
 `succession flow` was added 2026-11-21: boolean `isSuccession` on `SysMLv2FlowUsage` (keyword flag before `flow`, textgen prefix
 `succession `), importer `importFlowUsageParts` shared by `importFlowUsage` and `importSuccessionFlowUsage`.
 
@@ -1986,6 +1990,10 @@ discussion. Each item says which lesson is blocked or affected.
     `SysMLv2PlainTextExpression` in `SysMLv2SatisfyRequirementUsage.subject`, which is typed
     `SysMLv2FeatureReferenceExpression` (spec: `SatisfactionReferenceExpression` over a feature chain).
     Stale importer output.
+    *(2026-12-04: the same stale `PlainText` subjects were fixed by hand in sandbox `_260`/`_300` and scope test
+    `_240`. `FeatureRefPolicy.withEnclosingUsages` now also applies to the satisfy `by` subject
+    (`isSatisfactionSubject`, SysML `SatisfactionSubjectMember`), so `part d { satisfy r1 by d; }` resolves `d`.
+    Pinned by scope test `_500_EnclosingSatisfactionSubjectScope`, which was mutation-checked.)*
   Options to decide: resolve the text-only redefinition targets in the library (it is imported, so
   probably via the importer), or make the ambiguity check treat a text-only `:>>` whose last name matches
   as hiding; re-import or migrate the `Views` subject.

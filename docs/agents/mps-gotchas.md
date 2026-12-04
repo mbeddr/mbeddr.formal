@@ -12,6 +12,16 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## An unannotated "should be clean" node in a `NodesTestCase` asserts nothing (2026-12-04)
+
+- A `NodesTestCase` whose `has error` annotations name a labelled rule statement does not necessarily get
+  an implicit "no unexpected errors" check. In `_030_FlowEndsCheck`, a clean flow `okPorts` without its own
+  annotation kept passing after the language was mutated to report `[flow-payload-type]` on it. The suite
+  exited 0. This corrects the 2026-10-22 note below, which describes the implicit `ErrorMessagesCheck` as general.
+- To pin a negative case ("this must stay error-free"), attach a `NodeOperationsContainer` with
+  `CheckNodeForErrorMessagesOperation` (`includeSelf=true`, editor text `check for error messages`) to the clean node, then
+  mutation-check it. The generated `test_ErrorMessagesCheck…` fails with the unexpected message and node id.
+
 ## Making a concept abstract leaves `new node<C>()` creators compiling; they fail only at runtime (2026-12-04)
 
 - Re-parenting can turn a concrete concept into an abstract one. Here, `SysMLv2ActionUsage` became the abstract
