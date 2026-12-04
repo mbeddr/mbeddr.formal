@@ -20,10 +20,11 @@ plugins {
     id("org.cyclonedx.bom") version "3.2.4"
 }
 
-val jbrVers = "25.0.2-b329.117"
-val jbrWindowsVers = "jbr_jcef-25.0.2-windows-x64-b329.117"
-val jbrLinuxVers = "jbr_jcef-25.0.2-linux-x64-b329.117"
-val jbrMacAarchVers = "jbr_jcef-25.0.2-osx-aarch64-b329.117"
+// Matches mps.runtimeBuild in the MPS 2026.1.3 distribution's build.properties.
+val jbrVers = "25.0.4.1-b329.142"
+val jbrWindowsVers = "jbr_jcef-${jbrVers.replace("-b", "-windows-x64-b")}"
+val jbrLinuxVers = "jbr_jcef-${jbrVers.replace("-b", "-linux-x64-b")}"
+val jbrMacAarchVers = "jbr_jcef-${jbrVers.replace("-b", "-osx-aarch64-b")}"
 
 downloadJbr {
     jbrVersion = jbrVers
@@ -45,7 +46,7 @@ logger.info("Repository username: {}", nexusUsername)
 // Project versions
 val major = "2026"
 val minor = "1"
-val bugfix = ""
+val bugfix = "3"
 
 fun appendOpt(str:String, pre:String) = if(!str.isEmpty()) "${pre}${str}" else ""
 
@@ -151,12 +152,9 @@ configurations {
     val jbrMacAarch by creating
 
     dependencies {
-        // ToDo: temporary commented out to enable mps-prerelease artifacts
         mps("com.jetbrains:mps:$mpsVersion")
         
-        // ToDo: temporary hardcoded to enable build
-        //languageLibs("com.mbeddr:platform:$platformVersion")
-        languageLibs("com.mbeddr:platform:2026.1.26592.4611389")
+        languageLibs("com.mbeddr:platform:$platformVersion")
         languageLibs("org.mpsqa:all-in-one:$platformVersion")
         
         // batik-all, xmlgraphics-commons and xml-apis-ext come from de.itemis.stubs.batik / de.itemis.stubs.xml
