@@ -2,7 +2,7 @@
 <model ref="r:e2aef3d1-62cc-44d9-86f2-9ff0bb08be70(com.symo.sysmlv2.tutorial.lessons.Part_F_Analysis.Lesson_02_A_Mass_Budget)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="25" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -10,14 +10,15 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="6353433212862553314" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationDefinition" flags="ng" index="4Zb4U" />
-      <concept id="6353433212885159933" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintDefinition" flags="ng" index="66U8_">
-        <child id="6353433212932104530" name="result" index="SPOMa" />
-      </concept>
+      <concept id="6353433212885159933" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintDefinition" flags="ng" index="66U8_" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1849796888015742000" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ResultExpressionOwner" flags="ngI" index="9pIx8">
+        <child id="6353433212932081546" name="result" index="SPUDi" />
+      </concept>
       <concept id="1075022740044631125" name="com.symo.sysmlv2.baselan.structure.SysMLv2MeasurementReferenceExpression" flags="ng" index="2fefcD">
         <child id="1075022740044631186" name="expression" index="2feffI" />
       </concept>
@@ -697,7 +698,7 @@
             </node>
           </node>
         </node>
-        <node concept="hRFjP" id="VFfRM4zyyE" role="SPOMa">
+        <node concept="hRFjP" id="VFfRM4zyyE" role="SPUDi">
           <node concept="8d1xg" id="VFfRM4zyyF" role="i2xD8">
             <node concept="fooMJ" id="VFfRM4zyyG" role="OOehQ">
               <node concept="AsIwX" id="VFfRM4zyyK" role="fooMH">
@@ -1431,7 +1432,7 @@
             </node>
           </node>
         </node>
-        <node concept="hRFjV" id="VFfRM4zy$h" role="SPOMa">
+        <node concept="hRFjV" id="VFfRM4zy$h" role="SPUDi">
           <node concept="8d1xg" id="VFfRM4zy$i" role="i2xD8">
             <node concept="fooMJ" id="VFfRM4zy$j" role="OOehQ">
               <node concept="AsIwX" id="VFfRM4zy$n" role="fooMH">

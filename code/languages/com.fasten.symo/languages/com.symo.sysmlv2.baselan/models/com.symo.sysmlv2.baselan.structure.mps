@@ -1303,12 +1303,6 @@
     <property role="R4oN_" value="SysML v2 CalculationDefinition (8.3.17.4): parameters, return parameter and optional result expression" />
     <property role="3GE5qa" value="calc" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
-    <node concept="1TJgyj" id="5wFVtxsPPND" role="1TKVEi">
-      <property role="IQ2ns" value="6353433212862553321" />
-      <property role="20kJfa" value="result" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
     <node concept="PrWs8" id="5wFVtxsPPNF" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
@@ -1320,6 +1314,9 @@
     </node>
     <node concept="PrWs8" id="QOfrkleCG" role="PzmwI">
       <ref role="PrY4T" node="QOfrkleBr" resolve="ISysMLv2InvocableCalculation" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wgNiuF" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc4ZL">
@@ -1356,12 +1353,6 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ConstraintDefinition" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
-    <node concept="1TJgyj" id="5wFVtxwZa5i" role="1TKVEi">
-      <property role="IQ2ns" value="6353433212932104530" />
-      <property role="20kJfa" value="result" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
     <node concept="PrWs8" id="2yFW2a8o2M3" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
@@ -1373,6 +1364,9 @@
     </node>
     <node concept="PrWs8" id="3Igz0sRBrHh" role="PzmwI">
       <ref role="PrY4T" node="3Igz0sRBrH8" resolve="ISysMLv2SemanticPredicate" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wgNiD9" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc503">
@@ -1569,12 +1563,6 @@
     <property role="R4oN_" value="SysML v2 CalculationUsage (8.3.17.5): body items plus optional result expression" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
-    <node concept="1TJgyj" id="5wFVtxwZ4u9" role="1TKVEi">
-      <property role="IQ2ns" value="6353433212932081545" />
-      <property role="20kJfa" value="result" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
     <node concept="PrWs8" id="34Y23q9TWAm" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
@@ -1587,6 +1575,9 @@
     <node concept="PrWs8" id="1AFN7wdnzDw" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="PrWs8" id="1AFN7wgNix0" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tX">
     <property role="EcuMT" value="6353433212932081533" />
@@ -1595,12 +1586,6 @@
     <property role="R4oN_" value="SysML v2 ConstraintUsage (8.3.19): body items plus optional result expression" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
-    <node concept="1TJgyj" id="5wFVtxwZ4ua" role="1TKVEi">
-      <property role="IQ2ns" value="6353433212932081546" />
-      <property role="20kJfa" value="result" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
     <node concept="PrWs8" id="2yFW2a8o8_E" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
     </node>
@@ -1630,6 +1615,9 @@
     </node>
     <node concept="PrWs8" id="1AFN7wdnzuY" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wgNizl" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tY">
@@ -3667,11 +3655,8 @@
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
-    <node concept="1TJgyj" id="1xZ6N04YLXA" role="1TKVEi">
-      <property role="IQ2ns" value="1765159472008470374" />
-      <property role="20kJfa" value="result" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    <node concept="PrWs8" id="1AFN7wgNiFu" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N05OD$i">
@@ -3906,6 +3891,18 @@
       <property role="IQ2nx" value="7270937307996101798" />
       <property role="TrG5h" value="isInitialValue" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="1AFN7wgNigK">
+    <property role="EcuMT" value="1849796888015742000" />
+    <property role="TrG5h" value="ISysMLv2ResultExpressionOwner" />
+    <property role="R4oN_" value="KerML Function or Expression that can own a result expression (ResultExpressionMembership)." />
+    <property role="3GE5qa" value="base" />
+    <node concept="1TJgyj" id="5wFVtxwZ4ua" role="1TKVEi">
+      <property role="IQ2ns" value="6353433212932081546" />
+      <property role="20kJfa" value="result" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
 </model>

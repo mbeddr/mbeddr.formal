@@ -2,7 +2,7 @@
 <model ref="r:1bf1db0a-f02d-4738-9ad1-c96d805eb558(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_07_Triggers_And_Effects)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="25" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />

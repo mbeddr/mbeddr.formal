@@ -56079,7 +56079,7 @@
                 </node>
               </node>
               <node concept="3TrEf2" id="5wFVtxx9sje" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5wFVtxwZa5i" resolve="result" />
+                <ref role="3Tt5mk" to="5rf1:5wFVtxwZ4ua" resolve="result" />
               </node>
             </node>
             <node concept="1PxgMI" id="5wFVtxxJaiG" role="37vLTx">
@@ -56167,7 +56167,7 @@
                 </node>
               </node>
               <node concept="3TrEf2" id="5wFVtxx9shi" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5wFVtxwZ4u9" resolve="result" />
+                <ref role="3Tt5mk" to="5rf1:5wFVtxwZ4ua" resolve="result" />
               </node>
             </node>
             <node concept="1PxgMI" id="5wFVtxxJ84m" role="37vLTx">
@@ -56213,7 +56213,7 @@
                 </node>
               </node>
               <node concept="3TrEf2" id="3Igz0sR1xQD" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5wFVtxsPPND" resolve="result" />
+                <ref role="3Tt5mk" to="5rf1:5wFVtxwZ4ua" resolve="result" />
               </node>
             </node>
             <node concept="1PxgMI" id="3Igz0sR1xQE" role="37vLTx">
@@ -56310,7 +56310,7 @@
                 </node>
               </node>
               <node concept="3TrEf2" id="1GUTkSj4fBi" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5wFVtxsPPND" resolve="result" />
+                <ref role="3Tt5mk" to="5rf1:5wFVtxwZ4ua" resolve="result" />
               </node>
             </node>
             <node concept="2YIFZM" id="1GUTkSj4fBj" role="37vLTx">
@@ -56389,7 +56389,7 @@
                 </node>
               </node>
               <node concept="3TrEf2" id="5wFVtxsZ__6" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5wFVtxsPPND" resolve="result" />
+                <ref role="3Tt5mk" to="5rf1:5wFVtxwZ4ua" resolve="result" />
               </node>
             </node>
             <node concept="37vLTw" id="5wFVtxsZ__7" role="37vLTx">
@@ -56463,7 +56463,7 @@
                 </node>
               </node>
               <node concept="3TrEf2" id="5wFVtxsZ_zB" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5wFVtxsPPND" resolve="result" />
+                <ref role="3Tt5mk" to="5rf1:5wFVtxwZ4ua" resolve="result" />
               </node>
             </node>
             <node concept="37vLTw" id="5wFVtxsZ_zC" role="37vLTx">
@@ -68844,8 +68844,8 @@
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="L_SysMLv2ExpressionBody__result" />
       <node concept="359W_D" id="1xZ6N051SWs" role="33vP2m">
-        <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
-        <ref role="359W_F" to="5rf1:1xZ6N04YLXA" resolve="result" />
+        <ref role="359W_E" to="5rf1:1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
+        <ref role="359W_F" to="5rf1:5wFVtxwZ4ua" resolve="result" />
       </node>
       <node concept="3uibUv" id="1xZ6N051SWt" role="1tU5fm">
         <ref role="3uigEE" to="c17a:~SContainmentLink" resolve="SContainmentLink" />

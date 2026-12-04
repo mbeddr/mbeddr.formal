@@ -3,7 +3,7 @@
   <persistence version="9" />
   <attribute name="doNotGenerate" value="true" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="25" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
   </languages>
   <imports />
   <registry>
@@ -12,9 +12,7 @@
       <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
       <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
       <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
-      <concept id="6353433212862553314" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationDefinition" flags="ng" index="4Zb4U">
-        <child id="6353433212862553321" name="result" index="4Zb4L" />
-      </concept>
+      <concept id="6353433212862553314" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationDefinition" flags="ng" index="4Zb4U" />
       <concept id="7270937307965565810" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceUsage" flags="ng" index="5yUm7" />
       <concept id="6353433212885159933" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintDefinition" flags="ng" index="66U8_" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
@@ -43,6 +41,9 @@
         <child id="8930763252717678371" name="content" index="8EhVZ" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1849796888015742000" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ResultExpressionOwner" flags="ngI" index="9pIx8">
+        <child id="6353433212932081546" name="result" index="SPUDi" />
+      </concept>
       <concept id="4544097993703497188" name="com.symo.sysmlv2.baselan.structure.SysMLv2MessageUsage" flags="ng" index="2cjfNC" />
       <concept id="4544097993703497189" name="com.symo.sysmlv2.baselan.structure.SysMLv2EventOccurrenceUsage" flags="ng" index="2cjfND" />
       <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
@@ -120,9 +121,7 @@
       <concept id="6353433212932081530" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseUsage" flags="ng" index="SPUEy" />
       <concept id="6353433212932081531" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewpointUsage" flags="ng" index="SPUEz" />
       <concept id="6353433212932081532" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationUsage" flags="ng" index="SPUE$" />
-      <concept id="6353433212932081533" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintUsage" flags="ng" index="SPUE_">
-        <child id="6353433212932081546" name="result" index="SPUDi" />
-      </concept>
+      <concept id="6353433212932081533" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintUsage" flags="ng" index="SPUE_" />
       <concept id="6353433212932081534" name="com.symo.sysmlv2.baselan.structure.SysMLv2AssertConstraintUsage" flags="ng" index="SPUEA" />
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
@@ -1649,11 +1648,11 @@
         <node concept="SPUEA" id="4QEfSMD5vpN" role="3w00ZY">
           <property role="TrG5h" value="disjointCauseEffect" />
           <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-          <node concept="3bnkR8" id="4QEfSMD5vpP" role="SPUDi">
-            <property role="3bnkR9" value="isEmpty(intersection(causes, effects))" />
-          </node>
           <node concept="3HG_t4" id="4QEfSMD5vpO" role="SPUDq">
             <property role="1_pRss" value="causes must be disjoint from effects." />
+          </node>
+          <node concept="3bnkR8" id="4QEfSMD5vpP" role="SPUDi">
+            <property role="3bnkR9" value="isEmpty(intersection(causes, effects))" />
           </node>
         </node>
         <node concept="3pztLT" id="4QEfSMD5vpQ" role="3w00ZY">
@@ -9673,11 +9672,11 @@
         </node>
         <node concept="SPUEA" id="4QEfSMD5vSR" role="3w00ZY">
           <property role="TrG5h" value="originPointConstraint" />
-          <node concept="3bnkR8" id="4QEfSMD5vST" role="SPUDi">
-            <property role="3bnkR9" value="isZeroVector(CurrentPositionOf(originPoint, that))" />
-          </node>
           <node concept="3HG_t4" id="4QEfSMD5vSS" role="SPUDq">
             <property role="1_pRss" value="The CurrentPositionOf the originPoint must always be a zero vector." />
+          </node>
+          <node concept="3bnkR8" id="4QEfSMD5vST" role="SPUDi">
+            <property role="3bnkR9" value="isZeroVector(CurrentPositionOf(originPoint, that))" />
           </node>
         </node>
         <node concept="3w00Zz" id="4QEfSMD5vSU" role="3w00ZY">
@@ -106509,21 +106508,21 @@
         <node concept="SPUEA" id="4QEfSMD5_mh" role="3w00ZY">
           <property role="TrG5h" value="originalNotDerived" />
           <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-          <node concept="3bnkR8" id="4QEfSMD5_mj" role="SPUDi">
-            <property role="3bnkR9" value="derivedRequirements-&gt;excludes(originalRequirement)" />
-          </node>
           <node concept="3HG_t4" id="4QEfSMD5_mi" role="SPUDq">
             <property role="1_pRss" value="The original requirement must not be a derived requirement." />
+          </node>
+          <node concept="3bnkR8" id="4QEfSMD5_mj" role="SPUDi">
+            <property role="3bnkR9" value="derivedRequirements-&gt;excludes(originalRequirement)" />
           </node>
         </node>
         <node concept="SPUEA" id="4QEfSMD5_mk" role="3w00ZY">
           <property role="TrG5h" value="originalImpliesDerived" />
           <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-          <node concept="3bnkR8" id="4QEfSMD5_mm" role="SPUDi">
-            <property role="3bnkR9" value="originalRequirement.result implies allTrue(derivedRequirements.result)" />
-          </node>
           <node concept="3HG_t4" id="4QEfSMD5_ml" role="SPUDq">
             <property role="1_pRss" value="Whenever the originalRequirement is satisfied, all of the derivedRequirements must also&#10;be satisfied." />
+          </node>
+          <node concept="3bnkR8" id="4QEfSMD5_mm" role="SPUDi">
+            <property role="3bnkR9" value="originalRequirement.result implies allTrue(derivedRequirements.result)" />
           </node>
         </node>
       </node>
@@ -110457,9 +110456,6 @@
       <node concept="4Zb4U" id="4QEfSMD5_$J" role="3Z9vGx">
         <property role="TrG5h" value="excludingOnce" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <node concept="3bnkR8" id="4QEfSMD5_$W" role="4Zb4L">
-          <property role="3bnkR9" value="seq-&gt;excludingAt(position)" />
-        </node>
         <node concept="3HG_t4" id="4QEfSMD5_$K" role="66U86">
           <property role="1_pRss" value="Return a sequence that is the same as the input sequence, but with a single&#10;instance of a given value removed. The given value must be in the input sequence." />
         </node>
@@ -110503,6 +110499,9 @@
           <node concept="3bnkR8" id="4QEfSMD5_$V" role="7Qp9p">
             <property role="3bnkR9" value="(1..size(seq))-&gt;selectOne{in i; seq#(i) == value}" />
           </node>
+        </node>
+        <node concept="3bnkR8" id="4QEfSMD5_$W" role="SPUDi">
+          <property role="3bnkR9" value="seq-&gt;excludingAt(position)" />
         </node>
       </node>
       <node concept="2gGTne" id="4QEfSMD5_$X" role="3Z9vGx">
@@ -110917,11 +110916,11 @@
             </node>
           </node>
           <node concept="SPUEA" id="4QEfSMD5_As" role="8GFem">
-            <node concept="3bnkR8" id="4QEfSMD5_Au" role="SPUDi">
-              <property role="3bnkR9" value="innerSpaceDimension == &#10;    &#9;&#9;&#9;&#9;(if envelopedItem.innerSpaceDimension == 3  | envelopedItem.outerSpaceDimension == 3? 2 &#10;    &#9;&#9;&#9;&#9;else envelopedItem.outerSpaceDimension - 1)" />
-            </node>
             <node concept="3HG_t4" id="4QEfSMD5_At" role="SPUDq">
               <property role="1_pRss" value="Enables two dimensional items to be enveloped by two or three dimensional shapes." />
+            </node>
+            <node concept="3bnkR8" id="4QEfSMD5_Au" role="SPUDi">
+              <property role="3bnkR9" value="innerSpaceDimension == &#10;    &#9;&#9;&#9;&#9;(if envelopedItem.innerSpaceDimension == 3  | envelopedItem.outerSpaceDimension == 3? 2 &#10;    &#9;&#9;&#9;&#9;else envelopedItem.outerSpaceDimension - 1)" />
             </node>
           </node>
           <node concept="SPUEA" id="4QEfSMD5_Av" role="8GFem">
@@ -110937,11 +110936,11 @@
             </node>
           </node>
           <node concept="SPUEA" id="4QEfSMD5_Az" role="8GFem">
-            <node concept="3bnkR8" id="4QEfSMD5_A_" role="SPUDi">
-              <property role="3bnkR9" value="envelopingItem.shape.spaceTimeCoincidentOccurrences-&gt;includes(that) and&#10;&#9;&#9;&#9;&#9;envelopingItem.spaceTimeEnclosedOccurrences-&gt;includes(that.that)" />
-            </node>
             <node concept="3HG_t4" id="4QEfSMD5_A$" role="SPUDq">
               <property role="1_pRss" value="This constraint prevents an envelopingShape from being a portion." />
+            </node>
+            <node concept="3bnkR8" id="4QEfSMD5_A_" role="SPUDi">
+              <property role="3bnkR9" value="envelopingItem.shape.spaceTimeCoincidentOccurrences-&gt;includes(that) and&#10;&#9;&#9;&#9;&#9;envelopingItem.spaceTimeEnclosedOccurrences-&gt;includes(that.that)" />
             </node>
           </node>
           <node concept="8EhVq" id="4QEfSMD5_An" role="SPUDo">

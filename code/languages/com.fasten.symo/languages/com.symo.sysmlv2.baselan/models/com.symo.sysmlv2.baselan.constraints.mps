@@ -555,8 +555,8 @@
             <node concept="3fqX7Q" id="3Igz0sRZJcI" role="3uHU7B">
               <node concept="2OqwBi" id="3Igz0sRZJcJ" role="3fr31v">
                 <node concept="359W_D" id="3Igz0sRZJcK" role="2Oq$k0">
-                  <ref role="359W_E" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
-                  <ref role="359W_F" to="5rf1:5wFVtxwZa5i" resolve="result" />
+                  <ref role="359W_E" to="5rf1:1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
+                  <ref role="359W_F" to="5rf1:5wFVtxwZ4ua" resolve="result" />
                 </node>
                 <node concept="liA8E" id="3Igz0sRZJcL" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
@@ -633,7 +633,7 @@
             <node concept="3fqX7Q" id="3Igz0sRZJdF" role="3uHU7B">
               <node concept="2OqwBi" id="3Igz0sRZJdG" role="3fr31v">
                 <node concept="359W_D" id="3Igz0sRZJdH" role="2Oq$k0">
-                  <ref role="359W_E" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
+                  <ref role="359W_E" to="5rf1:1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
                   <ref role="359W_F" to="5rf1:5wFVtxwZ4ua" resolve="result" />
                 </node>
                 <node concept="liA8E" id="3Igz0sRZJdI" role="2OqNvi">
