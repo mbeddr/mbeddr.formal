@@ -540,6 +540,11 @@
       </concept>
     </language>
     <language id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest">
+      <concept id="8427750732757990717" name="jetbrains.mps.baseLanguage.unitTest.structure.BinaryAssert" flags="nn" index="3tpDYu">
+        <child id="8427750732757990725" name="actual" index="3tpDZA" />
+        <child id="8427750732757990724" name="expected" index="3tpDZB" />
+      </concept>
+      <concept id="1171978097730" name="jetbrains.mps.baseLanguage.unitTest.structure.AssertEquals" flags="nn" index="3vlDli" />
       <concept id="1171981022339" name="jetbrains.mps.baseLanguage.unitTest.structure.AssertTrue" flags="nn" index="3vwNmj">
         <child id="1171981057159" name="condition" index="3vwVQn" />
       </concept>
@@ -17046,6 +17051,48 @@
         <node concept="7CXmI" id="6p3MfvpL1Fb" role="lGtFl">
           <node concept="7OXhh" id="6p3MfvpL1Fc" role="7EUXB">
             <property role="GvXf4" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1AFN7w9mp2n" role="1SL9yI">
+      <property role="TrG5h" value="testKindNameUsesDeclarationKeyword" />
+      <node concept="3cqZAl" id="1AFN7w9mp2o" role="3clF45" />
+      <node concept="3clFbS" id="1AFN7w9mp2p" role="3clF47">
+        <node concept="3vlDli" id="1AFN7w9mp2q" role="3cqZAp">
+          <node concept="Xl_RD" id="1AFN7w9mp2r" role="3tpDZB">
+            <property role="Xl_RC" value="connection" />
+          </node>
+          <node concept="2YIFZM" id="1AFN7w9mp2s" role="3tpDZA">
+            <ref role="37wK5l" to="6e71:1AFN7w9m1bH" resolve="kindName" />
+            <ref role="1Pybhc" to="6e71:6p3MfvoNnGz" resolve="RedefinitionHelper" />
+            <node concept="35c_gC" id="1AFN7w9mp2t" role="37wK5m">
+              <ref role="35c_gD" to="5rf1:BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="1AFN7w9mp2u" role="3cqZAp">
+          <node concept="Xl_RD" id="1AFN7w9mp2v" role="3tpDZB">
+            <property role="Xl_RC" value="interface" />
+          </node>
+          <node concept="2YIFZM" id="1AFN7w9mp2w" role="3tpDZA">
+            <ref role="37wK5l" to="6e71:1AFN7w9m1bH" resolve="kindName" />
+            <ref role="1Pybhc" to="6e71:6p3MfvoNnGz" resolve="RedefinitionHelper" />
+            <node concept="35c_gC" id="1AFN7w9mp2x" role="37wK5m">
+              <ref role="35c_gD" to="5rf1:3MUZSeG2mDe" resolve="SysMLv2InterfaceUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="1AFN7w9mp2y" role="3cqZAp">
+          <node concept="Xl_RD" id="1AFN7w9mp2z" role="3tpDZB">
+            <property role="Xl_RC" value="attribute" />
+          </node>
+          <node concept="2YIFZM" id="1AFN7w9mp2$" role="3tpDZA">
+            <ref role="37wK5l" to="6e71:1AFN7w9m1bH" resolve="kindName" />
+            <ref role="1Pybhc" to="6e71:6p3MfvoNnGz" resolve="RedefinitionHelper" />
+            <node concept="35c_gC" id="1AFN7w9mp2_" role="37wK5m">
+              <ref role="35c_gD" to="5rf1:7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
+            </node>
           </node>
         </node>
       </node>
