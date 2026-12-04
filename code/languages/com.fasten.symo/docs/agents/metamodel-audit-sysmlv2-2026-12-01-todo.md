@@ -355,7 +355,17 @@ Node counts are from the audit snapshot and indicate migration cost.
 
     Editor cells and textgen are still per concept, but now read the shared links. A shared editor component on
     the interface is an optional follow-up.
-  - `result`: 5.
+  - [x] ~~`result`: 5.~~ Done 2026-12-04, per ADR 0008: `result` (KerML `ResultExpressionMembership`) is
+    declared once on the capability interface `ISysMLv2ResultExpressionOwner`. It is implemented by calculation
+    and constraint definitions and usages and by `SysMLv2ExpressionBody`, which gives 26 concrete implementors
+    including the case, analysis, verification, use-case, requirement, concern and viewpoint inheritors. Actions,
+    states, parts, attributes and plain occurrences do not implement it. Requirements, concerns and viewpoints keep
+    inheriting the slot through Constraint, and the ADR 0005 constraints still forbid explicit `result` children
+    there. The declarative migration `HoistResultToResultExpressionOwner` (25→26) moves stored children. Editor,
+    textgen, constraints, behavior and the importer read the shared link. Pinned, mutation-checked:
+    `_200_ActionSemanticContracts.testResultExpressionOnlyOnFunctionsAndExpressions` (26 positive and 9 negative
+    assertions). `TransitionGuards.resultExpression` still dispatches per concept; switching it to the interface is
+    an optional simplification.
   - `SysMLv2ItemDefinitionRef` is a `BaseConcept`, not a `QualifiedDefinitionRef`, so the reference
     hierarchy forks.
   - `MetadataUsage` inherits `ItemUsage.types : ItemDefinitionRef[0..n]`, while `PrefixMetadata` uses
