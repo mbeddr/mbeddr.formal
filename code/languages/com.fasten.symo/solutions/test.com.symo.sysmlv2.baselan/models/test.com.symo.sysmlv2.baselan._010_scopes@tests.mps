@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem" version="5" />
@@ -22093,12 +22093,12 @@
             <node concept="2ShNRf" id="5Z2_GkPeyD7" role="33vP2m">
               <node concept="3zrR0B" id="5Z2_GkPeyD8" role="2ShVmc">
                 <node concept="3Tqbb2" id="5Z2_GkPeyD9" role="3zrR0E">
-                  <ref role="ehGHo" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
+                  <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                 </node>
               </node>
             </node>
             <node concept="3Tqbb2" id="5Z2_GkPeyDa" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
+              <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
             </node>
           </node>
         </node>
@@ -22110,11 +22110,11 @@
                   <ref role="3cqZAo" node="5Z2_GkPeyD6" resolve="payloadTyping" />
                 </node>
                 <node concept="chp4Y" id="5Z2_GkPeyDg" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
+                  <ref role="cht4Q" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                 </node>
               </node>
               <node concept="3TrEf2" id="5Z2_GkPeyDh" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:4dRTMKLKuyb" resolve="qualifiedName" />
+                <ref role="3Tt5mk" to="5rf1:2Omrm_KyNQ" resolve="qualifiedName" />
               </node>
             </node>
             <node concept="2ShNRf" id="5Z2_GkPeyDi" role="37vLTx">
@@ -22172,11 +22172,11 @@
                       <ref role="3cqZAo" node="5Z2_GkPeyD6" resolve="payloadTyping" />
                     </node>
                     <node concept="chp4Y" id="5Z2_GkPeyDE" role="3oSUPX">
-                      <ref role="cht4Q" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
+                      <ref role="cht4Q" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                     </node>
                   </node>
                   <node concept="3TrEf2" id="5Z2_GkPeyDF" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:4dRTMKLKuyb" resolve="qualifiedName" />
+                    <ref role="3Tt5mk" to="5rf1:2Omrm_KyNQ" resolve="qualifiedName" />
                   </node>
                 </node>
                 <node concept="chp4Y" id="5Z2_GkPeyDG" role="3oSUPX">

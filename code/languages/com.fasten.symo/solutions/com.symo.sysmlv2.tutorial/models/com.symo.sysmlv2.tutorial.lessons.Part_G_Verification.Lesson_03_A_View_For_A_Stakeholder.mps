@@ -2,7 +2,7 @@
 <model ref="r:ec6342d4-f483-459a-a35f-b3bd92dcff25(com.symo.sysmlv2.tutorial.lessons.Part_G_Verification.Lesson_03_A_View_For_A_Stakeholder)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -83,7 +83,6 @@
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
-      <concept id="6214786105876472908" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinitionRef" flags="ng" index="1_WVX5" />
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
@@ -372,7 +371,7 @@
         </node>
         <node concept="3IEtzz" id="QOfrm7MGm" role="8GFem">
           <node concept="i2xDa" id="VFfRM4zyFW" role="3IEtzx">
-            <node concept="1_WVX5" id="VFfRM4zyFX" role="i2xDN">
+            <node concept="35c6Ng" id="VFfRM4zyFX" role="i2xDN">
               <node concept="AsIwX" id="VFfRM4zyFZ" role="2_tBl3">
                 <node concept="AsIwU" id="VFfRM4zyG0" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5_HW" resolve="SysML" />
@@ -509,7 +508,7 @@
         </node>
         <node concept="3IEtzz" id="QOfrm7MGX" role="8GFem">
           <node concept="i2xDa" id="VFfRM4zyG2" role="3IEtzx">
-            <node concept="1_WVX5" id="VFfRM4zyG3" role="i2xDN">
+            <node concept="35c6Ng" id="VFfRM4zyG3" role="i2xDN">
               <node concept="AsIwX" id="VFfRM4zyG5" role="2_tBl3">
                 <node concept="AsIwU" id="VFfRM4zyG6" role="AsIwY">
                   <ref role="AsIwW" to="l681:4QEfSMD5_HW" resolve="SysML" />

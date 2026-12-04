@@ -2,7 +2,7 @@
 <model ref="r:63361c71-2acd-427e-a38f-ce38b7415ba0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_04_Define_the_Interface)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
   </languages>
   <imports />
   <registry>
@@ -45,9 +45,6 @@
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
         <child id="3407750889245047224" name="reference" index="3rczFo" />
-      </concept>
-      <concept id="7140692429574298124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinitionRef" flags="ng" index="3w00Zy">
-        <child id="4861608499769108619" name="qualifiedName" index="1MHwYB" />
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -199,13 +196,6 @@
           </node>
         </node>
         <node concept="2hSLRH" id="6p3MfvoKllO" role="3w00ZY">
-          <node concept="3w00Zy" id="6p3MfvoKllT" role="2hSLRG">
-            <node concept="AsIwX" id="6p3MfvoKllU" role="1MHwYB">
-              <node concept="AsIwU" id="6p3MfvoKllV" role="AsIwY">
-                <ref role="AsIwW" node="6p3MfvoKll7" resolve="Telemetry" />
-              </node>
-            </node>
-          </node>
           <node concept="2uUmlD" id="6p3MfvoKllW" role="2uUmly">
             <node concept="2xFi1x" id="2XaKQ3Q9fCa" role="3rczFo">
               <node concept="AsIwX" id="2XaKQ3Q9fCb" role="2xFi1w">
@@ -251,6 +241,13 @@
                 <node concept="AsIwU" id="2XaKQ3Q9fCr" role="AsIwY">
                   <ref role="AsIwW" node="6p3MfvoKllb" resolve="data" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="6p3MfvoKllT" role="2hSLRG">
+            <node concept="AsIwX" id="6p3MfvoKllU" role="2_tBl3">
+              <node concept="AsIwU" id="6p3MfvoKllV" role="AsIwY">
+                <ref role="AsIwW" node="6p3MfvoKll7" resolve="Telemetry" />
               </node>
             </node>
           </node>
@@ -336,13 +333,6 @@
         </node>
         <node concept="2hSLRH" id="6p3MfvoKlm_" role="3w00ZY">
           <property role="TrG5h" value="tm" />
-          <node concept="3w00Zy" id="6p3MfvoKlmE" role="2hSLRG">
-            <node concept="AsIwX" id="6p3MfvoKlmF" role="1MHwYB">
-              <node concept="AsIwU" id="6p3MfvoKlmG" role="AsIwY">
-                <ref role="AsIwW" node="6p3MfvoKlm9" resolve="Telemetry" />
-              </node>
-            </node>
-          </node>
           <node concept="2uUmlD" id="6p3MfvoKlmH" role="2uUmly">
             <node concept="2xFi1x" id="2XaKQ3Q9fCs" role="3rczFo">
               <node concept="AsIwX" id="2XaKQ3Q9fCt" role="2xFi1w">
@@ -371,16 +361,16 @@
               </node>
             </node>
           </node>
-        </node>
-        <node concept="2hSLRH" id="6p3MfvoKlmN" role="3w00ZY">
-          <property role="TrG5h" value="ak" />
-          <node concept="3w00Zy" id="6p3MfvoKlmS" role="2hSLRG">
-            <node concept="AsIwX" id="6p3MfvoKlmT" role="1MHwYB">
-              <node concept="AsIwU" id="6p3MfvoKlmU" role="AsIwY">
-                <ref role="AsIwW" node="6p3MfvoKlmb" resolve="Ack" />
+          <node concept="35c6Ng" id="6p3MfvoKlmE" role="2hSLRG">
+            <node concept="AsIwX" id="6p3MfvoKlmF" role="2_tBl3">
+              <node concept="AsIwU" id="6p3MfvoKlmG" role="AsIwY">
+                <ref role="AsIwW" node="6p3MfvoKlm9" resolve="Telemetry" />
               </node>
             </node>
           </node>
+        </node>
+        <node concept="2hSLRH" id="6p3MfvoKlmN" role="3w00ZY">
+          <property role="TrG5h" value="ak" />
           <node concept="2uUmlD" id="6p3MfvoKlmV" role="2uUmly">
             <node concept="2xFi1x" id="2XaKQ3Q9fCA" role="3rczFo">
               <node concept="AsIwX" id="2XaKQ3Q9fCB" role="2xFi1w">
@@ -406,6 +396,13 @@
                 <node concept="AsIwU" id="2XaKQ3Q9fCJ" role="AsIwY">
                   <ref role="AsIwW" node="6p3MfvoKlmk" resolve="ack" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="6p3MfvoKlmS" role="2hSLRG">
+            <node concept="AsIwX" id="6p3MfvoKlmT" role="2_tBl3">
+              <node concept="AsIwU" id="6p3MfvoKlmU" role="AsIwY">
+                <ref role="AsIwW" node="6p3MfvoKlmb" resolve="Ack" />
               </node>
             </node>
           </node>
@@ -780,13 +777,6 @@
         </node>
         <node concept="2hSLRH" id="6p3MfvoKlpi" role="3w00ZY">
           <property role="TrG5h" value="cmd" />
-          <node concept="3w00Zy" id="6p3MfvoKlpn" role="2hSLRG">
-            <node concept="AsIwX" id="6p3MfvoKlpo" role="1MHwYB">
-              <node concept="AsIwU" id="6p3MfvoKlpp" role="AsIwY">
-                <ref role="AsIwW" node="6p3MfvoKlo_" resolve="Command" />
-              </node>
-            </node>
-          </node>
           <node concept="2uUmlD" id="6p3MfvoKlpq" role="2uUmly">
             <node concept="2xFi1x" id="2XaKQ3Q9fCY" role="3rczFo">
               <node concept="AsIwX" id="2XaKQ3Q9fCZ" role="2xFi1w">
@@ -812,6 +802,13 @@
                 <node concept="AsIwU" id="2XaKQ3Q9fD7" role="AsIwY">
                   <ref role="AsIwW" node="6p3MfvoKloD" resolve="command" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="6p3MfvoKlpn" role="2hSLRG">
+            <node concept="AsIwX" id="6p3MfvoKlpo" role="2_tBl3">
+              <node concept="AsIwU" id="6p3MfvoKlpp" role="AsIwY">
+                <ref role="AsIwW" node="6p3MfvoKlo_" resolve="Command" />
               </node>
             </node>
           </node>

@@ -13523,12 +13523,12 @@
                 <node concept="2ShNRf" id="5oZmK$OfMcs" role="33vP2m">
                   <node concept="3zrR0B" id="5oZmK$OfMcu" role="2ShVmc">
                     <node concept="3Tqbb2" id="5oZmK$OfMcw" role="3zrR0E">
-                      <ref role="ehGHo" to="5rf1:5oZmK$NNehc" resolve="SysMLv2MetadataDefinitionRef" />
+                      <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                     </node>
                   </node>
                 </node>
                 <node concept="3Tqbb2" id="5oZmK$OfMcx" role="1tU5fm">
-                  <ref role="ehGHo" to="5rf1:5oZmK$NNehc" resolve="SysMLv2MetadataDefinitionRef" />
+                  <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                 </node>
               </node>
             </node>
@@ -35155,12 +35155,12 @@
                 <node concept="2ShNRf" id="7PctyxTtRLD" role="33vP2m">
                   <node concept="3zrR0B" id="7PctyxTtRLF" role="2ShVmc">
                     <node concept="3Tqbb2" id="7PctyxTtRLH" role="3zrR0E">
-                      <ref role="ehGHo" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
+                      <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                     </node>
                   </node>
                 </node>
                 <node concept="3Tqbb2" id="7PctyxTtRLI" role="1tU5fm">
-                  <ref role="ehGHo" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
+                  <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                 </node>
               </node>
             </node>
@@ -35171,7 +35171,7 @@
                     <ref role="3cqZAo" node="7PctyxTtRLB" resolve="payloadRef" />
                   </node>
                   <node concept="3TrEf2" id="4dRTMKMA8vv" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:4dRTMKLKuyb" resolve="qualifiedName" />
+                    <ref role="3Tt5mk" to="5rf1:2Omrm_KyNQ" resolve="qualifiedName" />
                   </node>
                 </node>
                 <node concept="2ShNRf" id="4dRTMKMA8vr" role="37vLTx">
@@ -35191,7 +35191,7 @@
                       <ref role="3cqZAo" node="7PctyxTtRLB" resolve="payloadRef" />
                     </node>
                     <node concept="3TrEf2" id="4dRTMKMA8vB" role="2OqNvi">
-                      <ref role="3Tt5mk" to="5rf1:4dRTMKLKuyb" resolve="qualifiedName" />
+                      <ref role="3Tt5mk" to="5rf1:2Omrm_KyNQ" resolve="qualifiedName" />
                     </node>
                   </node>
                   <node concept="3TrcHB" id="4dRTMKMA8v_" role="2OqNvi">
@@ -66157,7 +66157,7 @@
           <node concept="2ShNRf" id="5GrCtd9B5T6" role="3cqZAk">
             <node concept="3zrR0B" id="5GrCtd9B5T7" role="2ShVmc">
               <node concept="3Tqbb2" id="5GrCtd9B5T8" role="3zrR0E">
-                <ref role="ehGHo" to="5rf1:5oZmK$NNehc" resolve="SysMLv2MetadataDefinitionRef" />
+                <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
               </node>
             </node>
           </node>
@@ -66584,7 +66584,7 @@
                     <ref role="3cqZAo" node="5GrCtd9B3yZ" resolve="ref" />
                   </node>
                   <node concept="chp4Y" id="5GrCtdbS0Jn" role="3oSUPX">
-                    <ref role="cht4Q" to="5rf1:5oZmK$NNehc" resolve="SysMLv2MetadataDefinitionRef" />
+                    <ref role="cht4Q" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
                   </node>
                 </node>
               </node>

@@ -2,7 +2,7 @@
 <model ref="r:a9d6d85a-538d-4046-aab7-25232feac200(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_03_Filter_Model_Elements_With_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -70,7 +70,6 @@
         <child id="6214786105876472923" name="values" index="1_WVXi" />
         <child id="6214786105876472922" name="about" index="1_WVXj" />
       </concept>
-      <concept id="6214786105876472908" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinitionRef" flags="ng" index="1_WVX5" />
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
@@ -617,7 +616,7 @@
           </node>
         </node>
         <node concept="i2xDa" id="1WalqJ4ZfSu" role="3IEtGp">
-          <node concept="1_WVX5" id="1WalqJ4ZfSv" role="i2xDN">
+          <node concept="35c6Ng" id="1WalqJ4ZfSv" role="i2xDN">
             <node concept="AsIwX" id="1WalqJ4ZfSx" role="2_tBl3">
               <node concept="AsIwU" id="1WalqJ4ZBcf" role="AsIwY">
                 <ref role="AsIwW" node="1WalqJ4ZfP7" resolve="ReviewRecord" />
@@ -651,7 +650,7 @@
         </node>
         <node concept="hRFjc" id="1WalqJ4ZfSB" role="3IEtGp">
           <node concept="i2xDa" id="1WalqJ4ZfSC" role="i2xD8">
-            <node concept="1_WVX5" id="1WalqJ4ZfSD" role="i2xDN">
+            <node concept="35c6Ng" id="1WalqJ4ZfSD" role="i2xDN">
               <node concept="AsIwX" id="1WalqJ4ZfSF" role="2_tBl3">
                 <node concept="AsIwU" id="1WalqJ4ZBci" role="AsIwY">
                   <ref role="AsIwW" node="1WalqJ4ZfP7" resolve="ReviewRecord" />
@@ -711,7 +710,7 @@
           <node concept="hRFjc" id="1WalqJ4ZfSZ" role="i2xD8">
             <node concept="hRFjc" id="1WalqJ4ZfT0" role="i2xD8">
               <node concept="i2xDa" id="1WalqJ4ZfT1" role="i2xD8">
-                <node concept="1_WVX5" id="1WalqJ4ZfT2" role="i2xDN">
+                <node concept="35c6Ng" id="1WalqJ4ZfT2" role="i2xDN">
                   <node concept="AsIwX" id="1WalqJ4ZfT4" role="2_tBl3">
                     <node concept="AsIwU" id="1WalqJ4ZBco" role="AsIwY">
                       <ref role="AsIwW" node="1WalqJ4ZfP7" resolve="ReviewRecord" />
@@ -801,7 +800,7 @@
         </node>
         <node concept="hRFjc" id="1WalqJ4ZfTB" role="3IEtGp">
           <node concept="i2xDa" id="1WalqJ4ZfTC" role="i2xD8">
-            <node concept="1_WVX5" id="1WalqJ4ZfTD" role="i2xDN">
+            <node concept="35c6Ng" id="1WalqJ4ZfTD" role="i2xDN">
               <node concept="AsIwX" id="1WalqJ4ZfTF" role="2_tBl3">
                 <node concept="AsIwU" id="1WalqJ4ZBcw" role="AsIwY">
                   <ref role="AsIwW" node="1WalqJ4ZfP7" resolve="ReviewRecord" />
@@ -869,7 +868,7 @@
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="hRFjc" id="1WalqJ4ZfU7" role="3IEtzx">
           <node concept="i2xDa" id="1WalqJ4ZfU8" role="i2xD8">
-            <node concept="1_WVX5" id="1WalqJ4ZfU9" role="i2xDN">
+            <node concept="35c6Ng" id="1WalqJ4ZfU9" role="i2xDN">
               <node concept="AsIwX" id="1WalqJ4ZfUb" role="2_tBl3">
                 <node concept="AsIwU" id="1WalqJ4ZBcA" role="AsIwY">
                   <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
@@ -961,7 +960,7 @@
         <node concept="hRFjc" id="1WalqJ4ZfUw" role="3IEtGp">
           <node concept="hRFjc" id="1WalqJ4ZfUx" role="i2xD8">
             <node concept="i2xDa" id="1WalqJ4ZfUy" role="i2xD8">
-              <node concept="1_WVX5" id="1WalqJ4ZfUz" role="i2xDN">
+              <node concept="35c6Ng" id="1WalqJ4ZfUz" role="i2xDN">
                 <node concept="AsIwX" id="1WalqJ4ZfU_" role="2_tBl3">
                   <node concept="AsIwU" id="1WalqJ4ZBcJ" role="AsIwY">
                     <ref role="AsIwW" node="1WalqJ4ZfP7" resolve="ReviewRecord" />

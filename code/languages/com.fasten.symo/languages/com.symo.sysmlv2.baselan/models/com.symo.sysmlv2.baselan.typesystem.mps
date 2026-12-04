@@ -860,7 +860,7 @@
               </node>
             </node>
             <node concept="3Tqbb2" id="3MUZSeIu651" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
+              <ref role="ehGHo" to="5rf1:fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
             </node>
           </node>
         </node>
@@ -1375,27 +1375,21 @@
               <node concept="9aQIb" id="VFfRM7TH_U" role="9aQIa">
                 <node concept="3clFbS" id="VFfRM7TH_V" role="9aQI4">
                   <node concept="3clFbJ" id="VFfRM7TH_W" role="3cqZAp">
-                    <node concept="2OqwBi" id="VFfRM7TH_X" role="3clFbw">
-                      <node concept="1YBJjd" id="VFfRM7TH_Y" role="2Oq$k0">
+                    <node concept="2YIFZM" id="1AFN7wpuGyv" role="3clFbw">
+                      <ref role="1Pybhc" to="5wt7:1AVz0_bKk$h" resolve="DefinitionTypingPolicy" />
+                      <ref role="37wK5l" to="5wt7:1AFN7wpuGn_" resolve="isPayloadTyping" />
+                      <node concept="1YBJjd" id="1AFN7wpuGyw" role="37wK5m">
                         <ref role="1YBMHb" node="3Igz0t2yZQy" resolve="ref" />
-                      </node>
-                      <node concept="1mIQ4w" id="VFfRM7TH_Z" role="2OqNvi">
-                        <node concept="chp4Y" id="VFfRM7THA0" role="cj9EA">
-                          <ref role="cht4Q" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
-                        </node>
                       </node>
                     </node>
                     <node concept="9aQIb" id="VFfRM7THA1" role="9aQIa">
                       <node concept="3clFbS" id="VFfRM7THA2" role="9aQI4">
                         <node concept="3clFbJ" id="VFfRM7THAo" role="3cqZAp">
-                          <node concept="2OqwBi" id="VFfRM7THAp" role="3clFbw">
-                            <node concept="1YBJjd" id="VFfRM7THAq" role="2Oq$k0">
+                          <node concept="2YIFZM" id="1AFN7wpuG_m" role="3clFbw">
+                            <ref role="1Pybhc" to="5wt7:1AVz0_bKk$h" resolve="DefinitionTypingPolicy" />
+                            <ref role="37wK5l" to="5wt7:1AFN7wpuGr_" resolve="isMetadataTyping" />
+                            <node concept="1YBJjd" id="1AFN7wpuG_n" role="37wK5m">
                               <ref role="1YBMHb" node="3Igz0t2yZQy" resolve="ref" />
-                            </node>
-                            <node concept="1mIQ4w" id="VFfRM7THAr" role="2OqNvi">
-                              <node concept="chp4Y" id="VFfRM7THAs" role="cj9EA">
-                                <ref role="cht4Q" to="5rf1:5oZmK$NNehc" resolve="SysMLv2MetadataDefinitionRef" />
-                              </node>
                             </node>
                           </node>
                           <node concept="9aQIb" id="VFfRM7THAt" role="9aQIa">

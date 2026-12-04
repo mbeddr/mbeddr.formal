@@ -3006,25 +3006,6 @@
       </node>
     </node>
   </node>
-  <node concept="WtQ9Q" id="6coPuU36OJ5">
-    <property role="3GE5qa" value="part.item" />
-    <property role="TrG5h" value="SysMLv2ItemDefinitionRef_TextGen" />
-    <ref role="WuzLi" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
-    <node concept="11bSqf" id="6coPuU36OJ6" role="11c4hB">
-      <node concept="3clFbS" id="6coPuU36OJ8" role="2VODD2">
-        <node concept="lc7rE" id="6coPuU36OJ9" role="3cqZAp">
-          <node concept="l9hG8" id="6coPuU36OJb" role="lcghm">
-            <node concept="2OqwBi" id="6coPuU36OJd" role="lb14g">
-              <node concept="117lpO" id="6coPuU36OJg" role="2Oq$k0" />
-              <node concept="2qgKlT" id="6coPuU36OJh" role="2OqNvi">
-                <ref role="37wK5l" to="5wt7:3Igz0sZP7pD" resolve="getEffectiveName" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
   <node concept="WtQ9Q" id="6coPuU36OJi">
     <property role="3GE5qa" value="part.item" />
     <property role="TrG5h" value="SysMLv2ItemUsage_TextGen" />
@@ -4522,25 +4503,6 @@
         <node concept="lc7rE" id="5oZmK$NNfJ2" role="3cqZAp">
           <node concept="la8eA" id="5oZmK$NNfJ4" role="lcghm">
             <property role="lacIc" value="}" />
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="WtQ9Q" id="5oZmK$NNfJZ">
-    <property role="3GE5qa" value="metadata" />
-    <property role="TrG5h" value="SysMLv2MetadataDefinitionRef_TextGen" />
-    <ref role="WuzLi" to="5rf1:5oZmK$NNehc" resolve="SysMLv2MetadataDefinitionRef" />
-    <node concept="11bSqf" id="5oZmK$NNfK0" role="11c4hB">
-      <node concept="3clFbS" id="5oZmK$NNfK2" role="2VODD2">
-        <node concept="lc7rE" id="5oZmK$NNfK3" role="3cqZAp">
-          <node concept="l9hG8" id="5oZmK$NNfK5" role="lcghm">
-            <node concept="2OqwBi" id="5oZmK$NNfK7" role="lb14g">
-              <node concept="117lpO" id="5oZmK$NNfKa" role="2Oq$k0" />
-              <node concept="2qgKlT" id="5oZmK$NNfKb" role="2OqNvi">
-                <ref role="37wK5l" to="5wt7:3Igz0sZP7pD" resolve="getEffectiveName" />
-              </node>
-            </node>
           </node>
         </node>
       </node>

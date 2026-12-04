@@ -166,29 +166,6 @@
       </node>
     </node>
   </node>
-  <node concept="1M2fIO" id="6coPuU3rSs9">
-    <property role="3GE5qa" value="part.item" />
-    <property role="TrG5h" value="SysMLv2ItemDefinitionRef_Constraints" />
-    <ref role="1M2myG" to="5rf1:6coPuU36dCc" resolve="SysMLv2ItemDefinitionRef" />
-    <node concept="9S07l" id="3MUZSeJpDZ0" role="9Vyp8">
-      <node concept="3clFbS" id="2OmrmE1gVx" role="2VODD2">
-        <node concept="3cpWs6" id="2OmrmE1gVu" role="3cqZAp">
-          <node concept="2OqwBi" id="2OmrmE1gW1" role="3cqZAk">
-            <node concept="2DD5aU" id="2OmrmE1gVy" role="2Oq$k0" />
-            <node concept="liA8E" id="2OmrmE1gW2" role="2OqNvi">
-              <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-              <node concept="2OqwBi" id="2OmrmE1gWe" role="37wK5m">
-                <node concept="2DA6wF" id="2OmrmE1gW4" role="2Oq$k0" />
-                <node concept="liA8E" id="2OmrmE1gWf" role="2OqNvi">
-                  <ref role="37wK5l" to="c17a:~SAbstractLink.getTargetConcept()" resolve="getTargetConcept" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
   <node concept="1M2fIO" id="3tSWG0_KrBK">
     <property role="3GE5qa" value="base" />
     <ref role="1M2myG" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />

@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="28" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin" version="6" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
@@ -332,7 +332,6 @@
       <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
         <property id="6214786105876472920" name="atSign" index="1_WVXh" />
       </concept>
-      <concept id="6214786105876472908" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinitionRef" flags="ng" index="1_WVX5" />
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
@@ -1635,7 +1634,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2h0jOo" id="BOR0Mn0ASY" role="3w00ZY" />
           <node concept="1y9Dpe" id="BOR0Mn0ASZ" role="1y9Dp3">
-            <node concept="1_WVX5" id="BOR0Mn0AT1" role="1y9Dp0">
+            <node concept="35c6Ng" id="BOR0Mn0AT1" role="1y9Dp0">
               <node concept="AsIwX" id="2OmrmDWKBZ" role="2_tBl3">
                 <node concept="AsIwU" id="2OmrmDWKC0" role="AsIwY">
                   <ref role="AsIwW" node="BOR0Mn0ASU" resolve="pack_091" />
@@ -1653,16 +1652,6 @@
     <node concept="3clFbS" id="BOR0Mn0AT3" role="LjaKd">
       <node concept="2TK7Tu" id="BOR0Mn0AT4" role="3cqZAp">
         <property role="2TTd_B" value="#" />
-      </node>
-      <node concept="2HxZob" id="BOR0Mn0GpL" role="3cqZAp">
-        <node concept="3iKlGA" id="BOR0Mn0GpN" role="3iKnsn">
-          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2OmrmEo_5R" role="3cqZAp">
-        <node concept="pLAjd" id="2OmrmEo_5S" role="yd6KS">
-          <property role="pLAjf" value="VK_TAB" />
-        </node>
       </node>
       <node concept="2TK7Tu" id="BOR0Mn0AT5" role="3cqZAp">
         <property role="2TTd_B" value="pack_091" />
@@ -2117,7 +2106,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2uUmlE" id="3MUZSeFZHoj" role="3w00ZY">
             <node concept="1y9Dpe" id="3MUZSeFZHoo" role="1y9Dp3">
-              <node concept="1_WVX5" id="3MUZSeFZHoq" role="1y9Dp0">
+              <node concept="35c6Ng" id="3MUZSeFZHoq" role="1y9Dp0">
                 <node concept="AsIwX" id="2OmrmDWKCa" role="2_tBl3">
                   <node concept="AsIwU" id="2OmrmDWKCb" role="AsIwY">
                     <ref role="AsIwW" node="3MUZSeFZHof" resolve="pack_120" />
@@ -2146,16 +2135,6 @@
     <node concept="3clFbS" id="3MUZSeFZHoy" role="LjaKd">
       <node concept="2TK7Tu" id="3MUZSeFZHoz" role="3cqZAp">
         <property role="2TTd_B" value="#" />
-      </node>
-      <node concept="2HxZob" id="3MUZSeFZHo$" role="3cqZAp">
-        <node concept="3iKlGA" id="3MUZSeFZHoA" role="3iKnsn">
-          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2OmrmEo_5T" role="3cqZAp">
-        <node concept="pLAjd" id="2OmrmEo_5U" role="yd6KS">
-          <property role="pLAjf" value="VK_TAB" />
-        </node>
       </node>
       <node concept="2TK7Tu" id="3MUZSeFZHoB" role="3cqZAp">
         <property role="2TTd_B" value="pack_120" />
@@ -3268,7 +3247,7 @@
           <property role="3815tZ" value="6jJ9KHVIUlW/private" />
           <node concept="2h0jOo" id="3VmcprRiOo_" role="3w00ZY" />
           <node concept="1y9Dpe" id="3VmcprRiOoN" role="1y9Dp3">
-            <node concept="1_WVX5" id="3VmcprRiOoP" role="1y9Dp0">
+            <node concept="35c6Ng" id="3VmcprRiOoP" role="1y9Dp0">
               <node concept="AsIwX" id="2OmrmDWKC_" role="2_tBl3">
                 <node concept="AsIwU" id="2OmrmDWKCA" role="AsIwY">
                   <ref role="AsIwW" node="3VmcprRiOox" resolve="pack_091" />
@@ -3286,16 +3265,6 @@
     <node concept="3clFbS" id="3VmcprRiOoB" role="LjaKd">
       <node concept="2TK7Tu" id="3VmcprRiOoC" role="3cqZAp">
         <property role="2TTd_B" value="#" />
-      </node>
-      <node concept="2HxZob" id="3VmcprRiOoD" role="3cqZAp">
-        <node concept="3iKlGA" id="3VmcprRiOoF" role="3iKnsn">
-          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2OmrmEo_5V" role="3cqZAp">
-        <node concept="pLAjd" id="2OmrmEo_5W" role="yd6KS">
-          <property role="pLAjf" value="VK_TAB" />
-        </node>
       </node>
       <node concept="2TK7Tu" id="3VmcprRiOoG" role="3cqZAp">
         <property role="2TTd_B" value="pack_091" />
@@ -3592,7 +3561,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2h0jOo" id="fNDJb3km3I" role="3Z9vGx" />
           <node concept="1y9Dpe" id="fNDJb3km3J" role="1y9Dp3">
-            <node concept="1_WVX5" id="fNDJb3km3L" role="1y9Dp0">
+            <node concept="35c6Ng" id="fNDJb3km3L" role="1y9Dp0">
               <node concept="AsIwX" id="2OmrmDWKCC" role="2_tBl3">
                 <node concept="AsIwU" id="2OmrmDWKCD" role="AsIwY">
                   <ref role="AsIwW" node="fNDJb3km3E" resolve="pack_091" />
@@ -3610,16 +3579,6 @@
     <node concept="3clFbS" id="fNDJb3km3N" role="LjaKd">
       <node concept="2TK7Tu" id="fNDJb3km3O" role="3cqZAp">
         <property role="2TTd_B" value="#" />
-      </node>
-      <node concept="2HxZob" id="fNDJb3km3P" role="3cqZAp">
-        <node concept="3iKlGA" id="fNDJb3km3R" role="3iKnsn">
-          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Complete_Action" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2OmrmEo_5X" role="3cqZAp">
-        <node concept="pLAjd" id="2OmrmEo_5Y" role="yd6KS">
-          <property role="pLAjf" value="VK_TAB" />
-        </node>
       </node>
       <node concept="2TK7Tu" id="fNDJb3km3S" role="3cqZAp">
         <property role="2TTd_B" value="pack_091" />
@@ -6407,7 +6366,7 @@
           <node concept="3IEtzz" id="5GrCtdaekiF" role="3Z9vGx">
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="i2xDa" id="5GrCtdaekiG" role="3IEtzx">
-              <node concept="1_WVX5" id="5GrCtdaekiH" role="i2xDN">
+              <node concept="35c6Ng" id="5GrCtdaekiH" role="i2xDN">
                 <node concept="AsIwX" id="5GrCtdaekiJ" role="2_tBl3">
                   <node concept="LIFWc" id="5GrCtdaekiK" role="lGtFl">
                     <property role="LIFWd" value="empty_segments" />
@@ -6436,7 +6395,7 @@
           <node concept="3IEtzz" id="5GrCtdaekiP" role="3Z9vGx">
             <property role="3815tZ" value="6mYk_gjY8wN/public" />
             <node concept="i2xDa" id="5GrCtdaekiQ" role="3IEtzx">
-              <node concept="1_WVX5" id="5GrCtdaekiR" role="i2xDN">
+              <node concept="35c6Ng" id="5GrCtdaekiR" role="i2xDN">
                 <node concept="AsIwX" id="5GrCtdaekiT" role="2_tBl3">
                   <node concept="AsIwU" id="5GrCtdaekiU" role="AsIwY">
                     <ref role="AsIwW" node="5GrCtdaekiO" resolve="Review" />
