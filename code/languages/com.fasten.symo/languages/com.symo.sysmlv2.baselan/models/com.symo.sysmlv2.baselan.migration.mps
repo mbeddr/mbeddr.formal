@@ -9846,5 +9846,276 @@
       </node>
     </node>
   </node>
+  <node concept="Z5qvL" id="1AFN7wm055q">
+    <property role="Z5qvQ" value="26" />
+    <property role="TrG5h" value="MoveRoleReferencesToReferenceSubsetting" />
+    <property role="1AQGQl" value="KerML ownedReferenceSubsetting [0..1]: the performed/exhibited/included/satisfied/referenced role links of the perform, exhibit, include, satisfy, require, frame and verify usages are merged into the single ISysMLv2Usage.references (::&gt;) slot; move their children there, preserving nodes." />
+    <node concept="Z4OXk" id="1AFN7wm055t" role="Z5rET">
+      <node concept="2pBcaW" id="1AFN7wm055u" role="Z5P1v">
+        <property role="2pBcoG" value="8400219580107005965" />
+        <property role="2pBc3U" value="SysMLv2PerformActionUsage.performed" />
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+      </node>
+      <node concept="Z4PCV" id="1AFN7wm055v" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="7a1rN" id="1AFN7wm055w" role="7agGg">
+        <node concept="HUanS" id="1AFN7wm055x" role="HTpAE">
+          <property role="HUanQ" value="1rtjxbkw1e1hp" />
+          <property role="HUanP" value="performed" />
+          <node concept="2x4n5u" id="1AFN7wm055y" role="HUanR">
+            <property role="2x4n5l" value="1rtjxbkw1e1hl" />
+            <property role="2x4mPI" value="SysMLv2PerformActionUsage" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="1AFN7wm055z" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="1AFN7wm055$" role="HTpAD">
+          <property role="HUanQ" value="va3702j4g4n2" />
+          <property role="HUanP" value="references" />
+          <node concept="2x4n5u" id="1AFN7wm055_" role="HUanR">
+            <property role="2x4n5l" value="qyht794o6tze" />
+            <property role="2x4mPI" value="ISysMLv2Usage" />
+            <property role="2x4o5l" value="true" />
+            <node concept="2V$Bhx" id="1AFN7wm055A" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="1AFN7wm055B" role="Z5rET">
+      <node concept="2pBcaW" id="1AFN7wm055C" role="Z5P1v">
+        <property role="2pBcoG" value="8400219580107005966" />
+        <property role="2pBc3U" value="SysMLv2ExhibitStateUsage.exhibited" />
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+      </node>
+      <node concept="Z4PCV" id="1AFN7wm055D" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="7a1rN" id="1AFN7wm055E" role="7agGg">
+        <node concept="HUanS" id="1AFN7wm055F" role="HTpAE">
+          <property role="HUanQ" value="1rtjxbkw1e1hq" />
+          <property role="HUanP" value="exhibited" />
+          <node concept="2x4n5u" id="1AFN7wm055G" role="HUanR">
+            <property role="2x4n5l" value="1rtjxbkw1e1hm" />
+            <property role="2x4mPI" value="SysMLv2ExhibitStateUsage" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="1AFN7wm055H" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="1AFN7wm055I" role="HTpAD">
+          <property role="HUanQ" value="va3702j4g4n2" />
+          <property role="HUanP" value="references" />
+          <node concept="2x4n5u" id="1AFN7wm055J" role="HUanR">
+            <property role="2x4n5l" value="qyht794o6tze" />
+            <property role="2x4mPI" value="ISysMLv2Usage" />
+            <property role="2x4o5l" value="true" />
+            <node concept="2V$Bhx" id="1AFN7wm055K" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="1AFN7wm055L" role="Z5rET">
+      <node concept="2pBcaW" id="1AFN7wm055M" role="Z5P1v">
+        <property role="2pBcoG" value="8400219580107005967" />
+        <property role="2pBc3U" value="SysMLv2IncludeUseCaseUsage.included" />
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+      </node>
+      <node concept="Z4PCV" id="1AFN7wm055N" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="7a1rN" id="1AFN7wm055O" role="7agGg">
+        <node concept="HUanS" id="1AFN7wm055P" role="HTpAE">
+          <property role="HUanQ" value="1rtjxbkw1e1hr" />
+          <property role="HUanP" value="included" />
+          <node concept="2x4n5u" id="1AFN7wm055Q" role="HUanR">
+            <property role="2x4n5l" value="1rtjxbkw1e1hn" />
+            <property role="2x4mPI" value="SysMLv2IncludeUseCaseUsage" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="1AFN7wm055R" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="1AFN7wm055S" role="HTpAD">
+          <property role="HUanQ" value="va3702j4g4n2" />
+          <property role="HUanP" value="references" />
+          <node concept="2x4n5u" id="1AFN7wm055T" role="HUanR">
+            <property role="2x4n5l" value="qyht794o6tze" />
+            <property role="2x4mPI" value="ISysMLv2Usage" />
+            <property role="2x4o5l" value="true" />
+            <node concept="2V$Bhx" id="1AFN7wm055U" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="1AFN7wm055V" role="Z5rET">
+      <node concept="2pBcaW" id="1AFN7wm055W" role="Z5P1v">
+        <property role="2pBcoG" value="8400219580107005970" />
+        <property role="2pBc3U" value="SysMLv2SatisfyRequirementUsage.satisfied" />
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+      </node>
+      <node concept="Z4PCV" id="1AFN7wm055X" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="7a1rN" id="1AFN7wm055Y" role="7agGg">
+        <node concept="HUanS" id="1AFN7wm055Z" role="HTpAE">
+          <property role="HUanQ" value="1rtjxbkw1e1hu" />
+          <property role="HUanP" value="satisfied" />
+          <node concept="2x4n5u" id="1AFN7wm0560" role="HUanR">
+            <property role="2x4n5l" value="1rtjxbkw1e1ho" />
+            <property role="2x4mPI" value="SysMLv2SatisfyRequirementUsage" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="1AFN7wm0561" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="1AFN7wm0562" role="HTpAD">
+          <property role="HUanQ" value="va3702j4g4n2" />
+          <property role="HUanP" value="references" />
+          <node concept="2x4n5u" id="1AFN7wm0563" role="HUanR">
+            <property role="2x4n5l" value="qyht794o6tze" />
+            <property role="2x4mPI" value="ISysMLv2Usage" />
+            <property role="2x4o5l" value="true" />
+            <node concept="2V$Bhx" id="1AFN7wm0564" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="1AFN7wm0565" role="Z5rET">
+      <node concept="2pBcaW" id="1AFN7wm0566" role="Z5P1v">
+        <property role="2pBcoG" value="7406476705817406958" />
+        <property role="2pBc3U" value="SysMLv2RequirementConstraintUsage.referenced" />
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+      </node>
+      <node concept="Z4PCV" id="1AFN7wm0567" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="7a1rN" id="1AFN7wm0568" role="7agGg">
+        <node concept="HUanS" id="1AFN7wm0569" role="HTpAE">
+          <property role="HUanQ" value="1k9r4vere1c6m" />
+          <property role="HUanP" value="referenced" />
+          <node concept="2x4n5u" id="1AFN7wm056a" role="HUanR">
+            <property role="2x4n5l" value="1k9r4vere1c6h" />
+            <property role="2x4mPI" value="SysMLv2RequirementConstraintUsage" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="1AFN7wm056b" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="1AFN7wm056c" role="HTpAD">
+          <property role="HUanQ" value="va3702j4g4n2" />
+          <property role="HUanP" value="references" />
+          <node concept="2x4n5u" id="1AFN7wm056d" role="HUanR">
+            <property role="2x4n5l" value="qyht794o6tze" />
+            <property role="2x4mPI" value="ISysMLv2Usage" />
+            <property role="2x4o5l" value="true" />
+            <node concept="2V$Bhx" id="1AFN7wm056e" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="1AFN7wm056f" role="Z5rET">
+      <node concept="2pBcaW" id="1AFN7wm056g" role="Z5P1v">
+        <property role="2pBcoG" value="7406476705817406959" />
+        <property role="2pBc3U" value="SysMLv2FramedConcernUsage.referenced" />
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+      </node>
+      <node concept="Z4PCV" id="1AFN7wm056h" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="7a1rN" id="1AFN7wm056i" role="7agGg">
+        <node concept="HUanS" id="1AFN7wm056j" role="HTpAE">
+          <property role="HUanQ" value="1k9r4vere1c6n" />
+          <property role="HUanP" value="referenced" />
+          <node concept="2x4n5u" id="1AFN7wm056k" role="HUanR">
+            <property role="2x4n5l" value="1k9r4vere1c6i" />
+            <property role="2x4mPI" value="SysMLv2FramedConcernUsage" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="1AFN7wm056l" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="1AFN7wm056m" role="HTpAD">
+          <property role="HUanQ" value="va3702j4g4n2" />
+          <property role="HUanP" value="references" />
+          <node concept="2x4n5u" id="1AFN7wm056n" role="HUanR">
+            <property role="2x4n5l" value="qyht794o6tze" />
+            <property role="2x4mPI" value="ISysMLv2Usage" />
+            <property role="2x4o5l" value="true" />
+            <node concept="2V$Bhx" id="1AFN7wm056o" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="1AFN7wm056p" role="Z5rET">
+      <node concept="2pBcaW" id="1AFN7wm056q" role="Z5P1v">
+        <property role="2pBcoG" value="7406476705817406960" />
+        <property role="2pBc3U" value="SysMLv2RequirementVerificationUsage.referenced" />
+        <property role="2pBcow" value="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+      </node>
+      <node concept="Z4PCV" id="1AFN7wm056r" role="Z5P1t">
+        <ref role="Z4Ptq" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="7a1rN" id="1AFN7wm056s" role="7agGg">
+        <node concept="HUanS" id="1AFN7wm056t" role="HTpAE">
+          <property role="HUanQ" value="1k9r4vere1c6o" />
+          <property role="HUanP" value="referenced" />
+          <node concept="2x4n5u" id="1AFN7wm056u" role="HUanR">
+            <property role="2x4n5l" value="1k9r4vere1c6j" />
+            <property role="2x4mPI" value="SysMLv2RequirementVerificationUsage" />
+            <property role="2x4o5l" value="false" />
+            <node concept="2V$Bhx" id="1AFN7wm056v" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="1AFN7wm056w" role="HTpAD">
+          <property role="HUanQ" value="va3702j4g4n2" />
+          <property role="HUanP" value="references" />
+          <node concept="2x4n5u" id="1AFN7wm056x" role="HUanR">
+            <property role="2x4n5l" value="qyht794o6tze" />
+            <property role="2x4mPI" value="ISysMLv2Usage" />
+            <property role="2x4o5l" value="true" />
+            <node concept="2V$Bhx" id="1AFN7wm056y" role="2x4n5j">
+              <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+              <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

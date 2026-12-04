@@ -2,7 +2,7 @@
 <model ref="r:bd92b617-a3e0-4186-9caf-10002013d0d9(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_02_Add_Behavior_And_Verification)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -63,6 +63,7 @@
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081529" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseUsage" flags="ng" index="SPUEx" />
@@ -88,7 +89,6 @@
       <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU" />
       <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
         <child id="8400219580107005971" name="subject" index="3v7bcw" />
-        <child id="8400219580107005970" name="satisfied" index="3v7bcx" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
@@ -107,9 +107,7 @@
         <child id="3651006263577037341" name="member" index="1B_F37" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
-      <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET">
-        <child id="7406476705817406960" name="referenced" index="3TIFEy" />
-      </concept>
+      <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -430,7 +428,7 @@
         <node concept="38pZS" id="QOfrm8GMh" role="66U86">
           <property role="TrG5h" value="massObjective" />
           <node concept="3TIFET" id="QOfrm8GMi" role="SPUDq">
-            <node concept="fooMJ" id="5LhAU6DfUhx" role="3TIFEy">
+            <node concept="fooMJ" id="5LhAU6DfUhx" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6DfUhv" role="fooMH">
                 <node concept="AsIwU" id="5LhAU6DfUhw" role="AsIwY">
                   <ref role="AsIwW" node="QOfrm8GLy" resolve="cameraMassReq" />
@@ -580,13 +578,6 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8GMM" role="3w00ZY">
-          <node concept="fooMJ" id="5LhAU6DfUdS" role="3v7bcx">
-            <node concept="AsIwX" id="5LhAU6DfUdQ" role="fooMH">
-              <node concept="AsIwU" id="5LhAU6DfUdR" role="AsIwY">
-                <ref role="AsIwW" node="QOfrm8GLy" resolve="cameraMassReq" />
-              </node>
-            </node>
-          </node>
           <node concept="8d1xg" id="QOfrm8GMO" role="3v7bcw">
             <node concept="2xFi1x" id="53JXwH_Ml4j" role="OOehQ">
               <node concept="AsIwX" id="53JXwH_Ml4k" role="2xFi1w">
@@ -598,6 +589,13 @@
                 <node concept="AsIwU" id="53JXwH_Ml4n" role="AsIwY">
                   <ref role="AsIwW" node="QOfrm8GMF" resolve="camera" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="fooMJ" id="5LhAU6DfUdS" role="3fR_Pr">
+            <node concept="AsIwX" id="5LhAU6DfUdQ" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUdR" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8GLy" resolve="cameraMassReq" />
               </node>
             </node>
           </node>
@@ -990,7 +988,7 @@
         <node concept="38pZS" id="QOfrm8GO7" role="66U86">
           <property role="TrG5h" value="gimbalObjective" />
           <node concept="3TIFET" id="QOfrm8GO8" role="SPUDq">
-            <node concept="fooMJ" id="5LhAU6DfUhC" role="3TIFEy">
+            <node concept="fooMJ" id="5LhAU6DfUhC" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6DfUhA" role="fooMH">
                 <node concept="AsIwU" id="5LhAU6DfUhB" role="AsIwY">
                   <ref role="AsIwW" node="QOfrm8GNJ" resolve="gimbalMassReq" />
@@ -1090,19 +1088,19 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8GOr" role="3w00ZY">
-          <node concept="fooMJ" id="5LhAU6DfUdZ" role="3v7bcx">
-            <node concept="AsIwX" id="5LhAU6DfUdX" role="fooMH">
-              <node concept="AsIwU" id="5LhAU6DfUdY" role="AsIwY">
-                <ref role="AsIwW" node="QOfrm8GNJ" resolve="gimbalMassReq" />
-              </node>
-            </node>
-          </node>
           <node concept="8d1xg" id="QOfrm8GOt" role="3v7bcw">
             <node concept="fooMJ" id="53JXwH_Ml4E" role="OOehQ">
               <node concept="AsIwX" id="53JXwH_Ml4C" role="fooMH">
                 <node concept="AsIwU" id="53JXwH_Ml4D" role="AsIwY">
                   <ref role="AsIwW" node="QOfrm8GOo" resolve="gimbal" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="fooMJ" id="5LhAU6DfUdZ" role="3fR_Pr">
+            <node concept="AsIwX" id="5LhAU6DfUdX" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUdY" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8GNJ" resolve="gimbalMassReq" />
               </node>
             </node>
           </node>

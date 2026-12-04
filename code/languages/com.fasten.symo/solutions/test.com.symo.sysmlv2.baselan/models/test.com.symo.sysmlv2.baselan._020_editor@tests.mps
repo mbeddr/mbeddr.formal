@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin" version="6" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
@@ -229,6 +229,7 @@
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
         <child id="7140692429575677858" name="subsets" index="3wdj9c" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
@@ -303,9 +304,7 @@
       </concept>
       <concept id="8400219580061960444" name="com.symo.sysmlv2.baselan.structure.SysMLv2AssignActionUsage" flags="ng" index="3sj5Jf" />
       <concept id="8400219580107005963" name="com.symo.sysmlv2.baselan.structure.SysMLv2IncludeUseCaseUsage" flags="ng" index="3v7bcS" />
-      <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU">
-        <child id="8400219580107005965" name="performed" index="3v7bcY" />
-      </concept>
+      <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU" />
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="8930763252716192330" name="content" index="8GFem" />
       </concept>
@@ -4622,7 +4621,7 @@
             <property role="TrG5h" value="move" />
             <node concept="3QFEA0" id="6i6xKq$D5AA" role="3QFEA6">
               <node concept="3v7bcU" id="6i6xKq$D5AC" role="3QFEA2">
-                <node concept="fooMJ" id="5LhAU6DfUcE" role="3v7bcY">
+                <node concept="fooMJ" id="5LhAU6DfUcE" role="3fR_Pr">
                   <node concept="AsIwX" id="5LhAU6DfUcD" role="fooMH">
                     <property role="AsIwZ" value="run" />
                   </node>
@@ -4690,7 +4689,7 @@
             <property role="TrG5h" value="move" />
             <node concept="3QFEA0" id="6i6xKq$D5B8" role="3QFEA6">
               <node concept="3v7bcU" id="6i6xKq$D5Ba" role="3QFEA2">
-                <node concept="fooMJ" id="5LhAU6DfUcK" role="3v7bcY">
+                <node concept="fooMJ" id="5LhAU6DfUcK" role="3fR_Pr">
                   <node concept="AsIwX" id="5LhAU6DfUcJ" role="fooMH">
                     <property role="AsIwZ" value="run" />
                   </node>
@@ -5365,7 +5364,7 @@
             <property role="TrG5h" value="local" />
           </node>
           <node concept="3v7bcU" id="6wXJlapQUtc" role="3w00ZY">
-            <node concept="fooMJ" id="5LhAU6DfUcQ" role="3v7bcY">
+            <node concept="fooMJ" id="5LhAU6DfUcQ" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6E7iWr" role="fooMH">
                 <node concept="AsIwU" id="5LhAU6E7iWs" role="AsIwY">
                   <ref role="AsIwW" node="5LhAU6E7iYW" resolve="local" />
@@ -5388,7 +5387,7 @@
             <property role="TrG5h" value="local" />
           </node>
           <node concept="3v7bcU" id="6wXJlapQUtj" role="3w00ZY">
-            <node concept="2xFi1x" id="5LhAU6DfUcU" role="3v7bcY">
+            <node concept="2xFi1x" id="5LhAU6DfUcU" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6E7iWu" role="2xFi1w">
                 <node concept="AsIwU" id="5LhAU6E7iWv" role="AsIwY">
                   <ref role="AsIwW" node="5LhAU6E7iYX" resolve="local" />
@@ -12668,7 +12667,7 @@
           <node concept="8GF0z" id="VFfRMaHfr0" role="3w00ZY">
             <property role="TrG5h" value="readings" />
             <node concept="LIFWc" id="VFfRMaHfr1" role="lGtFl">
-              <property role="LIFWd" value="Constant_bu76z7_gb0a" />
+              <property role="LIFWd" value="Constant_bu76z7_fb0a" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
               <property role="p6zMs" value="0" />

@@ -304,6 +304,7 @@
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
+      <concept id="1172008320231" name="jetbrains.mps.lang.smodel.structure.Node_IsNotNullOperation" flags="nn" index="3x8VRR" />
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
       </concept>
@@ -14562,23 +14563,47 @@
             <node concept="17QB3L" id="4K3gUKHrZFo" role="1tU5fm" />
           </node>
           <node concept="3clFbS" id="1WalqIPytT2" role="2LFqv$">
-            <node concept="3clFbF" id="1WalqIPytT3" role="3cqZAp">
-              <node concept="2OqwBi" id="1WalqIPytT4" role="3clFbG">
-                <node concept="2OqwBi" id="1WalqIPytT5" role="2Oq$k0">
-                  <node concept="37vLTw" id="1WalqIPytT6" role="2Oq$k0">
+            <node concept="3clFbJ" id="1AFN7wmpCs3" role="3cqZAp">
+              <node concept="2OqwBi" id="1AFN7wocmsy" role="3clFbw">
+                <node concept="2OqwBi" id="1AFN7wocmsz" role="2Oq$k0">
+                  <node concept="37vLTw" id="1AFN7wocms$" role="2Oq$k0">
                     <ref role="3cqZAo" node="5wFVtxx9p58" resolve="bu" />
                   </node>
-                  <node concept="3Tsc0h" id="1WalqIPytT7" role="2OqNvi">
-                    <ref role="3TtcxE" to="5rf1:3$z5ynQZkHY" resolve="references" />
+                  <node concept="3TrEf2" id="1AFN7wocms_" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:3$z5ynQZkHY" resolve="references" />
                   </node>
                 </node>
-                <node concept="TSZUe" id="1WalqIPytT8" role="2OqNvi">
-                  <node concept="2YIFZM" id="1WalqIPytT9" role="25WWJ7">
-                    <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
-                    <ref role="37wK5l" node="1WalqIPxUm5" resolve="newFeatureRef" />
-                    <node concept="37vLTw" id="1WalqIPytTa" role="37wK5m">
-                      <ref role="3cqZAo" node="4K3gUKHrZFn" resolve="redefinedName" />
+                <node concept="3x8VRR" id="1AFN7wocmsA" role="2OqNvi" />
+              </node>
+              <node concept="3clFbS" id="1AFN7wmpCs9" role="3clFbx">
+                <node concept="YS8fn" id="1AFN7wmpCsa" role="3cqZAp">
+                  <node concept="2ShNRf" id="1AFN7wmpCsb" role="YScLw">
+                    <node concept="1pGfFk" id="1AFN7wmpCsc" role="2ShVmc">
+                      <property role="373rjd" value="true" />
+                      <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                      <node concept="Xl_RD" id="1AFN7wmpCsd" role="37wK5m">
+                        <property role="Xl_RC" value="Unsupported SysML v2 construct: more than one reference subsetting (::&gt;) on one feature" />
+                      </node>
                     </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="1AFN7wmpCmA" role="3cqZAp">
+              <node concept="37vLTI" id="1AFN7wmpCmB" role="3clFbG">
+                <node concept="2OqwBi" id="1AFN7wmpCmC" role="37vLTJ">
+                  <node concept="37vLTw" id="1AFN7wmpCmD" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5wFVtxx9p58" resolve="bu" />
+                  </node>
+                  <node concept="3TrEf2" id="1AFN7wmpCmE" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:3$z5ynQZkHY" resolve="references" />
+                  </node>
+                </node>
+                <node concept="2YIFZM" id="1AFN7wmpCmF" role="37vLTx">
+                  <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                  <ref role="37wK5l" node="1WalqIPxUm5" resolve="newFeatureRef" />
+                  <node concept="37vLTw" id="1AFN7wmpCmG" role="37wK5m">
+                    <ref role="3cqZAo" node="4K3gUKHrZFn" resolve="redefinedName" />
                   </node>
                 </node>
               </node>
@@ -24920,23 +24945,47 @@
             <node concept="17QB3L" id="3$z5ynR2r06" role="1tU5fm" />
           </node>
           <node concept="3clFbS" id="1WalqIPytVF" role="2LFqv$">
-            <node concept="3clFbF" id="1WalqIPytVG" role="3cqZAp">
-              <node concept="2OqwBi" id="1WalqIPytVH" role="3clFbG">
-                <node concept="2OqwBi" id="1WalqIPytVI" role="2Oq$k0">
-                  <node concept="37vLTw" id="1WalqIPytVJ" role="2Oq$k0">
+            <node concept="3clFbJ" id="1AFN7wmpCDs" role="3cqZAp">
+              <node concept="2OqwBi" id="1AFN7wmpCDt" role="3clFbw">
+                <node concept="2OqwBi" id="1AFN7wmpCDu" role="2Oq$k0">
+                  <node concept="37vLTw" id="1AFN7wmpCDv" role="2Oq$k0">
                     <ref role="3cqZAo" node="7PctyxTtAwZ" resolve="pu" />
                   </node>
-                  <node concept="3Tsc0h" id="1WalqIPytVK" role="2OqNvi">
-                    <ref role="3TtcxE" to="5rf1:3$z5ynQZkHY" resolve="references" />
+                  <node concept="3TrEf2" id="1AFN7wmpCDw" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:3$z5ynQZkHY" resolve="references" />
                   </node>
                 </node>
-                <node concept="TSZUe" id="1WalqIPytVL" role="2OqNvi">
-                  <node concept="2YIFZM" id="1WalqIPytVM" role="25WWJ7">
-                    <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
-                    <ref role="37wK5l" node="1WalqIPxUm5" resolve="newFeatureRef" />
-                    <node concept="37vLTw" id="1WalqIPytVN" role="37wK5m">
-                      <ref role="3cqZAo" node="3$z5ynR2r05" resolve="redefinedName" />
+                <node concept="3x8VRR" id="1AFN7wmpCDx" role="2OqNvi" />
+              </node>
+              <node concept="3clFbS" id="1AFN7wmpCDy" role="3clFbx">
+                <node concept="YS8fn" id="1AFN7wmpCDz" role="3cqZAp">
+                  <node concept="2ShNRf" id="1AFN7wmpCD$" role="YScLw">
+                    <node concept="1pGfFk" id="1AFN7wmpCD_" role="2ShVmc">
+                      <property role="373rjd" value="true" />
+                      <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                      <node concept="Xl_RD" id="1AFN7wmpCDA" role="37wK5m">
+                        <property role="Xl_RC" value="Unsupported SysML v2 construct: more than one reference subsetting (::&gt;) on one feature" />
+                      </node>
                     </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="1AFN7wmpC$$" role="3cqZAp">
+              <node concept="37vLTI" id="1AFN7wmpC$_" role="3clFbG">
+                <node concept="2OqwBi" id="1AFN7wmpC$A" role="37vLTJ">
+                  <node concept="37vLTw" id="1AFN7wmpC$B" role="2Oq$k0">
+                    <ref role="3cqZAo" node="7PctyxTtAwZ" resolve="pu" />
+                  </node>
+                  <node concept="3TrEf2" id="1AFN7wmpC$C" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:3$z5ynQZkHY" resolve="references" />
+                  </node>
+                </node>
+                <node concept="2YIFZM" id="1AFN7wmpC$D" role="37vLTx">
+                  <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                  <ref role="37wK5l" node="1WalqIPxUm5" resolve="newFeatureRef" />
+                  <node concept="37vLTw" id="1AFN7wmpC$E" role="37wK5m">
+                    <ref role="3cqZAo" node="3$z5ynR2r05" resolve="redefinedName" />
                   </node>
                 </node>
               </node>
@@ -42453,7 +42502,7 @@
             </node>
             <node concept="359W_D" id="7TWXuyiyC_z" role="37wK5m">
               <ref role="359W_E" to="5rf1:7ij$NeFzM09" resolve="SysMLv2PerformActionUsage" />
-              <ref role="359W_F" to="5rf1:7ij$NeFzM0d" resolve="performed" />
+              <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
             </node>
             <node concept="37vLTw" id="7TWXuyiyC_$" role="37wK5m">
               <ref role="3cqZAo" node="7ij$NeFQBMH" resolve="text" />
@@ -42489,7 +42538,7 @@
             </node>
             <node concept="359W_D" id="7TWXuyiyDgt" role="37wK5m">
               <ref role="359W_E" to="5rf1:7ij$NeFzM0a" resolve="SysMLv2ExhibitStateUsage" />
-              <ref role="359W_F" to="5rf1:7ij$NeFzM0e" resolve="exhibited" />
+              <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
             </node>
             <node concept="37vLTw" id="7TWXuyiyDgu" role="37wK5m">
               <ref role="3cqZAo" node="7ij$NeFQBN9" resolve="text" />
@@ -58251,7 +58300,7 @@
             </node>
             <node concept="359W_D" id="7TWXuyiyDu2" role="37wK5m">
               <ref role="359W_E" to="5rf1:6r95PavsURF" resolve="SysMLv2RequirementVerificationUsage" />
-              <ref role="359W_F" to="5rf1:6r95PavsURK" resolve="referenced" />
+              <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
             </node>
             <node concept="37vLTw" id="7TWXuyiyDu3" role="37wK5m">
               <ref role="3cqZAo" node="6_caVgn$NCk" resolve="text" />
@@ -58289,7 +58338,7 @@
             </node>
             <node concept="359W_D" id="7TWXuyiyDx9" role="37wK5m">
               <ref role="359W_E" to="5rf1:6r95PavsURE" resolve="SysMLv2FramedConcernUsage" />
-              <ref role="359W_F" to="5rf1:6r95PavsURJ" resolve="referenced" />
+              <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
             </node>
             <node concept="37vLTw" id="7TWXuyiyDxa" role="37wK5m">
               <ref role="3cqZAo" node="6_caVgn$NB_" resolve="text" />
@@ -58327,7 +58376,7 @@
             </node>
             <node concept="359W_D" id="7TWXuyiyDzK" role="37wK5m">
               <ref role="359W_E" to="5rf1:6r95PavsURD" resolve="SysMLv2RequirementConstraintUsage" />
-              <ref role="359W_F" to="5rf1:6r95PavsURI" resolve="referenced" />
+              <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
             </node>
             <node concept="37vLTw" id="7TWXuyiyDzL" role="37wK5m">
               <ref role="3cqZAo" node="6_caVgn$NAQ" resolve="text" />
@@ -58439,7 +58488,7 @@
             </node>
             <node concept="359W_D" id="7TWXuyiyDAR" role="37wK5m">
               <ref role="359W_E" to="5rf1:7ij$NeFzM0b" resolve="SysMLv2IncludeUseCaseUsage" />
-              <ref role="359W_F" to="5rf1:7ij$NeFzM0f" resolve="included" />
+              <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
             </node>
             <node concept="37vLTw" id="7TWXuyiyDAS" role="37wK5m">
               <ref role="3cqZAo" node="7ij$NeFQBN_" resolve="text" />
@@ -58475,7 +58524,7 @@
             </node>
             <node concept="359W_D" id="7TWXuyiyDDu" role="37wK5m">
               <ref role="359W_E" to="5rf1:7ij$NeFzM0c" resolve="SysMLv2SatisfyRequirementUsage" />
-              <ref role="359W_F" to="5rf1:7ij$NeFzM0i" resolve="satisfied" />
+              <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
             </node>
             <node concept="37vLTw" id="7TWXuyiyDDv" role="37wK5m">
               <ref role="3cqZAo" node="7ij$NeFQBO1" resolve="text" />

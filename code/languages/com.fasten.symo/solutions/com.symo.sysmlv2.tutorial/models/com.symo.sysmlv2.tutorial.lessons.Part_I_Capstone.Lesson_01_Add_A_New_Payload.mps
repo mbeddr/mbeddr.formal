@@ -2,7 +2,7 @@
 <model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -68,6 +68,7 @@
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081525" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementUsage" flags="ng" index="SPUEH" />
@@ -86,7 +87,6 @@
       </concept>
       <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
         <child id="8400219580107005971" name="subject" index="3v7bcw" />
-        <child id="8400219580107005970" name="satisfied" index="3v7bcx" />
       </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
@@ -503,13 +503,6 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8z9J" role="3w00ZY">
-          <node concept="fooMJ" id="5LhAU6DfUfj" role="3v7bcx">
-            <node concept="AsIwX" id="5LhAU6DfUfh" role="fooMH">
-              <node concept="AsIwU" id="5LhAU6DfUfi" role="AsIwY">
-                <ref role="AsIwW" node="QOfrm8z8W" resolve="cameraMassReq" />
-              </node>
-            </node>
-          </node>
           <node concept="8d1xg" id="QOfrm8z9L" role="3v7bcw">
             <node concept="2xFi1x" id="53JXwH_MlaH" role="OOehQ">
               <node concept="AsIwX" id="53JXwH_MlaI" role="2xFi1w">
@@ -521,6 +514,13 @@
                 <node concept="AsIwU" id="53JXwH_MlaL" role="AsIwY">
                   <ref role="AsIwW" node="QOfrm8z9m" resolve="camera" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="fooMJ" id="5LhAU6DfUfj" role="3fR_Pr">
+            <node concept="AsIwX" id="5LhAU6DfUfh" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUfi" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8z8W" resolve="cameraMassReq" />
               </node>
             </node>
           </node>
@@ -881,13 +881,6 @@
           </node>
         </node>
         <node concept="3v7bcZ" id="QOfrm8zbe" role="3w00ZY">
-          <node concept="fooMJ" id="5LhAU6DfUfq" role="3v7bcx">
-            <node concept="AsIwX" id="5LhAU6DfUfo" role="fooMH">
-              <node concept="AsIwU" id="5LhAU6DfUfp" role="AsIwY">
-                <ref role="AsIwW" node="QOfrm8zaH" resolve="gimbalMassReq" />
-              </node>
-            </node>
-          </node>
           <node concept="8d1xg" id="QOfrm8zbg" role="3v7bcw">
             <node concept="2xFi1x" id="53JXwH_MlaM" role="OOehQ">
               <node concept="AsIwX" id="53JXwH_MlaN" role="2xFi1w">
@@ -899,6 +892,13 @@
                 <node concept="AsIwU" id="53JXwH_MlaQ" role="AsIwY">
                   <ref role="AsIwW" node="QOfrm8zaW" resolve="gimbal" />
                 </node>
+              </node>
+            </node>
+          </node>
+          <node concept="fooMJ" id="5LhAU6DfUfq" role="3fR_Pr">
+            <node concept="AsIwX" id="5LhAU6DfUfo" role="fooMH">
+              <node concept="AsIwU" id="5LhAU6DfUfp" role="AsIwY">
+                <ref role="AsIwW" node="QOfrm8zaH" resolve="gimbalMassReq" />
               </node>
             </node>
           </node>

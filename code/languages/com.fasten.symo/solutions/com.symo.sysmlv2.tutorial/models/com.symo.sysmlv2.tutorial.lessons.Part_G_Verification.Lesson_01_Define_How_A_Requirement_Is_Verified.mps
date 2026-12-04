@@ -2,7 +2,7 @@
 <model ref="r:40e2c444-9487-4036-a73f-94fc6925dd3f(com.symo.sysmlv2.tutorial.lessons.Part_G_Verification.Lesson_01_Define_How_A_Requirement_Is_Verified)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -56,6 +56,7 @@
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081529" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseUsage" flags="ng" index="SPUEx" />
@@ -80,9 +81,7 @@
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
-      <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET">
-        <child id="7406476705817406960" name="referenced" index="3TIFEy" />
-      </concept>
+      <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -320,7 +319,7 @@
         <node concept="38pZS" id="QOfrkkSsz" role="66U86">
           <property role="TrG5h" value="massObjective" />
           <node concept="3TIFET" id="QOfrkkSs$" role="SPUDq">
-            <node concept="fooMJ" id="5LhAU6DfUh5" role="3TIFEy">
+            <node concept="fooMJ" id="5LhAU6DfUh5" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6DfUh3" role="fooMH">
                 <node concept="AsIwU" id="5LhAU6DfUh4" role="AsIwY">
                   <ref role="AsIwW" node="QOfrkkSsk" resolve="maxMassReq" />
@@ -433,7 +432,7 @@
         <node concept="38pZS" id="QOfrkkSt1" role="66U86">
           <property role="TrG5h" value="fieldObjective" />
           <node concept="3TIFET" id="QOfrkkSt2" role="SPUDq">
-            <node concept="fooMJ" id="5LhAU6DfUhc" role="3TIFEy">
+            <node concept="fooMJ" id="5LhAU6DfUhc" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6DfUha" role="fooMH">
                 <node concept="AsIwU" id="5LhAU6DfUhb" role="AsIwY">
                   <ref role="AsIwW" node="QOfrkkSsk" resolve="maxMassReq" />
@@ -442,7 +441,7 @@
             </node>
           </node>
           <node concept="3TIFET" id="QOfrkkSt4" role="SPUDq">
-            <node concept="fooMJ" id="5LhAU6DfUhj" role="3TIFEy">
+            <node concept="fooMJ" id="5LhAU6DfUhj" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6DfUhh" role="fooMH">
                 <node concept="AsIwU" id="5LhAU6DfUhi" role="AsIwY">
                   <ref role="AsIwW" node="QOfrkkSsn" resolve="minFlightTimeReq" />
@@ -716,7 +715,7 @@
         <node concept="38pZS" id="QOfrkkStW" role="66U86">
           <property role="TrG5h" value="flightTimeObjective" />
           <node concept="3TIFET" id="QOfrkkStX" role="SPUDq">
-            <node concept="fooMJ" id="5LhAU6DfUhq" role="3TIFEy">
+            <node concept="fooMJ" id="5LhAU6DfUhq" role="3fR_Pr">
               <node concept="AsIwX" id="5LhAU6DfUho" role="fooMH">
                 <node concept="AsIwU" id="5LhAU6DfUhp" role="AsIwY">
                   <ref role="AsIwW" node="QOfrkkStP" resolve="minFlightTimeReq" />

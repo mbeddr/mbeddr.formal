@@ -3,7 +3,7 @@
   <persistence version="9" />
   <attribute name="doNotGenerate" value="true" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="26" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="27" />
   </languages>
   <imports />
   <registry>
@@ -112,6 +112,7 @@
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
         <child id="8400219579983127744" name="endFeature" index="3gJRvN" />
         <child id="7140692429575677858" name="subsets" index="3wdj9c" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
@@ -195,9 +196,7 @@
       <concept id="9009971474163998583" name="com.symo.sysmlv2.baselan.structure.SysMLv2DoActionMember" flags="ng" index="3sYOoA" />
       <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB" />
       <concept id="9009971474163998584" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExitActionMember" flags="ng" index="3sYOoD" />
-      <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU">
-        <child id="8400219580107005965" name="performed" index="3v7bcY" />
-      </concept>
+      <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU" />
       <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
         <child id="8400219580107005971" name="subject" index="3v7bcw" />
       </concept>
@@ -234,9 +233,7 @@
       </concept>
       <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
-      <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV">
-        <child id="7406476705817406958" name="referenced" index="3TIFEW" />
-      </concept>
+      <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -108500,7 +108497,7 @@
               </node>
               <node concept="3sj5J8" id="4QEfSMD5_tM" role="SPUDq">
                 <node concept="3v7bcU" id="4QEfSMD5_tN" role="3sj5Jd">
-                  <node concept="fooMJ" id="5LhAU6DfUc$" role="3v7bcY">
+                  <node concept="fooMJ" id="5LhAU6DfUc$" role="3fR_Pr">
                     <node concept="AsIwX" id="5LhAU6DfUcy" role="fooMH">
                       <node concept="AsIwU" id="5LhAU6DfUcz" role="AsIwY">
                         <ref role="AsIwW" node="4QEfSMD5_tz" resolve="body" />
@@ -120641,11 +120638,6 @@
             <property role="1_pRss" value="An assertion that all viewpointSatisfactions are true." />
           </node>
           <node concept="3TIFEV" id="4QEfSMD5A4d" role="SPUDq">
-            <node concept="fooMJ" id="5LhAU6DfUgz" role="3TIFEW">
-              <node concept="AsIwX" id="5LhAU6DfUgy" role="fooMH">
-                <property role="AsIwZ" value="viewpointSatisfactions" />
-              </node>
-            </node>
             <node concept="3HG_t4" id="4QEfSMD5A4f" role="SPUDq">
               <property role="1_pRss" value="The required ViewpointChecks." />
             </node>
@@ -120663,6 +120655,11 @@
               </node>
               <node concept="3bnkR8" id="4QEfSMD5A4j" role="7Qp9p">
                 <property role="3bnkR9" value="that.that" />
+              </node>
+            </node>
+            <node concept="fooMJ" id="5LhAU6DfUgz" role="3fR_Pr">
+              <node concept="AsIwX" id="5LhAU6DfUgy" role="fooMH">
+                <property role="AsIwZ" value="viewpointSatisfactions" />
               </node>
             </node>
           </node>
