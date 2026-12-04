@@ -12,6 +12,22 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Removing a property: blueprints, queries and constructors that trip you up (2026-12-04)
+
+These came up while removing `SysMLv2PortUsage.conjugated` (audit D11).
+
+- **Method-call blueprint.** A JSON blueprint that uses `jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall`
+  for a behavior call inserts fine. It then reports the info "ConceptMethodCall moved from lang.smodel to
+  lang.behavior". `check_root_node_problems` with `autoApplyQuickFixes=true` converts it to the lang.behavior concept
+  (quick fix "Update obsolete concept method call").
+- **Counting stored values in a migration.** After the property is deleted from the structure, the stored values
+  are still in the models. `query_nodes FIND_INSTANCES` with a `propertyFilter` on that name does not match them,
+  because the filter only sees declared properties. Count the values before you delete the declaration, or check
+  them with `print_node`, where they show as `!undeclared`.
+- **`FlowUsage` constructor.** Creating a `FlowUsage` through a blueprint runs its behavior constructor. The
+  constructor adds empty source and target `ConnectorEnd`s. In a test fixture that only needs the payload, delete
+  them. Otherwise they report "qualified name needs segments", and the node is no longer error-free.
+
 ## An unannotated "should be clean" node in a `NodesTestCase` asserts nothing (2026-12-04)
 
 - A `NodesTestCase` whose `has error` annotations name a labelled rule statement does not necessarily get

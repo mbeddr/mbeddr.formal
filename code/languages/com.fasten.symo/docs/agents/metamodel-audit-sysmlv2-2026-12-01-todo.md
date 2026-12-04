@@ -384,7 +384,7 @@ Node counts are from the audit snapshot and indicate migration cost.
     Editor side effect: `DefinitionRef`'s substitute menu creates a name segment directly, so prefix metadata is
     now entered like usage typing (`#` then the name, no Complete+TAB to instantiate a ref first). The four editor
     tests `_090`, `_091`, `_097` and `_120` were adjusted accordingly. The `conjugated` flag is now also available
-    on payload and metadata refs, where the spec does not allow `~`; see D11.
+    on payload and metadata refs, where the spec does not allow `~`; D11 adds a check that rejects it there.
 - **OMG** (KerML XMI):
   - `Feature.direction [0..1]`, `Type./multiplicity [0..1]`, `Feature./ownedTyping`,
     `Classifier./ownedSubclassification`.
@@ -573,13 +573,44 @@ Node counts are from the audit snapshot and indicate migration cost.
 ## 2. Further distortions (category B)
 
 ### Severity 3
-- [ ] **D11 — Port conjugation stored twice.**
-  - It is held in both `SysMLv2PortUsage.conjugated` (62 nodes set to true) and
+- [x] **D11 — Port conjugation stored twice.** Resolved 2026-12-04.
+  - It was held in both `SysMLv2PortUsage.conjugated` (62 nodes set to true) and
     `SysMLv2QualifiedDefinitionRef.conjugated` (2 nodes set to true). Since D3 (2026-12-04) every definition
-    reference is a `DefinitionRef`, so `~` is offered on typings, specializations, flow/message payloads and
-    metadata types alike. Nothing checks that it is only used where the spec allows it (a port typing,
+    reference is a `DefinitionRef`, so `~` was offered on typings, specializations, flow/message payloads and
+    metadata types alike. Nothing checked that it was only used where the spec allows it (a port typing,
     `ConjugatedPortTyping`).
-  - Spec: `ConjugatedPortTyping` on the typing, plus `ConjugatedPortDefinition` (8.3.12.2–3).
+  - Spec: `ConjugatedPortTyping` on the typing, plus `ConjugatedPortDefinition` (8.3.12.2–3). `~` appears only
+    in the `FeatureTyping` grammar; the Subclassification, payload and metadata typing rules have no `~`.
+  - **Resolution:**
+    - Conjugation now lives only on the typing ref (`DefinitionRef.conjugated`), as in `ConjugatedPortTyping`.
+      `SysMLv2PortUsage.conjugated` is removed. Its only reader is the behavior method
+      `SysMLv2PortUsage.isConjugated()`, which returns the first type's flag (consistent with
+      `typeDefinition()`). `ChainEnd.effectiveEndDirection`, `ConnectionUsageHelper` and
+      `InterfaceUsageHelper` call that method.
+    - Migration `PortConjugationToTyping` (language version 28 → 29) moves a set port flag onto the first
+      `types` child and drops the old property. 61 flags moved: the project went from 2 to 63 conjugated refs.
+      It has to run with `haltOnPrecheckFailure:false`, because the undeclared property counts as a pre-check
+      problem.
+    - The importer marks `~` on every typing ref, the first one included. `isConjugatedFirstTyping` and the
+      `skipFirst` parameter of `SysMLv2ImportFeatures.markConjugatedTypings` are gone. The
+      port textgen no longer prints `~` itself, because the ref's textgen does. The port editor's `~` constant,
+      its keymap, its default transformation menu and the inspector cell are removed. `~` is typed on the ref
+      (the flag cell in the `QualifiedDefinitionRef` editor).
+    - The new checking rule `check_SysMLv2QualifiedDefinitionRef_conjugation` reports two errors:
+      - "only allowed on a feature typing", when `~` sits outside `ISysMLv2Usage.types`;
+      - "must denote a port definition", when the resolved (unaliased) target is not a `PortDefinition`.
+    - Tests in `_040_DefinitionRefKindCheck`:
+      - `okConj` (OK);
+      - `badConjItem`, an item typed `~P` with a part def (target error);
+      - `badConjFlow`, `ConjSpec` and `ConjTagged` (placement error on payload, specialization and metadata).
+    - Both mutants fail the tests:
+      - target kind `PartDefinition` instead of `PortDefinition`: `badConjItem` and `_320` fail;
+      - `isSpecialization` instead of `isUsageTyping`: `ConjSpec`, `badConjItem` and `_320` fail.
+    - Importer round-trip `_100_PortsTest.testRoundtripConjugationPerTyping` covers `~` on a later typing
+      (`port a : P, ~Q;`), on every typing (`port b : ~P, ~Q;`) and on none (`port c : P, Q;`). Mutant: the
+      importer reads the `~` of typing 0 for every typing (`all.get(0)` instead of `all.get(i)`). Under it, this
+      test and `_270.testMultipleTypingRoundtrip` fail.
+  - Still open: `ConjugatedPortDefinition` as its own element (category A).
 - [ ] **D12 — `SysMLv2IfActionUsage` flattens its bodies.**
   - The then-body is the if-node's own inherited `content`.
   - The else branch is `SysMLv2ElseBody`, a `BaseConcept` and not an ActionUsage.
@@ -770,7 +801,12 @@ Node counts are from the audit snapshot and indicate migration cost.
 - [ ] **U6 — Missing KerML inheritance (D1).**
   - The 2026-11-08 audit did not count it as a defect.
   - Rated B-5 here, because it is exactly the flattened owningMembership/ownedRelationship pattern.
-- [ ] **U7 — Typing via per-kind reference concepts (`*DefinitionRef`).**
+- [x] **U7 — Typing via per-kind reference concepts (`*DefinitionRef`).** Resolved 2026-12-04 by D3.
   - Could be read as an acceptable reification of FeatureTyping/Subclassification.
-  - Counted as B because the same wrapper serves both relationships. The relationship kind is decided
-    by the containing link, and the target kind by the wrapper concept plus `canBeChild` constraints.
+  - ~~Counted as B because the same wrapper serves both relationships. The relationship kind is decided
+    by the containing link, and the target kind by the wrapper concept plus `canBeChild` constraints.~~
+  - After D3 there is one wrapper, `SysMLv2DefinitionRef`. Both the relationship kind and the required
+    target kind are decided by the containing link (`DefinitionTypingPolicy`), so the wrapper concept no
+    longer carries meaning of its own. Accepted as the reification of FeatureTyping/Subclassification
+    (same reasoning as ADR 0046 for memberships). The one remaining wrapper-level issue, the `conjugated`
+    flag, was D11 (resolved 2026-12-04: the flag lives only on usage typings and is checked there).
