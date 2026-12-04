@@ -2,7 +2,7 @@
 <model ref="r:1bf1db0a-f02d-4738-9ad1-c96d805eb558(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_07_Triggers_And_Effects)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="25" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -25,6 +25,9 @@
       <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
         <child id="6565018810658700187" name="left" index="i2xD8" />
         <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
+      <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
+        <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
@@ -67,9 +70,7 @@
         <child id="7243625513212498632" name="action" index="34u_ne" />
       </concept>
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
-      <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
-        <child id="284754763120096648" name="value" index="34b1dU" />
-      </concept>
+      <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh" />
       <concept id="7243625513254459054" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionGuardMembership" flags="ng" index="37YT6C">
         <child id="7243625513254459055" name="expression" index="37YT6D" />
       </concept>
@@ -671,7 +672,7 @@
             <node concept="34u_n2" id="QOfraDEU1" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEU2" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="3a$voH" id="QOfrbHK9W" role="34b1dU">
+                <node concept="3a$voH" id="QOfrbHK9W" role="7Qp9p">
                   <property role="3a$voE" value="64OSbxAUB1k/after" />
                   <node concept="2NRBCj" id="VFfRM4zyrO" role="3a$voF">
                     <node concept="1_WVX6" id="VFfRM4zyrP" role="2NRBCg">
@@ -767,7 +768,7 @@
             <node concept="34u_n2" id="QOfraDEUK" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEUL" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="3a$voH" id="QOfrbHK9X" role="34b1dU">
+                <node concept="3a$voH" id="QOfrbHK9X" role="7Qp9p">
                   <property role="3a$voE" value="64MdQhhrQXw/when" />
                   <node concept="hRFjQ" id="VFfRM4zyrW" role="3a$voF">
                     <node concept="8d1xg" id="VFfRM4zyrX" role="i2xD8">
@@ -1109,7 +1110,7 @@
             <node concept="34u_n2" id="QOfraDEWS" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEWT" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="3a$voH" id="QOfrbHK9Y" role="34b1dU">
+                <node concept="3a$voH" id="QOfrbHK9Y" role="7Qp9p">
                   <property role="3a$voE" value="64OSbxAUB1k/after" />
                   <node concept="2NRBCj" id="VFfRM4zys5" role="3a$voF">
                     <node concept="1_WVX6" id="VFfRM4zys6" role="2NRBCg">
@@ -1217,7 +1218,7 @@
             <node concept="34u_n2" id="QOfraDEXG" role="34u_ne">
               <node concept="35c6Nh" id="QOfraDEXH" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="3a$voH" id="QOfrbHK9Z" role="34b1dU">
+                <node concept="3a$voH" id="QOfrbHK9Z" role="7Qp9p">
                   <property role="3a$voE" value="64MdQhhrQXw/when" />
                   <node concept="hRFjQ" id="VFfRM4zysd" role="3a$voF">
                     <node concept="8d1xg" id="VFfRM4zyse" role="i2xD8">

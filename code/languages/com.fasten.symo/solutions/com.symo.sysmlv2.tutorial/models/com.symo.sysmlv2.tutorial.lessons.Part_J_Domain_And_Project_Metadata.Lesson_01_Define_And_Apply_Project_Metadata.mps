@@ -2,7 +2,7 @@
 <model ref="r:09751805-42b6-4b78-90e8-7875a16380e0(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_01_Define_And_Apply_Project_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="25" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -15,9 +15,7 @@
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
-      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
-        <property id="7270937307953554917" name="isDefaultValue" index="4kQGg" />
-      </concept>
+      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9" />
       <concept id="8930763252717678368" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinition" flags="ng" index="8EhVW">
         <child id="8930763252717678371" name="content" index="8EhVZ" />
       </concept>
@@ -26,6 +24,9 @@
       </concept>
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
+      </concept>
+      <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
+        <property id="7270937307996101792" name="isDefaultValue" index="7Qp9l" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -123,9 +124,9 @@
         <property role="TrG5h" value="ReviewRecord" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="8EhU9" id="5GrCtd93ZNX" role="3w00ZY">
-          <property role="4kQGg" value="false" />
           <property role="TrG5h" value="reviewer" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="7Qp9l" value="false" />
           <node concept="35c6Ng" id="5GrCtd93ZNY" role="SPUDp">
             <node concept="AsIwX" id="5GrCtd93ZO0" role="2_tBl3">
               <node concept="AsIwU" id="5GrCtd93ZO1" role="AsIwY">
@@ -138,9 +139,9 @@
           </node>
         </node>
         <node concept="8EhU9" id="5GrCtd93ZO3" role="3w00ZY">
-          <property role="4kQGg" value="false" />
           <property role="TrG5h" value="status" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="7Qp9l" value="false" />
           <node concept="35c6Ng" id="5GrCtd93ZO4" role="SPUDp">
             <node concept="AsIwX" id="5GrCtd93ZO6" role="2_tBl3">
               <node concept="AsIwU" id="5GrCtd93ZO7" role="AsIwY">
@@ -150,9 +151,9 @@
           </node>
         </node>
         <node concept="8EhU9" id="5GrCtd93ZO8" role="3w00ZY">
-          <property role="4kQGg" value="false" />
           <property role="TrG5h" value="safetyRelevant" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <property role="7Qp9l" value="false" />
           <node concept="35c6Ng" id="5GrCtd93ZO9" role="SPUDp">
             <node concept="AsIwX" id="5GrCtd93ZOb" role="2_tBl3">
               <node concept="AsIwU" id="5GrCtd93ZOc" role="AsIwY">

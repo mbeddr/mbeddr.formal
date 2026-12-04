@@ -9259,5 +9259,101 @@
       <ref role="1YaFvo" to="5rf1:BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
     </node>
   </node>
+  <node concept="18kY7G" id="1AFN7we3slT">
+    <property role="3GE5qa" value="base" />
+    <property role="TrG5h" value="check_ISysMLv2ValuedUsage_valuePartAllowed" />
+    <node concept="3clFbS" id="1AFN7we3slU" role="18ibNy">
+      <node concept="3clFbJ" id="1AFN7we3sm0" role="3cqZAp">
+        <node concept="1Wc70l" id="1AFN7we3sp3" role="3clFbw">
+          <node concept="1eOMI4" id="1AFN7we3sp4" role="3uHU7B">
+            <node concept="22lmx$" id="1AFN7we3sp5" role="1eOMHV">
+              <node concept="22lmx$" id="1AFN7we3sp6" role="3uHU7B">
+                <node concept="2OqwBi" id="1AFN7we3sp7" role="3uHU7B">
+                  <node concept="1YBJjd" id="1AFN7we3sp8" role="2Oq$k0">
+                    <ref role="1YBMHb" node="1AFN7we3sm9" resolve="valued" />
+                  </node>
+                  <node concept="1mIQ4w" id="1AFN7we3sp9" role="2OqNvi">
+                    <node concept="chp4Y" id="1AFN7we3spa" role="cj9EA">
+                      <ref role="cht4Q" to="5rf1:3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="1AFN7we3spb" role="3uHU7w">
+                  <node concept="1YBJjd" id="1AFN7we3spc" role="2Oq$k0">
+                    <ref role="1YBMHb" node="1AFN7we3sm9" resolve="valued" />
+                  </node>
+                  <node concept="1mIQ4w" id="1AFN7we3spd" role="2OqNvi">
+                    <node concept="chp4Y" id="1AFN7we3spe" role="cj9EA">
+                      <ref role="cht4Q" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="1AFN7we3spf" role="3uHU7w">
+                <node concept="1YBJjd" id="1AFN7we3spg" role="2Oq$k0">
+                  <ref role="1YBMHb" node="1AFN7we3sm9" resolve="valued" />
+                </node>
+                <node concept="1mIQ4w" id="1AFN7we3sph" role="2OqNvi">
+                  <node concept="chp4Y" id="1AFN7we3spi" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:5Z2_GkPJxhv" resolve="SysMLv2ForLoopVariable" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1eOMI4" id="1AFN7we3spj" role="3uHU7w">
+            <node concept="22lmx$" id="1AFN7we3spk" role="1eOMHV">
+              <node concept="22lmx$" id="1AFN7we3spl" role="3uHU7B">
+                <node concept="3y3z36" id="1AFN7wfOm02" role="3uHU7B">
+                  <node concept="2OqwBi" id="1AFN7wfOm03" role="3uHU7B">
+                    <node concept="1YBJjd" id="1AFN7wfOm04" role="2Oq$k0">
+                      <ref role="1YBMHb" node="1AFN7we3sm9" resolve="valued" />
+                    </node>
+                    <node concept="3TrEf2" id="1AFN7wfOm05" role="2OqNvi">
+                      <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="1AFN7wfOm06" role="3uHU7w" />
+                </node>
+                <node concept="2OqwBi" id="1AFN7we3spr" role="3uHU7w">
+                  <node concept="1YBJjd" id="1AFN7we3sps" role="2Oq$k0">
+                    <ref role="1YBMHb" node="1AFN7we3sm9" resolve="valued" />
+                  </node>
+                  <node concept="3TrcHB" id="1AFN7we3spt" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:6jBzJlzfxMw" resolve="isDefaultValue" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="1AFN7we3spu" role="3uHU7w">
+                <node concept="1YBJjd" id="1AFN7we3spv" role="2Oq$k0">
+                  <ref role="1YBMHb" node="1AFN7we3sm9" resolve="valued" />
+                </node>
+                <node concept="3TrcHB" id="1AFN7we3spw" role="2OqNvi">
+                  <ref role="3TsBF5" to="5rf1:6jBzJlzfxMA" resolve="isInitialValue" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="1AFN7we3sm4" role="3clFbx">
+          <node concept="2MkqsV" id="1AFN7we3sm5" role="3cqZAp">
+            <node concept="Xl_RD" id="1AFN7we3swa" role="2MkJ7o">
+              <property role="Xl_RC" value="SysML v2 gives this usage kind no value part (= expr, := expr, default ...); remove the value" />
+            </node>
+            <node concept="1YBJjd" id="1AFN7we3sm7" role="1urrMF">
+              <ref role="1YBMHb" node="1AFN7we3sm9" resolve="valued" />
+            </node>
+            <node concept="AMVWg" id="1AFN7we3sm8" role="lGtFl">
+              <property role="TrG5h" value="valuePartNotAllowed" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="1AFN7we3sm9" role="1YuTPh">
+      <property role="TrG5h" value="valued" />
+      <ref role="1YaFvo" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
+  </node>
 </model>
 

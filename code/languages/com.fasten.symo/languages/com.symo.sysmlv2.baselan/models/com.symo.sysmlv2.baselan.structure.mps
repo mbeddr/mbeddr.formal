@@ -295,27 +295,14 @@
     <node concept="PrWs8" id="6coPuU36dCv" role="PzmwI">
       <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
-    <node concept="1TJgyj" id="3MUZSeG_f$H" role="1TKVEi">
-      <property role="IQ2ns" value="4376090928945101101" />
-      <property role="20kJfa" value="value" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
     <node concept="PrWs8" id="fNDJb49kq3" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
     <node concept="PrWs8" id="fNDJb5Cvws" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
-    <node concept="1TJgyi" id="6jBzJlwHen_" role="1TKVEl">
-      <property role="IQ2nx" value="7270937307953554917" />
-      <property role="TrG5h" value="isDefaultValue" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
-    <node concept="1TJgyi" id="6jBzJlwHenF" role="1TKVEl">
-      <property role="IQ2nx" value="7270937307953554923" />
-      <property role="TrG5h" value="isInitialValue" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    <node concept="PrWs8" id="1AFN7wdnz3_" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="PlHQZ" id="6coPuU2Bx1J">
@@ -433,6 +420,9 @@
     <node concept="PrWs8" id="4QEfSMBnOGQ" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
+    <node concept="PrWs8" id="1AFN7wdnzgZ" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
   </node>
   <node concept="PlHQZ" id="6coPuU2Tg1V">
     <property role="EcuMT" value="7140692429570900091" />
@@ -513,6 +503,9 @@
     </node>
     <node concept="PrWs8" id="fNDJb5Cvwg" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wdnzbI" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="PlHQZ" id="6coPuU36dCe">
@@ -1002,6 +995,9 @@
       <property role="TrG5h" value="isSuccession" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="PrWs8" id="1AFN7wdnzJk" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aH">
     <property role="EcuMT" value="4376090928965370541" />
@@ -1018,22 +1014,6 @@
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
-    <node concept="1TJgyi" id="6jBzJlzfxMw" role="1TKVEl">
-      <property role="IQ2nx" value="7270937307996101792" />
-      <property role="TrG5h" value="isDefaultValue" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
-    <node concept="1TJgyi" id="6jBzJlzfxMA" role="1TKVEl">
-      <property role="IQ2nx" value="7270937307996101798" />
-      <property role="TrG5h" value="isInitialValue" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
-    <node concept="1TJgyj" id="6jBzJlzfxMG" role="1TKVEi">
-      <property role="IQ2ns" value="7270937307996101804" />
-      <property role="20kJfa" value="value" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aJ">
     <property role="EcuMT" value="4376090928965370543" />
@@ -1255,12 +1235,6 @@
     <node concept="PrWs8" id="fNDJb6KWCI" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
-    <node concept="1TJgyj" id="fNDJb7RVm8" role="1TKVEi">
-      <property role="IQ2ns" value="284754763120096648" />
-      <property role="20kJfa" value="value" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
     <node concept="PrWs8" id="fNDJb7RVme" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
@@ -1272,20 +1246,13 @@
       <property role="TrG5h" value="content" />
       <ref role="20lvS9" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
     </node>
-    <node concept="1TJgyi" id="6jBzJlwHenL" role="1TKVEl">
-      <property role="IQ2nx" value="7270937307953554929" />
-      <property role="TrG5h" value="isDefaultValue" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
-    <node concept="1TJgyi" id="6jBzJlwHenR" role="1TKVEl">
-      <property role="IQ2nx" value="7270937307953554935" />
-      <property role="TrG5h" value="isInitialValue" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
     <node concept="1TJgyi" id="4K3gUKFdHdh" role="1TKVEl">
       <property role="IQ2nx" value="5477295978551104337" />
       <property role="TrG5h" value="isImplicitRef" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wdnz8O" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="fNDJb8FIGU">
@@ -1507,6 +1474,9 @@
     <node concept="PrWs8" id="34Y23q9TWAe" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
+    <node concept="PrWs8" id="1AFN7wdnzxj" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tO">
     <property role="EcuMT" value="6353433212932081524" />
@@ -1522,6 +1492,9 @@
       <property role="IQ2nx" value="4117158836682288052" />
       <property role="TrG5h" value="isParallel" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wdnzB9" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tP">
@@ -1611,6 +1584,9 @@
     <node concept="PrWs8" id="QOfrkleCK" role="PzmwI">
       <ref role="PrY4T" node="QOfrkleBr" resolve="ISysMLv2InvocableCalculation" />
     </node>
+    <node concept="PrWs8" id="1AFN7wdnzDw" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tX">
     <property role="EcuMT" value="6353433212932081533" />
@@ -1651,6 +1627,9 @@
     </node>
     <node concept="PrWs8" id="3Igz0sRBrHm" role="PzmwI">
       <ref role="PrY4T" node="3Igz0sRBrH9" resolve="ISysMLv2SemanticBooleanExpression" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wdnzuY" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tY">
@@ -1699,6 +1678,9 @@
     </node>
     <node concept="PrWs8" id="2yFW2a8oEQN" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wdnzjT" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="6jBzJlBLx4b">
@@ -1797,6 +1779,9 @@
     <node concept="PrWs8" id="2yFW2a8oVQm" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
+    <node concept="PrWs8" id="1AFN7wdnzs4" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLR_">
     <property role="EcuMT" value="4544097993703497189" />
@@ -1830,6 +1815,9 @@
     </node>
     <node concept="PrWs8" id="61dxE2jvYUQ" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUJ" resolve="ISysMLv2EventOccurrenceUsage" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wdnzmg" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXP">
@@ -3893,6 +3881,31 @@
     </node>
     <node concept="PrWs8" id="3aEYHDlf4Cw" role="PzmwI">
       <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="1AFN7wdnyKs">
+    <property role="EcuMT" value="1849796887958137884" />
+    <property role="TrG5h" value="ISysMLv2ValuedUsage" />
+    <property role="R4oN_" value="Usage that can carry a SysML v2 ValuePart (= expr, := expr, default ...)." />
+    <property role="3GE5qa" value="base" />
+    <node concept="PrWs8" id="1AFN7wdnyKt" role="PrDN$">
+      <ref role="PrY4T" node="34Y23q90Hla" resolve="ISysMLv2Usage" />
+    </node>
+    <node concept="1TJgyj" id="6jBzJlzfxMG" role="1TKVEi">
+      <property role="IQ2ns" value="7270937307996101804" />
+      <property role="20kJfa" value="value" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyi" id="6jBzJlzfxMw" role="1TKVEl">
+      <property role="IQ2nx" value="7270937307996101792" />
+      <property role="TrG5h" value="isDefaultValue" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="6jBzJlzfxMA" role="1TKVEl">
+      <property role="IQ2nx" value="7270937307996101798" />
+      <property role="TrG5h" value="isInitialValue" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
   </node>
 </model>

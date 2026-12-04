@@ -2,7 +2,7 @@
 <model ref="r:34b1b448-ef65-4629-81f4-94978c8bd8d3(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_11_Timing_And_Timeout_Behavior)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="25" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -14,9 +14,7 @@
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
-      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9">
-        <child id="4376090928945101101" name="value" index="2gbwqI" />
-      </concept>
+      <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
       </concept>
@@ -26,6 +24,9 @@
       <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
         <child id="717440187291777390" name="source" index="2uUmly" />
         <child id="717440187291777391" name="target" index="2uUmlz" />
+      </concept>
+      <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
+        <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
@@ -66,7 +67,6 @@
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
         <property id="5477295978551104337" name="isImplicitRef" index="1Bdp3X" />
-        <child id="284754763120096648" name="value" index="34b1dU" />
       </concept>
       <concept id="15429407122859739" name="com.symo.sysmlv2.baselan.structure.SysMLv2TriggerInvocationExpression" flags="ng" index="3a$voH">
         <property id="15429407122859740" name="kind" index="3a$voE" />
@@ -130,7 +130,17 @@
         <property role="TrG5h" value="WaitForRotorSettling" />
         <node concept="8EhU9" id="cHHaqNGnnJ" role="66U86">
           <property role="TrG5h" value="settlingDelay" />
-          <node concept="2NRBCj" id="cHHaqNGnnP" role="2gbwqI">
+          <node concept="35c6Ng" id="cHHaqNGnnK" role="SPUDp">
+            <node concept="AsIwX" id="cHHaqNGnnM" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNGnnN" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNGnnO" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="2NRBCj" id="cHHaqNGnnP" role="7Qp9p">
             <node concept="1_WVX6" id="cHHaqNGnnQ" role="2NRBCg">
               <property role="1_WVXG" value="2" />
             </node>
@@ -146,22 +156,12 @@
               </node>
             </node>
           </node>
-          <node concept="35c6Ng" id="cHHaqNGnnK" role="SPUDp">
-            <node concept="AsIwX" id="cHHaqNGnnM" role="2_tBl3">
-              <node concept="AsIwU" id="cHHaqNGnnN" role="AsIwY">
-                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
-              </node>
-              <node concept="AsIwU" id="cHHaqNGnnO" role="AsIwY">
-                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
-              </node>
-            </node>
-          </node>
         </node>
         <node concept="34u_n2" id="cHHaqNGnnY" role="66U86">
           <property role="TrG5h" value="settle" />
           <node concept="35c6Nh" id="cHHaqNGno3" role="34u_n0">
             <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-            <node concept="3a$voH" id="cHHaqNGno5" role="34b1dU">
+            <node concept="3a$voH" id="cHHaqNGno5" role="7Qp9p">
               <property role="3a$voE" value="64OSbxAUB1k/after" />
               <node concept="8d1xg" id="cHHaqNGno6" role="3a$voF">
                 <node concept="fooMJ" id="cHHaqNGno7" role="OOehQ">
@@ -254,7 +254,7 @@
           <property role="TrG5h" value="waitForSlot" />
           <node concept="35c6Nh" id="cHHaqNGnoY" role="34u_n0">
             <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-            <node concept="3a$voH" id="cHHaqNGnp0" role="34b1dU">
+            <node concept="3a$voH" id="cHHaqNGnp0" role="7Qp9p">
               <property role="3a$voE" value="7M6Xdc52glz/at" />
               <node concept="8d1xg" id="cHHaqNGnp1" role="3a$voF">
                 <node concept="fooMJ" id="cHHaqNGnp2" role="OOehQ">
@@ -357,7 +357,17 @@
         </node>
         <node concept="8EhU9" id="cHHaqNGnpT" role="66U86">
           <property role="TrG5h" value="acknowledgementLimit" />
-          <node concept="2NRBCj" id="cHHaqNGnpZ" role="2gbwqI">
+          <node concept="35c6Ng" id="cHHaqNGnpU" role="SPUDp">
+            <node concept="AsIwX" id="cHHaqNGnpW" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNGnpX" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNGnpY" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="2NRBCj" id="cHHaqNGnpZ" role="7Qp9p">
             <node concept="1_WVX6" id="cHHaqNGnq0" role="2NRBCg">
               <property role="1_WVXG" value="2" />
             </node>
@@ -370,16 +380,6 @@
                   <property role="27wswJ" value="true" />
                   <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
                 </node>
-              </node>
-            </node>
-          </node>
-          <node concept="35c6Ng" id="cHHaqNGnpU" role="SPUDp">
-            <node concept="AsIwX" id="cHHaqNGnpW" role="2_tBl3">
-              <node concept="AsIwU" id="cHHaqNGnpX" role="AsIwY">
-                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
-              </node>
-              <node concept="AsIwU" id="cHHaqNGnpY" role="AsIwY">
-                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
               </node>
             </node>
           </node>
@@ -445,7 +445,7 @@
               </node>
               <node concept="35c6Nh" id="cHHaqNGnrg" role="34u_n1">
                 <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-                <node concept="8d1xg" id="cHHaqNGnri" role="34b1dU">
+                <node concept="8d1xg" id="cHHaqNGnri" role="7Qp9p">
                   <node concept="fooMJ" id="cHHaqNGnrj" role="OOehQ">
                     <node concept="AsIwX" id="cHHaqNGnrn" role="fooMH">
                       <node concept="AsIwU" id="cHHaqNGnro" role="AsIwY">
@@ -486,7 +486,7 @@
             <node concept="34u_n2" id="cHHaqNGnsa" role="34u_ne">
               <node concept="35c6Nh" id="cHHaqNGnsf" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="3a$voH" id="cHHaqNGnsh" role="34b1dU">
+                <node concept="3a$voH" id="cHHaqNGnsh" role="7Qp9p">
                   <property role="3a$voE" value="64OSbxAUB1k/after" />
                   <node concept="8d1xg" id="cHHaqNGnsi" role="3a$voF">
                     <node concept="fooMJ" id="cHHaqNGnsj" role="OOehQ">
@@ -610,7 +610,7 @@
               </node>
               <node concept="35c6Nh" id="cHHaqNGntO" role="34u_n1">
                 <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-                <node concept="8d1xg" id="cHHaqNGntQ" role="34b1dU">
+                <node concept="8d1xg" id="cHHaqNGntQ" role="7Qp9p">
                   <node concept="fooMJ" id="cHHaqNGntR" role="OOehQ">
                     <node concept="AsIwX" id="cHHaqNGntV" role="fooMH">
                       <node concept="AsIwU" id="cHHaqNGntW" role="AsIwY">
@@ -665,7 +665,17 @@
         </node>
         <node concept="8EhU9" id="cHHaqNGnud" role="66U86">
           <property role="TrG5h" value="captureLimit" />
-          <node concept="2NRBCj" id="cHHaqNGnuj" role="2gbwqI">
+          <node concept="35c6Ng" id="cHHaqNGnue" role="SPUDp">
+            <node concept="AsIwX" id="cHHaqNGnug" role="2_tBl3">
+              <node concept="AsIwU" id="cHHaqNGnuh" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
+              </node>
+              <node concept="AsIwU" id="cHHaqNGnui" role="AsIwY">
+                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
+              </node>
+            </node>
+          </node>
+          <node concept="2NRBCj" id="cHHaqNGnuj" role="7Qp9p">
             <node concept="1_WVX6" id="cHHaqNGnuk" role="2NRBCg">
               <property role="1_WVXG" value="1.5" />
             </node>
@@ -678,16 +688,6 @@
                   <property role="27wswJ" value="true" />
                   <ref role="AsIwW" to="l681:4QEfSMD5$uv" resolve="second" />
                 </node>
-              </node>
-            </node>
-          </node>
-          <node concept="35c6Ng" id="cHHaqNGnue" role="SPUDp">
-            <node concept="AsIwX" id="cHHaqNGnug" role="2_tBl3">
-              <node concept="AsIwU" id="cHHaqNGnuh" role="AsIwY">
-                <ref role="AsIwW" to="l681:4QEfSMD5wIS" resolve="ISQBase" />
-              </node>
-              <node concept="AsIwU" id="cHHaqNGnui" role="AsIwY">
-                <ref role="AsIwW" to="l681:4QEfSMD5wJw" resolve="DurationValue" />
               </node>
             </node>
           </node>
@@ -753,7 +753,7 @@
               </node>
               <node concept="35c6Nh" id="cHHaqNGnv$" role="34u_n1">
                 <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-                <node concept="8d1xg" id="cHHaqNGnvA" role="34b1dU">
+                <node concept="8d1xg" id="cHHaqNGnvA" role="7Qp9p">
                   <node concept="fooMJ" id="cHHaqNGnvB" role="OOehQ">
                     <node concept="AsIwX" id="cHHaqNGnvF" role="fooMH">
                       <node concept="AsIwU" id="cHHaqNGnvG" role="AsIwY">
@@ -794,7 +794,7 @@
             <node concept="34u_n2" id="cHHaqNGnwu" role="34u_ne">
               <node concept="35c6Nh" id="cHHaqNGnwz" role="34u_n0">
                 <property role="3BsQkQ" value="mwptYtLWO0/inout" />
-                <node concept="3a$voH" id="cHHaqNGnw_" role="34b1dU">
+                <node concept="3a$voH" id="cHHaqNGnw_" role="7Qp9p">
                   <property role="3a$voE" value="64OSbxAUB1k/after" />
                   <node concept="8d1xg" id="cHHaqNGnwA" role="3a$voF">
                     <node concept="fooMJ" id="cHHaqNGnwB" role="OOehQ">

@@ -2,7 +2,7 @@
 <model ref="r:40e2c444-9487-4036-a73f-94fc6925dd3f(com.symo.sysmlv2.tutorial.lessons.Part_G_Verification.Lesson_01_Define_How_A_Requirement_Is_Verified)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="24" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="25" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -29,6 +29,9 @@
       <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
         <child id="6565018810658700187" name="left" index="i2xD8" />
         <child id="6565018810658700188" name="right" index="i2xDf" />
+      </concept>
+      <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
+        <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -64,9 +67,6 @@
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
-      <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
-        <child id="284754763120096648" name="value" index="34b1dU" />
-      </concept>
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
@@ -380,7 +380,7 @@
                 </node>
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrkkSsQ" role="34b1dU">
+            <node concept="8d1xg" id="QOfrkkSsQ" role="7Qp9p">
               <node concept="fooMJ" id="53JXwH_Mljt" role="OOehQ">
                 <node concept="AsIwX" id="53JXwH_Mljr" role="fooMH">
                   <node concept="AsIwU" id="53JXwH_Mljs" role="AsIwY">
@@ -748,7 +748,7 @@
                 </node>
               </node>
             </node>
-            <node concept="8d1xg" id="QOfrkkSu8" role="34b1dU">
+            <node concept="8d1xg" id="QOfrkkSu8" role="7Qp9p">
               <node concept="fooMJ" id="53JXwH_Mlj$" role="OOehQ">
                 <node concept="AsIwX" id="53JXwH_Mljy" role="fooMH">
                   <node concept="AsIwU" id="53JXwH_Mljz" role="AsIwY">

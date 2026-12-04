@@ -11462,7 +11462,7 @@
                   <ref role="3cqZAo" node="6jBzJlxUK_f" resolve="usage" />
                 </node>
                 <node concept="chp4Y" id="1GUTkSj4f$R" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
+                  <ref role="cht4Q" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
                 </node>
               </node>
               <node concept="3TrEf2" id="1GUTkSj4f$S" role="2OqNvi">
@@ -11564,7 +11564,7 @@
                   <ref role="3cqZAo" node="6jBzJlxUKyC" resolve="usage" />
                 </node>
                 <node concept="chp4Y" id="6jBzJlxUKz$" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
+                  <ref role="cht4Q" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
                 </node>
               </node>
               <node concept="3TrcHB" id="6jBzJlxUKz_" role="2OqNvi">
@@ -11584,7 +11584,7 @@
                   <ref role="3cqZAo" node="6jBzJlxUKyC" resolve="usage" />
                 </node>
                 <node concept="chp4Y" id="6jBzJlxUKzN" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
+                  <ref role="cht4Q" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
                 </node>
               </node>
               <node concept="3TrcHB" id="6jBzJlxUKzO" role="2OqNvi">
@@ -11658,7 +11658,7 @@
                   <ref role="3cqZAo" node="6jBzJlxUKxm" resolve="usage" />
                 </node>
                 <node concept="chp4Y" id="6jBzJlxUKxZ" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
+                  <ref role="cht4Q" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
                 </node>
               </node>
               <node concept="3TrEf2" id="6jBzJlxUKy0" role="2OqNvi">
@@ -11732,7 +11732,7 @@
                   <ref role="3cqZAo" node="6jBzJlxUKw0" resolve="usage" />
                 </node>
                 <node concept="chp4Y" id="6jBzJlxUKwD" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
+                  <ref role="cht4Q" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
                 </node>
               </node>
               <node concept="3TrEf2" id="6jBzJlxUKwE" role="2OqNvi">
