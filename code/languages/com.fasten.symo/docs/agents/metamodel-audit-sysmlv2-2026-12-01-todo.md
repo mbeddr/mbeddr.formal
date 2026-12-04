@@ -320,7 +320,24 @@ Node counts are from the audit snapshot and indicate migration cost.
     (mutation-checked on both textgens, including the unnamed `action : T accept …` branch) by
     `_420_UsageFeaturePrefixTest.testTypingOnAcceptAndTransition`. Sandbox `_270` `interface i3 : Wire` is now
     flagged, as the spec requires: `Wire` is a connection definition, and an interface needs an interface definition.
-  - `specializes`: 6. `PlainOccurrenceDefinition.specializes` is typed `ItemDefinitionRef`.
+  - [x] ~~`specializes`: 6. `PlainOccurrenceDefinition.specializes` is typed `ItemDefinitionRef`.~~ Done
+    2026-12-04: one `SysMLv2Definition.specializes : SysMLv2DefinitionRef [0..n]` link (spec
+    `Classifier.ownedSubclassification`) replaces the eight per-concept declarations. `HoistSpecializesToDefinition`
+    (22→23, eight `MoveContainmentLink` parts) moves stored specializations, and `NormalizeSpecializationRefs`
+    (23→24) reuses `TypingRefMigrationSupport` (now parameterized by role) to convert kind-specific refs to
+    `DefinitionRef`. `directSuperDefinitions` is one method on `SysMLv2Definition_Behavior` instead of six
+    overrides. The kind check is owner-based: `DefinitionTypingPolicy.isSpecialization`/`acceptsSpecialization`
+    keep the old per-ref semantics (occurrence def → any class; part/item/attribute/port/connection family;
+    flow and calc defs also accept action defs). `SysMLv2CalculationDefinition_Constraints` is gone. The importer
+    uses a single `SysMLv2ImportFeatures.addSpecialization`; the five per-kind wrappers are deleted. Pinned
+    (mutation-checked: disabling `isSpecialization` fails all of them) by the `PBad`/`ABad`/`PoBad`/`OBad`/`CaBad`
+    cases in `_040_DefinitionRefKindCheck`, plus `FBad` and the importer's `_090_SpecializationTest`. The six ref concepts
+    this left without instances (`PartDefinitionRef`, `AttributeDefinitionRef`, `PortDefinitionRef`,
+    `FlowDefinitionRef`, `CalculationDefinitionRef`, `ConnectionDefinitionRef`) are deleted together with their
+    editors, substitute menus, behaviors, textgens and their branches in `check_SysMLv2Ref_resolves`; the two older
+    migration supports that created them (`StructuralFamilyMigrationSupport`, `ActorMembershipMigrationSupport`)
+    now create `DefinitionRef` directly. `ItemDefinitionRef` (42) and `MetadataDefinitionRef` (33) are still used
+    outside `specializes` (see the items below).
   - `content`: 15 or more.
   - `value`, `isDefaultValue`, `isInitialValue`: 3 each (`OccurrenceUsage`, `AttributeUsage`, `ReferenceUsage`).
   - `result`: 5.
@@ -485,7 +502,7 @@ Node counts are from the audit snapshot and indicate migration cost.
 - [ ] **D11 — Port conjugation stored twice.**
   - It is held in both `SysMLv2PortUsage.conjugated` (62 nodes set to true) and
     `SysMLv2QualifiedDefinitionRef.conjugated` (2 nodes set to true; also inherited by
-    `AttributeDefinitionRef` and `MetadataDefinitionRef`).
+    `MetadataDefinitionRef`).
   - Spec: `ConjugatedPortTyping` on the typing, plus `ConjugatedPortDefinition` (8.3.12.2–3).
 - [ ] **D12 — `SysMLv2IfActionUsage` flattens its bodies.**
   - The then-body is the if-node's own inherited `content`.

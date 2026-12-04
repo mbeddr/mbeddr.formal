@@ -12,6 +12,18 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Migration pre-check stops on the very children the migration moves; Java parser emits deprecated `LocalStaticMethodCall` (2026-12-04)
+
+- After hoisting a child link to a super-concept (old per-concept links removed), `mps_mcp_run_migrations APPLY`
+  returns `FINISHED_WITH_ERRORS` with nothing applied: its pre-check reports every stored child still in the old
+  role ("Child in the role X.l does not belong to the concept Y"), which is exactly what the `MoveContainmentLink`
+  migration is about to fix. Confirm that every listed problem is of that shape, then re-run with
+  `haltOnPrecheckFailure: false`.
+- `mps_mcp_parse_java_and_insert` turns an unqualified call to a sibling static method into the deprecated
+  `LocalStaticMethodCall` (deprecation warnings on model check). Use a `jetbrains.mps.baseLanguage.structure.LocalMethodCall`
+  blueprint (ref `baseMethodDeclaration`, children `actualArgument`) instead. Inside behavior code, see the
+  `LocalBehaviorMethodCall` entry below.
+
 ## Retargeting a child link to another concept changes empty-cell completion; unifying links breaks test helpers silently (2026-12-04)
 
 - Completion in an empty `RefNodeList` cell comes from the default substitute menu of the link's *target concept*.
