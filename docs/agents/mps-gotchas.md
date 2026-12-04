@@ -12,6 +12,20 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Retargeting a child link to another concept changes empty-cell completion; unifying links breaks test helpers silently (2026-12-04)
+
+- Completion in an empty `RefNodeList` cell comes from the default substitute menu of the link's *target concept*.
+  When a link's target changes (here several typing links merged into one `types : SysMLv2DefinitionRef` link, which
+  had been `ItemDefinitionRef` for metadata usages), a wrap menu the old target had (wrapping the qualified-name
+  segment menu so that typing a name creates the ref) is gone. Typing a name in the empty cell then creates nothing.
+  There is no make or model-check error. Only editor tests that complete into an *empty* cell catch it; tests that
+  enter the value through a side transform (`part p : T`) keep passing. Fix: give the new target concept the same
+  default substitute menu (`COPY_NODE` the old one, repoint its concept, output concept, node types and link accesses).
+- After unifying or hoisting a link, test helpers that filter by the old reference concept
+  (`descendants<concept = OldKindRef>`) or compare an "old" link with the new one still compile. They silently
+  change meaning: they match more or fewer nodes, or the old-vs-new comparison becomes trivially true. Grep the test
+  models for the old concept and link names after such a change, not just for compile errors.
+
 ## Replacing one local-variable declaration with `parse_java_and_insert` orphans its uses (2026-12-04)
 
 - `parse_java_and_insert` in replace mode on a single `LocalVariableDeclarationStatement` creates a new

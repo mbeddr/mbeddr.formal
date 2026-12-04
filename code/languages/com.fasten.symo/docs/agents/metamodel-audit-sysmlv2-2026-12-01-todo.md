@@ -306,8 +306,20 @@ Node counts are from the audit snapshot and indicate migration cost.
     (typing, subsetting, ordered, nonunique) as an unsupported construct. Pinned (mutation-checked on both
     textgens) by `_420_UsageFeaturePrefixTest.testMultiplicityOnAcceptAndTransition`. Connector-end and
     end-cross-feature multiplicities stay where they are (see D4 / D24).
-  - `types`: 7, with 6 different reference concepts (`DefinitionRef`, `AttributeDefinitionRef`,
-    `ItemDefinitionRef`, `PortDefinitionRef`, `FlowDefinitionRef`, plus subclasses).
+  - [x] ~~`types`: 7, with 6 different reference concepts (`DefinitionRef`, `AttributeDefinitionRef`,
+    `ItemDefinitionRef`, `PortDefinitionRef`, `FlowDefinitionRef`, plus subclasses).~~ Done 2026-12-04: one
+    `ISysMLv2Usage.types : SysMLv2DefinitionRef [0..n]` link (spec `FeatureTyping.type`) replaces the nine
+    per-concept declarations. The declarative migration `HoistTypesToUsage` (20→21, nine `MoveContainmentLink`
+    parts) moves stored typings. `NormalizeTypingRefs` (21→22, `TypingRefMigrationSupport`) converts every
+    kind-specific typing ref to `DefinitionRef`, keeping node id, `qualifiedName` subtree and `conjugated`. The
+    kind check stays owner-based in `DefinitionTypingPolicy.accepts` (pinned by `_040_DefinitionRefKindCheck`).
+    The kind-specific refs remain only for `specializes` (next D3 item). `SysMLv2DefinitionRef` got a default
+    substitute menu (wrapping the qualified-name segment menu, like `ItemDefinitionRef`'s), so completion in an
+    empty `types` cell still offers names (pinned by the `_090`–`_096` metadata editor tests). Accept-action and
+    transition usages, which had no typing before, now support it in the editor, textgen and importer. Pinned
+    (mutation-checked on both textgens, including the unnamed `action : T accept …` branch) by
+    `_420_UsageFeaturePrefixTest.testTypingOnAcceptAndTransition`. Sandbox `_270` `interface i3 : Wire` is now
+    flagged, as the spec requires: `Wire` is a connection definition, and an interface needs an interface definition.
   - `specializes`: 6. `PlainOccurrenceDefinition.specializes` is typed `ItemDefinitionRef`.
   - `content`: 15 or more.
   - `value`, `isDefaultValue`, `isInitialValue`: 3 each (`OccurrenceUsage`, `AttributeUsage`, `ReferenceUsage`).
@@ -315,7 +327,8 @@ Node counts are from the audit snapshot and indicate migration cost.
   - `SysMLv2ItemDefinitionRef` is a `BaseConcept`, not a `QualifiedDefinitionRef`, so the reference
     hierarchy forks.
   - `MetadataUsage` inherits `ItemUsage.types : ItemDefinitionRef[0..n]`, while `PrefixMetadata` uses
-    `MetadataDefinitionRef`.
+    `MetadataDefinitionRef`. (2026-12-04: `MetadataUsage.types` is now the shared `DefinitionRef` link;
+    `PrefixMetadata` still uses `MetadataDefinitionRef`.)
 - **OMG** (KerML XMI):
   - `Feature.direction [0..1]`, `Type./multiplicity [0..1]`, `Feature./ownedTyping`,
     `Classifier./ownedSubclassification`.
