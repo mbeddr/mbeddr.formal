@@ -354,9 +354,6 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
-      <concept id="284754763133676346" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainTextExpression" flags="ng" index="3bnkR8">
-        <property id="284754763133676347" name="expressionText" index="3bnkR9" />
-      </concept>
       <concept id="15429407285242330" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedCalcRef" flags="ng" index="3koz$G">
         <child id="15429407285242332" name="qualifiedName" index="3koz$E" />
         <child id="15429407285242333" name="arguments" index="3koz$F" />
@@ -15886,8 +15883,14 @@
                   </node>
                 </node>
               </node>
-              <node concept="3bnkR8" id="3Igz0sYDCeU" role="3v7bcw">
-                <property role="3bnkR9" value="d" />
+              <node concept="8d1xg" id="1AFN7wlXY1Q" role="3v7bcw">
+                <node concept="fooMJ" id="1AFN7wlXY1R" role="OOehQ">
+                  <node concept="AsIwX" id="1AFN7wlXY1V" role="fooMH">
+                    <node concept="AsIwU" id="1AFN7wlXY1W" role="AsIwY">
+                      <ref role="AsIwW" node="3Igz0sYDCeR" resolve="d" />
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -48745,6 +48748,86 @@
                 <node concept="3xONca" id="VFfRM1A_SY" role="25WWJ7">
                   <ref role="3xOPvv" node="VFfRM1z4mP" resolve="anyInput" />
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="1AFN7wk3ScJ">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_500_EnclosingSatisfactionSubjectScope" />
+    <node concept="1qefOq" id="1AFN7wk3ScK" role="1SKRRt">
+      <node concept="2h0jOr" id="1AFN7wk3ScL" role="1qenE9">
+        <property role="TrG5h" value="_500_EnclosingSatisfactionSubjectScope_file" />
+        <node concept="3Z9vzX" id="1AFN7wk3ScM" role="2h0jOs">
+          <property role="TrG5h" value="p" />
+          <node concept="SPUEH" id="1AFN7wk3Sit" role="3Z9vGx">
+            <property role="TrG5h" value="r1" />
+          </node>
+          <node concept="8GF0z" id="1AFN7wk3Skg" role="3Z9vGx">
+            <property role="TrG5h" value="d" />
+            <node concept="3v7bcZ" id="1AFN7wk3Skh" role="8GFem">
+              <node concept="fooMJ" id="1AFN7wk3Ski" role="3v7bcx">
+                <node concept="AsIwX" id="1AFN7wk3Skm" role="fooMH">
+                  <node concept="AsIwU" id="1AFN7wk3Skn" role="AsIwY">
+                    <ref role="AsIwW" node="1AFN7wk3Sit" resolve="r1" />
+                  </node>
+                </node>
+              </node>
+              <node concept="8d1xg" id="1AFN7wk3Sko" role="3v7bcw">
+                <node concept="fooMJ" id="1AFN7wk3Skp" role="OOehQ">
+                  <node concept="AsIwX" id="1AFN7wk3Skt" role="fooMH">
+                    <node concept="AsIwU" id="1AFN7wk3Sku" role="AsIwY">
+                      <ref role="AsIwW" node="1AFN7wk3Skg" resolve="d" />
+                      <node concept="3xLA65" id="1AFN7wk3Skv" role="lGtFl">
+                        <property role="TrG5h" value="segSubject" />
+                      </node>
+                    </node>
+                    <node concept="3xLA65" id="1AFN7wk3Skw" role="lGtFl">
+                      <property role="TrG5h" value="qnSubject" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xLA65" id="1AFN7wk3Skx" role="lGtFl">
+              <property role="TrG5h" value="enclosing" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1AFN7wk3ScX" role="1SL9yI">
+      <property role="TrG5h" value="testSatisfySubjectFirstSegmentSeesEnclosingPart" />
+      <node concept="3cqZAl" id="1AFN7wk3ScY" role="3clF45" />
+      <node concept="3clFbS" id="1AFN7wk3ScZ" role="3clF47">
+        <node concept="3vwNmj" id="1AFN7wk3Sd0" role="3cqZAp">
+          <node concept="2OqwBi" id="1AFN7wk3Sd1" role="3vwVQn">
+            <node concept="2OqwBi" id="1AFN7wk3Sd2" role="2Oq$k0">
+              <node concept="2OqwBi" id="1AFN7wk3Sd3" role="2Oq$k0">
+                <node concept="3xONca" id="1AFN7wk3Sd4" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1AFN7wk3Skw" resolve="qnSubject" />
+                </node>
+                <node concept="3zqWPK" id="1AFN7wk3Sd5" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="1AFN7wk3Sd6" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="1AFN7wk3Sd7" role="37wK5m">
+                    <ref role="3xOPvv" node="1AFN7wk3Skv" resolve="segSubject" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="1AFN7wk3Sd8" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="1AFN7wk3Sd9" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="1AFN7wk3Sda" role="2OqNvi">
+              <node concept="3xONca" id="1AFN7wk3Sdb" role="25WWJ7">
+                <ref role="3xOPvv" node="1AFN7wk3Skx" resolve="enclosing" />
               </node>
             </node>
           </node>

@@ -901,6 +901,30 @@
                 <node concept="3Tqbb2" id="3MUZSeIu65u" role="1tU5fm" />
               </node>
             </node>
+            <node concept="3clFbJ" id="1AFN7wiUcYR" role="3cqZAp">
+              <node concept="2OqwBi" id="1AFN7wiUcYS" role="3clFbw">
+                <node concept="37vLTw" id="1AFN7wiUcYT" role="2Oq$k0">
+                  <ref role="3cqZAo" node="3MUZSeIu65q" resolve="td" />
+                </node>
+                <node concept="1mIQ4w" id="1AFN7wiUcYU" role="2OqNvi">
+                  <node concept="chp4Y" id="1AFN7wiUcYV" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="1AFN7wiUcYW" role="3clFbx">
+                <node concept="3SKdUt" id="1AFN7wiUcYX" role="3cqZAp">
+                  <node concept="1PaTwC" id="1AFN7wiUcYY" role="1aUNEU">
+                    <node concept="3oM_SD" id="1AFN7wiUcYZ" role="1PaTwD">
+                      <property role="3oM_SC" value="A port end carries the payload through its directed features, not as the port itself; payload-to-port-feature conformance is not checked yet." />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs6" id="1AFN7wiUcZ2" role="3cqZAp">
+                  <node concept="10Nm6u" id="1AFN7wiUcZ3" role="3cqZAk" />
+                </node>
+              </node>
+            </node>
             <node concept="3clFbJ" id="3MUZSeIu65v" role="3cqZAp">
               <node concept="1Wc70l" id="3MUZSeIu65y" role="3clFbw">
                 <node concept="1Wc70l" id="3MUZSeIu65_" role="3uHU7B">

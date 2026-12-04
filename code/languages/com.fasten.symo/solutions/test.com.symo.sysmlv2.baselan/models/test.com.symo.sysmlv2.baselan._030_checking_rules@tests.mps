@@ -1036,6 +1036,9 @@
           <node concept="3w00Z_" id="3MUZSeIlcjR" role="3Z9vGx">
             <property role="TrG5h" value="Gas" />
           </node>
+          <node concept="3xZtmp" id="1AFN7wiUefF" role="3Z9vGx">
+            <property role="TrG5h" value="FuelPort" />
+          </node>
           <node concept="3ZUotO" id="3MUZSeIlcjS" role="3Z9vGx">
             <property role="TrG5h" value="Tank" />
             <node concept="3w00Zz" id="3MUZSeIlcjT" role="3w00ZY">
@@ -1071,6 +1074,16 @@
                 </node>
               </node>
             </node>
+            <node concept="3xZtmn" id="1AFN7wiUely" role="3w00ZY">
+              <property role="TrG5h" value="p" />
+              <node concept="35c6Ng" id="1AFN7wiUelz" role="SPUDp">
+                <node concept="AsIwX" id="1AFN7wiUel_" role="2_tBl3">
+                  <node concept="AsIwU" id="1AFN7wiUelA" role="AsIwY">
+                    <ref role="AsIwW" node="1AFN7wiUefF" resolve="FuelPort" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="3ZUotO" id="3MUZSeIlck2" role="3Z9vGx">
             <property role="TrG5h" value="Engine" />
@@ -1081,6 +1094,16 @@
                 <node concept="AsIwX" id="4dRTMKM7deC" role="2_tBl3">
                   <node concept="AsIwU" id="4dRTMKM7deD" role="AsIwY">
                     <ref role="AsIwW" node="3MUZSeIlcjO" resolve="Liquid" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3xZtmn" id="1AFN7wiUenp" role="3w00ZY">
+              <property role="TrG5h" value="p" />
+              <node concept="35c6Ng" id="1AFN7wiUenq" role="SPUDp">
+                <node concept="AsIwX" id="1AFN7wiUens" role="2_tBl3">
+                  <node concept="AsIwU" id="1AFN7wiUent" role="AsIwY">
+                    <ref role="AsIwW" node="1AFN7wiUefF" resolve="FuelPort" />
                   </node>
                 </node>
               </node>
@@ -1143,6 +1166,49 @@
                       <ref role="AsIwW" node="3MUZSeIlck3" resolve="engineIn" />
                     </node>
                   </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2hSLRH" id="1AFN7wiUex5" role="3w00ZY">
+              <property role="TrG5h" value="okPorts" />
+              <node concept="3w00Zy" id="1AFN7wiUex6" role="2hSLRG">
+                <node concept="AsIwX" id="1AFN7wiUex7" role="1MHwYB">
+                  <node concept="AsIwU" id="1AFN7wiUex8" role="AsIwY">
+                    <ref role="AsIwW" node="3MUZSeIlcjR" resolve="Gas" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2uUmlD" id="1AFN7wiUex9" role="2uUmly">
+                <node concept="2xFi1x" id="1AFN7wiUexa" role="3rczFo">
+                  <node concept="AsIwX" id="1AFN7wiUexb" role="2xFi1w">
+                    <node concept="AsIwU" id="1AFN7wiUexc" role="AsIwY">
+                      <ref role="AsIwW" node="3MUZSeIlck7" resolve="tank" />
+                    </node>
+                  </node>
+                  <node concept="AsIwX" id="1AFN7wiUexd" role="2xFi1w">
+                    <node concept="AsIwU" id="1AFN7wiUexe" role="AsIwY">
+                      <ref role="AsIwW" node="1AFN7wiUely" resolve="p" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="2uUmlD" id="1AFN7wiUexf" role="2uUmlz">
+                <node concept="2xFi1x" id="1AFN7wiUexg" role="3rczFo">
+                  <node concept="AsIwX" id="1AFN7wiUexh" role="2xFi1w">
+                    <node concept="AsIwU" id="1AFN7wiUexi" role="AsIwY">
+                      <ref role="AsIwW" node="3MUZSeIlck9" resolve="engine" />
+                    </node>
+                  </node>
+                  <node concept="AsIwX" id="1AFN7wiUexj" role="2xFi1w">
+                    <node concept="AsIwU" id="1AFN7wiUexk" role="AsIwY">
+                      <ref role="AsIwW" node="1AFN7wiUenp" resolve="p" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="1AFN7wleIfk" role="lGtFl">
+                <node concept="7OXhh" id="1AFN7wleIfl" role="7EUXB">
+                  <property role="GvXf4" value="true" />
                 </node>
               </node>
             </node>
