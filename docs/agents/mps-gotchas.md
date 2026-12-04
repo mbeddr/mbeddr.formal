@@ -58,6 +58,10 @@ Tool argument shapes and step-by-step authoring workflows (editors, behavior, te
   There is no make or model-check error. Only editor tests that complete into an *empty* cell catch it; tests that
   enter the value through a side transform (`part p : T`) keep passing. Fix: give the new target concept the same
   default substitute menu (`COPY_NODE` the old one, repoint its concept, output concept, node types and link accesses).
+- The reverse also bites. When a link moves *to* a target with such a wrap menu, editor tests whose key sequence
+  first instantiated the old ref concept (Complete, then TAB into its name cell) now act on an already-created
+  segment. In the D3 case, `#Safety::…` produced one qualified-name segment where two were expected. Drop the
+  instantiate step from the sequence and type the name directly.
 - After unifying or hoisting a link, test helpers that filter by the old reference concept
   (`descendants<concept = OldKindRef>`) or compare an "old" link with the new one still compile. They silently
   change meaning: they match more or fewer nodes, or the old-vs-new comparison becomes trivially true. Grep the test

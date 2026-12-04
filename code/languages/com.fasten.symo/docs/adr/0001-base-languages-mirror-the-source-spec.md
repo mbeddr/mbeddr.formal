@@ -69,15 +69,13 @@ Chosen option: **faithful base language**.
   (`PortDefinition`, `ActionDefinition` under `OccurrenceDefinition`, `AttributeDefinition` under `Definition`);
   `OccurrenceUsage` -> `ItemUsage` -> `PartUsage` -> `ConnectionUsage` -> `InterfaceUsage` (`PortUsage`,
   `ActionUsage` under `OccurrenceUsage`); `MetadataDefinition`/`MetadataUsage` are `ItemDefinition`/`ItemUsage`.
-  The usage `type` slot is the single inherited `ItemUsage.type : ItemDefinitionRef`; `PartDefinitionRef` and
-  `ConnectionDefinitionRef` are its subconcepts, and `canBeChild` on `ItemDefinitionRef` decides which one fits under
-  which usage.
+  (Updated 2026-12-04, audit D3.) Every definition reference is one concept, `SysMLv2DefinitionRef`: usage typing
+  (`ISysMLv2Usage.types`), specialization (`SysMLv2Definition.specializes`), flow/message payloads and metadata
+  types. The kind-specific ref subconcepts (`ItemDefinitionRef`, `PartDefinitionRef`, `ConnectionDefinitionRef`,
+  `MetadataDefinitionRef`, …) are gone. Which definition kind fits is decided by the owner and containment link in
+  `DefinitionTypingPolicy`, checked in `check_SysMLv2Ref_resolves`.
 * The connector ends (`source`/`target`) are declared once on the `ISysMLv2ConnectorAsUsage` interface (the
   `ConnectorAsUsage` of spec 8.3.13.5) and inherited by `ConnectionUsage`, `BindingUsage` and `FlowUsage`.
-* `ConnectionDefinition` (and `InterfaceDefinition`) reference their specialisations through
-  `ConnectionDefinitionRef`: `ItemDefinitionRef.canBeChild` allows only that ref concept under a connection definition.
-  The shared `ItemDefinition.specializes` slot is still typed `ItemDefinitionRef`; `PartDefinition` still uses plain
-  `ItemDefinitionRef` there (the spec requires only that a part definition specialises a part definition).
 * `ActionUsage`/`ActionDefinition` are abstract placeholders; KerML-level classifiers are not modelled.
   [ADR 0048](0048-plain-keyword-form-twins-under-abstract-metaclasses.md) keeps this deviation on purpose for
   `OccurrenceDefinition`/`OccurrenceUsage`/`ActionDefinition`/`ActionUsage`, whose bare keyword forms are the

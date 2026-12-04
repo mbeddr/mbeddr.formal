@@ -59,6 +59,8 @@ Node counts are from the audit snapshot and indicate migration cost.
 >   members is not covered by `ownedMembers()`. Mutation-check it. (ADR 0047,
 >   `testEveryMemberLinkGoesThroughTheProjections`.)
 > - [ ] Register each new wrapper or content link in the projection. The next candidates are D5, D12 and D13.
+> - [ ] Per-concept `content` lists (15 or more declaring concepts; moved here from D3 on 2026-12-04). They stay
+>   per concept as accepted flattening; the action item is covered by the projection items above.
 >
 > Root-cause links to D2–D5, D7 and D9 remain, but those findings are judged on their own text-visible
 > consequences, and their scores are unchanged.
@@ -283,7 +285,7 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Fix direction:** introduce membership concepts that carry `kind` and own an ordinary usage. Migrate
   the role subclasses into them.
 
-### [ ] D3 — [4] Core Feature/Type/Definition/Usage properties re-declared per concept instead of once on Usage/Definition
+### [x] D3 — [4] Core Feature/Type/Definition/Usage properties re-declared per concept instead of once on Usage/Definition
 
 - **MPS** (number of separate declaring concepts):
   - [x] ~~`direction`: 5 (`ISysMLv2BodiedUsage`, `AttributeUsage`, `ItemUsage`, `PortUsage`, `ReferenceUsage`).
@@ -336,9 +338,11 @@ Node counts are from the audit snapshot and indicate migration cost.
     `FlowDefinitionRef`, `CalculationDefinitionRef`, `ConnectionDefinitionRef`) are deleted together with their
     editors, substitute menus, behaviors, textgens and their branches in `check_SysMLv2Ref_resolves`; the two older
     migration supports that created them (`StructuralFamilyMigrationSupport`, `ActorMembershipMigrationSupport`)
-    now create `DefinitionRef` directly. `ItemDefinitionRef` (42) and `MetadataDefinitionRef` (33) are still used
-    outside `specializes` (see the items below).
-  - `content`: 15 or more.
+    now create `DefinitionRef` directly. `ItemDefinitionRef` (42) and `MetadataDefinitionRef` (33) were still used
+    outside `specializes`; see the reference-hierarchy item below.
+  - `content`: 15 or more. Moved to D1 on 2026-12-04: the per-concept `content` lists are the flattened
+    ownership that [ADR 0046](../adr/0046-textual-notation-scope-memberships-not-reified.md) accepts. The remaining
+    risk is the `ownedMembers()` projection coverage tracked there, not a hoisting question.
   - [x] ~~`value`, `isDefaultValue`, `isInitialValue`: 3 each (`OccurrenceUsage`, `AttributeUsage`,
     `ReferenceUsage`).~~ Done 2026-12-04, per [ADR 0008](../../../../../docs/adr/0008-declare-shared-features-only-where-most-implementors-need-them.md):
     the three features are declared once on the capability interface `ISysMLv2ValuedUsage` (grammar `ValuePart`),
@@ -366,11 +370,21 @@ Node counts are from the audit snapshot and indicate migration cost.
     `_200_ActionSemanticContracts.testResultExpressionOnlyOnFunctionsAndExpressions` (26 positive and 9 negative
     assertions). `TransitionGuards.resultExpression` still dispatches per concept; switching it to the interface is
     an optional simplification.
-  - `SysMLv2ItemDefinitionRef` is a `BaseConcept`, not a `QualifiedDefinitionRef`, so the reference
-    hierarchy forks.
-  - `MetadataUsage` inherits `ItemUsage.types : ItemDefinitionRef[0..n]`, while `PrefixMetadata` uses
-    `MetadataDefinitionRef`. (2026-12-04: `MetadataUsage.types` is now the shared `DefinitionRef` link;
-    `PrefixMetadata` still uses `MetadataDefinitionRef`.)
+  - [x] ~~`SysMLv2ItemDefinitionRef` is a `BaseConcept`, not a `QualifiedDefinitionRef`, so the reference
+    hierarchy forks. `MetadataUsage` inherits `ItemUsage.types : ItemDefinitionRef[0..n]`, while `PrefixMetadata`
+    uses `MetadataDefinitionRef`.~~ Done 2026-12-04: `FlowUsage.payload`, `MessageUsage.payload`,
+    `PrefixMetadata.type` and `MetadataAccessExpression.metadataType` are now typed `SysMLv2DefinitionRef`, so every
+    definition reference in the language is one concept. `SysMLv2ItemDefinitionRef` and `SysMLv2MetadataDefinitionRef`
+    are deleted together with their editor, substitute menu, behavior, constraints and textgens. The migration
+    `NormalizePayloadAndMetadataRefs` (27→28, `TypingRefMigrationSupport`) converted 43 payload and 33 metadata refs,
+    keeping node ids and `qualifiedName` subtrees. The kind check stays owner/link-based, like typing and
+    specialization: `DefinitionTypingPolicy.isPayloadTyping` (payload → `ItemDefinition`) and `isMetadataTyping`
+    (metadata type → `MetadataDefinition`) feed `check_SysMLv2Ref_resolves`. Pinned (mutation-checked: forcing either
+    method to `false` fails exactly its own case) by `badFlow` and `TaggedBad` in `_040_DefinitionRefKindCheck`.
+    Editor side effect: `DefinitionRef`'s substitute menu creates a name segment directly, so prefix metadata is
+    now entered like usage typing (`#` then the name, no Complete+TAB to instantiate a ref first). The four editor
+    tests `_090`, `_091`, `_097` and `_120` were adjusted accordingly. The `conjugated` flag is now also available
+    on payload and metadata refs, where the spec does not allow `~`; see D11.
 - **OMG** (KerML XMI):
   - `Feature.direction [0..1]`, `Type./multiplicity [0..1]`, `Feature./ownedTyping`,
     `Classifier./ownedSubclassification`.
@@ -435,7 +449,9 @@ Node counts are from the audit snapshot and indicate migration cost.
   - `SysMLv2MessageUsage` extends `OccurrenceUsage` (via `BodiedUsage` until D26). Verified via GET_ALL_SUPERCONCEPTS:
     not a FlowUsage, ActionUsage or ConnectorAsUsage. It has its own `source`, `target` and `payload` (3 nodes).
   - `SysMLv2FlowUsage.isSuccession : boolean`.
-  - `FlowUsage.payload` and `MessageUsage.payload : SysMLv2ItemDefinitionRef[0..1]`.
+  - `FlowUsage.payload` and `MessageUsage.payload : SysMLv2ItemDefinitionRef[0..1]`. (2026-12-04, D3: now
+    `SysMLv2DefinitionRef[0..1]` with a link-based item-definition check; still a type reference, not an owned
+    `PayloadFeature`.)
   - `FlowUsage.isAll : boolean` (see U3).
 - **OMG:**
   - There is no MessageUsage metaclass in either the XMI or the 2.1 Beta 2 PDF. The grammar is
@@ -559,8 +575,10 @@ Node counts are from the audit snapshot and indicate migration cost.
 ### Severity 3
 - [ ] **D11 — Port conjugation stored twice.**
   - It is held in both `SysMLv2PortUsage.conjugated` (62 nodes set to true) and
-    `SysMLv2QualifiedDefinitionRef.conjugated` (2 nodes set to true; also inherited by
-    `MetadataDefinitionRef`).
+    `SysMLv2QualifiedDefinitionRef.conjugated` (2 nodes set to true). Since D3 (2026-12-04) every definition
+    reference is a `DefinitionRef`, so `~` is offered on typings, specializations, flow/message payloads and
+    metadata types alike. Nothing checks that it is only used where the spec allows it (a port typing,
+    `ConjugatedPortTyping`).
   - Spec: `ConjugatedPortTyping` on the typing, plus `ConjugatedPortDefinition` (8.3.12.2–3).
 - [ ] **D12 — `SysMLv2IfActionUsage` flattens its bodies.**
   - The then-body is the if-node's own inherited `content`.
