@@ -444,6 +444,18 @@ Node counts are from the audit snapshot and indicate migration cost.
   ADR 0001 lists the abstract placeholders as a known deviation.
 - **Fix direction:** make the base concepts concrete, merge the Plain* twins into them, and re-parent the
   action subtypes onto `ActionUsage`.
+- **Done 2026-12-04 (action re-parent):** `AssignActionUsage`, `ControlNode`, `IfActionUsage`,
+  `LoopActionUsage`, `LoopBodyActionUsage`, `SendActionUsage` and `TerminateNode` now extend
+  `SysMLv2ActionUsage` and implement `ISysMLv2BodiedUsage` themselves. They are no longer
+  `PlainActionUsage`s. `PerformActionUsage` stays under `PlainActionUsage` (spec: `PerformActionUsage :
+  ActionUsage, EventOccurrenceUsage`; to be revisited with the twin merge).
+  - The "plain action family" still has the same semantics: implicit `Actions::actions` / `subactions`
+    specialization and state entry/do/exit placement. The static `SysMLv2ActionUsage.isPlainActionKind(concept)`
+    now names that family, and `ImplicitLibrarySpecialization` and the `SysMLv2StateActionMember`
+    can-be-parent rule call it. The importer's `node<PlainActionUsage>` locals were widened to `ActionUsage`.
+  - `_200.testActionNodesAreActionUsagesNotPlainActions` pins the hierarchy and the helper. It is
+    mutation-checked: Send back under Plain, and Terminate dropped from the helper.
+  - Still open: making the bases concrete and merging the Plain* twins.
 
 ### [x] D8 — [3] `SysMLv2SuccessionUsage` has the wrong hierarchy and name
 

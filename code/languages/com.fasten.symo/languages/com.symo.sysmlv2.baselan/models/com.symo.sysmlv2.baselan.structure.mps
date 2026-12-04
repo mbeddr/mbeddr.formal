@@ -2032,7 +2032,7 @@
   <node concept="1TIwiD" id="7ij$NeCRWzW">
     <property role="EcuMT" value="8400219580061960444" />
     <property role="TrG5h" value="SysMLv2AssignActionUsage" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="7ij$NeCRW$0" role="1TKVEi">
       <property role="IQ2ns" value="8400219580061960448" />
       <property role="20kJfa" value="target" />
@@ -2044,6 +2044,9 @@
       <property role="20kJfa" value="assigned" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wcdfQb" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeCRWzX">
@@ -2810,7 +2813,10 @@
     <property role="R4oN_" value="control node of an action body: merge, decide, join or fork; the concept alias is the keyword (spec: ControlNode, 8.3.17)" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
+    <node concept="PrWs8" id="1AFN7wcdfVZ" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlaqEpfn">
     <property role="EcuMT" value="7511367916003627991" />
@@ -2850,7 +2856,7 @@
     <property role="34LRSv" value="if" />
     <property role="R4oN_" value="[action name] if condition { then body } [else { ... } | else if ...]; the then body is the inherited content (spec: IfActionUsage)" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="6wXJlaqEpfu" role="1TKVEi">
       <property role="IQ2ns" value="7511367916003627998" />
       <property role="20kJfa" value="condition" />
@@ -2862,6 +2868,9 @@
       <property role="20kJfa" value="elseBranch" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wcdfYk" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
     <node concept="PrWs8" id="6wXJlaqEpfw" role="PzmwI">
       <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
@@ -3072,7 +3081,7 @@
     <property role="TrG5h" value="SysMLv2SendActionUsage" />
     <property role="R4oN_" value="SysML v2 SendActionUsage: send &lt;payload&gt; [via &lt;sender&gt;] [to &lt;receiver&gt;]" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIIZ" role="1TKVEi">
       <property role="IQ2ns" value="4117158836682288063" />
       <property role="20kJfa" value="payload" />
@@ -3090,6 +3099,9 @@
       <property role="20kJfa" value="receiver" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wcdg9n" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="3$z5ynSjIIX">
@@ -3117,12 +3129,15 @@
     <property role="TrG5h" value="SysMLv2TerminateNode" />
     <property role="R4oN_" value="SysML v2 TerminateActionUsage: terminate [&lt;occurrence&gt;];" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIJ4" role="1TKVEi">
       <property role="IQ2ns" value="4117158836682288068" />
       <property role="20kJfa" value="terminated" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wcdgch" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="44nD5HpkMsg">
@@ -3524,7 +3539,7 @@
     <property role="R4oN_" value="Structured loop with a separately owned body action." />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="5Z2_GkRH7x6" role="1TKVEi">
       <property role="IQ2ns" value="6900243352872319046" />
       <property role="20kJfa" value="bodyAction" />
@@ -3532,17 +3547,23 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="5Z2_GkRGVmA" resolve="SysMLv2LoopBodyActionUsage" />
     </node>
+    <node concept="PrWs8" id="1AFN7wcdg1e" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5Z2_GkRGVmA">
     <property role="EcuMT" value="6900243352872269222" />
     <property role="TrG5h" value="SysMLv2LoopBodyActionUsage" />
     <property role="R4oN_" value="Action body parameter of a loop; braces are mandatory, even for an empty body." />
     <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyi" id="5Z2_GkRHyqB" role="1TKVEl">
       <property role="IQ2nx" value="6900243352872429223" />
       <property role="TrG5h" value="isExplicitAction" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="1AFN7wcdg6t" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="cHHaqKWWUP">
