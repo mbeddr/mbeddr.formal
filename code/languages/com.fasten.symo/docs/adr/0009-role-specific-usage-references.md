@@ -110,3 +110,73 @@ Tests: importer `_630_UsageReferenceContracts` (`testStaticFeatureAndNamespacePa
 `testWrongKindChainTerminal`, `testLegacyDottedPathMigration`) and editor
 `_430_Actions_ExtendPerformChain`, all mutation-checked; the full `baselan` and
 `_010_smoke_test` suites pass after the migration.
+
+## Amendment 2026-12-04: one reference-subsetting slot (audit D9)
+
+The seven role links in the table are removed. Their targets now live in the
+single `ISysMLv2Usage.references` slot, which is the `::>` slot. Its multiplicity
+changes from `0..n` to `0..1`, matching KerML `Feature.ownedReferenceSubsetting
+[0..1]`. In the spec, `performedAction`, `exhibitedState`, `includedUseCase`,
+`satisfiedRequirement`, `referencedConstraint` and the frame/verify targets are
+all derived from that one relationship (8.3.17.14, 8.3.21.10, grammar rule
+`OwnedReferenceSubsetting`). Before this change, a long-form `perform action p ::> a;`
+could hold its target in `references` and in `performed` at the same time, and code
+that read only one of the two slots missed the other.
+
+* **Role identification.** `UsageReferencePolicy` identifies the role by the
+  containing usage concept plus the `references` link. It no longer uses a
+  per-concept link. The kind contract in the table, the scoping, the reification
+  and the chain rules of the 2026-11-18 amendment are unchanged. The chain segments
+  are now the elements of the one `references` child.
+* **Derived accessors.** The role-specific accessors (`performedAction` and the
+  others) are behavior methods that read `references`. No second stored edge exists.
+* **Short form vs long form.** The spec has two notations for the same slot:
+  - the short form `perform a;` / `satisfy r by s;`;
+  - the long form `perform action p ::> a;`.
+
+  `UsageReferencePolicy.isShortReferenceForm` decides which one the editor and the
+  text generator use. A role usage is short form when it has a `references` target
+  and neither a name nor a `declaredShortName`. Otherwise it is long form, and the
+  target is printed after the `::>` keyword.
+* **Why `0..1` is enough.** The KerML XMI (20240201) has three statements:
+  - it declares `Feature::ownedReferenceSubsetting` as `[0..1]`;
+  - the validation rule `validateFeatureOwnedReferenceSubsetting` says
+    `ownedSubsetting->selectByKind(ReferenceSubsetting)->size() <= 1`;
+  - the `ReferenceSubsetting` description says "A Feature can have at most one
+    ownedReferenceSubsetting".
+
+  The SysML grammar agrees: `References = REFERENCES ownedRelationship +=
+  OwnedReferenceSubsetting` has no comma list, unlike `Subsettings`. In
+  `connect s ::> a to t ::> b`, each `::>` belongs to a different end feature.
+  After the migration, a console count over the project found 102 `references`
+  children under 102 distinct usages.
+* **Importer.** Both notations write `references`. A second `::>` on one usage
+  (for example `perform action p ::> a ::> b;`) is rejected with an explicit error;
+  before this change it was silently accepted into the `0..n` slot. The repeated
+  form still parses through `FeatureSpecialization*`, so the importer applies
+  `validateFeatureOwnedReferenceSubsetting` itself.
+* **Migration.** `MoveRoleReferencesToReferenceSubsetting` (language version 26 → 27)
+  moves the role children into `references` and preserves their nodes. The migration has to run with
+  `haltOnPrecheckFailure:false`: the orphaned role children count as pre-check
+  problems once the links are gone from the structure.
+
+Not changed: the short form still rejects specialization (`:>`) and a value part.
+The grammar would allow both; supporting them is a separate follow-up.
+
+Tests (all mutation-checked):
+* checking `_160_UsageReferenceTargets.testShortAndLongPerformShareReferenceSlot`
+  (mutant: short-form detection reads `declaredShortName` instead of `name`);
+* importer `_560_PerformExhibitIncludeSatisfyTest.testPerformLongFormKeepsReferenceSubsetting`
+  (mutant: textgen prints `:>` for the long form);
+* `_130_ImporterRejectionMatrixTest.testSecondReferenceSubsettingRejected`
+  (mutant: the second-`::>` guard is disabled).
+
+After the change, all suites pass:
+
+| Suite | Passed / failed |
+|---|---|
+| checking | 628 / 0 |
+| scopes | 205 / 0 |
+| editor | 144 / 0 |
+| importer smoke | 548 / 0 |
+| importer existing | 106 / 0 |

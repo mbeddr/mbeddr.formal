@@ -82,8 +82,9 @@ Chosen option: **faithful base language**.
   [ADR 0048](0048-plain-keyword-form-twins-under-abstract-metaclasses.md) keeps this deviation on purpose for
   `OccurrenceDefinition`/`OccurrenceUsage`/`ActionDefinition`/`ActionUsage`, whose bare keyword forms are the
   concrete `Plain*` concepts.
-* Reference subsetting (`::>`), `ref` usages, visibility, aliases and several body kinds are not implemented
-  yet (rejected with explicit errors).
+* `ref` usages, visibility, aliases and several body kinds are not implemented yet (rejected with explicit
+  errors). Reference subsetting (`::>`) is implemented as the single `[0..1]` `ISysMLv2Usage.references` slot
+  ([ADR 0009](0009-role-specific-usage-references.md), amendment 2026-12-04).
 
 ## Consequences
 

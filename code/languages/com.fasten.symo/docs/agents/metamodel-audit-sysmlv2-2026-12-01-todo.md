@@ -509,7 +509,18 @@ Node counts are from the audit snapshot and indicate migration cost.
   check as before. The pre-existing library warning `Unresolved reference 'startShot'` in
   `CausationConnections` appears with either superconcept, so it is unrelated. The rename moved to D29.
 
-### [ ] D9 — [3] Reference subsetting stored in several places and with the wrong multiplicity
+### [x] D9 — [3] Reference subsetting stored in several places and with the wrong multiplicity
+
+> **Done 2026-12-04 ([ADR 0009](../adr/0009-role-specific-usage-references.md), amendment "one
+> reference-subsetting slot").**
+> - `ISysMLv2Usage.references` is now `[0..1]` and is the only `::>` slot. The seven role links are removed.
+>   Migration `MoveRoleReferencesToReferenceSubsetting` (language version 26 → 27) moved their children
+>   into `references` and preserved the nodes.
+> - The role accessors are derived. `UsageReferencePolicy.isShortReferenceForm` chooses between the short
+>   form (`perform a;`) and the long form (`perform action p ::> a;`) in the editor and the textgen.
+> - The importer writes `references` and rejects a second `::>`.
+> - Tests are mutation-checked. All five suites, the tutorial and the sandbox are green.
+> - Still open (separate follow-up): the short form rejects specialization and a value part.
 
 - **MPS:**
   - `ISysMLv2Usage.references : ISysMLv2FeatureRef[0..n]` holds `::>`.
