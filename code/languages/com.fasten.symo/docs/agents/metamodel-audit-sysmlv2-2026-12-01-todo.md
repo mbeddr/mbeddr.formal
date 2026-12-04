@@ -339,7 +339,22 @@ Node counts are from the audit snapshot and indicate migration cost.
     now create `DefinitionRef` directly. `ItemDefinitionRef` (42) and `MetadataDefinitionRef` (33) are still used
     outside `specializes` (see the items below).
   - `content`: 15 or more.
-  - `value`, `isDefaultValue`, `isInitialValue`: 3 each (`OccurrenceUsage`, `AttributeUsage`, `ReferenceUsage`).
+  - [x] ~~`value`, `isDefaultValue`, `isInitialValue`: 3 each (`OccurrenceUsage`, `AttributeUsage`,
+    `ReferenceUsage`).~~ Done 2026-12-04, per [ADR 0008](../../../../../docs/adr/0008-declare-shared-features-only-where-most-implementors-need-them.md):
+    the three features are declared once on the capability interface `ISysMLv2ValuedUsage` (grammar `ValuePart`),
+    not on `ISysMLv2Usage`. Exactly the 40 concrete usages whose grammar has a value part implement it. The 15
+    action nodes, bindings, successions and transitions do not. The precondition was audit D7: the action nodes
+    were re-parented onto `SysMLv2ActionUsage`, so they no longer inherit from `OccurrenceUsage`. The declarative
+    migration `HoistValueToValuedUsage` (24→25) moves stored values and flags. Three concepts inherit the slot
+    only through the spec's own generalization: `AllocationUsage`, `MetadataUsage` and `ForLoopVariable`. They show
+    no editor cell and get no textgen output. The check `check_ISysMLv2ValuedUsage_valuePartAllowed` errors when
+    they carry a value or a flag. The importer's five value casts now target the interface. Pinned, mutation-checked:
+    - `_200_ActionSemanticContracts.testValuePartOnlyWhereGrammarHasIt` (40 positive and 15 negative
+      implementor assertions);
+    - `_530_ValuePartPlacementCheck` (one allowed case and four forbidden cases).
+
+    Editor cells and textgen are still per concept, but now read the shared links. A shared editor component on
+    the interface is an optional follow-up.
   - `result`: 5.
   - `SysMLv2ItemDefinitionRef` is a `BaseConcept`, not a `QualifiedDefinitionRef`, so the reference
     hierarchy forks.

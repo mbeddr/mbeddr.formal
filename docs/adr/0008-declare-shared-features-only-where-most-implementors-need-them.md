@@ -57,6 +57,11 @@ implementors:
   capability interface, not to the individual concepts.
 * Do not use option 3. A separate declaration per concept gives the same spec feature several MPS
   identities.
+* Sometimes a concept must implement the capability interface only because the spec's own inheritance
+  forces it to, and the feature is not meaningful there. For example, `AllocationUsage` and
+  `MetadataUsage` specialize usages that have a value part, but their grammar has none. Handle such
+  exceptions with a constraint or checking rule that rejects a set value, and show no editor cell for
+  it. Do not break the spec's inheritance to avoid the slot.
 
 This applies repository-wide. It refines the general preference for hoisting shared features to a
 common super-concept: hoist to the narrowest abstraction that matches the feature's actual

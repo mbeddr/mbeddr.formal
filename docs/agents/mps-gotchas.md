@@ -12,6 +12,21 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Making a concept abstract leaves `new node<C>()` creators compiling; they fail only at runtime (2026-12-04)
+
+- Re-parenting can turn a concrete concept into an abstract one. Here, `SysMLv2ActionUsage` became the abstract
+  base of the action nodes, and `SysMLv2PlainActionUsage` took over the plain `action` usage. After that, code that
+  still says `new node<C>()` / `SNodeType` `node<C>` for the now-abstract concept is not flagged:
+  - make succeeds;
+  - model check stays green on the importer module;
+  - typesystem and language checks pass.
+- At runtime, the instance is created anyway, but behavior calls dispatched through interfaces that only the
+  concrete subconcepts implement throw `NodeCastException`. The first symptom was 44 importer smoke failures
+  ("cannot cast `SysMLv2ActionUsage` to `ISysMLv2BodiedUsage`").
+- After making a concept abstract, run FIND_USAGES on it. Retarget every node creator (`SNodeCreator`,
+  `new node<…>`, `add new(…)`, quotations) to the concrete concept, then re-run the importer and runtime test
+  suites. Not just make and model check.
+
 ## Migration pre-check stops on the very children the migration moves; Java parser emits deprecated `LocalStaticMethodCall` (2026-12-04)
 
 - After hoisting a child link to a super-concept (old per-concept links removed), `mps_mcp_run_migrations APPLY`
