@@ -7174,7 +7174,7 @@
       <property role="TrG5h" value="L_SysMLv2ReferenceUsage__types" />
       <node concept="359W_D" id="5Z2_GkYpLhh" role="33vP2m">
         <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-        <ref role="359W_F" to="5rf1:fNDJb6KWCB" resolve="types" />
+        <ref role="359W_F" to="5rf1:5wFVtxwZ4u1" resolve="types" />
       </node>
       <node concept="3uibUv" id="5Z2_GkYpLhi" role="1tU5fm">
         <ref role="3uigEE" to="c17a:~SContainmentLink" resolve="SContainmentLink" />
