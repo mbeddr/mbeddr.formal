@@ -79,6 +79,9 @@ Chosen option: **faithful base language**.
   The shared `ItemDefinition.specializes` slot is still typed `ItemDefinitionRef`; `PartDefinition` still uses plain
   `ItemDefinitionRef` there (the spec requires only that a part definition specialises a part definition).
 * `ActionUsage`/`ActionDefinition` are abstract placeholders; KerML-level classifiers are not modelled.
+  [ADR 0048](0048-plain-keyword-form-twins-under-abstract-metaclasses.md) keeps this deviation on purpose for
+  `OccurrenceDefinition`/`OccurrenceUsage`/`ActionDefinition`/`ActionUsage`, whose bare keyword forms are the
+  concrete `Plain*` concepts.
 * Reference subsetting (`::>`), `ref` usages, visibility, aliases and several body kinds are not implemented
   yet (rejected with explicit errors).
 

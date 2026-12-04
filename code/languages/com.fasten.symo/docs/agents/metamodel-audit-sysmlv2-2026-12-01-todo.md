@@ -448,7 +448,16 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Fix direction:** make a message a `FlowUsage` (or a subclass of it) with event-member ends. Make
   `SuccessionFlowUsage` a subconcept of FlowUsage. Make the payload an owned usage.
 
-### [ ] D7 — [3] Concrete metaclasses split into an abstract placeholder plus a "Plain" concrete twin; action subtypes hang inconsistently
+### [x] D7 — [3] Concrete metaclasses split into an abstract placeholder plus a "Plain" concrete twin; action subtypes hang inconsistently
+
+> **Closed 2026-12-04 by decision ([ADR 0048](../adr/0048-plain-keyword-form-twins-under-abstract-metaclasses.md)).**
+> - The action re-parent is done (see below).
+> - The four `Plain*` twins stay, and their bases stay abstract. Merging a twin moves its interfaces onto
+>   every subconcept. On the usage side, every action node would get `ISysMLv2ValuedUsage` and the
+>   body-content interfaces, although its grammar has no value part. That contradicts repo ADR 0008. The
+>   definition side alone could be merged, but that would break the definition/usage symmetry of `occurrence def` /
+>   `occurrence` and `action def` / `action`.
+> - `#Meta def X;` / `#Meta x;` (`ExtendedDefinition`, `ExtendedUsage`) moved to section 3.
 
 - **MPS:**
   - `SysMLv2Definition`, `SysMLv2Usage`, `OccurrenceDefinition`, `OccurrenceUsage`, `ActionDefinition`
@@ -480,7 +489,8 @@ Node counts are from the audit snapshot and indicate migration cost.
     can-be-parent rule call it. The importer's `node<PlainActionUsage>` locals were widened to `ActionUsage`.
   - `_200.testActionNodesAreActionUsagesNotPlainActions` pins the hierarchy and the helper. It is
     mutation-checked: Send back under Plain, and Terminate dropped from the helper.
-  - Still open: making the bases concrete and merging the Plain* twins.
+  - ~~Still open: making the bases concrete and merging the Plain* twins.~~ Not done by decision, see
+    ADR 0048. `PerformActionUsage` stays under `PlainActionUsage`.
 
 ### [x] D8 — [3] `SysMLv2SuccessionUsage` has the wrong hierarchy and name
 
@@ -673,6 +683,9 @@ Node counts are from the audit snapshot and indicate migration cost.
   - [ ] Disjoining, unioning, intersecting and differencing on SysML definitions/usages (KerML only today).
   - [ ] Standalone `specialization` / `subclassification` relationship declarations.
   - [ ] KerML classifiers as Usage types.
+  - [ ] `ExtendedDefinition` / `ExtendedUsage` (`#Meta def X;`, `#Meta x;`, 8.2.2.27). Needs concrete concepts of
+    their own under `SysMLv2Definition` / `SysMLv2Usage`: syntax, editor, textgen and importer (from D7,
+    [ADR 0048](../adr/0048-plain-keyword-form-twins-under-abstract-metaclasses.md)).
 - **Connections/interfaces/allocations:**
   - [ ] `allocate` ends on AllocationUsage.
   - [ ] Flow-end FlowFeature redefinitions.
