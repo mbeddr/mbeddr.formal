@@ -2,7 +2,7 @@
 <model ref="r:b4656560-8642-45c9-a27e-574c6982c1c0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_05_Variants_of_a_Component)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="32" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -29,6 +29,7 @@
       <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
         <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
+      <concept id="513536879153478586" name="com.symo.sysmlv2.baselan.structure.SysMLv2PayloadFeature" flags="ng" index="q8gyC" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
@@ -768,10 +769,12 @@
               </node>
             </node>
           </node>
-          <node concept="35c6Ng" id="6p3MfvoMecl" role="2hSLRG">
-            <node concept="AsIwX" id="6p3MfvoMecm" role="2_tBl3">
-              <node concept="AsIwU" id="6p3MfvoMecn" role="AsIwY">
-                <ref role="AsIwW" node="6p3MfvoMebf" resolve="LiPoCharge" />
+          <node concept="q8gyC" id="swsL8uzRSt" role="2hSLRG">
+            <node concept="35c6Ng" id="6p3MfvoMecl" role="SPUDp">
+              <node concept="AsIwX" id="6p3MfvoMecm" role="2_tBl3">
+                <node concept="AsIwU" id="6p3MfvoMecn" role="AsIwY">
+                  <ref role="AsIwW" node="6p3MfvoMebf" resolve="LiPoCharge" />
+                </node>
               </node>
             </node>
           </node>
