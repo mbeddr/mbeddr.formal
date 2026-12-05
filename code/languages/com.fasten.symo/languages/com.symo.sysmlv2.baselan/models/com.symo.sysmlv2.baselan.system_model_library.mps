@@ -3,7 +3,7 @@
   <persistence version="9" />
   <attribute name="doNotGenerate" value="true" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="32" />
   </languages>
   <imports />
   <registry>
@@ -110169,9 +110169,6 @@
         <property role="TrG5h" value="messages" />
         <property role="3eyS6o" value="true" />
         <property role="4JrGk" value="true" />
-        <node concept="3HG_t4" id="4QEfSMD5_zR" role="SPUDq">
-          <property role="1_pRss" value="messages is the base feature of all FlowUsages." />
-        </node>
         <node concept="fooMJ" id="1WalqIQBIou" role="3wdj9c">
           <node concept="AsIwX" id="1WalqIQBIoy" role="fooMH">
             <property role="AsIwZ" value="transfers" />
@@ -110194,6 +110191,9 @@
               <ref role="AsIwW" node="4QEfSMD5_yt" resolve="Message" />
             </node>
           </node>
+        </node>
+        <node concept="3HG_t4" id="4QEfSMD5_zR" role="3Vm5u7">
+          <property role="1_pRss" value="messages is the base feature of all FlowUsages." />
         </node>
       </node>
       <node concept="2hSLRH" id="4QEfSMD5_zS" role="3Z9vGx">

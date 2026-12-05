@@ -78,8 +78,12 @@
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
+      <concept id="6329021646629104957" name="jetbrains.mps.baseLanguage.structure.TextCommentPart" flags="nn" index="3SKdUq">
+        <property id="6329021646629104958" name="text" index="3SKdUp" />
+      </concept>
       <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
         <child id="8356039341262087992" name="line" index="1aUNEU" />
+        <child id="6329021646629175155" name="commentPart" index="3SKWNk" />
       </concept>
       <concept id="1080120340718" name="jetbrains.mps.baseLanguage.structure.AndExpression" flags="nn" index="1Wc70l" />
     </language>
@@ -778,6 +782,128 @@
                 <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
                 <node concept="2DA6wF" id="swsL8r$zrL" role="37wK5m" />
               </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="swsL8t0ola">
+    <property role="3GE5qa" value="flow" />
+    <ref role="1M2myG" to="5rf1:swsL8t0nIU" resolve="SysMLv2PayloadFeature" />
+    <node concept="9S07l" id="swsL8t0olb" role="9Vyp8">
+      <node concept="3clFbS" id="swsL8t0olc" role="2VODD2">
+        <node concept="3clFbF" id="swsL8t0old" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8t0ole" role="3clFbG">
+            <node concept="359W_D" id="swsL8t0olf" role="2Oq$k0">
+              <ref role="359W_E" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              <ref role="359W_F" to="5rf1:3MUZSeHmu9J" resolve="payload" />
+            </node>
+            <node concept="liA8E" id="swsL8t0olg" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+              <node concept="2DA6wF" id="swsL8t0olh" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="9SLcT" id="swsL8t0oli" role="9SGkU">
+      <node concept="3clFbS" id="swsL8t0olj" role="2VODD2">
+        <node concept="3clFbF" id="swsL8t0olk" role="3cqZAp">
+          <node concept="22lmx$" id="swsL8t0onC" role="3clFbG">
+            <node concept="22lmx$" id="swsL8t0onD" role="3uHU7B">
+              <node concept="22lmx$" id="swsL8t0onE" role="3uHU7B">
+                <node concept="22lmx$" id="swsL8t0onF" role="3uHU7B">
+                  <node concept="22lmx$" id="swsL8t0onG" role="3uHU7B">
+                    <node concept="2OqwBi" id="swsL8t0onH" role="3uHU7B">
+                      <node concept="359W_D" id="swsL8t0onI" role="2Oq$k0">
+                        <ref role="359W_E" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                        <ref role="359W_F" to="5rf1:5wFVtxwZ4u1" resolve="types" />
+                      </node>
+                      <node concept="liA8E" id="swsL8t0onJ" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                        <node concept="2DA6wF" id="swsL8t0onK" role="37wK5m" />
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="swsL8t0onL" role="3uHU7w">
+                      <node concept="359W_D" id="swsL8t0onM" role="2Oq$k0">
+                        <ref role="359W_E" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                        <ref role="359W_F" to="5rf1:5wFVtxwZ4u0" resolve="multiplicity" />
+                      </node>
+                      <node concept="liA8E" id="swsL8t0onN" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                        <node concept="2DA6wF" id="swsL8t0onO" role="37wK5m" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="swsL8t0onP" role="3uHU7w">
+                    <node concept="359W_D" id="swsL8t0onQ" role="2Oq$k0">
+                      <ref role="359W_E" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                      <ref role="359W_F" to="5rf1:6coPuU3buuy" resolve="subsets" />
+                    </node>
+                    <node concept="liA8E" id="swsL8t0onR" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="2DA6wF" id="swsL8t0onS" role="37wK5m" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="swsL8t0onT" role="3uHU7w">
+                  <node concept="359W_D" id="swsL8t0onU" role="2Oq$k0">
+                    <ref role="359W_E" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                    <ref role="359W_F" to="5rf1:6coPuU3buuz" resolve="redefines" />
+                  </node>
+                  <node concept="liA8E" id="swsL8t0onV" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="2DA6wF" id="swsL8t0onW" role="37wK5m" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="swsL8t0onX" role="3uHU7w">
+                <node concept="359W_D" id="swsL8t0onY" role="2Oq$k0">
+                  <ref role="359W_E" to="5rf1:1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+                  <ref role="359W_F" to="5rf1:6jBzJlzfxMG" resolve="value" />
+                </node>
+                <node concept="liA8E" id="swsL8t0onZ" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="2DA6wF" id="swsL8t0oo0" role="37wK5m" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="swsL8t0oo1" role="3uHU7w">
+              <node concept="359W_D" id="swsL8t0oo2" role="2Oq$k0">
+                <ref role="359W_E" to="tpck:gw2VY9q" resolve="BaseConcept" />
+                <ref role="359W_F" to="tpck:4uZwTti3__2" resolve="smodelAttribute" />
+              </node>
+              <node concept="liA8E" id="swsL8t0oo3" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                <node concept="2DA6wF" id="swsL8t0oo4" role="37wK5m" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="swsL8t0oqN">
+    <property role="3GE5qa" value="flow" />
+    <ref role="1M2myG" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
+    <node concept="EnEH3" id="swsL8t0oqO" role="1MhHOB">
+      <ref role="EomxK" to="5rf1:3$z5ynWcVwr" resolve="isAll" />
+      <node concept="QB0g5" id="swsL8t0oqP" role="QCWH9">
+        <node concept="3clFbS" id="swsL8t0oqQ" role="2VODD2">
+          <node concept="3SKdUt" id="swsL8t0oqR" role="3cqZAp">
+            <node concept="1PaTwC" id="swsL8t0oqS" role="1aUNEU">
+              <node concept="3oM_SD" id="swsL8t0oqT" role="1PaTwD">
+                <property role="3oM_SC" value="" />
+              </node>
+            </node>
+            <node concept="3SKdUq" id="swsL8t0oqV" role="3SKWNk">
+              <property role="3SKdUp" value="messageDeclaration has no 'all' form (8.2.2.13.4)." />
+            </node>
+          </node>
+          <node concept="3clFbF" id="swsL8t0oqW" role="3cqZAp">
+            <node concept="3fqX7Q" id="swsL8t0oqX" role="3clFbG">
+              <node concept="1Wqviy" id="swsL8t0oqY" role="3fr31v" />
             </node>
           </node>
         </node>

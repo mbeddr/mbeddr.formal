@@ -882,14 +882,14 @@
     <property role="EcuMT" value="4376090928958005870" />
     <property role="TrG5h" value="SysMLv2FlowUsage" />
     <property role="34LRSv" value="flow" />
-    <property role="R4oN_" value="SysML v2 flow usage: [succession] flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    <property role="R4oN_" value="SysML v2 flow usage: flow [name] [: Type] [of Payload] from a.p to b.q;" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3MUZSeHmu9J" role="1TKVEi">
       <property role="IQ2ns" value="4376090928958005871" />
       <property role="20kJfa" value="payload" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
+      <ref role="20lvS9" node="swsL8t0nIU" resolve="SysMLv2PayloadFeature" />
     </node>
     <node concept="PrWs8" id="3MUZSeHMA4t" role="PzmwI">
       <ref role="PrY4T" node="3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
@@ -919,11 +919,6 @@
     <node concept="1TJgyi" id="3$z5ynWcVwr" role="1TKVEl">
       <property role="IQ2nx" value="4117158836747614235" />
       <property role="TrG5h" value="isAll" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
-    <node concept="1TJgyi" id="44cY$cBRPlm" role="1TKVEl">
-      <property role="IQ2nx" value="4687396478524544342" />
-      <property role="TrG5h" value="isSuccession" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
     <node concept="PrWs8" id="1AFN7wdnzJk" role="PzmwI">
@@ -1653,27 +1648,10 @@
   <node concept="1TIwiD" id="3WfSgMNgLR$">
     <property role="EcuMT" value="4544097993703497188" />
     <property role="TrG5h" value="SysMLv2MessageUsage" />
-    <property role="R4oN_" value="SysML v2 message, declaration form without from/to" />
+    <property role="R4oN_" value="SysML v2 message: a flow usage written with the message keyword (spec: Message returns FlowUsage)" />
     <property role="34LRSv" value="message" />
-    <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
-    <node concept="1TJgyj" id="3$z5ynW8BxW" role="1TKVEi">
-      <property role="IQ2ns" value="4117158836746483836" />
-      <property role="20kJfa" value="target" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
-    </node>
-    <node concept="1TJgyj" id="3$z5ynW8By0" role="1TKVEi">
-      <property role="IQ2ns" value="4117158836746483840" />
-      <property role="20kJfa" value="payload" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
-    </node>
-    <node concept="1TJgyj" id="3$z5ynW8By4" role="1TKVEi">
-      <property role="IQ2ns" value="4117158836746483844" />
-      <property role="20kJfa" value="source" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
-    </node>
+    <property role="3GE5qa" value="flow" />
+    <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
     <node concept="PrWs8" id="2yFW2a8oHb6" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
     </node>
@@ -1683,20 +1661,11 @@
     <node concept="PrWs8" id="2yFW2a8oLQG" role="PzmwI">
       <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
-    <node concept="PrWs8" id="2yFW2a8oNQm" role="PzmwI">
-      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
-    </node>
     <node concept="PrWs8" id="2yFW2a8oQ1O" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
     <node concept="PrWs8" id="2yFW2a8oRFT" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
-    </node>
-    <node concept="PrWs8" id="2yFW2a8oTQ6" role="PzmwI">
-      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
-    </node>
-    <node concept="PrWs8" id="2yFW2a8oVQm" role="PzmwI">
-      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
     <node concept="PrWs8" id="1AFN7wdnzs4" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
@@ -3819,6 +3788,24 @@
     <property role="R4oN_" value="prefix metadata usage: #Type in front of a package, definition or usage" />
     <property role="3GE5qa" value="metadata" />
     <ref role="1TJDcQ" node="5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+  </node>
+  <node concept="1TIwiD" id="swsL8t0nIT">
+    <property role="EcuMT" value="513536879153478585" />
+    <property role="TrG5h" value="SysMLv2SuccessionFlowUsage" />
+    <property role="34LRSv" value="succession flow" />
+    <property role="R4oN_" value="SysML v2 succession flow usage: succession flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+  </node>
+  <node concept="1TIwiD" id="swsL8t0nIU">
+    <property role="EcuMT" value="513536879153478586" />
+    <property role="TrG5h" value="SysMLv2PayloadFeature" />
+    <property role="R4oN_" value="SysML v2 payload feature of a flow or message (of [name] : Type [m]); owned by FlowUsage.payload" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
+    <node concept="PrWs8" id="swsL8t0nIV" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
   </node>
 </model>
 
