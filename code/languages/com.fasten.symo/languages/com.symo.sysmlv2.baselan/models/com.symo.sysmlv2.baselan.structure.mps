@@ -1652,23 +1652,8 @@
     <property role="34LRSv" value="message" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
-    <node concept="PrWs8" id="2yFW2a8oHb6" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
     <node concept="PrWs8" id="2yFW2a8oJEg" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
-    </node>
-    <node concept="PrWs8" id="2yFW2a8oLQG" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
-    </node>
-    <node concept="PrWs8" id="2yFW2a8oQ1O" role="PzmwI">
-      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
-    </node>
-    <node concept="PrWs8" id="2yFW2a8oRFT" role="PzmwI">
-      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
-    </node>
-    <node concept="PrWs8" id="1AFN7wdnzs4" role="PzmwI">
-      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLR_">
