@@ -12,6 +12,22 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A library module's stale generated code breaks the make, and this project cannot rebuild it (2026-12-05)
+
+- **Symptom.** `alter_nodes MAKE` of `com.symo.sysmlv2.baselan` failed with 17 errors
+  `cannot find symbol: class LeftParensStyleStyleClass, location: class com.mpsbasics.core.editor.basic_styles_StyleSheet`.
+  The baselan model was unchanged in that area.
+- **Cause.** `com.mpsbasics.core` had been regenerated outside this MPS instance, by a batch build of several languages
+  the evening before. Its gitignored `source_gen` and the outer `basic_styles_StyleSheet.class` came out without those
+  style classes. Only the old inner `.class` files were left, and javac cannot find inner classes that the outer
+  class does not declare. The style sheet model (`print_node` of `basic_styles`) still defined them.
+- **Why you cannot fix it here.** In the symo project `com.mpsbasics.core` is a library module.
+  `MAKE {"modules":["…(com.mpsbasics.core)"]}` returns `MAKE_INPUT_INVALID` ("None of the requested models or modules
+  could be resolved"), even with `rebuild: true`.
+- **Fix.** Ask the user to rebuild the module from the project that owns it, then make again.
+- **Diagnose.** Compare the model (`print_node` of the root) with the generated file, check the file times of
+  `source_gen` and `classes_gen` (`find … -newermt`), and list which modules were regenerated in the same batch.
+
 ## Removing a property: blueprints, queries and constructors that trip you up (2026-12-04)
 
 These came up while removing `SysMLv2PortUsage.conjugated` (audit D11).

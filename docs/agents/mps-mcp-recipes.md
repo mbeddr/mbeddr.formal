@@ -94,11 +94,15 @@ Comment out statement `S` in statement list `L`:
 2. `update_node` kind `PROPERTY`, operation `SET`, `properties` (triplets): `[[A,"linkId","<moduleUuid>/<conceptId>/<linkId>"],[A,"role_DebugInfo","<role>"]]`. The link id is that of the containment link `S` sits in (for `StatementList.statement`: `f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665`, role `statement`). Copy it from an existing commented node (`query_nodes` `FIND_INSTANCES` with `conceptRef` of `BaseCommentAttribute`, then `print_node`).
 3. `alter_nodes` `MOVE_NODE_TO_PARENT`, parameters `{nodeReference: S, newParentRef: A, role: "commentedNode"}`.
 
-Restore: `MOVE_NODE_TO_PARENT` `S` back to `L` with `role: "statement"`. No tool deletes nodes, so the now-empty attribute `A` stays in `L`'s `smodelAttribute`; it is harmless to the generator. To comment out again, skip steps 1 and 2 and move `S` into the existing `A`.
+Restore: `MOVE_NODE_TO_PARENT` `S` back to `L` with `role: "statement"`. The now-empty attribute `A` stays in `L`'s `smodelAttribute`; it is harmless to the generator. Delete it with `update_node` SET CHILD, `childNodeRef: A` and `childJson` omitted. To comment out again, skip steps 1 and 2 and move `S` into the existing `A`.
 
 Verify: run the test's run configuration; a commented probe finishes in milliseconds. `alter_nodes MAKE` on the tests module does not regenerate (it logs "Generator language is applied to a model ... aborted"); the run configuration does.
 
 Mutation check variant: comment out the line under test (or move the original aside and insert the mutant), run, expect red, restore, run, expect green.
+
+Cheaper variants (2026-12-05, audit D12):
+- **Retarget one reference.** If the mutant differs from the original in one reference, e.g. an `SLinkAccess` reading `elseBranch` instead of `thenAction`, set it with `update_node` SET REFERENCE and set it back with the original target's `r:` ref. That is one call each way, and no node id changes.
+- **Delete and re-add.** `print_node` JSON `deep: true` of `S` (with a small `maxInlineBytes` it is written to a temp file; copy that file somewhere safe). Delete `S` with SET CHILD, `childJson` omitted. Restore with ADD CHILD, `position` = old index, `childJson` = the temp-file path. The restored statement gets a **new node id**. That is fine for code nobody references, but not for a declaration with incoming references; comment it out instead.
 
 ## Recipe: flush pending model saves ("Force Save All") from the console
 Model edits made through MCP are saved lazily: MPS re-serializes a model (adds `resolve="…"` hints and similar) only when it next saves it, so one iteration's change set can spill into the next rebuild. The IDE action *File ▸ Force Save All* is action id `ForceSaveAll` (`jetbrains.mps.ide.actions.ForceSaveAll_Action`), which resolves the action's modules and calls `AbstractModule.forceSaveRecursively()` → `EditableSModel.save()` per model. The console can do the same.
