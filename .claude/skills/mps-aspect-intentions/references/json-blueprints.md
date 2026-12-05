@@ -4,6 +4,8 @@ Use these blueprints with `mps_mcp_insert_root_node_from_json` (root) and `mps_m
 
 > Verified against MPS via `mps_mcp_get_concept_details`. Re-verify with the MCP before inserting if your MPS version differs.
 
+> A blueprint written as JSON that holds a BaseLanguage body or nests more than ~5 node levels is generated with mps-node-editing's `scripts/blueprint.py`, not typed by hand; load the `mps-node-editing` companion skill from the same origin to run it.
+
 ## `IntentionDeclaration` root
 
 - FQN: `jetbrains.mps.lang.intentions.structure.IntentionDeclaration`
@@ -64,4 +66,4 @@ All three extend `BaseIntentionDeclaration`.
 | `ConceptFunctionParameter_childNode` | `jetbrains.mps.lang.intentions.structure.ConceptFunctionParameter_childNode` | Implicit `childNode` parameter inside `ChildFilterFunction`. |
 | `NPEEqualsExpression` | `jetbrains.mps.baseLanguage.structure.NPEEqualsExpression` | Null-safe equality `:eq:` — prefer over `==` when operands may be `null`. |
 | `NF_LinkList_AddNewChildOperation` | `jetbrains.mps.lang.actions.structure.NF_LinkList_AddNewChildOperation` | `parent.listRole.add new initialized(C)`/`(<default>)` — runs the concept's NodeFactory. See `mps-model-manipulation` for the full NF_* family. |
-| `IsEmptyOperation` (collections) | `jetbrains.mps.baseLanguage.collections.structure.IsEmptyOperation` | `seq.isEmpty` on a containment/role access. Distinct from the baseLanguage (string) `IsEmptyOperation` — see `mps-model-manipulation/references/collections-catalog.md`. |
+| `IsEmptyOperation` (collections) | `jetbrains.mps.baseLanguage.collections.structure.IsEmptyOperation` | `seq.isEmpty` on a containment/role access. Distinct from the baseLanguage (string) `IsEmptyOperation` — see "`isEmpty` / `isNotEmpty` ambiguity" in `references/collections-catalog/sequence-operations.md` in the `mps-collections-and-closures` skill root after loading that companion skill from the same origin. |

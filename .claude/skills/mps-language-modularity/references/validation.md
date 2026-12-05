@@ -2,14 +2,14 @@
 
 Projectional reality changes what to test. Invalid syntax usually **cannot be entered**, so parser-style syntax tests are nearly irrelevant. The seams that actually break in modular languages are **semantic**: scopes, type bridges, and generator contracts. Test those, and keep a suite of **representative example models** that language evolution and migrations must keep valid.
 
-Use `NodesTestCase` (typesystem, constraints, scopes, generator output) and `EditorTestCase` (intentions, actions, completion) with in-model `has error` / `has type` / `ScopesTest` annotations and label-based `node<label>` cross-references. → [`mps-tests`](../../mps-tests/SKILL.md). After every structural or generator change, run the model checker over the example suite (`mps_mcp_check_root_node_problems`).
+Use `NodesTestCase` (typesystem, constraints, scopes), `GeneratorTest` (generator output against an expected model) and `EditorTestCase` (intentions, actions, completion) with in-model `has error` / `has type` / `ScopesTest` annotations and label-based `node<label>` cross-references. → `mps-tests`. After every structural or generator change, run the model checker over the example suite (`mps_mcp_check_root_node_problems`).
 
 ## General checklist (all kinds)
 
 - [ ] A suite of representative example models exists and is checked after every structural/generator change.
 - [ ] Cross-language references resolve and **scope** is neither too broad nor too narrow (test both visible and invisible targets).
 - [ ] Types at every language seam are in the **intended** type space (no accidental duplicate-primitive mismatch).
-- [ ] Generators lower everything to the base language before text generation (no leftover high-level or placeholder nodes).
+- [ ] Generators lower everything to the base language before text generation (no leftover high-level or placeholder nodes): check the last step model of a make with `saveTransientModels: true` (`references/debugging-misgeneration.md` in the `mps-aspect-generator` skill root after loading that companion skill from the same origin).
 - [ ] Migrations/intentions keep existing example models valid after a language change.
 
 ## Referencing

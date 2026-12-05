@@ -18,7 +18,7 @@ When hand-written Java/Kotlin needs to talk to MPS models from outside a rule bo
 ### Threading rules
 
 - Every read from an `SNode`/`SModel`/`SRepository` requires either the read or write lock.
-- Every mutation requires the write lock. The JVM API exposes `ModelAccess.runReadAction` and `ModelAccess.executeCommand` for locking. Smodel-language code expresses the same intent with `read action { … }` and `command { … }` (see `concurrent-access.md`).
+- Every mutation requires the write lock. The JVM API exposes `ModelAccess.runReadAction` and `ModelAccess.executeCommand` for locking. Smodel-language code expresses the same intent with `read action { … }` and `command { … }` (see `references/concurrent-access.md`).
 - EDT does not hold any lock by default. Use `runWriteInEDT` or wrap a `command` in `execute command in EDT { … }` if the mutation must happen on the UI thread.
 - Locks are **re-entrant** but not interchangeable: a read lock cannot be upgraded to a write lock inside the same frame. Restructure the code if that pattern appears.
 - Behavior methods and rule bodies already run under the right lock — do not wrap their contents in another `command` / `read action`.
@@ -43,7 +43,7 @@ MPS distinguishes two dependency layers. Get this right before assuming a concep
 - Live on an individual model (`.mps` file).
 - Control which **models** (and therefore which concepts, root nodes, and references) are visible inside this model's nodes.
 - Two sub-kinds:
-    - **Imported models** — needed whenever you reference a node (including a concept declaration) from another model. Add with `mps_mcp_model_dependency(modelReference, targetModels)`. The tool also adds a `Default` module dependency on each target model's owning module — you do **not** need to add that manually.
+    - **Imported models** — needed whenever you reference a node (including a concept declaration) from another model. Add with `mps_mcp_model_dependency(modelReference, targetModels)`. The tool also adds a `Default` module dependency on each target model's owning module when the module has none on it yet — you do **not** need to add that manually. An existing dependency keeps its scope (a Design or Generation Target one comes back with a warning: it does not load that module's classes).
     - **Used languages** — every concept used in the model must come from a language imported here. Add with `mps_mcp_model_used_language(modelReference, usedLanguage, kind)` where `kind` is `language` or `devkit`.
 
 ### Typical failure modes
@@ -53,7 +53,7 @@ MPS distinguishes two dependency layers. Get this right before assuming a concep
 | "Concept not imported" on a freshly written node | Model does not import the language defining that concept | `mps_mcp_model_used_language` with `kind: "language"` |
 | Reference target "cannot be resolved" at generation time | Target model not imported by the source model | `mps_mcp_model_dependency` |
 | Class not found at runtime despite import looking right | Missing module-level classpath dependency | `mps_mcp_module_dependency` with scope `Default` (or `Runtime` for runtime-only jars) |
-| "Generation targets missing" | Language needs a generator dependency declared with scope `Generation Target` | add with that specific scope |
+| "'L' must specify the language 'X' as a generation target …" (warning on L's generator) | Language L does not list its output language X (e.g. `jetbrains.mps.baseLanguage`) with scope `Generation Target` | `mps_mcp_module_dependency(operation="ADD", moduleName=L, targetModule=X, scope="Generation Target")` on the language |
 
 ### When to re-inspect dependencies
 
