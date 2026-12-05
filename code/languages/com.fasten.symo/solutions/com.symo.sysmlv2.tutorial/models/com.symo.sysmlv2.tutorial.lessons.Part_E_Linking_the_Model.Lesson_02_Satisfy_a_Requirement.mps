@@ -2,7 +2,7 @@
 <model ref="r:283f07df-19ce-4879-9828-572c67cdce45(com.symo.sysmlv2.tutorial.lessons.Part_E_Linking_the_Model.Lesson_02_Satisfy_a_Requirement)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="30" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />

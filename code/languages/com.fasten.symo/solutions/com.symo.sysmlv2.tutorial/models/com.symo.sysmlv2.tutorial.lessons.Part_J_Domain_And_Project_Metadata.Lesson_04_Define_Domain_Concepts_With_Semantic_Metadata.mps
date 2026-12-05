@@ -2,7 +2,7 @@
 <model ref="r:7c24c376-0540-4ba2-bd1d-71586919325f(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_04_Define_Domain_Concepts_With_Semantic_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="30" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -28,6 +28,7 @@
         <property id="7270937307996101792" name="isDefaultValue" index="7Qp9l" />
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="513536879129408047" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadataUsage" flags="ng" index="sG$4X" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -55,9 +56,6 @@
       </concept>
       <concept id="6214786105881513288" name="com.symo.sysmlv2.baselan.structure.ISysMLv2PrefixMetadataOwner" flags="ngI" index="1y9Dp1">
         <child id="6214786105881513290" name="prefixMetadata" index="1y9Dp3" />
-      </concept>
-      <concept id="6214786105881513287" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadata" flags="ng" index="1y9Dpe">
-        <child id="6214786105881513289" name="type" index="1y9Dp0" />
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
@@ -259,8 +257,8 @@
       <node concept="3ZUotO" id="2XaKQ3VqGfK" role="3Z9vGx">
         <property role="TrG5h" value="PrefixLabeledController" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <node concept="1y9Dpe" id="2XaKQ3VqGfL" role="1y9Dp3">
-          <node concept="35c6Ng" id="2XaKQ3VqGfM" role="1y9Dp0">
+        <node concept="sG$4X" id="2XaKQ3VqGfL" role="1y9Dp3">
+          <node concept="35c6Ng" id="2XaKQ3VqGfM" role="SPUDp">
             <node concept="AsIwX" id="2XaKQ3VqGfO" role="2_tBl3">
               <node concept="AsIwU" id="2XaKQ3VqJYH" role="AsIwY">
                 <ref role="AsIwW" node="2XaKQ3VqGfJ" resolve="DomainLabel" />

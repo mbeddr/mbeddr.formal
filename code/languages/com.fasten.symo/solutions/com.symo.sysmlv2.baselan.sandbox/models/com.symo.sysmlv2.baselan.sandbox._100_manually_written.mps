@@ -2,7 +2,7 @@
 <model ref="r:a1f9689b-c876-4199-b55d-ec3e97a5383c(com.symo.sysmlv2.baselan.sandbox._100_manually_written)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="30" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -115,6 +115,9 @@
         <child id="6565018810658700187" name="left" index="i2xD8" />
         <child id="6565018810658700188" name="right" index="i2xDf" />
       </concept>
+      <concept id="6565018810658700185" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataAccessExpression" flags="ng" index="i2xDa">
+        <child id="6565018810658700192" name="metadataType" index="i2xDN" />
+      </concept>
       <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
         <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
@@ -138,6 +141,7 @@
       <concept id="1765159472008469073" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExpressionBody" flags="ng" index="sx05x">
         <child id="1765159472008470367" name="content" index="sx0hJ" />
       </concept>
+      <concept id="513536879129408047" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadataUsage" flags="ng" index="sG$4X" />
       <concept id="1765159472022591763" name="com.symo.sysmlv2.baselan.structure.SysMLv2SelectExpression" flags="ng" index="tFo8z" />
       <concept id="1765159472022591764" name="com.symo.sysmlv2.baselan.structure.SysMLv2CollectExpression" flags="ng" index="tFo8$" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD">
@@ -326,6 +330,9 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
       </concept>
+      <concept id="6214786105881513288" name="com.symo.sysmlv2.baselan.structure.ISysMLv2PrefixMetadataOwner" flags="ngI" index="1y9Dp1">
+        <child id="6214786105881513290" name="prefixMetadata" index="1y9Dp3" />
+      </concept>
       <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
         <child id="5477295978641539419" name="target" index="1WAobR" />
       </concept>
@@ -334,7 +341,9 @@
         <child id="6214786105868823576" name="about" index="1_pRsh" />
       </concept>
       <concept id="6214786105876472907" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinition" flags="ng" index="1_WVX2" />
-      <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4" />
+      <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
+        <property id="6214786105876472920" name="atSign" index="1_WVXh" />
+      </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
@@ -10047,6 +10056,196 @@
                   </node>
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="swsL8t0nqm">
+    <property role="TrG5h" value="_540_prefix_metadata_usages" />
+    <node concept="3Z9vzX" id="swsL8t0nqn" role="2h0jOs">
+      <property role="TrG5h" value="PrefixLibrary" />
+      <node concept="1_WVX2" id="swsL8t0nqo" role="3Z9vGx">
+        <property role="TrG5h" value="Safety" />
+      </node>
+      <node concept="1_WVX2" id="swsL8t0nqp" role="3Z9vGx">
+        <property role="TrG5h" value="Review" />
+      </node>
+    </node>
+    <node concept="2h0jOo" id="swsL8t0nqq" role="2h0jOs" />
+    <node concept="3Z9vzX" id="swsL8t0nqr" role="2h0jOs">
+      <property role="TrG5h" value="PrefixVehicle" />
+      <node concept="3ZUotO" id="swsL8t0nqs" role="3Z9vGx">
+        <property role="TrG5h" value="Brake" />
+        <node concept="sG$4X" id="swsL8t0nqt" role="1y9Dp3">
+          <node concept="35c6Ng" id="swsL8t0nqu" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nqw" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nqx" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqn" resolve="PrefixLibrary" />
+              </node>
+              <node concept="AsIwU" id="swsL8t0nqy" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqo" resolve="Safety" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="swsL8t0nqz" role="3Z9vGx">
+        <property role="TrG5h" value="Steering" />
+        <node concept="sG$4X" id="swsL8t0nq$" role="1y9Dp3">
+          <node concept="35c6Ng" id="swsL8t0nq_" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nqB" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nqC" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqn" resolve="PrefixLibrary" />
+              </node>
+              <node concept="AsIwU" id="swsL8t0nqD" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqo" resolve="Safety" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="sG$4X" id="swsL8t0nqE" role="1y9Dp3">
+          <node concept="35c6Ng" id="swsL8t0nqF" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nqH" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nqI" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqn" resolve="PrefixLibrary" />
+              </node>
+              <node concept="AsIwU" id="swsL8t0nqJ" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqp" resolve="Review" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="swsL8t0nqK" role="3Z9vGx">
+        <property role="TrG5h" value="Airbag" />
+        <node concept="1_WVX4" id="swsL8t0nqL" role="3w00ZY">
+          <property role="1_WVXh" value="true" />
+          <node concept="35c6Ng" id="swsL8t0nqM" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nqO" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nqP" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqn" resolve="PrefixLibrary" />
+              </node>
+              <node concept="AsIwU" id="swsL8t0nqQ" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqo" resolve="Safety" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="swsL8t0nqR" role="3Z9vGx">
+        <property role="TrG5h" value="Seat" />
+      </node>
+      <node concept="3ZUotO" id="swsL8t0nqS" role="3Z9vGx">
+        <property role="TrG5h" value="Car" />
+        <node concept="8GF0z" id="swsL8t0nqT" role="3w00ZY">
+          <property role="TrG5h" value="brake" />
+          <node concept="35c6Ng" id="swsL8t0nqU" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nqW" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nqX" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqs" resolve="Brake" />
+              </node>
+            </node>
+          </node>
+          <node concept="sG$4X" id="swsL8t0nqY" role="1y9Dp3">
+            <node concept="35c6Ng" id="swsL8t0nqZ" role="SPUDp">
+              <node concept="AsIwX" id="swsL8t0nr1" role="2_tBl3">
+                <node concept="AsIwU" id="swsL8t0nr2" role="AsIwY">
+                  <ref role="AsIwW" node="swsL8t0nqn" resolve="PrefixLibrary" />
+                </node>
+                <node concept="AsIwU" id="swsL8t0nr3" role="AsIwY">
+                  <ref role="AsIwW" node="swsL8t0nqo" resolve="Safety" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="swsL8t0nr4" role="3w00ZY">
+          <property role="TrG5h" value="seat" />
+          <node concept="35c6Ng" id="swsL8t0nr5" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nr7" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nr8" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqR" resolve="Seat" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2h0jOo" id="swsL8t0nr9" role="2h0jOs" />
+    <node concept="3Z9vzX" id="swsL8t0nra" role="2h0jOs">
+      <property role="TrG5h" value="PrefixSafetyView" />
+      <node concept="3Z0THl" id="swsL8t0nrb" role="3Z9vGx">
+        <property role="3d8W_D" value="false" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <property role="3d8W_J" value="true" />
+        <node concept="AsIwX" id="swsL8t0nsQ" role="AsIwy">
+          <node concept="AsIwU" id="swsL8t0nsR" role="AsIwY">
+            <ref role="AsIwW" node="swsL8t0nqr" resolve="PrefixVehicle" />
+          </node>
+        </node>
+        <node concept="i2xDa" id="swsL8t0nrd" role="3IEtGp">
+          <node concept="35c6Ng" id="swsL8t0nre" role="i2xDN">
+            <node concept="AsIwX" id="swsL8t0nrg" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nrh" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqn" resolve="PrefixLibrary" />
+              </node>
+              <node concept="AsIwU" id="swsL8t0nri" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqo" resolve="Safety" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="swsL8t0ns1" role="3Z9vGx">
+        <property role="TrG5h" value="SafetyReport" />
+        <node concept="8GF0z" id="swsL8t0ns2" role="3w00ZY">
+          <property role="TrG5h" value="brake" />
+          <node concept="35c6Ng" id="swsL8t0ns3" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0ns5" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0ns6" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqs" resolve="Brake" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="swsL8t0ns7" role="3w00ZY">
+          <property role="TrG5h" value="steering" />
+          <node concept="35c6Ng" id="swsL8t0ns8" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nsa" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nsb" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqz" resolve="Steering" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="swsL8t0nsc" role="3w00ZY">
+          <property role="TrG5h" value="airbag" />
+          <node concept="35c6Ng" id="swsL8t0nsd" role="SPUDp">
+            <node concept="AsIwX" id="swsL8t0nsf" role="2_tBl3">
+              <node concept="AsIwU" id="swsL8t0nsg" role="AsIwY">
+                <ref role="AsIwW" node="swsL8t0nqK" resolve="Airbag" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2h0jOo" id="swsL8t0nrj" role="2h0jOs" />
+    <node concept="3Z9vzX" id="swsL8t0nrk" role="2h0jOs">
+      <property role="TrG5h" value="PrefixReviewedPackage" />
+      <node concept="3ZUotO" id="swsL8t0nrl" role="3Z9vGx">
+        <property role="TrG5h" value="Dashboard" />
+      </node>
+      <node concept="sG$4X" id="swsL8t0nrm" role="1y9Dp3">
+        <node concept="35c6Ng" id="swsL8t0nrn" role="SPUDp">
+          <node concept="AsIwX" id="swsL8t0nrp" role="2_tBl3">
+            <node concept="AsIwU" id="swsL8t0nrq" role="AsIwY">
+              <ref role="AsIwW" node="swsL8t0nqn" resolve="PrefixLibrary" />
+            </node>
+            <node concept="AsIwU" id="swsL8t0nrr" role="AsIwY">
+              <ref role="AsIwW" node="swsL8t0nqp" resolve="Review" />
             </node>
           </node>
         </node>
