@@ -12,6 +12,32 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## An editor test can't show that an intention is *not* offered (2026-12-05)
+
+`invoke intention <id>` (`IntentionTester`) only checks that exactly one available intention has the
+given id, then runs it. `jetbrains.mps.lang.test` has no statement for "this intention is not
+available here", and a test that expects an exception still needs a result tree. To test the
+negative case, put the applicability logic in a static helper (e.g. `canSwitch(node)` called from
+`isApplicable`) and assert it in a `NodesTestCase` on labelled nodes. The editor test then covers the
+positive case and the result. Mutation-check both by breaking the helper.
+
+## A filled reference can't be retargeted by typing; editable inline name renames the target (2026-12-05)
+
+- **Symptom.** In `( %target% -> {name} )` with the inline `{name}` cell `readOnly=true`, no key does anything on
+  a resolved reference: typing, Delete and Backspace are all ignored. Ctrl+Space works but mixes plain targets
+  with other substitutes (here `X::` prefix items), so an editor test can't pick an item by arrow count.
+- **Trap.** Setting the inline `{name}` to `readOnly=false` makes typing *rename the referenced node* (the accessor
+  writes the target's `name`), not retarget the reference.
+- **Fix.** In the referencing node's own editor, show a `model access` cell while the target is set (the plain ref
+  cell stays for the empty case). Getter: the target's name. Validator: the text resolves uniquely in
+  `ModelConstraints.getReferenceDescriptor(node, link).getScope()`. Setter: set the reference to that node. The
+  cell belongs to the referencing node, so Ctrl+Space still offers its substitute menu. Example:
+  `QualifiedNameSegmentText` + `SysMLv2QualifiedNameSegment_Editor` in `com.symo.sysmlv2.baselan`.
+- **Testing.** Select the whole name (`selectionStart=0`, `selectionEnd=<length>`) and `type "c"`. Backspace and
+  Delete are mapped to an empty action on generated model-access cells, so "Backspace, then type" does nothing.
+- **Timing.** A test run started while a language MAKE is still running (the MCP call timed out) silently uses
+  the old classes. Re-issue the MAKE until it answers "Nothing to make" before running the tests.
+
 ## `parse_java_and_insert` method replace: imports rejected, new ids, inline only; re-parenting keeps interfaces (2026-12-05)
 
 - **Imports.** With `featureKind: METHOD` or `CLASS_CONTENT`, a leading `import …;` line is a parse error. Only

@@ -402,7 +402,26 @@ Node counts are from the audit snapshot and indicate migration cost.
   [ADR 0003](../adr/0003-semantic-inheritance-and-shared-syntax.md) did for the usage flags, and
   enforce kind via constraints.
 
-### [ ] D4 — [4] Connector ends are not Features; connectors have a fixed binary shape
+### [x] D4 — [4] Connector ends are not Features; connectors have a fixed binary shape
+
+> **Closed 2026-12-06 ([ADR 0053](../adr/0053-connector-ends-are-owned-end-features.md) step 1,
+> [ADR 0054](../adr/0054-binary-and-nary-connector-notation-are-separate-concepts.md)).**
+> - All connector kinds own their ends as end features in one ordered role, `ISysMLv2ConnectorAsUsage.connectorEnds`.
+>   `source()`, `target()` and `targets()` are derived from it. `source`, `target` and `extraEnds` are gone.
+> - `SysMLv2ConnectorEnd` is a usage and a member. Named ends resolve (scope test `_360_ConnectorEndMemberScope`).
+> - Connection, interface and allocation usages each have a binary and an n-ary concept (ADR 0054). The arity rule
+>   `check_ISysMLv2ConnectorAsUsage_arity` restricts the binary forms to two ends.
+> - Migrations 32 → 33 (ends into `connectorEnds`) and 33 → 34 (`ConnectorFormsBinaryAndNary`).
+> - Mutation-checked:
+>   - the end membership in `HeaderMembers` (`_360`);
+>   - `source()` (checking rules `_010`, `_030`–`_032`, `_320`–`_322`);
+>   - the importer's n-ary choice (`testNaryConnectorEndsRoundtrip`);
+>   - the importer's end order (46 connection round trips);
+>   - `crossMultiplicityStep` (`testMultiplicityOnConnectorEnds`).
+>   `targets()` has no callers, so no test can fail on it.
+> - Still open (ADR 0053 step 2, separate items): flow ends as `FlowEnd` ("Flow-end FlowFeature redefinitions"),
+>   message ends as events ("Message source/target events"). Until then, flow and message ends are
+>   `SysMLv2ConnectorEnd`. The cross feature is still a `BaseConcept` (D24).
 
 - **MPS:**
   - `ISysMLv2ConnectorAsUsage.source/target : SysMLv2ConnectorEnd[0..1]`, plus an extra
