@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="30" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin" version="6" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
@@ -184,6 +184,7 @@
       <concept id="1765159472008469073" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExpressionBody" flags="ng" index="sx05x">
         <child id="1765159472008470367" name="content" index="sx0hJ" />
       </concept>
+      <concept id="513536879129408047" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadataUsage" flags="ng" index="sG$4X" />
       <concept id="1765159472022591763" name="com.symo.sysmlv2.baselan.structure.SysMLv2SelectExpression" flags="ng" index="tFo8z" />
       <concept id="1765159472022591764" name="com.symo.sysmlv2.baselan.structure.SysMLv2CollectExpression" flags="ng" index="tFo8$" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
@@ -317,9 +318,6 @@
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp" />
       <concept id="6214786105881513288" name="com.symo.sysmlv2.baselan.structure.ISysMLv2PrefixMetadataOwner" flags="ngI" index="1y9Dp1">
         <child id="6214786105881513290" name="prefixMetadata" index="1y9Dp3" />
-      </concept>
-      <concept id="6214786105881513287" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadata" flags="ng" index="1y9Dpe">
-        <child id="6214786105881513289" name="type" index="1y9Dp0" />
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
@@ -1633,8 +1631,8 @@
         <node concept="3ZUotO" id="BOR0Mn0ASX" role="2h0jOs">
           <property role="TrG5h" value="Car" />
           <node concept="2h0jOo" id="BOR0Mn0ASY" role="3w00ZY" />
-          <node concept="1y9Dpe" id="BOR0Mn0ASZ" role="1y9Dp3">
-            <node concept="35c6Ng" id="BOR0Mn0AT1" role="1y9Dp0">
+          <node concept="sG$4X" id="BOR0Mn0ASZ" role="1y9Dp3">
+            <node concept="35c6Ng" id="BOR0Mn0AT1" role="SPUDp">
               <node concept="AsIwX" id="2OmrmDWKBZ" role="2_tBl3">
                 <node concept="AsIwU" id="2OmrmDWKC0" role="AsIwY">
                   <ref role="AsIwW" node="BOR0Mn0ASU" resolve="pack_091" />
@@ -2105,18 +2103,6 @@
         <node concept="3ZUotO" id="3MUZSeFZHoi" role="2h0jOs">
           <property role="TrG5h" value="Car" />
           <node concept="2uUmlE" id="3MUZSeFZHoj" role="3w00ZY">
-            <node concept="1y9Dpe" id="3MUZSeFZHoo" role="1y9Dp3">
-              <node concept="35c6Ng" id="3MUZSeFZHoq" role="1y9Dp0">
-                <node concept="AsIwX" id="2OmrmDWKCa" role="2_tBl3">
-                  <node concept="AsIwU" id="2OmrmDWKCb" role="AsIwY">
-                    <ref role="AsIwW" node="3MUZSeFZHof" resolve="pack_120" />
-                  </node>
-                  <node concept="AsIwU" id="2OmrmDWKCc" role="AsIwY">
-                    <ref role="AsIwW" node="3MUZSeFZHog" resolve="Safety" />
-                  </node>
-                </node>
-              </node>
-            </node>
             <node concept="2uUmlD" id="3MUZSeFZHor" role="2uUmly">
               <node concept="fooMJ" id="2XaKQ3Q9fFa" role="3rczFo">
                 <node concept="AsIwX" id="2XaKQ3Q9fF9" role="fooMH" />
@@ -2125,6 +2111,18 @@
             <node concept="2uUmlD" id="3MUZSeFZHou" role="2uUmlz">
               <node concept="fooMJ" id="2XaKQ3Q9fFg" role="3rczFo">
                 <node concept="AsIwX" id="2XaKQ3Q9fFf" role="fooMH" />
+              </node>
+            </node>
+            <node concept="sG$4X" id="3MUZSeFZHoo" role="1y9Dp3">
+              <node concept="35c6Ng" id="3MUZSeFZHoq" role="SPUDp">
+                <node concept="AsIwX" id="2OmrmDWKCa" role="2_tBl3">
+                  <node concept="AsIwU" id="2OmrmDWKCb" role="AsIwY">
+                    <ref role="AsIwW" node="3MUZSeFZHof" resolve="pack_120" />
+                  </node>
+                  <node concept="AsIwU" id="2OmrmDWKCc" role="AsIwY">
+                    <ref role="AsIwW" node="3MUZSeFZHog" resolve="Safety" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -3246,8 +3244,8 @@
           <property role="TrG5h" value="Car" />
           <property role="3815tZ" value="6jJ9KHVIUlW/private" />
           <node concept="2h0jOo" id="3VmcprRiOo_" role="3w00ZY" />
-          <node concept="1y9Dpe" id="3VmcprRiOoN" role="1y9Dp3">
-            <node concept="35c6Ng" id="3VmcprRiOoP" role="1y9Dp0">
+          <node concept="sG$4X" id="3VmcprRiOoN" role="1y9Dp3">
+            <node concept="35c6Ng" id="3VmcprRiOoP" role="SPUDp">
               <node concept="AsIwX" id="2OmrmDWKC_" role="2_tBl3">
                 <node concept="AsIwU" id="2OmrmDWKCA" role="AsIwY">
                   <ref role="AsIwW" node="3VmcprRiOox" resolve="pack_091" />
@@ -3560,8 +3558,8 @@
         <node concept="3Z9vzX" id="fNDJb3km3H" role="2h0jOs">
           <property role="TrG5h" value="Car" />
           <node concept="2h0jOo" id="fNDJb3km3I" role="3Z9vGx" />
-          <node concept="1y9Dpe" id="fNDJb3km3J" role="1y9Dp3">
-            <node concept="35c6Ng" id="fNDJb3km3L" role="1y9Dp0">
+          <node concept="sG$4X" id="fNDJb3km3J" role="1y9Dp3">
+            <node concept="35c6Ng" id="fNDJb3km3L" role="SPUDp">
               <node concept="AsIwX" id="2OmrmDWKCC" role="2_tBl3">
                 <node concept="AsIwU" id="2OmrmDWKCD" role="AsIwY">
                   <ref role="AsIwW" node="fNDJb3km3E" resolve="pack_091" />
