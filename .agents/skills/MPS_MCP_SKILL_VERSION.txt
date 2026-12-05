@@ -1,0 +1,4 @@
+version=2026.1
+build=261.27258.1247
+eap=false
+pluginVersion=261.27258.1247

@@ -2,6 +2,8 @@
 
 Paste-able JSON blueprints for the constructs that appear most often when authoring BaseLanguage via JSON AST.
 
+> A blueprint written as JSON that holds a BaseLanguage body or nests more than ~5 node levels is generated with mps-node-editing's `scripts/blueprint.py`, not typed by hand; load the `mps-node-editing` companion skill from the same origin to run it.
+
 ## Local Variable
 
 ```json
@@ -85,6 +87,26 @@ Paste-able JSON blueprints for the constructs that appear most often when author
           { "concept": "jetbrains.mps.baseLanguage.structure.IntegerConstant", "properties": [{ "name": "value", "value": "50" }] }
         ]}]
       }]}
+    ]
+  }]}]
+}
+```
+
+## Array with Initializer (`new String[]{"a", "b"}`)
+
+`componentType` is the element type (`StringType`), not an `ArrayType`. Like every creator, `ArrayCreatorWithInitializer` is not an `Expression` and fails assignability unless wrapped.
+
+```json
+{
+  "concept": "jetbrains.mps.baseLanguage.structure.GenericNewExpression",
+  "children": [{ "role": "creator", "nodes": [{
+    "concept": "jetbrains.mps.baseLanguage.structure.ArrayCreatorWithInitializer",
+    "children": [
+      { "role": "componentType", "nodes": [{ "concept": "jetbrains.mps.baseLanguage.structure.StringType" }] },
+      { "role": "initValue", "nodes": [
+        { "concept": "jetbrains.mps.baseLanguage.structure.StringLiteral", "properties": [{ "name": "value", "value": "a" }] },
+        { "concept": "jetbrains.mps.baseLanguage.structure.StringLiteral", "properties": [{ "name": "value", "value": "b" }] }
+      ]}
     ]
   }]}]
 }

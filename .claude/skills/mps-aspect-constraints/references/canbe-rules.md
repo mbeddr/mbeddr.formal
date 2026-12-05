@@ -44,7 +44,7 @@ parentNode.isInstanceOf(CommandList) && parentNode.parent.isInstanceOf(Script);
 
 Both bodies are single `ExpressionStatement`s whose expression is the returned `boolean`. The `parentNode.parent` chain is a plain `DotExpression` with operation `Node_GetParentOperation` (`jetbrains.mps.lang.smodel.structure.Node_GetParentOperation`), followed by `isInstanceOf` (`Node_IsInstanceOfOperation`).
 
-> **Reading a property on the typed parent**: `parentNode` is `node<>`, so `isInstanceOf(X)` works but `parentNode.someProp` does not — `SPropertyAccess`/`SLinkAccess` require the operand to be typed `node<X>`. Wrap with `SNodeTypeCastExpression` first: `(parentNode : X).someProp`. See `mps-model-manipulation/references/dot-expression-basics.md` for the full blueprint and the `:` vs `as` cast forms.
+> **Reading a property on the typed parent**: `parentNode` is `node<>`, so `isInstanceOf(X)` works but `parentNode.someProp` does not — `SPropertyAccess`/`SLinkAccess` require the operand to be typed `node<X>`. Wrap with `SNodeTypeCastExpression` first: `(parentNode : X).someProp`. See `references/dot-expression-basics.md` in the `mps-model-manipulation` skill root after loading that companion skill from the same origin for the full blueprint and the `:` vs `as` cast forms.
 
 Minimal `ConstraintFunction_CanBeAChild` blueprint:
 
@@ -89,7 +89,7 @@ Verify exact parameter concept FQNs with `mps_mcp_search_concepts(["ConstraintFu
 childConcept.isSubConceptOf(AllowedChildConcept)
 ```
 
-Use `isSubConceptOf` to allow `AllowedChildConcept` and all sub-concepts; use `isExactly` to allow only the exact concept (see `scope-fqn-reference.md`).
+Use `isSubConceptOf` to allow `AllowedChildConcept` and all sub-concepts; use `isExactly` to allow only the exact concept (see `references/scope-fqn-reference.md`).
 
 ## `ConstraintFunction_CanBeAParent`: parameters
 
@@ -108,7 +108,7 @@ The parent block concept is **`ConstraintFunction_CanBeAParent`** (`jetbrains.mp
 node.isInRole(link/ContainerConcept : specificRole/)
 ```
 
-`isInRole` is `jetbrains.mps.lang.smodel.structure.Node_IsInRoleOperation`. It takes a `LinkIdRefExpression` argument (see `scope-fqn-reference.md`).
+`isInRole` is `jetbrains.mps.lang.smodel.structure.Node_IsInRoleOperation`. It takes a `LinkIdRefExpression` argument (see `references/scope-fqn-reference.md`).
 
 ## `ConstraintFunction_CanBeARoot`: the `model` parameter
 

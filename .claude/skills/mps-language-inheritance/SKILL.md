@@ -6,6 +6,10 @@ type: reference
 
 # MPS Language and Concept Inheritance
 
+## Loading companion skills
+
+Companion names in this skill are lazy dependencies: load only those relevant to the current task. If this skill came from an MCP server, use the host's skill loader to resolve the companion's unique discovered entry URI on the same host-assigned originating server. If the host has no server-backed skill loader, stop and report that limitation; do not silently fall back to a filesystem copy. If this skill came from a filesystem catalog, load the named sibling from that same catalog at `<skills-root>/<skill-name>/SKILL.md`, even if remote skill loaders are also available. Do not invent a tool name or server endpoint.
+
 Two layers of inheritance matter in MPS: module-level (one language `extends` another) and concept-level (concepts inherit superconcepts and implement interface concepts).
 
 ## Critical Directives
@@ -41,7 +45,7 @@ One language can inherit the structure and functionality of another via an "exte
 
 * **Verification**: use `mps_mcp_query_structure` with `IS_SUBCONCEPT_OF` to check if concept A inherits from concept B.
 * **Cross-language extension**: compare the `languageReference` of a concept with that of its `superConcept`. Different references indicate a language boundary specialization; foreign-project ancestors are marked explicitly with the containing-project fields.
-* **Discovery**: use `mps_mcp_search_concepts` to find base concepts (e.g. "Statement") for extension.
+* **Discovery**: use `mps_mcp_search_concepts` to find base concepts (e.g. "Statement") for extension (`scope:"all"` also finds a base language in another open project, marked).
 * **Implicit dependencies**: if a model uses a language without an explicit import, check if its used languages extend the missing language via `mps_mcp_get_project_structure`.
 
 ## Best Practice
