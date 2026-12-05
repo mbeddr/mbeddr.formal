@@ -736,5 +736,53 @@
       </node>
     </node>
   </node>
+  <node concept="1M2fIO" id="swsL8r$zpi">
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1M2myG" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
+    <node concept="9S07l" id="swsL8r$zpj" role="9Vyp8">
+      <node concept="3clFbS" id="swsL8r$zpk" role="2VODD2">
+        <node concept="3clFbF" id="swsL8r$zpl" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8r$zq7" role="3clFbG">
+            <node concept="359W_D" id="swsL8r$zq8" role="2Oq$k0">
+              <ref role="359W_E" to="5rf1:5oZmK$O6sP8" resolve="ISysMLv2PrefixMetadataOwner" />
+              <ref role="359W_F" to="5rf1:5oZmK$O6sPa" resolve="prefixMetadata" />
+            </node>
+            <node concept="liA8E" id="swsL8r$zq9" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+              <node concept="2DA6wF" id="swsL8r$zqa" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="9SLcT" id="swsL8r$zrA" role="9SGkU">
+      <node concept="3clFbS" id="swsL8r$zrB" role="2VODD2">
+        <node concept="3clFbF" id="swsL8r$zrC" role="3cqZAp">
+          <node concept="22lmx$" id="swsL8r$zrD" role="3clFbG">
+            <node concept="2OqwBi" id="swsL8r$zrE" role="3uHU7B">
+              <node concept="359W_D" id="swsL8r$zrF" role="2Oq$k0">
+                <ref role="359W_E" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u1" resolve="types" />
+              </node>
+              <node concept="liA8E" id="swsL8r$zrG" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                <node concept="2DA6wF" id="swsL8r$zrH" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="swsL8r$zrI" role="3uHU7w">
+              <node concept="359W_D" id="swsL8r$zrJ" role="2Oq$k0">
+                <ref role="359W_E" to="tpck:gw2VY9q" resolve="BaseConcept" />
+                <ref role="359W_F" to="tpck:4uZwTti3__2" resolve="smodelAttribute" />
+              </node>
+              <node concept="liA8E" id="swsL8r$zrK" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                <node concept="2DA6wF" id="swsL8r$zrL" role="37wK5m" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

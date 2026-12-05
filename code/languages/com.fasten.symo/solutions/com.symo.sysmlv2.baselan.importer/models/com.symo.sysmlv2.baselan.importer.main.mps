@@ -13418,12 +13418,12 @@
                 <node concept="2ShNRf" id="5oZmK$OfMch" role="33vP2m">
                   <node concept="3zrR0B" id="5oZmK$OfMcj" role="2ShVmc">
                     <node concept="3Tqbb2" id="5oZmK$OfMcl" role="3zrR0E">
-                      <ref role="ehGHo" to="5rf1:5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+                      <ref role="ehGHo" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
                     </node>
                   </node>
                 </node>
                 <node concept="3Tqbb2" id="5oZmK$OfMcm" role="1tU5fm">
-                  <ref role="ehGHo" to="5rf1:5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+                  <ref role="ehGHo" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
                 </node>
               </node>
             </node>
@@ -13463,17 +13463,19 @@
               </node>
             </node>
             <node concept="3clFbF" id="5oZmK$OfMcH" role="3cqZAp">
-              <node concept="37vLTI" id="5oZmK$OfMcJ" role="3clFbG">
-                <node concept="2OqwBi" id="5oZmK$OfMcM" role="37vLTJ">
-                  <node concept="37vLTw" id="5oZmK$OfMcP" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8r$zjV" role="3clFbG">
+                <node concept="2OqwBi" id="swsL8r$zjW" role="2Oq$k0">
+                  <node concept="37vLTw" id="swsL8r$zjX" role="2Oq$k0">
                     <ref role="3cqZAo" node="5oZmK$OfMcf" resolve="pm" />
                   </node>
-                  <node concept="3TrEf2" id="5oZmK$OfMcQ" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:5oZmK$O6sP9" resolve="type" />
+                  <node concept="3Tsc0h" id="swsL8r$zjY" role="2OqNvi">
+                    <ref role="3TtcxE" to="5rf1:5wFVtxwZ4u1" resolve="types" />
                   </node>
                 </node>
-                <node concept="37vLTw" id="5oZmK$OfMcR" role="37vLTx">
-                  <ref role="3cqZAo" node="5oZmK$OfMcq" resolve="pmType" />
+                <node concept="TSZUe" id="swsL8r$zjZ" role="2OqNvi">
+                  <node concept="37vLTw" id="swsL8r$zk0" role="25WWJ7">
+                    <ref role="3cqZAo" node="5oZmK$OfMcq" resolve="pmType" />
+                  </node>
                 </node>
               </node>
             </node>

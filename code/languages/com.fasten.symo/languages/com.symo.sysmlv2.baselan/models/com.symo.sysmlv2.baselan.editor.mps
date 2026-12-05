@@ -2579,7 +2579,7 @@
   <node concept="24kQdi" id="5oZmK$O8rSn">
     <property role="3GE5qa" value="metadata" />
     <property role="TrG5h" value="SysMLv2PrefixMetadata_Editor" />
-    <ref role="1XX52x" to="5rf1:5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+    <ref role="1XX52x" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
     <node concept="3EZMnI" id="5oZmK$O8rSp" role="2wV5jI">
       <node concept="3F0ifn" id="5oZmK$O8rSq" role="3EZMnx">
         <property role="3F0ifm" value="#" />
@@ -2587,8 +2587,10 @@
           <property role="VOm3f" value="true" />
         </node>
       </node>
-      <node concept="3F1sOY" id="5oZmK$O8rSs" role="3EZMnx">
-        <ref role="1NtTu8" to="5rf1:5oZmK$O6sP9" resolve="type" />
+      <node concept="3F2HdR" id="swsL8r$zlQ" role="3EZMnx">
+        <property role="2czwfO" value="," />
+        <ref role="1NtTu8" to="5rf1:5wFVtxwZ4u1" resolve="types" />
+        <node concept="l2Vlx" id="swsL8r$zlS" role="2czzBx" />
       </node>
       <node concept="l2Vlx" id="5oZmK$O8rSt" role="2iSdaV" />
     </node>
@@ -2645,12 +2647,12 @@
                 <node concept="2ShNRf" id="BOR0Mn32A5" role="33vP2m">
                   <node concept="3zrR0B" id="BOR0Mn32A7" role="2ShVmc">
                     <node concept="3Tqbb2" id="BOR0Mn32A9" role="3zrR0E">
-                      <ref role="ehGHo" to="5rf1:5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+                      <ref role="ehGHo" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
                     </node>
                   </node>
                 </node>
                 <node concept="3Tqbb2" id="BOR0Mn32Aa" role="1tU5fm">
-                  <ref role="ehGHo" to="5rf1:5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+                  <ref role="ehGHo" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
                 </node>
               </node>
             </node>

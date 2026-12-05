@@ -4772,18 +4772,20 @@
   <node concept="WtQ9Q" id="5oZmK$Ob9hb">
     <property role="3GE5qa" value="metadata" />
     <property role="TrG5h" value="SysMLv2PrefixMetadata_TextGen" />
-    <ref role="WuzLi" to="5rf1:5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+    <ref role="WuzLi" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
     <node concept="11bSqf" id="5oZmK$Ob9hc" role="11c4hB">
       <node concept="3clFbS" id="5oZmK$Ob9he" role="2VODD2">
         <node concept="lc7rE" id="5oZmK$Ob9hf" role="3cqZAp">
           <node concept="la8eA" id="5oZmK$Ob9hh" role="lcghm">
             <property role="lacIc" value="#" />
           </node>
-          <node concept="l9hG8" id="5oZmK$Ob9hi" role="lcghm">
-            <node concept="2OqwBi" id="5oZmK$Ob9hk" role="lb14g">
-              <node concept="117lpO" id="5oZmK$Ob9hn" role="2Oq$k0" />
-              <node concept="3TrEf2" id="5oZmK$Ob9ho" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5oZmK$O6sP9" resolve="type" />
+          <node concept="l9S2W" id="swsL8r$znO" role="lcghm">
+            <property role="lbP0B" value="," />
+            <property role="XA4eZ" value="true" />
+            <node concept="2OqwBi" id="swsL8r$znP" role="lbANJ">
+              <node concept="117lpO" id="swsL8r$znQ" role="2Oq$k0" />
+              <node concept="3Tsc0h" id="swsL8r$znR" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:5wFVtxwZ4u1" resolve="types" />
               </node>
             </node>
           </node>

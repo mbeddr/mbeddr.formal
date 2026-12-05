@@ -731,31 +731,17 @@
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
-  <node concept="1TIwiD" id="5oZmK$O6sP7">
-    <property role="EcuMT" value="6214786105881513287" />
-    <property role="TrG5h" value="SysMLv2PrefixMetadata" />
-    <property role="R4oN_" value="prefix metadata: #Type in front of a package, definition or usage" />
-    <property role="3GE5qa" value="metadata" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="5oZmK$O6sP9" role="1TKVEi">
-      <property role="IQ2ns" value="6214786105881513289" />
-      <property role="20kJfa" value="type" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
-    </node>
-  </node>
   <node concept="PlHQZ" id="5oZmK$O6sP8">
     <property role="EcuMT" value="6214786105881513288" />
     <property role="TrG5h" value="ISysMLv2PrefixMetadataOwner" />
-    <property role="R4oN_" value="element that can carry #prefix metadata" />
+    <property role="R4oN_" value="element that can carry #prefix metadata usages" />
     <property role="3GE5qa" value="metadata" />
     <node concept="1TJgyj" id="5oZmK$O6sPa" role="1TKVEi">
       <property role="IQ2ns" value="6214786105881513290" />
       <property role="20kJfa" value="prefixMetadata" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="5oZmK$O6sP7" resolve="SysMLv2PrefixMetadata" />
+      <ref role="20lvS9" node="swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="BOR0Mn7r_z">
@@ -3826,6 +3812,13 @@
       <ref role="20lvS9" node="swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
       <ref role="20ksaX" node="7PctyxVpiJA" resolve="content" />
     </node>
+  </node>
+  <node concept="1TIwiD" id="swsL8r$z8J">
+    <property role="EcuMT" value="513536879129408047" />
+    <property role="TrG5h" value="SysMLv2PrefixMetadataUsage" />
+    <property role="R4oN_" value="prefix metadata usage: #Type in front of a package, definition or usage" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1TJDcQ" node="5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
   </node>
 </model>
 
