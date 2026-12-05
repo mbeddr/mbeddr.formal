@@ -2,13 +2,12 @@
 <model ref="r:63361c71-2acd-427e-a38f-ce38b7415ba0(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_04_Define_the_Interface)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports />
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
-      <concept id="4376090928935955022" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceUsage" flags="ng" index="2gGTnd" />
       <concept id="4376090928935955021" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceDefinition" flags="ng" index="2gGTne" />
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
@@ -39,6 +38,7 @@
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
       <concept id="513536879213106823" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceEnd" flags="ng" index="BFMml" />
+      <concept id="3445538194673068544" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryInterfaceUsage" flags="ng" index="2QlAyV" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
@@ -498,7 +498,7 @@
             </node>
           </node>
         </node>
-        <node concept="2gGTnd" id="6p3MfvoKlnz" role="3w00ZY">
+        <node concept="2QlAyV" id="6p3MfvoKlnz" role="3w00ZY">
           <property role="TrG5h" value="link" />
           <property role="2uUmlw" value="true" />
           <node concept="35c6Ng" id="6p3MfvoKlnC" role="SPUDp">
@@ -853,7 +853,7 @@
             </node>
           </node>
         </node>
-        <node concept="2gGTnd" id="6p3MfvoKlpE" role="3w00ZY">
+        <node concept="2QlAyV" id="6p3MfvoKlpE" role="3w00ZY">
           <property role="TrG5h" value="uplink" />
           <property role="2uUmlw" value="true" />
           <node concept="35c6Ng" id="6p3MfvoKlpJ" role="SPUDp">

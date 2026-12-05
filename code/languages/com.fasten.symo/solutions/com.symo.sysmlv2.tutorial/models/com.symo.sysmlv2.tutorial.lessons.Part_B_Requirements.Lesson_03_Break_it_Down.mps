@@ -2,7 +2,7 @@
 <model ref="r:9e97a9ea-e0b7-435c-a36d-33648a6207f8(com.symo.sysmlv2.tutorial.lessons.Part_B_Requirements.Lesson_03_Break_it_Down)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -75,6 +75,7 @@
         <child id="5832150571255009879" name="targetFeature" index="OOehs" />
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
+      <concept id="3445538194673068543" name="com.symo.sysmlv2.baselan.structure.SysMLv2NaryConnectionUsage" flags="ng" index="2QlAH4" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
@@ -1275,7 +1276,7 @@
           </node>
         </node>
       </node>
-      <node concept="2uUmlE" id="VFfRMbEUuF" role="3Z9vGx">
+      <node concept="2QlAH4" id="VFfRMbEUuF" role="3Z9vGx">
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="cargoDerivation" />
         <node concept="2uUmlD" id="VFfRMbEUuV" role="2uUmly">
@@ -1831,7 +1832,7 @@
         </node>
       </node>
       <node concept="2h0jOo" id="VFfRMbEUwZ" role="3Z9vGx" />
-      <node concept="2uUmlE" id="VFfRMbEUsE" role="3Z9vGx">
+      <node concept="2QlAH4" id="VFfRMbEUsE" role="3Z9vGx">
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="capabilityDerivation" />
         <node concept="2uUmlD" id="VFfRMbEUsU" role="2uUmly">

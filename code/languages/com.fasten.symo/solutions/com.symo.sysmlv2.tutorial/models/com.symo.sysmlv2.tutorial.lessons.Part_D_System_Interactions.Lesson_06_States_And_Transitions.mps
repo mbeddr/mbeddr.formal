@@ -2,7 +2,7 @@
 <model ref="r:6be21cd8-dceb-4733-bf08-7378f0c3046d(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_06_States_And_Transitions)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports />
   <registry>

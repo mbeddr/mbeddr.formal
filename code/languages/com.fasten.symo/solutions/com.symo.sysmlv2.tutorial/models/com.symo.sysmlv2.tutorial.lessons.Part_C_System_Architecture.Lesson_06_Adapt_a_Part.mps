@@ -2,7 +2,7 @@
 <model ref="r:0f879c24-5668-4904-a1f0-e18937fcb9e9(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_06_Adapt_a_Part)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -32,7 +32,6 @@
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
-      <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -51,6 +50,7 @@
         <child id="229037784092102326" name="magnitude" index="2NRBCg" />
         <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
       </concept>
+      <concept id="3445538194673068542" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryConnectionUsage" flags="ng" index="2QlAH5" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
@@ -587,7 +587,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="6p3MfvoQU7d" role="3w00ZY">
+        <node concept="2QlAH5" id="6p3MfvoQU7d" role="3w00ZY">
           <node concept="2uUmlD" id="6p3MfvoQU7i" role="2uUmly">
             <property role="2uUgYw" value="true" />
             <node concept="2xFi1x" id="2XaKQ3Q9eFU" role="3fR_Pr">
@@ -1298,7 +1298,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="6p3MfvoQUay" role="3w00ZY">
+        <node concept="2QlAH5" id="6p3MfvoQUay" role="3w00ZY">
           <node concept="2uUmlD" id="6p3MfvoQUaB" role="2uUmly">
             <property role="2uUgYw" value="true" />
             <node concept="2xFi1x" id="2XaKQ3Q9eG4" role="3fR_Pr">

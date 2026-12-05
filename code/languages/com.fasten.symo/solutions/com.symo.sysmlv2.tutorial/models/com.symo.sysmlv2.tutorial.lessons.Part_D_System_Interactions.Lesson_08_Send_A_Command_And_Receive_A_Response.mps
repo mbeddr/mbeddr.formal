@@ -2,7 +2,7 @@
 <model ref="r:1deab527-8e7b-443a-b0ae-8d7edf0ec0a2(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_08_Send_A_Command_And_Receive_A_Response)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -16,7 +16,6 @@
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
       </concept>
-      <concept id="4376090928935955022" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceUsage" flags="ng" index="2gGTnd" />
       <concept id="4376090928935955021" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceDefinition" flags="ng" index="2gGTne" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
@@ -53,6 +52,7 @@
         <child id="5832150571255009879" name="targetFeature" index="OOehs" />
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
+      <concept id="3445538194673068544" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryInterfaceUsage" flags="ng" index="2QlAyV" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
@@ -644,7 +644,7 @@
             </node>
           </node>
         </node>
-        <node concept="2gGTnd" id="4WRUqFfVGd9" role="3w00ZY">
+        <node concept="2QlAyV" id="4WRUqFfVGd9" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="exchange" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
@@ -922,7 +922,7 @@
             </node>
           </node>
         </node>
-        <node concept="2gGTnd" id="4WRUqFfVGeB" role="3w00ZY">
+        <node concept="2QlAyV" id="4WRUqFfVGeB" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="exchange" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
@@ -1499,7 +1499,7 @@
             </node>
           </node>
         </node>
-        <node concept="2gGTnd" id="4WRUqFfVGhn" role="3w00ZY">
+        <node concept="2QlAyV" id="4WRUqFfVGhn" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="exchange" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />

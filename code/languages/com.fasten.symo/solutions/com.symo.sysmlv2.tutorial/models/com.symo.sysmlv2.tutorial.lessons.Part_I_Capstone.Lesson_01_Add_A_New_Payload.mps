@@ -2,7 +2,7 @@
 <model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -65,6 +65,7 @@
         <child id="5832150571255009879" name="targetFeature" index="OOehs" />
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
+      <concept id="3445538194673068542" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryConnectionUsage" flags="ng" index="2QlAH5" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
@@ -418,7 +419,14 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="QOfrm8z9v" role="3w00ZY">
+        <node concept="35c6Ng" id="QOfrm8z9k" role="66U85">
+          <node concept="AsIwX" id="QOfrm8z9l" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8zbA" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8z8$" resolve="Drone" />
+            </node>
+          </node>
+        </node>
+        <node concept="2QlAH5" id="QOfrm8z9v" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="videoLink" />
           <node concept="2uUmlD" id="QOfrm8z9p" role="2uUmly">
@@ -449,13 +457,6 @@
                   <ref role="AsIwW" node="QOfrm8z8x" resolve="videoIn" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="35c6Ng" id="QOfrm8z9k" role="66U85">
-          <node concept="AsIwX" id="QOfrm8z9l" role="2_tBl3">
-            <node concept="AsIwU" id="QOfrm8zbA" role="AsIwY">
-              <ref role="AsIwW" node="QOfrm8z8$" resolve="Drone" />
             </node>
           </node>
         </node>
@@ -826,7 +827,14 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="QOfrm8zb5" role="3w00ZY">
+        <node concept="35c6Ng" id="QOfrm8zaU" role="66U85">
+          <node concept="AsIwX" id="QOfrm8zaV" role="2_tBl3">
+            <node concept="AsIwU" id="QOfrm8zbZ" role="AsIwY">
+              <ref role="AsIwW" node="QOfrm8zas" resolve="Drone" />
+            </node>
+          </node>
+        </node>
+        <node concept="2QlAH5" id="QOfrm8zb5" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <property role="TrG5h" value="gimbalLink" />
           <node concept="2uUmlD" id="QOfrm8zaZ" role="2uUmly">
@@ -857,13 +865,6 @@
                   <ref role="AsIwW" node="QOfrm8zap" resolve="gimbalControl" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="35c6Ng" id="QOfrm8zaU" role="66U85">
-          <node concept="AsIwX" id="QOfrm8zaV" role="2_tBl3">
-            <node concept="AsIwU" id="QOfrm8zbZ" role="AsIwY">
-              <ref role="AsIwW" node="QOfrm8zas" resolve="Drone" />
             </node>
           </node>
         </node>

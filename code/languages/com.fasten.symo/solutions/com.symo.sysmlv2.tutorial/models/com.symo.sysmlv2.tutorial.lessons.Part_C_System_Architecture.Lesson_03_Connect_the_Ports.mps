@@ -2,7 +2,7 @@
 <model ref="r:1a1c8a6d-da0c-4eb7-8aac-11f080110708(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_03_Connect_the_Ports)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports />
   <registry>
@@ -54,6 +54,7 @@
         <child id="5832150571255009879" name="targetFeature" index="OOehs" />
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
+      <concept id="3445538194673068542" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryConnectionUsage" flags="ng" index="2QlAH5" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
@@ -217,7 +218,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="dFZSsh_dE4" role="3w00ZY">
+        <node concept="2QlAH5" id="dFZSsh_dE4" role="3w00ZY">
           <node concept="2uUmlD" id="dFZSsh_dE9" role="2uUmly">
             <property role="2uUgYw" value="true" />
             <node concept="2xFi1x" id="2XaKQ3Q9f1R" role="3fR_Pr">
@@ -402,7 +403,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="dFZSsh_dFb" role="3w00ZY">
+        <node concept="2QlAH5" id="dFZSsh_dFb" role="3w00ZY">
           <property role="TrG5h" value="telemetryLink" />
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="dFZSsh_dFg" role="2uUmly">
@@ -707,7 +708,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="dFZSsh_dGt" role="3w00ZY">
+        <node concept="2QlAH5" id="dFZSsh_dGt" role="3w00ZY">
           <node concept="2uUmlD" id="dFZSsh_dGy" role="2uUmly">
             <property role="2uUgYw" value="true" />
             <node concept="fooMJ" id="2XaKQ3Q9f2m" role="3fR_Pr">
@@ -734,7 +735,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="dFZSsh_dGB" role="3w00ZY">
+        <node concept="2QlAH5" id="dFZSsh_dGB" role="3w00ZY">
           <node concept="2uUmlD" id="dFZSsh_dGG" role="2uUmly">
             <property role="2uUgYw" value="true" />
             <node concept="fooMJ" id="2XaKQ3Q9f2y" role="3fR_Pr">
@@ -1186,7 +1187,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="dFZSsh_dIg" role="3w00ZY">
+        <node concept="2QlAH5" id="dFZSsh_dIg" role="3w00ZY">
           <property role="TrG5h" value="firstWeightLink" />
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4WRUqFfWH8H" role="2uUmly">
@@ -1222,7 +1223,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4WRUqFfWH8M" role="3w00ZY">
+        <node concept="2QlAH5" id="4WRUqFfWH8M" role="3w00ZY">
           <property role="TrG5h" value="secondWeightLink" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <property role="2uUmlw" value="true" />
