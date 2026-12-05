@@ -108,7 +108,9 @@ Chosen option: **2**.
   - `transitionFeatures`.
   The default `ISysMLv2Namespace.ownedMembers` now unwraps (`namedOwnedMembers(localMembers())`).
   `SysMLv2ElseBody` is a namespace that owns its `content`. The loop body's `content` joins
-  `SysMLv2LoopActionUsage.ownedFeatures`.
+  `SysMLv2LoopActionUsage.ownedFeatures`. (Since [ADR 0049](0049-contained-if-body-actions.md),
+  `SysMLv2ElseBody` is replaced by `SysMLv2IfBodyActionUsage`, and the if's `thenAction` joins
+  `SysMLv2IfActionUsage.ownedFeatures`.)
   - This supersedes [ADR 0014](0014-usage-owned-namespace-members.md)'s "connector ends do not acquire
     namespace membership".
   - It amends [ADR 0031](0031-contained-for-loop-variable-declarations.md): the loop variable is now

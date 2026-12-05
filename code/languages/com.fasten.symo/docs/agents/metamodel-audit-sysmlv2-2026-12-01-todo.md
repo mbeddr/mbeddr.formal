@@ -58,7 +58,8 @@ Node counts are from the audit snapshot and indicate migration cost.
 > - [x] Add a coverage guard: a test or checking rule that fails when a containment link able to hold named
 >   members is not covered by `ownedMembers()`. Mutation-check it. (ADR 0047,
 >   `testEveryMemberLinkGoesThroughTheProjections`.)
-> - [ ] Register each new wrapper or content link in the projection. The next candidates are D5, D12 and D13.
+> - [ ] Register each new wrapper or content link in the projection. The next candidates are D5 and D13
+>   (D12 done 2026-12-05: `thenAction` joins `SysMLv2IfActionUsage.ownedFeatures`, ADR 0049).
 > - [ ] Per-concept `content` lists (15 or more declaring concepts; moved here from D3 on 2026-12-04). They stay
 >   per concept as accepted flattening; the action item is covered by the projection items above.
 >
@@ -628,14 +629,24 @@ Node counts are from the audit snapshot and indicate migration cost.
       importer reads the `~` of typing 0 for every typing (`all.get(0)` instead of `all.get(i)`). Under it, this
       test and `_270.testMultipleTypingRoundtrip` fail.
   - Still open: `ConjugatedPortDefinition` as its own element (category A).
-- [ ] **D12 — `SysMLv2IfActionUsage` flattens its bodies.**
-  - The then-body is the if-node's own inherited `content`.
-  - The else branch is `SysMLv2ElseBody`, a `BaseConcept` and not an ActionUsage.
-  - `condition` is [0..1].
+- [x] **D12 — `SysMLv2IfActionUsage` flattens its bodies.** Done 2026-12-05,
+  [ADR 0049](../adr/0049-contained-if-body-actions.md).
+  - ~~The then-body is the if-node's own inherited `content`.~~
+  - ~~The else branch is `SysMLv2ElseBody`, a `BaseConcept` and not an ActionUsage.~~
+  - ~~`condition` is [0..1].~~
   - Spec: `ifArgument [1]`, plus `thenAction` and `elseAction : ActionUsage` owned via ParameterMemberships
     (8.3.17.10, grammar rule `IfNode`).
-  - `LoopActionUsage.bodyAction` already does this correctly
-    ([ADR 0032](../adr/0032-contained-loop-body-actions.md)).
+  - Fix, mirroring the loop body ([ADR 0032](../adr/0032-contained-loop-body-actions.md)):
+    - new `SysMLv2IfBodyActionUsage` (an ActionUsage and an `ISysMLv2IfElseBranch`, with `isExplicitAction`);
+    - `SysMLv2IfActionUsage.condition [1]`, `thenAction : SysMLv2IfBodyActionUsage [1]`;
+    - `elseBranch` holds an if body or a nested if;
+    - `SysMLv2ElseBody` deleted;
+    - `ownedFeatures()` returns `thenAction` + `content`; `elseBranch` was already a `HeaderMembers` link;
+    - importer: `importIfBodyAction`; named bodies are no longer rejected.
+  - No migration and no language-version bump (still 29): there were no persisted `if` or `ElseBody` nodes.
+  - Tests: `_431_IfBodyActionScope` (scopes), `_165_IfBodyActionContracts` (importer round trips).
+    - Mutant `ownedFeatures` without `thenAction`: `_431.testNamedBodiesAreOwnedByTheIf` and `_260` fail.
+    - Mutant importer without `isExplicitAction`: `_165.testExplicitAnonymousAndEmptyBodies` fails.
 - [ ] **D13 — Metadata body features are not usages.**
   - `SysMLv2MetadataValue` (feature + value + nested `entries`; 58 nodes) stands in for the spec's
     `MetadataBodyUsage : ReferenceUsage`, with redefinition and FeatureValue (8.2.2.27).

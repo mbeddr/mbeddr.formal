@@ -1628,6 +1628,9 @@ discussion. Each item says which lesson is blocked or affected.
     - the then-body in the inherited `content`;
     - `elseBranch : ISysMLv2IfElseBranch 0..1`, which is either a `SysMLv2ElseBody` (`{ … }`) or another
       `SysMLv2IfActionUsage` (`else if`).
+    - **Superseded 2026-12-05 by [ADR 0049](../adr/0049-contained-if-body-actions.md) (audit D12):** the
+      bodies are now `SysMLv2IfBodyActionUsage` nodes in `thenAction` / `elseBranch`, `condition` is [1],
+      `SysMLv2ElseBody` is gone, and named bodies are imported instead of rejected.
   - Importer: `SysMLv2ImportBehavior.importControlNode` / `importIfNode`, dispatched from
     `importActionNodeMember`. Explicitly rejected:
     - a control-node prefix (`individual`, portion kind, `#metadata`) and specialization on a control node;
