@@ -138,6 +138,12 @@ Track progress there, not here.
   spec-correct, but it makes completion noisier than before. Decide whether completion should rank the metadata
   definition's own features first.
 
+### Follow-ups from D14, prefix metadata ([ADR 0051](../adr/0051-prefix-metadata-is-a-metadata-usage.md), 2026-12-05)
+
+- [ ] **Deduplicate prefix-metadata printing in the owner textgens.** About 80 owner textgens each print
+  `prefixMetadata` themselves. Move this into one shared textgen component or helper, then check that the round
+  trips stay green (TM importer smoke and existing). Kept out of D14 on purpose.
+
 ## Add checking rules for known `com.symo.plantuml` generated-syntax gaps
 
 A model passing all MPS-side checks should generate syntactically correct PlantUML. Two confirmed

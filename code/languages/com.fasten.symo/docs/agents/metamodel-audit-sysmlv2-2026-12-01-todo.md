@@ -665,9 +665,19 @@ Node counts are from the audit snapshot and indicate migration cost.
   - Migration `MetadataValueToBodyUsage` (language version 29 → 30): 58 nodes migrated.
   - Tests: `_510_MetadataBodyRedefinitionScope` (scopes), two keyword round trips in `_020_MetadataGapsTest`.
     - Mutant `effectiveValue` reads `redefines` instead of `value`: `_175_MetadataFilterSemantics` fails.
-- [ ] **D14 — Prefix metadata is a separate concept.**
-  - `SysMLv2PrefixMetadata` (23 nodes) is not a MetadataUsage.
+- [x] **D14 — Prefix metadata is a separate concept.** Done 2026-12-05,
+  [ADR 0051](../adr/0051-prefix-metadata-is-a-metadata-usage.md).
+  - ~~`SysMLv2PrefixMetadata` (23 nodes) is not a MetadataUsage.~~
   - Spec: `PrefixMetadataUsage : MetadataUsage`.
+  - Fix:
+    - new `SysMLv2PrefixMetadataUsage extends SysMLv2MetadataUsage`; the type is the inherited `types`;
+    - `prefixMetadata` is in `HeaderMembers.LINKS`, so it goes through the `ownedMembers()` projection;
+    - the `#X` special cases in the behavior and the duplicate typesystem rule are gone.
+  - Migration `PrefixMetadataToPrefixMetadataUsage` (language version 30 → 31): 26 nodes migrated, ids kept.
+  - Tests: `_175_MetadataFilterSemantics.testPrefixMetadataUsage` (importer smoke).
+    - Mutant `annotations()` skips prefix usages: `testPrefixMetadataUsage` fails.
+    - Mutant `prefixMetadata` missing from `HeaderMembers.LINKS`: `_260` fails.
+  - Follow-up: deduplicate the prefix-metadata printing in the owner textgens (see `TODO.md`).
 - [ ] **D15 — FeatureValue relationship flattened onto usages.**
   - The usage holds `value` + `isDefaultValue` + `isInitialValue`.
   - Spec: `FeatureValue : OwningMembership {isDefault, isInitial, value}`.

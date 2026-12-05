@@ -12,6 +12,18 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `FIND_USAGES` on a checking-rule root misses the tests that point into it (2026-12-05)
+
+- **Symptom.** Before deleting the rule `check_SysMLv2PrefixMetadata_applicability`, `FIND_USAGES` on the rule root
+  returned no test references. After the delete, two `has error` annotations in `_340_MetadataApplicability` were
+  dangling. They showed up only later, as "Unresolved reference" entries in a migration pre-check.
+- **Cause.** A precise `has error` points at the rule's inner `ReportErrorStatement` (`errorRef` →
+  `ReportErrorStatementReference.declaration`), not at the rule root. Find usages of a node does not include
+  references to its descendants.
+- **Fix.** Before deleting or replacing a rule, run `FIND_USAGES` on each of its `error`/`warning` statements too, and
+  retarget those references first. If the rule is replaced by an inherited one with the same message, point them at
+  the surviving rule's statement.
+
 ## `parse_java_and_insert` cannot replace a whole class root (2026-12-05)
 
 - **Symptom.** `parse_java_and_insert` with `featureKind: CLASS` and `insert: {"mode":"replace","targetRef":<class root>}`
