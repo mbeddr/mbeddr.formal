@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="32" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem" version="5" />
@@ -22205,6 +22205,44 @@
             </node>
           </node>
         </node>
+        <node concept="3cpWs8" id="swsL8vhC2t" role="3cqZAp">
+          <node concept="3cpWsn" id="swsL8vhC2u" role="3cpWs9">
+            <property role="TrG5h" value="payload" />
+            <property role="2Lvdk3" value="payload" />
+            <node concept="2ShNRf" id="swsL8vhC2v" role="33vP2m">
+              <node concept="3zrR0B" id="swsL8vhC2w" role="2ShVmc">
+                <node concept="3Tqbb2" id="swsL8vhC2x" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:swsL8t0nIU" resolve="SysMLv2PayloadFeature" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="swsL8vhC2y" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:swsL8t0nIU" resolve="SysMLv2PayloadFeature" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="swsL8vhC2z" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8vhC2$" role="3clFbG">
+            <node concept="2OqwBi" id="swsL8vhC2_" role="2Oq$k0">
+              <node concept="1PxgMI" id="swsL8vhC2A" role="2Oq$k0">
+                <node concept="37vLTw" id="swsL8vhC2B" role="1m5AlR">
+                  <ref role="3cqZAo" node="swsL8vhC2u" resolve="payload" />
+                </node>
+                <node concept="chp4Y" id="swsL8vhC2C" role="3oSUPX">
+                  <ref role="cht4Q" to="5rf1:swsL8t0nIU" resolve="SysMLv2PayloadFeature" />
+                </node>
+              </node>
+              <node concept="3Tsc0h" id="swsL8vhC2D" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:5wFVtxwZ4u1" resolve="types" />
+              </node>
+            </node>
+            <node concept="TSZUe" id="swsL8vhC2E" role="2OqNvi">
+              <node concept="37vLTw" id="swsL8vhC2F" role="25WWJ7">
+                <ref role="3cqZAo" node="5Z2_GkPeyD6" resolve="payloadTyping" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="5Z2_GkPeyDK" role="3cqZAp">
           <node concept="37vLTI" id="5Z2_GkPeyDL" role="3clFbG">
             <node concept="2OqwBi" id="5Z2_GkPeyDM" role="37vLTJ">
@@ -22221,7 +22259,7 @@
               </node>
             </node>
             <node concept="37vLTw" id="5Z2_GkPeyDR" role="37vLTx">
-              <ref role="3cqZAo" node="5Z2_GkPeyD6" resolve="payloadTyping" />
+              <ref role="3cqZAo" node="swsL8vhC2u" resolve="payload" />
             </node>
           </node>
         </node>

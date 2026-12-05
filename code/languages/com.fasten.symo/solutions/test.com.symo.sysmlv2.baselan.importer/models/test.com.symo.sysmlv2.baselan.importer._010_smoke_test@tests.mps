@@ -8,7 +8,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="31" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="32" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
@@ -401,6 +401,7 @@
       <concept id="4690398249177261840" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceDefinition" flags="ng" index="oh8db">
         <child id="4690398249177261842" name="content" index="oh8d9" />
       </concept>
+      <concept id="513536879153478586" name="com.symo.sysmlv2.baselan.structure.SysMLv2PayloadFeature" flags="ng" index="q8gyC" />
       <concept id="1765159472008469072" name="com.symo.sysmlv2.baselan.structure.SysMLv2BodyExpression" flags="ng" index="sx05w">
         <child id="1765159472008470093" name="body" index="sx0lX" />
       </concept>
@@ -22618,10 +22619,12 @@
                   </node>
                 </node>
               </node>
-              <node concept="35c6Ng" id="5PKUUe1v7z8" role="2hSLRG">
-                <node concept="AsIwX" id="5PKUUe1v7z9" role="2_tBl3">
-                  <node concept="AsIwU" id="5PKUUe1v7za" role="AsIwY">
-                    <ref role="AsIwW" node="5PKUUe1v7yG" resolve="Fuel" />
+              <node concept="q8gyC" id="swsL8uzRS3" role="2hSLRG">
+                <node concept="35c6Ng" id="5PKUUe1v7z8" role="SPUDp">
+                  <node concept="AsIwX" id="5PKUUe1v7z9" role="2_tBl3">
+                    <node concept="AsIwU" id="5PKUUe1v7za" role="AsIwY">
+                      <ref role="AsIwW" node="5PKUUe1v7yG" resolve="Fuel" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -22663,10 +22666,12 @@
                   </node>
                 </node>
               </node>
-              <node concept="35c6Ng" id="5PKUUe1v7zm" role="2hSLRG">
-                <node concept="AsIwX" id="5PKUUe1v7zn" role="2_tBl3">
-                  <node concept="AsIwU" id="5PKUUe1v7zo" role="AsIwY">
-                    <ref role="AsIwW" node="5PKUUe1v7yG" resolve="Fuel" />
+              <node concept="q8gyC" id="swsL8uzRS4" role="2hSLRG">
+                <node concept="35c6Ng" id="5PKUUe1v7zm" role="SPUDp">
+                  <node concept="AsIwX" id="5PKUUe1v7zn" role="2_tBl3">
+                    <node concept="AsIwU" id="5PKUUe1v7zo" role="AsIwY">
+                      <ref role="AsIwW" node="5PKUUe1v7yG" resolve="Fuel" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -23379,6 +23384,36 @@
             </node>
             <node concept="Xl_RD" id="44cY$cCuaP$" role="37vLTx">
               <property role="Xl_RC" value="    succession flow handOver : FuelFlow of Fuel from tank.fuelOut to engine.fuelIn;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="swsL8vpuqM" role="3cqZAp">
+          <node concept="d57v9" id="swsL8vpuqN" role="3clFbG">
+            <node concept="37vLTw" id="swsL8vpuqO" role="37vLTJ">
+              <ref role="3cqZAo" node="5PKUUe1v7_o" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="swsL8vpuqP" role="37vLTx">
+              <property role="Xl_RC" value="    flow of fuel : Fuel[1] from tank.fuelOut to engine.fuelIn;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="swsL8vpuqI" role="3cqZAp">
+          <node concept="d57v9" id="swsL8vpuqJ" role="3clFbG">
+            <node concept="37vLTw" id="swsL8vpuqK" role="37vLTJ">
+              <ref role="3cqZAo" node="5PKUUe1v7_o" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="swsL8vpuqL" role="37vLTx">
+              <property role="Xl_RC" value="    flow of Fuel[1] from tank.fuelOut to engine.fuelIn;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="swsL8vputa" role="3cqZAp">
+          <node concept="d57v9" id="swsL8vputb" role="3clFbG">
+            <node concept="37vLTw" id="swsL8vputc" role="37vLTJ">
+              <ref role="3cqZAo" node="5PKUUe1v7_o" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="swsL8vputd" role="37vLTx">
+              <property role="Xl_RC" value="    message ping of sig : Fuel from tank to engine;\n" />
             </node>
           </node>
         </node>
