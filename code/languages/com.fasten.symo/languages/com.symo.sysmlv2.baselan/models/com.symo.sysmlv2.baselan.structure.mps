@@ -2759,14 +2759,22 @@
     <property role="EcuMT" value="7511367916003627995" />
     <property role="TrG5h" value="SysMLv2IfActionUsage" />
     <property role="34LRSv" value="if" />
-    <property role="R4oN_" value="[action name] if condition { then body } [else { ... } | else if ...]; the then body is the inherited content (spec: IfActionUsage)" />
+    <property role="R4oN_" value="[action name] if condition then-body [else else-body | else if ...] (spec: IfActionUsage)" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="6wXJlaqEpfu" role="1TKVEi">
       <property role="IQ2ns" value="7511367916003627998" />
       <property role="20kJfa" value="condition" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="1TJgyj" id="36pb41zIzmm" role="1TKVEi">
+      <property role="IQ2ns" value="3573936434357876118" />
+      <property role="20kJfa" value="thenAction" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="36pb41zIyZf" resolve="SysMLv2IfBodyActionUsage" />
     </node>
     <node concept="1TJgyj" id="6wXJlaqEpfv" role="1TKVEi">
       <property role="IQ2ns" value="7511367916003627999" />
@@ -2781,31 +2789,10 @@
       <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
     </node>
   </node>
-  <node concept="1TIwiD" id="6wXJlaqEpfs">
-    <property role="EcuMT" value="7511367916003627996" />
-    <property role="TrG5h" value="SysMLv2ElseBody" />
-    <property role="34LRSv" value="{" />
-    <property role="R4oN_" value="else { ... }: the else action body of an if action (spec: the elseAction parameter)" />
-    <property role="3GE5qa" value="behavior" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="6wXJlaqEpfx" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916003628001" />
-      <property role="20kJfa" value="content" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
-    </node>
-    <node concept="PrWs8" id="6wXJlaqEpfy" role="PzmwI">
-      <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
-    </node>
-    <node concept="PrWs8" id="3aEYHDfngwl" role="PzmwI">
-      <ref role="PrY4T" node="4N4m7hrYNgN" resolve="ISysMLv2Namespace" />
-    </node>
-  </node>
   <node concept="PlHQZ" id="6wXJlaqEpft">
     <property role="EcuMT" value="7511367916003627997" />
     <property role="TrG5h" value="ISysMLv2IfElseBranch" />
-    <property role="R4oN_" value="what may follow else in an if action: an else body or a nested if action (spec: IfActionUsage.elseAction)" />
+    <property role="R4oN_" value="what may follow else in an if action: an if body action or a nested if action (spec: IfActionUsage.elseAction)" />
     <property role="3GE5qa" value="behavior" />
   </node>
   <node concept="1TIwiD" id="6wXJlasYBQD">
@@ -3832,6 +3819,24 @@
       <property role="20kJfa" value="result" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="36pb41zIyZf">
+    <property role="EcuMT" value="3573936434357874639" />
+    <property role="TrG5h" value="SysMLv2IfBodyActionUsage" />
+    <property role="R4oN_" value="Then or else action body of an if action; braces are mandatory, even for an empty body (spec: IfActionUsage.thenAction / elseAction)." />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
+    <node concept="1TJgyi" id="36pb41zIyZg" role="1TKVEl">
+      <property role="IQ2nx" value="3573936434357874640" />
+      <property role="TrG5h" value="isExplicitAction" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="36pb41zIyZh" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
+    <node concept="PrWs8" id="36pb41zIziY" role="PzmwI">
+      <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
     </node>
   </node>
 </model>

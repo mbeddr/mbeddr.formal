@@ -354,6 +354,7 @@
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
       </concept>
+      <concept id="3573936434357874639" name="com.symo.sysmlv2.baselan.structure.SysMLv2IfBodyActionUsage" flags="ng" index="1i8Kef" />
       <concept id="15429407285242330" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedCalcRef" flags="ng" index="3koz$G">
         <child id="15429407285242332" name="qualifiedName" index="3koz$E" />
         <child id="15429407285242333" name="arguments" index="3koz$F" />
@@ -412,6 +413,11 @@
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
+      </concept>
+      <concept id="7511367916003627995" name="com.symo.sysmlv2.baselan.structure.SysMLv2IfActionUsage" flags="ng" index="3M_2U9">
+        <child id="3573936434357876118" name="thenAction" index="1i8LBm" />
+        <child id="7511367916003627998" name="condition" index="3M_2Uc" />
+        <child id="7511367916003627999" name="elseBranch" index="3M_2Ud" />
       </concept>
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
@@ -48825,6 +48831,460 @@
             <node concept="3JPx81" id="1AFN7wk3Sda" role="2OqNvi">
               <node concept="3xONca" id="1AFN7wk3Sdb" role="25WWJ7">
                 <ref role="3xOPvv" node="1AFN7wk3Skx" resolve="enclosing" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="swsL8oShoe">
+    <property role="3DII0k" value="2hh8MJdVwqU/read" />
+    <property role="TrG5h" value="_431_IfBodyActionScope" />
+    <node concept="1qefOq" id="swsL8oShof" role="1SKRRt">
+      <node concept="2h0jOr" id="swsL8oShog" role="1qenE9">
+        <property role="TrG5h" value="IfBodyScopes" />
+        <node concept="3Z9vzX" id="swsL8oShoh" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="66U8D" id="swsL8oShoi" role="3Z9vGx">
+            <property role="TrG5h" value="Decide" />
+            <node concept="35c6Nh" id="swsL8oShoj" role="66U86">
+              <property role="TrG5h" value="enabled" />
+              <node concept="3xLA65" id="swsL8oShok" role="lGtFl">
+                <property role="TrG5h" value="enabled" />
+              </node>
+            </node>
+            <node concept="3M_2U9" id="swsL8oShol" role="66U86">
+              <property role="TrG5h" value="choose" />
+              <node concept="8d1xg" id="swsL8oShon" role="3M_2Uc">
+                <node concept="fooMJ" id="swsL8oShoo" role="OOehQ">
+                  <node concept="AsIwX" id="swsL8oShos" role="fooMH">
+                    <node concept="AsIwU" id="swsL8oShot" role="AsIwY">
+                      <ref role="AsIwW" node="swsL8oShoj" resolve="enabled" />
+                      <node concept="3xLA65" id="swsL8oShou" role="lGtFl">
+                        <property role="TrG5h" value="ifHeaderSegment" />
+                      </node>
+                    </node>
+                    <node concept="3xLA65" id="swsL8oShov" role="lGtFl">
+                      <property role="TrG5h" value="ifHeaderName" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1i8Kef" id="swsL8oShow" role="1i8LBm">
+                <property role="TrG5h" value="thenBody" />
+                <node concept="35c6Nh" id="swsL8oShox" role="SPUDq">
+                  <property role="TrG5h" value="thenLocal" />
+                  <node concept="3xLA65" id="swsL8oShoy" role="lGtFl">
+                    <property role="TrG5h" value="thenLocal" />
+                  </node>
+                </node>
+                <node concept="35c6Nh" id="swsL8oShoz" role="SPUDq">
+                  <property role="TrG5h" value="picked" />
+                  <node concept="8d1xg" id="swsL8oSho$" role="7Qp9p">
+                    <node concept="fooMJ" id="swsL8oSho_" role="OOehQ">
+                      <node concept="AsIwX" id="swsL8oShoD" role="fooMH">
+                        <node concept="AsIwU" id="swsL8oShoE" role="AsIwY">
+                          <ref role="AsIwW" node="swsL8oShox" resolve="thenLocal" />
+                          <node concept="3xLA65" id="swsL8oShoF" role="lGtFl">
+                            <property role="TrG5h" value="thenRefSegment" />
+                          </node>
+                        </node>
+                        <node concept="3xLA65" id="swsL8oShoG" role="lGtFl">
+                          <property role="TrG5h" value="thenRefName" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3xLA65" id="swsL8oShoH" role="lGtFl">
+                  <property role="TrG5h" value="thenBody" />
+                </node>
+              </node>
+              <node concept="1i8Kef" id="swsL8oShoI" role="3M_2Ud">
+                <property role="TrG5h" value="elseBody" />
+                <node concept="35c6Nh" id="swsL8oShoJ" role="SPUDq">
+                  <property role="TrG5h" value="elseLocal" />
+                  <node concept="3xLA65" id="swsL8oShoK" role="lGtFl">
+                    <property role="TrG5h" value="elseLocal" />
+                  </node>
+                </node>
+                <node concept="35c6Nh" id="swsL8oShoL" role="SPUDq">
+                  <property role="TrG5h" value="other" />
+                  <node concept="8d1xg" id="swsL8oShoM" role="7Qp9p">
+                    <node concept="fooMJ" id="swsL8oShoN" role="OOehQ">
+                      <node concept="AsIwX" id="swsL8oShoR" role="fooMH">
+                        <node concept="AsIwU" id="swsL8oShoS" role="AsIwY">
+                          <ref role="AsIwW" node="swsL8oShoJ" resolve="elseLocal" />
+                          <node concept="3xLA65" id="swsL8oShoT" role="lGtFl">
+                            <property role="TrG5h" value="elseRefSegment" />
+                          </node>
+                        </node>
+                        <node concept="3xLA65" id="swsL8oShoU" role="lGtFl">
+                          <property role="TrG5h" value="elseRefName" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3xLA65" id="swsL8oShoV" role="lGtFl">
+                  <property role="TrG5h" value="elseBody" />
+                </node>
+              </node>
+            </node>
+            <node concept="35c6Nh" id="swsL8oShoW" role="66U86">
+              <property role="TrG5h" value="after" />
+              <node concept="8d1xg" id="swsL8oShoX" role="7Qp9p">
+                <node concept="fooMJ" id="swsL8oShoY" role="OOehQ">
+                  <node concept="AsIwX" id="swsL8oShp2" role="fooMH">
+                    <node concept="AsIwU" id="swsL8oShp3" role="AsIwY">
+                      <ref role="AsIwW" node="swsL8oShoj" resolve="enabled" />
+                      <node concept="3xLA65" id="swsL8oShp4" role="lGtFl">
+                        <property role="TrG5h" value="afterSegment" />
+                      </node>
+                    </node>
+                    <node concept="3xLA65" id="swsL8oShp5" role="lGtFl">
+                      <property role="TrG5h" value="afterName" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="swsL8oSi8q" role="1SL9yI">
+      <property role="TrG5h" value="testThenBodyHasItsOwnScope" />
+      <node concept="3cqZAl" id="swsL8oSi8s" role="3clF45" />
+      <node concept="3clFbS" id="swsL8oSi8t" role="3clF47">
+        <node concept="3vwNmj" id="swsL8oSi8u" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSi8v" role="3vwVQn">
+            <node concept="2OqwBi" id="swsL8oSi8w" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSi8x" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSi8y" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShov" resolve="ifHeaderName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSi8z" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSi8$" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSi8_" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShou" resolve="ifHeaderSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSi8A" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSi8B" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSi8C" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSi8D" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShok" resolve="enabled" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="swsL8oSi8E" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSi8F" role="3vFALc">
+            <node concept="2OqwBi" id="swsL8oSi8G" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSi8H" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSi8I" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShov" resolve="ifHeaderName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSi8J" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSi8K" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSi8L" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShou" resolve="ifHeaderSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSi8M" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSi8N" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSi8O" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSi8P" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoy" resolve="thenLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="swsL8oSi8Q" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSi8R" role="3vwVQn">
+            <node concept="2OqwBi" id="swsL8oSi8S" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSi8T" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSi8U" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShoG" resolve="thenRefName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSi8V" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSi8W" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSi8X" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShoF" resolve="thenRefSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSi8Y" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSi8Z" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSi90" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSi91" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoy" resolve="thenLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="swsL8oSi92" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSi93" role="3vFALc">
+            <node concept="2OqwBi" id="swsL8oSi94" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSi95" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSi96" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShoU" resolve="elseRefName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSi97" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSi98" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSi99" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShoT" resolve="elseRefSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSi9a" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSi9b" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSi9c" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSi9d" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoy" resolve="thenLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="swsL8oSi9e" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSi9f" role="3vFALc">
+            <node concept="2OqwBi" id="swsL8oSi9g" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSi9h" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSi9i" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShp5" resolve="afterName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSi9j" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSi9k" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSi9l" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShp4" resolve="afterSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSi9m" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSi9n" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSi9o" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSi9p" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoy" resolve="thenLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="swsL8oSidO" role="1SL9yI">
+      <property role="TrG5h" value="testElseBodyHasItsOwnScope" />
+      <node concept="3cqZAl" id="swsL8oSidQ" role="3clF45" />
+      <node concept="3clFbS" id="swsL8oSidR" role="3clF47">
+        <node concept="3vFxKo" id="swsL8oSidS" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSidT" role="3vFALc">
+            <node concept="2OqwBi" id="swsL8oSidU" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSidV" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSidW" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShov" resolve="ifHeaderName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSidX" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSidY" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSidZ" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShou" resolve="ifHeaderSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSie0" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSie1" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSie2" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSie3" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoK" resolve="elseLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="swsL8oSie4" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSie5" role="3vwVQn">
+            <node concept="2OqwBi" id="swsL8oSie6" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSie7" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSie8" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShoU" resolve="elseRefName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSie9" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSiea" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSieb" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShoT" resolve="elseRefSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSiec" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSied" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSiee" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSief" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoK" resolve="elseLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="swsL8oSieg" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSieh" role="3vFALc">
+            <node concept="2OqwBi" id="swsL8oSiei" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSiej" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSiek" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShoG" resolve="thenRefName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSiel" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSiem" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSien" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShoF" resolve="thenRefSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSieo" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSiep" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSieq" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSier" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoK" resolve="elseLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="swsL8oSies" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSiet" role="3vFALc">
+            <node concept="2OqwBi" id="swsL8oSieu" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSiev" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSiew" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShp5" resolve="afterName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSiex" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSiey" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSiez" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShp4" resolve="afterSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSie$" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSie_" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSieA" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSieB" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoK" resolve="elseLocal" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="swsL8oSihw" role="1SL9yI">
+      <property role="TrG5h" value="testNamedBodiesAreOwnedByTheIf" />
+      <node concept="3cqZAl" id="swsL8oSihy" role="3clF45" />
+      <node concept="3clFbS" id="swsL8oSihz" role="3clF47">
+        <node concept="3vwNmj" id="swsL8oSih$" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSih_" role="3vwVQn">
+            <node concept="2OqwBi" id="swsL8oSihA" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSihB" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSihC" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShov" resolve="ifHeaderName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSihD" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSihE" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSihF" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShou" resolve="ifHeaderSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSihG" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSihH" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSihI" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSihJ" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoH" resolve="thenBody" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="swsL8oSihK" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8oSihL" role="3vwVQn">
+            <node concept="2OqwBi" id="swsL8oSihM" role="2Oq$k0">
+              <node concept="2OqwBi" id="swsL8oSihN" role="2Oq$k0">
+                <node concept="3xONca" id="swsL8oSihO" role="2Oq$k0">
+                  <ref role="3xOPvv" node="swsL8oShov" resolve="ifHeaderName" />
+                </node>
+                <node concept="3zqWPK" id="swsL8oSihP" role="2OqNvi">
+                  <ref role="37wK5l" to="tpcu:52_Geb4QDV$" resolve="getScope" />
+                  <node concept="35c_gC" id="swsL8oSihQ" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+                  </node>
+                  <node concept="3xONca" id="swsL8oSihR" role="37wK5m">
+                    <ref role="3xOPvv" node="swsL8oShou" resolve="ifHeaderSegment" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="swsL8oSihS" role="2OqNvi">
+                <ref role="37wK5l" to="o8zo:3fifI_xCtP7" resolve="getAvailableElements" />
+                <node concept="10Nm6u" id="swsL8oSihT" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="3JPx81" id="swsL8oSihU" role="2OqNvi">
+              <node concept="3xONca" id="swsL8oSihV" role="25WWJ7">
+                <ref role="3xOPvv" node="swsL8oShoV" resolve="elseBody" />
               </node>
             </node>
           </node>
