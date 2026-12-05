@@ -446,7 +446,15 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Fix direction:** make them subconcepts of `SysMLv2TransitionUsage`/`SuccessionUsage` (as Usages). Put
   `then` and entry transitions as siblings in the owner's body.
 
-### [ ] D6 — [4] Flow family distorted: invented `MessageUsage`, `SuccessionFlowUsage` merged into a flag, payload as a type reference
+### [x] D6 — [4] Flow family distorted: invented `MessageUsage`, `SuccessionFlowUsage` merged into a flag, payload as a type reference
+
+> **Closed 2026-12-05 ([ADR 0052](../adr/0052-messages-and-succession-flows-are-flow-usages-with-owned-payloads.md)).**
+> - `SysMLv2MessageUsage` extends `SysMLv2FlowUsage` (keyword `message`). The port-direction/payload check skips it.
+> - New `SysMLv2SuccessionFlowUsage extends SysMLv2FlowUsage`; `isSuccession` is removed.
+> - `FlowUsage.payload` is an owned `SysMLv2PayloadFeature` (name, typings, multiplicity), listed in `HeaderMembers.LINKS`.
+> - Migration 31 → 32 (`MessagesAndSuccessionFlowsAndPayloadFeatures`).
+> - Still open: message ends as `EventOccurrenceUsage` members (see "Message source/target events" below), and
+>   `isAll` (U3).
 
 - **MPS:**
   - `SysMLv2MessageUsage` extends `OccurrenceUsage` (via `BodiedUsage` until D26). Verified via GET_ALL_SUPERCONCEPTS:
@@ -802,7 +810,7 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Connections/interfaces/allocations:**
   - [ ] `allocate` ends on AllocationUsage.
   - [ ] Flow-end FlowFeature redefinitions.
-  - [ ] Message source/target events (blocked by D6).
+  - [ ] Message source/target events (unblocked: D6 closed 2026-12-05, a message is now a `FlowUsage`).
 - **Actions/states:**
   - [ ] `ViewRenderingMembership` / `render`.
   - [ ] Bodies on control nodes and on `first`/`then` items.

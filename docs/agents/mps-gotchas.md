@@ -12,6 +12,21 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `parse_java_and_insert` method replace: imports rejected, new ids, inline only; re-parenting keeps interfaces (2026-12-05)
+
+- **Imports.** With `featureKind: METHOD` or `CLASS_CONTENT`, a leading `import …;` line is a parse error. Only
+  `CLASS` accepts imports. Write fully qualified names in the method text instead (see the 2026-11-27 entry).
+- **Replace changes ids.** `insert: {"mode":"replace","targetRef":<method>}` builds a new method node. Static calls
+  to it from other roots (`StaticMethodCall.baseMethodDeclaration`) now point at a deleted node and the make fails.
+  Run `alter_nodes FIX_REFERENCES` on each calling root (find them with `FIND_USAGES` on the method *before* the
+  replace), or repoint them with one batched `update_node SET REFERENCE`.
+- **Inline only.** Unlike the `childJson` of `update_node`, the parameters of `parse_java_and_insert` cannot be a
+  file path. Generate the JSON in a scratch file if it is long, but pass its content inline.
+- **Re-parenting a concept keeps its interfaces.** Changing a concept's `extends` (here `MessageUsage` from
+  `OccurrenceUsage` to `FlowUsage`) leaves its `implements` list as it was. Interfaces the new superconcept already
+  brings become redundant, and an interface only the old position needed (e.g. a body-content slot) keeps admitting
+  the concept where the new superconcept would not. Review the `implements` list after every re-parent.
+
 ## `FIND_USAGES` on a checking-rule root misses the tests that point into it (2026-12-05)
 
 - **Symptom.** Before deleting the rule `check_SysMLv2PrefixMetadata_applicability`, `FIND_USAGES` on the rule root
