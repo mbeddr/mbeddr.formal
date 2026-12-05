@@ -2,7 +2,7 @@
 <model ref="r:9e97a9ea-e0b7-435c-a36d-33648a6207f8(com.symo.sysmlv2.tutorial.lessons.Part_B_Requirements.Lesson_03_Break_it_Down)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="32" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -30,8 +30,7 @@
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
       <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
-        <child id="717440187291777390" name="source" index="2uUmly" />
-        <child id="717440187291777391" name="target" index="2uUmlz" />
+        <child id="717440187291777390" name="connectorEnds" index="2uUmly" />
       </concept>
       <concept id="1765159472090100744" name="com.symo.sysmlv2.baselan.structure.SysMLv2DivideExpression" flags="ng" index="hDUWS" />
       <concept id="6565018810687231263" name="com.symo.sysmlv2.baselan.structure.SysMLv2AndExpression" flags="ng" index="hRFjc" />
@@ -53,7 +52,6 @@
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
-        <child id="4117158836746483848" name="extraEnds" index="350mUH" />
       </concept>
       <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
@@ -81,6 +79,7 @@
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="284754763101489729" name="isReference" index="35c6MN" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
         <child id="7140692429575677858" name="subsets" index="3wdj9c" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
@@ -94,9 +93,6 @@
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="4527860999823451880" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Member" flags="ngI" index="3815tY">
         <property id="4527860999823451881" name="visibility" index="3815tZ" />
-      </concept>
-      <concept id="8400219579968936529" name="com.symo.sysmlv2.baselan.structure.SysMLv2ChainEnd" flags="ng" index="3nLW_y">
-        <child id="3407750889245047224" name="reference" index="3rczFo" />
       </concept>
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
         <child id="8930763252716192330" name="content" index="8GFem" />
@@ -1283,7 +1279,8 @@
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="cargoDerivation" />
         <node concept="2uUmlD" id="VFfRMbEUuV" role="2uUmly">
-          <node concept="fooMJ" id="VFfRMbEUuW" role="3rczFo">
+          <property role="2uUgYw" value="true" />
+          <node concept="fooMJ" id="VFfRMbEUuW" role="3fR_Pr">
             <node concept="AsIwX" id="VFfRMbEUv0" role="fooMH">
               <node concept="AsIwU" id="VFfRMbEUv1" role="AsIwY">
                 <ref role="AsIwW" node="1GUTkSopKxa" resolve="cargoReq" />
@@ -1291,8 +1288,16 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlD" id="VFfRMbEUv2" role="2uUmlz">
-          <node concept="2xFi1x" id="VFfRMbEUv3" role="3rczFo">
+        <node concept="35c6Ng" id="VFfRMbEUuS" role="SPUDp">
+          <node concept="AsIwX" id="VFfRMbEUuT" role="2_tBl3">
+            <node concept="AsIwU" id="VFfRMbEUuU" role="AsIwY">
+              <ref role="AsIwW" node="VFfRMbEUuh" resolve="CargoDerivation" />
+            </node>
+          </node>
+        </node>
+        <node concept="2uUmlD" id="VFfRMbEUv2" role="2uUmly">
+          <property role="2uUgYw" value="true" />
+          <node concept="2xFi1x" id="VFfRMbEUv3" role="3fR_Pr">
             <node concept="AsIwX" id="VFfRMbEUv4" role="2xFi1w">
               <node concept="AsIwU" id="VFfRMbEUv5" role="AsIwY">
                 <ref role="AsIwW" node="1GUTkSopKxa" resolve="cargoReq" />
@@ -1305,8 +1310,9 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlD" id="VFfRMbEUv8" role="350mUH">
-          <node concept="2xFi1x" id="VFfRMbEUv9" role="3rczFo">
+        <node concept="2uUmlD" id="VFfRMbEUv8" role="2uUmly">
+          <property role="2uUgYw" value="true" />
+          <node concept="2xFi1x" id="VFfRMbEUv9" role="3fR_Pr">
             <node concept="AsIwX" id="VFfRMbEUva" role="2xFi1w">
               <node concept="AsIwU" id="VFfRMbEUvb" role="AsIwY">
                 <ref role="AsIwW" node="1GUTkSopKxa" resolve="cargoReq" />
@@ -1316,13 +1322,6 @@
               <node concept="AsIwU" id="VFfRMbEUvd" role="AsIwY">
                 <ref role="AsIwW" node="1GUTkSopKx5" resolve="deliveryTime" />
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="35c6Ng" id="VFfRMbEUuS" role="SPUDp">
-          <node concept="AsIwX" id="VFfRMbEUuT" role="2_tBl3">
-            <node concept="AsIwU" id="VFfRMbEUuU" role="AsIwY">
-              <ref role="AsIwW" node="VFfRMbEUuh" resolve="CargoDerivation" />
             </node>
           </node>
         </node>
@@ -1836,28 +1835,11 @@
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="capabilityDerivation" />
         <node concept="2uUmlD" id="VFfRMbEUsU" role="2uUmly">
-          <node concept="fooMJ" id="VFfRMbEUsV" role="3rczFo">
+          <property role="2uUgYw" value="true" />
+          <node concept="fooMJ" id="VFfRMbEUsV" role="3fR_Pr">
             <node concept="AsIwX" id="VFfRMbEUsZ" role="fooMH">
               <node concept="AsIwU" id="VFfRMbEUt0" role="AsIwY">
                 <ref role="AsIwW" node="VFfRMbEUrb" resolve="missionReadiness" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="2uUmlD" id="VFfRMbEUt1" role="2uUmlz">
-          <node concept="fooMJ" id="VFfRMbEUt2" role="3rczFo">
-            <node concept="AsIwX" id="VFfRMbEUt6" role="fooMH">
-              <node concept="AsIwU" id="VFfRMbEUt7" role="AsIwY">
-                <ref role="AsIwW" node="VFfRMbEUru" resolve="batteryEnergy" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="2uUmlD" id="VFfRMbEUt8" role="350mUH">
-          <node concept="fooMJ" id="VFfRMbEUt9" role="3rczFo">
-            <node concept="AsIwX" id="VFfRMbEUtd" role="fooMH">
-              <node concept="AsIwU" id="VFfRMbEUte" role="AsIwY">
-                <ref role="AsIwW" node="VFfRMbEUrL" resolve="propulsionPower" />
               </node>
             </node>
           </node>
@@ -1866,6 +1848,26 @@
           <node concept="AsIwX" id="VFfRMbEUsS" role="2_tBl3">
             <node concept="AsIwU" id="VFfRMbEUsT" role="AsIwY">
               <ref role="AsIwW" node="VFfRMbEUs4" resolve="MissionDerivation" />
+            </node>
+          </node>
+        </node>
+        <node concept="2uUmlD" id="VFfRMbEUt1" role="2uUmly">
+          <property role="2uUgYw" value="true" />
+          <node concept="fooMJ" id="VFfRMbEUt2" role="3fR_Pr">
+            <node concept="AsIwX" id="VFfRMbEUt6" role="fooMH">
+              <node concept="AsIwU" id="VFfRMbEUt7" role="AsIwY">
+                <ref role="AsIwW" node="VFfRMbEUru" resolve="batteryEnergy" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2uUmlD" id="VFfRMbEUt8" role="2uUmly">
+          <property role="2uUgYw" value="true" />
+          <node concept="fooMJ" id="VFfRMbEUt9" role="3fR_Pr">
+            <node concept="AsIwX" id="VFfRMbEUtd" role="fooMH">
+              <node concept="AsIwU" id="VFfRMbEUte" role="AsIwY">
+                <ref role="AsIwW" node="VFfRMbEUrL" resolve="propulsionPower" />
+              </node>
             </node>
           </node>
         </node>
