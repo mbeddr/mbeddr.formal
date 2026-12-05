@@ -708,5 +708,33 @@
       </node>
     </node>
   </node>
+  <node concept="1M2fIO" id="swsL8oZKxX">
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1M2myG" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+    <node concept="9S07l" id="swsL8oZKxY" role="9Vyp8">
+      <node concept="3clFbS" id="swsL8oZKxZ" role="2VODD2">
+        <node concept="3clFbF" id="swsL8oZKy0" role="3cqZAp">
+          <node concept="22lmx$" id="swsL8oZKy1" role="3clFbG">
+            <node concept="2OqwBi" id="swsL8oZKy2" role="3uHU7B">
+              <node concept="nLn13" id="swsL8oZKy3" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="swsL8oZKy4" role="2OqNvi">
+                <node concept="chp4Y" id="swsL8oZKy5" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="swsL8oZKy6" role="3uHU7w">
+              <node concept="nLn13" id="swsL8oZKy7" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="swsL8oZKy8" role="2OqNvi">
+                <node concept="chp4Y" id="swsL8oZKy9" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

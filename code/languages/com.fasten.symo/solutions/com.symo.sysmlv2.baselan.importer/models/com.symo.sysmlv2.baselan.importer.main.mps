@@ -19998,7 +19998,7 @@
           <node concept="3cpWsn" id="7Zovf$uwB8v" role="1Duv9x">
             <property role="TrG5h" value="entry" />
             <node concept="3Tqbb2" id="7Zovf$uxfpC" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+              <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
             </node>
           </node>
           <node concept="3clFbS" id="7Zovf$uwB8s" role="2LFqv$">
@@ -20009,7 +20009,7 @@
                     <ref role="3cqZAo" node="7PctyxTtYIB" resolve="mdNode" />
                   </node>
                   <node concept="3Tsc0h" id="7Zovf$uxfpH" role="2OqNvi">
-                    <ref role="3TtcxE" to="5rf1:5oZmK$NNehr" resolve="values" />
+                    <ref role="3TtcxE" to="5rf1:swsL8oZKwJ" resolve="content" />
                   </node>
                 </node>
                 <node concept="TSZUe" id="7Zovf$uxfpI" role="2OqNvi">
@@ -20697,7 +20697,7 @@
             <node concept="3uibUv" id="7Zovf$uvXzd" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~List" resolve="List" />
               <node concept="3Tqbb2" id="7Zovf$uyYmI" role="11_B2D">
-                <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
               </node>
             </node>
             <node concept="2ShNRf" id="7Zovf$uvXAy" role="33vP2m">
@@ -20705,7 +20705,7 @@
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
                 <node concept="3Tqbb2" id="7Zovf$uyYmH" role="1pMfVU">
-                  <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                  <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                 </node>
               </node>
             </node>
@@ -20972,7 +20972,7 @@
       <node concept="3uibUv" id="7Zovf$uvX$j" role="3clF45">
         <ref role="3uigEE" to="33ny:~List" resolve="List" />
         <node concept="3Tqbb2" id="7Zovf$uyYmG" role="11_B2D">
-          <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+          <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
         </node>
       </node>
     </node>
@@ -21043,14 +21043,29 @@
           <node concept="3cpWsn" id="7Zovf$uvX$G" role="3cpWs9">
             <property role="TrG5h" value="valueNode" />
             <node concept="3Tqbb2" id="7Zovf$uwB7I" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+              <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
             </node>
             <node concept="2ShNRf" id="7Zovf$uwB7J" role="33vP2m">
               <node concept="3zrR0B" id="7Zovf$uwB7K" role="2ShVmc">
                 <node concept="3Tqbb2" id="7Zovf$uwB7L" role="3zrR0E">
-                  <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                  <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="swsL8q9nP5" role="3cqZAp">
+          <node concept="37vLTI" id="swsL8q9nP6" role="3clFbG">
+            <node concept="2OqwBi" id="swsL8q9nP7" role="37vLTJ">
+              <node concept="37vLTw" id="swsL8q9nP8" role="2Oq$k0">
+                <ref role="3cqZAo" node="7Zovf$uvX$G" resolve="valueNode" />
+              </node>
+              <node concept="3TrcHB" id="swsL8q9nP9" role="2OqNvi">
+                <ref role="3TsBF5" to="5rf1:4K3gUKFdHdh" resolve="isImplicitRef" />
+              </node>
+            </node>
+            <node concept="3clFbT" id="swsL8q9nPa" role="37vLTx">
+              <property role="3clFbU" value="true" />
             </node>
           </node>
         </node>
@@ -21114,18 +21129,20 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="7Zovf$uwB7W" role="3cqZAp">
-          <node concept="37vLTI" id="7Zovf$uwB7X" role="3clFbG">
-            <node concept="2OqwBi" id="7Zovf$uwB7Y" role="37vLTJ">
-              <node concept="37vLTw" id="7Zovf$uwB7Z" role="2Oq$k0">
+        <node concept="3clFbF" id="swsL8q9nOY" role="3cqZAp">
+          <node concept="2OqwBi" id="swsL8q9nOZ" role="3clFbG">
+            <node concept="2OqwBi" id="swsL8q9nP0" role="2Oq$k0">
+              <node concept="37vLTw" id="swsL8q9nP1" role="2Oq$k0">
                 <ref role="3cqZAo" node="7Zovf$uvX$G" resolve="valueNode" />
               </node>
-              <node concept="3TrEf2" id="7Zovf$uwB80" role="2OqNvi">
-                <ref role="3Tt5mk" to="5rf1:5oZmK$NNehy" resolve="feature" />
+              <node concept="3Tsc0h" id="swsL8q9nP2" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:6coPuU3buuz" resolve="redefines" />
               </node>
             </node>
-            <node concept="37vLTw" id="7Zovf$uwB81" role="37vLTx">
-              <ref role="3cqZAo" node="7Zovf$uvX$K" resolve="featureRef" />
+            <node concept="TSZUe" id="swsL8q9nP3" role="2OqNvi">
+              <node concept="37vLTw" id="swsL8q9nP4" role="25WWJ7">
+                <ref role="3cqZAo" node="7Zovf$uvX$K" resolve="featureRef" />
+              </node>
             </node>
           </node>
         </node>
@@ -21218,7 +21235,7 @@
                     <ref role="3cqZAo" node="7Zovf$uvX$G" resolve="valueNode" />
                   </node>
                   <node concept="3TrEf2" id="7Zovf$uwB86" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                    <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                   </node>
                 </node>
                 <node concept="2YIFZM" id="7Zovf$uwB87" role="37vLTx">
@@ -21242,7 +21259,7 @@
           <node concept="3cpWsn" id="7Zovf$uvX_r" role="1Duv9x">
             <property role="TrG5h" value="entry" />
             <node concept="3Tqbb2" id="7Zovf$uwB8b" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+              <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
             </node>
           </node>
           <node concept="3clFbS" id="7Zovf$uvX_o" role="2LFqv$">
@@ -21253,7 +21270,7 @@
                     <ref role="3cqZAo" node="7Zovf$uvX$G" resolve="valueNode" />
                   </node>
                   <node concept="3Tsc0h" id="7Zovf$uwB8g" role="2OqNvi">
-                    <ref role="3TtcxE" to="5rf1:7Zovf$tZJ4h" resolve="entries" />
+                    <ref role="3TtcxE" to="5rf1:swsL8oZKw3" resolve="content" />
                   </node>
                 </node>
                 <node concept="TSZUe" id="7Zovf$uwB8h" role="2OqNvi">
@@ -21273,7 +21290,7 @@
       </node>
       <node concept="3Tm6S6" id="7Zovf$uvX_y" role="1B3o_S" />
       <node concept="3Tqbb2" id="7Zovf$uyYmJ" role="3clF45">
-        <ref role="ehGHo" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+        <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
       </node>
     </node>
     <node concept="2YIFZL" id="7IB8hEkxKDO" role="jymVt">

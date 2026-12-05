@@ -8,7 +8,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="30" />
     <use id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
@@ -416,6 +416,7 @@
       </concept>
       <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
       <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
+      <concept id="513536879086209026" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataBodyUsage" flags="ng" index="vRRGg" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -558,15 +559,10 @@
       <concept id="6214786105876472907" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinition" flags="ng" index="1_WVX2" />
       <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
         <property id="6214786105876472920" name="atSign" index="1_WVXh" />
-        <child id="6214786105876472923" name="values" index="1_WVXi" />
         <child id="6214786105876472922" name="about" index="1_WVXj" />
       </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
-      </concept>
-      <concept id="6214786105876472910" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataValue" flags="ng" index="1_WVX7">
-        <child id="6214786105876472931" name="value" index="1_WVXE" />
-        <child id="6214786105876472930" name="feature" index="1_WVXF" />
       </concept>
       <concept id="7354895567553737694" name="com.symo.sysmlv2.baselan.structure.SysMLv2Alias" flags="ng" index="1AcQlj">
         <child id="7368954382145192537" name="aliasedName" index="2Z$kEI" />
@@ -16801,35 +16797,37 @@
             <property role="TrG5h" value="Brake" />
             <node concept="1_WVX4" id="5PKUUe1v7HV" role="3w00ZY">
               <property role="1_WVXh" value="true" />
-              <node concept="1_WVX7" id="5PKUUe1v7HW" role="1_WVXi">
-                <node concept="fooMJ" id="1WalqITDu6r" role="1_WVXF">
+              <node concept="35c6Ng" id="5PKUUe1v7I2" role="SPUDp">
+                <node concept="AsIwX" id="5PKUUe1v7I3" role="2_tBl3">
+                  <node concept="AsIwU" id="5PKUUe1v7I4" role="AsIwY">
+                    <ref role="AsIwW" node="5PKUUe1v7HQ" resolve="SafetyInfo" />
+                  </node>
+                </node>
+              </node>
+              <node concept="vRRGg" id="swsL8p_COF" role="8GFem">
+                <property role="1Bdp3X" value="true" />
+                <node concept="fooMJ" id="1WalqITDu6r" role="3wdj9d">
                   <node concept="AsIwX" id="1WalqITDu6v" role="fooMH">
                     <node concept="AsIwU" id="1WalqITDwNk" role="AsIwY">
                       <ref role="AsIwW" node="5PKUUe1v7HR" resolve="asil" />
                     </node>
                   </node>
                 </node>
-                <node concept="1_WVX6" id="5PKUUe1v7HY" role="1_WVXE">
+                <node concept="1_WVX6" id="5PKUUe1v7HY" role="7Qp9p">
                   <property role="1_WVXG" value="&quot;D&quot;" />
                 </node>
               </node>
-              <node concept="1_WVX7" id="5PKUUe1v7HZ" role="1_WVXi">
-                <node concept="fooMJ" id="1WalqITDxOU" role="1_WVXF">
+              <node concept="vRRGg" id="swsL8p_COG" role="8GFem">
+                <property role="1Bdp3X" value="true" />
+                <node concept="fooMJ" id="1WalqITDxOU" role="3wdj9d">
                   <node concept="AsIwX" id="1WalqITDxOY" role="fooMH">
                     <node concept="AsIwU" id="1WalqITDzJ6" role="AsIwY">
                       <ref role="AsIwW" node="5PKUUe1v7HS" resolve="reviewed" />
                     </node>
                   </node>
                 </node>
-                <node concept="1_WVX6" id="5PKUUe1v7I1" role="1_WVXE">
+                <node concept="1_WVX6" id="5PKUUe1v7I1" role="7Qp9p">
                   <property role="1_WVXG" value="true" />
-                </node>
-              </node>
-              <node concept="35c6Ng" id="5PKUUe1v7I2" role="SPUDp">
-                <node concept="AsIwX" id="5PKUUe1v7I3" role="2_tBl3">
-                  <node concept="AsIwU" id="5PKUUe1v7I4" role="AsIwY">
-                    <ref role="AsIwW" node="5PKUUe1v7HQ" resolve="SafetyInfo" />
-                  </node>
                 </node>
               </node>
             </node>
@@ -16859,23 +16857,24 @@
                 <ref role="AsIwW" node="5PKUUe1v7I5" resolve="Engine" />
               </node>
             </node>
-            <node concept="1_WVX7" id="5PKUUe1v7If" role="1_WVXi">
-              <node concept="fooMJ" id="1WalqITDxRJ" role="1_WVXF">
+            <node concept="35c6Ng" id="5PKUUe1v7Ii" role="SPUDp">
+              <node concept="AsIwX" id="5PKUUe1v7Ij" role="2_tBl3">
+                <node concept="AsIwU" id="5PKUUe1v7Ik" role="AsIwY">
+                  <ref role="AsIwW" node="5PKUUe1v7HQ" resolve="SafetyInfo" />
+                </node>
+              </node>
+            </node>
+            <node concept="vRRGg" id="swsL8p_COH" role="8GFem">
+              <property role="1Bdp3X" value="true" />
+              <node concept="fooMJ" id="1WalqITDxRJ" role="3wdj9d">
                 <node concept="AsIwX" id="1WalqITDxRN" role="fooMH">
                   <node concept="AsIwU" id="1WalqITD_Cm" role="AsIwY">
                     <ref role="AsIwW" node="5PKUUe1v7HR" resolve="asil" />
                   </node>
                 </node>
               </node>
-              <node concept="1_WVX6" id="5PKUUe1v7Ih" role="1_WVXE">
+              <node concept="1_WVX6" id="5PKUUe1v7Ih" role="7Qp9p">
                 <property role="1_WVXG" value="&quot;B&quot;" />
-              </node>
-            </node>
-            <node concept="35c6Ng" id="5PKUUe1v7Ii" role="SPUDp">
-              <node concept="AsIwX" id="5PKUUe1v7Ij" role="2_tBl3">
-                <node concept="AsIwU" id="5PKUUe1v7Ik" role="AsIwY">
-                  <ref role="AsIwW" node="5PKUUe1v7HQ" resolve="SafetyInfo" />
-                </node>
               </node>
             </node>
           </node>
@@ -92560,7 +92559,7 @@
             <node concept="2Rf3mk" id="5PKUUe1vg7K" role="2OqNvi">
               <node concept="1xMEDy" id="5PKUUe1vg7N" role="1xVPHs">
                 <node concept="chp4Y" id="5PKUUe1vg7O" role="ri$Ld">
-                  <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                  <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                 </node>
               </node>
             </node>
@@ -92579,18 +92578,21 @@
             <node concept="1gVbGN" id="5PKUUe1vg7U" role="3cqZAp">
               <node concept="2OqwBi" id="5PKUUe1vg7V" role="1gVkn0">
                 <node concept="2OqwBi" id="5PKUUe1vg7W" role="2Oq$k0">
-                  <node concept="2OqwBi" id="5PKUUe1vg7X" role="2Oq$k0">
-                    <node concept="1PxgMI" id="5PKUUe1vg7Y" role="2Oq$k0">
-                      <node concept="2GrUjf" id="5PKUUe1vg7Z" role="1m5AlR">
-                        <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
+                  <node concept="2OqwBi" id="swsL8q9nQU" role="2Oq$k0">
+                    <node concept="2OqwBi" id="swsL8q9nQV" role="2Oq$k0">
+                      <node concept="1PxgMI" id="swsL8q9nQW" role="2Oq$k0">
+                        <node concept="2GrUjf" id="swsL8q9nQX" role="1m5AlR">
+                          <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
+                        </node>
+                        <node concept="chp4Y" id="swsL8q9nQY" role="3oSUPX">
+                          <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                        </node>
                       </node>
-                      <node concept="chp4Y" id="5PKUUe1vg80" role="3oSUPX">
-                        <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                      <node concept="3Tsc0h" id="swsL8q9nQZ" role="2OqNvi">
+                        <ref role="3TtcxE" to="5rf1:6coPuU3buuz" resolve="redefines" />
                       </node>
                     </node>
-                    <node concept="3TrEf2" id="5PKUUe1vg81" role="2OqNvi">
-                      <ref role="3Tt5mk" to="5rf1:5oZmK$NNehy" resolve="feature" />
-                    </node>
+                    <node concept="1uHKPH" id="swsL8q9nR0" role="2OqNvi" />
                   </node>
                   <node concept="3zqWPK" id="5PKUUe1vg82" role="2OqNvi">
                     <ref role="37wK5l" to="5wt7:3Igz0sZP7pI" resolve="resolvedTarget" />
@@ -92607,11 +92609,11 @@
                       <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                     </node>
                     <node concept="chp4Y" id="5PKUUe1vg89" role="3oSUPX">
-                      <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                      <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                     </node>
                   </node>
                   <node concept="3TrEf2" id="5PKUUe1vg8a" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                    <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                   </node>
                 </node>
                 <node concept="1mIQ4w" id="5PKUUe1vg8b" role="2OqNvi">
@@ -92631,11 +92633,11 @@
                       <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                     </node>
                     <node concept="chp4Y" id="5PKUUe1vg8j" role="3oSUPX">
-                      <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                      <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                     </node>
                   </node>
                   <node concept="3TrEf2" id="5PKUUe1vg8k" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                    <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                   </node>
                 </node>
                 <node concept="1mIQ4w" id="5PKUUe1vg8l" role="2OqNvi">
@@ -92652,11 +92654,11 @@
                         <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                       </node>
                       <node concept="chp4Y" id="5PKUUe1vg8s" role="3oSUPX">
-                        <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                        <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                       </node>
                     </node>
                     <node concept="3TrEf2" id="5PKUUe1vg8t" role="2OqNvi">
-                      <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                      <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                     </node>
                   </node>
                   <node concept="1mIQ4w" id="5PKUUe1vg8u" role="2OqNvi">
@@ -92675,11 +92677,11 @@
                               <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                             </node>
                             <node concept="chp4Y" id="5PKUUe1vg8B" role="3oSUPX">
-                              <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                              <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                             </node>
                           </node>
                           <node concept="3TrEf2" id="5PKUUe1vg8C" role="2OqNvi">
-                            <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                            <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                           </node>
                         </node>
                         <node concept="1mIQ4w" id="5PKUUe1vg8D" role="2OqNvi">
@@ -92704,11 +92706,11 @@
                                     <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                                   </node>
                                   <node concept="chp4Y" id="5PKUUe1vg8O" role="3oSUPX">
-                                    <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                    <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                                   </node>
                                 </node>
                                 <node concept="3TrEf2" id="5PKUUe1vg8P" role="2OqNvi">
-                                  <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                                  <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                                 </node>
                               </node>
                               <node concept="chp4Y" id="5PKUUe1vg8Q" role="3oSUPX">
@@ -92736,11 +92738,11 @@
                                   <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                                 </node>
                                 <node concept="chp4Y" id="53JXwHA6ZiX" role="3oSUPX">
-                                  <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                  <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                                 </node>
                               </node>
                               <node concept="3TrEf2" id="53JXwHA6ZiY" role="2OqNvi">
-                                <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                                <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                               </node>
                             </node>
                             <node concept="chp4Y" id="53JXwHA6ZiZ" role="3oSUPX">
@@ -92774,11 +92776,11 @@
                                     <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                                   </node>
                                   <node concept="chp4Y" id="53JXwHA6Znk" role="3oSUPX">
-                                    <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                    <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                                   </node>
                                 </node>
                                 <node concept="3TrEf2" id="53JXwHA6Znl" role="2OqNvi">
-                                  <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                                  <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                                 </node>
                               </node>
                               <node concept="chp4Y" id="53JXwHA6Znm" role="3oSUPX">
@@ -92814,11 +92816,11 @@
                                 <ref role="2Gs0qQ" node="5PKUUe1vg7H" resolve="entry" />
                               </node>
                               <node concept="chp4Y" id="5PKUUe1vg9w" role="3oSUPX">
-                                <ref role="cht4Q" to="5rf1:5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+                                <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
                               </node>
                             </node>
                             <node concept="3TrEf2" id="5PKUUe1vg9x" role="2OqNvi">
-                              <ref role="3Tt5mk" to="5rf1:5oZmK$NNehz" resolve="value" />
+                              <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
                             </node>
                           </node>
                           <node concept="chp4Y" id="5PKUUe1vg9y" role="3oSUPX">
@@ -98300,8 +98302,19 @@
           </node>
           <node concept="1_WVX4" id="3ruyclnFsDQ" role="3Z9vGx">
             <property role="TrG5h" value="info" />
-            <node concept="1_WVX7" id="3ruyclnFsDV" role="1_WVXi">
-              <node concept="fooMJ" id="3ruyclnFsDW" role="1_WVXF">
+            <node concept="35c6Ng" id="3ruyclnFsDR" role="SPUDp">
+              <node concept="AsIwX" id="3ruyclnFsDS" role="2_tBl3">
+                <node concept="AsIwU" id="3ruyclnFsDT" role="AsIwY">
+                  <ref role="AsIwW" node="3ruyclnFsDK" resolve="Info" />
+                  <node concept="3xLA65" id="3ruyclnFsDU" role="lGtFl">
+                    <property role="TrG5h" value="featureMetadataValue1" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="vRRGg" id="swsL8p_COI" role="8GFem">
+              <property role="1Bdp3X" value="true" />
+              <node concept="fooMJ" id="3ruyclnFsDW" role="3wdj9d">
                 <node concept="AsIwX" id="3ruyclnFsE0" role="fooMH">
                   <node concept="AsIwU" id="3ruyclnFsE1" role="AsIwY">
                     <ref role="AsIwW" node="3ruyclnFsDL" resolve="field" />
@@ -98311,7 +98324,7 @@
                   </node>
                 </node>
               </node>
-              <node concept="8d1xg" id="3ruyclnFsE3" role="1_WVXE">
+              <node concept="8d1xg" id="3ruyclnFsE3" role="7Qp9p">
                 <node concept="fooMJ" id="3ruyclnFsE4" role="OOehQ">
                   <node concept="AsIwX" id="3ruyclnFsE8" role="fooMH">
                     <node concept="AsIwU" id="3ruyclnFsE9" role="AsIwY">
@@ -98320,16 +98333,6 @@
                         <property role="TrG5h" value="featureMetadataValue5" />
                       </node>
                     </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="35c6Ng" id="3ruyclnFsDR" role="SPUDp">
-              <node concept="AsIwX" id="3ruyclnFsDS" role="2_tBl3">
-                <node concept="AsIwU" id="3ruyclnFsDT" role="AsIwY">
-                  <ref role="AsIwW" node="3ruyclnFsDK" resolve="Info" />
-                  <node concept="3xLA65" id="3ruyclnFsDU" role="lGtFl">
-                    <property role="TrG5h" value="featureMetadataValue1" />
                   </node>
                 </node>
               </node>

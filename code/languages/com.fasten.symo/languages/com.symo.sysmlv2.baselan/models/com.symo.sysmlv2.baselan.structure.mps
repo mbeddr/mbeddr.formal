@@ -52,6 +52,7 @@
         <property id="1071599893252" name="sourceCardinality" index="20lbJX" />
         <property id="1071599937831" name="metaClass" index="20lmBu" />
         <property id="241647608299431140" name="linkId" index="IQ2ns" />
+        <reference id="1071599698500" name="specializedLink" index="20ksaX" />
         <reference id="1071599976176" name="target" index="20lvS9" />
       </concept>
     </language>
@@ -697,13 +698,6 @@
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
     </node>
-    <node concept="1TJgyj" id="5oZmK$NNehr" role="1TKVEi">
-      <property role="IQ2ns" value="6214786105876472923" />
-      <property role="20kJfa" value="values" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
-    </node>
     <node concept="PrWs8" id="5oZmK$NNehs" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
@@ -713,34 +707,13 @@
     <node concept="PrWs8" id="7PctyxXA194" role="PzmwI">
       <ref role="PrY4T" node="7PctyxXA185" resolve="ISysMLv2AnnotationContent" />
     </node>
-  </node>
-  <node concept="1TIwiD" id="5oZmK$NNehe">
-    <property role="EcuMT" value="6214786105876472910" />
-    <property role="TrG5h" value="SysMLv2MetadataValue" />
-    <property role="R4oN_" value="feature = expression; inside a metadata body" />
-    <property role="3GE5qa" value="metadata" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="5oZmK$NNehy" role="1TKVEi">
-      <property role="IQ2ns" value="6214786105876472930" />
-      <property role="20kJfa" value="feature" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
-    </node>
-    <node concept="1TJgyj" id="5oZmK$NNehz" role="1TKVEi">
-      <property role="IQ2ns" value="6214786105876472931" />
-      <property role="20kJfa" value="value" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
-    <node concept="PrWs8" id="5oZmK$NNeh$" role="PzmwI">
-      <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
-    </node>
-    <node concept="1TJgyj" id="7Zovf$tZJ4h" role="1TKVEi">
-      <property role="IQ2ns" value="9212250447178297617" />
-      <property role="20kJfa" value="entries" />
+    <node concept="1TJgyj" id="swsL8oZKwJ" role="1TKVEi">
+      <property role="IQ2ns" value="513536879086209071" />
+      <property role="20kJfa" value="content" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="5oZmK$NNehe" resolve="SysMLv2MetadataValue" />
+      <ref role="20lvS9" node="swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+      <ref role="20ksaX" node="7JKstLNgG9a" resolve="content" />
     </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NNehf">
@@ -3837,6 +3810,21 @@
     </node>
     <node concept="PrWs8" id="36pb41zIziY" role="PzmwI">
       <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="swsL8oZKw2">
+    <property role="EcuMT" value="513536879086209026" />
+    <property role="TrG5h" value="SysMLv2MetadataBodyUsage" />
+    <property role="R4oN_" value="SysML v2 MetadataBodyUsage (8.2.2.27, a ReferenceUsage): redefined feature [= value] [{ body }] inside a metadata body" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="1TJgyj" id="swsL8oZKw3" role="1TKVEi">
+      <property role="IQ2ns" value="513536879086209027" />
+      <property role="20kJfa" value="content" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+      <ref role="20ksaX" node="7PctyxVpiJA" resolve="content" />
     </node>
   </node>
 </model>

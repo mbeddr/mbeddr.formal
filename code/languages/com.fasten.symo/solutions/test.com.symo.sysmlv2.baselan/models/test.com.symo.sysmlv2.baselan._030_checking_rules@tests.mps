@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="29" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="30" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
@@ -290,6 +290,7 @@
       </concept>
       <concept id="717440187291777379" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionDefinition" flags="ng" index="2uUmlJ" />
       <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
+      <concept id="513536879086209026" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataBodyUsage" flags="ng" index="vRRGg" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -443,15 +444,10 @@
       <concept id="6214786105876472907" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataDefinition" flags="ng" index="1_WVX2" />
       <concept id="6214786105876472909" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataUsage" flags="ng" index="1_WVX4">
         <property id="6214786105876472920" name="atSign" index="1_WVXh" />
-        <child id="6214786105876472923" name="values" index="1_WVXi" />
         <child id="6214786105876472922" name="about" index="1_WVXj" />
       </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
-      </concept>
-      <concept id="6214786105876472910" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataValue" flags="ng" index="1_WVX7">
-        <child id="6214786105876472931" name="value" index="1_WVXE" />
-        <child id="6214786105876472930" name="feature" index="1_WVXF" />
       </concept>
       <concept id="7354895567553737694" name="com.symo.sysmlv2.baselan.structure.SysMLv2Alias" flags="ng" index="1AcQlj">
         <child id="7368954382145192537" name="aliasedName" index="2Z$kEI" />
@@ -25822,8 +25818,19 @@
           </node>
           <node concept="1_WVX4" id="zudXjPrgqd" role="3Z9vGx">
             <property role="TrG5h" value="info" />
-            <node concept="1_WVX7" id="zudXjPrgqi" role="1_WVXi">
-              <node concept="fooMJ" id="zudXjPrgqj" role="1_WVXF">
+            <node concept="35c6Ng" id="zudXjPrgqe" role="SPUDp">
+              <node concept="AsIwX" id="zudXjPrgqf" role="2_tBl3">
+                <node concept="AsIwU" id="zudXjPrgqg" role="AsIwY">
+                  <ref role="AsIwW" node="zudXjPrgq7" resolve="Info" />
+                  <node concept="3xLA65" id="zudXjPrgqh" role="lGtFl">
+                    <property role="TrG5h" value="featureSemanticMetadataValue1" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="vRRGg" id="swsL8p_COJ" role="8GFem">
+              <property role="1Bdp3X" value="true" />
+              <node concept="fooMJ" id="zudXjPrgqj" role="3wdj9d">
                 <node concept="AsIwX" id="zudXjPrgqn" role="fooMH">
                   <node concept="AsIwU" id="zudXjPrgqo" role="AsIwY">
                     <ref role="AsIwW" node="zudXjPrgq8" resolve="field" />
@@ -25833,7 +25840,7 @@
                   </node>
                 </node>
               </node>
-              <node concept="8d1xg" id="zudXjPrgqq" role="1_WVXE">
+              <node concept="8d1xg" id="zudXjPrgqq" role="7Qp9p">
                 <node concept="fooMJ" id="zudXjPrgqr" role="OOehQ">
                   <node concept="AsIwX" id="zudXjPrgqv" role="fooMH">
                     <node concept="AsIwU" id="zudXjPrgqw" role="AsIwY">
@@ -25846,16 +25853,6 @@
                 </node>
                 <node concept="3xLA65" id="zudXjPrgqy" role="lGtFl">
                   <property role="TrG5h" value="featureSemanticMetadataValueExpression1" />
-                </node>
-              </node>
-            </node>
-            <node concept="35c6Ng" id="zudXjPrgqe" role="SPUDp">
-              <node concept="AsIwX" id="zudXjPrgqf" role="2_tBl3">
-                <node concept="AsIwU" id="zudXjPrgqg" role="AsIwY">
-                  <ref role="AsIwW" node="zudXjPrgq7" resolve="Info" />
-                  <node concept="3xLA65" id="zudXjPrgqh" role="lGtFl">
-                    <property role="TrG5h" value="featureSemanticMetadataValue1" />
-                  </node>
                 </node>
               </node>
             </node>
