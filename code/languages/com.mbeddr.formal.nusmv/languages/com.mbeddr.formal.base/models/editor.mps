@@ -3062,7 +3062,7 @@
               <node concept="2OqwBi" id="2QkJsC6u$uN" role="3clFbG">
                 <node concept="2YIFZM" id="2VFrVHdyC9K" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveStyleForEditor" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
                   <node concept="pncrf" id="2VFrVHdyC9L" role="37wK5m" />
                   <node concept="1Q80Hx" id="2VFrVHdyC9M" role="37wK5m" />
                 </node>
@@ -3082,7 +3082,7 @@
               <node concept="2OqwBi" id="50UR0qsbFdh" role="3clFbG">
                 <node concept="2YIFZM" id="2VFrVHdyCNv" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveStyleForEditor" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
                   <node concept="pncrf" id="2VFrVHdyCNw" role="37wK5m" />
                   <node concept="1Q80Hx" id="2VFrVHdyCNx" role="37wK5m" />
                 </node>
@@ -3103,7 +3103,7 @@
               <node concept="2OqwBi" id="2QkJsC6uO0K" role="3clFbG">
                 <node concept="2YIFZM" id="2VFrVHdyDtK" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveStyleForEditor" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
                   <node concept="pncrf" id="2VFrVHdyDtL" role="37wK5m" />
                   <node concept="1Q80Hx" id="2VFrVHdyDtM" role="37wK5m" />
                 </node>
@@ -3130,7 +3130,7 @@
               <node concept="2OqwBi" id="2Uh1RDYXlKO" role="3clFbG">
                 <node concept="2YIFZM" id="2VFrVHdyE8z" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveStyleForEditor" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
                   <node concept="pncrf" id="2VFrVHdyE8$" role="37wK5m" />
                   <node concept="1Q80Hx" id="2VFrVHdyE8_" role="37wK5m" />
                 </node>
@@ -3151,7 +3151,7 @@
               <node concept="2OqwBi" id="2Uh1RDYXlKX" role="3clFbG">
                 <node concept="2YIFZM" id="2VFrVHdyENS" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveStyleForEditor" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
                   <node concept="pncrf" id="2VFrVHdyENT" role="37wK5m" />
                   <node concept="1Q80Hx" id="2VFrVHdyENU" role="37wK5m" />
                 </node>
@@ -3182,7 +3182,7 @@
               <node concept="2OqwBi" id="2QkJsC6_zEn" role="3clFbG">
                 <node concept="2YIFZM" id="2VFrVHdyFvJ" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveStyleForEditor" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
                   <node concept="pncrf" id="2VFrVHdyFvK" role="37wK5m" />
                   <node concept="1Q80Hx" id="2VFrVHdyFvL" role="37wK5m" />
                 </node>
@@ -3210,7 +3210,7 @@
               <node concept="2OqwBi" id="2QkJsC6_yt_" role="3clFbG">
                 <node concept="2YIFZM" id="2VFrVHdyFL_" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveStyleForEditor" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
                   <node concept="pncrf" id="2VFrVHdyFLA" role="37wK5m" />
                   <node concept="1Q80Hx" id="2VFrVHdyFLB" role="37wK5m" />
                 </node>
