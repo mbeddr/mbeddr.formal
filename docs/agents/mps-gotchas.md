@@ -12,6 +12,16 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `parse_java_and_insert` cannot replace a whole class root (2026-12-05)
+
+- **Symptom.** `parse_java_and_insert` with `featureKind: CLASS` and `insert: {"mode":"replace","targetRef":<class root>}`
+  is rejected: root replace mode is not supported.
+- **Fix.** Delete the root (`update_root_node_from_json` `operation: DELETE`), then insert the class again as a new
+  root. The class gets a new node id, so re-point every caller afterwards (`FIND_USAGES` on the old reference, then one
+  batched `update_node SET REFERENCE`). To keep the id, replace the class's members one by one instead.
+- Simple names such as `SNode`, `SModel` or `SModule` stay unresolved in a parsed class too. Write the fully qualified
+  `org.jetbrains.mps.openapi.model.SNode` (see the 2026-11-27 entry).
+
 ## A library module's stale generated code breaks the make, and this project cannot rebuild it (2026-12-05)
 
 - **Symptom.** `alter_nodes MAKE` of `com.symo.sysmlv2.baselan` failed with 17 errors
@@ -1036,6 +1046,9 @@ A containment role typed by an interface (`content : ISysMLv2ItemBodyContent`) a
 
 Adding a cell to an editor (a new `FlagCell`, an extra constant) renumbers the generated cell ids of the cells after it. Editor tests whose `AnonymousCellAnnotation`/caret uses a generated id (`_120_Connections_PrefixMetadata` after the
 multiple-typing change) fail with a missing-cell error although nothing is wrong; re-read the id from the editor and update the test. Prefer explicit `EditorCellId`s on cells that tests address.
+Recurred 2026-12-05: replacing the metadata editor roots (D13) shifted the `connect` constant of
+`SysMLv2ConnectionUsage` in `_120` again. The current id is easiest to read from the generated
+`SysMLv2ConnectionUsage_EditorBuilder_a.java` in the language's `source_gen`.
 
 ## `update_node` is ADD/SET only: positions, deletion and references (2026-10-30)
 
@@ -3151,7 +3164,9 @@ backslash, quote) — not `\"`. After JSON-decoding, `\\\"` becomes the two-char
 (backslash then quote), which is what MPS's own `StringLiteral` needs stored for its parser/printer
 round-trip to stay consistent. Writing `\"` instead decodes to a single raw `"` byte with no preceding
 backslash — the insert succeeds silently, but `check_root_node_problems` then reports `"Error:
-Incorrect string literal"`.
+Incorrect string literal"`. The same applies to `update_node SET PROPERTY`. The test still generates, compiles and
+passes (seen 2026-12-05 with two new `_020_MetadataGapsTest` methods), so only the root check catches it. Check
+every root that got a new string literal.
 
 This is easy to miss because a bare embedded newline (`\n` in JSON source → one raw newline byte) works
 completely fine and is used constantly — so the natural assumption is that special characters in
