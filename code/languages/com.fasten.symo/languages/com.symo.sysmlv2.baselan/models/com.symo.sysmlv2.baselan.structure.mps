@@ -755,17 +755,14 @@
   <node concept="1TIwiD" id="BOR0Mn7r__">
     <property role="EcuMT" value="717440187291777381" />
     <property role="TrG5h" value="SysMLv2ConnectorEnd" />
-    <property role="R4oN_" value="connector end: optional end multiplicity and name, then a feature chain a.b.c" />
+    <property role="R4oN_" value="SysML v2 ConnectorEnd: a reference usage end of a connector: [[n]] [name references] a.b.c" />
     <property role="3GE5qa" value="connection" />
-    <ref role="1TJDcQ" node="7ij$Nezl5Dh" resolve="SysMLv2ChainEnd" />
+    <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="fNDJbaAFwY" role="PzmwI">
-      <ref role="PrY4T" node="3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+      <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
     </node>
-    <node concept="1TJgyj" id="7O9Ql6zbBv1" role="1TKVEi">
-      <property role="IQ2ns" value="9009971474184697793" />
-      <property role="20kJfa" value="multiplicity" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+    <node concept="PrWs8" id="swsL8wzPse" role="PzmwI">
+      <ref role="PrY4T" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
     </node>
   </node>
   <node concept="1TIwiD" id="BOR0Mn7r_A">
@@ -782,13 +779,6 @@
     </node>
     <node concept="PrWs8" id="3MUZSeHMA4G" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
-    </node>
-    <node concept="1TJgyj" id="3$z5ynW8By8" role="1TKVEi">
-      <property role="IQ2ns" value="4117158836746483848" />
-      <property role="20kJfa" value="extraEnds" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
     </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeG2mDd">
@@ -963,19 +953,14 @@
   <node concept="PlHQZ" id="3MUZSeHM$aL">
     <property role="EcuMT" value="4376090928965370545" />
     <property role="TrG5h" value="ISysMLv2ConnectorAsUsage" />
-    <property role="R4oN_" value="SysML v2 ConnectorAsUsage (8.3.13.x): marker for usages that are also connectors (connection, binding, flow)" />
+    <property role="R4oN_" value="SysML v2 ConnectorAsUsage (8.3.13.x): usages that are also connectors; connectorEnds are the ordered end features" />
     <property role="3GE5qa" value="base" />
     <node concept="1TJgyj" id="BOR0Mn7r_I" role="1TKVEi">
       <property role="IQ2ns" value="717440187291777390" />
-      <property role="20kJfa" value="source" />
+      <property role="20kJfa" value="connectorEnds" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
-    </node>
-    <node concept="1TJgyj" id="BOR0Mn7r_J" role="1TKVEi">
-      <property role="IQ2ns" value="717440187291777391" />
-      <property role="20kJfa" value="target" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
     </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeI$44h">
@@ -1839,7 +1824,7 @@
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="7ij$Nezl5Di" role="PzmwI">
-      <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+      <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
     </node>
     <node concept="1TJgyj" id="2XaKQ3OufAS" role="1TKVEi">
       <property role="IQ2ns" value="3407750889245047224" />
@@ -3790,6 +3775,40 @@
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="swsL8t0nIV" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="swsL8wzPq7">
+    <property role="EcuMT" value="513536879213106823" />
+    <property role="TrG5h" value="SysMLv2InterfaceEnd" />
+    <property role="R4oN_" value="SysML v2 InterfaceEnd: a port usage end of an interface usage: [[n]] [name references] a.b.c" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1TJDcQ" node="6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+    <node concept="PrWs8" id="swsL8wzPqa" role="PzmwI">
+      <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
+    </node>
+    <node concept="PrWs8" id="swsL8wzPqb" role="PzmwI">
+      <ref role="PrY4T" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="swsL8wzPq8">
+    <property role="EcuMT" value="513536879213106824" />
+    <property role="TrG5h" value="ISysMLv2ChainEnd" />
+    <property role="R4oN_" value="an end whose feature reference resolves from the end's owner (connector end, interface end, transition feature-chain end); holds the shared end scope and direction logic" />
+    <property role="3GE5qa" value="connection" />
+    <node concept="PrWs8" id="swsL8wzPqc" role="PrDN$">
+      <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="swsL8wzPq9">
+    <property role="EcuMT" value="513536879213106825" />
+    <property role="TrG5h" value="ISysMLv2ConnectorEndFeature" />
+    <property role="R4oN_" value="marker for the end features a connector usage owns in connectorEnds (EndFeatureMembership)" />
+    <property role="3GE5qa" value="connection" />
+    <node concept="PrWs8" id="swsL8wFvL0" role="PrDN$">
+      <ref role="PrY4T" node="34Y23q90Hla" resolve="ISysMLv2Usage" />
+    </node>
+    <node concept="PrWs8" id="swsL8wFvLD" role="PrDN$">
+      <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
     </node>
   </node>
 </model>
