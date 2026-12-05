@@ -12,7 +12,7 @@
     <use id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core" version="2" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="32" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
   </languages>
   <imports>
     <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
@@ -183,9 +183,11 @@
         <child id="5832150571255009878" name="operand" index="OOeht" />
       </concept>
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
+        <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+        <child id="4117158836660161406" name="references" index="3fR_Pr" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
@@ -13895,7 +13897,8 @@
             <node concept="3sYOoB" id="cHHaqM5dmw" role="66U86">
               <node concept="1yxWCt" id="cHHaqM5dmx" role="1yxWCs">
                 <node concept="2uUmlD" id="cHHaqM5dmy" role="1WAobR">
-                  <node concept="fooMJ" id="cHHaqM5dmz" role="3rczFo">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="cHHaqM5dmz" role="3fR_Pr">
                     <node concept="AsIwX" id="cHHaqM5dmB" role="fooMH">
                       <node concept="AsIwU" id="cHHaqM5dmC" role="AsIwY">
                         <ref role="AsIwW" node="cHHaqM5dmD" resolve="waiting" />
@@ -13929,7 +13932,8 @@
               </node>
               <node concept="31b6dl" id="cHHaqM5dn9" role="31b6dW">
                 <node concept="2uUmlD" id="cHHaqM5dng" role="31b6dg">
-                  <node concept="fooMJ" id="cHHaqM5dnh" role="3rczFo">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="cHHaqM5dnh" role="3fR_Pr">
                     <node concept="AsIwX" id="cHHaqM5dnl" role="fooMH">
                       <node concept="AsIwU" id="cHHaqM5dnm" role="AsIwY">
                         <ref role="AsIwW" node="cHHaqM5dmE" resolve="connected" />
@@ -13975,7 +13979,8 @@
               </node>
               <node concept="31b6dl" id="cHHaqM5doe" role="31b6dW">
                 <node concept="2uUmlD" id="cHHaqM5dol" role="31b6dg">
-                  <node concept="fooMJ" id="cHHaqM5dom" role="3rczFo">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="cHHaqM5dom" role="3fR_Pr">
                     <node concept="AsIwX" id="cHHaqM5doq" role="fooMH">
                       <node concept="AsIwU" id="cHHaqM5dor" role="AsIwY">
                         <ref role="AsIwW" node="cHHaqM5dmF" resolve="failed" />
