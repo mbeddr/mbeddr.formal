@@ -46,6 +46,11 @@ Option 3. Each grammar production gets its own concept, as in
 
 `payload` is in `HeaderMembers.LINKS`, so a named payload is an owned member of its flow.
 
+`SysMLv2MessageUsage` implements only `ISysMLv2PortBodyContent` of its own. The part-body, item-body, file-content,
+valued-usage and member interfaces it listed before the re-parent come from `SysMLv2FlowUsage` and were removed.
+`ISysMLv2PortBodyContent` stays: a port definition has the generic `DefinitionBody`, whose `StructureUsageElement`
+includes `Message` (as well as `FlowUsage` and `SuccessionFlowUsage`).
+
 ### Aspects
 
 * **Editor and textgen.** `flow`, `succession flow` and `message` print their keyword, then
@@ -78,6 +83,10 @@ Option 3. Each grammar production gets its own concept, as in
   it when a real model needs a non-item payload.
 * Not supported by the importer (it reports "Unsupported SysML v2 construct"): payload specializations other than
   typing (`:>`, `:>>`), ordering on the payload multiplicity, and a conjugated payload typing.
+* Still open: `flow` and `succession flow` are not allowed in a port body, although the grammar allows them there,
+  as it does a `message`. Part, action, connection and interface usages already are. Moving the interface from
+  `SysMLv2MessageUsage` up to `SysMLv2FlowUsage` would close the gap; that widens the language and is a separate
+  change.
 * Still open: message ends as `EventOccurrenceUsage` members (8.2.2.16). Message ends are still connector ends
   referencing occurrences. Tracked in the audit's message-event item.
 
