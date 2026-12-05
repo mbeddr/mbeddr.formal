@@ -4,7 +4,7 @@ Attributes (annotations) graft extra children / references / property data onto 
 without that concept declaring them; the instance is stored in the host node's universal
 `smodelAttribute` child slot. (For the structure side — declaring an attribute concept, the four
 `NodeAttribute` / `PropertyAttribute` / `ChildAttribute` / `LinkAttribute` kinds, and the
-`AttributeInfo` extension-point spec — see `mps-aspect-structure-concepts/references/attributes-and-annotations.md`.)
+`AttributeInfo` extension-point spec — see `references/attributes-and-annotations.md` in the `mps-aspect-structure-concepts` skill root after loading that companion skill from the same origin.)
 
 In smodel code you reach an attached attribute through the **`.@` operator**, then read/write the
 attribute node with ordinary smodel operations. `.@` is a smodel extension the Java parser cannot
@@ -69,13 +69,13 @@ name for in-scope auto-resolution.
 Once you hold the attribute node, its added children/references/properties are plain smodel access.
 `RequirementTrace` adds `mentions : RequirementEntryReference[0..n]`, so the whole chain
 `node.@RequirementTrace.mentions` is a `DotExpression` whose operand is the read blueprint above and
-whose operation is an `SLinkListAccess` on the `mentions` link (see `dot-expression-basics.md` for
+whose operation is an `SLinkListAccess` on the `mentions` link (see `references/dot-expression-basics.md` for
 the link-access blueprints and the singular-vs-list cardinality rule).
 
 ## Attach / replace / remove — `node.@RequirementTrace = …`
 
 `.@` is assignable: wrap the read blueprint as the `lValue` of a BaseLanguage `AssignmentExpression`.
-Assign a `new node<RequirementTrace>()` (see `SNodeCreator` in `smodel-concepts-catalog.md`) to
+Assign a `new node<RequirementTrace>()` (see `SNodeCreator` in `references/smodel-concepts-catalog.md`) to
 attach or replace; assign `null` to remove.
 
 ```json
@@ -99,6 +99,22 @@ attach or replace; assign `null` to remove.
   ]
 }
 ```
+
+## `multiple` attributes — `.@` is a list
+
+The read/assign semantics above describe an attribute whose `AttributeInfo` has `multiple = false`
+(at most one instance per node). When the attribute is declared **`multiple`**, `node.@<...>`
+yields the **sequence** of attached instances instead of a single node:
+
+- append with `.add(...)` (collections `AddElementOperation`), as in an attach-intention body:
+  `node.@unorderedChildren.add(m);` (see
+  `references/execute-idioms.md` in the `mps-aspect-intentions` skill root after loading that companion skill from the same origin §"Attach an Annotation");
+- remove one instance with `.detach` / `.delete` on the specific attribute node (assigning `null`
+  replaces/removes a *single* attribute — it is not how you drop one element of a multiple);
+- iterate/filter with the usual collection operations.
+
+The JSON shape of the access is unchanged (`AttributeAccess` + qualifier) — only the result type
+and the operations you chain on it differ.
 
 ## Property / child / reference attribute access
 
@@ -143,10 +159,9 @@ for generic traversal:
 - **Parser blind spot** — `.@` (and the qualifiers) cannot be produced by `mps_mcp_parse_java_and_insert`;
   always blueprint it.
 - **Operand typing** — like every feature access, the `operand` must be a typed `node<…>`; cast an
-  untyped operand with `SNodeTypeCastExpression` (see `dot-expression-basics.md`).
+  untyped operand with `SNodeTypeCastExpression` (see `references/dot-expression-basics.md`).
 - **`smodel` is enough** — `AttributeAccess` lives in `jetbrains.mps.lang.smodel`, present in every
   code-bearing model; no extra used-language import is needed for `.@` itself. The model must still
   see the attribute's own language to resolve `attributeConcept`.
 - **null when absent** — reading a node attribute that is not attached returns null; guard with
   `.isNotNull` or `node.isAttribute` before chaining into grafted features.
-</content>

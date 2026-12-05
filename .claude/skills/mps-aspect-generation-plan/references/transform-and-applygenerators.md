@@ -46,7 +46,7 @@ Runs generators for one or more languages. Each language is listed as a `Languag
 | `TargetAt` | Run all generators whose *target language* is the named language |
 | `Extend` | Run all generators whose *extended language* is the named language |
 
-The `Transform` step also accepts the boolean property `individualStepPerGenerator` (default false). When `true`, each generator for the listed languages runs as its own step instead of in one batch.
+The `Transform` step also has the boolean property `individualStepPerGenerator`. When `true`, each generator for the listed languages runs as its own step instead of in one batch. **A new `Transform` gets `true` from its constructor** (also when inserted through MCP), so set it to `false` explicitly when the listed languages' generators must share one step — or use `ApplyGenerators`, which puts the named generator modules in one step.
 
 ## Real example — "the plan" (from `samples/crossModelGeneration`)
 
@@ -155,7 +155,7 @@ The `Transform` step also accepts the boolean property `individualStepPerGenerat
 
 Explicitly names one or more generator *modules* to apply, rather than specifying languages. Use when you need to apply a specific generator regardless of what languages are in scope.
 
-Each generator is identified by a `GeneratorModulePointer` child, which wraps a `ModulePointer` (from `jetbrains.mps.lang.modelapi`) carrying `moduleName` and `moduleId`.
+Each generator is identified by a `jetbrains.mps.lang.generator.plan.structure.GeneratorModulePointer` child, which wraps a `ModulePointer` (from `jetbrains.mps.lang.modelapi`) carrying `moduleName` and `moduleId` (the generator module's name and uuid from `mps_mcp_get_project_structure(moduleKind: "Generator")`). Do not use `jetbrains.mps.lang.smodel.structure.GeneratorModulePointer`: it is deprecated since 2025.3. `PLAN` shows an `ApplyGenerators` step as one `TRANSFORM` with that generator's mapping configurations.
 
 Optional boolean properties on `ApplyGenerators`:
 - `withExtended` — also apply all generators that extend the listed generators

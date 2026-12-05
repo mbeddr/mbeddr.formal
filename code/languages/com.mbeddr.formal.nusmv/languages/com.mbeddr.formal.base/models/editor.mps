@@ -49,7 +49,7 @@
     <import index="1njx" ref="1144260c-e9a5-49a2-9add-39a1a1a7077e/java:com.mxgraph.view(de.itemis.mps.editor.diagram.runtime/)" />
     <import index="nkm5" ref="r:095345ad-6627-42ca-9d3f-fc1b2d9fbd61(de.itemis.mps.editor.diagram.runtime.model)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
-    <import index="tpco" ref="r:00000000-0000-4000-0000-011c89590284(jetbrains.mps.lang.core.editor)" implicit="true" />
+    <import index="tpco" ref="r:00000000-0000-4000-0000-011c89590284(jetbrains.mps.lang.core.editor)" />
   </imports>
   <registry>
     <language id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources">
@@ -3060,10 +3060,11 @@
           <node concept="3clFbS" id="8xY_IhAtms" role="2VODD2">
             <node concept="3clFbF" id="2QkJsC6u$uM" role="3cqZAp">
               <node concept="2OqwBi" id="2QkJsC6u$uN" role="3clFbG">
-                <node concept="2YIFZM" id="2QkJsC6u$uO" role="2Oq$k0">
-                  <ref role="37wK5l" to="e57x:50UR0qsbou1" resolve="resolveStyleForNode" />
+                <node concept="2YIFZM" id="2VFrVHdyC9K" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <node concept="pncrf" id="2QkJsC6u$uP" role="37wK5m" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
+                  <node concept="pncrf" id="2VFrVHdyC9L" role="37wK5m" />
+                  <node concept="1Q80Hx" id="2VFrVHdyC9M" role="37wK5m" />
                 </node>
                 <node concept="liA8E" id="2QkJsC6u$uQ" role="2OqNvi">
                   <ref role="37wK5l" to="e57x:2QkJsC6uzl1" resolve="getShapeFillColor" />
@@ -3079,10 +3080,11 @@
           <node concept="3clFbS" id="8xY_IhAu9f" role="2VODD2">
             <node concept="3clFbF" id="50UR0qsbFdg" role="3cqZAp">
               <node concept="2OqwBi" id="50UR0qsbFdh" role="3clFbG">
-                <node concept="2YIFZM" id="50UR0qsbFdi" role="2Oq$k0">
-                  <ref role="37wK5l" to="e57x:50UR0qsbou1" resolve="resolveStyleForNode" />
+                <node concept="2YIFZM" id="2VFrVHdyCNv" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <node concept="pncrf" id="50UR0qsbFdj" role="37wK5m" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
+                  <node concept="pncrf" id="2VFrVHdyCNw" role="37wK5m" />
+                  <node concept="1Q80Hx" id="2VFrVHdyCNx" role="37wK5m" />
                 </node>
                 <node concept="liA8E" id="50UR0qsbFdk" role="2OqNvi">
                   <ref role="37wK5l" to="e57x:50UR0qsbz9g" resolve="getLineColor" />
@@ -3099,10 +3101,11 @@
           <node concept="3clFbS" id="2QkJsC6uNR8" role="2VODD2">
             <node concept="3clFbF" id="2QkJsC6uO0J" role="3cqZAp">
               <node concept="2OqwBi" id="2QkJsC6uO0K" role="3clFbG">
-                <node concept="2YIFZM" id="2QkJsC6uO0L" role="2Oq$k0">
-                  <ref role="37wK5l" to="e57x:50UR0qsbou1" resolve="resolveStyleForNode" />
+                <node concept="2YIFZM" id="2VFrVHdyDtK" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <node concept="pncrf" id="2QkJsC6uO0M" role="37wK5m" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
+                  <node concept="pncrf" id="2VFrVHdyDtL" role="37wK5m" />
+                  <node concept="1Q80Hx" id="2VFrVHdyDtM" role="37wK5m" />
                 </node>
                 <node concept="liA8E" id="2QkJsC6uO0N" role="2OqNvi">
                   <ref role="37wK5l" to="e57x:2QkJsC6uFVr" resolve="getLineWidth" />
@@ -3125,10 +3128,11 @@
           <node concept="3clFbS" id="8xY_IhAuGM" role="2VODD2">
             <node concept="3clFbF" id="2Uh1RDYXlKN" role="3cqZAp">
               <node concept="2OqwBi" id="2Uh1RDYXlKO" role="3clFbG">
-                <node concept="2YIFZM" id="2Uh1RDYXlKP" role="2Oq$k0">
-                  <ref role="37wK5l" to="e57x:50UR0qsbou1" resolve="resolveStyleForNode" />
+                <node concept="2YIFZM" id="2VFrVHdyE8z" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <node concept="pncrf" id="2Uh1RDYXlKQ" role="37wK5m" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
+                  <node concept="pncrf" id="2VFrVHdyE8$" role="37wK5m" />
+                  <node concept="1Q80Hx" id="2VFrVHdyE8_" role="37wK5m" />
                 </node>
                 <node concept="liA8E" id="2Uh1RDYXlKR" role="2OqNvi">
                   <ref role="37wK5l" to="e57x:50UR0qsbz9g" resolve="getLineColor" />
@@ -3145,10 +3149,11 @@
           <node concept="3clFbS" id="2Uh1RDYXlKV" role="2VODD2">
             <node concept="3clFbF" id="2Uh1RDYXlKW" role="3cqZAp">
               <node concept="2OqwBi" id="2Uh1RDYXlKX" role="3clFbG">
-                <node concept="2YIFZM" id="2Uh1RDYXlKY" role="2Oq$k0">
+                <node concept="2YIFZM" id="2VFrVHdyENS" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:50UR0qsbou1" resolve="resolveStyleForNode" />
-                  <node concept="pncrf" id="2Uh1RDYXlKZ" role="37wK5m" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
+                  <node concept="pncrf" id="2VFrVHdyENT" role="37wK5m" />
+                  <node concept="1Q80Hx" id="2VFrVHdyENU" role="37wK5m" />
                 </node>
                 <node concept="liA8E" id="2Uh1RDYXlL0" role="2OqNvi">
                   <ref role="37wK5l" to="e57x:2QkJsC6uFVr" resolve="getLineWidth" />
@@ -3175,10 +3180,11 @@
           <node concept="3clFbS" id="8xY_IhAbg$" role="2VODD2">
             <node concept="3clFbF" id="2QkJsC6_zEm" role="3cqZAp">
               <node concept="2OqwBi" id="2QkJsC6_zEn" role="3clFbG">
-                <node concept="2YIFZM" id="2QkJsC6_zEo" role="2Oq$k0">
+                <node concept="2YIFZM" id="2VFrVHdyFvJ" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:50UR0qsbou1" resolve="resolveStyleForNode" />
-                  <node concept="pncrf" id="2QkJsC6_zEp" role="37wK5m" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
+                  <node concept="pncrf" id="2VFrVHdyFvK" role="37wK5m" />
+                  <node concept="1Q80Hx" id="2VFrVHdyFvL" role="37wK5m" />
                 </node>
                 <node concept="liA8E" id="2QkJsC6_zEq" role="2OqNvi">
                   <ref role="37wK5l" to="e57x:2QkJsC6_yVE" resolve="getTextBackgroundColor" />
@@ -3202,10 +3208,11 @@
           <node concept="3clFbS" id="8xY_IhAbEA" role="2VODD2">
             <node concept="3clFbF" id="2QkJsC6_yt$" role="3cqZAp">
               <node concept="2OqwBi" id="2QkJsC6_yt_" role="3clFbG">
-                <node concept="2YIFZM" id="2QkJsC6_ytA" role="2Oq$k0">
+                <node concept="2YIFZM" id="2VFrVHdyFL_" role="2Oq$k0">
                   <ref role="1Pybhc" to="e57x:50UR0qsbos5" resolve="EditorDynamicStyleResolver" />
-                  <ref role="37wK5l" to="e57x:50UR0qsbou1" resolve="resolveStyleForNode" />
-                  <node concept="pncrf" id="2QkJsC6_ytB" role="37wK5m" />
+                  <ref role="37wK5l" to="e57x:2VFrVHdy5jq" resolve="resolveCachedStyleForNodeAndEditor" />
+                  <node concept="pncrf" id="2VFrVHdyFLA" role="37wK5m" />
+                  <node concept="1Q80Hx" id="2VFrVHdyFLB" role="37wK5m" />
                 </node>
                 <node concept="liA8E" id="2QkJsC6_ytC" role="2OqNvi">
                   <ref role="37wK5l" to="e57x:2QkJsC6_yVE" resolve="getTextBackgroundColor" />
