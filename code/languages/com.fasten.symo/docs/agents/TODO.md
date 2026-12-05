@@ -121,6 +121,23 @@ full checklist is in [metamodel-audit-sysmlv2-2026-12-01-todo.md](metamodel-audi
 
 Track progress there, not here.
 
+### Follow-ups from D13, metadata body entries ([ADR 0050](../adr/0050-metadata-body-entries-are-reference-usages.md), 2026-12-05)
+
+- [ ] **Import specializations on body entries.** `reviewer : String [1] :> x = "Mira"` is still rejected by the
+  importer. The slots (typing, multiplicity, subsets, further redefinitions) are already inherited, and the editor and
+  textgen already show them. Only the importer mapping and round-trip tests are missing.
+- [ ] **`:=` and `default` values in bodies.** These come with audit D15 (FeatureValue), not as a metadata-only change.
+- [ ] **Non-feature body members.** Definitions, aliases and imports inside a metadata body are still rejected. This
+  means widening the specialized `content` target on `SysMLv2MetadataUsage` and `SysMLv2MetadataBodyUsage` to a small
+  interface. Existing nodes stay valid.
+- [ ] **Check rule for inexpressible inherited features.** A body entry inherits name, short name, visibility,
+  direction, `abstract`, `end`, `endFeature`, prefix metadata and similar features that the body syntax cannot express
+  and the shorthand editor does not show. Nothing sets them today. A mutation-checked check rule should reject them.
+- [ ] **Library features in the top-level scope.** A top-level entry's redefinition scope now also offers the features
+  inherited from the implicit library supertypes (`Metaobject` and the Item/Occurrence features). That is
+  spec-correct, but it makes completion noisier than before. Decide whether completion should rank the metadata
+  definition's own features first.
+
 ## Add checking rules for known `com.symo.plantuml` generated-syntax gaps
 
 A model passing all MPS-side checks should generate syntactically correct PlantUML. Two confirmed

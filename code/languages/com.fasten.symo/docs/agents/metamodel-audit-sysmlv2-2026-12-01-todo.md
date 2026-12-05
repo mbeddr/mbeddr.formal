@@ -58,8 +58,10 @@ Node counts are from the audit snapshot and indicate migration cost.
 > - [x] Add a coverage guard: a test or checking rule that fails when a containment link able to hold named
 >   members is not covered by `ownedMembers()`. Mutation-check it. (ADR 0047,
 >   `testEveryMemberLinkGoesThroughTheProjections`.)
-> - [ ] Register each new wrapper or content link in the projection. The next candidates are D5 and D13
->   (D12 done 2026-12-05: `thenAction` joins `SysMLv2IfActionUsage.ownedFeatures`, ADR 0049).
+> - [ ] Register each new wrapper or content link in the projection. The remaining candidate is D5
+>   (D12 done 2026-12-05: `thenAction` joins `SysMLv2IfActionUsage.ownedFeatures`, ADR 0049; D13 done
+>   2026-12-05: metadata body entries live in specialized `content` links, which the projection already
+>   covers, ADR 0050).
 > - [ ] Per-concept `content` lists (15 or more declaring concepts; moved here from D3 on 2026-12-04). They stay
 >   per concept as accepted flattening; the action item is covered by the projection items above.
 >
@@ -647,9 +649,22 @@ Node counts are from the audit snapshot and indicate migration cost.
   - Tests: `_431_IfBodyActionScope` (scopes), `_165_IfBodyActionContracts` (importer round trips).
     - Mutant `ownedFeatures` without `thenAction`: `_431.testNamedBodiesAreOwnedByTheIf` and `_260` fail.
     - Mutant importer without `isExplicitAction`: `_165.testExplicitAnonymousAndEmptyBodies` fails.
-- [ ] **D13 — Metadata body features are not usages.**
-  - `SysMLv2MetadataValue` (feature + value + nested `entries`; 58 nodes) stands in for the spec's
-    `MetadataBodyUsage : ReferenceUsage`, with redefinition and FeatureValue (8.2.2.27).
+- [x] **D13 — Metadata body features are not usages.** Done 2026-12-05,
+  [ADR 0050](../adr/0050-metadata-body-entries-are-reference-usages.md).
+  - ~~`SysMLv2MetadataValue` (feature + value + nested `entries`; 58 nodes) stands in for the spec's
+    `MetadataBodyUsage : ReferenceUsage`, with redefinition and FeatureValue (8.2.2.27).~~
+  - Fix:
+    - new `SysMLv2MetadataBodyUsage extends SysMLv2ReferenceUsage`;
+    - the redefined feature is the inherited `redefines`, the value the inherited `value`;
+    - `SysMLv2MetadataUsage` and `SysMLv2MetadataBodyUsage` each specialize the inherited `content` to
+      `SysMLv2MetadataBodyUsage`, so the entries go through the `ownedMembers()` projection;
+    - the hand-written scope is gone; the generic redefinition scope applies.
+  - Scope option A: structure only, notation unchanged. The importer accepts and drops `ref`, `:>>` and
+    `redefines`. Specializations, non-feature body members, `:=` and `default` stay rejected (`:=` and
+    `default` belong to D15).
+  - Migration `MetadataValueToBodyUsage` (language version 29 → 30): 58 nodes migrated.
+  - Tests: `_510_MetadataBodyRedefinitionScope` (scopes), two keyword round trips in `_020_MetadataGapsTest`.
+    - Mutant `effectiveValue` reads `redefines` instead of `value`: `_175_MetadataFilterSemantics` fails.
 - [ ] **D14 — Prefix metadata is a separate concept.**
   - `SysMLv2PrefixMetadata` (23 nodes) is not a MetadataUsage.
   - Spec: `PrefixMetadataUsage : MetadataUsage`.
