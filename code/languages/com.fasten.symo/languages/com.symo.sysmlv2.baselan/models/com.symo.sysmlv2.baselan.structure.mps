@@ -771,6 +771,7 @@
     <property role="34LRSv" value="connect" />
     <property role="R4oN_" value="SysML v2 connection usage: [connection [name] [: Type]] connect a.b to c.d;" />
     <property role="3GE5qa" value="connection" />
+    <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="1TJgyi" id="BOR0Mn7r_G" role="1TKVEl">
       <property role="IQ2nx" value="717440187291777388" />
@@ -795,6 +796,7 @@
     <property role="34LRSv" value="interface" />
     <property role="R4oN_" value="SysML v2 interface usage: interface [name] [: Type] connect a.p to b.q;" />
     <property role="3GE5qa" value="interface" />
+    <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
   </node>
   <node concept="PlHQZ" id="3MUZSeG_f$B">
@@ -1628,6 +1630,7 @@
     <property role="TrG5h" value="SysMLv2AllocationUsage" />
     <property role="R4oN_" value="SysML v2 AllocationUsage (8.3.17), declaration form without allocate part" />
     <property role="34LRSv" value="allocation" />
+    <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLR$">
@@ -3809,6 +3812,90 @@
     </node>
     <node concept="PrWs8" id="swsL8wFvLD" role="PrDN$">
       <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="2Zh0FIpxQBY">
+    <property role="EcuMT" value="3445538194673068542" />
+    <property role="TrG5h" value="SysMLv2BinaryConnectionUsage" />
+    <property role="34LRSv" value="connect" />
+    <property role="R4oN_" value="connection usage in binary notation: ... connect a to b" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
+    <node concept="PrWs8" id="2Zh0FIpxQC6" role="PzmwI">
+      <ref role="PrY4T" node="2Zh0FIpxQC4" resolve="ISysMLv2BinaryConnectorForm" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="2Zh0FIpxQBZ">
+    <property role="EcuMT" value="3445538194673068543" />
+    <property role="TrG5h" value="SysMLv2NaryConnectionUsage" />
+    <property role="34LRSv" value="connect (...)" />
+    <property role="R4oN_" value="connection usage in n-ary notation: ... connect (a, b, c)" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
+    <node concept="PrWs8" id="2Zh0FIpxQC7" role="PzmwI">
+      <ref role="PrY4T" node="2Zh0FIpxQC5" resolve="ISysMLv2NaryConnectorForm" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="2Zh0FIpxQC0">
+    <property role="EcuMT" value="3445538194673068544" />
+    <property role="TrG5h" value="SysMLv2BinaryInterfaceUsage" />
+    <property role="34LRSv" value="interface" />
+    <property role="R4oN_" value="interface usage in binary notation: ... connect a to b" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1TJDcQ" node="3MUZSeG2mDe" resolve="SysMLv2InterfaceUsage" />
+    <node concept="PrWs8" id="2Zh0FIpxQC8" role="PzmwI">
+      <ref role="PrY4T" node="2Zh0FIpxQC4" resolve="ISysMLv2BinaryConnectorForm" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="2Zh0FIpxQC1">
+    <property role="EcuMT" value="3445538194673068545" />
+    <property role="TrG5h" value="SysMLv2NaryInterfaceUsage" />
+    <property role="34LRSv" value="interface (...)" />
+    <property role="R4oN_" value="interface usage in n-ary notation: ... connect (a, b, c)" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1TJDcQ" node="3MUZSeG2mDe" resolve="SysMLv2InterfaceUsage" />
+    <node concept="PrWs8" id="2Zh0FIpxQC9" role="PzmwI">
+      <ref role="PrY4T" node="2Zh0FIpxQC5" resolve="ISysMLv2NaryConnectorForm" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="2Zh0FIpxQC2">
+    <property role="EcuMT" value="3445538194673068546" />
+    <property role="TrG5h" value="SysMLv2BinaryAllocationUsage" />
+    <property role="34LRSv" value="allocation" />
+    <property role="R4oN_" value="allocation usage in binary notation: ... allocate a to b" />
+    <property role="3GE5qa" value="allocation" />
+    <ref role="1TJDcQ" node="3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
+    <node concept="PrWs8" id="2Zh0FIpxQCa" role="PzmwI">
+      <ref role="PrY4T" node="2Zh0FIpxQC4" resolve="ISysMLv2BinaryConnectorForm" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="2Zh0FIpxQC3">
+    <property role="EcuMT" value="3445538194673068547" />
+    <property role="TrG5h" value="SysMLv2NaryAllocationUsage" />
+    <property role="34LRSv" value="allocation (...)" />
+    <property role="R4oN_" value="allocation usage in n-ary notation: ... allocate (a, b, c)" />
+    <property role="3GE5qa" value="allocation" />
+    <ref role="1TJDcQ" node="3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
+    <node concept="PrWs8" id="2Zh0FIpxQCb" role="PzmwI">
+      <ref role="PrY4T" node="2Zh0FIpxQC5" resolve="ISysMLv2NaryConnectorForm" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="2Zh0FIpxQC4">
+    <property role="EcuMT" value="3445538194673068548" />
+    <property role="TrG5h" value="ISysMLv2BinaryConnectorForm" />
+    <property role="R4oN_" value="binary connector notation 'a to b' (spec BinaryConnectorPart / BinaryInterfacePart): exactly two ends, first is source" />
+    <property role="3GE5qa" value="connection" />
+    <node concept="PrWs8" id="2Zh0FIpxQCc" role="PrDN$">
+      <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="2Zh0FIpxQC5">
+    <property role="EcuMT" value="3445538194673068549" />
+    <property role="TrG5h" value="ISysMLv2NaryConnectorForm" />
+    <property role="R4oN_" value="n-ary connector notation '(a, b, c)' (spec NaryConnectorPart / NaryInterfacePart): at least two ends" />
+    <property role="3GE5qa" value="connection" />
+    <node concept="PrWs8" id="2Zh0FIpxQCd" role="PrDN$">
+      <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
     </node>
   </node>
 </model>

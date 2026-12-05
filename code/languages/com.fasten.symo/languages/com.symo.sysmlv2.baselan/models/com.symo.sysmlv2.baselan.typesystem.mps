@@ -42,6 +42,7 @@
         <child id="1154032183016" name="body" index="2LFqv$" />
       </concept>
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
+        <property id="2523873803623706117" name="isMultiline" index="hSjvv" />
         <child id="1197027771414" name="operand" index="2Oq$k0" />
         <child id="1197027833540" name="operation" index="2OqNvi" />
       </concept>
@@ -140,6 +141,7 @@
         <child id="1109201940907" name="parameter" index="11_B2D" />
       </concept>
       <concept id="1081773326031" name="jetbrains.mps.baseLanguage.structure.BinaryOperation" flags="nn" index="3uHJSO">
+        <property id="6527505295402282731" name="isMultiline" index="Vunmg" />
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
@@ -9544,36 +9546,54 @@
             </node>
           </node>
           <node concept="1eOMI4" id="swsL8xGT7P" role="3uHU7w">
-            <node concept="22lmx$" id="swsL8xGT7Q" role="1eOMHV">
-              <node concept="22lmx$" id="swsL8xGT7R" role="3uHU7B">
-                <node concept="2OqwBi" id="swsL8xGT7S" role="3uHU7B">
-                  <node concept="1YBJjd" id="swsL8xGT7T" role="2Oq$k0">
-                    <ref role="1YBMHb" node="swsL8xGT88" resolve="connector" />
+            <node concept="22lmx$" id="2Zh0FIpxQGp" role="1eOMHV">
+              <node concept="22lmx$" id="2Zh0FIpxQGq" role="3uHU7B">
+                <property role="Vunmg" value="false" />
+                <node concept="22lmx$" id="2Zh0FIpxQGr" role="3uHU7B">
+                  <property role="Vunmg" value="false" />
+                  <node concept="2OqwBi" id="2Zh0FIpxQGs" role="3uHU7B">
+                    <property role="hSjvv" value="false" />
+                    <node concept="1YBJjd" id="2Zh0FIpxQGt" role="2Oq$k0">
+                      <ref role="1YBMHb" node="swsL8xGT88" resolve="connector" />
+                    </node>
+                    <node concept="1mIQ4w" id="2Zh0FIpxQGu" role="2OqNvi">
+                      <node concept="chp4Y" id="2Zh0FIpxQGv" role="cj9EA">
+                        <ref role="cht4Q" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                      </node>
+                    </node>
                   </node>
-                  <node concept="1mIQ4w" id="swsL8xGT7U" role="2OqNvi">
-                    <node concept="chp4Y" id="swsL8xGT7V" role="cj9EA">
-                      <ref role="cht4Q" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                  <node concept="2OqwBi" id="2Zh0FIpxQGw" role="3uHU7w">
+                    <property role="hSjvv" value="false" />
+                    <node concept="1YBJjd" id="2Zh0FIpxQGx" role="2Oq$k0">
+                      <ref role="1YBMHb" node="swsL8xGT88" resolve="connector" />
+                    </node>
+                    <node concept="1mIQ4w" id="2Zh0FIpxQGy" role="2OqNvi">
+                      <node concept="chp4Y" id="2Zh0FIpxQGz" role="cj9EA">
+                        <ref role="cht4Q" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+                      </node>
                     </node>
                   </node>
                 </node>
-                <node concept="2OqwBi" id="swsL8xGT7W" role="3uHU7w">
-                  <node concept="1YBJjd" id="swsL8xGT7X" role="2Oq$k0">
+                <node concept="2OqwBi" id="2Zh0FIpxQG$" role="3uHU7w">
+                  <property role="hSjvv" value="false" />
+                  <node concept="1YBJjd" id="2Zh0FIpxQG_" role="2Oq$k0">
                     <ref role="1YBMHb" node="swsL8xGT88" resolve="connector" />
                   </node>
-                  <node concept="1mIQ4w" id="swsL8xGT7Y" role="2OqNvi">
-                    <node concept="chp4Y" id="swsL8xGT7Z" role="cj9EA">
-                      <ref role="cht4Q" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+                  <node concept="1mIQ4w" id="2Zh0FIpxQGA" role="2OqNvi">
+                    <node concept="chp4Y" id="2Zh0FIpxQGB" role="cj9EA">
+                      <ref role="cht4Q" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="2OqwBi" id="swsL8xGT80" role="3uHU7w">
-                <node concept="1YBJjd" id="swsL8xGT81" role="2Oq$k0">
+              <node concept="2OqwBi" id="2Zh0FIpxQGC" role="3uHU7w">
+                <property role="hSjvv" value="false" />
+                <node concept="1YBJjd" id="2Zh0FIpxQGD" role="2Oq$k0">
                   <ref role="1YBMHb" node="swsL8xGT88" resolve="connector" />
                 </node>
-                <node concept="1mIQ4w" id="swsL8xGT82" role="2OqNvi">
-                  <node concept="chp4Y" id="swsL8xGT83" role="cj9EA">
-                    <ref role="cht4Q" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                <node concept="1mIQ4w" id="2Zh0FIpxQGE" role="2OqNvi">
+                  <node concept="chp4Y" id="2Zh0FIpxQGF" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:2Zh0FIpxQC4" resolve="ISysMLv2BinaryConnectorForm" />
                   </node>
                 </node>
               </node>
@@ -9583,7 +9603,7 @@
         <node concept="3clFbS" id="swsL8xGT84" role="3clFbx">
           <node concept="2MkqsV" id="swsL8xGT85" role="3cqZAp">
             <node concept="Xl_RD" id="swsL8xGT86" role="2MkJ7o">
-              <property role="Xl_RC" value="A binding, succession, flow or message has at most two ends" />
+              <property role="Xl_RC" value="A connector in binary notation (a to b), a binding, succession, flow or message has at most two ends" />
             </node>
             <node concept="1YBJjd" id="swsL8xGT87" role="1urrMF">
               <ref role="1YBMHb" node="swsL8xGT88" resolve="connector" />

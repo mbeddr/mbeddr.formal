@@ -3,7 +3,7 @@
   <persistence version="9" />
   <attribute name="doNotGenerate" value="true" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="33" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="34" />
   </languages>
   <imports />
   <registry>
@@ -48,7 +48,6 @@
       <concept id="4544097993703497189" name="com.symo.sysmlv2.baselan.structure.SysMLv2EventOccurrenceUsage" flags="ng" index="2cjfND" />
       <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
       <concept id="4544097993703497186" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingUsage" flags="ng" index="2cjfNI" />
-      <concept id="4544097993703497187" name="com.symo.sysmlv2.baselan.structure.SysMLv2AllocationUsage" flags="ng" index="2cjfNJ" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
       </concept>
@@ -56,7 +55,6 @@
         <property id="4376090928952104929" name="withKeyword" index="2ghixy" />
         <child id="8400219580044645001" name="content" index="3jh06U" />
       </concept>
-      <concept id="4376090928935955022" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceUsage" flags="ng" index="2gGTnd" />
       <concept id="4376090928935955021" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceDefinition" flags="ng" index="2gGTne" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
@@ -99,6 +97,9 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="3445538194673068546" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryAllocationUsage" flags="ng" index="2QlAyT" />
+      <concept id="3445538194673068544" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryInterfaceUsage" flags="ng" index="2QlAyV" />
+      <concept id="3445538194673068542" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryConnectionUsage" flags="ng" index="2QlAH5" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="7270937308025280673" name="isConstant" index="07dpk" />
         <property id="7270937308025280667" name="isDerived" index="07dpI" />
@@ -1705,7 +1706,7 @@
           </node>
         </node>
       </node>
-      <node concept="2uUmlE" id="4QEfSMD5vq3" role="3Z9vGx">
+      <node concept="2QlAH5" id="4QEfSMD5vq3" role="3Z9vGx">
         <property role="3eyS6o" value="true" />
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="multicausations" />
@@ -1789,7 +1790,7 @@
           </node>
         </node>
       </node>
-      <node concept="2uUmlE" id="4QEfSMD5vqm" role="3Z9vGx">
+      <node concept="2QlAH5" id="4QEfSMD5vqm" role="3Z9vGx">
         <property role="3eyS6o" value="true" />
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="causations" />
@@ -4543,7 +4544,7 @@
           <property role="1_pRss" value="Meeting edges" />
           <property role="1_pRsu" value="true" />
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5v$Y" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5v$Y" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5v_0" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -4884,7 +4885,14 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vAg" role="3w00ZY">
+        <node concept="35c6Ng" id="4QEfSMD5vA2" role="66U85">
+          <node concept="AsIwX" id="4dRTMKM7db5" role="2_tBl3">
+            <node concept="AsIwU" id="4dRTMKM7db6" role="AsIwY">
+              <ref role="AsIwW" node="4QEfSMD5vzj" resolve="ConeOrCylinder" />
+            </node>
+          </node>
+        </node>
+        <node concept="2QlAH5" id="4QEfSMD5vAg" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vAi" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -4924,13 +4932,6 @@
                   <ref role="AsIwW" node="4QEfSMD5v$p" resolve="ae" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="35c6Ng" id="4QEfSMD5vA2" role="66U85">
-          <node concept="AsIwX" id="4dRTMKM7db5" role="2_tBl3">
-            <node concept="AsIwU" id="4dRTMKM7db6" role="AsIwY">
-              <ref role="AsIwW" node="4QEfSMD5vzj" resolve="ConeOrCylinder" />
             </node>
           </node>
         </node>
@@ -6977,7 +6978,7 @@
           <property role="1_pRss" value="Meeting edges" />
           <property role="1_pRsu" value="true" />
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vHJ" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vHJ" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vHL" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7017,7 +7018,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vHR" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vHR" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vHT" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7057,7 +7058,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vHZ" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vHZ" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vI1" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7097,7 +7098,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vI7" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vI7" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vI9" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7137,7 +7138,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vIf" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vIf" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vIh" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7177,7 +7178,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vIn" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vIn" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vIp" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7217,7 +7218,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vIv" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vIv" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vIx" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7257,7 +7258,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vIB" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vIB" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vID" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7297,7 +7298,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vIJ" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vIJ" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vIL" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7337,7 +7338,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vIR" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vIR" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vIT" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7381,7 +7382,7 @@
           <property role="1_pRss" value="Meeting vertices" />
           <property role="1_pRsu" value="true" />
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vJ0" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vJ0" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vJ2" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7421,7 +7422,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vJ8" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vJ8" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vJa" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7461,7 +7462,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vJg" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vJg" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vJi" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7501,7 +7502,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vJo" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vJo" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vJq" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7541,7 +7542,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vJw" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vJw" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vJy" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7581,7 +7582,14 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vJC" role="3w00ZY">
+        <node concept="35c6Ng" id="4QEfSMD5vBy" role="66U85">
+          <node concept="AsIwX" id="4dRTMKM7daN" role="2_tBl3">
+            <node concept="AsIwU" id="4dRTMKM7daO" role="AsIwY">
+              <ref role="AsIwW" node="4QEfSMD5vB5" resolve="Polyhedron" />
+            </node>
+          </node>
+        </node>
+        <node concept="2QlAH5" id="4QEfSMD5vJC" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vJE" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -7618,13 +7626,6 @@
                   <ref role="AsIwW" node="4QEfSMD5vDy" resolve="brrv" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="35c6Ng" id="4QEfSMD5vBy" role="66U85">
-          <node concept="AsIwX" id="4dRTMKM7daN" role="2_tBl3">
-            <node concept="AsIwU" id="4dRTMKM7daO" role="AsIwY">
-              <ref role="AsIwW" node="4QEfSMD5vB5" resolve="Polyhedron" />
             </node>
           </node>
         </node>
@@ -9002,7 +9003,7 @@
           <property role="1_pRss" value="Meeting edges" />
           <property role="1_pRsu" value="true" />
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vOE" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vOE" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vOG" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -9042,7 +9043,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vOM" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vOM" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vOO" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -9082,7 +9083,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vOU" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vOU" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vOW" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -9122,7 +9123,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vP2" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vP2" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vP4" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -9166,7 +9167,7 @@
           <property role="1_pRss" value="Meeting vertices" />
           <property role="1_pRsu" value="true" />
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vPb" role="3w00ZY">
+        <node concept="2QlAH5" id="4QEfSMD5vPb" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vPd" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -9206,7 +9207,14 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vPj" role="3w00ZY">
+        <node concept="35c6Ng" id="4QEfSMD5vM4" role="66U85">
+          <node concept="AsIwX" id="4dRTMKM7d9L" role="2_tBl3">
+            <node concept="AsIwU" id="4dRTMKM7d9M" role="AsIwY">
+              <ref role="AsIwW" node="4QEfSMD5vBx" resolve="CuboidOrTriangularPrism" />
+            </node>
+          </node>
+        </node>
+        <node concept="2QlAH5" id="4QEfSMD5vPj" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vPl" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -9243,13 +9251,6 @@
                   <ref role="AsIwW" node="4QEfSMD5vDm" resolve="trrv" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="35c6Ng" id="4QEfSMD5vM4" role="66U85">
-          <node concept="AsIwX" id="4dRTMKM7d9L" role="2_tBl3">
-            <node concept="AsIwU" id="4dRTMKM7d9M" role="AsIwY">
-              <ref role="AsIwW" node="4QEfSMD5vBx" resolve="CuboidOrTriangularPrism" />
             </node>
           </node>
         </node>
@@ -9681,7 +9682,14 @@
           <property role="1_pRss" value="Meeting apices." />
           <property role="1_pRsu" value="true" />
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5vRd" role="3w00ZY">
+        <node concept="35c6Ng" id="4QEfSMD5vQw" role="66U85">
+          <node concept="AsIwX" id="4dRTMKM7d9h" role="2_tBl3">
+            <node concept="AsIwU" id="4dRTMKM7d9i" role="AsIwY">
+              <ref role="AsIwW" node="4QEfSMD5vB5" resolve="Polyhedron" />
+            </node>
+          </node>
+        </node>
+        <node concept="2QlAH5" id="4QEfSMD5vRd" role="3w00ZY">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5vRf" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -9718,13 +9726,6 @@
                   <ref role="AsIwW" node="4QEfSMD5vR4" resolve="apex" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="35c6Ng" id="4QEfSMD5vQw" role="66U85">
-          <node concept="AsIwX" id="4dRTMKM7d9h" role="2_tBl3">
-            <node concept="AsIwU" id="4dRTMKM7d9i" role="AsIwY">
-              <ref role="AsIwW" node="4QEfSMD5vB5" resolve="Polyhedron" />
             </node>
           </node>
         </node>
@@ -106982,7 +106983,7 @@
           </node>
         </node>
       </node>
-      <node concept="2uUmlE" id="4QEfSMD5_mn" role="3Z9vGx">
+      <node concept="2QlAH5" id="4QEfSMD5_mn" role="3Z9vGx">
         <property role="3eyS6o" value="true" />
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="derivations" />
@@ -109140,7 +109141,7 @@
           </node>
         </node>
       </node>
-      <node concept="2cjfNJ" id="4QEfSMD5_uo" role="3Z9vGx">
+      <node concept="2QlAyT" id="4QEfSMD5_uo" role="3Z9vGx">
         <property role="TrG5h" value="allocations" />
         <property role="3eyS6o" value="true" />
         <property role="4JrGk" value="true" />
@@ -109958,7 +109959,7 @@
           </node>
         </node>
       </node>
-      <node concept="2uUmlE" id="4QEfSMD5_xf" role="3Z9vGx">
+      <node concept="2QlAH5" id="4QEfSMD5_xf" role="3Z9vGx">
         <property role="3eyS6o" value="true" />
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="connections" />
@@ -109990,7 +109991,7 @@
           </node>
         </node>
       </node>
-      <node concept="2uUmlE" id="4QEfSMD5_xl" role="3Z9vGx">
+      <node concept="2QlAH5" id="4QEfSMD5_xl" role="3Z9vGx">
         <property role="3eyS6o" value="true" />
         <property role="2uUmlw" value="true" />
         <property role="TrG5h" value="binaryConnections" />
@@ -110332,7 +110333,7 @@
             <property role="3bnkR9" value="thisConnection.done" />
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5_yK" role="2hs9UQ">
+        <node concept="2QlAH5" id="4QEfSMD5_yK" role="2hs9UQ">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5_yM" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -110364,7 +110365,7 @@
             </node>
           </node>
         </node>
-        <node concept="2uUmlE" id="4QEfSMD5_yR" role="2hs9UQ">
+        <node concept="2QlAH5" id="4QEfSMD5_yR" role="2hs9UQ">
           <property role="2uUmlw" value="true" />
           <node concept="2uUmlD" id="4QEfSMD5_yT" role="2uUmly">
             <property role="2uUgYw" value="true" />
@@ -111137,7 +111138,7 @@
           </node>
         </node>
       </node>
-      <node concept="2gGTnd" id="4QEfSMD5__q" role="3Z9vGx">
+      <node concept="2QlAyV" id="4QEfSMD5__q" role="3Z9vGx">
         <property role="TrG5h" value="interfaces" />
         <property role="3eyS6o" value="true" />
         <property role="4JrGk" value="true" />
@@ -111163,7 +111164,7 @@
           </node>
         </node>
       </node>
-      <node concept="2gGTnd" id="4QEfSMD5__v" role="3Z9vGx">
+      <node concept="2QlAyV" id="4QEfSMD5__v" role="3Z9vGx">
         <property role="TrG5h" value="binaryInterfaces" />
         <property role="3eyS6o" value="true" />
         <property role="4JrGk" value="true" />
