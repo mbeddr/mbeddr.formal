@@ -2,7 +2,7 @@
 <model ref="r:b72c5de8-703c-4579-b9f4-0ac2015a7bfe(com.symo.sysmlv2.tutorial.lessons.Part_E_Linking_the_Model.Lesson_01_Assign_Functions_to_Parts)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
   </languages>
   <imports />
   <registry>
@@ -10,8 +10,7 @@
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885160006" name="com.symo.sysmlv2.baselan.structure.SysMLv2AllocationDefinition" flags="ng" index="66VQu" />
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
-        <property id="8930763252717678344" name="upper" index="8EhVk" />
-        <property id="8930763252717678343" name="lower" index="8EhVr" />
+        <child id="7743382020315497707" name="upperBound" index="2MuO00" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
@@ -47,6 +46,9 @@
         <child id="4117158836660161406" name="references" index="3fR_Pr" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
+      <concept id="7743382020224282260" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInteger" flags="ng" index="2SUQDZ">
+        <property id="7743382020224282266" name="value" index="2SUQDL" />
+      </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
@@ -139,8 +141,9 @@
         <node concept="8GF0z" id="5Y_BWoWFiGf" role="3w00ZY">
           <property role="TrG5h" value="motors" />
           <node concept="8EhVq" id="5Y_BWoWFiGg" role="SPUDo">
-            <property role="8EhVr" value="4" />
-            <property role="8EhVk" value="4" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdVc" role="2MuO00">
+              <property role="2SUQDL" value="4" />
+            </node>
           </node>
           <node concept="35c6Ng" id="5Y_BWoWFiGh" role="SPUDp">
             <node concept="AsIwX" id="5Y_BWoWFiGi" role="2_tBl3">

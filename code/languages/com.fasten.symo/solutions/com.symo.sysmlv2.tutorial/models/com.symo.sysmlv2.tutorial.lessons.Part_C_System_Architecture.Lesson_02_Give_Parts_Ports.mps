@@ -2,14 +2,13 @@
 <model ref="r:708c74af-605a-46e8-bdb3-a328c56f6401(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_02_Give_Parts_Ports)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
   </languages>
   <imports />
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
-        <property id="8930763252717678344" name="upper" index="8EhVk" />
-        <property id="8930763252717678343" name="lower" index="8EhVr" />
+        <child id="7743382020315497707" name="upperBound" index="2MuO00" />
       </concept>
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
@@ -29,6 +28,9 @@
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+      </concept>
+      <concept id="7743382020224282260" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInteger" flags="ng" index="2SUQDZ">
+        <property id="7743382020224282266" name="value" index="2SUQDL" />
       </concept>
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
@@ -141,8 +143,9 @@
         <node concept="3xZtmn" id="dFZSseEfZn" role="3w00ZY">
           <property role="TrG5h" value="motorCommands" />
           <node concept="8EhVq" id="dFZSseEfZs" role="SPUDo">
-            <property role="8EhVr" value="6" />
-            <property role="8EhVk" value="6" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUp" role="2MuO00">
+              <property role="2SUQDL" value="6" />
+            </node>
           </node>
           <node concept="35c6Ng" id="dFZSseEfZo" role="SPUDp">
             <property role="1Aai1d" value="true" />

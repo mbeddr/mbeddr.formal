@@ -2,14 +2,14 @@
 <model ref="r:f08f5305-c96a-4794-8ece-3b1aaece3075(com.symo.sysmlv2.tutorial.lessons.Part_A_Foundations.Lesson_02_Several_of_a_Kind)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
   </languages>
   <imports />
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
-        <property id="8930763252717678344" name="upper" index="8EhVk" />
-        <property id="8930763252717678343" name="lower" index="8EhVr" />
+        <child id="7743382020315497707" name="upperBound" index="2MuO00" />
+        <child id="7743382020315497703" name="lowerBound" index="2MuO0c" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
@@ -29,6 +29,9 @@
         <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+      </concept>
+      <concept id="7743382020224282260" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInteger" flags="ng" index="2SUQDZ">
+        <property id="7743382020224282266" name="value" index="2SUQDL" />
       </concept>
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
@@ -109,8 +112,9 @@
           <property role="TrG5h" value="propellers" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="7vLXn591EUq" role="SPUDo">
-            <property role="8EhVr" value="4" />
-            <property role="8EhVk" value="4" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUe" role="2MuO00">
+              <property role="2SUQDL" value="4" />
+            </node>
           </node>
           <node concept="35c6Ng" id="7vLXn591EUp" role="SPUDp">
             <node concept="AsIwX" id="4dRTMKM7djv" role="2_tBl3">
@@ -211,8 +215,12 @@
         <node concept="8GF0z" id="7vLXn591EUG" role="3w00ZY">
           <property role="TrG5h" value="spareBattery" />
           <node concept="8EhVq" id="7vLXn591EUI" role="SPUDo">
-            <property role="8EhVr" value="0" />
-            <property role="8EhVk" value="1" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUf" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDZ" id="6HQ1eJqUdUg" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
           </node>
           <node concept="35c6Ng" id="7vLXn591EUH" role="SPUDp">
             <node concept="AsIwX" id="4dRTMKM7djg" role="2_tBl3">
@@ -229,8 +237,9 @@
           <property role="TrG5h" value="propellers" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="7vLXn591EUL" role="SPUDo">
-            <property role="8EhVr" value="6" />
-            <property role="8EhVk" value="6" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUh" role="2MuO00">
+              <property role="2SUQDL" value="6" />
+            </node>
           </node>
           <node concept="35c6Ng" id="7vLXn591EUK" role="SPUDp">
             <node concept="AsIwX" id="4dRTMKM7djd" role="2_tBl3">

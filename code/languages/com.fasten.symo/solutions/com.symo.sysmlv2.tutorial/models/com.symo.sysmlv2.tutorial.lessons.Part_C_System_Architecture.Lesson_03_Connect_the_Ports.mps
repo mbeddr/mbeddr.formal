@@ -2,7 +2,7 @@
 <model ref="r:1a1c8a6d-da0c-4eb7-8aac-11f080110708(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_03_Connect_the_Ports)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
   </languages>
   <imports />
   <registry>
@@ -11,8 +11,7 @@
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
-        <property id="8930763252717678344" name="upper" index="8EhVk" />
-        <property id="8930763252717678343" name="lower" index="8EhVr" />
+        <child id="7743382020315497707" name="upperBound" index="2MuO00" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
@@ -510,8 +509,9 @@
           <property role="TrG5h" value="latches" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="dFZSsh_dFN" role="SPUDo">
-            <property role="8EhVr" value="2" />
-            <property role="8EhVk" value="2" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUq" role="2MuO00">
+              <property role="2SUQDL" value="2" />
+            </node>
           </node>
           <node concept="35c6Ng" id="dFZSsh_dFK" role="SPUDp">
             <node concept="AsIwX" id="dFZSsh_dFL" role="2_tBl3">
@@ -531,8 +531,9 @@
           <property role="TrG5h" value="releaseOut" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="dFZSsh_dFV" role="SPUDo">
-            <property role="8EhVr" value="2" />
-            <property role="8EhVk" value="2" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUr" role="2MuO00">
+              <property role="2SUQDL" value="2" />
+            </node>
           </node>
           <node concept="35c6Ng" id="dFZSsh_dFR" role="SPUDp">
             <property role="1Aai1d" value="true" />
@@ -817,8 +818,9 @@
         <node concept="8GF0z" id="dFZSsh_dH5" role="3w00ZY">
           <property role="TrG5h" value="weightSensors" />
           <node concept="8EhVq" id="4WRUqFfWH7C" role="SPUDo">
-            <property role="8EhVr" value="2" />
-            <property role="8EhVk" value="2" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUs" role="2MuO00">
+              <property role="2SUQDL" value="2" />
+            </node>
           </node>
           <node concept="35c6Ng" id="dFZSsh_dH6" role="SPUDp">
             <node concept="AsIwX" id="dFZSsh_dH7" role="2_tBl3">
@@ -837,8 +839,9 @@
         <node concept="3xZtmn" id="dFZSsh_dHb" role="3w00ZY">
           <property role="TrG5h" value="weightIn" />
           <node concept="8EhVq" id="4WRUqFfWH7D" role="SPUDo">
-            <property role="8EhVr" value="2" />
-            <property role="8EhVk" value="2" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUt" role="2MuO00">
+              <property role="2SUQDL" value="2" />
+            </node>
           </node>
           <node concept="35c6Ng" id="dFZSsh_dHc" role="SPUDp">
             <property role="1Aai1d" value="true" />
@@ -959,8 +962,9 @@
           <property role="TrG5h" value="weightSensors" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="4WRUqFfWH7P" role="SPUDo">
-            <property role="8EhVr" value="2" />
-            <property role="8EhVk" value="2" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUu" role="2MuO00">
+              <property role="2SUQDL" value="2" />
+            </node>
           </node>
           <node concept="35c6Ng" id="dFZSsh_dHK" role="SPUDp">
             <node concept="AsIwX" id="dFZSsh_dHL" role="2_tBl3">
@@ -980,8 +984,9 @@
           <property role="TrG5h" value="weightIn" />
           <property role="4JrGu" value="true" />
           <node concept="8EhVq" id="4WRUqFfWH7Q" role="SPUDo">
-            <property role="8EhVr" value="2" />
-            <property role="8EhVk" value="2" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUv" role="2MuO00">
+              <property role="2SUQDL" value="2" />
+            </node>
           </node>
           <node concept="35c6Ng" id="dFZSsh_dHQ" role="SPUDp">
             <property role="1Aai1d" value="true" />

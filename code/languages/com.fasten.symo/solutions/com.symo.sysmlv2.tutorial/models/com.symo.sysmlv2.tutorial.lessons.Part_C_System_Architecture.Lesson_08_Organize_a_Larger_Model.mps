@@ -2,7 +2,7 @@
 <model ref="r:4fd27074-07bd-4638-9247-f35c1022283a(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_08_Organize_a_Larger_Model)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -10,8 +10,7 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
-        <property id="8930763252717678344" name="upper" index="8EhVk" />
-        <property id="8930763252717678343" name="lower" index="8EhVr" />
+        <child id="7743382020315497707" name="upperBound" index="2MuO00" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
@@ -34,6 +33,9 @@
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
+      </concept>
+      <concept id="7743382020224282260" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInteger" flags="ng" index="2SUQDZ">
+        <property id="7743382020224282266" name="value" index="2SUQDL" />
       </concept>
       <concept id="7267068243654035155" name="com.symo.sysmlv2.baselan.structure.SysMLv2LibraryPackage" flags="ng" index="31n9r3" />
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
@@ -137,8 +139,9 @@
         <node concept="8GF0z" id="6p3MfvrijgJ" role="3w00ZY">
           <property role="TrG5h" value="cells" />
           <node concept="8EhVq" id="6p3MfvrijgK" role="SPUDo">
-            <property role="8EhVr" value="4" />
-            <property role="8EhVk" value="4" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdUZ" role="2MuO00">
+              <property role="2SUQDL" value="4" />
+            </node>
           </node>
           <node concept="35c6Ng" id="6p3MfvrijgL" role="SPUDp">
             <node concept="AsIwX" id="6p3MfvrijgM" role="2_tBl3">
@@ -257,8 +260,9 @@
         <node concept="8GF0z" id="6p3MfvrijhR" role="3w00ZY">
           <property role="TrG5h" value="motors" />
           <node concept="8EhVq" id="6p3MfvrijhS" role="SPUDo">
-            <property role="8EhVr" value="4" />
-            <property role="8EhVk" value="4" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdV0" role="2MuO00">
+              <property role="2SUQDL" value="4" />
+            </node>
           </node>
           <node concept="35c6Ng" id="6p3MfvrijhT" role="SPUDp">
             <node concept="AsIwX" id="6p3MfvrijhU" role="2_tBl3">
@@ -394,8 +398,9 @@
         <node concept="8GF0z" id="6p3MfvrijiD" role="3w00ZY">
           <property role="TrG5h" value="spareCells" />
           <node concept="8EhVq" id="6p3MfvrijiE" role="SPUDo">
-            <property role="8EhVr" value="8" />
-            <property role="8EhVk" value="8" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdV1" role="2MuO00">
+              <property role="2SUQDL" value="8" />
+            </node>
           </node>
           <node concept="35c6Ng" id="6p3MfvrijiF" role="SPUDp">
             <node concept="AsIwX" id="6p3MfvrijiG" role="2_tBl3">
@@ -500,8 +505,9 @@
         <node concept="8GF0z" id="6p3MfvrijjF" role="3w00ZY">
           <property role="TrG5h" value="motors" />
           <node concept="8EhVq" id="6p3MfvrijjG" role="SPUDo">
-            <property role="8EhVr" value="4" />
-            <property role="8EhVk" value="4" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdV2" role="2MuO00">
+              <property role="2SUQDL" value="4" />
+            </node>
           </node>
           <node concept="35c6Ng" id="6p3MfvrijjH" role="SPUDp">
             <node concept="AsIwX" id="6p3MfvrijjI" role="2_tBl3">

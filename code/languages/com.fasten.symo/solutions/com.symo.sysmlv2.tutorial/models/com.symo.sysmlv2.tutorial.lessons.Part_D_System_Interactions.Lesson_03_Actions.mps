@@ -2,7 +2,7 @@
 <model ref="r:1a0f92ce-ea19-4853-b130-ed5d490a1350(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_03_Actions)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
   </languages>
   <imports />
   <registry>
@@ -13,8 +13,8 @@
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
-        <property id="8930763252717678344" name="upper" index="8EhVk" />
-        <property id="8930763252717678343" name="lower" index="8EhVr" />
+        <child id="7743382020315497707" name="upperBound" index="2MuO00" />
+        <child id="7743382020315497703" name="lowerBound" index="2MuO0c" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
@@ -45,6 +45,10 @@
         <child id="4117158836660161406" name="references" index="3fR_Pr" />
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
+      <concept id="7743382020224282263" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInfinity" flags="ng" index="2SUQDW" />
+      <concept id="7743382020224282260" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInteger" flags="ng" index="2SUQDZ">
+        <property id="7743382020224282266" name="value" index="2SUQDL" />
+      </concept>
       <concept id="3548282586720795162" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedUsage" flags="ngI" index="2T378G">
         <child id="6353433212932081538" name="content" index="SPUDq" />
       </concept>
@@ -354,8 +358,10 @@
         <node concept="SPUEF" id="6wXJlaqE8vk" role="66U86">
           <property role="TrG5h" value="photograph" />
           <node concept="8EhVq" id="6wXJlaqE8vl" role="SPUDo">
-            <property role="8EhVr" value="1" />
-            <property role="8EhVk" value="*" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdV3" role="2MuO0c">
+              <property role="2SUQDL" value="1" />
+            </node>
+            <node concept="2SUQDW" id="6HQ1eJqUdV4" role="2MuO00" />
           </node>
         </node>
         <node concept="SPUEF" id="6wXJlaqE8vm" role="66U86">
@@ -715,8 +721,10 @@
           <property role="TrG5h" value="images" />
           <property role="3BsQkQ" value="14BVFjUMGE9/in" />
           <node concept="8EhVq" id="6wXJlaqE8wZ" role="SPUDo">
-            <property role="8EhVr" value="1" />
-            <property role="8EhVk" value="*" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdV5" role="2MuO0c">
+              <property role="2SUQDL" value="1" />
+            </node>
+            <node concept="2SUQDW" id="6HQ1eJqUdV6" role="2MuO00" />
           </node>
           <node concept="35c6Ng" id="6wXJlaqE8x0" role="SPUDp">
             <node concept="AsIwX" id="6wXJlaqE8x1" role="2_tBl3">
@@ -778,8 +786,10 @@
         <node concept="SPUEF" id="6wXJlaqE8xj" role="66U86">
           <property role="TrG5h" value="photograph" />
           <node concept="8EhVq" id="6wXJlaqE8xk" role="SPUDo">
-            <property role="8EhVr" value="1" />
-            <property role="8EhVk" value="*" />
+            <node concept="2SUQDZ" id="6HQ1eJqUdV7" role="2MuO0c">
+              <property role="2SUQDL" value="1" />
+            </node>
+            <node concept="2SUQDW" id="6HQ1eJqUdV8" role="2MuO00" />
           </node>
           <node concept="35c6Ng" id="6wXJlaqE8xl" role="SPUDp">
             <node concept="AsIwX" id="6wXJlaqE8xm" role="2_tBl3">
