@@ -848,8 +848,8 @@ Easy to get wrong: `query_nodes` takes everything under `parameters` (`conceptRe
 `operation` such as `FIND_INSTANCES`; `get_concept_details` takes `conceptRefs`;
 `search_root_node_by_name` takes `names`; `search_concepts` takes `searchTexts`;
 `insert_root_node_from_json` takes `modelReference` and `json` (a file path for anything over about 4 KB);
-`alter_nodes MAKE` takes `parameters: {modules: [...], rebuild: true}`. A value sent under a wrong name is
-silently ignored or rejected with an "operation is required" style message. Inline `childJson` is limited
+`alter_nodes MAKE` takes `parameters: {modules: [...], rebuild: true}`. A misspelled key inside `parameters` is
+rejected with the closest accepted spelling. Inline `childJson` is limited
 to about 4 KB, so write bigger blueprints to a file.
 
 ## `alter_nodes MAKE` times out on the first call, then reports "Another make session is already active" (2026-11-15)
@@ -1317,13 +1317,6 @@ prove the editor works. An editor test that anchors on a generated `Constant_*` 
 What the live check settled: a `BEFORE` contribution (`#` → prefix metadata) is reached only through a grammar-cells holder
 cell in front of the caret, and an `OptionalCell` cannot lead with an enum property that has no keyword (see the
 optional-cell gotcha above). Use a cell the user actually types into, and check the behavior in the live editor.
-
-## Short concept names in a blueprint can resolve to another language's concept (2026-10-27)
-
-A textGen blueprint with `concept: "NodeParameter"` resolved to `jetbrains.mps.lang.dataFlow.structure.NodeParameter`,
-not the textGen one. The insert then reported `not applicable in this context`, and the model gained a stray
-`jetbrains.mps.lang.dataFlow` used-language entry in the `.mpl`. Use fully-qualified concept names in blueprints. To drop
-the stray dependency, use `mps_mcp_model_used_language` (kind `language`, operation `DELETE`), not a hand edit.
 
 ## Editor cell insert shifts generated cell ids; `AnonymousCellAnnotation.cellId` breaks silently (2026-10-27)
 
@@ -3044,22 +3037,6 @@ concept you haven't built in *this exact context* before, search the project fir
 the root concept, e.g. `CellActionMapDeclaration`) for an existing working instance — even for a
 different concept or language — and copy its exact implicit-parameter concept rather than guessing or
 reusing one from an adjacent-but-different context.
-
-## `LIST_CONCEPT_ASPECTS` can miss an existing behavior/editor root (2026-08-25)
-
-`mps_mcp_query_structure LIST_CONCEPT_ASPECTS`, even with `includeInherited: true`, is not reliable
-proof that a concept lacks a behavior/editor/other aspect root — it can report a concept as having no
-aspects of its own (only inheriting from its superconcept) when a real, working aspect root for that
-exact concept exists. `search_root_node_by_name` on the exact expected names can also come back empty
-for the same node.
-
-**How to apply:** to check whether a concept already has a behavior/editor/other aspect root, use
-`mps_mcp_query_nodes FIND_USAGES` on the concept's own structure `ConceptDeclaration` node (scope
-`"all"`) — this finds every reference *to* it, including a `ConceptBehavior.concept` or
-`ConceptEditorDeclaration.conceptDeclaration` reference, regardless of the aspect root's own name or
-any blind spot in `LIST_CONCEPT_ASPECTS`. Don't conclude "this concept has no behavior/editor" from
-`LIST_CONCEPT_ASPECTS` or name-guessing alone — verify with `FIND_USAGES` before asserting a gap,
-especially before proposing to "fix" something that might already work.
 
 ## A collapsed `OptionalCell` with no real neighbor has no reachable caret stop (2026-08-25)
 
