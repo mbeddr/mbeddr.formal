@@ -595,13 +595,18 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Fix direction:** make `references` [0..1] and derive the role-specific accessors from it. Relates to
   [ADR 0009](../adr/0009-role-specific-usage-references.md).
 
-### [ ] D10 — [3] Multiplicities and literals are strings; literal metaclasses are merged
+### [x] D10 — [3] Multiplicities and literals are strings; literal metaclasses are merged
 
 > **Step A (literals) done 2026-12-06 ([ADR 0059](../adr/0059-literal-expressions-are-typed-subconcepts.md)).**
 > - `SysMLv2LiteralExpression` is abstract; subconcepts `LiteralBoolean`, `LiteralInteger`, `LiteralRational`,
 >   `LiteralString`, `LiteralInfinity`, `NullExpression`. Integer and rational values are constrained strings.
 > - A negative number is a unary minus around the literal.
-> - Open, step B: multiplicity bounds as expression children (`lowerBound`/`upperBound`).
+>
+> **Step B (multiplicity bounds) done 2026-12-06 ([ADR 0060](../adr/0060-multiplicity-bounds-are-expressions.md)).**
+> - `SysMLv2Multiplicity` has `lowerBound [0..1]` and `upperBound [1]` expression children instead of the
+>   `lower`/`upper` strings. `[5]` has only an upper bound.
+> - A bound is a literal or a `FeatureReferenceExpression` (constraint `canBeParent`); `[n]` is a reference.
+> - `MultiplicityBounds` reads and writes bounds; migration 39 → 40.
 
 - **MPS:**
   - `SysMLv2Multiplicity` (`BaseConcept`, `lower/upper : string`, 2,716 nodes).

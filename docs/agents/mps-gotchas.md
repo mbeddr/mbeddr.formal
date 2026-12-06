@@ -12,6 +12,15 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A `canBeParent` violation is reported on the parent, not on the rejected child (2026-12-06)
+
+When a `canBeParent` constraint rejects a child, model checking reports
+`Node '(instance of P)' cannot be parent of node '(instance of C)'` on the parent P. The child C itself has no
+problem. In a `NodesTestCase`, a `has error` (`NodeErrorCheckOperation`) on the rejected child therefore fails.
+Put it on the parent. With one parent per test case (one multiplicity per usage in `_540_MultiplicityBoundKinds`),
+it is still clear which child broke the rule. A `canBeChild` violation, in contrast, is reported on the child
+(`Node 'x' cannot be child of node 'Y'`).
+
 ## A constrained property cell rejects a leading `-`; wrap with a FIRST_POSITION keymap (2026-12-06)
 
 A property whose data type is a constrained string (`SysMLv2IntegerText`, `[0-9]+`) does not accept typed
