@@ -326,15 +326,18 @@
     <property role="34LRSv" value="[ lower ... upper ]" />
     <property role="R4oN_" value="multiplicity" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="6coPuU2Lo0E" role="1TKVEl">
-      <property role="IQ2nx" value="8930763252717678343" />
-      <property role="TrG5h" value="lower" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    <node concept="1TJgyj" id="6HQ1eJp3kjB" role="1TKVEi">
+      <property role="IQ2ns" value="7743382020315497703" />
+      <property role="20kJfa" value="lowerBound" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
-    <node concept="1TJgyi" id="6coPuU2Lo0F" role="1TKVEl">
-      <property role="IQ2nx" value="8930763252717678344" />
-      <property role="TrG5h" value="upper" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    <node concept="1TJgyj" id="6HQ1eJp3kjF" role="1TKVEi">
+      <property role="IQ2ns" value="7743382020315497707" />
+      <property role="20kJfa" value="upperBound" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
   </node>
   <node concept="25R3W" id="6coPuU2TfQO">

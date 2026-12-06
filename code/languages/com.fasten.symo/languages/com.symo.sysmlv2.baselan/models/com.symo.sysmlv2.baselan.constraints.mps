@@ -1905,5 +1905,21 @@
       </node>
     </node>
   </node>
+  <node concept="1M2fIO" id="6HQ1eJpOPRu">
+    <property role="3GE5qa" value="part.base" />
+    <ref role="1M2myG" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+    <node concept="9SLcT" id="6HQ1eJpOPRv" role="9SGkU">
+      <node concept="3clFbS" id="6HQ1eJpOPRw" role="2VODD2">
+        <node concept="3cpWs6" id="6HQ1eJpOPSa" role="3cqZAp">
+          <node concept="2YIFZM" id="6HQ1eJpOPSg" role="3cqZAk">
+            <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
+            <ref role="37wK5l" to="5wt7:6HQ1eJpOI5F" resolve="allowsBound" />
+            <node concept="2DA6wF" id="6HQ1eJpOPSh" role="37wK5m" />
+            <node concept="2DD5aU" id="6HQ1eJpOPSi" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
