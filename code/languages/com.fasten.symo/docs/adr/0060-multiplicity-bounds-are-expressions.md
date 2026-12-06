@@ -87,7 +87,7 @@ removed them, and `boundFromText` now removes the default first.
 * Positive: `[5]` and `[5..5]` are the same model, as in the spec.
 * Negative: symbolic bounds in the standard library and in the sandbox are reported as unresolved
   references (warnings). The names were never checked before, so these were unresolved all along.
-* Negative: the concept alias is still `[ lower ... upper ]`.
+* Neutral: the concept alias is `[ lower .. upper ]`, matching the `..` of the textual syntax.
 
 ## Validation
 

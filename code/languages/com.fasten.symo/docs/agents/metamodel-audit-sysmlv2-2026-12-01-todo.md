@@ -600,7 +600,8 @@ Node counts are from the audit snapshot and indicate migration cost.
 > **Step A (literals) done 2026-12-06 ([ADR 0059](../adr/0059-literal-expressions-are-typed-subconcepts.md)).**
 > - `SysMLv2LiteralExpression` is abstract; subconcepts `LiteralBoolean`, `LiteralInteger`, `LiteralRational`,
 >   `LiteralString`, `LiteralInfinity`, `NullExpression`. Integer and rational values are constrained strings.
-> - A negative number is a unary minus around the literal.
+> - A negative number is a unary minus around the literal. Checks that need a signed number
+>   (`MetadataFilters`, `TransitionGuards`, `QuantityExpressions`) read `LiteralExpressions.signedText`.
 >
 > **Step B (multiplicity bounds) done 2026-12-06 ([ADR 0060](../adr/0060-multiplicity-bounds-are-expressions.md)).**
 > - `SysMLv2Multiplicity` has `lowerBound [0..1]` and `upperBound [1]` expression children instead of the

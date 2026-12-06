@@ -84,13 +84,10 @@ It was run on the sandbox, the tutorial, the library and both test solutions.
   number from a string, and invalid values (`foo bar`, `'x'`, `1.`) are errors of the constrained data type.
 * Positive: negative numbers have the spec's shape, so arithmetic checks see a unary minus like any other.
 * Negative: the editor needs the `-` keymap. It applies only at the first position of a number cell.
-* Negative: three checks still read `LiteralExpressions.text` and now see a unary minus instead of
-  `-1`:
-  * `MetadataFilters` no longer treats `-1` in a filter as a literal value.
-  * `TransitionGuards` reports `if -1` as "cannot yet be verified" instead of as a non-Boolean guard.
-  * `QuantityExpressions` no longer reports a divisor of `-0` as zero.
-  
-  None of these is covered by a test. They are left as they are until a test needs them.
+* Neutral: checks that need a signed number read `LiteralExpressions.signedText`. It returns the literal
+  text, `-` plus the text for a unary minus around an integer or rational literal, and null otherwise.
+  `MetadataFilters` (`-1` in a filter is a literal value), `TransitionGuards` (`if -1` is a non-Boolean
+  guard) and `QuantityExpressions` (a divisor of `-0` is zero) use it.
 
 ## Validation
 
@@ -105,5 +102,8 @@ It was run on the sandbox, the tutorial, the library and both test solutions.
   unary minus.
 * `_711_UnaryMinus_Create` (editor) types `-` at the start of a number and expects a unary minus. It
   fails when the keymap is not applicable, and it is the only test that does.
+* Signed literals in checks (checking): `_240` guard `if -1` (`transition_guard_result`), `_350` filter
+  `-1 < 2` (no error), `_480` `negativeZeroDivisor` (`2 [SI::kilogram] / -0`). Mutation-checked: with
+  `signedText` returning null for a unary minus, exactly these four tests fail.
 * All suites pass: importer smoke 554, checking 643, scopes 214, editor 148, importer existing 111.
 * The tutorial (47 models), the sandbox and the library (64 roots) have no errors.
