@@ -18469,7 +18469,7 @@
     </node>
   </node>
   <node concept="24kQdi" id="6HQ1eJ71ZYa">
-    <property role="TrG5h" value="SysMLv2FlowUsage_Editor" />
+    <property role="TrG5h" value="SysMLv2MessageUsage_Editor" />
     <property role="3GE5qa" value="flow" />
     <ref role="1XX52x" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
     <node concept="3EZMnI" id="6HQ1eJ71ZYb" role="2wV5jI">
