@@ -1,114 +1,54 @@
 # Agents Guide for This MPS Project
 
-This is a JetBrains MPS language project. All source of truth lives in MPS models, language definitions, and generators. Use this file as the entry point.
+This is a JetBrains MPS language project: its source of truth lives in MPS models, language definitions, and generators. MCP integration with MPS is experimental — expect surprises and report issues to the JetBrains MPS team.
 
-For detailed MPS node, model, language, generator, validation, and MCP workflows, load the `mps-mcp-workflow` skill. If your agent runtime does not explicitly confirm that project skills are auto-loaded, read `.agents/skills/mps-mcp-workflow/SKILL.md` before changing MPS artifacts.
+**Load the `mps-mcp-workflow` skill at the start of every MPS session.** If your agent runtime does not explicitly confirm that project skills are auto-loaded, read `.claude/skills/mps-mcp-workflow/SKILL.md` before changing MPS artifacts. It holds the critical directives, the tool workflow, and the index of companion skills.
 
-MCP integration with MPS is an experimental feature. Use it with caution, expect surprises as well as future changes, and report any issues to the JetBrains MPS team.
-
-## ⚠️ Known Limitation: MCP Tools Fail on Paths Containing Spaces
-
-Every JetBrains MCP server (`mps-mcp`, `idea-mcp`, and equivalents in other JetBrains IDEs) shares a platform bug: an MCP tool call throws `java.net.URISyntaxException: Illegal character in path` if **any currently open project's absolute path contains a space** — not only the project a call targets. This is not fixable from the agent or client side: percent-encoding the path argument does not reliably help, because the same crash also occurs while the server internally scans its own list of open projects for a match, a code path the client cannot influence. Tracked upstream as IJPL-236112 (and duplicates); fixed on the platform's newer line but, as of 2026.1.x, not yet backported to the release line MPS/IDEA ships on.
-
-If MCP tool calls start failing session-wide with this error:
-- Do not retry with an encoded/escaped path — it will not help.
-- Check whether any open project — including phantom or harness-created ones — lives at a path containing a space.
-- Ask the user to move/rename the affected project to a space-free path and reopen it in the IDE.
-- Until then, fall back to manual source reading and ask the user to build/test via the IDE UI.
+If that skill is missing — no `mps-*` skill folders under `.claude/skills/` — this project is not initialized for agents. Before any MPS work, even a read-only question, tell the user and offer to run the `mps_mcp_initialize_project_for_agents` MCP tool; do not run it without their approval.
 
 ## ⚠️ WARNING: Never Read Raw MPS Model Files
 
-**If you are opening or reading `.mps`, `.mpl`, or other MPS XML files directly, you are way off track and must stop immediately.**
+Do not open, parse, or edit `.mps`, `.mpl`, or other MPS XML files as text: the serialized format is opaque, gives no semantic insight, and hand-edits corrupt models. Use the MPS MCP tools (`mps_mcp_*`) instead. If the MPS MCP server is not connected, ask the user to start MPS and enable it; a connected server whose tools were filtered or deferred is not this case — restore the full toolset as described below.
 
-MPS model files are binary-like serialized XML that cannot be safely understood or edited as plain text. Reading them gives you opaque node IDs and no semantic insight — you will misinterpret the content and likely corrupt the model if you try to edit it.
+## ⚠️ Keep the Full MPS MCP Toolset
 
-**What to do instead:**
-- Use MPS MCP tools (`mps_mcp_*`) to inspect, navigate, and edit MPS models.
-- If MPS MCP tools are not available in your session, ask the user to start MPS and enable the MPS MCP server before continuing with any MPS work.
-- Do not attempt to parse, edit, or reason from raw `.mps` XML.
+The `mps_mcp_*` tools are how this project's code is read and edited, not an optional add-on the way MCP tools are for plain-text code. Which of them a session will need cannot be guessed from the opening request — inspection, validation, generation, and editing tools get pulled in as the work unfolds — so a relevance filter that keeps only an opening subset will strand the session.
 
-## Project Nature
-
-This repository is primarily an MPS project. Generated Java, Kotlin, and XML artifacts are produced by MPS generators and must not be edited directly. By default, all meaningful source lives in MPS models, but some projects also include hand-authored JVM or build code (e.g. custom runtime libraries, Gradle build scripts, or test harnesses). If this project contains such code, the user should document it in the Project-Specific Notes section below and note which tools are appropriate for it.
-
-Use MPS MCP tools as the primary toolset for all model-related work.
+- Do not reduce, defer, hide, or capability-filter the MPS MCP catalog. Keep every `mps_mcp_*` tool available for the whole session, from the first turn, including tools that do not look relevant yet. Pruning unrelated servers is fine; this rule is only about the MPS MCP server.
+- If the host has already filtered that server, restore the entire server immediately, before any other work. If that is not possible from the agent side, ask the user to enable the full server. Do not guess among unrelated servers.
+- A filtered tool is not unavailable. Do not continue on a reduced subset, and do not fall back to file tools or raw `.mps` XML in its place. Only when the server is not connected at all, ask the user to start MPS and enable it.
 
 ## Tool Selection
 
-Use MPS MCP tools for everything model-related:
-- modules, models, and root nodes
-- language structure, editors, constraints, typesystem, behavior, and generator aspects
-- model navigation, node editing, and validation
-- generation and build
+Use MPS MCP tools for everything model-related: modules, models, nodes, every language aspect, navigation, editing, validation, generation, and build. File-based tools (Read, Grep, Glob, or `cat` and `grep` when your runtime has no such tools) are fine for reading generated output, configuration that is not driven by MPS models, and plain-text documentation.
 
-File-based tools (Read, Grep, Glob) are acceptable for:
-- inspecting generated output to understand runtime behavior or diagnose a problem
-- reading project configuration files that are not driven by MPS models
-- reading plain text documentation
+If the MPS MCP server is not connected (not merely filtered or deferred — restore that first) and the task needs model-aware editing, do not hand-edit `.mps` files as plain XML unless the user explicitly asks for that; explain the limitation and ask whether to proceed with a workaround or wait for MPS-aware tooling.
 
-Do not use file-based tools to modify `.mps` model files directly. MPS serializes models as XML, but the format is opaque and fragile — always use MPS MCP tools instead.
-
-If MPS MCP tools are unavailable and the task requires model-aware editing:
-- do not hand-edit `.mps` model files as plain XML unless the user explicitly asks for that
-- explain the limitation and ask whether to proceed with a workaround or wait for MPS-aware tooling
+If MCP calls fail session-wide with `java.net.URISyntaxException: Illegal character in path`, an open project's absolute path contains a space — a platform bug in every JetBrains MCP server. Do not retry with an encoded or escaped path; it cannot help. Ask the user to move that project to a space-free path and reopen it; until then, read sources with file tools and ask the user to build and test in the IDE. `.claude/skills/mps-mcp-workflow/references/mcp-server-troubleshooting.md` has the details.
 
 ## Generated Code Is Read-Only
 
-Generated artifacts are recreated on every Make/Rebuild. Do not edit them. If a problem appears in generated code, find and fix the root cause in the MPS model, language, or generator.
-
-Typical generated locations in MPS projects:
-- `source_gen/` — Java/Kotlin sources generated by MPS generators
-- `source_gen_append/` — additional generated sources appended to the main output
-- `classes_gen/` — compiled class files produced from generated sources
-
-Inspect the project structure if you are unsure which directories apply to this project.
-
-Inspection of generated code is allowed when:
-- reading a generated file to understand what a generator is producing
-- tracing a runtime error back to a generator
-- confirming that a model change had the expected effect
+`source_gen/`, `source_gen_append/`, and `classes_gen/` are recreated on every Make/Rebuild — never edit them. Reading them is fine to see what a generator produces, to trace a runtime error back to its generator, or to confirm that a model change took effect. Fix problems in the MPS model, language, or generator.
 
 ## Rules for MPS Work
 
-- Load the `mps-mcp-workflow` skill at the start of an MPS session. If MPS MCP tools are unavailable, apply the fallback described in the Tool Selection section above.
-- Use MPS MCP tools whenever available; do not hand-edit `.mps` files as plain XML.
-- Resolve nodes, concepts, models, and modules precisely before editing.
-- Validate after structural changes using `mps_mcp_check_root_node_problems`.
-- Rebuild or regenerate after significant changes to keep generated artifacts consistent.
-
-Use the `mps-mcp-workflow` skill for complete guidance on MPS workflows, skills, available tools, and best practices.
-
-## Project-Local DSL Skills
-
-When the user asks to initialize this MPS DSL project for agents, first complete
-the bundled MPS skills setup and create or update the root agent guide files.
-After that initialization work is done, check whether generated DSL skills
-already exist under `.agents/skills/<dsl-name>-dsl/` or `.claude/skills/<dsl-name>-dsl/`.
-
-If one or more generated DSL skills are missing or stale, ask for explicit
-permission before ending the initialization turn. Use wording like:
-
-> I can also create project-local DSL skill(s) for `<language-name-or-scope>`
-> under `.agents/skills/<dsl-name>-dsl/` so future agents can use the language(s)
-> without re-exploring them. This will add generated skill/reference files.
-> Should I create them?
-
-Only after the user agrees, use the `mps-dsl-memory` skill to create or refresh
-the DSL skill(s). If the user declines, finish initialization by noting that the
-bundled MPS skills are installed and no project-local DSL skills were created.
-
-Before creating or editing models in a language, use the relevant generated DSL
-skill. It contains the language reference, sandbox refs, JSON blueprint locations,
-and known gotchas for this project.
-
-Refresh generated DSL skills with `mps-dsl-memory` after discovering new concept
-details, sandbox examples, JSON blueprints, or non-obvious constraints.
+- Before editing a language aspect (typesystem, constraints, behavior, editor, generator, structure), also load its `mps-aspect-*` skill; `mps-mcp-workflow` names each one.
+- Before creating or editing models in a language that has a project-local DSL skill (`.claude/skills/<dsl-name>-dsl/`), load it. Refresh it with `mps-dsl-memory` after discovering new concept details, sandbox examples, JSON blueprints, or non-obvious constraints.
+- Pass `projectPath` on **every** `mps_mcp_*` call, starting with the first one: the open MPS project's base directory — a path at or inside it, never an ancestor such as the repository root, which matters here because the MPS projects live in subdirectories of `code/languages/`. If you do not know it yet, pass the session's current working directory on the first call; if that is rejected, take the path from the rejection message, which lists the open projects, and reuse it for the session.
+- When several MPS projects are open and it is not obvious from the request or the current editor focus which one a query or change targets, ask the user rather than guessing — all open projects share one module repository, so the wrong choice silently returns the wrong nodes or gets a cross-project write refused.
 
 ## Skills
 
-A skill is a set of local instructions stored in a `SKILL.md` file under `.agents/skills/<skill-name>/` or `.claude/skills/<skill-name>/`. Start with `mps-mcp-workflow` for the overview and a directory of every other skill.
+Skills live in `.claude/skills/<skill-name>/SKILL.md`; start with `mps-mcp-workflow` for the overview and a directory of every other skill. The `mps-*` skills and the MPS part of this guide were installed by the `mps_mcp_initialize_project_for_agents` MCP tool. This repository keeps only the `.claude/skills/` copy: the tool also writes `.agents/skills/` and `AGENTS.md`, which are deleted after a refresh. For details on re-installing and refreshing — the install arguments (`targetDirectory` vs `projectPath`), the version stamp, and the refresh procedure — see `.claude/skills/mps-mcp-workflow/references/catalog-install-and-refresh.md`.
 
-These `mps-*` skills and this guide were installed by the `mps_mcp_initialize_project_for_agents` MCP tool into the repository / workspace root — which may be an ancestor of the MPS project directory when the MPS project lives in a subdirectory (e.g. `tools/BigProject`). The `mps_mcp_*` tools themselves act on whichever MPS project is open in MPS; if a tool reports "no project" or "multiple projects opened", call `mps_mcp_list_open_projects` and give the next tool the intended project's `mpsProjectBaseDirectory`, not this root. All `mps_mcp_*` tools — including `mps_mcp_initialize_project_for_agents` — are routed by the framework's `projectPath` selector, so pass the open project's base directory (never an ancestor) as `projectPath`; `mps_mcp_initialize_project_for_agents` additionally takes a separate `targetDirectory` (where config is written), which you normally leave empty so it derives the repo / VCS root. When several MPS projects are open under one repository / VCS root and it is not obvious from the request or the current editor focus which one a query or change targets, ask the user which project to use rather than guessing — all open projects share one module repository, so the wrong choice silently returns the wrong nodes or gets a cross-project write refused. If the skills or this guide become stale or incomplete, ask the user for approval to refresh: delete every `mps-*` skill folder (keeping any project-local `*-dsl` skills), re-run the tool, then carefully merge its returned `agentsFileText` back into this file while preserving the Project-Specific Notes below. See the tool's description for the full refresh contract.
+Before substantial MPS work, compare the `build` and `pluginVersion` lines in `.claude/skills/MPS_MCP_SKILL_VERSION.txt` with top-level `mpsBuild` and `mcpToolsVersion` from `mps_mcp_list_open_projects`. The skills ship with the MCP tools plugin, which can be updated separately from MPS, so either value can change on its own — a matching `build` with a different or missing `pluginVersion` is still a real mismatch. Use exact string equality to decide whether they match. Do not call the initializer to learn the version — it writes files.
+
+- Equal `build` and equal `pluginVersion` → continue.
+- Different `build` or different `pluginVersion` → pause before substantial MPS work, report the installed vs. running version/build/plugin, recommend refreshing now so the skills match the loaded plugin, and ask to proceed with the refresh. Proceed with the existing skills only if the user declines, and never refresh silently.
+- Missing file → legacy install. Say so once. Absence is not proven staleness.
+- `mpsBuild` absent → the running IDE is too old to report its identity. Do not judge staleness.
+
+A refresh needs the user's approval, deletes only `mps-*` skill folders (project-local `*-dsl` and other skills stay), and preserves the Project-Specific Notes below when the new guide text is merged into this file.
 
 ---
 
@@ -142,8 +82,7 @@ project-specific decisions, `<project>/docs/agents/TODO.md` for that project's o
 investigations (root `docs/agents/TODO.md` is only for cross-project investigations). Check for a
 project-local `docs/agents/TODO.md` and `docs/adr/` when working inside a specific project
 directory. DSL-specific skills (via `mps-dsl-memory`) are the one documented exception and stay at
-the root (`.claude/skills/<dsl-name>-dsl/` / `.agents/skills/<dsl-name>-dsl/`) per the existing
-"Project-Local DSL Skills" section above — JetBrains' own tooling discovers them there by name, not
+the root (`.claude/skills/<dsl-name>-dsl/`) per "Rules for MPS Work" above — JetBrains' own tooling discovers them there by name, not
 by directory nesting.
 
 **Project-specific agents.** Per ADR 0005, an agent specific to one project's domain keeps its

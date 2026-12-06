@@ -15,6 +15,10 @@ A component bound (via `conceptDeclaration`) to a concept `C` can be reused from
 
 > Example: a component bound to `AbstractCommand` (the super-concept) is reusable in the editors of `Step` and `LeftTurn` (its sub-concepts).
 
+**Cell ids change.** A cell moved into a component gets a prefixed generated id (`NameCell` → `NC_property_name`), which breaks tests and selections that name the old id; give the cell an explicit `id` to keep it.
+
+**Overriding an inherited component.** To change what an inherited component shows for a sub-concept, possibly from an extending language, declare a component for that sub-concept with `overridenEditorComponent` (sic) → `EditorComponentDeclarationReference{editorComponent}` naming the original. Every `CellModel_Component` that uses the original then renders the override on nodes of the sub-concept. BL `ClassifierMembersAdvanced_Component` (concept `ClassConcept`) overrides `ClassifierMembers_Component`. An override can also carry editor hints, so it applies only while they are active: `references/editor-hints/declaring.md`.
+
 ## Manual Path (JSON blueprints)
 
 ### 1. Create the component (root node)
@@ -52,7 +56,7 @@ Notes:
 
 ### 2. Reuse the component from a concept editor
 
-Add a `CellModel_Component` (pointing `editorComponent` at your component) into the target editor. **How** depends on the editor's existing top cell — print the editor with `mps_mcp_print_node(deep=true)` first to see what its `cellModel` actually is.
+Add a `CellModel_Component` (pointing `editorComponent` at your component) into the target editor. **How** depends on the editor's existing top cell — inspect the editor model with `mps_mcp_get_compact_project_structure(startingPoint="<lang>.editor")` (for several editors at once) or one editor with `mps_mcp_print_node(format="AGENTIC VIEW")` first to see what its `cellModel` actually is, and print `JSON` (`deep=true`) only in **Case B** when copying the original top cell into the wrapper blueprint.
 
 The `CellModel_Component` to insert is the same in both cases:
 
@@ -102,7 +106,7 @@ mps_mcp_scaffold_editor(
   conceptRef        = "AbstractCommand",
   modelReference    = "<lang>.editor",
   type              = "component",
-  includeProperties = "[\"label\", \"comment\"]" // JSON-array string; omit = all, "[]" = none
+  includeProperties = "[\"label\", \"comment\"]" // or the real array ["label","comment"]; omit = all, "[]" = none
 )
 ```
 
@@ -119,8 +123,8 @@ mps_mcp_scaffold_editor(
 )
 ```
 
-- `includeComponents` — one persistent reference or a JSON-array string of references to existing `EditorComponentDeclaration`s to embed; each becomes a `CellModel_Component` in the generated editor. Omit it for no explicit components, or pass `"[]"` for none.
-- `includeProperties`, `includeReferences`, `includeChildren` — each accepts one name or a JSON-array string. Omit a selector to include all of that kind; pass `"[]"` to include none.
+- `includeComponents` — one persistent reference or a JSON array of references (real or written as a string) to existing `EditorComponentDeclaration`s to embed; each becomes a `CellModel_Component` in the generated editor. Omit it for no explicit components, or pass `"[]"` for none.
+- `includeProperties`, `includeReferences`, `includeChildren` — each accepts one name or a JSON array (real or written as a string). Omit a selector to include all of that kind; pass `"[]"` to include none.
 - `detectComponents` — when `true`, the scaffolder automatically finds and embeds suitable existing components (those bound to the concept or one of its super-concepts / implemented interfaces — the inheritance rule).
 - `type` defaults to `"editor"`, so omit it here to generate a `ConceptEditorDeclaration` (not a component).
 
@@ -132,13 +136,13 @@ Goal: factor the properties of `AbstractCommand` into a component and reuse it i
 
 1. **Setup** — ensure `AbstractCommand` has one or two properties (e.g. `label`, `comment`), then rebuild the language so the scaffolder/runtime sees them.
 2. **Create the component** `AbstractCommand_PropertiesComponent` — either insert the `EditorComponentDeclaration` blueprint above, or `mps_mcp_scaffold_editor(conceptRef="AbstractCommand", type="component", includeProperties="[\"label\",\"comment\"]", modelReference="jetbrains.mps.samples.Kaja.editor")`.
-3. **Embed it** in `Step_Editor` and `LeftTurn_Editor`. Print each editor first: in the Kaja sample each one's `cellModel` is a single bare `CellModel_Component` that references the built-in `alias` component (i.e. **Case B** above) — so wrap that cell in a new `CellModel_Collection` containing the original cell plus a `CellModel_Component` that references `AbstractCommand_PropertiesComponent`. (Alternatively re-scaffold each editor with `includeComponents="[\"<component ref>\"]"` / `detectComponents=true`, which regenerates the editor with the component already wired in.)
+3. **Embed it** in `Step_Editor` and `LeftTurn_Editor`. Inspect the editors first (`mps_mcp_get_compact_project_structure` on `jetbrains.mps.samples.Kaja.editor` shows both at once): in the Kaja sample each one's `cellModel` is a single bare `CellModel_Component` that references the built-in `alias` component (i.e. **Case B** above) — so print each top cell as `JSON` (`deep=true`) and wrap it in a new `CellModel_Collection` containing the original cell plus a `CellModel_Component` that references `AbstractCommand_PropertiesComponent`. (Alternatively re-scaffold each editor with `includeComponents="[\"<component ref>\"]"` / `detectComponents=true`, which regenerates the editor with the component already wired in.)
 4. Because the component is bound to the super-concept `AbstractCommand`, both the `Step` and `LeftTurn` editors (sub-concepts) accept it — the inheritance rule in action.
 
 ## Validation
 
 - `mps_mcp_check_root_node_problems` on the component and each edited editor — expect no problems.
-- `mps_mcp_print_node` (HTML or PLAIN TEXT) on a sample `Step` / `LeftTurn` node to confirm the component's cells render in both editors.
+- `mps_mcp_print_node` (HTML, PLAIN TEXT or IMAGE) on a sample `Step` / `LeftTurn` node to confirm the component's cells render in both editors.
 
 ## Related
 

@@ -24,7 +24,7 @@ Read this when: a single macro must replace the input node, build output imperat
 | `postMapperFunction` (opt) | `MapSrcMacro_PostMapperFunction` | `void` | `node`, `genContext`, `outputNode` | Runs after the sub-tree has been generated; mutates the produced `outputNode` in place. |
 | `mappingLabel` (ref, opt) | — | — | — | Register the output under a `MappingLabelDeclaration`, like a label-writer does for whole rules. |
 
-At least one of the four must be meaningful — otherwise `$MAP_SRC$` is a no-op.
+At least one of the four must be meaningful — otherwise `$MAP_SRC$` is a no-op. When `sourceNodeQuery` returns `null`, the wrapped template node produces nothing — an optional child (`node.footer`) can drive a statement without an `$IF$`.
 
 ## Example 1 — replace the input (sourceNodeQuery only)
 
@@ -47,7 +47,7 @@ Effect: the wrapped template is rendered with `node` bound to the filtered attri
 
 ## Example 2 — non-template transformation (mapperFunction)
 
-Use when the output cannot be described by a target-language sample but is easy to build imperatively (e.g. the shape depends on runtime data, or you want to call a utility-model helper — see `utility-models.md`). The `mapperFunction` body returns an `SNode`:
+Use when the output cannot be described by a target-language sample but is easy to build imperatively (e.g. the shape depends on runtime data, or you want to call a utility-model helper — see `references/utility-models.md`). The `mapperFunction` body returns an `SNode`:
 
 ```json
 { "concept": "jetbrains.mps.lang.generator.structure.MapSrcNodeMacro",
