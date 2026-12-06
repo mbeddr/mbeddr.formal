@@ -2,7 +2,7 @@
 <model ref="r:f1e10885-5a0c-465a-b2b8-4ce6ce83357c(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_01_Add_A_New_Payload)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="38" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -74,6 +74,9 @@
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081525" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementUsage" flags="ng" index="SPUEH" />
+      <concept id="7743382020224282261" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralRational" flags="ng" index="2SUQDY">
+        <property id="7743382020224282267" name="value" index="2SUQDK" />
+      </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
@@ -96,9 +99,6 @@
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
-      </concept>
-      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
-        <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
@@ -288,8 +288,8 @@
               </node>
             </node>
             <node concept="2NRBCj" id="VFfRM4zyKC" role="i2xDf">
-              <node concept="1_WVX6" id="VFfRM4zyKD" role="2NRBCg">
-                <property role="1_WVXG" value="0.4" />
+              <node concept="2SUQDY" id="VFfRM4zyKD" role="2NRBCg">
+                <property role="2SUQDK" value="0.4" />
               </node>
               <node concept="fooMJ" id="VFfRM4zyZB" role="2NRBCh">
                 <node concept="AsIwX" id="VFfRM4zyZF" role="fooMH">
@@ -373,8 +373,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyKK" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyKL" role="2NRBCg">
-              <property role="1_WVXG" value="0.35" />
+            <node concept="2SUQDY" id="VFfRM4zyKL" role="2NRBCg">
+              <property role="2SUQDK" value="0.35" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyZI" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zyZM" role="fooMH">
@@ -742,8 +742,8 @@
               </node>
             </node>
             <node concept="2NRBCj" id="VFfRM4zyL7" role="i2xDf">
-              <node concept="1_WVX6" id="VFfRM4zyL8" role="2NRBCg">
-                <property role="1_WVXG" value="0.2" />
+              <node concept="2SUQDY" id="VFfRM4zyL8" role="2NRBCg">
+                <property role="2SUQDK" value="0.2" />
               </node>
               <node concept="fooMJ" id="VFfRM4zyZP" role="2NRBCh">
                 <node concept="AsIwX" id="VFfRM4zyZT" role="fooMH">
@@ -781,8 +781,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyLL" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyLM" role="2NRBCg">
-              <property role="1_WVXG" value="0.18" />
+            <node concept="2SUQDY" id="VFfRM4zyLM" role="2NRBCg">
+              <property role="2SUQDK" value="0.18" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyZW" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zz00" role="fooMH">

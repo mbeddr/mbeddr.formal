@@ -2,7 +2,7 @@
 <model ref="r:34b1b448-ef65-4629-81f4-94978c8bd8d3(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_11_Timing_And_Timeout_Behavior)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="38" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -50,6 +50,12 @@
         <child id="4117158836660161406" name="references" index="3fR_Pr" />
       </concept>
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
+      <concept id="7743382020224282261" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralRational" flags="ng" index="2SUQDY">
+        <property id="7743382020224282267" name="value" index="2SUQDK" />
+      </concept>
+      <concept id="7743382020224282260" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInteger" flags="ng" index="2SUQDZ">
+        <property id="7743382020224282266" name="value" index="2SUQDL" />
+      </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
@@ -94,9 +100,6 @@
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
-      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
-        <property id="6214786105876472933" name="value" index="1_WVXG" />
-      </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7511367916042485162" name="com.symo.sysmlv2.baselan.structure.SysMLv2TargetSuccession" flags="ng" index="3OLW3S" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -139,8 +142,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="cHHaqNGnnP" role="7Qp9p">
-            <node concept="1_WVX6" id="cHHaqNGnnQ" role="2NRBCg">
-              <property role="1_WVXG" value="2" />
+            <node concept="2SUQDZ" id="cHHaqNGnnQ" role="2NRBCg">
+              <property role="2SUQDL" value="2" />
             </node>
             <node concept="fooMJ" id="cHHaqNGnnR" role="2NRBCh">
               <node concept="AsIwX" id="cHHaqNGnnV" role="fooMH">
@@ -374,8 +377,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="cHHaqNGnpZ" role="7Qp9p">
-            <node concept="1_WVX6" id="cHHaqNGnq0" role="2NRBCg">
-              <property role="1_WVXG" value="2" />
+            <node concept="2SUQDZ" id="cHHaqNGnq0" role="2NRBCg">
+              <property role="2SUQDL" value="2" />
             </node>
             <node concept="fooMJ" id="cHHaqNGnq1" role="2NRBCh">
               <node concept="AsIwX" id="cHHaqNGnq5" role="fooMH">
@@ -691,8 +694,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="cHHaqNGnuj" role="7Qp9p">
-            <node concept="1_WVX6" id="cHHaqNGnuk" role="2NRBCg">
-              <property role="1_WVXG" value="1.5" />
+            <node concept="2SUQDY" id="cHHaqNGnuk" role="2NRBCg">
+              <property role="2SUQDK" value="1.5" />
             </node>
             <node concept="fooMJ" id="cHHaqNGnul" role="2NRBCh">
               <node concept="AsIwX" id="cHHaqNGnup" role="fooMH">

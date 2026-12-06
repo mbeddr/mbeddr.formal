@@ -2,7 +2,7 @@
 <model ref="r:5a2823b9-85c6-49a5-8dfe-94de35cadcb8(com.symo.sysmlv2.tutorial.lessons.Part_H_Variability_And_System_Configurations.Lesson_01_Define_Permitted_Alternatives)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="38" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -49,6 +49,9 @@
         <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
+      <concept id="7743382020224282261" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralRational" flags="ng" index="2SUQDY">
+        <property id="7743382020224282267" name="value" index="2SUQDK" />
+      </concept>
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
@@ -66,9 +69,6 @@
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
-      </concept>
-      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
-        <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
@@ -179,8 +179,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyG8" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyG9" role="2NRBCg">
-              <property role="1_WVXG" value="0.4" />
+            <node concept="2SUQDY" id="VFfRM4zyG9" role="2NRBCg">
+              <property role="2SUQDK" value="0.4" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyXL" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zyXP" role="fooMH">
@@ -238,8 +238,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyGg" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyGh" role="2NRBCg">
-              <property role="1_WVXG" value="1.1" />
+            <node concept="2SUQDY" id="VFfRM4zyGh" role="2NRBCg">
+              <property role="2SUQDK" value="1.1" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyXS" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zyXW" role="fooMH">
@@ -426,8 +426,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyGo" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyGp" role="2NRBCg">
-              <property role="1_WVXG" value="0.6" />
+            <node concept="2SUQDY" id="VFfRM4zyGp" role="2NRBCg">
+              <property role="2SUQDK" value="0.6" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyXZ" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zyY3" role="fooMH">
@@ -474,8 +474,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyGw" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyGx" role="2NRBCg">
-              <property role="1_WVXG" value="1.0" />
+            <node concept="2SUQDY" id="VFfRM4zyGx" role="2NRBCg">
+              <property role="2SUQDK" value="1.0" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyY6" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zyYa" role="fooMH">
@@ -575,8 +575,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyGC" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyGD" role="2NRBCg">
-              <property role="1_WVXG" value="0.6" />
+            <node concept="2SUQDY" id="VFfRM4zyGD" role="2NRBCg">
+              <property role="2SUQDK" value="0.6" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyYd" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zyYh" role="fooMH">
@@ -623,8 +623,8 @@
             </node>
           </node>
           <node concept="2NRBCj" id="VFfRM4zyGK" role="7Qp9p">
-            <node concept="1_WVX6" id="VFfRM4zyGL" role="2NRBCg">
-              <property role="1_WVXG" value="1.0" />
+            <node concept="2SUQDY" id="VFfRM4zyGL" role="2NRBCg">
+              <property role="2SUQDK" value="1.0" />
             </node>
             <node concept="fooMJ" id="VFfRM4zyYk" role="2NRBCh">
               <node concept="AsIwX" id="VFfRM4zyYo" role="fooMH">

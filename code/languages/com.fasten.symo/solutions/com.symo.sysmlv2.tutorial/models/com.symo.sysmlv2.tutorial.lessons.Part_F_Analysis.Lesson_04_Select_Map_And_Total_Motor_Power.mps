@@ -2,7 +2,7 @@
 <model ref="r:2d3fad43-4ef3-42a7-833f-6929f52f8964(com.symo.sysmlv2.tutorial.lessons.Part_F_Analysis.Lesson_04_Select_Map_And_Total_Motor_Power)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="38" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -68,6 +68,12 @@
         <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
+      <concept id="7743382020224282259" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralBoolean" flags="ng" index="2SUQDS">
+        <property id="7743382020224282265" name="value" index="2SUQDM" />
+      </concept>
+      <concept id="7743382020224282261" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralRational" flags="ng" index="2SUQDY">
+        <property id="7743382020224282267" name="value" index="2SUQDK" />
+      </concept>
       <concept id="284754763101489698" name="com.symo.sysmlv2.baselan.structure.SysMLv2DefinitionRef" flags="ng" index="35c6Ng" />
       <concept id="284754763101489699" name="com.symo.sysmlv2.baselan.structure.SysMLv2ReferenceUsage" flags="ng" index="35c6Nh">
         <property id="5477295978551104337" name="isImplicitRef" index="1Bdp3X" />
@@ -88,9 +94,6 @@
       </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
-      </concept>
-      <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
-        <property id="6214786105876472933" name="value" index="1_WVXG" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
@@ -163,8 +166,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJud" role="7Qp9p">
-            <property role="1_WVXG" value="true" />
+          <node concept="2SUQDS" id="1xZ6N07MJud" role="7Qp9p">
+            <property role="2SUQDM" value="true" />
           </node>
         </node>
         <node concept="8EhU9" id="1xZ6N07MJul" role="8GFem">
@@ -176,8 +179,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJum" role="7Qp9p">
-            <property role="1_WVXG" value="120.0" />
+          <node concept="2SUQDY" id="1xZ6N07MJum" role="7Qp9p">
+            <property role="2SUQDK" value="120.0" />
           </node>
         </node>
         <node concept="35c6Ng" id="1xZ6N07MJu8" role="SPUDp">
@@ -199,8 +202,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJu_" role="7Qp9p">
-            <property role="1_WVXG" value="true" />
+          <node concept="2SUQDS" id="1xZ6N07MJu_" role="7Qp9p">
+            <property role="2SUQDM" value="true" />
           </node>
         </node>
         <node concept="8EhU9" id="1xZ6N07MJuH" role="8GFem">
@@ -212,8 +215,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJuI" role="7Qp9p">
-            <property role="1_WVXG" value="80.0" />
+          <node concept="2SUQDY" id="1xZ6N07MJuI" role="7Qp9p">
+            <property role="2SUQDK" value="80.0" />
           </node>
         </node>
         <node concept="35c6Ng" id="1xZ6N07MJuw" role="SPUDp">
@@ -235,8 +238,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJuX" role="7Qp9p">
-            <property role="1_WVXG" value="false" />
+          <node concept="2SUQDS" id="1xZ6N07MJuX" role="7Qp9p">
+            <property role="2SUQDM" value="false" />
           </node>
         </node>
         <node concept="8EhU9" id="1xZ6N07MJv5" role="8GFem">
@@ -248,8 +251,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJv6" role="7Qp9p">
-            <property role="1_WVXG" value="150.0" />
+          <node concept="2SUQDY" id="1xZ6N07MJv6" role="7Qp9p">
+            <property role="2SUQDK" value="150.0" />
           </node>
         </node>
         <node concept="35c6Ng" id="1xZ6N07MJuS" role="SPUDp">
@@ -271,8 +274,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJvl" role="7Qp9p">
-            <property role="1_WVXG" value="true" />
+          <node concept="2SUQDS" id="1xZ6N07MJvl" role="7Qp9p">
+            <property role="2SUQDM" value="true" />
           </node>
         </node>
         <node concept="8EhU9" id="1xZ6N07MJvt" role="8GFem">
@@ -284,8 +287,8 @@
               </node>
             </node>
           </node>
-          <node concept="1_WVX6" id="1xZ6N07MJvu" role="7Qp9p">
-            <property role="1_WVXG" value="100.0" />
+          <node concept="2SUQDY" id="1xZ6N07MJvu" role="7Qp9p">
+            <property role="2SUQDK" value="100.0" />
           </node>
         </node>
         <node concept="35c6Ng" id="1xZ6N07MJvg" role="SPUDp">
@@ -831,8 +834,8 @@
           </node>
           <node concept="sx05w" id="VFfRM1OW4_" role="3koz$F">
             <node concept="sx05x" id="VFfRM1OW4B" role="sx0lX">
-              <node concept="1_WVX6" id="VFfRM1OW4C" role="SPUDi">
-                <property role="1_WVXG" value="true" />
+              <node concept="2SUQDS" id="VFfRM1OW4C" role="SPUDi">
+                <property role="2SUQDM" value="true" />
               </node>
             </node>
           </node>
@@ -859,8 +862,8 @@
           </node>
           <node concept="sx05w" id="VFfRM1OW4P" role="3koz$F">
             <node concept="sx05x" id="VFfRM1OW4R" role="sx0lX">
-              <node concept="1_WVX6" id="VFfRM1OW4S" role="SPUDi">
-                <property role="1_WVXG" value="true" />
+              <node concept="2SUQDS" id="VFfRM1OW4S" role="SPUDi">
+                <property role="2SUQDM" value="true" />
               </node>
             </node>
           </node>
@@ -890,14 +893,14 @@
           </node>
         </node>
         <node concept="2KBPFl" id="VFfRMaJQDe" role="7Qp9p">
-          <node concept="1_WVX6" id="VFfRMaJQDf" role="2KBPFg">
-            <property role="1_WVXG" value="120.0" />
+          <node concept="2SUQDY" id="VFfRMaJQDf" role="2KBPFg">
+            <property role="2SUQDK" value="120.0" />
           </node>
-          <node concept="1_WVX6" id="VFfRMaJQDg" role="2KBPFg">
-            <property role="1_WVXG" value="80.0" />
+          <node concept="2SUQDY" id="VFfRMaJQDg" role="2KBPFg">
+            <property role="2SUQDK" value="80.0" />
           </node>
-          <node concept="1_WVX6" id="VFfRMaJQDh" role="2KBPFg">
-            <property role="1_WVXG" value="120.0" />
+          <node concept="2SUQDY" id="VFfRMaJQDh" role="2KBPFg">
+            <property role="2SUQDK" value="120.0" />
           </node>
         </node>
       </node>
@@ -980,8 +983,8 @@
                     </node>
                   </node>
                 </node>
-                <node concept="1_WVX6" id="VFfRMaJQE4" role="i2xDf">
-                  <property role="1_WVXG" value="100.0" />
+                <node concept="2SUQDY" id="VFfRMaJQE4" role="i2xDf">
+                  <property role="2SUQDK" value="100.0" />
                 </node>
               </node>
             </node>
@@ -1038,8 +1041,8 @@
                     </node>
                   </node>
                 </node>
-                <node concept="1_WVX6" id="VFfRMaJQE_" role="i2xDf">
-                  <property role="1_WVXG" value="1000.0" />
+                <node concept="2SUQDY" id="VFfRMaJQE_" role="i2xDf">
+                  <property role="2SUQDK" value="1000.0" />
                 </node>
               </node>
             </node>
@@ -1475,8 +1478,8 @@
                       </node>
                     </node>
                   </node>
-                  <node concept="1_WVX6" id="1xZ6N07MJA_" role="i2xDf">
-                    <property role="1_WVXG" value="100.0" />
+                  <node concept="2SUQDY" id="1xZ6N07MJA_" role="i2xDf">
+                    <property role="2SUQDK" value="100.0" />
                   </node>
                 </node>
               </node>
