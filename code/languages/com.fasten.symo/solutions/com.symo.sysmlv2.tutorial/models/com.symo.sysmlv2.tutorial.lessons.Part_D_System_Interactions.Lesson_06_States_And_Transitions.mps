@@ -2,7 +2,7 @@
 <model ref="r:6be21cd8-dceb-4733-bf08-7378f0c3046d(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_06_States_And_Transitions)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="37" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="38" />
   </languages>
   <imports />
   <registry>
@@ -17,6 +17,9 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
+        <child id="717440187291777390" name="connectorEnds" index="2uUmly" />
+      </concept>
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -27,6 +30,7 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="7743382020098053596" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptySourceEnd" flags="ng" index="2Bol4R" />
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="717440187291784108" name="isEnd" index="2uUgYw" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
@@ -59,21 +63,17 @@
         <child id="9009971474163998585" name="action" index="3sYOoC" />
       </concept>
       <concept id="9009971474163998583" name="com.symo.sysmlv2.baselan.structure.SysMLv2DoActionMember" flags="ng" index="3sYOoA" />
-      <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB">
-        <child id="5477295978606528944" name="transitions" index="1yxWCs" />
-      </concept>
+      <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB" />
       <concept id="9009971474163998584" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExitActionMember" flags="ng" index="3sYOoD" />
       <concept id="8400219580107005962" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExhibitStateUsage" flags="ng" index="3v7bcT" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
-      <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
-        <child id="5477295978641539419" name="target" index="1WAobR" />
-      </concept>
       <concept id="6214786105868823569" name="com.symo.sysmlv2.baselan.structure.SysMLv2Comment" flags="ng" index="1_pRso">
         <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
+      <concept id="7511367916042485162" name="com.symo.sysmlv2.baselan.structure.SysMLv2TargetSuccession" flags="ng" index="3OLW3S" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -105,15 +105,17 @@
         <node concept="3HG_t4" id="QOfra7OIm" role="66U86">
           <property role="1_pRss" value="The operating modes of the delivery drone." />
         </node>
-        <node concept="3sYOoB" id="QOfra7OIn" role="66U86">
-          <node concept="1yxWCt" id="QOfra7OIo" role="1yxWCs">
-            <node concept="2uUmlD" id="QOfra7OIp" role="1WAobR">
-              <property role="2uUgYw" value="true" />
-              <node concept="fooMJ" id="2XaKQ3Q9fgu" role="3fR_Pr">
-                <node concept="AsIwX" id="2XaKQ3Q9fgs" role="fooMH">
-                  <node concept="AsIwU" id="2XaKQ3Q9fgt" role="AsIwY">
-                    <ref role="AsIwW" node="QOfra7OIr" resolve="grounded" />
-                  </node>
+        <node concept="3sYOoB" id="QOfra7OIn" role="66U86" />
+        <node concept="3OLW3S" id="6HQ1eJeYe_f" role="66U86">
+          <node concept="2Bol4R" id="6HQ1eJeYe_g" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+          </node>
+          <node concept="2uUmlD" id="QOfra7OIp" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="fooMJ" id="2XaKQ3Q9fgu" role="3fR_Pr">
+              <node concept="AsIwX" id="2XaKQ3Q9fgs" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fgt" role="AsIwY">
+                  <ref role="AsIwW" node="QOfra7OIr" resolve="grounded" />
                 </node>
               </node>
             </node>
@@ -147,15 +149,17 @@
         <node concept="3HG_t4" id="QOfra7OIz" role="66U86">
           <property role="1_pRss" value="The modes of the drone, now with the steps between them." />
         </node>
-        <node concept="3sYOoB" id="QOfra7OI$" role="66U86">
-          <node concept="1yxWCt" id="QOfra7OI_" role="1yxWCs">
-            <node concept="2uUmlD" id="QOfra7OIA" role="1WAobR">
-              <property role="2uUgYw" value="true" />
-              <node concept="fooMJ" id="2XaKQ3Q9fg_" role="3fR_Pr">
-                <node concept="AsIwX" id="2XaKQ3Q9fgz" role="fooMH">
-                  <node concept="AsIwU" id="2XaKQ3Q9fg$" role="AsIwY">
-                    <ref role="AsIwW" node="QOfra7OIC" resolve="grounded" />
-                  </node>
+        <node concept="3sYOoB" id="QOfra7OI$" role="66U86" />
+        <node concept="3OLW3S" id="6HQ1eJeYe_h" role="66U86">
+          <node concept="2Bol4R" id="6HQ1eJeYe_i" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+          </node>
+          <node concept="2uUmlD" id="QOfra7OIA" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="fooMJ" id="2XaKQ3Q9fg_" role="3fR_Pr">
+              <node concept="AsIwX" id="2XaKQ3Q9fgz" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fg$" role="AsIwY">
+                  <ref role="AsIwW" node="QOfra7OIC" resolve="grounded" />
                 </node>
               </node>
             </node>
@@ -343,15 +347,17 @@
         <node concept="3HG_t4" id="QOfra7OJJ" role="66U86">
           <property role="1_pRss" value="The drone modes, with what the drone does in them." />
         </node>
-        <node concept="3sYOoB" id="QOfra7OJK" role="66U86">
-          <node concept="1yxWCt" id="QOfra7OJL" role="1yxWCs">
-            <node concept="2uUmlD" id="QOfra7OJM" role="1WAobR">
-              <property role="2uUgYw" value="true" />
-              <node concept="fooMJ" id="2XaKQ3Q9fhf" role="3fR_Pr">
-                <node concept="AsIwX" id="2XaKQ3Q9fhd" role="fooMH">
-                  <node concept="AsIwU" id="2XaKQ3Q9fhe" role="AsIwY">
-                    <ref role="AsIwW" node="QOfra7OJO" resolve="grounded" />
-                  </node>
+        <node concept="3sYOoB" id="QOfra7OJK" role="66U86" />
+        <node concept="3OLW3S" id="6HQ1eJeYe_j" role="66U86">
+          <node concept="2Bol4R" id="6HQ1eJeYe_k" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+          </node>
+          <node concept="2uUmlD" id="QOfra7OJM" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="fooMJ" id="2XaKQ3Q9fhf" role="3fR_Pr">
+              <node concept="AsIwX" id="2XaKQ3Q9fhd" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fhe" role="AsIwY">
+                  <ref role="AsIwW" node="QOfra7OJO" resolve="grounded" />
                 </node>
               </node>
             </node>
@@ -534,15 +540,17 @@
         <node concept="3HG_t4" id="QOfra7OKR" role="66U86">
           <property role="1_pRss" value="The drone modes, with two modes inside flying." />
         </node>
-        <node concept="3sYOoB" id="QOfra7OKS" role="66U86">
-          <node concept="1yxWCt" id="QOfra7OKT" role="1yxWCs">
-            <node concept="2uUmlD" id="QOfra7OKU" role="1WAobR">
-              <property role="2uUgYw" value="true" />
-              <node concept="fooMJ" id="2XaKQ3Q9fhM" role="3fR_Pr">
-                <node concept="AsIwX" id="2XaKQ3Q9fhK" role="fooMH">
-                  <node concept="AsIwU" id="2XaKQ3Q9fhL" role="AsIwY">
-                    <ref role="AsIwW" node="QOfra7OKW" resolve="grounded" />
-                  </node>
+        <node concept="3sYOoB" id="QOfra7OKS" role="66U86" />
+        <node concept="3OLW3S" id="6HQ1eJeYe_l" role="66U86">
+          <node concept="2Bol4R" id="6HQ1eJeYe_m" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+          </node>
+          <node concept="2uUmlD" id="QOfra7OKU" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="fooMJ" id="2XaKQ3Q9fhM" role="3fR_Pr">
+              <node concept="AsIwX" id="2XaKQ3Q9fhK" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fhL" role="AsIwY">
+                  <ref role="AsIwW" node="QOfra7OKW" resolve="grounded" />
                 </node>
               </node>
             </node>
@@ -559,15 +567,17 @@
           <node concept="3HG_t4" id="QOfra7OKZ" role="SPUDq">
             <property role="1_pRss" value="A state inside a state: once its entry has completed, the drone is in flying and in exactly one of its modes." />
           </node>
-          <node concept="3sYOoB" id="QOfra7OL0" role="SPUDq">
-            <node concept="1yxWCt" id="QOfra7OL1" role="1yxWCs">
-              <node concept="2uUmlD" id="QOfra7OL2" role="1WAobR">
-                <property role="2uUgYw" value="true" />
-                <node concept="fooMJ" id="2XaKQ3Q9fhT" role="3fR_Pr">
-                  <node concept="AsIwX" id="2XaKQ3Q9fhR" role="fooMH">
-                    <node concept="AsIwU" id="2XaKQ3Q9fhS" role="AsIwY">
-                      <ref role="AsIwW" node="QOfra7OL4" resolve="cruising" />
-                    </node>
+          <node concept="3sYOoB" id="QOfra7OL0" role="SPUDq" />
+          <node concept="3OLW3S" id="6HQ1eJeYe_n" role="SPUDq">
+            <node concept="2Bol4R" id="6HQ1eJeYe_o" role="2uUmly">
+              <property role="2uUgYw" value="true" />
+            </node>
+            <node concept="2uUmlD" id="QOfra7OL2" role="2uUmly">
+              <property role="2uUgYw" value="true" />
+              <node concept="fooMJ" id="2XaKQ3Q9fhT" role="3fR_Pr">
+                <node concept="AsIwX" id="2XaKQ3Q9fhR" role="fooMH">
+                  <node concept="AsIwU" id="2XaKQ3Q9fhS" role="AsIwY">
+                    <ref role="AsIwW" node="QOfra7OL4" resolve="cruising" />
                   </node>
                 </node>
               </node>
@@ -745,15 +755,17 @@
         <node concept="3HG_t4" id="QOfra7OMa" role="66U86">
           <property role="1_pRss" value="The two modes of the payload bay. Only one of them is active at a time." />
         </node>
-        <node concept="3sYOoB" id="QOfra7OMb" role="66U86">
-          <node concept="1yxWCt" id="QOfra7OMc" role="1yxWCs">
-            <node concept="2uUmlD" id="QOfra7OMd" role="1WAobR">
-              <property role="2uUgYw" value="true" />
-              <node concept="fooMJ" id="2XaKQ3Q9fiE" role="3fR_Pr">
-                <node concept="AsIwX" id="2XaKQ3Q9fiC" role="fooMH">
-                  <node concept="AsIwU" id="2XaKQ3Q9fiD" role="AsIwY">
-                    <ref role="AsIwW" node="QOfra7OMf" resolve="bayClosed" />
-                  </node>
+        <node concept="3sYOoB" id="QOfra7OMb" role="66U86" />
+        <node concept="3OLW3S" id="6HQ1eJeYe_p" role="66U86">
+          <node concept="2Bol4R" id="6HQ1eJeYe_q" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+          </node>
+          <node concept="2uUmlD" id="QOfra7OMd" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="fooMJ" id="2XaKQ3Q9fiE" role="3fR_Pr">
+              <node concept="AsIwX" id="2XaKQ3Q9fiC" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fiD" role="AsIwY">
+                  <ref role="AsIwW" node="QOfra7OMf" resolve="bayClosed" />
                 </node>
               </node>
             </node>
@@ -910,15 +922,17 @@
         <node concept="3HG_t4" id="QOfra7ON3" role="66U86">
           <property role="1_pRss" value="The modes of the inspection drone." />
         </node>
-        <node concept="3sYOoB" id="QOfra7ON4" role="66U86">
-          <node concept="1yxWCt" id="QOfra7ON5" role="1yxWCs">
-            <node concept="2uUmlD" id="QOfra7ON6" role="1WAobR">
-              <property role="2uUgYw" value="true" />
-              <node concept="fooMJ" id="2XaKQ3Q9fiZ" role="3fR_Pr">
-                <node concept="AsIwX" id="2XaKQ3Q9fiX" role="fooMH">
-                  <node concept="AsIwU" id="2XaKQ3Q9fiY" role="AsIwY">
-                    <ref role="AsIwW" node="QOfra7ON8" resolve="idle" />
-                  </node>
+        <node concept="3sYOoB" id="QOfra7ON4" role="66U86" />
+        <node concept="3OLW3S" id="6HQ1eJeYe_r" role="66U86">
+          <node concept="2Bol4R" id="6HQ1eJeYe_s" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+          </node>
+          <node concept="2uUmlD" id="QOfra7ON6" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="fooMJ" id="2XaKQ3Q9fiZ" role="3fR_Pr">
+              <node concept="AsIwX" id="2XaKQ3Q9fiX" role="fooMH">
+                <node concept="AsIwU" id="2XaKQ3Q9fiY" role="AsIwY">
+                  <ref role="AsIwW" node="QOfra7ON8" resolve="idle" />
                 </node>
               </node>
             </node>
