@@ -451,7 +451,8 @@ Node counts are from the audit snapshot and indicate migration cost.
 >   `EntryTransition` and `EntryActionMember.transitions` are removed.
 > - New `SysMLv2EmptySourceEnd` for the implicit source end.
 > - Migration 37 → 38 (`SuccessionsAsSiblings`).
-> - Still open: the editor shows `then` on its own line (text keeps it on the action's line).
+> - Accepted limitation (2026-12-06): the editor shows `then` on its own line (text keeps it on the action's
+>   line). Changing it would touch all 91 body editors; see ADR 0058.
 
 - **MPS:** all of these are `BaseConcept` implementing `ISysMLv2SemanticSuccession`, with no name and no namespace:
   - `SysMLv2TargetSuccession` (21 nodes)

@@ -12,6 +12,24 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## An empty property cell still adds a space in the indent layout (2026-12-06)
+
+A property cell with `emptyNoTargetText=true` shows nothing when the property is unset, but the indent layout
+still puts a space on both sides of it. `of` + empty name + `Signal` is drawn as `of  Signal`.
+
+Do not close the gap with a `punctuation-right` style item whose query is `node.name == null`. It renders
+correctly, but typing into the empty cell then fails after the first character ("Position 1 is not allowed for
+EditorCell_Label"): the cell keeps the punctuation style until the next rebuild, and a punctuation-right label
+forbids the caret at its end. An editor test that types a name into the cell (`_170_Flows_EditFlowUsage`)
+catches this.
+
+## "Children on new line" has no per-child opt-out (2026-12-06)
+
+In the indent layout, `CellLayout_Indent.isNewLineAfter` returns true for every child of a collection whose
+style has `indent-layout-children-newline`. A child cell can force a break (`indent-layout-new-line`) but
+cannot suppress this one. To keep two list members on one line, the list itself must drop
+`children-newline`, and every other member must then break on its own.
+
 ## A `canBeChild` rule is inherited by every subconcept (2026-12-06)
 
 A `canBeChild` constraint on a concept also applies to all its subconcepts. Re-parenting a concept under one

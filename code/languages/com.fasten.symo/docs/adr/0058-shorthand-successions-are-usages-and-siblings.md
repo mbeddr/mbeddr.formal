@@ -84,7 +84,8 @@ the last connector end of a `TargetSuccession`. The ADR 0013 endpoint checks go 
   `transition`: `… || childConcept :ne: concept/SysMLv2TransitionUsage/`.
 
 **Editor.** `SourceSuccession` shows `then` as its own body member, so the editor puts `then` on its own line
-before the action. A shared one-line layout is follow-up work. The editors of `GuardedTargetSuccession` and
+before the action. This stays: the body lists use the indent layout's "children on new line", which no
+child can opt out of, so a one-line layout would mean changing all 91 body editors. The editors of `GuardedTargetSuccession` and
 `GuardedSuccession` no longer print their own `if`, since the guard membership's editor already does (it
 showed `if if g`).
 
