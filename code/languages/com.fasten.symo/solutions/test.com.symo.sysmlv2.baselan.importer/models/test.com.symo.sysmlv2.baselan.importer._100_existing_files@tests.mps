@@ -12,7 +12,7 @@
     <use id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core" version="2" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="39" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
   </languages>
   <imports>
     <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
@@ -143,8 +143,8 @@
       </concept>
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9" />
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
-        <property id="8930763252717678344" name="upper" index="8EhVk" />
-        <property id="8930763252717678343" name="lower" index="8EhVr" />
+        <child id="7743382020315497707" name="upperBound" index="2MuO00" />
+        <child id="7743382020315497703" name="lowerBound" index="2MuO0c" />
       </concept>
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
@@ -195,6 +195,7 @@
       </concept>
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
+      <concept id="7743382020224282263" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInfinity" flags="ng" index="2SUQDW" />
       <concept id="7743382020224282260" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralInteger" flags="ng" index="2SUQDZ">
         <property id="7743382020224282266" name="value" index="2SUQDL" />
       </concept>
@@ -13266,8 +13267,9 @@
             <node concept="8GF0z" id="5Z2_GkYlZqR" role="3w00ZY">
               <property role="TrG5h" value="motors" />
               <node concept="8EhVq" id="5Z2_GkYlZqV" role="SPUDo">
-                <property role="8EhVr" value="4" />
-                <property role="8EhVk" value="4" />
+                <node concept="2SUQDZ" id="6HQ1eJqUdRJ" role="2MuO00">
+                  <property role="2SUQDL" value="4" />
+                </node>
               </node>
               <node concept="35c6Ng" id="5Z2_GkYnN3y" role="SPUDp">
                 <node concept="AsIwX" id="5Z2_GkYnN3z" role="2_tBl3">
@@ -13285,8 +13287,10 @@
               <property role="1Bdp3X" value="true" />
               <property role="3BsQkQ" value="14BVFjUMGE9/in" />
               <node concept="8EhVq" id="5Z2_GkYlZr3" role="SPUDo">
-                <property role="8EhVr" value="0" />
-                <property role="8EhVk" value="*" />
+                <node concept="2SUQDZ" id="6HQ1eJqUdRK" role="2MuO0c">
+                  <property role="2SUQDL" value="0" />
+                </node>
+                <node concept="2SUQDW" id="6HQ1eJqUdRL" role="2MuO00" />
               </node>
               <node concept="35c6Ng" id="5Z2_GkYlZqZ" role="SPUDp">
                 <node concept="AsIwX" id="5Z2_GkYlZr1" role="2_tBl3">
