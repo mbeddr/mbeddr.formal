@@ -323,7 +323,7 @@
     <property role="EcuMT" value="8930763252717678342" />
     <property role="TrG5h" value="SysMLv2Multiplicity" />
     <property role="3GE5qa" value="part.base" />
-    <property role="34LRSv" value="[ lower ... upper ]" />
+    <property role="34LRSv" value="[ lower .. upper ]" />
     <property role="R4oN_" value="multiplicity" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6HQ1eJp3kjB" role="1TKVEi">
