@@ -15,22 +15,27 @@ Everything here goes through the MCP tools; node trees larger than 4 KB are pass
 - `alter_structure` (`parameters` JSON object): `CREATE_CONCEPTS` {structureModelRef, conceptsJson | interfaceConceptsJson (file path), make};
   `CREATE_ENUM` {structureModelRef, enumName, valuesJson:[{enumName,presentation}], defaultEnumName};
   `UPDATE_CONCEPT_CHILD|REFERENCE|PROPERTY` {conceptRef (root node ref), role|propertyName, targetConcept|dataType, multiple, optional}
+  creates the feature when it is missing and otherwise updates it in place (the feature id is kept)
   — **omitting the target deletes the link/property**.
 - `update_root_node_from_json` with `operation: DELETE` is the only way to delete a root. Delete + re-insert changes ids.
 - `query_nodes`: `FIND_INSTANCES` {conceptRef, modelFilter}, `FIND_USAGES` {nodeReference}, `GET_PARENT` {nodeReference}.
-- `parse_java_and_insert` `featureKind: METHOD|FIELD|NESTED_CLASS|CLASS_CONTENT` now requires `contextNodeRef` (the target Classifier) in addition to
-  `insert.parentRef`; without it the call fails with "`contextNodeRef` is required for featureKind 'METHOD'".
-- `create_run_configuration` takes a **root node** reference (not a model); configurations disappear after a `rebuild:true` make of the test module and must
-  be recreated. `execute_run_configuration` {configurationName, waitForExit, timeout}; the full log path is in the result (`.../system/tmp/ij_run__*.log`;
+- `parse_java_and_insert` `featureKind: METHOD|FIELD|NESTED_CLASS|CLASS_CONTENT` needs `contextNodeRef` (the target Classifier), except in
+  `insert.mode: child` when `insert.parentRef` is a Classifier or a `ConceptBehavior`: then it is inferred and reported in `details.inferredParameters`.
+  Read the `problems` array of every response.
+- `create_run_configuration` takes a root node reference, or `modelReference` for a whole test model; pass `configurationName` for a stable name.
+  Configurations disappear after a `rebuild:true` make of the test module and must be recreated. `execute_run_configuration` {configurationName, waitForExit, timeout}; the full log path is in the result (`.../system/tmp/ij_run__*.log`;
   count `<START_TEST>` vs `TEST_FAILURE_BEGIN` with grep).
 - `create_module` {name, type: LANGUAGE|SOLUTION, directory}; `module_dependency` {moduleName, targetModule, operation}; `model_used_language`
   {modelReference, usedLanguage, kind: "language", operation}; `create_model` {moduleName, modelName}.
-- `print_node` returns a **file path** (JSON in `/tmp/mps-node-*.json`); `format: "PLAIN TEXT"` puts the projected text in `data`. Read the JSON with
-  a small `python3 -I -c` / `jq` one-liner when you need ids.
+- `print_node` JSON comes back inline in `data` up to `maxInlineBytes` (default 20000), larger printouts as a file path (`/tmp/mps-node-*.json`); read
+  such a file with a small `python3 -I -c` / `jq` one-liner when you need ids. To read a node rather than feed it to a write tool, use `format: "AGENTIC VIEW"`
+  (one line per node, ids and reference targets); `format: "PLAIN TEXT"` gives the projected text. To duplicate a node use `alter_nodes COPY_NODE`
+  instead of print-and-reinsert.
 - Local references inside one blueprint can use the target's `name` (a `TestNodeReference` to a label, a closure parameter `it`).
 
 ## Recipe: an editor
 1. `scaffold_editor` {conceptRef, modelReference} generates a default editor (all properties/children/references, each with a label constant) and returns its root.
+   `includeProperties` / `includeChildren` / `includeReferences` restrict it to the features you want (useful for a subconcept).
 2. Trim it with small `update_node` calls: delete the label constants (`SET CHILD` with `childNodeRef`, no JSON), add keywords/braces
    (`ADD CHILD childCellModel` with a one-line `CellModel_Constant` JSON), reuse the style classes `KeywordStyle` / `ParensStyle` from
    `com.mpsbasics.core.editor` (`parentStyleClass` reference), use `CellModel_RefNodeList` for `0..n` children, `CellModel_RefCell` + `InlineEditorComponent`
@@ -66,8 +71,9 @@ null or `equals` says so; `:ne:` is its negation.
 - Always mutation-check a new test (change an expected value, rebuild, see it fail, restore) and keep every root green in the model checker.
 
 ## Recipe: changing structure safely
-Delete the dependent aspect roots (tests, editors, constraints, behavior) first, change the structure (`alter_structure`), rebuild the language, then recreate the
-dependents. Moving a link declaration orphans stored children — re-attach them with `MOVE_NODE_TO_PARENT` by id (see gotchas).
+An ordinary `UPDATE_CONCEPT_*` (new target type, cardinality) keeps the feature id, so dependent editors, textgen and behavior keep working; rebuild the language.
+For deleting a feature, moving it to another concept, or narrowing it: delete the dependent aspect roots (tests, editors, constraints, behavior) first, change the
+structure (`alter_structure`), rebuild the language, then recreate the dependents. Moving a link declaration orphans stored children — re-attach them with `MOVE_NODE_TO_PARENT` by id (see gotchas).
 
 ## Technique: generating large blueprints with a throwaway script
 No scripts are kept in the repo, but a short throwaway Python script (in the session scratchpad / `/tmp`, run with `python3 -I`) is a legitimate way to *produce the
@@ -137,4 +143,4 @@ for example `curl -s http://127.0.0.1:64342/sse`). In one session the server was
 developer drove it over HTTP JSON-RPC from a scratch client in `.dsh/` (git-ignored) and got the same tool set. Console
 commands compile only against MPS core, so project module classes (importer, test utilities) are reached reflectively through
 `ClassLoaderManager.getInstance().getClassLoader(module)`. Statement output of a console command is not returned as a console
-`Response`: write results to a file under `/tmp` and read it with a terminal command (`read_file` rejects paths outside the project roots).
+`Response`: write results to a file under `/tmp` and read it from the agent's shell (the IDE's `read_file` rejects paths outside the project roots).
