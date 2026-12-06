@@ -12,7 +12,7 @@
     <use id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core" version="2" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="37" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="38" />
   </languages>
   <imports>
     <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
@@ -153,6 +153,9 @@
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
+      <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
+        <child id="717440187291777390" name="connectorEnds" index="2uUmly" />
+      </concept>
       <concept id="6565018810687231263" name="com.symo.sysmlv2.baselan.structure.SysMLv2AndExpression" flags="ng" index="hRFjc" />
       <concept id="6565018810687231272" name="com.symo.sysmlv2.baselan.structure.SysMLv2GreaterThanOrEqualExpression" flags="ng" index="hRFjV" />
       <concept id="6565018810658700183" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryExpression" flags="ng" index="i2xD4">
@@ -174,6 +177,7 @@
       <concept id="8642959026948349260" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedName" flags="ng" index="AsIwX">
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
+      <concept id="7743382020098053596" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptySourceEnd" flags="ng" index="2Bol4R" />
       <concept id="229037784092102325" name="com.symo.sysmlv2.baselan.structure.SysMLv2QuantityExpression" flags="ng" index="2NRBCj">
         <child id="229037784092102326" name="magnitude" index="2NRBCg" />
         <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
@@ -239,9 +243,7 @@
         <child id="4117158836682288056" name="until" index="31rvQt" />
         <child id="8400219580061960450" name="condition" index="3sj5CL" />
       </concept>
-      <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB">
-        <child id="5477295978606528944" name="transitions" index="1yxWCs" />
-      </concept>
+      <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB" />
       <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
@@ -249,9 +251,6 @@
       <concept id="7140692429570900089" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortUsage" flags="ng" index="3xZtmn" />
       <concept id="7140692429570900087" name="com.symo.sysmlv2.baselan.structure.SysMLv2PortDefinition" flags="ng" index="3xZtmp">
         <child id="7140692429570900093" name="content" index="3xZtmj" />
-      </concept>
-      <concept id="5477295978606528945" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryTransition" flags="ng" index="1yxWCt">
-        <child id="5477295978641539419" name="target" index="1WAobR" />
       </concept>
       <concept id="6214786105876472911" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralExpression" flags="ng" index="1_WVX6">
         <property id="6214786105876472933" name="value" index="1_WVXG" />
@@ -263,6 +262,7 @@
         <property id="6900243352872429223" name="isExplicitAction" index="1Ctb1y" />
       </concept>
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
+      <concept id="7511367916042485162" name="com.symo.sysmlv2.baselan.structure.SysMLv2TargetSuccession" flags="ng" index="3OLW3S" />
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -13894,15 +13894,17 @@
                 </node>
               </node>
             </node>
-            <node concept="3sYOoB" id="cHHaqM5dmw" role="66U86">
-              <node concept="1yxWCt" id="cHHaqM5dmx" role="1yxWCs">
-                <node concept="2uUmlD" id="cHHaqM5dmy" role="1WAobR">
-                  <property role="2uUgYw" value="true" />
-                  <node concept="fooMJ" id="cHHaqM5dmz" role="3fR_Pr">
-                    <node concept="AsIwX" id="cHHaqM5dmB" role="fooMH">
-                      <node concept="AsIwU" id="cHHaqM5dmC" role="AsIwY">
-                        <ref role="AsIwW" node="cHHaqM5dmD" resolve="waiting" />
-                      </node>
+            <node concept="3sYOoB" id="cHHaqM5dmw" role="66U86" />
+            <node concept="3OLW3S" id="6HQ1eJeYe$b" role="66U86">
+              <node concept="2Bol4R" id="6HQ1eJeYe$c" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="cHHaqM5dmy" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="cHHaqM5dmz" role="3fR_Pr">
+                  <node concept="AsIwX" id="cHHaqM5dmB" role="fooMH">
+                    <node concept="AsIwU" id="cHHaqM5dmC" role="AsIwY">
+                      <ref role="AsIwW" node="cHHaqM5dmD" resolve="waiting" />
                     </node>
                   </node>
                 </node>
