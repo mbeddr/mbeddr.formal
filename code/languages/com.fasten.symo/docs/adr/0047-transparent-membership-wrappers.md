@@ -14,7 +14,7 @@ own around the member, because the keyword carries a membership role:
 
 | Text | Wrapper concept | Wrapped child |
 |---|---|---|
-| `then merge m;` | `SysMLv2ThenMember` | `member` |
+| `then merge m;` | `SysMLv2ThenMember` (removed by [ADR 0058](0058-shorthand-successions-are-usages-and-siblings.md): the node after `then` is now a direct member) | `member` |
 | `entry action a;`, `do …`, `exit …` | `SysMLv2StateActionMember` (Entry/Do/Exit) | `action` |
 | `accept s : S`, `if g`, `do e` in a transition | `SysMLv2TransitionFeatureMembership` (Trigger/Guard/Effect) | `action` / `expression` |
 | `return part spare : Drone;` | `SysMLv2ReturnParameterMember` (added by this ADR) | `member` |
@@ -47,7 +47,7 @@ The audit listed two options: an `isReturn` flag on every usage, or a general tr
 Chosen option: **2**.
 
 * **Interface.** `ISysMLv2TransparentMember` (structure, virtual package `membership`) with the abstract
-  behavior method `member()`, which returns the wrapped node. Implemented by `SysMLv2ThenMember`,
+  behavior method `member()`, which returns the wrapped node. Implemented by `SysMLv2ThenMember` (until ADR 0058),
   `SysMLv2StateActionMember` and `SysMLv2TransitionFeatureMembership`. `SysMLv2TransitionSourceMembership`
   (`first s`) is not an implementer: it references an existing feature and owns none.
 * **Downward projection (implemented).**
@@ -203,3 +203,4 @@ Chosen option: **2**.
   the wrapper. A new owner-dependent `canBeChild` rule has to pass its parent through
   `semanticOwner`; nothing checks this automatically.
 * ADR 0023 stays valid for its semantics; its `ThenMember` special case is generalized by this ADR.
+  ADR 0058 later removed `ThenMember` altogether.

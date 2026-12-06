@@ -12,6 +12,34 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A `canBeChild` rule is inherited by every subconcept (2026-12-06)
+
+A `canBeChild` constraint on a concept also applies to all its subconcepts. Re-parenting a concept under one
+with a placement rule makes the new subconcept inherit that rule. Example: `SysMLv2TransitionUsage` may
+only be a child of a state. After `GuardedTargetSuccession` was made to extend it, it was rejected in action
+bodies ("cannot be child of …"). To limit the rule to the concept itself, compare `childConcept`:
+`… || childConcept :ne: concept/SysMLv2TransitionUsage/`. Model checking shows the error; the importer
+does not, because parsing builds the tree without checking `canBeChild`.
+
+## In a migration, attach a new node to the model before filling it (2026-12-06)
+
+A migration that creates a node with `new node<C>()`, fills its children and references, and only then
+inserts it into the model can fail with "Node is not in a model". Some setters and behavior calls need the
+node in a model. Insert the new node at its final position first, then fill it.
+
+## A failed migration still saves the models it partly changed (2026-12-06)
+
+When a migration script throws in the middle of a run, the models it already changed stay changed and are
+saved. Running the migration again then meets half-migrated input. Check `git status` after a failed run,
+and ask for the affected models to be restored (`git checkout`) before the next attempt.
+
+## Migrated nodes can miss properties the importer sets (2026-12-06)
+
+A migration that builds new nodes only sets what its author remembered. The importer may set more. Here
+the D5 migration created `TargetSuccession` ends without `isEnd=true`, which the importer sets on every
+end; no model check flagged it. Compare a migrated model with a fresh import of the same text (an "existing
+files" round-trip test) to find such gaps.
+
 ## `super<X>` in a behavior only accepts directly implemented interfaces (2026-12-06)
 
 In a `ConceptBehavior`, `super<X>.m()` reports "out of search scope" when `X` is an interface that the concept

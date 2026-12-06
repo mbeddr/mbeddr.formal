@@ -1,6 +1,6 @@
 # 22. Guarded successions in action bodies
 
-* Status: accepted and implemented
+* Status: superseded by [ADR 0058](0058-shorthand-successions-are-usages-and-siblings.md)
 * Date: 2026-11-19
 
 ## Problem

@@ -58,7 +58,8 @@ Node counts are from the audit snapshot and indicate migration cost.
 > - [x] Add a coverage guard: a test or checking rule that fails when a containment link able to hold named
 >   members is not covered by `ownedMembers()`. Mutation-check it. (ADR 0047,
 >   `testEveryMemberLinkGoesThroughTheProjections`.)
-> - [ ] Register each new wrapper or content link in the projection. The remaining candidate is D5
+> - [x] Register each new wrapper or content link in the projection. D5 needed none: it removed the
+>   `ThenMember` wrapper and put entry transitions in `content` (2026-12-06, ADR 0058).
 >   (D12 done 2026-12-05: `thenAction` joins `SysMLv2IfActionUsage.ownedFeatures`, ADR 0049; D13 done
 >   2026-12-05: metadata body entries live in specialized `content` links, which the projection already
 >   covers, ADR 0050).
@@ -440,7 +441,17 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Fix direction:** model ends as end ReferenceUsages in one ordered containment role, and derive
   source/target from it.
 
-### [ ] D5 — [4] Shorthand successions and transitions are not Usages; their containment differs from the grammar
+### [x] D5 — [4] Shorthand successions and transitions are not Usages; their containment differs from the grammar
+
+> **Closed 2026-12-06 ([ADR 0058](../adr/0058-shorthand-successions-are-usages-and-siblings.md)).**
+> - `TargetSuccession` extends `SuccessionUsage`; `GuardedTargetSuccession`, `DefaultTargetSuccession` and
+>   `GuardedSuccession` extend `TransitionUsage` (a guarded succession can be named).
+> - `then a` is a sibling `SysMLv2SourceSuccession` before `a`; `ThenMember` is removed.
+> - Entry transitions are sibling `TargetSuccession`/`GuardedTargetSuccession`s after the entry member;
+>   `EntryTransition` and `EntryActionMember.transitions` are removed.
+> - New `SysMLv2EmptySourceEnd` for the implicit source end.
+> - Migration 37 → 38 (`SuccessionsAsSiblings`).
+> - Still open: the editor shows `then` on its own line (text keeps it on the action's line).
 
 - **MPS:** all of these are `BaseConcept` implementing `ISysMLv2SemanticSuccession`, with no name and no namespace:
   - `SysMLv2TargetSuccession` (21 nodes)

@@ -1,6 +1,7 @@
 # 21. Succession shorthands in action bodies
 
-* Status: accepted and implemented
+* Status: accepted and implemented; the target-succession part is superseded by
+  [ADR 0058](0058-shorthand-successions-are-usages-and-siblings.md). The initial-node part stays.
 * Date: 2026-11-19
 
 ## Problem

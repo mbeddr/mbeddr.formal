@@ -1,7 +1,8 @@
 # 23. Nodes declared after `then` are owned members of the action
 
-* Status: accepted and implemented; the `ThenMember` unwrapping is generalized to all membership
-  wrappers by [ADR 0047](0047-transparent-membership-wrappers.md)
+* Status: superseded by [ADR 0058](0058-shorthand-successions-are-usages-and-siblings.md): `ThenMember`
+  is removed, and the node after `then` is a direct member of the body. Before that, the `ThenMember`
+  unwrapping was generalized to all membership wrappers by [ADR 0047](0047-transparent-membership-wrappers.md)
 * Date: 2026-11-19
 
 ## Problem
