@@ -488,6 +488,62 @@
               </node>
             </node>
           </node>
+          <node concept="3clFbJ" id="6HQ1eJ71XcA" role="3cqZAp">
+            <node concept="1Wc70l" id="6HQ1eJ71XcB" role="3clFbw">
+              <node concept="3y3z36" id="6HQ1eJ71XcC" role="3uHU7B">
+                <node concept="2OqwBi" id="6HQ1eJ71XcD" role="3uHU7B">
+                  <node concept="2OqwBi" id="6HQ1eJ71XcE" role="2Oq$k0">
+                    <node concept="1PxgMI" id="6HQ1eJ71XcF" role="2Oq$k0">
+                      <node concept="1YBJjd" id="6HQ1eJ71XcG" role="1m5AlR">
+                        <ref role="1YBMHb" node="3MUZSeIlKGf" resolve="flowUsage" />
+                      </node>
+                      <node concept="chp4Y" id="6HQ1eJ71YA2" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
+                      </node>
+                    </node>
+                    <node concept="3Tsc0h" id="6HQ1eJ71XcH" role="2OqNvi">
+                      <ref role="3TtcxE" to="5rf1:6HQ1eJ6sVzd" resolve="messageEvents" />
+                    </node>
+                  </node>
+                  <node concept="34oBXx" id="6HQ1eJ71XcI" role="2OqNvi" />
+                </node>
+                <node concept="3cmrfG" id="6HQ1eJ71XcJ" role="3uHU7w">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+              <node concept="3y3z36" id="6HQ1eJ71XcK" role="3uHU7w">
+                <node concept="2OqwBi" id="6HQ1eJ71XcL" role="3uHU7B">
+                  <node concept="2OqwBi" id="6HQ1eJ71XcM" role="2Oq$k0">
+                    <node concept="1PxgMI" id="6HQ1eJ71XcN" role="2Oq$k0">
+                      <node concept="1YBJjd" id="6HQ1eJ71XcO" role="1m5AlR">
+                        <ref role="1YBMHb" node="3MUZSeIlKGf" resolve="flowUsage" />
+                      </node>
+                      <node concept="chp4Y" id="6HQ1eJ71YA6" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
+                      </node>
+                    </node>
+                    <node concept="3Tsc0h" id="6HQ1eJ71XcP" role="2OqNvi">
+                      <ref role="3TtcxE" to="5rf1:6HQ1eJ6sVzd" resolve="messageEvents" />
+                    </node>
+                  </node>
+                  <node concept="34oBXx" id="6HQ1eJ71XcQ" role="2OqNvi" />
+                </node>
+                <node concept="3cmrfG" id="6HQ1eJ71XcR" role="3uHU7w">
+                  <property role="3cmrfH" value="2" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbS" id="6HQ1eJ71XcS" role="3clFbx">
+              <node concept="2MkqsV" id="6HQ1eJ71XcT" role="3cqZAp">
+                <node concept="Xl_RD" id="6HQ1eJ71XcU" role="2MkJ7o">
+                  <property role="Xl_RC" value="a message has either no events or a source and a target event" />
+                </node>
+                <node concept="1YBJjd" id="6HQ1eJ71XcV" role="1urrMF">
+                  <ref role="1YBMHb" node="3MUZSeIlKGf" resolve="flowUsage" />
+                </node>
+              </node>
+            </node>
+          </node>
           <node concept="3cpWs6" id="swsL8t0o21" role="3cqZAp" />
         </node>
       </node>

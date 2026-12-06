@@ -1643,6 +1643,13 @@
     <node concept="PrWs8" id="2yFW2a8oJEg" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
     </node>
+    <node concept="1TJgyj" id="6HQ1eJ6sVzd" role="1TKVEi">
+      <property role="IQ2ns" value="7743382020003444941" />
+      <property role="20kJfa" value="messageEvents" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="6HQ1eJ6sVyz" resolve="SysMLv2MessageEvent" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLR_">
     <property role="EcuMT" value="4544097993703497189" />
@@ -1840,22 +1847,11 @@
   <node concept="1TIwiD" id="7ij$Ne$beiH">
     <property role="EcuMT" value="8400219579983127725" />
     <property role="TrG5h" value="SysMLv2EndCrossFeature" />
-    <property role="R4oN_" value="cross feature of an end usage: optional name, multiplicity and nonunique between 'end' and the usage keyword" />
+    <property role="R4oN_" value="OwnedCrossFeature: the cross feature of an end usage (end x[*] item y), a ReferenceUsage with optional name, multiplicity and nonunique between 'end' and the usage keyword" />
     <property role="3GE5qa" value="base" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="7ij$Ne$beiI" role="1TKVEl">
-      <property role="IQ2nx" value="8400219579983127726" />
-      <property role="TrG5h" value="isNonUnique" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
-    <node concept="1TJgyj" id="7ij$Ne$beiJ" role="1TKVEi">
-      <property role="IQ2ns" value="8400219579983127727" />
-      <property role="20kJfa" value="multiplicity" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
-    </node>
+    <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="7ij$Ne$beiK" role="PzmwI">
-      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+      <ref role="PrY4T" node="6HQ1eJ4GMzh" resolve="ISysMLv2CrossFeature" />
     </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeCRWzV">
@@ -2239,7 +2235,7 @@
       <property role="IQ2ns" value="8400219579983127744" />
       <property role="20kJfa" value="endFeature" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="7ij$Ne$beiH" resolve="SysMLv2EndCrossFeature" />
+      <ref role="20lvS9" node="6HQ1eJ4GMzh" resolve="ISysMLv2CrossFeature" />
     </node>
     <node concept="1TJgyi" id="BOR0Mn7teG" role="1TKVEl">
       <property role="IQ2nx" value="717440187291784108" />
@@ -3896,6 +3892,65 @@
     <property role="3GE5qa" value="connection" />
     <node concept="PrWs8" id="2Zh0FIpxQCd" role="PrDN$">
       <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJ4GMzg">
+    <property role="EcuMT" value="7743382019974047952" />
+    <property role="TrG5h" value="SysMLv2CrossMultiplicity" />
+    <property role="R4oN_" value="OwnedCrossMultiplicity: the cross feature of a connector end, a Feature that owns only the multiplicity written before the end ([1] p ::&gt; a)" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
+    <node concept="PrWs8" id="6HQ1eJ4GMzi" role="PzmwI">
+      <ref role="PrY4T" node="6HQ1eJ4GMzh" resolve="ISysMLv2CrossFeature" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="6HQ1eJ4GMzh">
+    <property role="EcuMT" value="7743382019974047953" />
+    <property role="TrG5h" value="ISysMLv2CrossFeature" />
+    <property role="R4oN_" value="the owned cross feature of an end feature (KerML Feature::crossFeature): an OwnedCrossFeature on an end usage or an OwnedCrossMultiplicity on a connector end" />
+    <property role="3GE5qa" value="base" />
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJ6sVyz">
+    <property role="EcuMT" value="7743382020003444899" />
+    <property role="TrG5h" value="SysMLv2MessageEvent" />
+    <property role="R4oN_" value="SysML v2 MessageEvent: the source or target event of a message, an EventOccurrenceUsage owned as a parameter that holds only a reference subsetting" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1TJDcQ" node="3WfSgMNgLR_" resolve="SysMLv2EventOccurrenceUsage" />
+    <node concept="PrWs8" id="6HQ1eJ6sVy$" role="PzmwI">
+      <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJ8e4IC">
+    <property role="EcuMT" value="7743382020033104808" />
+    <property role="TrG5h" value="SysMLv2FlowFeature" />
+    <property role="R4oN_" value="flow feature: the end feature a flow end redefines (FlowFeature, 8.2.2.16)" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="t5JxF" id="6HQ1eJ8e4ID" role="lGtFl">
+      <property role="t5JxN" value="SysML FlowFeature: a ReferenceUsage owned by a flow end whose only specialization is the redefinition of the feature the flow end connects (the last segment of `a.p`)." />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJ8e4IE">
+    <property role="EcuMT" value="7743382020033104810" />
+    <property role="TrG5h" value="SysMLv2FlowEnd" />
+    <property role="R4oN_" value="flow end: optional prefix chain plus a redefining flow feature (FlowEnd, 8.2.2.16)" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
+    <node concept="t5JxF" id="6HQ1eJ8e4IF" role="lGtFl">
+      <property role="t5JxN" value="KerML FlowEnd: `(OwnedReferenceSubsetting '.')? FlowFeatureMember`. The prefix chain goes in `references`; the last segment is the redefinition of the owned flow feature." />
+    </node>
+    <node concept="1TJgyj" id="6HQ1eJ8e4IG" role="1TKVEi">
+      <property role="IQ2ns" value="7743382020033104812" />
+      <property role="20kJfa" value="flowFeature" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="6HQ1eJ8e4IC" resolve="SysMLv2FlowFeature" />
+    </node>
+    <node concept="PrWs8" id="6HQ1eJ8ec$I" role="PzmwI">
+      <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
+    </node>
+    <node concept="PrWs8" id="6HQ1eJ8e4IH" role="PzmwI">
+      <ref role="PrY4T" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
     </node>
   </node>
 </model>
