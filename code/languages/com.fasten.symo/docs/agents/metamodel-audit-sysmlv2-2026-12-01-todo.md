@@ -419,9 +419,9 @@ Node counts are from the audit snapshot and indicate migration cost.
 >   - the importer's end order (46 connection round trips);
 >   - `crossMultiplicityStep` (`testMultiplicityOnConnectorEnds`).
 >   `targets()` has no callers, so no test can fail on it.
-> - Still open (ADR 0053 step 2, separate items): flow ends as `FlowEnd` ("Flow-end FlowFeature redefinitions"),
->   message ends as events ("Message source/target events"). Until then, flow and message ends are
->   `SysMLv2ConnectorEnd`. The cross feature is still a `BaseConcept` (D24).
+> - ADR 0053 step 2 is done: flow ends became `SysMLv2FlowEnd`s on 2026-12-06 (ADR 0057). The cross feature
+>   became a usage on 2026-12-06 (D24, ADR 0055). Message ends became `SysMLv2MessageEvent`s on 2026-12-06
+>   (ADR 0056).
 
 - **MPS:**
   - `ISysMLv2ConnectorAsUsage.source/target : SysMLv2ConnectorEnd[0..1]`, plus an extra
@@ -472,8 +472,8 @@ Node counts are from the audit snapshot and indicate migration cost.
 > - New `SysMLv2SuccessionFlowUsage extends SysMLv2FlowUsage`; `isSuccession` is removed.
 > - `FlowUsage.payload` is an owned `SysMLv2PayloadFeature` (name, typings, multiplicity), listed in `HeaderMembers.LINKS`.
 > - Migration 31 → 32 (`MessagesAndSuccessionFlowsAndPayloadFeatures`).
-> - Still open: message ends as `EventOccurrenceUsage` members (see "Message source/target events" below), and
->   `isAll` (U3).
+> - Still open: `isAll` (U3). Message ends became `SysMLv2MessageEvent`s in `messageEvents` on 2026-12-06
+>   ([ADR 0056](../adr/0056-message-ends-are-message-events.md)).
 
 - **MPS:**
   - `SysMLv2MessageUsage` extends `OccurrenceUsage` (via `BodiedUsage` until D26). Verified via GET_ALL_SUPERCONCEPTS:
@@ -742,8 +742,14 @@ Node counts are from the audit snapshot and indicate migration cost.
 - [ ] **D23 — `SysMLv2AssignActionUsage.target` merges two roles.**
   - A single expression replaces the spec's `referent : Feature` (FeatureChainMember) plus `targetArgument` (8.3.17.5).
   - The name should be `AssignmentActionUsage`.
-- [ ] **D24 — End cross features are not features.**
-  - `SysMLv2EndCrossFeature` (`BaseConcept`) stands in for the owned cross feature or `ownedCrossSubsetting`.
+- [x] **D24 — End cross features are not features.** Closed 2026-12-06
+  ([ADR 0055](../adr/0055-end-cross-features-are-usages.md)).
+  - [x] ~~`SysMLv2EndCrossFeature` (`BaseConcept`) stands in for the owned cross feature or `ownedCrossSubsetting`.~~
+    `SysMLv2EndCrossFeature` now extends `SysMLv2ReferenceUsage` (spec `OwnedCrossFeature`). The new
+    `SysMLv2CrossMultiplicity extends SysMLv2Usage` (spec `OwnedCrossMultiplicity`) holds connector-end
+    multiplicities. Both use the inherited `ISysMLv2Usage.multiplicity` / `isNonUnique`; `endFeature` is typed by
+    the marker `ISysMLv2CrossFeature`. Migration `CrossFeaturesSplit` (34→35) retypes 165 connector-end nodes and
+    keeps ids. Pinned (mutation-checked) by `_540.testConnectorEndMultiplicityIsCrossMultiplicity`.
 - [x] **D25 — Documentation does not specialize Comment.** Closed 2026-12-03.
   - [x] ~~`SysMLv2Documentation` should be a subconcept of `SysMLv2Comment`.~~ Done 2026-12-03:
     Documentation extends Comment and inherits `body`, `locale` and the 7 interfaces. Its own `body`/`locale`
@@ -827,9 +833,15 @@ Node counts are from the audit snapshot and indicate migration cost.
     their own under `SysMLv2Definition` / `SysMLv2Usage`: syntax, editor, textgen and importer (from D7,
     [ADR 0048](../adr/0048-plain-keyword-form-twins-under-abstract-metaclasses.md)).
 - **Connections/interfaces/allocations:**
-  - [ ] `allocate` ends on AllocationUsage.
-  - [ ] Flow-end FlowFeature redefinitions.
-  - [ ] Message source/target events (unblocked: D6 closed 2026-12-05, a message is now a `FlowUsage`).
+  - [x] ~~`allocate` ends on AllocationUsage.~~ Done with ADR 0053/0054: allocation usages own their ends like
+    connections, pinned by `_515.testNaryConnectorEndsRoundtrip`.
+  - [x] ~~Flow-end FlowFeature redefinitions.~~ Done with [ADR 0057](../adr/0057-flow-ends-redefine-flow-features.md):
+    `SysMLv2FlowEnd` keeps the prefix in `references` and owns a `SysMLv2FlowFeature` that redefines the last
+    segment (migration 36 → 37), pinned by `_250.testImportFlow`, `_075_FlowFeatureScope` and
+    `_170_Flows_EditFlowUsage`.
+  - [x] ~~Message source/target events.~~ Done with [ADR 0056](../adr/0056-message-ends-are-message-events.md):
+    `SysMLv2MessageUsage.messageEvents` owns `SysMLv2MessageEvent`s (migration 35 → 36), pinned by
+    `_515.testMessageEndsAreMessageEvents`.
 - **Actions/states:**
   - [ ] `ViewRenderingMembership` / `render`.
   - [ ] Bodies on control nodes and on `first`/`then` items.

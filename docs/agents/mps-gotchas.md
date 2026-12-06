@@ -12,6 +12,47 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## `super<X>` in a behavior only accepts directly implemented interfaces (2026-12-06)
+
+In a `ConceptBehavior`, `super<X>.m()` reports "out of search scope" when `X` is an interface that the concept
+only inherits from its super-concept. For example, `SysMLv2FlowEnd` extends `SysMLv2ConnectorEnd`, which
+implements `ISysMLv2ChainEnd`. `super<ISysMLv2ChainEnd>` in the flow end's behavior fails until
+`ISysMLv2ChainEnd` is also listed in `SysMLv2FlowEnd`'s own `implements`. Repeating the interface there
+changes nothing else.
+
+## Reading a value back from a console command (2026-12-06)
+
+A console statement block run through `run_console_command` returns only "triggered execution", and the
+history preview of a thrown exception shows only its class. To get a computed string back:
+
+1. End the console code with `throw new RuntimeException(result);`.
+2. Call `get_console_history` (`includeResponses`, `limit` 1) and take the response node's ref.
+3. `print_node` that ref (AGENTIC view). The `ExceptionHolder`'s `stackTrace` shows the message.
+
+This needs no model change (unlike writing the result into a node's `name`) and no `#print` command, which the
+Java parser can't produce.
+
+## Retyping list children in a migration can reverse their order (2026-12-06)
+
+A migration that retypes the ends of a flow (detach, `createNode` with the same id, move the children,
+`insertChildBefore(anchor)` or `addChild` when there is no anchor) left 53 flows with their two
+ends in reverse order. The cause was not found. Check the order of retyped list children after such a
+migration, not only that it ran. If each migrated child gets a new child node (here a flow feature), the new
+nodes' ids grow in creation order. Comparing them finds the swapped lists, and swapping the children back
+repairs them. A safer migration collects all children of the link first, detaches them and adds them back in
+the original order.
+
+## `parse_java_and_insert` of a class: a `package` line becomes `packageName` (2026-12-06)
+
+A `package x;` line in the Java parsed as a class (featureKind `CLASS`) sets the inserted
+`ClassConcept`'s `packageName` property to `x`. MPS shows that class under a different package than the
+model and generates it there. Leave the `package` line out, or clear the property afterwards with
+`update_node SET PROPERTY` (`packageName` = null).
+
+For helper methods added to an existing class, copying a similar member (`alter_nodes COPY_NODE`) and
+adapting it is often quicker than parsing new Java. The copy keeps all resolved type and method references,
+whereas parsed code loses imports (see the bare-`SNode` entry below).
+
 ## An editor test can't show that an intention is *not* offered (2026-12-05)
 
 `invoke intention <id>` (`IntentionTester`) only checks that exactly one available intention has the
