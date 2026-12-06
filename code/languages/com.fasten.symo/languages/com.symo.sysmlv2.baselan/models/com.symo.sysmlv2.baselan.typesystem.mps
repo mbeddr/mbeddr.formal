@@ -6845,16 +6845,11 @@
     </node>
     <node concept="3clFbS" id="1WalqJ4pA2b" role="18ibNy">
       <node concept="3clFbJ" id="1WalqJ4pA2c" role="3cqZAp">
-        <node concept="2YIFZM" id="1WalqJ4pA2d" role="3clFbw">
+        <node concept="2YIFZM" id="6HQ1eJjLE4j" role="3clFbw">
           <ref role="1Pybhc" to="5wt7:6i6xKq$8VVC" resolve="LiteralExpressions" />
-          <ref role="37wK5l" to="5wt7:1WalqJ4p_VX" resolve="isEmptyLiteralToken" />
-          <node concept="2OqwBi" id="1WalqJ4pA2e" role="37wK5m">
-            <node concept="1YBJjd" id="1WalqJ4pA2f" role="2Oq$k0">
-              <ref role="1YBMHb" node="1WalqJ4pA2a" resolve="literal" />
-            </node>
-            <node concept="3TrcHB" id="1WalqJ4pA2g" role="2OqNvi">
-              <ref role="3TsBF5" to="5rf1:5oZmK$NNeh_" resolve="value" />
-            </node>
+          <ref role="37wK5l" to="5wt7:6HQ1eJjJpjh" resolve="isMissingValue" />
+          <node concept="1YBJjd" id="6HQ1eJjLE4k" role="37wK5m">
+            <ref role="1YBMHb" node="1WalqJ4pA2a" resolve="literal" />
           </node>
         </node>
         <node concept="3clFbS" id="1WalqJ4pA2h" role="3clFbx">

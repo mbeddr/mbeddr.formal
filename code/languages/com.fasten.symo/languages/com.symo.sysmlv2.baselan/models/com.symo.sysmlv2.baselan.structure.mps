@@ -24,6 +24,9 @@
       <concept id="1082978164218" name="jetbrains.mps.lang.structure.structure.DataTypeDeclaration" flags="ng" index="AxPO6">
         <property id="7791109065626895363" name="datatypeId" index="3F6X1D" />
       </concept>
+      <concept id="1082978499127" name="jetbrains.mps.lang.structure.structure.ConstrainedDataTypeDeclaration" flags="ng" index="Az7Fb">
+        <property id="1083066089218" name="constraint" index="FLfZY" />
+      </concept>
       <concept id="1169125787135" name="jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration" flags="ig" index="PkWjJ">
         <property id="6714410169261853888" name="conceptId" index="EcuMT" />
         <property id="4628067390765907488" name="conceptShortDescription" index="R4oN_" />
@@ -720,13 +723,10 @@
     <property role="EcuMT" value="6214786105876472911" />
     <property role="TrG5h" value="SysMLv2LiteralExpression" />
     <property role="R4oN_" value="literal (string, integer, real, boolean) kept as source text" />
-    <property role="3GE5qa" value="metadata" />
+    <property role="3GE5qa" value="expressions.literals" />
+    <property role="R5$K7" value="true" />
+    <property role="OYnhT" value="abstract literal (KerML 8.3.4.8); one sub-concept per kind" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="5oZmK$NNeh_" role="1TKVEl">
-      <property role="IQ2nx" value="6214786105876472933" />
-      <property role="TrG5h" value="value" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
-    </node>
     <node concept="PrWs8" id="3MUZSeG_f$E" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
@@ -3843,6 +3843,86 @@
     <property role="R4oN_" value="Empty source end of a shorthand succession; the source is the preceding member (SysML 2.0 SourceEnd/EmptyEnd)." />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
+  </node>
+  <node concept="Az7Fb" id="6HQ1eJjBmTD">
+    <property role="3F6X1D" value="7743382020224282217" />
+    <property role="TrG5h" value="SysMLv2IntegerText" />
+    <property role="FLfZY" value="[0-9]+" />
+    <property role="3GE5qa" value="expressions.literals" />
+  </node>
+  <node concept="Az7Fb" id="6HQ1eJjBmTE">
+    <property role="3F6X1D" value="7743382020224282218" />
+    <property role="TrG5h" value="SysMLv2RationalText" />
+    <property role="FLfZY" value="[0-9]*\\.[0-9]+([eE][+-]?[0-9]+)?|[0-9]+[eE][+-]?[0-9]+" />
+    <property role="3GE5qa" value="expressions.literals" />
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJjBmUj">
+    <property role="EcuMT" value="7743382020224282259" />
+    <property role="TrG5h" value="SysMLv2LiteralBoolean" />
+    <property role="R4oN_" value="Boolean literal true or false (KerML 8.3.4.8.4)" />
+    <property role="3GE5qa" value="expressions.literals" />
+    <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+    <node concept="1TJgyi" id="6HQ1eJjBmUp" role="1TKVEl">
+      <property role="IQ2nx" value="7743382020224282265" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJjBmUk">
+    <property role="EcuMT" value="7743382020224282260" />
+    <property role="TrG5h" value="SysMLv2LiteralInteger" />
+    <property role="R4oN_" value="Natural number literal (KerML 8.3.4.8.6)" />
+    <property role="3GE5qa" value="expressions.literals" />
+    <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+    <node concept="1TJgyi" id="6HQ1eJjBmUq" role="1TKVEl">
+      <property role="IQ2nx" value="7743382020224282266" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" node="6HQ1eJjBmTD" resolve="SysMLv2IntegerText" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJjBmUl">
+    <property role="EcuMT" value="7743382020224282261" />
+    <property role="TrG5h" value="SysMLv2LiteralRational" />
+    <property role="R4oN_" value="Real number literal (KerML 8.3.4.8.7)" />
+    <property role="3GE5qa" value="expressions.literals" />
+    <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+    <node concept="1TJgyi" id="6HQ1eJjBmUr" role="1TKVEl">
+      <property role="IQ2nx" value="7743382020224282267" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" node="6HQ1eJjBmTE" resolve="SysMLv2RationalText" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJjBmUm">
+    <property role="EcuMT" value="7743382020224282262" />
+    <property role="TrG5h" value="SysMLv2LiteralString" />
+    <property role="R4oN_" value="String literal; value without quotes (KerML 8.3.4.8.8)" />
+    <property role="3GE5qa" value="expressions.literals" />
+    <property role="34LRSv" value="&quot;" />
+    <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+    <node concept="1TJgyi" id="6HQ1eJjBmUs" role="1TKVEl">
+      <property role="IQ2nx" value="7743382020224282268" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJjBmUn">
+    <property role="EcuMT" value="7743382020224282263" />
+    <property role="TrG5h" value="SysMLv2LiteralInfinity" />
+    <property role="34LRSv" value="*" />
+    <property role="R4oN_" value="Unbounded value * (KerML 8.3.4.8.5)" />
+    <property role="3GE5qa" value="expressions.literals" />
+    <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJjBmUo">
+    <property role="EcuMT" value="7743382020224282264" />
+    <property role="TrG5h" value="SysMLv2NullExpression" />
+    <property role="34LRSv" value="null" />
+    <property role="R4oN_" value="Empty sequence null (KerML 8.3.4.8.9)" />
+    <property role="3GE5qa" value="expressions.literals" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="6HQ1eJjBmUt" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
   </node>
 </model>
 
