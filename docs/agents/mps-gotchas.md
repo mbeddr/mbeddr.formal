@@ -377,9 +377,8 @@ These came up while removing `SysMLv2PortUsage.conjugated` (audit D11).
 * The run-configuration tool only recompiles generated Java. After changing a language or a test model, MAKE
   the test solutions with `rebuild: true` first. Otherwise the compile fails ("build failed", the run never
   starts), or edited and new tests are silently missing from the run and counts look lower than they should.
-* There is no MCP tool to delete a root node. Insert a console command (`BLCommand` with an
-  `ExpressionStatement` of a `DotExpression`: a `PastedNodeReference` operand and a `Node_DeleteOperation`),
-  then run it. `update_node` can only ADD and SET; a child is deleted with `SET CHILD` and no `childJson`.
+* Delete a root with `update_root_node_from_json` `operation: DELETE`. `update_node` can only ADD and SET; a
+  child is deleted with `SET CHILD` and no `childJson`.
 * `AnonymousCellAnnotation` on a constant label such as `{`: caret position 1 ("last position") is rejected
   with "Position 1 is not allowed for EditorCell_Label". Use position 0.
 
@@ -625,8 +624,7 @@ parent with `role: "value"`. A rerun of the model check afterwards confirms it.
 When roots are created by importing SysML text from a console Java snippet (importer `main` solution), cross-root names such as
 `private import Recap::*;` or `Recap::Order` stay unresolved text if the target root did not exist at that moment or its package was
 renamed afterwards. `reload_all` does not fix it. Run `com.symo.sysmlv2.baselan.importer.main.SysMLv2TypeReifier.reifyEverything(model)`
-over the whole model once all roots exist. Related console facts: roots are deleted with `model.removeRootNode(r)` (`alter_nodes DELETE_NODES` is
-invalid for roots); importing the same text twice duplicates the roots; a `then` cannot follow a flow line in an action body, so write flows after `then done;`.
+over the whole model once all roots exist. Related console facts: inside a console snippet roots are deleted with `model.removeRootNode(r)`; importing the same text twice duplicates the roots; a `then` cannot follow a flow line in an action body, so write flows after `then done;`.
 
 ## `MPSNodeComparator` does not see a reference bound to a wrong target with the same name (2026-11-21)
 
@@ -839,8 +837,9 @@ child first, then move.
 
 ## `parse_java_and_insert` needs `contextNodeRef` and `role` (2026-11-15)
 
-The tool does not guess where the parsed members go. Pass `contextNodeRef` (the class or method owner)
-and the target `role`; without them the call fails or inserts nothing.
+Pass the target `role`. `contextNodeRef` (the class or method owner) can be left out only when
+`insert.parentRef` is a Classifier or a ConceptBehavior; the response reports the inferred value in
+`details.inferredParameters`. In every other case it is required.
 
 ## Parameter names differ per MCP tool; the error text names the right one (2026-11-15)
 
@@ -855,10 +854,10 @@ to about 4 KB, so write bigger blueprints to a file.
 
 ## `alter_nodes MAKE` times out on the first call, then reports "Another make session is already active" (2026-11-15)
 
-The first rebuild of a language often returns "The operation timed out" while the make keeps running in
-the IDE. An immediate second call answers `Another make session is already active`. Do not start more
-calls to "fix" it: wait, then call MAKE again; it returns `Make successful` once the first session
-finishes.
+The first rebuild of a language often returns "The operation timed out". An immediate second call
+answers `Another make session is already active` while the cancelled session is cleaned up. A timed-out
+MAKE is cancelled and can leave stale classes (see the 2026-11-17 and 2026-11-27 entries): check the
+state, then retry deliberately, with a narrower scope if possible.
 
 ## `model_used_language ADD` can time out (2026-11-15)
 
@@ -991,7 +990,7 @@ source text, then inspect generated Java or run the roundtrip test.
 - `update_node` has only `ADD` and `SET`; deletion is `SET CHILD` with `childNodeRef` and no
   `childJson`. `alter_nodes` has no `DELETE`. `SET CHILD` with `childNodeRef` + `childJson` (inline JSON
   or an absolute file path) replaces a subtree in place.
-- Plain Java in a behavior model cannot resolve `SNode` (dozens of type errors); write smodel code.
+- Plain Java in a behavior model resolves `SNode` only fully qualified and with an MPS.OpenAPI dependency; prefer smodel code.
 - Use `Node_GetSConceptOperation` (`node.concept` is deprecated); `isSuperConceptOf` is on it.
 - JDK method references need the full target reference as printed
   (`6354ebe7-…/java:java.lang(JDK/)/~String.equals%28java.lang.Object%29`), no `r:` prefix; the
@@ -1021,8 +1020,7 @@ source text, then inspect generated Java or run the roundtrip test.
   value. A `PastePostProcessor` (actions aspect, `CopyPasteHandlers`) runs on pasted *nodes*, so it
   can post-process a node that carries the text (e.g. resolve `A::B::C` into segments) but cannot
   intercept the keystrokes. Back it with an intention for text that is already in the model.
-- The `mps-aspect-actions` / `mps-aspect-editor-menus-and-keymaps` skill docs name the roles wrongly:
-  the real ones are reference `concept` (not `applicableConcept`) and child `postProcessFunction`
+- `PastePostProcessor` roles: reference `concept` and child `postProcessFunction`
   (a `PastePostProcessFunction` whose `body` StatementList is *absent* until you ADD it; the pasted
   node is `ConceptFunctionParameter_nodeToPastePostProcess`).
 - Logic shared by a paste handler and an intention belongs in a behavior method on the concept
@@ -1040,12 +1038,11 @@ source text, then inspect generated Java or run the roundtrip test.
 - A `ScopesTest` annotation tests the REAL reference scope; a `SimpleNodeTest` that calls `getScope` directly does not. Use both.
 - A failed `UPDATE_CONCEPT_CHILD`/reference with an unresolvable target can leave a half-created link stub; inspect afterwards.
 - Multi-valued child links in smodel code need `SLinkListAccess` (not `SLinkAccess`); the ArrayList creator is `ListCreatorWithInit`; a ternary breaks the typesystem of the declaring local — use `if`.
-- `update_node ADD CHILD` ignores `index` (appends). To put a statement first, replace the whole body with `SET CHILD` (`childNodeRef` = the StatementList, `childJson` = the full new body). `SET REFERENCE` takes `references: [[nodeRef, role, targetRef], ...]`; `print_node` takes `nodeReference`, `search_root_node_by_name` takes `names`, `check_root_node_problems` takes one `nodeReference`.
-- Reference-by-name in an inserted blueprint resolves while the structure is still half-built: segments 2..n of a chained name were left unresolved and had to be set by node ref afterwards.
+- `SET REFERENCE` takes `references: [[nodeRef, role, targetRef], ...]`; `print_node` takes `nodeReference`, `search_root_node_by_name` takes `names`, `check_root_node_problems` takes one `nodeReference`.
 
 ## Scopes over imported models, behavior calls in tests (2026-11-07)
 
-- Deleting a property from a concept (`update_node SET CHILD` without json on the PropertyDeclaration; `alter_structure` has no delete) leaves the old values on every instance as unknown properties: MPS keeps and re-saves them, the registry line `<property id=... name="x" index=...>` stays in each model file, and `update_node SET PROPERTY` refuses the name ("not found in concept"). Migrate data first, then clean the stale values (hundreds of "Property X does not belong to the concept" errors otherwise). What worked: a console `BLCommand` (insert with `insert_console_command_from_json`, run with `run_console_command`) looping `for (SNode n : #instances(TheConcept))`, collecting `n.getProperties()` whose `getName()` equals the old name into a list and calling `n.setProperty(p, null)` on each; the Java part was inserted with `parse_java_and_insert` (featureKind STATEMENTS, `parentRef` = the body StatementList, `role` statement; FQNs `org.jetbrains.mps.openapi.model.SNode` / `...language.SProperty` resolve) and the iterable swapped to `#instances` with `update_node SET CHILD`.
+- Deleting a property from a concept (`update_node SET CHILD` without json on the PropertyDeclaration, or `alter_structure UPDATE_CONCEPT_PROPERTY` without `dataType`) leaves the old values on every instance as unknown properties: MPS keeps and re-saves them, the registry line `<property id=... name="x" index=...>` stays in each model file, and `update_node SET PROPERTY` refuses the name ("not found in concept"). Migrate data first, then clean the stale values (hundreds of "Property X does not belong to the concept" errors otherwise). What worked: a console `BLCommand` (insert with `insert_console_command_from_json`, run with `run_console_command`) looping `for (SNode n : #instances(TheConcept))`, collecting `n.getProperties()` whose `getName()` equals the old name into a list and calling `n.setProperty(p, null)` on each; the Java part was inserted with `parse_java_and_insert` (featureKind STATEMENTS, `parentRef` = the body StatementList, `role` statement; FQNs `org.jetbrains.mps.openapi.model.SNode` / `...language.SProperty` resolve) and the iterable swapped to `#instances` with `update_node SET CHILD`.
 - A scope that collects roots with `model.roots(C)` sees only the current model. Use `model.rootsIncludingImported(C)` so imported models (and accessory/library models) are visible; adding the model dependency alone does not help ("reference X is out of search scope").
 - A behavior method is called from a `NodesTestCase` with the lang.behavior `Node_ConceptMethodCall`, bound to the method's BASE declaration (e.g. the interface's abstract method). `InstanceMethodCallOperation` is out of scope there; the smodel one is deprecated.
 - `AssertStatement` by name in a test resolves to lang.typesystem's; use the full baseLanguage concept ref.
@@ -1072,7 +1069,7 @@ source text, then inspect generated Java or run the roundtrip test.
 
 - `parse_java_and_insert` with `insert: {"mode":"child","parentRef":<class root>,"role":"member"}` adds a new method; `append`/`add` are rejected. A call to a method that did not exist at parse time becomes an `UnknownInstanceMethodCall` that `FIX_REFERENCES` does not repair; insert the callee first, then re-insert (replace) the caller.
 - `update_node` takes `properties`/`references` triplets (`[[nodeRef, name, value]]`) at the top level, not inside `parameters`. A `SET REFERENCE` on an `SNodeType` uses role `concept`; a local variable's declared type is a separate `SNodeType` from the creator's, so repoint both.
-- `scaffold_editor` on a subconcept lists every inherited feature. For a thin subconcept (e.g. `assign`/`while` over `PlainActionUsage`) delete it and build the editor from a blueprint of the sibling's editor instead.
+- `scaffold_editor` on a subconcept lists every inherited feature unless `includeProperties`/`includeChildren`/`includeReferences` select the wanted ones.
 - A child role typed with interface `X` only accepts nodes whose concept implements `X`; the importer casts with `SNodeOperations.cast` and fails at run time ("Can't cast node ... to ISysMLv2ItemBodyContent") although the model checks clean. Add the missing interface with `update_node ADD CHILD` on `implements` (`InterfaceConceptReference`, reference role `intfc`) and rebuild the language.
 - A new child role must not reuse the name of an inherited link (`value` clashed on a usage subconcept); rename it before the editor and textgen reference it.
 
@@ -1101,10 +1098,10 @@ completed editor/importer/scope runs in this investigation used in-IDE testing.
 - Narrowing a child role's type (`source: ConnectorEnd` to `FeatureChainEnd`) leaves persisted children of the old type in place ("Incompatible target concept in the child role"). Find the owners with `query_nodes FIND_INSTANCES`, then replace each child with `update_node SET CHILD` (`childNodeRef` plus `childJson`). References of the new child (e.g. `usage`) are set in a second `update_node SET REFERENCE` call; new node ids are consecutive after the parent.
 - In behavior code, `this.children.ofConcept<X>` generates `CollectionSequence.fromCollection(Iterable)`, which does not compile. Insert `.toList` after `children`; when you then call `.get(i)`, add another `.toList` after `ofConcept<X>` (`.last` only needs the first one).
 
-## Importer tests do not see placement constraints; `parse_java_and_insert` leaves `SNode` unresolved (2026-11-03)
+## Importer tests do not see placement constraints (2026-11-03)
 
 - A new concept can round-trip through the importer and still be unusable in the editor: parsing builds the tree without checking `can be child`. Always check a sandbox root (`check_root_node_problems`) for "cannot be child" errors, and add a nested usage to a placement test (`_030_PartUsagePlacement`).
-- `parse_java_and_insert` leaves `SNode` types unresolved; fix them with `update_node SET REFERENCE` on the `classifier` role of each type node.
+- A short-name `SNode` in `parse_java_and_insert` input stays unresolved (it shows in the response's `problems`); write it fully qualified, or fix it with `update_node SET REFERENCE` on the `classifier` role of each type node.
 - Test-method MCP time-outs are not always memory: see the `accessMode=command` entry above.
 - A new `if (...) { return true; }` guard added to a `can be child` function must be moved to position 0 (`alter_nodes MOVE_CHILD`, `position: 0`), because `ADD CHILD` appends after the final expression statement that carries the function's result.
 
@@ -1112,11 +1109,9 @@ completed editor/importer/scope runs in this investigation used in-IDE testing.
 
 A `NodesTestCase` with `accessMode=command` runs its body inside a write command on the EDT. A test that calls `RoundtripTestUtils.generateText` (it waits on a background `FutureTask` that needs the model lock) then blocks forever: the UI freezes in 30 s slices, the log shows `Unsafe.park` under `generateText`, and `execute_run_configuration` only reports "The operation timed out" (not memory). Round-trip roots must use `accessMode=none`. Rejection tests that assert on an unwrapped `RuntimeException` message need `command` (otherwise the message is prefixed with `java.lang.RuntimeException:`), so keep them in a separate root. Moving test methods between roots: `alter_nodes MOVE_NODE_TO_PARENT` with `newParentRef` and `role` (`MOVE_CHILD` only reorders within one parent).
 
-## Replaying a printed blueprint gives nodes without a `name` property a bogus `name` (2026-11-02)
+## A constraint change can turn a test in a different test module red (2026-11-02)
 
-`print_node` shows a display name even for nodes that have no `name` property (e.g. a test annotation `NodeConstraintsErrorCheckOperation` prints as `<no name>[has constraints error]`). Feeding that JSON back through `update_node SET CHILD` / `insert_root_node_from_json` stores the display text as a real `name` property. For such nodes the generated test method name then contains `<`, `>` and `[`, and Make fails with a dozen Java syntax errors in the generated `*_Test.java`. Fix: after replaying, `update_node SET PROPERTY` the node's `name` to `null`; rebuild. When cloning or moving subtrees that contain test annotations, strip the `name` property from nodes whose concept is not `INamedConcept` before replaying, or check the generated test class compiles.
-
-Also: a constraint change can turn a test in a different test module red. Here the `can be child` constraint change of step 13 broke `_030_PartUsagePlacement` in `test.com.symo.sysmlv2.baselan`, while the importer tests stayed green. After constraint edits run the `All Tests in Project` configuration, not only the tests next to the change.
+A constraint change can turn a test in a different test module red. Here the `can be child` constraint change of step 13 broke `_030_PartUsagePlacement` in `test.com.symo.sysmlv2.baselan`, while the importer tests stayed green. After constraint edits run the `All Tests in Project` configuration, not only the tests next to the change.
 
 ## Concept rename = `update_node SET PROPERTY name`; nested `||` needs parentheses; JUnit run configs vanish after Make (2026-11-02)
 
@@ -1129,7 +1124,6 @@ Also: a constraint change can turn a test in a different test module red. Here t
 - A test method cloned from a template (the `rej_tpl` / `tpl` blueprint technique) keeps every literal of the template until each one is set: the input string, the expected message, the label and the `fail:` message. A new test whose literals were never replaced still passes (it re-tests the template case), and it also still passes under the mutation it is meant to catch. Symptom: the mutation check is green when it should be red.
 - After generating or cloning test methods, `print_node` format `PLAIN TEXT` of each new method (or read the generated test Java, only to inspect) and confirm the input text is the new one. Then run the mutation and expect the new tests, and only those, to fail.
 - `update_node` kind `PROPERTY`, operation `SET` takes `properties` as an array of `[nodeRef, propertyName, value]` triplets, not `{name, value}` objects; several literals can go in one call.
-- `alter_structure UPDATE_CONCEPT_PROPERTY` only updates a property that already exists ("Property 'x' not found" otherwise). To add a property to an existing concept, `update_node` kind `CHILD`, operation `ADD`, role `propertyDeclaration` with a `PropertyDeclaration` blueprint.
 
 ## Moving a feature up the inheritance chain: editor and textgen references break; FIX_REFERENCES only fixes properties (2026-11-02)
 
@@ -1138,11 +1132,11 @@ Also: a constraint change can turn a test in a different test module red. Here t
 - `/tmp/mps-node-*.json` blueprints are deleted after they were used as `childJson`; copy them to the scratchpad first if you need them again, and re-print after any structure change (a clone keeps references to the original's declarations).
 - `print_node` JSON is shallow by default; to clone a commented or nested block use `deep: true`. A shallow copy of a try statement has an empty body and no catch clause, which fails with "possible broken reference" in textgen.
 
-## Copying baseLanguage code in a model: clone with `print_node deep`, do not parse Java that calls `SNode` members (2026-11-02)
+## Copying baseLanguage code in a model: clone with `print_node deep` (2026-11-02)
 
-- `parse_java_and_insert` with plain Java that calls members of `SNode` (`n.setProperty(..)`, `n.addChild(..)`) produces `UnknownInstanceMethodCall` nodes that cannot be fixed afterwards. Plain Java is fine for statements that only call static helpers, local methods and parser-context methods (`ctx.foo()`); the `SNode` type itself comes out as an unresolved `ClassifierType` (repoint it to the `~SNode` stub with `update_node` kind `REFERENCE`, operation `SET`).
+- `parse_java_and_insert` with plain Java that calls members of `SNode` (`n.setProperty(..)`) needs fully qualified types (`org.jetbrains.mps.openapi.model.SNode`) and a visible MPS.OpenAPI dependency. Read the `problems` array of the response: an unresolved `SNode` `ClassifierType` can be repointed to the `~SNode` stub with `update_node` kind `REFERENCE`, operation `SET`.
 - To get smodel code (`node<C>`, `SLinkListAccess`, `add`), clone existing statements: `print_node` with `deep: true` gives a blueprint (`concept`, `nodes` under the children roles) that `update_node` kind `CHILD`, operation `ADD`, `childJson` (file path or inline), `position` accepts. References inside the block are repointed automatically ("repointed N"); a variable reference to a variable of the *source* method is repointed by name to the target method's variable, a foreach loop variable can stay broken after a delete-and-restore, then set it by hand (`update_node` kind `REFERENCE`, `references` triplets `[node, role, target]`).
-- `parse_java_and_insert` takes everything under `parameters`: `featureKind` (`METHOD`, `STATEMENTS`, ...), `contextNodeRef` (required for `METHOD`/`STATEMENTS`) and `insert` with `mode: "child"`, `parentRef`, `role`, `position`.
+- `parse_java_and_insert` takes everything under `parameters`: `featureKind` (`METHOD`, `STATEMENTS`, ...), `contextNodeRef` (required for `METHOD`/`STATEMENTS` unless `insert.parentRef` is a Classifier or ConceptBehavior) and `insert` with `mode: "child"`, `parentRef`, `role`, `position`.
 - `update_node` kind `CHILD` operation `SET` needs `childNodeRef` even to replace a single-cardinality child with `childJson`; to swap one (a parameter's type) use `ADD` on the role, it replaces the occupant. `SET` without `childJson` deletes the child; there is no `REMOVE` operation.
 
 ## A `FlagCell` cannot lead an `OptionalCell`; `update_node ADD CHILD` does honour `position` (2026-10-31)
@@ -1150,9 +1144,8 @@ Also: a constraint change can turn a test in a different test module red. Here t
 - Putting `FlagCell`s (`default`, `:=`) as the first children of the collection inside an `OptionalCell` makes the grammarcells generator dismiss it: "Content of optional cell is not supported" (same family as the 2026-10-25 entry: the optional cell must lead with a constant). Rebuild fails with `generation completed with errors` on the editor model only. Fix: move the flag cells out, as siblings in front of the optional cell, with `alter_nodes MOVE_NODE_TO_PARENT` (`nodeReference`, `newParentRef`, `role`, `position`). A flag then renders whenever its property is true, independent of the optional cell's value.
 - Correction to the next entry: `update_node` kind `CHILD` operation `ADD` honours `position` (0-based; the result reports `index`). Only a parameter named `index` is ignored.
 
-## `update_node` ADD ignores `index`; run configurations vanish on a language rebuild; verify component targets by name (2026-10-31)
+## Run configurations vanish on a language rebuild; verify component targets by name (2026-10-31)
 
-- `update_node` kind `CHILD` operation `ADD` always appends, an `index`/`position` parameter is silently ignored. To insert in the middle of a cell collection or statement list, patch the blueprint in a script and overwrite the whole root with `update_root_node_from_json` (root id is preserved); stray appended cells otherwise stay at the end.
 - After a language make, `execute_run_configuration` can answer "not found": the JUnit run configurations are dropped. Recreate with `create_run_configuration` (same `nodeReference` and `name`).
 - A blueprint that references an editor component by id (`CellModel_Component.editorComponent`) is only checked for "resolves to something". Taking the id from another component's neighbour gave `ISysMLv2Member_Visibility` instead of the wanted short-name component and nothing failed: the round-trip tests (textGen only) stayed green and only the editor was wrong. After patching editors, run `check_root_node_problems` and read the `target` names of the `CellModel_Component` references, or print the sandbox node (`print_node PLAIN TEXT`) to see the cells.
 
@@ -1178,14 +1171,13 @@ Inserting a method with `parse_java_and_insert` whose body calls a *not yet exis
 - Inline `childJson` above ~3.5KB fails with an EOF / "unbalanced" error: write the JSON to a file and pass its absolute path as `childJson`.
 - In textGen and collection code a foreach variable is read with `jetbrains.mps.baseLanguage.collections.structure.ForEachVariableReference` (role `variable`); a plain `VariableReference` is rejected ("expected VariableDeclaration").
 - Adding to a child list in smodel: `Dot(Dot(x, SLinkListAccess), AddElementOperation)` (role `argument`). `SNodeTypeCastExpression` has `leftExpression` + `conceptArgument` (`RefConcept_Reference`), property `asCast`.
-- A Java-parsed method gets an unresolved `SNode` ClassifierType: set `classifier` to `8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)/~SNode`; `setProperty`/`addChild` calls stay unresolved, rewrite them as smodel property assignment / link-list add. Uncaught `IOException` in parsed statements needs a try/catch.
+- An unresolved `SNode` ClassifierType in a Java-parsed method: set `classifier` to `8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)/~SNode`; if `setProperty`/`addChild` calls stay unresolved, rewrite them as smodel property assignment / link-list add. Uncaught `IOException` in parsed statements needs a try/catch.
 - `print_node` with `deep: true` nests children under `nodes`, not `children`.
 
-## Adding a property, blueprint shapes, test-case access mode, deleting roots (2026-10-30)
+## Blueprint shapes, test-case access mode, deleting roots (2026-10-30)
 
-- `alter_structure UPDATE_CONCEPT_PROPERTY` only updates existing properties. To add a property use `update_node ADD CHILD` with `childRole: propertyDeclaration`; its datatype reference id `…/1082983657062` is `integer` (boolean is `…063`), so set the datatype afterwards with `update_node SET REFERENCE` (target name `string`).
 - Blueprint children must be `{"role": ..., "nodes": [...]}`; a child written directly as `{"role", "concept"}` under `children` is silently dropped. Use fully qualified concept names for nested nodes.
-- `update_node ADD CHILD` ignores `index` (appends): use `alter_nodes MOVE_CHILD` (`nodeReference`, `childRole`, `childNodeRef`, `position`). `SET PROPERTY` takes `properties: [[nodeRef, name, value]]`.
+- `SET PROPERTY` takes `properties: [[nodeRef, name, value]]`.
 - `parse_java_and_insert` and `query_nodes` take their arguments inside a `parameters` object. The parser does not resolve the test-language `project`: replace the unresolved `VariableReference` with a `ProjectExpression` child. It also picks wrong overloads (`Paths.get(String)`, `InputStream.read(byte[])`); `alter_nodes FIX_REFERENCES` repoints them.
 - A new `NodesTestCase` defaults to a read access mode, so a text-generation round trip times out ("never got its lock"): set `accessMode` to `2hh8MJdVwqT/none`.
 - A plain `assert a.equals(b)` hides the actual text; use `AssertEquals` (expected/actual `VariableReference`s) to see the diff.
@@ -1193,9 +1185,8 @@ Inserting a method with `parse_java_and_insert` whose body calls a *not yet exis
 
 ## Adding a link to an existing concept, deleting one list child, and mutation-checking a conditional (2026-10-30)
 
-- `alter_structure UPDATE_CONCEPT_CHILD` only updates existing children. To add a child link to an existing concept, `update_node ADD CHILD` a `LinkDeclaration` into the concept's `linkDeclaration` role (properties `role`, `metaClass` = aggregation, `sourceCardinality`, `linkId`, `name`; reference `target`), then rebuild the language.
 - Delete one child of a multi-valued role: `update_node SET CHILD` with only `childNodeRef` (the child itself), no `childJson`, no parent. `ADD CHILD` needs `childRole`; `SET CHILD` needs `childNodeRef` even when `childJson` is given (it names the node being replaced, which then gets a new id).
-- `alter_nodes` has no DELETE; `update_node` only knows `ADD`/`SET`. `model_used_language DELETE` needs `kind: "language"`; `execute_run_configuration` takes `configurationName` and the name of a root-created JUnit config is the root's name, not the `name` passed to `create_run_configuration`.
+- `alter_nodes` has no DELETE; `update_node` only knows `ADD`/`SET`. `model_used_language DELETE` needs `kind: "language"`; `execute_run_configuration` takes `configurationName`; `create_run_configuration` takes `configurationName` too (an argument called `name` is ignored).
 - Mutation-checking a textGen `if` by forcing the condition to `false` only detects the else-branch if the test input hits the branch with the *empty* case: a nested body keeps the parent non-empty, so add an empty sibling (`ref other;`).
 
 ## Showing a property cell and a child cell together leaves a stray placeholder; blueprint name references stay unresolved; small MCP shape traps (2026-10-30)
@@ -1203,7 +1194,7 @@ Inserting a method with `parse_java_and_insert` whose body calls a *not yet exis
 - A property cell next to a child `RefNode` cell for the same slot shows `<no prop>` beside the reference. Use one `CellModel_Alternation` (condition picks the child cell or the property cell).
 - `ScopesTest`/`ScopesExpectedNode` name references inserted through a root blueprint stay unresolved: fix with `update_node SET REFERENCE` triplets on the TestNode.
 - `IfStatement.ifFalseStatement` takes a `Statement`: wrap a `StatementList` in a `BlockStatement` (child role `statements`). `new node<C>()` is a `GenericNewExpression` (role `creator`) holding an `SNodeCreator`, not an `Expression` itself.
-- `parse_java_and_insert` needs `insert: {mode:"child", role:"member", parentRef}` and, for methods, `contextNodeRef`; `SModel` is unresolved in a test model, use the smodel `SModelType` (`model`).
+- `parse_java_and_insert` needs `insert: {mode:"child", role:"member", parentRef}`; `SModel` is unresolved in a test model, use the smodel `SModelType` (`model`).
 - `sourceCardinality` of a new `LinkDeclaration` created by blueprint can come out `1` (mandatory); verify, and reset to `0..1` (property removed = default) if the link is optional.
 
 ## A default-true boolean needs inverted storage; unset booleans read false (2026-10-30)
@@ -1232,7 +1223,6 @@ Recurred 2026-12-05: replacing the metadata editor roots (D13) shifted the `conn
 - `SET REFERENCE` takes the key `references` (triplets `[node, role, target]`), `SET PROPERTY` takes `properties`; using the wrong key fails with "references is required".
 - `childJson` longer than ~4 KB must be an absolute file path. `parse_java_and_insert` cannot produce smodel types (see the 2026-10-29 importer entry). `print_node` with `deep: true` writes JSON to a `/tmp/mps-node-*.json` file;
   blueprint local references by name may stay unresolved when inserted into a method, check with `SET REFERENCE` or `FIX_REFERENCES`.
-- `UPDATE_CONCEPT_CHILD` deletes the link instead of changing it; use `update_node`/`alter_structure` for child changes.
 
 ## An optional string that *precedes* its keyword (`name ::> chain`) cannot use OptionalCell; gate the cells and offer an Alt+Enter intention to set it (2026-10-29)
 
@@ -1240,7 +1230,7 @@ Recurred 2026-12-05: replacing the metadata editor roots (D13) shifted the `conn
 the caret first, so typing into a new node fills the name instead of the next cell (five editor tests failed). Working shape: property cell `name` and the `::>` constant both with
 `renderingCondition node.name != null`, and an intention (`isAvailableInChildNodes`, applicable while the property is null) to set it; an `inspectedCellModel` collection (`end name:`) was not usable in practice.
 Intention tests: the harness applies the intention to `myStart.getNode()` (the node carrying the `AnonymousCellAnnotation`, `setCurrentNodeOnly`), not to a typed-in caret, and `invoke intention` has only the `intention` reference, so
-the `before` model must already contain the target with the annotation on it. `update_node` `SET CHILD` on a multi-valued role with valid json empties the whole role (re-add with ADD). Property cells use the reference role `relationDeclaration`, not
+the `before` model must already contain the target with the annotation on it. Property cells use the reference role `relationDeclaration`, not
 `propertyDeclaration`. Also: after `parse_java_and_insert` in `replace` mode the `SNode` ClassifierTypes sometimes stay unresolved even after `FIX_REFERENCES`; set their `classifier` by hand
 (`update_node` REFERENCE SET to `8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)/~SNode`). Delete a root with `update_root_node_from_json` `operation: DELETE`. When a shared helper changes its
 contract (list element 0 = name slot), check every producer of its input: the full suite caught the flow extractor that the targeted tests did not.
@@ -1289,12 +1279,12 @@ add a `SideTransformationSectionCell` (with a `section` child, location `before`
 
 The parser inserts an unresolved `VariableReference` named `project`. Fix: `mps_mcp_update_node` SET CHILD with a `ProjectExpression` blueprint.
 
-## A superconcept's menu applies to subconcepts, and a subconcept's own menu does not hide it; editors and TextGen are not inherited (2026-10-28)
+## A superconcept's menu applies to subconcepts, and a subconcept's own menu does not hide it; TextGen is not inherited (2026-10-28)
 
 Symptom: a subconcept offers the superconcept's menu actions (for example the interface visibility menu reaches
 `ConnectionDefinition`, `InterfaceDefinition`, `MetadataDefinition`, `FlowDefinition`) even when the subconcept has its own menu, and
-the subconcept's own menu does not hide them. Editors and TextGen declarations are not inherited: a subconcept with no own editor
-shows no cell, and one with no own TextGen prints no prefix, so check both per concept.
+the subconcept's own menu does not hide them. TextGen declarations are not inherited: a subconcept with no own TextGen prints no prefix, so check it per
+concept. An ancestor's editor does render a subconcept, but the subconcept's own features stay hidden until it gets its own editor.
 
 ## Run one `execute_run_configuration` at a time; `waitForExit:false` plus a log monitor (2026-10-28)
 
@@ -1328,9 +1318,6 @@ What the live check settled: a `BEFORE` contribution (`#` → prefix metadata) i
 cell in front of the caret, and an `OptionalCell` cannot lead with an enum property that has no keyword (see the
 optional-cell gotcha above). Use a cell the user actually types into, and check the behavior in the live editor.
 
-Tooling notes from the same attempt: `mps_mcp_alter_nodes MOVE_CHILD` only reorders within one parent, so a cell cannot
-move into a new wrapper; it has to be recreated (ADD) and the old one deleted (SET CHILD with no `childJson`).
-
 ## Short concept names in a blueprint can resolve to another language's concept (2026-10-27)
 
 A textGen blueprint with `concept: "NodeParameter"` resolved to `jetbrains.mps.lang.dataFlow.structure.NodeParameter`,
@@ -1350,8 +1337,8 @@ cell, so typing at a shifted caret can silently do nothing (the test then fails 
 ## Run configurations do not survive a language or test MAKE rebuild (2026-10-27)
 
 After `mps_mcp_alter_nodes MAKE` with `rebuild: true`, `get_run_configurations` no longer listed configurations created
-earlier in the session, and `execute_run_configuration` reported "not found". `create_run_configuration` ignores its `name`
-argument and names the config after the root (`_050_PartDefinitionTest`). Re-create right before executing.
+earlier in the session, and `execute_run_configuration` reported "not found". Re-create right before executing; pass
+`configurationName` for a stable name (an argument called `name` is ignored).
 
 ## `mps_mcp_update_node` SET CHILD deletes by omitting `childJson`; the string `"null"` is rejected (2026-10-27)
 
@@ -1360,13 +1347,12 @@ The tool description says `childJson = null` deletes the child, but passing the 
 entirely (`operation: SET`, `kind: CHILD`, `childNodeRef` set): the child is deleted and the call returns the parent's
 envelope.
 
-## BaseLanguage behavior methods: reuse ASTs when the Java parser fails (2026-10-26)
+## BaseLanguage behavior methods: reuse ASTs for smodel code (2026-10-26)
 
-`mps_mcp_parse_java_and_insert` returned `INTERNAL_ERROR` while inserting a
-`getEffectiveName()` method into a `ConceptBehavior`, including for a minimal
-method body. This does not mean MPS behavior methods have no alternate authoring path.
+`mps_mcp_parse_java_and_insert` accepts a `ConceptBehavior` as context for plain-Java methods. A method
+that needs smodel syntax (property/link access, behavior calls) still needs a hand-built or cloned AST.
 
-The alternative that worked was to print the existing `SysMLv2UsageRef_Behavior`
+What worked for cloning: print the existing `SysMLv2UsageRef_Behavior`
 root with `mps_mcp_print_node` (`format: JSON`, `deep: true`), clone its AST,
 adapt the concept and feature references, and insert the new root with
 `mps_mcp_insert_root_node_from_json`. For `SysMLv2IdentifierNameConceptRef`, this reused
@@ -1454,19 +1440,13 @@ test-model references (`myProject`, `TestUtils`, `Assert`). Copy an existing res
 deep, insert the copy) and change only literals or references with `update_node` (`SET CHILD` / `SET REFERENCE`). Role
 names that bite: `ForeachStatement` has `iterable`/`variable`/`body`, `AssignmentExpression` has `lValue`/`rValue`.
 
-## A node copied from a print gets the printer's display string as `name`; unset with `null`, not `""` (2026-10-24)
-
-A printed-and-reinserted node carries `<no name>[...]` as its `name`. Use `null` in `update_node` to unset it, because
-MPS distinguishes unset from the empty string.
-
 ## Mutation-checking a mandatory reference: dropping it leaves a stale descriptor and the test passes for the wrong reason (2026-10-24)
 
 Mutate behavior (rename the flag text) or the expectation instead.
 
-## A subconcept inherits neither editor nor TextGen (2026-10-24)
+## A subconcept does not inherit TextGen (2026-10-24)
 
-`SysMLv2LibraryPackage < SysMLv2Package` needed its own editor and its own `TextGenDeclaration`. Reuse the parent's cell
-tree by copying it into the subconcept's editor, and give the textgen the same body.
+`SysMLv2LibraryPackage < SysMLv2Package` needed its own `TextGenDeclaration`; give it the same body as the parent's.
 
 ## `execute_run_configuration` truncates `output` at about 10 KB; the result is in `fullOutputPath` (2026-10-24)
 
@@ -1544,15 +1524,6 @@ rebuild: on a `RefCell` with an inline editor component the generator emitted no
   wc -l`): each test method appears twice in the file, so a raw `grep -c` double-counts. Matching that expected
   total is what exposed the truncation above (until then 164 looked like a plausible "green" number).
 
-## A model-scoped `check_root_node_problems` does not surface checking-rule errors on its roots (2026-10-24)
-- Passing a **model** reference reported `no problems found` for `test.com.symo.kerml.baselan._010_root@tests`
-  while a **root** reference in that same model reported the (deliberately provoked) error
-  `Feature cannot have exactly one feature chaining…` on node `oneStep`. Passing each root reference is what
-  actually runs the rules, so a clean model-level answer proves nothing about the model's contents.
-- Corollary for "does the new rule flag existing models?": check each root of the sandbox and stdLib models
-  individually (`get_project_structure` with `includeRootNodes`, then one call per root). Done that way, all
-  five roots (`Vehicles`, `Fleet`, `Units`, `Base`, `ScalarValues`) were clean.
-
 ## A `RefCell` that hosts an inline editor component has no addressable reference cell (2026-10-24)
 - In an `EditorTestCase`, a caret can only be placed on a cell that has a cell id. For a `CellModel_RefCell` whose
   child is an `InlineEditorComponent` (the common "reference rendered by a custom presentation" shape), the
@@ -1607,12 +1578,10 @@ rebuild: on a `RefCell` with an inline editor component the generator emitted no
 - A mutation in `…baselan.textGen` followed by a JUnit test run had **no effect**: the run used the previously generated/compiled aspect, so the mutation looked like a no-op — a mutation check "passed" that should have failed. `mps_mcp_alter_nodes MAKE` on the language module (`parameters={"modules":["<languageRef>"]}`) regenerated it, and the same mutation then failed as expected.
 - For any mutation check: rebuild the module you actually mutated, and confirm the change in `source_gen` (grep the regenerated line) instead of assuming the run picked it up. A green run after an unregenerated change proves nothing.
 
-## `mps_mcp_get_concept_details` crashes on its documented array form — pass one string per call (2026-10-24)
-- `conceptRefs` / `languageRefs` given as a JSON **array** abort with `MCP tool call has been failed: Index -1 out of bounds for length 0`, including a one-element array. The same value as a plain **string** works. Reproduced four ways (arrays of 3, 2 and 1, and a `languageRefs` array) against two successful string-form calls. The same happens with `names` of `mps_mcp_search_root_node_by_name` (iteration 005): a plain string works, an array fails. Moreover that tool returned `[]` for roots that exist (observed twice, a test `BTestCase` root); before a delete confirm a root's existence from a `get_project_structure` dump, not from a name search.
-- The tool description advertises the array form, so this is a tool defect, not misuse. Workaround: one string per call, several calls — so a "harvest every `featureId`" workflow needs one call per concept. Distinct from the 2026-08-28 entry about stale or incomplete descriptors.
+## `mps_mcp_search_root_node_by_name` can return `[]` for roots that exist (2026-10-24)
+- Observed twice (a test `BTestCase` root). Before a delete, confirm a root's existence from a `get_project_structure` dump, not from a name search.
 
-## Large tool payloads land in the *MPS host's* `/tmp`, which a sandboxed agent shell cannot read — and `execute_terminal_command` runs without a shell (2026-10-24)
-- Several tools (`get_project_structure`, `print_node`, `check_root_node_problems`, `query_nodes` on large results, `get_concept_details`) answer `{"ok":true,"data":"/tmp/mps-node-….json"}`. That file is written by the MPS process, not by the agent's shell: under a sandbox the agent's `/tmp` is a different mount, and the IDE's `read_file` refuses the path ("outside project, library, and SDK roots"). Either copy it out through `execute_terminal_command` into the workspace, or ask for inline payloads (`deep=false`, `onlyNodesWithProblems`, `sampleOnly`, a `scope`-narrowed query) so no temp file is produced.
+## `execute_terminal_command` runs without a shell (2026-10-24)
 - `execute_terminal_command` starts the string as a **process**, not through a shell, unless `executeInShell: true` is passed: `&&`, `|`, `;` and redirections become arguments of the first binary (`ls -la x | head -20` dies with "unexpected argument '-2'"), and `mkdir -p out && cp a b` silently creates directories literally named `&&` and `cp` — in the terminal's cwd, which may be inside the project. Pass `executeInShell: true` for anything shell-like and remove any strays it created.
 
 ## Behavior overriding is explicit (`overriddenMethod`), not inferred from name and signature — an unset reference silently yields a second, unrelated virtual method (2026-10-24)
@@ -1672,13 +1641,10 @@ delegates to its owner's scope. If a superconcept overrides the 3-arg `getScope(
 "can't create search scope for link ..." in the model checker, while direct `Scope.getScope(...)` calls in unit tests pass. Also: the platform filters scope elements by the *target concept of the
 reference link*, so mutation-checking a constraint's `kind` by **widening** it changes nothing when the link target is already narrower; **narrow** it instead.
 
-## Structure edits: 0..1 is "no `sourceCardinality`"; `UPDATE_CONCEPT_CHILD` recreates the link (2026-10-22)
+## Structure edits: 0..1 is "no `sourceCardinality`"; an enum property cannot be unset (2026-10-22)
 
 - A `LinkDeclaration` blueprint with `sourceCardinality` `fLJekj4/_0__1` is *not* 0..1 — it came out as cardinality `1` (mandatory), so every new node got an auto-created child. The
   optional single child (0..1) is a link with **no `sourceCardinality` property**; `fLJekj5/_0__n` is 0..n.
-- `mps_mcp_alter_structure UPDATE_CONCEPT_CHILD` deletes and re-creates the link declaration (new node id); editor cells (`CellModel_RefNode`, ...) that referenced the old one are left
-  broken and the next MAKE fails with "broken reference 'link' ... LinkRefQualifier". Re-point them (`SET REFERENCE` on `relationDeclaration`) or avoid the operation and set the
-  property via `update_node`.
 - An enum property cannot be "unset": the checker reports "Empty enumeration property" for every node that leaves it empty (and the enum has no `none` member). For an optional enum
   attribute use an optional wrapper child (`OptionalCell` over a `CellModel_RefNode`) holding the enum, as sysmlv2.baselan does for `direction`.
 
@@ -1721,8 +1687,7 @@ the referencing node, with `checkingReference` and the expected nodes bound by e
 
 ## Testing, tooling and editor traps found while building the KerML base language (2026-10-22)
 
-- **A model reference is not a root.** `check_root_node_problems` on a *model* returns "no problems found" without checking anything — check every root.
-  It also does not report an unresolved *mandatory reference* (e.g. `UnknownRuleReference.declaration`) and it lists nodes carrying `has (constraints) error`
+- **`check_root_node_problems`** does not report an unresolved *mandatory reference* (e.g. `UnknownRuleReference.declaration`) and it lists nodes carrying `has (constraints) error`
   as errors, so "tool shows only the expected errors" is the green state for such test roots; check the IDE for anything else.
 - **`UnknownRuleReference.declaration` is mandatory** (cardinality 1, any node): point it at the exact rule expected to be violated — the
   `ConstraintFunction_CanBeAChild` / `ConstraintFunction_PropertyValidator` node. An empty `errorRef` generates a plain error check instead of
@@ -1731,7 +1696,7 @@ the referencing node, with `checkingReference` and the expected nodes bound by e
 - **A test that has never failed proves nothing**: change one expected value (or flip the rule), rebuild, confirm the failure, restore. Done for every new test.
 - **Constraint tests need illegal nodes** and those show up as model-check errors; to keep models green test the *effect* (typed containment links) or
   keep the illegal nodes annotated with `has constraints error`. Constraint/`canBe*` logic stays in the constraints aspect; only long code moves to behavior.
-- **Run configurations vanish after `rebuild:true`** of a test module, and `create_run_configuration` needs a root node reference.
+- **Run configurations vanish after `rebuild:true`** of a test module.
 - **Editor tests**: cell ids of hand-built editor cells are generated (`<Abbr>_property_<name>`, `Constant_<hash>_a`) — read them from
   `source_gen/.../<Editor>.java` (`setCellId`), there is no `cellId` property on `CellModel_Property`. Empty list roles use `empty_<role>`.
   A concept needs a `conceptAlias` to be creatable by typing in a list; the root test case needs `AnonymousCellAnnotation` only on the *before* node.
@@ -1751,8 +1716,6 @@ the referencing node, with `checkingReference` and the expected nodes bound by e
   tests. An optional cell is a `SideTransformationSectionCell`: it fires only with the caret at the *end* of the preceding constant (`isLastPosition = true`), never from a property cell.
 - **A multiline cell needs the property initialised (`""`) in a behavior constructor**, otherwise the caret is lost after the first typed character; the editor test then presses
   TAB after the keyword before typing the body (sysmlv2.baselan precedent).
-- **Cloning a printed test root**: the printed JSON carries a top-level `name` (`<no name>[Concept]` for unnamed nodes) that the inserter turns into a real `name` property —
-  strip it from unnamed nodes before inserting.
 - **Behavior bodies via blueprints**: `SingletonSequenceCreator` / `ListCreatorWithInit` (`new singleton<T>(x)`, `new arraylist<T>{}`) must be wrapped in a `GenericNewExpression` (`creator` child);
   short concept names can resolve to the wrong language, so generate blueprints with fully qualified names (harvest them from a printed method's `conceptReference`). For mutually recursive methods insert
   stubs first, then `SET CHILD body` with `r:` references to the stubs. Mutation checks of tests sharing one fixture can mask each other (a mutated import made another mutation's effect invisible) — mutate one cause per method.
@@ -1761,13 +1724,13 @@ the referencing node, with `checkingReference` and the expected nodes bound by e
   is a quick way to tell which of the two you are looking at.)
 - **Scope for a reference whose lookup must differ from the parent's** (e.g. a Specialization resolves from the *owner's owner*): MPS asks `Scope.getScope(referenceNode, …)`, i.e. the
   reference node itself first — make that node a `ScopeProvider` instead of branching on `child` inside the parent's `getScope` (the check path passes `child = null` through the default
-  3-arg `getScope(kind, link, index)`). The blueprint inserter resolves reference *names* by nearest match, not by the language scope — bind such references with an explicit `r:` target.
+  3-arg `getScope(kind, link, index)`).
 - **Module folder / registration**: new modules appear in `.mps/modules.xml` and must also be registered by hand in `com.fasten.meta.architecture` (repo_admin project).
 
 ## Moving a link declaration orphans stored children — but they stay addressable by node id (2026-10-21)
 
 After `MOVE_NODE_TO_PARENT` of a link declaration to another concept (ids kept), existing nodes' children in that role disappear
-from `print_node` and from editors, yet they still sit in the model: comparisons count them ("Different children count in role"
+from editors (`print_node` lists them under a `declared:false` role), yet they still sit in the model: comparisons count them ("Different children count in role"
 mirrored `was 1 / expected 0`) and `reload_all` does not bring them back. They are still found by `query_nodes FIND_INSTANCES`
 of their own concept (which lists them with their old `parentReference`), and `alter_nodes MOVE_NODE_TO_PARENT` with their
 id and the new `role` re-attaches them losslessly (annotations included). Better than re-creating fixtures by hand.
@@ -1792,7 +1755,7 @@ fixtures can still show hidden orphan children afterwards; rebuild the owning fi
 ## Deleting a child link declaration orphans its children invisibly — they still count in comparisons (2026-10-20)
 
 Removing a `LinkDeclaration` (e.g. when a concept now inherits an equivalent slot from a new super concept) leaves existing
-children in that role as *orphans*: `print_node` and `check_root_node_problems` do not show them and nothing fails, but test
+children in that role as *orphans*: `check_root_node_problems` does not show them (`print_node` lists them under a `declared:false` role) and nothing fails, but test
 comparisons (`AssertNodeEquals`, editor test results) still count them as children of a role of the same name ("Different
 children count in role: type [was: 0, expected: 1]" next to its mirror "[was: 1, expected: 0]"). Also models you do not own
 (sandbox) silently lose their content.
@@ -1801,9 +1764,7 @@ children count in role: type [was: 0, expected: 1]" next to its mirror "[was: 1,
 **rebuild the language** (the move resolves roles against the compiled structure; before the rebuild it moved nothing and still
 reported success), then `mps_mcp_alter_nodes MOVE_NODE_TO_PARENT` (`nodeReference`, `newParentRef`, `role`) each child into the
 inherited role; only then delete the old links. For fixtures that cannot be migrated (orphans are not addressable), replace the
-whole owning node with `update_node SET CHILD` (parent, role, `childNodeRef`, `childJson`). When building JSON from a printed
-node, drop the display-only top-level keys (`name`, `doc`, `deprecated`, ...): a leftover `name` is applied as the *property*
-`name`.
+whole owning node with `update_node SET CHILD` (parent, role, `childNodeRef`, `childJson`).
 
 ## Test `has error` can point at the exact `error` statement — one statement per cause (2026-10-20)
 
@@ -1872,15 +1833,6 @@ offer the same method: `fd.valuePart().isEmpty()` type-checked (`RuleContext.isE
 the accessor returns a single context, `null` when absent — check the generated rule shape (an element that appears once
 per alternative is a single accessor, even if it occurs in several alternatives) and cover every alternative in a test.
 
-## A cloned `KeyMapKeystroke` (editor-test `press keys`) comes back with an empty `change` enum (2026-10-20)
-
-Cloning an `EditorTestCase` through its `print_node` JSON drops the unset `KeyMapKeystroke.change`; the re-inserted
-node has an *empty* enum value and `check_root_node_problems` reports "Empty enumeration property" (the test still
-runs). Same family as the unset-boolean and unset-style-flag entries below.
-
-**How to apply:** after cloning an editor test, `update_node SET PROPERTY ... change replace_all` on every
-`KeyMapKeystroke` (`replace_all` is the default the original nodes had).
-
 ## Reference completion for list elements whose editor is just a ref cell (2026-10-19)
 
 Four traps when a child concept (e.g. `UsageRef` with link `usage`) whose whole editor is a reference
@@ -1907,19 +1859,6 @@ Diagnosis technique that found all four: a temporary reflection probe in the edi
 → `getSelectedCell()`, `getSubstituteInfo().getMatchingActions(text, false)`, and the node's references),
 with temporary `java.lang`/`java.lang.reflect` stub imports removed afterwards (also revert the test module's
 `.msd`, which gains a JDK dependency).
-
-## Cloning a node via print_node JSON can flip unset boolean properties to their default (2026-10-19)
-
-`mps_mcp_print_node` omits properties that are *unset* on the source node. When such a printout is
-re-inserted as a blueprint (`insert_root_node_from_json` / `update_node ADD CHILD`), the new node
-gets the property's *default* instead — which is not the same as "unset" for every concept. Seen with
-`PunctuationLeftStyleClassItem`: the original part-def editor's `{` had `flag` unset (no
-punctuation), the clone came back with `flag=true`, so the cloned editor rendered `Shaft{` instead of
-`Shaft {`.
-
-**How to apply:** after cloning editor roots (style items in particular) compare the clone against
-the original with a deep print and explicitly set boolean properties that differ (`update_node SET
-PROPERTY`).
 
 ## Transformation menus: interface default menus are not inherited; in grammar-cells editors use `before`, not LEFT side transform as well (2026-10-19)
 
@@ -2087,18 +2026,7 @@ name, so it's idempotent).
 `MAKE` of the *language* module (a plain make, no `rebuild=true`), while several `MAKE`s of the test
 solution in iteration 003 left 26 configs in place. So "may vanish on any rebuild" is the safe rule
 (the language-module case was observed once); recreate after the last rebuild rather than assuming
-survival. Also note the tool can only target a root node — a model/solution-scoped JUnit suite
-(`Tests in '…'`) cannot be created through MCP at all, only per test class.
-
-## No MCP node tool deletes a *root* node — use a console `#instances(...).where(...).forEach(n -> n.delete)` (2026-10-12)
-
-`mps_mcp_update_node` `SET CHILD` without `childJson` deletes a *child*, but on a root it fails with
-"has no parent (it might be a root node)", and no other `mps_mcp_*` node tool deletes roots. Working
-route: insert a console `BLExpression` `#instances(<RootConcept>).where({it => it.name.equals("X")}).forEach({n => n.delete; })`
-via `mps_mcp_insert_console_command_from_json` and run it with `mps_mcp_run_console_command`
-(`forEach`, not `refactor`, so no confirmation dialog stalls it). Afterwards
-`mps_mcp_search_root_node_by_name` may still list the deleted root (stale index) — confirm with
-`mps_mcp_print_node` on its reference, which returns `NOT_FOUND`.
+survival. A model-scoped suite is created with `modelReference`.
 
 ## Retargeting a child/reference link to an incompatible concept leaves existing uses silently invalid — the checkers report nothing (2026-10-12)
 
@@ -2126,17 +2054,6 @@ text is unaffected, so only the projection (`print_node` PLAIN TEXT on a sandbox
 **How to apply:** don't nest a `FlagCell` inside an `OptionalCell`. For an optional marker inside an
 optional segment, use a plain `CellModel_Constant` with its own `renderingCondition` on the boolean, and
 expose the boolean for editing in the inspector (or via an intention) instead.
-
-## Re-inserting a `print_node` dump can materialise style-item flags the original didn't store (2026-10-11)
-
-Cloning an editor root by converting its `print_node` JSON into a blueprint and inserting it
-(`mps_mcp_insert_root_node_from_json`) produced a `PunctuationLeftStyleClassItem` with `flag = "true"`
-where the original node had no `flag` property at all — so the clone rendered `Name{` while the original
-rendered `Name {`. The blueprint itself did not contain `flag`; the insert populated it.
-
-**How to apply:** after cloning an editor (or any root carrying style items) via blueprint, diff the
-clone's compact tree against the original's and compare the editor projection of a sample node; clear
-stray properties with `mps_mcp_update_node` `SET PROPERTY` `[ref, "flag", null]`.
 
 ## Snapshotting a node as a JSON blueprint (to delete-and-later-reinsert it) must use the plain **name**, not the copied `targetReference`, for any `VariableReference`/`ForEachVariableReference` whose declaration lives in the same snapshot (2026-10-12)
 
@@ -2171,7 +2088,7 @@ A `NodesTestCase` root created via `mps_mcp_create_root_node` (no explicit `acce
 
 Writing a JSON blueprint (or `mps_mcp_update_node` `SET PROPERTY`) for `jetbrains.mps.lang.structure.structure.LinkDeclaration`'s `metaClass` or `sourceCardinality` property using a guessed `"<prefix>/<member>"` string (e.g. `"fLJjDmT/aggregation"`, `"fLJekj5/_0__1"` — copying the *shape* of a value seen in a `print_node` dump of a different link) does not error. The insert/update call reports success, but the property silently reverts to its **default** (`aggregation` for `metaClass`, `_0__n` for `sourceCardinality`) instead of taking the intended value — there is no feedback that the write was rejected. This surfaces much later as a confusing editor/constraint error on an unrelated node (e.g. `CellModel_RefCell`/`CellModel_RefNode` reporting "multiple cardinality link is not applicable" or "out of search scope" on a link that looks, from its own `print_node` output, like it should be fine).
 
-**Root cause (partially understood):** these two properties are plain Java enums, not model-level `EnumerationDeclaration`s, so their persistent encoding isn't a freely-composable `<enumId>/<memberName>` pair the way a custom MPS enum's is — guessing the prefix from one member's dump and reusing it for another member of the same enum does not reliably work. `print_node` **omits an enum property from its output entirely when the stored value equals the datatype's default** — so after a failed/reverted write, the property simply vanishes from the dump rather than showing the wrong value, which looks deceptively like "nothing is set, must still need to be added" rather than "this was actively reverted."
+**Root cause (partially understood):** these two properties are plain Java enums, not model-level `EnumerationDeclaration`s, so their persistent encoding isn't a freely-composable `<enumId>/<memberName>` pair the way a custom MPS enum's is — guessing the prefix from one member's dump and reusing it for another member of the same enum does not reliably work. After a reverted write `print_node` shows the default value (marked `isDefault:true`), not the intended one.
 
 **How to apply:** set these two properties via `mps_mcp_update_node` `SET PROPERTY` using the **plain enum member name** as the value — `"reference"` / `"aggregation"` for `metaClass`, `"_0__1"` / `"_1"` / `"_0__n"` / `"_1__n"` for `sourceCardinality` — not a guessed prefixed string, and not through the initial JSON blueprint if avoidable. After writing, don't trust an unchanged `print_node` dump as confirmation — re-run `mps_mcp_check_root_node_problems` on a node that actually *uses* the link (an editor cell, a behavior/textgen access) to confirm the cardinality/kind took effect, since a correctly-defaulted property and a silently-reverted one both read the same way in isolation.
 
@@ -2181,7 +2098,7 @@ A `NodesTestCase` test method's body (with `accessMode="none"`, the common case 
 
 **How to apply:** for a test that must mutate a model (e.g. calling an importer/reifier utility) from a pooled JUnit thread: (1) put the mutating call in a **hand-written static Java utility method** (not inline in the test body) that itself does `ApplicationManager.getApplication().invokeAndWait(new Runnable() { public void run() { command with proj.getRepository() { <the actual mutation>; } } })` — i.e. explicitly hop to EDT via `invokeAndWait` *before* opening the command, mirroring the existing pattern in this repo's own `TestUtils.parseFileIntoModel`; (2) the anonymous `Runnable`'s overridden `run()` method needs explicit `public` visibility or MAKE fails with "Trying to assign weaker privileges"; (3) back in the test body, call that utility method directly (safe off-EDT) and then wrap any subsequent bare navigation/assertions over the model in a `read action` block instead of leaving them unwrapped, since even read-only navigation throws `IllegalModelAccessError: You can read model only inside read actions` outside of one. Key JDK/platform refs for building the `invokeAndWait` call by hand: `498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.application(MPS.IDEA/)/~ApplicationManager.getApplication%28%29`, `~Application.invokeAndWait%28java.lang.Runnable%29`, and the JDK's `~Runnable` / `~Object.<init>%28%29` for the anonymous class shell.
 
-## `mps_mcp_parse_java_and_insert` silently mis-parses `string`/`node<C>`/`x:C` as unresolved plain-Java types instead of erroring (2026-10-12)
+## `mps_mcp_parse_java_and_insert` mis-parses `string`/`node<C>`/`x:C` as unresolved plain-Java types (2026-10-12)
 
 Writing MPS-smodel-flavored syntax directly in the `code` string passed to
 `mps_mcp_parse_java_and_insert` — the lowercase `string` primitive keyword, a `node<C>` generic
@@ -2191,11 +2108,9 @@ doesn't recognize and inserts a structurally-valid-looking but semantically brok
 becomes a `ClassifierType` referencing an unresolved class literally named `string`; `node<C>`
 becomes a `ClassifierType` with an unresolved `node` classifier and `C` as a bogus type parameter;
 `x:C` inside an argument list gets swallowed into an `UnknownMethodReference`/`UnknownNew` shell with
-the real operand buried as a child. The call itself reports success with zero or only cosmetic
-"problems" at insert time — the breakage only shows up as a wall of `"Unresolved reference"` /
-`"?no classifier?"` / `"Abstract concept instance detected"` errors from a **subsequent**
-`mps_mcp_check_root_node_problems` call, which makes it easy to misdiagnose as a reference-fixup
-problem rather than a parse problem. This reproduces even in a method body that successfully used
+the real operand buried as a child. The call succeeds; the breakage shows up as `"Unresolved reference"` / `"?no classifier?"` /
+`"Abstract concept instance detected"` entries in the response's `problems` array, which makes it easy
+to misdiagnose as a reference-fixup problem rather than a parse problem. This reproduces even in a method body that successfully used
 these exact smodel idioms when inserted via hand-built JSON earlier (e.g. editing an existing
 `node<SysMLv2Package> pkg = new node<SysMLv2Package>();` local is no evidence the *parser* can
 produce that shape — it may have been JSON-authored).
@@ -2295,9 +2210,8 @@ collection type the operation nominally targets.
 
 **How to apply:** when a list to append into is received as an `nlist<I>` parameter (rather than
 accessed inline via `parentNode.link`), don't try to create-and-attach in one step with `add new`.
-Instead: build the child node by itself (`new node<C>()` — note `SNodeCreator` must be wrapped in a
-`GenericNewExpression`, since it's an `AbstractCreator`, not an `Expression`, despite how the
-`mps-model-manipulation` skill's `property-and-mutation-ops.md` phrases it), set its properties and
+Instead: build the child node by itself (`new node<C>()` — `SNodeCreator` must be wrapped in a
+`GenericNewExpression`, since it's an `AbstractCreator`, not an `Expression`), set its properties and
 recurse into its own children while it's still detached, then attach it at the end with the plain
 collections `.add(childNode)` (`AddElementOperation`) — which works fine on an `nlist<I>` received as
 a parameter, since it's an ordinary collections append rather than the structurally-constrained
@@ -2305,12 +2219,9 @@ create-and-attach sugar.
 
 ## TextGen's `indent buffer` emits two spaces per depth level, not a tab (2026-10-11)
 
-The `mps-aspect-textgen` skill's `indentation-model.md` mental-model diagram states `indent buffer`
-emits `"\t" × buffer`. In practice (confirmed by a failing round-trip assertion — expected a literal
-`\t`, actual output had two spaces per nesting level) the default indentation unit is **two spaces**,
-not a tab character. The depth-counter semantics (`with indent`/`increase depth`/`decrease depth`
-only move the counter; `indent buffer` is what actually emits whitespace) are otherwise accurate —
-only the specific character(s) emitted per depth level is wrong in that doc.
+The default indentation unit is **two spaces** per depth level, not a tab character (confirmed by a
+failing round-trip assertion that expected a literal `\t`). `with indent`/`increase depth`/`decrease
+depth` only move the counter; `indent buffer` is what actually emits whitespace.
 
 **How to apply:** when hand-authoring a fixture string that must byte-exact-match generated text
 (e.g. a round-trip test comparing `generateText(parse(fixture))` against `fixture` itself), use two
@@ -2576,12 +2487,6 @@ behavior method), that reference goes dangling. The resulting error surfaces on 
 next rebuild, not on the node that was actually replaced — confusing, since the error points at
 seemingly-unrelated code.
 
-**Detection gotcha:** `mps_mcp_check_root_node_problems` can report "no problems found" on the model
-containing the now-dangling caller immediately after the replace, even though `mps_mcp_print_node` on
-the caller shows `"<no baseMethodDeclaration>"` and a stale `targetReference`. A subsequent
-`mps_mcp_alter_nodes MAKE` on the affected module reliably catches it ("broken reference
-'baseMethodDeclaration'").
-
 **How to apply:** before replacing a node wholesale, run `mps_mcp_query_nodes FIND_USAGES` (scope
 `"all"`, not just the same model/module) on its current ref first. Repoint every hit via
 `mps_mcp_update_node SET REFERENCE` to the replacement's new ref afterward, or confirm with a real MAKE
@@ -2766,8 +2671,7 @@ for an inherited one (e.g. a plain `name` property replaced by implementing `INa
 `SET PROPERTY` to "restore" the value on an existing instance can return success and even show
 correctly in `print_node`/presentation — while actually being written under a stale association that
 fails validation only on a **per-root** `check_root_node_problems` check (`"Property <Concept>.name
-does not belong to the concept <Concept>"`). A model-wide check can report clean while the specific
-root fails — don't trust a model-wide check as proof every root within it is clean.
+does not belong to the concept <Concept>"`).
 
 **A JSON-blueprint node replacement can duplicate a constructor-seeded mandatory child.** If the
 concept has a behavior constructor that auto-seeds a mandatory single-cardinality child, replacing an
@@ -2779,17 +2683,16 @@ this operation shape.
 **Orphaning also applies to containment children, not just properties/references.** Deleting or
 retargeting a concept's own child-link override (e.g. removing a narrowed `substructure` link so the
 concept falls back to an inherited one) does not migrate or clear children that were already inserted
-under the old role — they become invisible to a shallow `print_node` (`children: []`, no error) even
-though the raw data is still physically present in the model. `check_root_node_problems` on the
-*language* side stays clean throughout (it validates the concept declarations, not stale instance
-data); only the live MPS editor, or a deep `print_node`, surfaces it.
+under the old role. `check_root_node_problems` on the *language* side stays clean throughout (it
+validates the concept declarations, not stale instance data); `print_node` lists the data under roles
+marked `declared:false`.
 
 **How to apply:** after any structural role deletion, treat every existing instance as carrying
 invisible orphaned data and fix it via full-node replace (`mps_mcp_update_node SET CHILD` with a
 complete fresh blueprint, reconstructed from a prior deep `print_node`) rather than trying to patch the
 value in place. After any `SET CHILD` on a concept with a seeding constructor, re-print the parent's
 full child list and check the count/positions match expectations, not just `check_root_node_problems`
-on the touched node. Always check the *specific root(s)* you touched, not just the containing model.
+on the touched node.
 
 ## `mps_mcp_update_node` deletes a child by omitting `childJson`, not by passing `"null"` (2026-08-28)
 
@@ -2810,18 +2713,10 @@ node; `get_concept_details` lags behind until a rebuild catches up (consistent w
 `"runtime_stale"`/hollow-descriptor caveat after `CREATE_CONCEPTS`, but observed here for an ordinary
 `UPDATE_CONCEPT_*` edit too, not just right after creation).
 
-Separately, `get_concept_details` can also fail to clearly distinguish a concept's **own**
-narrowed/overriding link from one it merely **inherits** — it lists only the resulting property/child
-set, without flagging that a same-named link is actually a fresh declaration on this concept (via
-`specializedLink`) rather than the ancestor's. Confirmed by comparing `get_concept_details` output
-against a raw `print_node` on the structure declaration, which showed a distinct, concept-owned link
-the summary view didn't call out.
-
 **How to apply:** don't trust `get_concept_details` immediately after a structural edit that hasn't yet
 been followed by a successful MAKE — cross-check with `print_node` on the raw `ConceptDeclaration` if
-something looks unchanged. When it matters whether a link is inherited or the concept's own override
-(e.g. before building a `RefNodeList`/`SLinkListAccess` against it), read the raw structure declaration
-directly rather than relying on `get_concept_details`'s summarized view.
+something looks unchanged. When it matters whether a link is inherited or the concept's own override,
+read each feature's `sourceNode` (the declaring link) in `get_concept_details`.
 
 ## Add an interface to an existing concept via a raw `ADD CHILD`, not `alter_structure` (2026-08-28)
 
@@ -2874,30 +2769,6 @@ sometimes flagged in advance by `check_root_node_problems` as `"reference ... is
 on the method-call reference itself. Treat that warning as a real, actionable signal and fix the call
 before running it — don't dismiss it and try anyway.
 
-## A local-variable reference can't target a sibling declared in the same blueprint (2026-08-27)
-
-> **Superseded (2026-10-11):** no longer true with the current MCP tooling. A `VariableReference` /
-> `ForEachVariableReference` given the plain variable **name** as `target` (`{"role": "variableDeclaration",
-> "target": "superRef"}`) resolves by scope against a sibling `LocalVariableDeclaration`, `ForEachVariable`,
-> parameter, or closure parameter created in the same `ADD CHILD` / `SET CHILD` blueprint — verified by
-> inspecting the resulting `targetReference`s, which all pointed at the freshly created declarations. See also
-> the 2026-10-12 snapshot entry above, which relies on the same behavior. The text below is kept for history.
-
-When building a multi-statement method body (or console command) via a single JSON blueprint, there is
-no supported syntax for a `LocalVariableReference`/`ForEachVariableReference` to point at a
-`LocalVariableDeclaration` created earlier in the *same* blueprint. Invented placeholder strings (e.g.
-`"target": "@localVar:result"`) are silently accepted by the JSON schema but don't resolve to anything
-— the blueprint's node-reference resolution only understands persistent node refs (`r:...`) and
-target-by-name for specific reference roles; it has no forward-declaration mechanism for locals
-introduced in the same call.
-
-**How to apply:** when a method/expression needs to reuse a value more than once, avoid introducing a
-`LocalVariableDeclaration` inside a one-shot blueprint. Either restructure as a single nested expression
-tree (duplicate the sub-expression inline each place it's needed), or insert in two steps: create the
-root/method with an empty/placeholder body first, get back the real persistent ref of the
-`LocalVariableDeclaration` from that response, then `ADD CHILD` the statements that reference it by
-that real ref.
-
 ## MAKE can report success while leaving stale compiled bytecode after heap pressure (2026-08-27)
 
 After MPS's JVM hits heap pressure (repeated "Java heap space" errors from tool calls), a subsequent
@@ -2938,19 +2809,6 @@ search, prefer resolving the *owning concept's* structure declaration first, the
 editor/behavior/constraints roots show up as usages of the concept declaration, independent of whatever
 is wrong with the name index. If a real disk/IDE mismatch is suspected, verify independently via `git
 status`/`git show HEAD:<path>` before spending time on IDE/MCP restarts.
-
-## `CREATE_ENUM` with `dryRun: true` can still create the enum for real (2026-08-27)
-
-A `mps_mcp_alter_structure` `CREATE_ENUM` call with `dryRun: true` was observed to create the enum in
-the model anyway — a later "real" (non-dry-run) call for the same enum then failed with "already
-exists," and `mps_mcp_search_root_node_by_name` confirmed the enum was already present with exactly
-the dry run's members. A parallel `CREATE_CONCEPTS` dry run in the same session did **not** leak, so
-this looks specific to `CREATE_ENUM`.
-
-**How to apply:** don't fully trust `dryRun` on `CREATE_ENUM`. If a subsequent real call reports
-"already exists," check `mps_mcp_search_root_node_by_name` for the enum before fighting the
-duplicate-name error — the dry run's own output is probably already what you wanted, just created a
-call earlier than expected.
 
 ## `conceptShortDescription` is the real property name for a concept's own documentation (2026-08-27)
 
@@ -3037,29 +2895,11 @@ runtime-only entries describe. Don't confuse "forgot to add an override at all" 
 with "override/call points at an interface the receiver doesn't genuinely implement" (caught only at
 runtime).
 
-## A property set to its enum's declared default value doesn't appear in `print_node`'s properties list (2026-08-26)
-
-An enum-typed property holding its own declared **default** member (e.g. `kind = NODE` where `NODE` is
-the enum's default) doesn't show up in `mps_mcp_print_node`'s `properties` array at all — only a
-non-default value shows explicitly (e.g. `kind = CLOUD` appears as `"<shortDatatypeId>/CLOUD"`). This
-is not a bug or data loss — the runtime correctly falls back to the declared default when reading it —
-but it can look exactly like a lost/unset property mid-debugging.
-
-**How to apply:** before concluding an enum property's value was lost or never written, check whether
-the property's current value simply equals the enum's own default — that's the expected serialization
-behavior, not evidence of a problem.
-
-## Writing an enum property accepts the plain member name; `print_node` displays a different, read-only form (2026-08-26)
+## Writing an enum property: use the plain member name (2026-08-26)
 
 `mps_mcp_update_node SET PROPERTY` on an enum-typed property accepts the plain member name directly as
-a string (e.g. `"PORT_IN"`, `"CLOUD"`) — no need to reverse-engineer or reproduce the compact
-`<shortDatatypeId>/<MEMBER>` encoding that `mps_mcp_print_node` *displays* existing enum values as
-(e.g. `"3uGGyjSz8A_/DATABASE"`). That compact form is read-only presentation, not a required write
-format.
-
-**How to apply:** when setting an enum property via `SET PROPERTY`, just pass the bare member name as
-written in the `EnumerationDeclaration`'s own member list — don't try to construct or copy the
-`shortDatatypeId/MEMBER` form seen in a prior `print_node` read.
+a string (e.g. `"PORT_IN"`, `"CLOUD"`), as written in the `EnumerationDeclaration`'s own member list. Do
+not construct an encoded `<shortDatatypeId>/<MEMBER>` value.
 
 ## `mps_mcp_parse_java_and_insert` can't handle MPS-specific smodel syntax (2026-08-26)
 
