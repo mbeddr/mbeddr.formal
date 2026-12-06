@@ -72,8 +72,9 @@ order is reliable.
   resolved against the features of `a`.
 * Negative: code that reads a flow end's target has to combine the prefix and the flow feature
   (`flowEndTargets`).
-* Open: the reason for the end swap after the migration is unknown. A safer migration would collect, detach and
-  re-add the ends in order.
+* Open: the reason for the end swap after the migration is unknown. Since then, `FlowEndMigrationSupport` and
+  `MessageEventMigrationSupport` record the order of the ends before retyping them and restore it afterwards
+  (`restoreOrder`), so a later run keeps the order.
 
 ## Validation
 
