@@ -597,6 +597,12 @@ Node counts are from the audit snapshot and indicate migration cost.
 
 ### [ ] D10 — [3] Multiplicities and literals are strings; literal metaclasses are merged
 
+> **Step A (literals) done 2026-12-06 ([ADR 0059](../adr/0059-literal-expressions-are-typed-subconcepts.md)).**
+> - `SysMLv2LiteralExpression` is abstract; subconcepts `LiteralBoolean`, `LiteralInteger`, `LiteralRational`,
+>   `LiteralString`, `LiteralInfinity`, `NullExpression`. Integer and rational values are constrained strings.
+> - A negative number is a unary minus around the literal.
+> - Open, step B: multiplicity bounds as expression children (`lowerBound`/`upperBound`).
+
 - **MPS:**
   - `SysMLv2Multiplicity` (`BaseConcept`, `lower/upper : string`, 2,716 nodes).
   - `SysMLv2LiteralExpression.value : string` (2,042 nodes).
@@ -862,8 +868,8 @@ Node counts are from the audit snapshot and indicate migration cost.
   - [ ] Implicit library specializations beyond [ADR 0020](../adr/0020-implicit-library-specialization-for-actions.md).
 - **Requirements/cases:** structurally essentially complete. The remaining gaps are distortions (D2, D9).
 - **Expressions:**
-  - [ ] NullExpression (`null`, `()`).
-  - [ ] Distinct LiteralRational and LiteralInfinity in SysML (see D10).
+  - [ ] NullExpression (`null`, `()`). `null` done (ADR 0059); `()` still missing.
+  - [x] Distinct LiteralRational and LiteralInfinity in SysML (D10 step A, ADR 0059).
   - [ ] ConstructorExpression (`new`).
   - [ ] Operators `xor`, `implies`, `===`, `!==`, `??`, `istype`, `hastype`, `as`, `meta`, `@@`, `all`.
   - [ ] Real `X.metadata` MetadataAccessExpression (name clash: D22).

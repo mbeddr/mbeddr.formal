@@ -12,6 +12,32 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## A constrained property cell rejects a leading `-`; wrap with a FIRST_POSITION keymap (2026-12-06)
+
+A property whose data type is a constrained string (`SysMLv2IntegerText`, `[0-9]+`) does not accept typed
+text that breaks the pattern. Typing `-` at the start of `5` is not inserted into the cell. MPS treats it as a
+LEFT side transform of the literal instead. A LEFT transformation-menu item for `-` did not work here either: the
+grammar cell of the binary `Subtract` also offers `-` at that position, so the menu was ambiguous and nothing
+was applied. What works is a cell keymap on the literal with an item for `-`, caret policy `FIRST_POSITION`,
+that wraps the literal in a unary minus. An editor test that types `-` before a number (`_711_UnaryMinus_Create`)
+is the only test that catches a broken keymap.
+
+## Loosening a constrained data type changes editor typing everywhere (2026-12-06)
+
+The pattern of a constrained data type also decides what the editor accepts as typed text in every cell of
+that type. A mutation that loosened `SysMLv2IntegerText` to `.*` was meant to break only the check tests on
+invalid values. It also broke 42 editor tests, because typed operators and names now went into the integer
+cell instead of starting a new expression. Those failures hid whether the other mutation in the same run was
+caught. Mutate a constrained data type in a run of its own.
+
+## `setId` gives a factory-built replacement the old node's id (2026-12-06)
+
+When a migration builds the replacement through a factory method that creates the node itself (here
+`LiteralExpressions.fromToken`), `createNode` with the old id is not an option. Detach the old node, then call
+`((jetbrains.mps.smodel.SNode) replacement).setId(oldId)` before inserting the replacement. References and
+test-node labels that pointed at the old node then resolve to the replacement. Set the id before the insert:
+two nodes with the same id must not be in the model at the same time.
+
 ## An empty property cell still adds a space in the indent layout (2026-12-06)
 
 A property cell with `emptyNoTargetText=true` shows nothing when the property is unset, but the indent layout
