@@ -47,6 +47,7 @@
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
+      <concept id="1225271221393" name="jetbrains.mps.baseLanguage.structure.NPENotEqualsExpression" flags="nn" index="17QLQc" />
       <concept id="1068580123152" name="jetbrains.mps.baseLanguage.structure.EqualsExpression" flags="nn" index="3clFbC" />
       <concept id="1068580123155" name="jetbrains.mps.baseLanguage.structure.ExpressionStatement" flags="nn" index="3clFbF">
         <child id="1068580123156" name="expression" index="3clFbG" />
@@ -447,21 +448,29 @@
     <node concept="9S07l" id="7O9Ql6_QJRL" role="9Vyp8">
       <node concept="3clFbS" id="7O9Ql6_QJRM" role="2VODD2">
         <node concept="3clFbF" id="7O9Ql6_QJRN" role="3cqZAp">
-          <node concept="22lmx$" id="7O9Ql6_QJRO" role="3clFbG">
-            <node concept="2OqwBi" id="7O9Ql6_QJRP" role="3uHU7B">
-              <node concept="nLn13" id="7O9Ql6_QJRQ" role="2Oq$k0" />
-              <node concept="1mIQ4w" id="7O9Ql6_QJRR" role="2OqNvi">
-                <node concept="chp4Y" id="7O9Ql6_QJRS" role="cj9EA">
-                  <ref role="cht4Q" to="5rf1:5wFVtxuc4ZR" resolve="SysMLv2StateDefinition" />
+          <node concept="22lmx$" id="6HQ1eJeYmQh" role="3clFbG">
+            <node concept="22lmx$" id="6HQ1eJeYmQi" role="3uHU7B">
+              <node concept="2OqwBi" id="6HQ1eJeYmQj" role="3uHU7B">
+                <node concept="nLn13" id="6HQ1eJeYmQk" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6HQ1eJeYmQl" role="2OqNvi">
+                  <node concept="chp4Y" id="6HQ1eJeYmQm" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:5wFVtxuc4ZR" resolve="SysMLv2StateDefinition" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="6HQ1eJeYmQn" role="3uHU7w">
+                <node concept="nLn13" id="6HQ1eJeYmQo" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6HQ1eJeYmQp" role="2OqNvi">
+                  <node concept="chp4Y" id="6HQ1eJeYmQq" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
+                  </node>
                 </node>
               </node>
             </node>
-            <node concept="2OqwBi" id="7O9Ql6_QJRT" role="3uHU7w">
-              <node concept="nLn13" id="7O9Ql6_QJRU" role="2Oq$k0" />
-              <node concept="1mIQ4w" id="7O9Ql6_QJRV" role="2OqNvi">
-                <node concept="chp4Y" id="7O9Ql6_QJRW" role="cj9EA">
-                  <ref role="cht4Q" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
-                </node>
+            <node concept="17QLQc" id="6HQ1eJfyDyP" role="3uHU7w">
+              <node concept="2DD5aU" id="6HQ1eJfyDyQ" role="3uHU7B" />
+              <node concept="35c_gC" id="6HQ1eJfyDyR" role="3uHU7w">
+                <ref role="35c_gD" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
               </node>
             </node>
           </node>
@@ -1863,6 +1872,52 @@
               <node concept="liA8E" id="6HQ1eJ8k716" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
                 <node concept="2DA6wF" id="6HQ1eJ8k717" role="37wK5m" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="6HQ1eJcPgt3">
+    <property role="3GE5qa" value="succession" />
+    <ref role="1M2myG" to="5rf1:6HQ1eJc5Pnr" resolve="SysMLv2SourceSuccession" />
+    <node concept="9S07l" id="6HQ1eJcPgt4" role="9Vyp8">
+      <node concept="3clFbS" id="6HQ1eJcPgt5" role="2VODD2">
+        <node concept="3clFbF" id="6HQ1eJcPgt6" role="3cqZAp">
+          <node concept="22lmx$" id="6HQ1eJcPgt7" role="3clFbG">
+            <node concept="2OqwBi" id="6HQ1eJcPgt8" role="3uHU7B">
+              <node concept="nLn13" id="6HQ1eJcPgt9" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="6HQ1eJcPgta" role="2OqNvi">
+                <node concept="chp4Y" id="6HQ1eJcPgtb" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="6HQ1eJcPgtc" role="3uHU7w">
+              <node concept="nLn13" id="6HQ1eJcPgtd" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="6HQ1eJcPgte" role="2OqNvi">
+                <node concept="chp4Y" id="6HQ1eJcPgtf" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="6HQ1eJcPgtg">
+    <property role="3GE5qa" value="succession" />
+    <ref role="1M2myG" to="5rf1:6HQ1eJc5Pns" resolve="SysMLv2EmptySourceEnd" />
+    <node concept="9S07l" id="6HQ1eJcPgth" role="9Vyp8">
+      <node concept="3clFbS" id="6HQ1eJcPgti" role="2VODD2">
+        <node concept="3clFbF" id="6HQ1eJcPgtj" role="3cqZAp">
+          <node concept="2OqwBi" id="6HQ1eJcPgtk" role="3clFbG">
+            <node concept="nLn13" id="6HQ1eJcPgtl" role="2Oq$k0" />
+            <node concept="1mIQ4w" id="6HQ1eJcPgtm" role="2OqNvi">
+              <node concept="chp4Y" id="6HQ1eJcPgtn" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
               </node>
             </node>
           </node>

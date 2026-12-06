@@ -1718,13 +1718,6 @@
     <property role="R4oN_" value="entry action x; the action performed on entering the state" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="7O9Ql6xWDXP" resolve="SysMLv2StateActionMember" />
-    <node concept="1TJgyj" id="4K3gUKIx8AK" role="1TKVEi">
-      <property role="IQ2ns" value="5477295978606528944" />
-      <property role="20kJfa" value="transitions" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="4K3gUKIx8AL" resolve="SysMLv2EntryTransition" />
-    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXR">
     <property role="EcuMT" value="9009971474163998583" />
@@ -1808,7 +1801,6 @@
       <property role="IQ2ns" value="7243625513291015286" />
       <property role="20kJfa" value="sourceMembership" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="6i6xKq_EIhi" resolve="SysMLv2TransitionSourceMembership" />
     </node>
     <node concept="1TJgyj" id="6i6xKq_EIhU" role="1TKVEi">
@@ -1852,26 +1844,6 @@
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="7ij$Ne$beiK" role="PzmwI">
       <ref role="PrY4T" node="6HQ1eJ4GMzh" resolve="ISysMLv2CrossFeature" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="7ij$NeCRWzV">
-    <property role="EcuMT" value="8400219580061960443" />
-    <property role="TrG5h" value="SysMLv2ThenMember" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="7ij$NeCRWzY" role="1TKVEi">
-      <property role="IQ2ns" value="8400219580061960446" />
-      <property role="20kJfa" value="member" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
-    <node concept="PrWs8" id="7ij$NeCRWzZ" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
-    <node concept="PrWs8" id="7ij$NeEHHQw" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
-    </node>
-    <node concept="PrWs8" id="3aEYHD7zB72" role="PzmwI">
-      <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
     </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeCRWzW">
@@ -2719,23 +2691,7 @@
     <property role="34LRSv" value="then" />
     <property role="R4oN_" value="target succession: then done; (spec: TargetSuccessionMember). Its source is the preceding action member or initial node; its target end is owned here" />
     <property role="3GE5qa" value="succession" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="6wXJlasYBQI" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916042485166" />
-      <property role="20kJfa" value="target" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
-    </node>
-    <node concept="PrWs8" id="6wXJlasYBQJ" role="PzmwI">
-      <ref role="PrY4T" node="6i6xKq_EIhk" resolve="ISysMLv2SemanticSuccession" />
-    </node>
-    <node concept="PrWs8" id="6wXJlasYBQK" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
-    <node concept="PrWs8" id="6wXJlasYBQL" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
-    </node>
+    <ref role="1TJDcQ" node="7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
   </node>
   <node concept="1TIwiD" id="6wXJlatG1OC">
     <property role="EcuMT" value="7511367916054388008" />
@@ -2743,36 +2699,9 @@
     <property role="34LRSv" value="first if then" />
     <property role="R4oN_" value="guarded succession: first a if g then b; (spec: GuardedSuccession, a TransitionUsage). The guard is kept as an expression" />
     <property role="3GE5qa" value="succession" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="6wXJlatG1OF" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916054388011" />
-      <property role="20kJfa" value="source" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="7O9Ql6Cf9IB" resolve="SysMLv2FeatureChainEnd" />
-    </node>
-    <node concept="1TJgyj" id="6wXJlatG1OG" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916054388012" />
-      <property role="20kJfa" value="guard" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
-    <node concept="1TJgyj" id="6wXJlatG1OH" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916054388013" />
-      <property role="20kJfa" value="target" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
-    </node>
-    <node concept="PrWs8" id="6wXJlatG1OI" role="PzmwI">
-      <ref role="PrY4T" node="6i6xKq_EIhk" resolve="ISysMLv2SemanticSuccession" />
-    </node>
+    <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OJ" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
-    <node concept="PrWs8" id="6wXJlatG1OK" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="6wXJlatG1OD">
@@ -2781,29 +2710,9 @@
     <property role="34LRSv" value="if then" />
     <property role="R4oN_" value="guarded target succession: if g then x; (spec: GuardedTargetSuccession, a TransitionUsage). Its source is the preceding action member" />
     <property role="3GE5qa" value="succession" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="6wXJlatG1OL" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916054388017" />
-      <property role="20kJfa" value="guard" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
-    <node concept="1TJgyj" id="6wXJlatG1OM" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916054388018" />
-      <property role="20kJfa" value="target" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
-    </node>
-    <node concept="PrWs8" id="6wXJlatG1ON" role="PzmwI">
-      <ref role="PrY4T" node="6i6xKq_EIhk" resolve="ISysMLv2SemanticSuccession" />
-    </node>
+    <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OO" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
-    <node concept="PrWs8" id="6wXJlatG1OP" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="6wXJlatG1OE">
@@ -2812,22 +2721,9 @@
     <property role="34LRSv" value="else" />
     <property role="R4oN_" value="default target succession: else x; (spec: DefaultTargetSuccession, a TransitionUsage). Taken when no guard of the preceding decision holds" />
     <property role="3GE5qa" value="succession" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="6wXJlatG1OQ" role="1TKVEi">
-      <property role="IQ2ns" value="7511367916054388022" />
-      <property role="20kJfa" value="target" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
-    </node>
-    <node concept="PrWs8" id="6wXJlatG1OR" role="PzmwI">
-      <ref role="PrY4T" node="6i6xKq_EIhk" resolve="ISysMLv2SemanticSuccession" />
-    </node>
+    <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OS" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
-    </node>
-    <node concept="PrWs8" id="6wXJlatG1OT" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="7IB8hEl3JBT">
@@ -2948,26 +2844,6 @@
     </node>
     <node concept="PrWs8" id="44nD5HpkMsk" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="4K3gUKIx8AL">
-    <property role="EcuMT" value="5477295978606528945" />
-    <property role="TrG5h" value="SysMLv2EntryTransition" />
-    <property role="R4oN_" value="transition after an entry action: then &lt;target&gt;; or if &lt;guard&gt; then &lt;target&gt;;" />
-    <property role="3GE5qa" value="state" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="4K3gUKKAG5n" role="1TKVEi">
-      <property role="IQ2ns" value="5477295978641539415" />
-      <property role="20kJfa" value="guard" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
-    </node>
-    <node concept="1TJgyj" id="4K3gUKKAG5r" role="1TKVEi">
-      <property role="IQ2ns" value="5477295978641539419" />
-      <property role="20kJfa" value="target" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
     </node>
   </node>
   <node concept="1TIwiD" id="4K3gUKPg0t2">
@@ -3952,6 +3828,21 @@
     <node concept="PrWs8" id="6HQ1eJ8e4IH" role="PzmwI">
       <ref role="PrY4T" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
     </node>
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJc5Pnr">
+    <property role="EcuMT" value="7743382020098053595" />
+    <property role="TrG5h" value="SysMLv2SourceSuccession" />
+    <property role="34LRSv" value="then" />
+    <property role="R4oN_" value="'then' before an action: a succession from the preceding member to the next one (SysML 2.0 8.2.2.17.8 SourceSuccessionMember)." />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1TJDcQ" node="7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+  </node>
+  <node concept="1TIwiD" id="6HQ1eJc5Pns">
+    <property role="EcuMT" value="7743382020098053596" />
+    <property role="TrG5h" value="SysMLv2EmptySourceEnd" />
+    <property role="R4oN_" value="Empty source end of a shorthand succession; the source is the preceding member (SysML 2.0 SourceEnd/EmptyEnd)." />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1TJDcQ" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
   </node>
 </model>
 

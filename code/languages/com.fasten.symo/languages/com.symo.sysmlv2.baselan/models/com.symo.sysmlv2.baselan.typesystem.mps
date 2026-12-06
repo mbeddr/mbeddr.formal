@@ -9673,5 +9673,69 @@
       <ref role="1YaFvo" to="5rf1:3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
     </node>
   </node>
+  <node concept="18kY7G" id="6HQ1eJcPh6v">
+    <property role="TrG5h" value="check_SysMLv2TransitionUsage_source" />
+    <property role="3GE5qa" value="state" />
+    <node concept="1YaCAy" id="6HQ1eJcPh6w" role="1YuTPh">
+      <property role="TrG5h" value="node" />
+      <ref role="1YaFvo" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+    </node>
+    <node concept="3clFbS" id="6HQ1eJcPh6x" role="18ibNy">
+      <node concept="3clFbJ" id="6HQ1eJcPh6y" role="3cqZAp">
+        <node concept="1Wc70l" id="6HQ1eJcPh7S" role="3clFbw">
+          <node concept="2OqwBi" id="6HQ1eJcPh7T" role="3uHU7B">
+            <node concept="2OqwBi" id="6HQ1eJcPh7U" role="2Oq$k0">
+              <node concept="1YBJjd" id="6HQ1eJcPh7V" role="2Oq$k0">
+                <ref role="1YBMHb" node="6HQ1eJcPh6w" resolve="node" />
+              </node>
+              <node concept="3TrEf2" id="6HQ1eJcPh7W" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:6i6xKq_EIhQ" resolve="sourceMembership" />
+              </node>
+            </node>
+            <node concept="3w_OXm" id="6HQ1eJcPh7X" role="2OqNvi" />
+          </node>
+          <node concept="3fqX7Q" id="6HQ1eJcPh7Y" role="3uHU7w">
+            <node concept="1eOMI4" id="6HQ1eJcPh7Z" role="3fr31v">
+              <node concept="22lmx$" id="6HQ1eJcPh80" role="1eOMHV">
+                <node concept="2OqwBi" id="6HQ1eJcPh81" role="3uHU7B">
+                  <node concept="1YBJjd" id="6HQ1eJcPh82" role="2Oq$k0">
+                    <ref role="1YBMHb" node="6HQ1eJcPh6w" resolve="node" />
+                  </node>
+                  <node concept="1mIQ4w" id="6HQ1eJcPh83" role="2OqNvi">
+                    <node concept="chp4Y" id="6HQ1eJcPh84" role="cj9EA">
+                      <ref role="cht4Q" to="5rf1:6wXJlatG1OD" resolve="SysMLv2GuardedTargetSuccession" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="6HQ1eJcPh85" role="3uHU7w">
+                  <node concept="1YBJjd" id="6HQ1eJcPh86" role="2Oq$k0">
+                    <ref role="1YBMHb" node="6HQ1eJcPh6w" resolve="node" />
+                  </node>
+                  <node concept="1mIQ4w" id="6HQ1eJcPh87" role="2OqNvi">
+                    <node concept="chp4Y" id="6HQ1eJcPh88" role="cj9EA">
+                      <ref role="cht4Q" to="5rf1:6wXJlatG1OE" resolve="SysMLv2DefaultTargetSuccession" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="6HQ1eJcPh6A" role="3clFbx">
+          <node concept="2MkqsV" id="6HQ1eJcPh6B" role="3cqZAp">
+            <node concept="Xl_RD" id="6HQ1eJcPh6C" role="2MkJ7o">
+              <property role="Xl_RC" value="A transition requires a source ('first &lt;feature&gt;')." />
+            </node>
+            <node concept="1YBJjd" id="6HQ1eJcPh6D" role="1urrMF">
+              <ref role="1YBMHb" node="6HQ1eJcPh6w" resolve="node" />
+            </node>
+            <node concept="AMVWg" id="6HQ1eJcPh6E" role="lGtFl">
+              <property role="TrG5h" value="transition_source" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
