@@ -683,6 +683,22 @@
                 </node>
               </node>
             </node>
+            <node concept="2pNNFK" id="6HQ1eJtji3C" role="3o6s8t">
+              <property role="2pNNFO" value="override-text" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="6HQ1eJtji3D" role="2pNNFR">
+                <property role="2pNUuO" value="place" />
+                <node concept="2pMdtt" id="6HQ1eJtji3E" role="2pMdts">
+                  <property role="2pMdty" value="MainMenu" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="6HQ1eJtji3F" role="2pNNFR">
+                <property role="2pNUuO" value="text" />
+                <node concept="2pMdtt" id="6HQ1eJtji3G" role="2pMdts">
+                  <property role="2pMdty" value="Quickstart: MPS, the platform behind FASTEN" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="2pNNFK" id="6HQ1eJtji2n" role="3o6s8t">
             <property role="2pNNFO" value="reference" />
@@ -708,6 +724,22 @@
                 </node>
               </node>
             </node>
+            <node concept="2pNNFK" id="6HQ1eJtji3H" role="3o6s8t">
+              <property role="2pNNFO" value="override-text" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="6HQ1eJtji3I" role="2pNNFR">
+                <property role="2pNUuO" value="place" />
+                <node concept="2pMdtt" id="6HQ1eJtji3J" role="2pMdts">
+                  <property role="2pMdty" value="MainMenu" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="6HQ1eJtji3K" role="2pNNFR">
+                <property role="2pNUuO" value="text" />
+                <node concept="2pMdtt" id="6HQ1eJtji3L" role="2pMdts">
+                  <property role="2pMdty" value="MPS Slack Community" />
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="2pNNFK" id="6HQ1eJtji2v" role="3o6s8t">
             <property role="2pNNFO" value="reference" />
@@ -729,6 +761,22 @@
               <node concept="2pNUuL" id="6HQ1eJtji2_" role="2pNNFR">
                 <property role="2pNUuO" value="text" />
                 <node concept="2pMdtt" id="6HQ1eJtji2A" role="2pMdts">
+                  <property role="2pMdty" value="MPS FAQ" />
+                </node>
+              </node>
+            </node>
+            <node concept="2pNNFK" id="6HQ1eJtji3M" role="3o6s8t">
+              <property role="2pNNFO" value="override-text" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="6HQ1eJtji3N" role="2pNNFR">
+                <property role="2pNUuO" value="place" />
+                <node concept="2pMdtt" id="6HQ1eJtji3O" role="2pMdts">
+                  <property role="2pMdty" value="MainMenu" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="6HQ1eJtji3P" role="2pNNFR">
+                <property role="2pNUuO" value="text" />
+                <node concept="2pMdtt" id="6HQ1eJtji3Q" role="2pMdts">
                   <property role="2pMdty" value="MPS FAQ" />
                 </node>
               </node>
