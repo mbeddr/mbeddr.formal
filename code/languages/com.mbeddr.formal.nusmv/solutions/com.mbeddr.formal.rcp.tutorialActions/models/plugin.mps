@@ -563,6 +563,40 @@
               </node>
             </node>
           </node>
+          <node concept="2pNNFK" id="6HQ1eJtjgTE" role="3o6s8t">
+            <property role="2pNNFO" value="action" />
+            <property role="qg3DV" value="true" />
+            <node concept="2pNUuL" id="6HQ1eJtjgTF" role="2pNNFR">
+              <property role="2pNUuO" value="id" />
+              <node concept="2pMdtt" id="6HQ1eJtjgTG" role="2pMdts">
+                <property role="2pMdty" value="Help.JetBrainsTV" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjgTH" role="2pNNFR">
+              <property role="2pNUuO" value="class" />
+              <node concept="2pMdtt" id="6HQ1eJtjgTI" role="2pMdts">
+                <property role="2pMdty" value="com.mbeddr.formal.rcp.tutorialActions.plugin.ShowYouTubeChannel" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjgTJ" role="2pNNFR">
+              <property role="2pNUuO" value="text" />
+              <node concept="2pMdtt" id="6HQ1eJtjgTK" role="2pMdts">
+                <property role="2pMdty" value="FASTEN on YouTube" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjgTL" role="2pNNFR">
+              <property role="2pNUuO" value="description" />
+              <node concept="2pMdtt" id="6HQ1eJtjgTM" role="2pMdts">
+                <property role="2pMdty" value="Open the Assurance Workbench YouTube channel" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjgTN" role="2pNNFR">
+              <property role="2pNUuO" value="overrides" />
+              <node concept="2pMdtt" id="6HQ1eJtjgTO" role="2pMdts">
+                <property role="2pMdty" value="true" />
+              </node>
+            </node>
+          </node>
         </node>
       </node>
     </node>
@@ -1002,6 +1036,41 @@
         </node>
       </node>
       <node concept="2AHcQZ" id="1LeaOOdasF6" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+    </node>
+  </node>
+  <node concept="312cEu" id="6HQ1eJtjgTo">
+    <property role="TrG5h" value="ShowYouTubeChannel" />
+    <property role="3GE5qa" value="show_web" />
+    <node concept="3Tm1VV" id="6HQ1eJtjgTp" role="1B3o_S" />
+    <node concept="3uibUv" id="6HQ1eJtjgTq" role="1zkMxy">
+      <ref role="3uigEE" to="2ny0:~ShowSiteAction" resolve="ShowSiteAction" />
+    </node>
+    <node concept="2tJIrI" id="6HQ1eJtjgTr" role="jymVt" />
+    <node concept="3clFbW" id="6HQ1eJtjgTs" role="jymVt">
+      <node concept="3cqZAl" id="6HQ1eJtjgTt" role="3clF45" />
+      <node concept="3Tm1VV" id="6HQ1eJtjgTu" role="1B3o_S" />
+      <node concept="3clFbS" id="6HQ1eJtjgTv" role="3clF47">
+        <node concept="XkiVB" id="6HQ1eJtjgTw" role="3cqZAp">
+          <ref role="37wK5l" to="2ny0:~ShowSiteAction.&lt;init&gt;(java.lang.String)" resolve="ShowSiteAction" />
+          <node concept="10Nm6u" id="6HQ1eJtjgTx" role="37wK5m" />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="6HQ1eJtjgTy" role="jymVt" />
+    <node concept="3clFb_" id="6HQ1eJtjgTz" role="jymVt">
+      <property role="TrG5h" value="getSiteURL" />
+      <node concept="3Tmbuc" id="6HQ1eJtjgT$" role="1B3o_S" />
+      <node concept="17QB3L" id="6HQ1eJtjgT_" role="3clF45" />
+      <node concept="3clFbS" id="6HQ1eJtjgTA" role="3clF47">
+        <node concept="3clFbF" id="6HQ1eJtjgTB" role="3cqZAp">
+          <node concept="Xl_RD" id="6HQ1eJtjgTC" role="3clFbG">
+            <property role="Xl_RC" value="https://www.youtube.com/@TheAssuranceWorkbenchChannel" />
+          </node>
+        </node>
+      </node>
+      <node concept="2AHcQZ" id="6HQ1eJtjgTD" role="2AJF6D">
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
       </node>
     </node>
