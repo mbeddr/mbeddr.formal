@@ -1756,35 +1756,6 @@
             </node>
           </node>
         </node>
-        <node concept="1yeLz9" id="7he_lUumLjv" role="1TViLv">
-          <property role="TrG5h" value="com.mbeddr.formal.req.base#01" />
-          <property role="3LESm3" value="d8ed91b7-fdad-4a38-b3b6-d2ad7aa1054d" />
-          <node concept="1BupzO" id="5TezZ1Vej62" role="3bR31x">
-            <property role="3ZfqAx" value="generator/template" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="5TezZ1Vej63" role="1HemKq">
-              <node concept="398BVA" id="5TezZ1Vej5P" role="3LXTmr">
-                <ref role="398BVh" node="7he_lUumG5e" resolve="mbeddr.formal.req.code" />
-                <node concept="2Ry0Ak" id="5TezZ1Vej5Q" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="5TezZ1Vej5R" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.mbeddr.formal.req.base" />
-                    <node concept="2Ry0Ak" id="5TezZ1Vej5S" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="5TezZ1Vej5T" role="2Ry0An">
-                        <property role="2Ry0Am" value="template" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="5TezZ1Vej64" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3rtmxn" id="3GIthB_75Kl" role="3bR31x">
           <node concept="3LXTmp" id="3GIthB_75Kn" role="3rtmxm">
             <node concept="398BVA" id="3GIthB_7ily" role="3LXTmr">
@@ -2280,35 +2251,6 @@
             <ref role="1Busuk" node="5yQpAUIgMcT" resolve="com.mbeddr.formal.base.arch" />
           </node>
         </node>
-        <node concept="1yeLz9" id="23wuL6uHQeL" role="1TViLv">
-          <property role="TrG5h" value="com.mbeddr.formal.req.arch#01" />
-          <property role="3LESm3" value="8f9c748a-fa8e-4abe-8f0f-ffaae80656cf" />
-          <node concept="1BupzO" id="23wuL6uHQeZ" role="3bR31x">
-            <property role="3ZfqAx" value="generator/templates" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="23wuL6uHQf0" role="1HemKq">
-              <node concept="398BVA" id="23wuL6uHQeM" role="3LXTmr">
-                <ref role="398BVh" node="7he_lUumG5e" resolve="mbeddr.formal.req.code" />
-                <node concept="2Ry0Ak" id="23wuL6uHQeN" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="23wuL6uHQeO" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.mbeddr.formal.req.arch" />
-                    <node concept="2Ry0Ak" id="23wuL6uHQeP" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="23wuL6uHQeQ" role="2Ry0An">
-                        <property role="2Ry0Am" value="templates" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="23wuL6uHQf1" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-              </node>
-            </node>
-          </node>
-        </node>
       </node>
       <node concept="1E1JtD" id="7he_lUumLtb" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -2405,35 +2347,6 @@
               <property role="2Ry0Am" value="com.mbeddr.formal.req.nusmv" />
               <node concept="2Ry0Ak" id="7he_lUumMGD" role="2Ry0An">
                 <property role="2Ry0Am" value="com.mbeddr.formal.req.nusmv.mpl" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="1yeLz9" id="7he_lUumMqw" role="1TViLv">
-          <property role="TrG5h" value="com.mbeddr.formal.req.nusmv#01" />
-          <property role="3LESm3" value="9260efde-f63e-4771-bfec-d3b41feb11ff" />
-          <node concept="1BupzO" id="5TezZ1Vej6Y" role="3bR31x">
-            <property role="3ZfqAx" value="generator/template" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="5TezZ1Vej6Z" role="1HemKq">
-              <node concept="398BVA" id="5TezZ1Vej6L" role="3LXTmr">
-                <ref role="398BVh" node="7he_lUumG5e" resolve="mbeddr.formal.req.code" />
-                <node concept="2Ry0Ak" id="5TezZ1Vej6M" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="5TezZ1Vej6N" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.mbeddr.formal.req.nusmv" />
-                    <node concept="2Ry0Ak" id="5TezZ1Vej6O" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="5TezZ1Vej6P" role="2Ry0An">
-                        <property role="2Ry0Am" value="template" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="5TezZ1Vej70" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
               </node>
             </node>
           </node>
@@ -2572,35 +2485,6 @@
         <node concept="1SiIV0" id="1rijVaoXvIR" role="3bR37C">
           <node concept="1Busua" id="1rijVaoXvIS" role="1SiIV1">
             <ref role="1Busuk" node="2Btqz_w6o5R" resolve="com.fasten.base.arch.msc" />
-          </node>
-        </node>
-        <node concept="1yeLz9" id="1rijVaoXvIT" role="1TViLv">
-          <property role="TrG5h" value="com.mbeddr.formal.req.msc#01" />
-          <property role="3LESm3" value="0d8fb326-54cf-480e-8446-52e1e74b50d3" />
-          <node concept="1BupzO" id="1rijVaoXvJ7" role="3bR31x">
-            <property role="3ZfqAx" value="generator/templates" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="1rijVaoXvJ8" role="1HemKq">
-              <node concept="398BVA" id="1rijVaoXvIU" role="3LXTmr">
-                <ref role="398BVh" node="7he_lUumG5e" resolve="mbeddr.formal.req.code" />
-                <node concept="2Ry0Ak" id="1rijVaoXvIV" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="1rijVaoXvIW" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.mbeddr.formal.req.msc" />
-                    <node concept="2Ry0Ak" id="1rijVaoXvIX" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="1rijVaoXvIY" role="2Ry0An">
-                        <property role="2Ry0Am" value="templates" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="1rijVaoXvJ9" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-              </node>
-            </node>
           </node>
         </node>
       </node>
@@ -2820,35 +2704,6 @@
             <ref role="1Busuk" node="7he_lUumK0b" resolve="com.mbeddr.formal.req.base" />
           </node>
         </node>
-        <node concept="1yeLz9" id="4j$kJYQUi2S" role="1TViLv">
-          <property role="TrG5h" value="com.mbeddr.formal.req.tl_patterns.arch#01" />
-          <property role="3LESm3" value="10b4eeae-09be-40e0-a412-40110ea2b275" />
-          <node concept="1BupzO" id="4j$kJYQUi36" role="3bR31x">
-            <property role="3ZfqAx" value="generator/templates" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="4j$kJYQUi37" role="1HemKq">
-              <node concept="398BVA" id="4j$kJYQUi2T" role="3LXTmr">
-                <ref role="398BVh" node="7he_lUumG5e" resolve="mbeddr.formal.req.code" />
-                <node concept="2Ry0Ak" id="4j$kJYQUi2U" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="4j$kJYQUi2V" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.mbeddr.formal.req.tl_patterns.arch" />
-                    <node concept="2Ry0Ak" id="4j$kJYQUi2W" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="4j$kJYQUi2X" role="2Ry0An">
-                        <property role="2Ry0Am" value="templates" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="4j$kJYQUi38" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="1SiIV0" id="7Jm8RM1ukM9" role="3bR37C">
           <node concept="3bR9La" id="7Jm8RM1ukMa" role="1SiIV1">
             <ref role="3bR37D" node="7he_lUumK0b" resolve="com.mbeddr.formal.req.base" />
@@ -2929,35 +2784,6 @@
             </node>
             <node concept="3qWCbU" id="214ojnlc$6" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-            </node>
-          </node>
-        </node>
-        <node concept="1yeLz9" id="214ojnlc$7" role="1TViLv">
-          <property role="TrG5h" value="com.mbeddr.formal.req.scenarios#01" />
-          <property role="3LESm3" value="4767dc0c-2912-4288-a2e6-1979c7f42759" />
-          <node concept="1BupzO" id="214ojnlc$l" role="3bR31x">
-            <property role="3ZfqAx" value="generator/templates" />
-            <property role="1Hdu6h" value="true" />
-            <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="214ojnlc$m" role="1HemKq">
-              <node concept="398BVA" id="214ojnlc$8" role="3LXTmr">
-                <ref role="398BVh" node="7he_lUumG5e" resolve="mbeddr.formal.req.code" />
-                <node concept="2Ry0Ak" id="214ojnlc$9" role="iGT6I">
-                  <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="214ojnlc$a" role="2Ry0An">
-                    <property role="2Ry0Am" value="com.mbeddr.formal.req.scenarios" />
-                    <node concept="2Ry0Ak" id="214ojnlc$b" role="2Ry0An">
-                      <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="214ojnlc$c" role="2Ry0An">
-                        <property role="2Ry0Am" value="templates" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3qWCbU" id="214ojnlc$n" role="3LXTna">
-                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-              </node>
             </node>
           </node>
         </node>
@@ -15768,6 +15594,9 @@
         <node concept="3_I8Xc" id="6Kf5KB6_shL" role="39821P">
           <ref role="3_I8Xa" to="ffeo:I6XuqH2zYV" resolve="vcs-git" />
         </node>
+        <node concept="3_I8Xc" id="6HQ1eJsWqxq" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:3nGzrDEfcNJ" resolve="vcs-svn" />
+        </node>
         <node concept="3_I8Xc" id="5b5MxoonLaG" role="39821P">
           <ref role="3_I8Xa" to="ffeo:1Zf1t7r6_nr" resolve="vcs-github" />
         </node>
@@ -21248,6 +21077,18 @@
     <node concept="26Ea6D" id="nwXZr$UPH2" role="26FZ21">
       <property role="2eq24a" value="true" />
       <property role="26Ea6C" value="MPS no longer uses 32-bit version of mps.vmoptions" />
+    </node>
+    <node concept="26EafG" id="6HQ1eJsQLLT" role="26Ea7d">
+      <property role="26EafJ" value="lib/eclipse.lsp4j.jar" />
+    </node>
+    <node concept="26EafG" id="6HQ1eJsQLLU" role="26Ea7d">
+      <property role="26EafJ" value="lib/eclipse.lsp4j.jsonrpc.jar" />
+    </node>
+    <node concept="26EafG" id="6HQ1eJsQLLV" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lsp.jar" />
+    </node>
+    <node concept="26EafG" id="6HQ1eJsQLLW" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lsp.impl.jar" />
     </node>
   </node>
 </model>
