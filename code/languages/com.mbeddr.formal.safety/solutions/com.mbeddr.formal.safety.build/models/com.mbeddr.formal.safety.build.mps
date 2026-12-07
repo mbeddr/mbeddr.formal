@@ -21249,6 +21249,18 @@
       <property role="2eq24a" value="true" />
       <property role="26Ea6C" value="MPS no longer uses 32-bit version of mps.vmoptions" />
     </node>
+    <node concept="26EafG" id="6HQ1eJsQLLT" role="26Ea7d">
+      <property role="26EafJ" value="lib/eclipse.lsp4j.jar" />
+    </node>
+    <node concept="26EafG" id="6HQ1eJsQLLU" role="26Ea7d">
+      <property role="26EafJ" value="lib/eclipse.lsp4j.jsonrpc.jar" />
+    </node>
+    <node concept="26EafG" id="6HQ1eJsQLLV" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lsp.jar" />
+    </node>
+    <node concept="26EafG" id="6HQ1eJsQLLW" role="26Ea7d">
+      <property role="26EafJ" value="lib/intellij.platform.lsp.impl.jar" />
+    </node>
   </node>
 </model>
 
