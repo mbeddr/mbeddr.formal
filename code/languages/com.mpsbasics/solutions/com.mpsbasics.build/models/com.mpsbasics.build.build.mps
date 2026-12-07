@@ -3253,25 +3253,6 @@
             </node>
           </node>
         </node>
-        <node concept="1SiIV0" id="7kO3aTg2Hez" role="3bR37C">
-          <node concept="1BurEX" id="7kO3aTg2He_" role="1SiIV1">
-            <node concept="398BVA" id="7kO3aTg2HeB" role="1BurEY">
-              <ref role="398BVh" node="6mm$FLYQyYs" resolve="mpsbasics.code" />
-              <node concept="2Ry0Ak" id="7kO3aTg2HeC" role="iGT6I">
-                <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="7kO3aTg2HeD" role="2Ry0An">
-                  <property role="2Ry0Am" value="com.mpsbasics.editor.svg_viewer.rt" />
-                  <node concept="2Ry0Ak" id="7kO3aTg2HeE" role="2Ry0An">
-                    <property role="2Ry0Am" value="lib" />
-                    <node concept="2Ry0Ak" id="7kO3aTg2HeF" role="2Ry0An">
-                      <property role="2Ry0Am" value="j2objc-annotations.jar" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="1SiIV0" id="ALyYuEKw8r" role="3bR37C">
           <node concept="1BurEX" id="ALyYuEKw8t" role="1SiIV1">
             <node concept="398BVA" id="ALyYuEKw8v" role="1BurEY">

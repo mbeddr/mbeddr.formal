@@ -25,7 +25,6 @@
       <library location="${module}/lib/org.eclipse.emf.common.jar" />
       <library location="${module}/lib/org.eclipse.emf.ecore.jar" />
       <library location="${module}/lib/org.eclipse.emf.ecore.xmi.jar" />
-      <library location="${module}/lib/j2objc-annotations.jar" />
     </facet>
   </facets>
   <dependencies>
