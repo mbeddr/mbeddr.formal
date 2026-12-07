@@ -307,6 +307,12 @@
             <property role="3o6i5n" value="1.0" />
           </node>
         </node>
+        <node concept="2pNNFK" id="6HQ1eJtji1c" role="3o6s8t">
+          <property role="2pNNFO" value="depends" />
+          <node concept="3o6iSG" id="6HQ1eJtji1d" role="3o6s8t">
+            <property role="3o6i5n" value="jetbrains.mps.ide.devkit" />
+          </node>
+        </node>
         <node concept="2pNNFK" id="7836$RyXdVj" role="3o6s8t">
           <property role="2pNNFO" value="actions" />
           <node concept="2pNNFK" id="7836$RyXdVZ" role="3o6s8t">
@@ -469,7 +475,7 @@
             <node concept="2pNUuL" id="7Nv7YQoE1sl" role="2pNNFR">
               <property role="2pNUuO" value="keep-content" />
               <node concept="2pMdtt" id="7Nv7YQoE1sm" role="2pMdts">
-                <property role="2pMdty" value="false" />
+                <property role="2pMdty" value="true" />
               </node>
             </node>
             <node concept="2pNUuL" id="7Nv7YQoE1st" role="2pNNFR">
@@ -594,6 +600,137 @@
               <property role="2pNUuO" value="overrides" />
               <node concept="2pMdtt" id="6HQ1eJtjgTO" role="2pMdts">
                 <property role="2pMdty" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="2pNNFK" id="6HQ1eJtjhYr" role="3o6s8t">
+            <property role="2pNNFO" value="action" />
+            <property role="qg3DV" value="true" />
+            <node concept="2pNUuL" id="6HQ1eJtjhYs" role="2pNNFR">
+              <property role="2pNUuO" value="id" />
+              <node concept="2pMdtt" id="6HQ1eJtjhYt" role="2pMdts">
+                <property role="2pMdty" value="WhatsNewAction" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjhYu" role="2pNNFR">
+              <property role="2pNUuO" value="class" />
+              <node concept="2pMdtt" id="6HQ1eJtjhYv" role="2pMdts">
+                <property role="2pMdty" value="com.mbeddr.formal.rcp.tutorialActions.plugin.ShowHomepage" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjhYw" role="2pNNFR">
+              <property role="2pNUuO" value="text" />
+              <node concept="2pMdtt" id="6HQ1eJtjhYx" role="2pMdts">
+                <property role="2pMdty" value="What's new in FASTEN" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjhYy" role="2pNNFR">
+              <property role="2pNUuO" value="description" />
+              <node concept="2pMdtt" id="6HQ1eJtjhYz" role="2pMdts">
+                <property role="2pMdty" value="Open the FASTEN homepage" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtjhY$" role="2pNNFR">
+              <property role="2pNUuO" value="overrides" />
+              <node concept="2pMdtt" id="6HQ1eJtjhY_" role="2pMdts">
+                <property role="2pMdty" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="2pNNFK" id="6HQ1eJtji04" role="3o6s8t">
+            <property role="2pNNFO" value="action" />
+            <property role="qg3DV" value="true" />
+            <node concept="2pNUuL" id="6HQ1eJtji05" role="2pNNFR">
+              <property role="2pNUuO" value="id" />
+              <node concept="2pMdtt" id="6HQ1eJtji06" role="2pMdts">
+                <property role="2pMdty" value="ShowUserGuide" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtji07" role="2pNNFR">
+              <property role="2pNUuO" value="class" />
+              <node concept="2pMdtt" id="6HQ1eJtji08" role="2pMdts">
+                <property role="2pMdty" value="com.intellij.openapi.actionSystem.EmptyAction" />
+              </node>
+            </node>
+            <node concept="2pNUuL" id="6HQ1eJtji09" role="2pNNFR">
+              <property role="2pNUuO" value="overrides" />
+              <node concept="2pMdtt" id="6HQ1eJtji0a" role="2pMdts">
+                <property role="2pMdty" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="2pNNFK" id="6HQ1eJtji1e" role="3o6s8t">
+            <property role="2pNNFO" value="reference" />
+            <node concept="2pNUuL" id="6HQ1eJtji1f" role="2pNNFR">
+              <property role="2pNUuO" value="ref" />
+              <node concept="2pMdtt" id="6HQ1eJtji1g" role="2pMdts">
+                <property role="2pMdty" value="ShowStepikCourse" />
+              </node>
+            </node>
+            <node concept="2pNNFK" id="6HQ1eJtji1h" role="3o6s8t">
+              <property role="2pNNFO" value="override-text" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="6HQ1eJtji1i" role="2pNNFR">
+                <property role="2pNUuO" value="place" />
+                <node concept="2pMdtt" id="6HQ1eJtji1j" role="2pMdts">
+                  <property role="2pMdty" value="WelcomeScreen" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="6HQ1eJtji1k" role="2pNNFR">
+                <property role="2pNUuO" value="text" />
+                <node concept="2pMdtt" id="6HQ1eJtji1l" role="2pMdts">
+                  <property role="2pMdty" value="Quickstart: MPS, the platform behind FASTEN" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2pNNFK" id="6HQ1eJtji2n" role="3o6s8t">
+            <property role="2pNNFO" value="reference" />
+            <node concept="2pNUuL" id="6HQ1eJtji2o" role="2pNNFR">
+              <property role="2pNUuO" value="ref" />
+              <node concept="2pMdtt" id="6HQ1eJtji2p" role="2pMdts">
+                <property role="2pMdty" value="ShowCommunitySite" />
+              </node>
+            </node>
+            <node concept="2pNNFK" id="6HQ1eJtji2q" role="3o6s8t">
+              <property role="2pNNFO" value="override-text" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="6HQ1eJtji2r" role="2pNNFR">
+                <property role="2pNUuO" value="place" />
+                <node concept="2pMdtt" id="6HQ1eJtji2s" role="2pMdts">
+                  <property role="2pMdty" value="WelcomeScreen" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="6HQ1eJtji2t" role="2pNNFR">
+                <property role="2pNUuO" value="text" />
+                <node concept="2pMdtt" id="6HQ1eJtji2u" role="2pMdts">
+                  <property role="2pMdty" value="MPS Slack Community" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2pNNFK" id="6HQ1eJtji2v" role="3o6s8t">
+            <property role="2pNNFO" value="reference" />
+            <node concept="2pNUuL" id="6HQ1eJtji2w" role="2pNNFR">
+              <property role="2pNUuO" value="ref" />
+              <node concept="2pMdtt" id="6HQ1eJtji2x" role="2pMdts">
+                <property role="2pMdty" value="ShowFAQ" />
+              </node>
+            </node>
+            <node concept="2pNNFK" id="6HQ1eJtji2y" role="3o6s8t">
+              <property role="2pNNFO" value="override-text" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="6HQ1eJtji2z" role="2pNNFR">
+                <property role="2pNUuO" value="place" />
+                <node concept="2pMdtt" id="6HQ1eJtji2$" role="2pMdts">
+                  <property role="2pMdty" value="WelcomeScreen" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="6HQ1eJtji2_" role="2pNNFR">
+                <property role="2pNUuO" value="text" />
+                <node concept="2pMdtt" id="6HQ1eJtji2A" role="2pMdts">
+                  <property role="2pMdty" value="MPS FAQ" />
+                </node>
               </node>
             </node>
           </node>
