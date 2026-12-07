@@ -15768,6 +15768,9 @@
         <node concept="3_I8Xc" id="6Kf5KB6_shL" role="39821P">
           <ref role="3_I8Xa" to="ffeo:I6XuqH2zYV" resolve="vcs-git" />
         </node>
+        <node concept="3_I8Xc" id="6HQ1eJsWqxq" role="39821P">
+          <ref role="3_I8Xa" to="ffeo:3nGzrDEfcNJ" resolve="vcs-svn" />
+        </node>
         <node concept="3_I8Xc" id="5b5MxoonLaG" role="39821P">
           <ref role="3_I8Xa" to="ffeo:1Zf1t7r6_nr" resolve="vcs-github" />
         </node>
