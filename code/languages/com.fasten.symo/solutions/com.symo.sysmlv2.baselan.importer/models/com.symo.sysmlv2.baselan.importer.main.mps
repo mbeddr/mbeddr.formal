@@ -19979,7 +19979,7 @@
                   <node concept="1PxgMI" id="15j4QwHq1z6" role="25WWJ7">
                     <property role="1BlNFB" value="true" />
                     <node concept="chp4Y" id="15j4QwHqjWO" role="3oSUPX">
-                      <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                      <ref role="cht4Q" to="5rf1:6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
                     </node>
                     <node concept="37vLTw" id="7Zovf$uxfpJ" role="1m5AlR">
                       <ref role="3cqZAo" node="7Zovf$uwB8v" resolve="entry" />
@@ -21346,7 +21346,7 @@
                   <node concept="1PxgMI" id="15j4QwHpvuu" role="25WWJ7">
                     <property role="1BlNFB" value="true" />
                     <node concept="chp4Y" id="15j4QwHpM1I" role="3oSUPX">
-                      <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                      <ref role="cht4Q" to="5rf1:6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
                     </node>
                     <node concept="37vLTw" id="7Zovf$uwB8i" role="1m5AlR">
                       <ref role="3cqZAo" node="7Zovf$uvX_r" resolve="entry" />

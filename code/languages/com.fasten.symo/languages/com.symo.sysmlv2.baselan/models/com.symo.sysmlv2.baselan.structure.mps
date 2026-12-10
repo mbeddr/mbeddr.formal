@@ -629,6 +629,9 @@
     <node concept="PrWs8" id="2yFW2adMxUD" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
+    <node concept="PrWs8" id="6DJ7CKnQzYh" role="PzmwI">
+      <ref role="PrY4T" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NGOn8">
     <property role="EcuMT" value="6214786105874793928" />
@@ -676,6 +679,9 @@
     <node concept="PrWs8" id="2yFW2agbXHE" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
+    <node concept="PrWs8" id="6DJ7CKnQzYd" role="PzmwI">
+      <ref role="PrY4T" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NNehb">
     <property role="EcuMT" value="6214786105876472907" />
@@ -717,8 +723,7 @@
       <property role="IQ2ns" value="513536879086209071" />
       <property role="20kJfa" value="content" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+      <ref role="20lvS9" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
       <ref role="20ksaX" node="7JKstLNgG9a" resolve="content" />
     </node>
   </node>
@@ -3625,9 +3630,11 @@
       <property role="IQ2ns" value="513536879086209027" />
       <property role="20kJfa" value="content" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+      <ref role="20lvS9" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
       <ref role="20ksaX" node="7PctyxVpiJA" resolve="content" />
+    </node>
+    <node concept="PrWs8" id="6DJ7CKnQzYl" role="PzmwI">
+      <ref role="PrY4T" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="swsL8r$z8J">
@@ -3925,6 +3932,14 @@
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="6HQ1eJjBmUt" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="6DJ7CKnQuUw">
+    <property role="EcuMT" value="7669382277479657120" />
+    <property role="TrG5h" value="ISysMLv2MetadataBodyContent" />
+    <property role="R4oN_" value="Content allowed in a metadata body (redefinitions, comments, documentation, textual representations). Extends ISysMLv2PartBodyContent only so that the 'content' links of SysMLv2MetadataUsage and SysMLv2MetadataBodyUsage can specialize the inherited ItemUsage/ReferenceUsage 'content' link; it does not mean metadata content is part content." />
+    <node concept="PrWs8" id="6DJ7CKoWOkN" role="PrDN$">
+      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
     </node>
   </node>
 </model>
