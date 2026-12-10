@@ -279,6 +279,7 @@
         <reference id="1139880128956" name="concept" index="1A9B2P" />
       </concept>
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
+        <reference id="6733348108486823428" name="concept" index="1m5ApE" />
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
@@ -6093,7 +6094,7 @@
             </node>
             <node concept="2YIFZM" id="swsL8zkxVR" role="33vP2m">
               <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
-              <ref role="37wK5l" node="fNDJb9aF5u" resolve="endChainWithName" />
+              <ref role="37wK5l" node="6i6xKqA4i4V" resolve="endChainWithName" />
               <node concept="2OqwBi" id="swsL8zkxYQ" role="37wK5m">
                 <node concept="37vLTw" id="swsL8zkxW6" role="2Oq$k0">
                   <ref role="3cqZAo" node="fNDJb94WtP" resolve="end" />
@@ -6109,6 +6110,9 @@
                 <node concept="liA8E" id="swsL8zkxZ2" role="2OqNvi">
                   <ref role="37wK5l" to="guqe:~SysMLv2Parser$InterfaceEndContext.ownedReferenceSubsetting()" resolve="ownedReferenceSubsetting" />
                 </node>
+              </node>
+              <node concept="3clFbT" id="15j4QwH6gI8" role="37wK5m">
+                <property role="3clFbU" value="true" />
               </node>
             </node>
           </node>
@@ -19937,11 +19941,14 @@
                 <ref role="37wK5l" to="guqe:~SysMLv2Parser$MetadataFeatureContext.metadataBody()" resolve="metadataBody" />
               </node>
             </node>
+            <node concept="37vLTw" id="15j4QwH6j47" role="37wK5m">
+              <ref role="3cqZAo" node="2JnY6EHHHeD" resolve="context" />
+            </node>
           </node>
           <node concept="3cpWsn" id="7Zovf$uwB8v" role="1Duv9x">
             <property role="TrG5h" value="entry" />
             <node concept="3Tqbb2" id="7Zovf$uxfpC" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+              <ref role="ehGHo" to="5rf1:6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
             </node>
           </node>
           <node concept="3clFbS" id="7Zovf$uwB8s" role="2LFqv$">
@@ -19956,8 +19963,14 @@
                   </node>
                 </node>
                 <node concept="TSZUe" id="7Zovf$uxfpI" role="2OqNvi">
-                  <node concept="37vLTw" id="7Zovf$uxfpJ" role="25WWJ7">
-                    <ref role="3cqZAo" node="7Zovf$uwB8v" resolve="entry" />
+                  <node concept="1PxgMI" id="15j4QwHq1z6" role="25WWJ7">
+                    <property role="1BlNFB" value="true" />
+                    <node concept="chp4Y" id="15j4QwHqjWO" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                    </node>
+                    <node concept="37vLTw" id="7Zovf$uxfpJ" role="1m5AlR">
+                      <ref role="3cqZAo" node="7Zovf$uwB8v" resolve="entry" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -20640,7 +20653,7 @@
             <node concept="3uibUv" id="7Zovf$uvXzd" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~List" resolve="List" />
               <node concept="3Tqbb2" id="7Zovf$uyYmI" role="11_B2D">
-                <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                <ref role="ehGHo" to="5rf1:6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
               </node>
             </node>
             <node concept="2ShNRf" id="7Zovf$uvXAy" role="33vP2m">
@@ -20648,7 +20661,7 @@
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
                 <node concept="3Tqbb2" id="7Zovf$uyYmH" role="1pMfVU">
-                  <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                  <ref role="ehGHo" to="5rf1:6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
                 </node>
               </node>
             </node>
@@ -20746,12 +20759,97 @@
                 <node concept="10Nm6u" id="7Zovf$uvXzC" role="3uHU7w" />
               </node>
               <node concept="3clFbS" id="7Zovf$uvXzE" role="3clFbx">
-                <node concept="YS8fn" id="7Zovf$uvXzH" role="3cqZAp">
-                  <node concept="2ShNRf" id="7Zovf$uvXHB" role="YScLw">
-                    <node concept="1pGfFk" id="7Zovf$uvXNM" role="2ShVmc">
-                      <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
-                      <node concept="Xl_RD" id="7Zovf$uvXNN" role="37wK5m">
-                        <property role="Xl_RC" value="Unsupported SysML v2 construct: non-feature element in metadata body" />
+                <node concept="3clFbJ" id="15j4QwH6jEu" role="3cqZAp">
+                  <node concept="22lmx$" id="15j4QwH6jEv" role="3clFbw">
+                    <node concept="3clFbC" id="15j4QwH6jEw" role="3uHU7B">
+                      <node concept="2OqwBi" id="15j4QwH6jMl" role="3uHU7B">
+                        <node concept="37vLTw" id="15j4QwH6jFr" role="2Oq$k0">
+                          <ref role="3cqZAo" node="7Zovf$uvXzU" resolve="element" />
+                        </node>
+                        <node concept="liA8E" id="15j4QwH6jMm" role="2OqNvi">
+                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$MetadataBodyElementContext.nonFeatureMember()" resolve="nonFeatureMember" />
+                        </node>
+                      </node>
+                      <node concept="10Nm6u" id="15j4QwH6jEy" role="3uHU7w" />
+                    </node>
+                    <node concept="3clFbC" id="15j4QwH6jEz" role="3uHU7w">
+                      <node concept="2OqwBi" id="15j4QwH6jQp" role="3uHU7B">
+                        <node concept="2OqwBi" id="15j4QwH6jPH" role="2Oq$k0">
+                          <node concept="2OqwBi" id="15j4QwH6jMK" role="2Oq$k0">
+                            <node concept="37vLTw" id="15j4QwH6jFM" role="2Oq$k0">
+                              <ref role="3cqZAo" node="7Zovf$uvXzU" resolve="element" />
+                            </node>
+                            <node concept="liA8E" id="15j4QwH6jML" role="2OqNvi">
+                              <ref role="37wK5l" to="guqe:~SysMLv2Parser$MetadataBodyElementContext.nonFeatureMember()" resolve="nonFeatureMember" />
+                            </node>
+                          </node>
+                          <node concept="liA8E" id="15j4QwH6jPI" role="2OqNvi">
+                            <ref role="37wK5l" to="guqe:~SysMLv2Parser$NonFeatureMemberContext.memberElement()" resolve="memberElement" />
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="15j4QwH6jQq" role="2OqNvi">
+                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$MemberElementContext.annotatingElement()" resolve="annotatingElement" />
+                        </node>
+                      </node>
+                      <node concept="10Nm6u" id="15j4QwH6jEB" role="3uHU7w" />
+                    </node>
+                  </node>
+                  <node concept="9aQIb" id="15j4QwH6jEH" role="9aQIa">
+                    <node concept="3clFbS" id="15j4QwH6jEI" role="9aQI4">
+                      <node concept="3clFbF" id="15j4QwH6jEJ" role="3cqZAp">
+                        <node concept="2OqwBi" id="15j4QwH6jPc" role="3clFbG">
+                          <node concept="37vLTw" id="15j4QwH6jFT" role="2Oq$k0">
+                            <ref role="3cqZAo" node="7Zovf$uvXzb" resolve="entries" />
+                          </node>
+                          <node concept="liA8E" id="15j4QwH6jPd" role="2OqNvi">
+                            <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                            <node concept="1PxgMI" id="15j4QwH7P2E" role="37wK5m">
+                              <ref role="1m5ApE" to="5rf1:6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+                              <node concept="2OqwBi" id="15j4QwH8zFd" role="1m5AlR">
+                                <node concept="37vLTw" id="15j4QwH8zzR" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="15j4QwH6hk2" resolve="visitor" />
+                                </node>
+                                <node concept="liA8E" id="15j4QwH8zFe" role="2OqNvi">
+                                  <ref role="37wK5l" to="6xeh:~ParseTreeVisitor.visit(org.antlr.v4.runtime.tree.ParseTree)" resolve="visit" />
+                                  <node concept="2OqwBi" id="15j4QwH8zH1" role="37wK5m">
+                                    <node concept="2OqwBi" id="15j4QwH8zGv" role="2Oq$k0">
+                                      <node concept="2OqwBi" id="15j4QwH8zG2" role="2Oq$k0">
+                                        <node concept="37vLTw" id="15j4QwH8zFB" role="2Oq$k0">
+                                          <ref role="3cqZAo" node="7Zovf$uvXzU" resolve="element" />
+                                        </node>
+                                        <node concept="liA8E" id="15j4QwH8zG3" role="2OqNvi">
+                                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$MetadataBodyElementContext.nonFeatureMember()" resolve="nonFeatureMember" />
+                                        </node>
+                                      </node>
+                                      <node concept="liA8E" id="15j4QwH8zGw" role="2OqNvi">
+                                        <ref role="37wK5l" to="guqe:~SysMLv2Parser$NonFeatureMemberContext.memberElement()" resolve="memberElement" />
+                                      </node>
+                                    </node>
+                                    <node concept="liA8E" id="15j4QwH8zH2" role="2OqNvi">
+                                      <ref role="37wK5l" to="guqe:~SysMLv2Parser$MemberElementContext.annotatingElement()" resolve="annotatingElement" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="chp4Y" id="15j4QwH7PC_" role="3oSUPX">
+                                <ref role="cht4Q" to="5rf1:6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3N13vt" id="15j4QwH6jEP" role="3cqZAp" />
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="15j4QwH6jED" role="3clFbx">
+                    <node concept="YS8fn" id="15j4QwH6jEG" role="3cqZAp">
+                      <node concept="2ShNRf" id="15j4QwH6jFZ" role="YScLw">
+                        <node concept="1pGfFk" id="15j4QwH6jMa" role="2ShVmc">
+                          <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                          <node concept="Xl_RD" id="15j4QwH6jMb" role="37wK5m">
+                            <property role="Xl_RC" value="Unsupported SysML v2 construct: non-feature element in metadata body" />
+                          </node>
+                        </node>
                       </node>
                     </node>
                   </node>
@@ -20819,6 +20917,9 @@
                       <node concept="liA8E" id="7Zovf$uvYk9" role="2OqNvi">
                         <ref role="37wK5l" to="guqe:~SysMLv2Parser$MetadataBodyFeatureContext.metadataBody()" resolve="metadataBody" />
                       </node>
+                    </node>
+                    <node concept="37vLTw" id="15j4QwH6hSd" role="37wK5m">
+                      <ref role="3cqZAo" node="15j4QwH6hk2" resolve="visitor" />
                     </node>
                   </node>
                 </node>
@@ -20899,6 +21000,9 @@
                         <ref role="37wK5l" to="guqe:~SysMLv2Parser$MetadataBodyUsageContext.metadataBody()" resolve="metadataBody" />
                       </node>
                     </node>
+                    <node concept="37vLTw" id="15j4QwH6hSe" role="37wK5m">
+                      <ref role="3cqZAo" node="15j4QwH6hk2" resolve="visitor" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -20915,7 +21019,13 @@
       <node concept="3uibUv" id="7Zovf$uvX$j" role="3clF45">
         <ref role="3uigEE" to="33ny:~List" resolve="List" />
         <node concept="3Tqbb2" id="7Zovf$uyYmG" role="11_B2D">
-          <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+          <ref role="ehGHo" to="5rf1:6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="15j4QwH6hk2" role="3clF46">
+        <property role="TrG5h" value="visitor" />
+        <node concept="3uibUv" id="15j4QwH6hk3" role="1tU5fm">
+          <ref role="3uigEE" node="2JnY6EHF3og" resolve="SysMLv2ImportContext" />
         </node>
       </node>
     </node>
@@ -21198,11 +21308,14 @@
             <node concept="37vLTw" id="7Zovf$uvX_v" role="37wK5m">
               <ref role="3cqZAo" node="7Zovf$uvX$s" resolve="nested" />
             </node>
+            <node concept="37vLTw" id="15j4QwH6hSc" role="37wK5m">
+              <ref role="3cqZAo" node="15j4QwH6hk4" resolve="visitor" />
+            </node>
           </node>
           <node concept="3cpWsn" id="7Zovf$uvX_r" role="1Duv9x">
             <property role="TrG5h" value="entry" />
             <node concept="3Tqbb2" id="7Zovf$uwB8b" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+              <ref role="ehGHo" to="5rf1:6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
             </node>
           </node>
           <node concept="3clFbS" id="7Zovf$uvX_o" role="2LFqv$">
@@ -21217,8 +21330,14 @@
                   </node>
                 </node>
                 <node concept="TSZUe" id="7Zovf$uwB8h" role="2OqNvi">
-                  <node concept="37vLTw" id="7Zovf$uwB8i" role="25WWJ7">
-                    <ref role="3cqZAo" node="7Zovf$uvX_r" resolve="entry" />
+                  <node concept="1PxgMI" id="15j4QwHpvuu" role="25WWJ7">
+                    <property role="1BlNFB" value="true" />
+                    <node concept="chp4Y" id="15j4QwHpM1I" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+                    </node>
+                    <node concept="37vLTw" id="7Zovf$uwB8i" role="1m5AlR">
+                      <ref role="3cqZAo" node="7Zovf$uvX_r" resolve="entry" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -21234,6 +21353,12 @@
       <node concept="3Tm6S6" id="7Zovf$uvX_y" role="1B3o_S" />
       <node concept="3Tqbb2" id="7Zovf$uyYmJ" role="3clF45">
         <ref role="ehGHo" to="5rf1:swsL8oZKw2" resolve="SysMLv2MetadataBodyUsage" />
+      </node>
+      <node concept="37vLTG" id="15j4QwH6hk4" role="3clF46">
+        <property role="TrG5h" value="visitor" />
+        <node concept="3uibUv" id="15j4QwH6hk5" role="1tU5fm">
+          <ref role="3uigEE" node="2JnY6EHF3og" resolve="SysMLv2ImportContext" />
+        </node>
       </node>
     </node>
     <node concept="2YIFZL" id="7IB8hEkxKDO" role="jymVt">
@@ -25689,19 +25814,50 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbJ" id="fNDJb8hrpP" role="3cqZAp">
-          <node concept="3clFbC" id="fNDJb8hrpQ" role="3clFbw">
-            <node concept="37vLTw" id="fNDJb8hrpR" role="3uHU7B">
+        <node concept="3clFbJ" id="15j4QwHcegk" role="3cqZAp">
+          <node concept="3clFbC" id="15j4QwHcegl" role="3clFbw">
+            <node concept="37vLTw" id="15j4QwHcegm" role="3uHU7B">
               <ref role="3cqZAo" node="fNDJb8hrp8" resolve="attrUsage" />
             </node>
-            <node concept="10Nm6u" id="fNDJb8hrpS" role="3uHU7w" />
+            <node concept="10Nm6u" id="15j4QwHcegn" role="3uHU7w" />
           </node>
-          <node concept="3clFbS" id="fNDJb8hrpU" role="3clFbx">
-            <node concept="YS8fn" id="fNDJb8hrpX" role="3cqZAp">
-              <node concept="2ShNRf" id="fNDJb8htEH" role="YScLw">
-                <node concept="1pGfFk" id="fNDJb8htKS" role="2ShVmc">
+          <node concept="3clFbS" id="15j4QwHcegp" role="3clFbx">
+            <node concept="3clFbJ" id="15j4QwHcegq" role="3cqZAp">
+              <node concept="3y3z36" id="15j4QwHcegr" role="3clFbw">
+                <node concept="2OqwBi" id="15j4QwHcenl" role="3uHU7B">
+                  <node concept="37vLTw" id="15j4QwHcegL" role="2Oq$k0">
+                    <ref role="3cqZAo" node="fNDJb8hroR" resolve="ctx" />
+                  </node>
+                  <node concept="liA8E" id="15j4QwHcenm" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$NonOccurrenceUsageElementContext.extendedUsage()" resolve="extendedUsage" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="15j4QwHcegt" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="15j4QwHcegv" role="3clFbx">
+                <node concept="3cpWs6" id="15j4QwHcegw" role="3cqZAp">
+                  <node concept="2OqwBi" id="15j4QwHcegW" role="3cqZAk">
+                    <node concept="Xjq3P" id="15j4QwHcegy" role="2Oq$k0" />
+                    <node concept="liA8E" id="15j4QwHcegX" role="2OqNvi">
+                      <ref role="37wK5l" node="15j4QwHb96r" resolve="importExtendedUsage" />
+                      <node concept="2OqwBi" id="15j4QwHcen$" role="37wK5m">
+                        <node concept="37vLTw" id="15j4QwHcenp" role="2Oq$k0">
+                          <ref role="3cqZAo" node="fNDJb8hroR" resolve="ctx" />
+                        </node>
+                        <node concept="liA8E" id="15j4QwHcen_" role="2OqNvi">
+                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$NonOccurrenceUsageElementContext.extendedUsage()" resolve="extendedUsage" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="YS8fn" id="15j4QwHcegA" role="3cqZAp">
+              <node concept="2ShNRf" id="15j4QwHcegZ" role="YScLw">
+                <node concept="1pGfFk" id="15j4QwHcena" role="2ShVmc">
                   <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
-                  <node concept="Xl_RD" id="fNDJb8htKT" role="37wK5m">
+                  <node concept="Xl_RD" id="15j4QwHcenb" role="37wK5m">
                     <property role="Xl_RC" value="Unsupported SysML v2 construct: non-attribute non-occurrence usage element" />
                   </node>
                 </node>
@@ -31357,6 +31513,142 @@
       </node>
       <node concept="3Tm1VV" id="VFfRM4DJ3F" role="1B3o_S" />
       <node concept="3uibUv" id="VFfRM4DJ3G" role="3clF45">
+        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+      </node>
+    </node>
+    <node concept="3clFb_" id="15j4QwHb96r" role="jymVt">
+      <property role="TrG5h" value="importExtendedUsage" />
+      <node concept="37vLTG" id="15j4QwHb96s" role="3clF46">
+        <property role="TrG5h" value="ctx" />
+        <node concept="3uibUv" id="15j4QwHb96t" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$ExtendedUsageContext" resolve="SysMLv2Parser.ExtendedUsageContext" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="15j4QwHb96u" role="3clF47">
+        <node concept="3cpWs8" id="15j4QwHb96w" role="3cqZAp">
+          <node concept="3cpWsn" id="15j4QwHb96v" role="3cpWs9">
+            <property role="TrG5h" value="basic" />
+            <node concept="3uibUv" id="15j4QwHb96x" role="1tU5fm">
+              <ref role="3uigEE" to="guqe:~SysMLv2Parser$BasicUsagePrefixContext" resolve="SysMLv2Parser.BasicUsagePrefixContext" />
+            </node>
+            <node concept="2OqwBi" id="15j4QwHb9f8" role="33vP2m">
+              <node concept="2OqwBi" id="15j4QwHb9er" role="2Oq$k0">
+                <node concept="37vLTw" id="15j4QwHb97w" role="2Oq$k0">
+                  <ref role="3cqZAo" node="15j4QwHb96s" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="15j4QwHb9es" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$ExtendedUsageContext.unextendedUsagePrefix()" resolve="unextendedUsagePrefix" />
+                </node>
+              </node>
+              <node concept="liA8E" id="15j4QwHb9f9" role="2OqNvi">
+                <ref role="37wK5l" to="guqe:~SysMLv2Parser$UnextendedUsagePrefixContext.basicUsagePrefix()" resolve="basicUsagePrefix" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="15j4QwHb96$" role="3cqZAp">
+          <node concept="3clFbC" id="15j4QwHb96_" role="3clFbw">
+            <node concept="37vLTw" id="15j4QwHb96A" role="3uHU7B">
+              <ref role="3cqZAo" node="15j4QwHb96v" resolve="basic" />
+            </node>
+            <node concept="10Nm6u" id="15j4QwHb96B" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="15j4QwHb96D" role="3clFbx">
+            <node concept="YS8fn" id="15j4QwHb96G" role="3cqZAp">
+              <node concept="2ShNRf" id="15j4QwHb97y" role="YScLw">
+                <node concept="1pGfFk" id="15j4QwHb9dH" role="2ShVmc">
+                  <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                  <node concept="Xl_RD" id="15j4QwHb9dI" role="37wK5m">
+                    <property role="Xl_RC" value="Unsupported SysML v2 construct: end usage with prefix metadata" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="15j4QwHb96I" role="3cqZAp">
+          <node concept="3cpWsn" id="15j4QwHb96H" role="3cpWs9">
+            <property role="TrG5h" value="result" />
+            <node concept="3uibUv" id="15j4QwHb96J" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            </node>
+            <node concept="2OqwBi" id="15j4QwHb9dS" role="33vP2m">
+              <node concept="Xjq3P" id="15j4QwHb96L" role="2Oq$k0" />
+              <node concept="liA8E" id="15j4QwHb9dT" role="2OqNvi">
+                <ref role="37wK5l" node="7PctyxTtICz" resolve="buildReferenceUsage" />
+                <node concept="2OqwBi" id="15j4QwHb9fk" role="37wK5m">
+                  <node concept="37vLTw" id="15j4QwHb9ev" role="2Oq$k0">
+                    <ref role="3cqZAo" node="15j4QwHb96v" resolve="basic" />
+                  </node>
+                  <node concept="liA8E" id="15j4QwHb9fl" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$BasicUsagePrefixContext.refPrefix()" resolve="refPrefix" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="15j4QwHb9fv" role="37wK5m">
+                  <node concept="37vLTw" id="15j4QwHb9ez" role="2Oq$k0">
+                    <ref role="3cqZAo" node="15j4QwHb96s" resolve="ctx" />
+                  </node>
+                  <node concept="liA8E" id="15j4QwHb9fw" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$ExtendedUsageContext.usage()" resolve="usage" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="15j4QwHb96O" role="3cqZAp">
+          <node concept="3clFbC" id="15j4QwHb96P" role="3clFbw">
+            <node concept="2OqwBi" id="15j4QwHb9eJ" role="3uHU7B">
+              <node concept="37vLTw" id="15j4QwHb9dY" role="2Oq$k0">
+                <ref role="3cqZAo" node="15j4QwHb96v" resolve="basic" />
+              </node>
+              <node concept="liA8E" id="15j4QwHb9eK" role="2OqNvi">
+                <ref role="37wK5l" to="guqe:~SysMLv2Parser$BasicUsagePrefixContext.REF()" resolve="REF" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="15j4QwHb96R" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="15j4QwHb96T" role="3clFbx">
+            <node concept="3clFbF" id="15j4QwHb96U" role="3cqZAp">
+              <node concept="2YIFZM" id="15j4QwHb9e2" role="3clFbG">
+                <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                <ref role="37wK5l" node="4K3gUKFdI6w" resolve="markImplicitRef" />
+                <node concept="37vLTw" id="15j4QwHb9e3" role="37wK5m">
+                  <ref role="3cqZAo" node="15j4QwHb96H" resolve="result" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="15j4QwHb96X" role="3cqZAp">
+          <node concept="2YIFZM" id="15j4QwHb9e6" role="3clFbG">
+            <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+            <ref role="37wK5l" node="5oZmK$Od9Rr" resolve="addPrefixMetadata" />
+            <node concept="37vLTw" id="15j4QwHb9e7" role="37wK5m">
+              <ref role="3cqZAo" node="15j4QwHb96H" resolve="result" />
+            </node>
+            <node concept="2YIFZM" id="15j4QwHb9eN" role="37wK5m">
+              <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+              <ref role="37wK5l" node="5oZmK$Od9QL" resolve="extractPrefixMetadataNames" />
+              <node concept="2OqwBi" id="15j4QwHb9fI" role="37wK5m">
+                <node concept="37vLTw" id="15j4QwHb9fz" role="2Oq$k0">
+                  <ref role="3cqZAo" node="15j4QwHb96s" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="15j4QwHb9fJ" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$ExtendedUsageContext.usageExtensionKeyword()" resolve="usageExtensionKeyword" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="15j4QwHb972" role="3cqZAp">
+          <node concept="37vLTw" id="15j4QwHb973" role="3cqZAk">
+            <ref role="3cqZAo" node="15j4QwHb96H" resolve="result" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="15j4QwHb974" role="1B3o_S" />
+      <node concept="3uibUv" id="15j4QwHb975" role="3clF45">
         <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
       </node>
     </node>

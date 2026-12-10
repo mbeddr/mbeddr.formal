@@ -54,14 +54,21 @@
     <import index="4nm9" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.project(MPS.IDEA/)" />
     <import index="i51s" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.lang.smodel.generator.smodelAdapter(MPS.Core/)" />
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+    <import index="6e71" ref="r:a0154fd8-5b98-4555-9e7b-4d71515b1ca1(com.symo.sysmlv2.baselan.typesystem)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
-      <concept id="1215507671101" name="jetbrains.mps.lang.test.structure.NodeErrorCheckOperation" flags="ng" index="1TM$A" />
+      <concept id="1215507671101" name="jetbrains.mps.lang.test.structure.NodeErrorCheckOperation" flags="ng" index="1TM$A">
+        <child id="8489045168660938517" name="errorRef" index="3lydEf" />
+      </concept>
       <concept id="1215511704609" name="jetbrains.mps.lang.test.structure.NodeWarningCheckOperation" flags="ng" index="29bkU" />
       <concept id="1215603922101" name="jetbrains.mps.lang.test.structure.NodeOperationsContainer" flags="ng" index="7CXmI">
         <child id="1215604436604" name="nodeOperations" index="7EUXB" />
       </concept>
+      <concept id="7691029917083872157" name="jetbrains.mps.lang.test.structure.IRuleReference" flags="ngI" index="2u4UPC">
+        <reference id="8333855927540250453" name="declaration" index="39XzEq" />
+      </concept>
+      <concept id="4531408400484511853" name="jetbrains.mps.lang.test.structure.ReportErrorStatementReference" flags="ng" index="2PYRI3" />
       <concept id="1225467090849" name="jetbrains.mps.lang.test.structure.ProjectExpression" flags="nn" index="1jxXqW" />
       <concept id="1216913645126" name="jetbrains.mps.lang.test.structure.NodesTestCase" flags="lg" index="1lH9Xt">
         <property id="2616911529524314943" name="accessMode" index="3DII0k" />
@@ -68120,6 +68127,13 @@
                 <node concept="3xLA65" id="3ruyclnFtbs" role="lGtFl">
                   <property role="TrG5h" value="guardIntegerLiteralIsInvalidMember" />
                 </node>
+                <node concept="7CXmI" id="15j4QwH_zQ8" role="lGtFl">
+                  <node concept="1TM$A" id="15j4QwH_B6p" role="7EUXB">
+                    <node concept="2PYRI3" id="15j4QwH_B6q" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
+                    </node>
+                  </node>
+                </node>
               </node>
               <node concept="3xLA65" id="3ruyclnFtbt" role="lGtFl">
                 <property role="TrG5h" value="guardIntegerLiteralIsInvalidTransition" />
@@ -68192,6 +68206,13 @@
                 <node concept="3xLA65" id="3ruyclnFtdg" role="lGtFl">
                   <property role="TrG5h" value="guardDecimalLiteralIsInvalidMember" />
                 </node>
+                <node concept="7CXmI" id="15j4QwH_w_P" role="lGtFl">
+                  <node concept="1TM$A" id="15j4QwH_zQ6" role="7EUXB">
+                    <node concept="2PYRI3" id="15j4QwH_zQ7" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
+                    </node>
+                  </node>
+                </node>
               </node>
               <node concept="3xLA65" id="3ruyclnFtdh" role="lGtFl">
                 <property role="TrG5h" value="guardDecimalLiteralIsInvalidTransition" />
@@ -68263,6 +68284,13 @@
                 </node>
                 <node concept="3xLA65" id="3ruyclnFtf_" role="lGtFl">
                   <property role="TrG5h" value="guardStringLiteralIsInvalidMember" />
+                </node>
+                <node concept="7CXmI" id="15j4QwH_qZH" role="lGtFl">
+                  <node concept="1TM$A" id="15j4QwH_ufY" role="7EUXB">
+                    <node concept="2PYRI3" id="15j4QwH_ufZ" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
+                    </node>
+                  </node>
                 </node>
               </node>
               <node concept="3xLA65" id="3ruyclnFtfA" role="lGtFl">
