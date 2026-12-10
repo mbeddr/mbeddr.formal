@@ -2134,8 +2134,19 @@
             <node concept="2YIFZM" id="15j4QwH5bRc" role="2Oq$k0">
               <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
               <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-              <node concept="37vLTw" id="15j4QwH5bRd" role="37wK5m">
-                <ref role="3cqZAo" node="15j4QwH5bPX" resolve="content" />
+              <node concept="2OqwBi" id="6DJ7CKqxKxZ" role="37wK5m">
+                <node concept="37vLTw" id="6DJ7CKqywuQ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="15j4QwH5bPX" resolve="content" />
+                </node>
+                <node concept="liA8E" id="6DJ7CKqyxZN" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                  <node concept="Xl_RD" id="6DJ7CKqyxZO" role="37wK5m">
+                    <property role="Xl_RC" value=":&gt;&gt; " />
+                  </node>
+                  <node concept="Xl_RD" id="6DJ7CKqyxZP" role="37wK5m">
+                    <property role="Xl_RC" value="" />
+                  </node>
+                </node>
               </node>
               <node concept="37vLTw" id="15j4QwH5bRe" role="37wK5m">
                 <ref role="3cqZAo" node="15j4QwH5bR4" resolve="generated" />
@@ -2148,8 +2159,19 @@
           <node concept="2YIFZM" id="15j4QwH5bRg" role="1gVpfI">
             <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
             <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-            <node concept="37vLTw" id="15j4QwH5bRh" role="37wK5m">
-              <ref role="3cqZAo" node="15j4QwH5bPX" resolve="content" />
+            <node concept="2OqwBi" id="6DJ7CKqxM2k" role="37wK5m">
+              <node concept="37vLTw" id="6DJ7CKqywuP" role="2Oq$k0">
+                <ref role="3cqZAo" node="15j4QwH5bPX" resolve="content" />
+              </node>
+              <node concept="liA8E" id="6DJ7CKqyy1V" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
+                <node concept="Xl_RD" id="6DJ7CKqyy1W" role="37wK5m">
+                  <property role="Xl_RC" value=":&gt;&gt; " />
+                </node>
+                <node concept="Xl_RD" id="6DJ7CKqyy1X" role="37wK5m">
+                  <property role="Xl_RC" value="" />
+                </node>
+              </node>
             </node>
             <node concept="37vLTw" id="15j4QwH5bRi" role="37wK5m">
               <ref role="3cqZAo" node="15j4QwH5bR4" resolve="generated" />
@@ -5967,7 +5989,7 @@
               <ref role="3cqZAo" node="15j4QwH5bTW" resolve="content" />
             </node>
             <node concept="Xl_RD" id="15j4QwH5bUD" role="37vLTx">
-              <property role="Xl_RC" value="        (gadget.port.a, Q::FAILED),\n" />
+              <property role="Xl_RC" value="        (gadget.socket.a, Q::FAILED),\n" />
             </node>
           </node>
         </node>
@@ -5977,7 +5999,7 @@
               <ref role="3cqZAo" node="15j4QwH5bTW" resolve="content" />
             </node>
             <node concept="Xl_RD" id="15j4QwH5bUH" role="37vLTx">
-              <property role="Xl_RC" value="        gadget.port.b\n" />
+              <property role="Xl_RC" value="        gadget.socket.b\n" />
             </node>
           </node>
         </node>
