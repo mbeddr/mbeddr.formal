@@ -4759,25 +4759,38 @@
               <node concept="37vLTw" id="3$z5ynR0jG3" role="37wK5m">
                 <ref role="3cqZAo" node="7PctyxTmEoL" resolve="specPart" />
               </node>
-              <node concept="22lmx$" id="4K3gUKHr_mz" role="37wK5m">
-                <node concept="2OqwBi" id="4K3gUKHr_n8" role="3uHU7B">
-                  <node concept="Xl_RD" id="4K3gUKHr_m_" role="2Oq$k0">
-                    <property role="Xl_RC" value="part usage" />
+              <node concept="22lmx$" id="15j4QwIxamy" role="37wK5m">
+                <node concept="22lmx$" id="15j4QwIxamz" role="3uHU7B">
+                  <node concept="2OqwBi" id="15j4QwIxanj" role="3uHU7B">
+                    <node concept="Xl_RD" id="15j4QwIxam_" role="2Oq$k0">
+                      <property role="Xl_RC" value="part usage" />
+                    </node>
+                    <node concept="liA8E" id="15j4QwIxank" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="37vLTw" id="15j4QwIxanl" role="37wK5m">
+                        <ref role="3cqZAo" node="7PctyxTmEoN" resolve="what" />
+                      </node>
+                    </node>
                   </node>
-                  <node concept="liA8E" id="4K3gUKHr_n9" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-                    <node concept="37vLTw" id="4K3gUKHr_na" role="37wK5m">
-                      <ref role="3cqZAo" node="7PctyxTmEoN" resolve="what" />
+                  <node concept="2OqwBi" id="15j4QwIxan$" role="3uHU7w">
+                    <node concept="Xl_RD" id="15j4QwIxamC" role="2Oq$k0">
+                      <property role="Xl_RC" value="behavior usage" />
+                    </node>
+                    <node concept="liA8E" id="15j4QwIxan_" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="37vLTw" id="15j4QwIxanA" role="37wK5m">
+                        <ref role="3cqZAo" node="7PctyxTmEoN" resolve="what" />
+                      </node>
                     </node>
                   </node>
                 </node>
-                <node concept="2OqwBi" id="4K3gUKHr_np" role="3uHU7w">
-                  <node concept="Xl_RD" id="4K3gUKHr_mC" role="2Oq$k0">
-                    <property role="Xl_RC" value="behavior usage" />
+                <node concept="2OqwBi" id="15j4QwIxanP" role="3uHU7w">
+                  <node concept="Xl_RD" id="15j4QwIxamF" role="2Oq$k0">
+                    <property role="Xl_RC" value="item usage" />
                   </node>
-                  <node concept="liA8E" id="4K3gUKHr_nq" role="2OqNvi">
+                  <node concept="liA8E" id="15j4QwIxanQ" role="2OqNvi">
                     <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-                    <node concept="37vLTw" id="4K3gUKHr_nr" role="37wK5m">
+                    <node concept="37vLTw" id="15j4QwIxanR" role="37wK5m">
                       <ref role="3cqZAo" node="7PctyxTmEoN" resolve="what" />
                     </node>
                   </node>
@@ -27731,6 +27744,66 @@
                     <node concept="37vLTw" id="1WalqIPytXc" role="37wK5m">
                       <ref role="3cqZAo" node="7PctyxTtGc0" resolve="redefinedName" />
                     </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="15j4QwI1xIm" role="3cqZAp">
+          <node concept="2YIFZM" id="15j4QwI1xIn" role="1DdaDG">
+            <ref role="37wK5l" node="3$z5ynQZTnP" resolve="extractReferenceSubsettingNames" />
+            <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+            <node concept="37vLTw" id="15j4QwI1xIo" role="37wK5m">
+              <ref role="3cqZAo" node="7PctyxTtG8l" resolve="specPart" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="15j4QwI1xIp" role="1Duv9x">
+            <property role="TrG5h" value="redefinedName" />
+            <node concept="17QB3L" id="15j4QwI1xIq" role="1tU5fm" />
+          </node>
+          <node concept="3clFbS" id="15j4QwI1xIr" role="2LFqv$">
+            <node concept="3clFbJ" id="15j4QwI1xIs" role="3cqZAp">
+              <node concept="2OqwBi" id="15j4QwI1xIt" role="3clFbw">
+                <node concept="2OqwBi" id="15j4QwI1xIu" role="2Oq$k0">
+                  <node concept="37vLTw" id="15j4QwI1xIv" role="2Oq$k0">
+                    <ref role="3cqZAo" node="7PctyxTtGaq" resolve="iu" />
+                  </node>
+                  <node concept="3TrEf2" id="15j4QwI1xIw" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:3$z5ynQZkHY" resolve="references" />
+                  </node>
+                </node>
+                <node concept="3x8VRR" id="15j4QwI1xIx" role="2OqNvi" />
+              </node>
+              <node concept="3clFbS" id="15j4QwI1xIy" role="3clFbx">
+                <node concept="YS8fn" id="15j4QwI1xIz" role="3cqZAp">
+                  <node concept="2ShNRf" id="15j4QwI1xI$" role="YScLw">
+                    <node concept="1pGfFk" id="15j4QwI1xI_" role="2ShVmc">
+                      <property role="373rjd" value="true" />
+                      <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                      <node concept="Xl_RD" id="15j4QwI1xIA" role="37wK5m">
+                        <property role="Xl_RC" value="Unsupported SysML v2 construct: more than one reference subsetting (::&gt;) on one feature" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="15j4QwI1xIB" role="3cqZAp">
+              <node concept="37vLTI" id="15j4QwI1xIC" role="3clFbG">
+                <node concept="2OqwBi" id="15j4QwI1xID" role="37vLTJ">
+                  <node concept="37vLTw" id="15j4QwI1xIE" role="2Oq$k0">
+                    <ref role="3cqZAo" node="7PctyxTtGaq" resolve="iu" />
+                  </node>
+                  <node concept="3TrEf2" id="15j4QwI1xIF" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:3$z5ynQZkHY" resolve="references" />
+                  </node>
+                </node>
+                <node concept="2YIFZM" id="15j4QwI1xIG" role="37vLTx">
+                  <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                  <ref role="37wK5l" node="1WalqIPxUm5" resolve="newFeatureRef" />
+                  <node concept="37vLTw" id="15j4QwI1xIH" role="37wK5m">
+                    <ref role="3cqZAo" node="15j4QwI1xIp" resolve="redefinedName" />
                   </node>
                 </node>
               </node>
