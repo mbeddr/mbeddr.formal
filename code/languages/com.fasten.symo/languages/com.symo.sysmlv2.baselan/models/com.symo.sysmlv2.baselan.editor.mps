@@ -6358,6 +6358,11 @@
         <ref role="1NtTu8" to="5rf1:fNDJb6KWD1" resolve="isReference" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="82rUnGUA08" role="3EZMnx">
+        <property role="ZjSer" value="render" />
+        <ref role="1NtTu8" to="5rf1:82rUnGU_BV" resolve="isRender" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="3WfSgMNgLTQ" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>

@@ -5,6 +5,17 @@ per [ADR 0005](../../../../../docs/adr/0005-localize-project-specific-knowledge-
 general MPS/MCP-tool gotchas stay in the root `docs/agents/mps-gotchas.md`; this file is for
 investigations specific to this project's own domain and generator pipeline).
 
+## Editor: short `render x;` form displays as `render rendering ;` (opened 2026-12-11)
+
+The model, importer and textgen support `render <ref>;` (`isRender` + `references`, no name), but the
+`SysMLv2RenderingUsage` editor has no cell for `references` and always shows the `rendering` keyword and name.
+Intended fix: show `::> <references>` and hide the `rendering` keyword and name when
+`isRender && references != null && name == null` (rendering conditions on the existing cells are fine).
+Blocked: any extra cell with a RefNode makes the language Make fail with "code too large for try statement" in
+`GrammarActionsDescriptor.doGetSideTransformActions` (64KB limit; see `docs/agents/mps-gotchas.md`).
+Options: free budget by dropping or merging grammar cells (`default`, `:=`, value cell) in this editor or others,
+or split the generated grammar actions. Sandbox example: `_620_view_rendering`.
+
 ## Current test status (2026-11-21) — read this before trusting a count below
 
 **Timing extension validation, 2026-11-29 (ADR 0036):** all 26 new tests pass

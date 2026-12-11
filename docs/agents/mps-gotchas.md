@@ -12,6 +12,14 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## "code too large for try statement" in `GrammarActionsDescriptor` when adding editor cells (2026-12-11)
+
+In `com.symo.sysmlv2.baselan`, the generated `GrammarActionsDescriptor.doGetSideTransformActions` is at Java's 64KB
+method limit. Adding any further cell containing a RefNode to the `SysMLv2RenderingUsage` editor (OptionalCell,
+plain collection, or a separate editor component, which is inlined) fails the language Make. Rendering conditions
+on existing cells are fine. Workarounds: drop or merge existing grammar cells to free budget, or split the grammar
+actions. Hence the short `render x;` form still displays as `render rendering ;` in the editor (textgen is correct).
+
 ## A `canBeParent` violation is reported on the parent, not on the rejected child (2026-12-06)
 
 When a `canBeParent` constraint rejects a child, model checking reports

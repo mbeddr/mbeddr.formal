@@ -1632,6 +1632,11 @@
     <property role="R4oN_" value="SysML v2 RenderingUsage (8.3.26)" />
     <property role="34LRSv" value="rendering" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+    <node concept="1TJgyi" id="82rUnGU_BV" role="1TKVEl">
+      <property role="IQ2nx" value="144800896464345595" />
+      <property role="TrG5h" value="isRender" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLRz">
     <property role="EcuMT" value="4544097993703497187" />

@@ -60,7 +60,9 @@
       </concept>
       <concept id="4544097993703497189" name="com.symo.sysmlv2.baselan.structure.SysMLv2EventOccurrenceUsage" flags="ng" index="2cjfND" />
       <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
-      <concept id="4544097993703497186" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingUsage" flags="ng" index="2cjfNI" />
+      <concept id="4544097993703497186" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingUsage" flags="ng" index="2cjfNI">
+        <property id="144800896464345595" name="isRender" index="3IU3pu" />
+      </concept>
       <concept id="1075022740044631124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConditionalExpression" flags="ng" index="2fefcC">
         <child id="1075022740044631138" name="thenValue" index="2fefcu" />
         <child id="1075022740044631131" name="condition" index="2fefcB" />
@@ -12446,6 +12448,58 @@
                 <node concept="AsIwU" id="82rUnEdD_s" role="AsIwY">
                   <ref role="AsIwW" node="82rUnEdDy$" resolve="audit" />
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="82rUnHyQH6">
+    <property role="TrG5h" value="_620_view_rendering" />
+    <node concept="3Z9vzX" id="82rUnHyQH7" role="2h0jOs">
+      <property role="TrG5h" value="ViewRendering" />
+      <node concept="3ZUotO" id="82rUnHyQH8" role="3Z9vGx">
+        <property role="TrG5h" value="Sensor" />
+      </node>
+      <node concept="2cjfNI" id="82rUnHyQH9" role="3Z9vGx">
+        <property role="TrG5h" value="treeStyle" />
+      </node>
+      <node concept="2cjfNI" id="82rUnHyQHa" role="3Z9vGx">
+        <property role="TrG5h" value="tableStyle" />
+      </node>
+      <node concept="66VRG" id="82rUnHyQHb" role="3Z9vGx">
+        <property role="TrG5h" value="SensorOverview" />
+        <node concept="2cjfNI" id="82rUnHyQHc" role="3w00ZY">
+          <property role="3IU3pu" value="true" />
+          <node concept="fooMJ" id="82rUnHyQHd" role="3fR_Pr">
+            <node concept="AsIwX" id="82rUnHyQHh" role="fooMH">
+              <node concept="AsIwU" id="82rUnHyQIX" role="AsIwY">
+                <ref role="AsIwW" node="82rUnHyQH9" resolve="treeStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNI" id="82rUnHyQHi" role="3w00ZY">
+          <property role="TrG5h" value="inlineStyle" />
+          <property role="3IU3pu" value="true" />
+        </node>
+      </node>
+      <node concept="2cjfNH" id="82rUnHyQHj" role="3Z9vGx">
+        <property role="TrG5h" value="overview" />
+        <node concept="35c6Ng" id="82rUnHyQHk" role="SPUDp">
+          <node concept="AsIwX" id="82rUnHyQHl" role="2_tBl3">
+            <node concept="AsIwU" id="82rUnHyQIY" role="AsIwY">
+              <ref role="AsIwW" node="82rUnHyQHb" resolve="SensorOverview" />
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNI" id="82rUnHyQHm" role="8GFem">
+          <property role="3IU3pu" value="true" />
+          <node concept="fooMJ" id="82rUnHyQHn" role="3fR_Pr">
+            <node concept="AsIwX" id="82rUnHyQHr" role="fooMH">
+              <node concept="AsIwU" id="82rUnHyQIZ" role="AsIwY">
+                <ref role="AsIwW" node="82rUnHyQHa" resolve="tableStyle" />
               </node>
             </node>
           </node>
