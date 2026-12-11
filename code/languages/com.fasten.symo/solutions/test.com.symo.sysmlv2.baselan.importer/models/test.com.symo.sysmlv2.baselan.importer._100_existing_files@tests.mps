@@ -9122,6 +9122,114 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="82rUnDwarZ" role="1SL9yI">
+      <property role="TrG5h" value="testAnonymousSubjectInConcern" />
+      <node concept="3cqZAl" id="82rUnDwas0" role="3clF45" />
+      <node concept="3clFbS" id="82rUnDwas1" role="3clF47">
+        <node concept="3cpWs8" id="82rUnDwas2" role="3cqZAp">
+          <node concept="3cpWsn" id="82rUnDwas3" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="82rUnDwas4" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDwas5" role="3cqZAp">
+          <node concept="37vLTI" id="82rUnDwas6" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDwas7" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDwas8" role="37vLTx">
+              <property role="Xl_RC" value="package Garage {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDwas9" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDwasa" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDwasb" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDwasc" role="37vLTx">
+              <property role="Xl_RC" value="  concern gadgetConcern {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDwasd" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDwase" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDwasf" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDwasg" role="37vLTx">
+              <property role="Xl_RC" value="    subject;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDwash" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDwasi" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDwasj" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDwask" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDwasp" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDwasq" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDwasr" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDwass" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="82rUnDwast" role="3cqZAp">
+          <node concept="3cpWsn" id="82rUnDwasu" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <property role="2Lvdk3" value="generated" />
+            <node concept="2YIFZM" id="82rUnDwasv" role="33vP2m">
+              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <node concept="37vLTw" id="82rUnDwasw" role="37wK5m">
+                <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="82rUnDwasx" role="37wK5m">
+                <property role="Xl_RC" value="TestAnonymousSubjectInConcern" />
+              </node>
+              <node concept="1jxXqW" id="82rUnDwasy" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="82rUnDwasz" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="1gVbGN" id="82rUnDwas$" role="3cqZAp">
+          <node concept="2OqwBi" id="82rUnDwas_" role="1gVkn0">
+            <node concept="2YIFZM" id="82rUnDwasA" role="2Oq$k0">
+              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <node concept="37vLTw" id="82rUnDwasB" role="37wK5m">
+                <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="82rUnDwasC" role="37wK5m">
+                <ref role="3cqZAo" node="82rUnDwasu" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="82rUnDwasD" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="82rUnDwasE" role="1gVpfI">
+            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+            <node concept="37vLTw" id="82rUnDwasF" role="37wK5m">
+              <ref role="3cqZAo" node="82rUnDwas3" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="82rUnDwasG" role="37wK5m">
+              <ref role="3cqZAo" node="82rUnDwasu" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="3$z5ynYuhwA">
     <property role="TrG5h" value="_090_OccurrencesGapsTest" />
@@ -17257,6 +17365,124 @@
             </node>
             <node concept="37vLTw" id="15j4QwGJ0Z2" role="37wK5m">
               <ref role="3cqZAo" node="15j4QwGJ0YO" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="82rUnDw9Ce" role="1SL9yI">
+      <property role="TrG5h" value="testPrefixedPortReferenceSubsetting" />
+      <node concept="3cqZAl" id="82rUnDw9Cf" role="3clF45" />
+      <node concept="3clFbS" id="82rUnDw9Cg" role="3clF47">
+        <node concept="3cpWs8" id="82rUnDw9Ch" role="3cqZAp">
+          <node concept="3cpWsn" id="82rUnDw9Ci" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <property role="2Lvdk3" value="content" />
+            <node concept="17QB3L" id="82rUnDw9Cj" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDw9Ck" role="3cqZAp">
+          <node concept="37vLTI" id="82rUnDw9Cl" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDw9Cm" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDw9Cn" role="37vLTx">
+              <property role="Xl_RC" value="package Garage {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDw9Co" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDw9Cp" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDw9Cq" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDw9Cr" role="37vLTx">
+              <property role="Xl_RC" value="  metadata def audit {}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDw9Cs" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDw9Ct" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDw9Cu" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDw9Cv" role="37vLTx">
+              <property role="Xl_RC" value="  part def Unit {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDw9Cw" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDw9Cx" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDw9Cy" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDw9Cz" role="37vLTx">
+              <property role="Xl_RC" value="    ref #audit port ::&gt; gate.gp_id;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDw9C$" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDw9C_" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDw9CA" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDw9CB" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="82rUnDw9CC" role="3cqZAp">
+          <node concept="d57v9" id="82rUnDw9CD" role="3clFbG">
+            <node concept="37vLTw" id="82rUnDw9CE" role="37vLTJ">
+              <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="82rUnDw9CF" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="82rUnDw9CG" role="3cqZAp">
+          <node concept="3cpWsn" id="82rUnDw9CH" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <property role="2Lvdk3" value="generated" />
+            <node concept="2YIFZM" id="82rUnDw9CI" role="33vP2m">
+              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <node concept="37vLTw" id="82rUnDw9CJ" role="37wK5m">
+                <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="82rUnDw9CK" role="37wK5m">
+                <property role="Xl_RC" value="TestPrefixedPortReferenceSubsetting" />
+              </node>
+              <node concept="1jxXqW" id="82rUnDw9CL" role="37wK5m" />
+            </node>
+            <node concept="17QB3L" id="82rUnDw9CM" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="1gVbGN" id="82rUnDw9CN" role="3cqZAp">
+          <node concept="2OqwBi" id="82rUnDw9CO" role="1gVkn0">
+            <node concept="2YIFZM" id="82rUnDw9CP" role="2Oq$k0">
+              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <node concept="37vLTw" id="82rUnDw9CQ" role="37wK5m">
+                <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="82rUnDw9CR" role="37wK5m">
+                <ref role="3cqZAo" node="82rUnDw9CH" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="82rUnDw9CS" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="82rUnDw9CT" role="1gVpfI">
+            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+            <node concept="37vLTw" id="82rUnDw9CU" role="37wK5m">
+              <ref role="3cqZAo" node="82rUnDw9Ci" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="82rUnDw9CV" role="37wK5m">
+              <ref role="3cqZAo" node="82rUnDw9CH" resolve="generated" />
             </node>
           </node>
         </node>
