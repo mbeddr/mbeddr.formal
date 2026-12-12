@@ -16,6 +16,59 @@ No longer blocked (2026-12-12): the grammar-cells fix for the 64KB "code too lar
 already added grammar cells with RefNodes without hitting it. Implement the editor change in the purist form
 (plain optional grammar cells, no budget workarounds). Sandbox example: `_620_view_rendering`.
 
+## Effective names in redefinition segments and completion (done 2026-12-12)
+
+Found in the tutorial (Part B, lesson 03): `end requirement batteryEnd : BatteryEnergyCapability :>  ;`
+showed an empty segment for an unnamed `:>> x` redefinition, and typing `x` into the segment did not resolve.
+Fix: the segment text (`QualifiedNameSegmentText`), the `NamespaceInheritance.scope` ListScope and the
+`getMatchingText`/`getVisibleMatchingText` overrides of `SysMLv2BodiedUsage`, `SysMLv2PortUsage` and
+`SysMLv2ItemUsage` all use `NamespaceInheritance.memberName` (own name, else the redefined feature's
+effective name). `SysMLv2PartUsage` already went through `ISysMLv2FeatureOwner.getNestedNameInContext`,
+so `_108` (parts) never failed under mutation; `_109_Segment_ResolveRequirementByEffectiveName`
+covers the BodiedUsage path and fails with the raw-name override.
+Side effects: the derived/constant cells added to the PartUsage/PortUsage/RenderingUsage editors shifted
+generated cell ids, so the caret annotations of `_093`, `_120`, `_719`–`_723`, `_726`, `_728` were
+re-anchored by keyword. `SysMLv2PartUsage_PortionKindContribution` used the grammar-cells `Before`
+location; it now uses a LEFT side transform like its siblings (`_093` green again).
+Open: the importer smoke suite run once after this showed 3 `IllegalModelAccessError` failures in
+`_660_TransitionGuardContracts` (read outside a read action in generated `getNodeById`, unrelated to
+these changes); the rerun froze MPS on the Wayland clipboard deadlock (see mps-gotchas, 2026-11-13).
+
+## Fidelity audit F2/F3/F5/F6/F8: placement and prefix checks (done 2026-12-12)
+
+Fixed from the `sysmlv2-fidelity-auditor` report of 2026-12-12 (medium and medium-low findings):
+
+- **F2:** action nodes (`ISysMLv2ActionBodyItem`: send, accept, assign, if, loops, terminate, control nodes,
+  `first`) are placed only under an action usage or definition (`ISysMLv2ActionBodyItem_Constraints.canBeChild`,
+  8.2.2.17 ActionBodyItem, `validateControlNodeOwningType`).
+- **F3:** `render` only in a view definition or usage, and at most once per view
+  (`check_SysMLv2RenderingUsage_render`, 8.3.26).
+- **F5:** port definitions and usages own only referential usages besides ports
+  (`check_ISysMLv2Usage_referentialInPort`, 8.3.12.4/.6). Enumeration bodies admit only annotations and
+  enumerated values (`SysMLv2EnumerationDefinition_Constraints.canBeParent`, 8.2.2.8). A usage owned by an
+  attribute definition or usage is referential by spec Note 1 (8.2.2.6.2), so the old `_030_PartUsagePlacement`
+  error expectation for a part in an attribute definition became a positive case.
+- **F6:** the subject is the first input parameter: no actor, stakeholder or `in`/`inout` parameter before it
+  (`check_ISysMLv2SubjectMembership_firstParameter`, 8.3.21/8.3.22).
+- **F8:** `abstract`/`variation` exclude each other; an `end` usage takes no direction, `ref`, `derived`,
+  `abstract`, `variation` or `constant`; `render` takes only a visibility (`check_ISysMLv2Type_exclusivePrefixes`).
+  This caught `end ref requirement` fixtures in `_510`, importer `_188` and tutorial B03; they now read
+  `end requirement`, as the grammar and the standard library write it. The sandbox view `SensorOverview` with
+  two renders was split.
+
+Test: `_030_checking_rules/_550_PlacementAndPrefixChecks` (12 error expectations plus clean cases), mutation-checked
+by disabling all six rules at once: exactly the 12 expectations failed.
+
+Gaps found on the way, fixed afterwards: the PartUsage, PortUsage and RenderingUsage editors and textgens lacked
+`derived`/`constant`, and the RenderingUsage editor lacked `individual`/portion. All three editors now follow the
+ItemUsage prefix order (visibility, variant, end, endFeature, direction, derived, abstract, variation, constant, ref,
+`SysMLv2OccurrenceUsage_IndividualAndPortion`, prefix metadata); the PartUsage editor's own individual/portion cells
+were replaced by that component. The importer used to reject `derived`/`constant` on these three usages; it now imports
+them (`allowsFeatureFlags` lists part/port/rendering, `applyPartUsageFlags` sets the flags, the port import calls
+`extractAbstractFor`). Test: `_420_UsageFeaturePrefixTest.testDerivedAndConstantOnPartPortRendering` (round trip),
+mutation-checked on all three `derived` textgen lines; rejection matrix case 33 retargeted to `derived abstract action`,
+which is still rejected.
+
 ## Abstract/variation prefixes on action and control nodes (opened 2026-12-12)
 
 Found while fixing audit F1 (variation/variant on every definition and usage). The importer, editor and textgen
@@ -1525,7 +1578,8 @@ Editors written before this rule are not checked. Known gaps found while adding 
   and `ref`, which the spec's objective syntax does not have. (The missing value cells were added to
   requirement and objective usage in step 15.)
 - `isDerived`, `isConstant` and `declaredShortName` have no cell in several usage editors (seen in
-  `SysMLv2ReferenceUsage`, `SysMLv2PartUsage`); check all usages and definitions.
+  `SysMLv2ReferenceUsage`); check all usages and definitions. (Part, port and rendering usage got
+  `derived`/`constant` on 2026-12-12.)
 - ~~`SysMLv2ReturnParameter` has no cell for direction, `isAbstract`, `isEnd`, `isDefaultValue`,
   `isInitialValue`.~~ Obsolete: the concept was removed on 2026-12-03 (ADR 0047). A return now wraps an
   ordinary usage, which uses its own editor.

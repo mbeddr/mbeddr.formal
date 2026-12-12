@@ -126,6 +126,7 @@
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
       <concept id="6353433212885160000" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingDefinition" flags="ng" index="66VQo" />
       <concept id="6353433212885160006" name="com.symo.sysmlv2.baselan.structure.SysMLv2AllocationDefinition" flags="ng" index="66VQu" />
+      <concept id="6353433212885159939" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementDefinition" flags="ng" index="66VRr" />
       <concept id="6353433212885159988" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewDefinition" flags="ng" index="66VRG" />
       <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
@@ -2114,7 +2115,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2QlAH5" id="3MUZSeFZHnZ" role="3w00ZY">
             <node concept="LIFWc" id="3MUZSeFZHoa" role="lGtFl">
-              <property role="LIFWd" value="Constant_yj3wp4_a0t0a" />
+              <property role="LIFWd" value="Constant_yj3wp4_a0v0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -5613,7 +5614,7 @@
           <node concept="8GF0z" id="VFfRM9Omfs" role="8GFem">
             <property role="TrG5h" value="engine" />
             <node concept="LIFWc" id="VFfRM9Omft" role="lGtFl">
-              <property role="LIFWd" value="Constant_bu76z7_m0a" />
+              <property role="LIFWd" value="Constant_bu76z7_n0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -12439,7 +12440,7 @@
         <node concept="oh8db" id="VFfRM5PgkG" role="2h0jOs">
           <property role="TrG5h" value="delivery" />
           <node concept="LIFWc" id="VFfRM5PgkH" role="lGtFl">
-            <property role="LIFWd" value="Constant_q7dh03_e0a" />
+            <property role="LIFWd" value="Constant_q7dh03_f0a" />
             <property role="LIFWa" value="0" />
             <property role="OXtK3" value="true" />
             <property role="p6zMq" value="0" />
@@ -12481,7 +12482,7 @@
         <node concept="5yUm7" id="VFfRM5PgkW" role="2h0jOs">
           <property role="TrG5h" value="delivery" />
           <node concept="LIFWc" id="VFfRM5PgkX" role="lGtFl">
-            <property role="LIFWd" value="Constant_9y6173_l0a" />
+            <property role="LIFWd" value="Constant_9y6173_n0a" />
             <property role="LIFWa" value="0" />
             <property role="OXtK3" value="true" />
             <property role="p6zMq" value="0" />
@@ -12547,7 +12548,7 @@
           <node concept="5yUm7" id="VFfRM7U9rn" role="8GFem">
             <property role="TrG5h" value="delivery" />
             <node concept="LIFWc" id="VFfRM7U9ro" role="lGtFl">
-              <property role="LIFWd" value="Constant_9y6173_l0a" />
+              <property role="LIFWd" value="Constant_9y6173_n0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -12595,7 +12596,7 @@
           <node concept="5yUm7" id="VFfRM7U9rs" role="8GFem">
             <property role="TrG5h" value="delivery" />
             <node concept="LIFWc" id="VFfRM7U9rt" role="lGtFl">
-              <property role="LIFWd" value="Constant_9y6173_l0a" />
+              <property role="LIFWd" value="Constant_9y6173_n0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -12642,7 +12643,7 @@
           <node concept="8EhU9" id="VFfRMaHfqm" role="3w00ZY">
             <property role="TrG5h" value="readings" />
             <node concept="LIFWc" id="VFfRMaHfqn" role="lGtFl">
-              <property role="LIFWd" value="Constant_mg3szj_y0a1a" />
+              <property role="LIFWd" value="Constant_mg3szj_z0a2a0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
               <property role="p6zMs" value="0" />
@@ -12778,7 +12779,7 @@
           <node concept="8GF0z" id="VFfRMaHfr0" role="3w00ZY">
             <property role="TrG5h" value="readings" />
             <node concept="LIFWc" id="VFfRMaHfr1" role="lGtFl">
-              <property role="LIFWd" value="Constant_bu76z7_fb0a" />
+              <property role="LIFWd" value="Constant_bu76z7_gb0a" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
               <property role="p6zMs" value="0" />
@@ -12884,7 +12885,7 @@
           <node concept="SPUEH" id="VFfRMbhSgO" role="3w00ZY">
             <property role="TrG5h" value="missionEnd" />
             <node concept="LIFWc" id="VFfRMbhSgP" role="lGtFl">
-              <property role="LIFWd" value="Constant_7nxr0z_g0a" />
+              <property role="LIFWd" value="Constant_7nxr0z_i0a" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
               <property role="p6zMs" value="0" />
@@ -13382,6 +13383,196 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="ghNkfbIf_c">
+    <property role="TrG5h" value="_108_Segment_ResolveByEffectiveName" />
+    <property role="3YCmrE" value="typing a name into a subsetting segment resolves an unnamed redefining feature by its effective (inherited) name" />
+    <node concept="1qefOq" id="ghNkfbIf_d" role="25YQCW">
+      <node concept="2h0jOr" id="ghNkfbIL6O" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3ZUotO" id="ghNkfbIL6P" role="2h0jOs">
+          <property role="TrG5h" value="EffBase" />
+          <node concept="8GF0z" id="ghNkfbIL6Q" role="3w00ZY">
+            <property role="TrG5h" value="effSlot" />
+          </node>
+        </node>
+        <node concept="3ZUotO" id="ghNkfbIL6R" role="2h0jOs">
+          <property role="TrG5h" value="EffDerived" />
+          <node concept="35c6Ng" id="ghNkfbIL6S" role="66U85">
+            <node concept="AsIwX" id="ghNkfbIL6U" role="2_tBl3">
+              <node concept="AsIwU" id="ghNkfbIL6V" role="AsIwY">
+                <ref role="AsIwW" node="ghNkfbIL6P" resolve="EffBase" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="ghNkfbIL6W" role="3w00ZY">
+            <node concept="fooMJ" id="ghNkfbIL6X" role="3wdj9d">
+              <node concept="AsIwX" id="ghNkfbIL71" role="fooMH">
+                <node concept="AsIwU" id="ghNkfbIL72" role="AsIwY">
+                  <ref role="AsIwW" node="ghNkfbIL6Q" resolve="effSlot" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="ghNkfbIL73" role="3w00ZY">
+            <property role="TrG5h" value="effUser" />
+            <node concept="fooMJ" id="ghNkfbIL74" role="3wdj9c">
+              <node concept="AsIwX" id="ghNkfbIL78" role="fooMH">
+                <node concept="AsIwU" id="ghNkfbIL79" role="AsIwY">
+                  <node concept="LIFWc" id="ghNkfbIL7a" role="lGtFl">
+                    <property role="LIFWd" value="empty_target" />
+                    <property role="ZRATv" value="true" />
+                    <property role="OXtK3" value="true" />
+                    <property role="p6zMq" value="0" />
+                    <property role="p6zMs" value="0" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="ghNkfbIf_o" role="25YQFr">
+      <node concept="2h0jOr" id="ghNkfbJiIY" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3ZUotO" id="ghNkfbJiIZ" role="2h0jOs">
+          <property role="TrG5h" value="EffBase" />
+          <node concept="8GF0z" id="ghNkfbJiJ0" role="3w00ZY">
+            <property role="TrG5h" value="effSlot" />
+          </node>
+        </node>
+        <node concept="3ZUotO" id="ghNkfbJiJ1" role="2h0jOs">
+          <property role="TrG5h" value="EffDerived" />
+          <node concept="35c6Ng" id="ghNkfbJiJ2" role="66U85">
+            <node concept="AsIwX" id="ghNkfbJiJ4" role="2_tBl3">
+              <node concept="AsIwU" id="ghNkfbJiJ5" role="AsIwY">
+                <ref role="AsIwW" node="ghNkfbJiIZ" resolve="EffBase" />
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="ghNkfbJiJ6" role="3w00ZY">
+            <node concept="fooMJ" id="ghNkfbJiJ7" role="3wdj9d">
+              <node concept="AsIwX" id="ghNkfbJiJb" role="fooMH">
+                <node concept="AsIwU" id="ghNkfbJiJc" role="AsIwY">
+                  <ref role="AsIwW" node="ghNkfbJiJ0" resolve="effSlot" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8GF0z" id="ghNkfbJiJd" role="3w00ZY">
+            <property role="TrG5h" value="effUser" />
+            <node concept="fooMJ" id="ghNkfbJiJe" role="3wdj9c">
+              <node concept="AsIwX" id="ghNkfbJiJi" role="fooMH">
+                <node concept="AsIwU" id="ghNkfbJiJj" role="AsIwY">
+                  <ref role="AsIwW" node="ghNkfbJiJ6" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="ghNkfbIf_y" role="LjaKd">
+      <node concept="2TK7Tu" id="ghNkfbIf_z" role="3cqZAp">
+        <property role="2TTd_B" value="effSlot" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="ghNkfe_7VF">
+    <property role="TrG5h" value="_109_Segment_ResolveRequirementByEffectiveName" />
+    <property role="3YCmrE" value="as _108 for requirement usages, whose completion matching text comes from the bodied-usage behavior: typing the effective name resolves an unnamed redefining requirement (tutorial batteryEnd :&gt; case)" />
+    <node concept="1qefOq" id="ghNkfe_7VG" role="25YQCW">
+      <node concept="2h0jOr" id="ghNkfe_7Y4" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="66VRr" id="ghNkfe_7Y5" role="2h0jOs">
+          <property role="TrG5h" value="EffBase" />
+          <node concept="SPUEH" id="ghNkfe_7Y6" role="66U86">
+            <property role="TrG5h" value="effSlot" />
+          </node>
+        </node>
+        <node concept="66VRr" id="ghNkfe_7Y7" role="2h0jOs">
+          <property role="TrG5h" value="EffDerived" />
+          <node concept="SPUEH" id="ghNkfe_7Y8" role="66U86">
+            <node concept="fooMJ" id="ghNkfe_7Y9" role="3wdj9d">
+              <node concept="AsIwX" id="ghNkfe_7Yd" role="fooMH">
+                <node concept="AsIwU" id="ghNkfe_7Ye" role="AsIwY">
+                  <ref role="AsIwW" node="ghNkfe_7Y6" resolve="effSlot" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="SPUEH" id="ghNkfe_7Yf" role="66U86">
+            <property role="TrG5h" value="effUser" />
+            <node concept="fooMJ" id="ghNkfe_7Yg" role="3wdj9c">
+              <node concept="AsIwX" id="ghNkfe_7Yk" role="fooMH">
+                <node concept="AsIwU" id="ghNkfe_7Yl" role="AsIwY">
+                  <node concept="LIFWc" id="ghNkfe_7Ym" role="lGtFl">
+                    <property role="LIFWd" value="empty_target" />
+                    <property role="ZRATv" value="true" />
+                    <property role="OXtK3" value="true" />
+                    <property role="p6zMq" value="0" />
+                    <property role="p6zMs" value="0" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="ghNkfe_7Yn" role="66U85">
+            <node concept="AsIwX" id="ghNkfe_7Yp" role="2_tBl3">
+              <node concept="AsIwU" id="ghNkfe_7Yq" role="AsIwY">
+                <ref role="AsIwW" node="ghNkfe_7Y5" resolve="EffBase" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="ghNkfe_7VX" role="25YQFr">
+      <node concept="2h0jOr" id="ghNkfe_7Yr" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="66VRr" id="ghNkfe_7Ys" role="2h0jOs">
+          <property role="TrG5h" value="EffBase" />
+          <node concept="SPUEH" id="ghNkfe_7Yt" role="66U86">
+            <property role="TrG5h" value="effSlot" />
+          </node>
+        </node>
+        <node concept="66VRr" id="ghNkfe_7Yu" role="2h0jOs">
+          <property role="TrG5h" value="EffDerived" />
+          <node concept="SPUEH" id="ghNkfe_7Yv" role="66U86">
+            <node concept="fooMJ" id="ghNkfe_7Yw" role="3wdj9d">
+              <node concept="AsIwX" id="ghNkfe_7Y$" role="fooMH">
+                <node concept="AsIwU" id="ghNkfe_7Y_" role="AsIwY">
+                  <ref role="AsIwW" node="ghNkfe_7Yt" resolve="effSlot" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="SPUEH" id="ghNkfe_7YA" role="66U86">
+            <property role="TrG5h" value="effUser" />
+            <node concept="fooMJ" id="ghNkfe_7YB" role="3wdj9c">
+              <node concept="AsIwX" id="ghNkfe_7YF" role="fooMH">
+                <node concept="AsIwU" id="ghNkfe_7YG" role="AsIwY">
+                  <ref role="AsIwW" node="ghNkfe_7Yv" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="ghNkfe_7YH" role="66U85">
+            <node concept="AsIwX" id="ghNkfe_7YJ" role="2_tBl3">
+              <node concept="AsIwU" id="ghNkfe_7YK" role="AsIwY">
+                <ref role="AsIwW" node="ghNkfe_7Ys" resolve="EffBase" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="ghNkfe_7Wd" role="LjaKd">
+      <node concept="2TK7Tu" id="ghNkfe_7We" role="3cqZAp">
+        <property role="2TTd_B" value="effSlot" />
       </node>
     </node>
   </node>

@@ -878,7 +878,8 @@ Node counts are from the audit snapshot and indicate migration cost.
     `SysMLv2MessageUsage.messageEvents` owns `SysMLv2MessageEvent`s (migration 35 → 36), pinned by
     `_515.testMessageEndsAreMessageEvents`.
 - **Actions/states:**
-  - [ ] `ViewRenderingMembership` / `render`.
+  - [ ] `ViewRenderingMembership` / `render`. Placement and the one-render-per-view checks exist since 2026-12-12
+    (fidelity audit F3, `check_SysMLv2RenderingUsage_render`); the metaclass itself is still a flag on `SysMLv2RenderingUsage`.
   - [ ] Bodies on control nodes and on `first`/`then` items.
   - [ ] Member prefixes on successions.
   - [ ] Transition parameter semantics.

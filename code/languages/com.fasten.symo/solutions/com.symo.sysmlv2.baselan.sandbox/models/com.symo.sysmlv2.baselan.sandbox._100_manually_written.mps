@@ -12483,7 +12483,10 @@
             </node>
           </node>
         </node>
-        <node concept="2cjfNI" id="82rUnHyQHi" role="3w00ZY">
+      </node>
+      <node concept="66VRG" id="ghNkf9kxSl" role="3Z9vGx">
+        <property role="TrG5h" value="InlineSensorOverview" />
+        <node concept="2cjfNI" id="ghNkf9kxSq" role="3w00ZY">
           <property role="TrG5h" value="inlineStyle" />
           <property role="3IU3pu" value="true" />
         </node>

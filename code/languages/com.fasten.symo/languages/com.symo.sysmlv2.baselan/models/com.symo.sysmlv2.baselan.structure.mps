@@ -1878,6 +1878,9 @@
     <node concept="PrWs8" id="1AFN7wcdfQb" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
+    <node concept="PrWs8" id="ghNkf81xpA" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeCRWzX">
     <property role="EcuMT" value="8400219580061960445" />
@@ -2477,6 +2480,9 @@
     <node concept="PrWs8" id="3$z5ynTTrCk" role="PzmwI">
       <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
     </node>
+    <node concept="PrWs8" id="ghNkf80Rk$" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6i6xKqwZdb5">
     <property role="EcuMT" value="7243625513212498629" />
@@ -2604,6 +2610,9 @@
     <node concept="PrWs8" id="1AFN7wcdfVZ" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
+    <node concept="PrWs8" id="ghNkf84a0W" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlaqEpfn">
     <property role="EcuMT" value="7511367916003627991" />
@@ -2670,6 +2679,9 @@
     <node concept="PrWs8" id="6wXJlaqEpfw" role="PzmwI">
       <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
     </node>
+    <node concept="PrWs8" id="ghNkf82b_w" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
+    </node>
   </node>
   <node concept="PlHQZ" id="6wXJlaqEpft">
     <property role="EcuMT" value="7511367916003627997" />
@@ -2696,6 +2708,9 @@
     </node>
     <node concept="PrWs8" id="6wXJlasYBQH" role="PzmwI">
       <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="ghNkf84O8o" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
   </node>
   <node concept="1TIwiD" id="6wXJlasYBQE">
@@ -2801,6 +2816,9 @@
     <node concept="PrWs8" id="1AFN7wcdg9n" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
+    <node concept="PrWs8" id="ghNkf80dHz" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3$z5ynSjIIX">
     <property role="EcuMT" value="4117158836682288061" />
@@ -2836,6 +2854,9 @@
     </node>
     <node concept="PrWs8" id="1AFN7wcdgch" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
+    <node concept="PrWs8" id="ghNkf83vU7" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
   </node>
   <node concept="1TIwiD" id="44nD5HpkMsg">
@@ -3227,6 +3248,9 @@
     </node>
     <node concept="PrWs8" id="1AFN7wcdg1e" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
+    <node concept="PrWs8" id="ghNkf82POr" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
   </node>
   <node concept="1TIwiD" id="5Z2_GkRGVmA">
@@ -3954,6 +3978,12 @@
     <property role="R4oN_" value="SysML v2 VariantReference (8.2.2.6.4): variant &lt;feature ref&gt; [specializations] [body]; a nameless ReferenceUsage that reference-subsets an existing usage, isVariant always true (ADR 0061)" />
     <property role="3GE5qa" value="reference" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+  </node>
+  <node concept="PlHQZ" id="ghNkf7Z_bS">
+    <property role="EcuMT" value="293241141757629176" />
+    <property role="TrG5h" value="ISysMLv2ActionBodyItem" />
+    <property role="R4oN_" value="element that only an action body may own: action nodes (send, accept, assign, if, while, for, terminate, control nodes) and first (SysML v2 8.2.2.17 ActionBodyItem, validateControlNodeOwningType)" />
+    <property role="3GE5qa" value="behavior" />
   </node>
 </model>
 
