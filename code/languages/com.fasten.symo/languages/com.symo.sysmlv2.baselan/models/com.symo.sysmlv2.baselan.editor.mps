@@ -3541,6 +3541,39 @@
           </node>
         </node>
       </node>
+      <node concept="1kHk_G" id="39xV3dTDRC_" role="3EZMnx">
+        <property role="ZjSer" value="default" />
+        <ref role="1NtTu8" to="5rf1:6jBzJlzfxMw" resolve="isDefaultValue" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="39xV3dTDRNz" role="3EZMnx">
+        <property role="ZjSer" value=":=" />
+        <ref role="1NtTu8" to="5rf1:6jBzJlzfxMA" resolve="isInitialValue" />
+      </node>
+      <node concept="_tjkj" id="39xV3dTDScq" role="3EZMnx">
+        <node concept="3EZMnI" id="39xV3dTDScr" role="_tjki">
+          <node concept="3F0ifn" id="39xV3dTDScs" role="3EZMnx">
+            <property role="3F0ifm" value="=" />
+            <node concept="pkWqt" id="39xV3dTDSct" role="pqm2j">
+              <node concept="3clFbS" id="39xV3dTDScu" role="2VODD2">
+                <node concept="3cpWs6" id="39xV3dTDScv" role="3cqZAp">
+                  <node concept="3fqX7Q" id="39xV3dTDScw" role="3cqZAk">
+                    <node concept="2OqwBi" id="39xV3dTDScx" role="3fr31v">
+                      <node concept="pncrf" id="39xV3dTDScy" role="2Oq$k0" />
+                      <node concept="3TrcHB" id="39xV3dTDScz" role="2OqNvi">
+                        <ref role="3TsBF5" to="5rf1:6jBzJlzfxMA" resolve="isInitialValue" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3F1sOY" id="39xV3dTDSc$" role="3EZMnx">
+            <ref role="1NtTu8" to="5rf1:6jBzJlzfxMG" resolve="value" />
+          </node>
+        </node>
+      </node>
       <node concept="3F0ifn" id="3MUZSeG2phL" role="3EZMnx">
         <property role="3F0ifm" value="connect" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
@@ -4778,6 +4811,19 @@
       <node concept="3F0A7n" id="7PctyxXU0yj" role="3EZMnx">
         <property role="39s7Ar" value="true" />
         <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
+      </node>
+      <node concept="_tjkj" id="39xV3dTDScF" role="3EZMnx">
+        <node concept="3EZMnI" id="39xV3dTDScG" role="_tjki">
+          <node concept="3F0ifn" id="39xV3dTDScH" role="3EZMnx">
+            <property role="3F0ifm" value=":" />
+          </node>
+          <node concept="3F2HdR" id="39xV3dTDScI" role="3EZMnx">
+            <property role="2czwfO" value="," />
+            <ref role="1NtTu8" to="5rf1:5wFVtxwZ4u1" resolve="types" />
+            <node concept="l2Vlx" id="39xV3dTDScJ" role="2czzBx" />
+          </node>
+          <node concept="l2Vlx" id="39xV3dTDScK" role="2iSdaV" />
+        </node>
       </node>
       <node concept="_tjkj" id="7PctyxXU0yk" role="3EZMnx">
         <node concept="3EZMnI" id="7PctyxXU0ym" role="_tjki">
@@ -8333,12 +8379,12 @@
         <ref role="1NtTu8" to="5rf1:fNDJb6KWD1" resolve="isReference" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
-      <node concept="PMmxH" id="6_caVgneDPi" role="3EZMnx">
-        <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
-      </node>
       <node concept="3F0A7n" id="6_caVgneEDv" role="3EZMnx">
         <ref role="1NtTu8" to="5rf1:6_caVgmUmV1" resolve="kind" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="PMmxH" id="6_caVgneDPi" role="3EZMnx">
+        <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
       <node concept="_tjkj" id="6_caVgneDPm" role="3EZMnx">
         <node concept="3EZMnI" id="6_caVgneDPn" role="_tjki">
