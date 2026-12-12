@@ -27434,36 +27434,24 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbJ" id="7PctyxTtG7s" role="3cqZAp">
-          <node concept="3clFbC" id="7PctyxTtG7v" role="3clFbw">
-            <node concept="37vLTw" id="7PctyxTtG7y" role="3uHU7B">
-              <ref role="3cqZAo" node="7PctyxTtG7k" resolve="decl" />
-            </node>
-            <node concept="10Nm6u" id="7PctyxTtG7z" role="3uHU7w" />
-          </node>
-          <node concept="3clFbS" id="7PctyxTtG7$" role="3clFbx">
-            <node concept="YS8fn" id="7PctyxTtG7_" role="3cqZAp">
-              <node concept="2ShNRf" id="7PctyxTtG7B" role="YScLw">
-                <node concept="1pGfFk" id="7PctyxTtG7D" role="2ShVmc">
-                  <property role="373rjd" value="true" />
-                  <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
-                  <node concept="Xl_RD" id="7PctyxTtG7E" role="37wK5m">
-                    <property role="Xl_RC" value="Unsupported SysML v2 construct: anonymous item usage" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3cpWs8" id="7PctyxTtG7F" role="3cqZAp">
           <node concept="3cpWsn" id="7PctyxTtG7I" role="3cpWs9">
             <property role="TrG5h" value="id" />
-            <node concept="2OqwBi" id="7PctyxTtG7K" role="33vP2m">
-              <node concept="37vLTw" id="7PctyxTtG7N" role="2Oq$k0">
-                <ref role="3cqZAo" node="7PctyxTtG7k" resolve="decl" />
+            <node concept="3K4zz7" id="39xV3dTv2sl" role="33vP2m">
+              <node concept="3clFbC" id="39xV3dTv2sg" role="3K4Cdx">
+                <node concept="37vLTw" id="39xV3dTv2sh" role="3uHU7B">
+                  <ref role="3cqZAo" node="7PctyxTtG7k" resolve="decl" />
+                </node>
+                <node concept="10Nm6u" id="39xV3dTv2si" role="3uHU7w" />
               </node>
-              <node concept="liA8E" id="7PctyxTtG7O" role="2OqNvi">
-                <ref role="37wK5l" to="guqe:~SysMLv2Parser$UsageDeclarationContext.identification()" resolve="identification" />
+              <node concept="10Nm6u" id="39xV3dTv2sj" role="3K4E3e" />
+              <node concept="2OqwBi" id="39xV3dTv2s$" role="3K4GZi">
+                <node concept="37vLTw" id="39xV3dTv2so" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7PctyxTtG7k" resolve="decl" />
+                </node>
+                <node concept="liA8E" id="39xV3dTv2s_" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$UsageDeclarationContext.identification()" resolve="identification" />
+                </node>
               </node>
             </node>
             <node concept="3uibUv" id="7PctyxTtG7P" role="1tU5fm">
@@ -27516,12 +27504,21 @@
         <node concept="3cpWs8" id="7PctyxTtG8i" role="3cqZAp">
           <node concept="3cpWsn" id="7PctyxTtG8l" role="3cpWs9">
             <property role="TrG5h" value="specPart" />
-            <node concept="2OqwBi" id="7PctyxTtG8n" role="33vP2m">
-              <node concept="37vLTw" id="7PctyxTtG8q" role="2Oq$k0">
-                <ref role="3cqZAo" node="7PctyxTtG7k" resolve="decl" />
+            <node concept="3K4zz7" id="39xV3dTwI3V" role="33vP2m">
+              <node concept="3clFbC" id="39xV3dTwI3Q" role="3K4Cdx">
+                <node concept="37vLTw" id="39xV3dTwI3R" role="3uHU7B">
+                  <ref role="3cqZAo" node="7PctyxTtG7k" resolve="decl" />
+                </node>
+                <node concept="10Nm6u" id="39xV3dTwI3S" role="3uHU7w" />
               </node>
-              <node concept="liA8E" id="7PctyxTtG8r" role="2OqNvi">
-                <ref role="37wK5l" to="guqe:~SysMLv2Parser$UsageDeclarationContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
+              <node concept="10Nm6u" id="39xV3dTwI3T" role="3K4E3e" />
+              <node concept="2OqwBi" id="39xV3dTwI4a" role="3K4GZi">
+                <node concept="37vLTw" id="39xV3dTwI3Y" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7PctyxTtG7k" resolve="decl" />
+                </node>
+                <node concept="liA8E" id="39xV3dTwI4b" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$UsageDeclarationContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
+                </node>
               </node>
             </node>
             <node concept="3uibUv" id="7PctyxTtG8s" role="1tU5fm">
@@ -68663,26 +68660,157 @@
             </node>
           </node>
           <node concept="3clFbS" id="82rUnGUFQa" role="3clFbx">
-            <node concept="3clFbJ" id="82rUnGUFQb" role="3cqZAp">
-              <node concept="3y3z36" id="82rUnGUFQc" role="3clFbw">
-                <node concept="2OqwBi" id="82rUnGUGzg" role="3uHU7B">
-                  <node concept="37vLTw" id="82rUnGUGil" role="2Oq$k0">
+            <node concept="3clFbJ" id="39xV3dTyoOS" role="3cqZAp">
+              <node concept="3y3z36" id="39xV3dTyoOT" role="3clFbw">
+                <node concept="2OqwBi" id="39xV3dTyoWW" role="3uHU7B">
+                  <node concept="37vLTw" id="39xV3dTyoPR" role="2Oq$k0">
                     <ref role="3cqZAo" node="82rUnGUFPX" resolve="rendering" />
                   </node>
-                  <node concept="liA8E" id="82rUnGUGzh" role="2OqNvi">
+                  <node concept="liA8E" id="39xV3dTyoWX" role="2OqNvi">
                     <ref role="37wK5l" to="guqe:~SysMLv2Parser$ViewRenderingUsageContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
                   </node>
                 </node>
-                <node concept="10Nm6u" id="82rUnGUFQe" role="3uHU7w" />
+                <node concept="10Nm6u" id="39xV3dTyoOV" role="3uHU7w" />
               </node>
-              <node concept="3clFbS" id="82rUnGUFQg" role="3clFbx">
-                <node concept="YS8fn" id="82rUnGUFQj" role="3cqZAp">
-                  <node concept="2ShNRf" id="82rUnGUGin" role="YScLw">
-                    <node concept="1pGfFk" id="82rUnGUGoy" role="2ShVmc">
-                      <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
-                      <node concept="Xl_RD" id="82rUnGUGoz" role="37wK5m">
-                        <property role="Xl_RC" value="Unsupported SysML v2 construct: specialization part on render member" />
+              <node concept="3clFbS" id="39xV3dTyoOX" role="3clFbx">
+                <node concept="3cpWs8" id="39xV3dTyoOZ" role="3cqZAp">
+                  <node concept="3cpWsn" id="39xV3dTyoOY" role="3cpWs9">
+                    <property role="TrG5h" value="spec" />
+                    <node concept="3uibUv" id="39xV3dTyoP0" role="1tU5fm">
+                      <ref role="3uigEE" to="guqe:~SysMLv2Parser$FeatureSpecializationPartContext" resolve="SysMLv2Parser.FeatureSpecializationPartContext" />
+                    </node>
+                    <node concept="2OqwBi" id="39xV3dTyoX8" role="33vP2m">
+                      <node concept="37vLTw" id="39xV3dTyoPV" role="2Oq$k0">
+                        <ref role="3cqZAo" node="82rUnGUFPX" resolve="rendering" />
                       </node>
+                      <node concept="liA8E" id="39xV3dTyoX9" role="2OqNvi">
+                        <ref role="37wK5l" to="guqe:~SysMLv2Parser$ViewRenderingUsageContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="39xV3dTyoP2" role="3cqZAp">
+                  <node concept="3fqX7Q" id="39xV3dTyoP3" role="3clFbw">
+                    <node concept="2OqwBi" id="39xV3dTyp0E" role="3fr31v">
+                      <node concept="2OqwBi" id="39xV3dTyoXs" role="2Oq$k0">
+                        <node concept="37vLTw" id="39xV3dTyoQ7" role="2Oq$k0">
+                          <ref role="3cqZAo" node="39xV3dTyoOY" resolve="spec" />
+                        </node>
+                        <node concept="liA8E" id="39xV3dTyoXt" role="2OqNvi">
+                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$FeatureSpecializationPartContext.featureSpecialization()" resolve="featureSpecialization" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="39xV3dTyp0F" role="2OqNvi">
+                        <ref role="37wK5l" to="33ny:~List.isEmpty()" resolve="isEmpty" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="39xV3dTyoP7" role="3clFbx">
+                    <node concept="YS8fn" id="39xV3dTyoPa" role="3cqZAp">
+                      <node concept="2ShNRf" id="39xV3dTyoQ9" role="YScLw">
+                        <node concept="1pGfFk" id="39xV3dTyoWk" role="2ShVmc">
+                          <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                          <node concept="Xl_RD" id="39xV3dTyoWl" role="37wK5m">
+                            <property role="Xl_RC" value="Unsupported SysML v2 construct: specialization part on render member" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="39xV3dTyoPc" role="3cqZAp">
+                  <node concept="3cpWsn" id="39xV3dTyoPb" role="3cpWs9">
+                    <property role="TrG5h" value="bounds" />
+                    <node concept="10Q1$e" id="39xV3dTyoPe" role="1tU5fm">
+                      <node concept="3uibUv" id="39xV3dTyoPd" role="10Q1$1">
+                        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                      </node>
+                    </node>
+                    <node concept="2YIFZM" id="39xV3dTyoWo" role="33vP2m">
+                      <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+                      <ref role="37wK5l" node="swsL8uGfgT" resolve="extractMultiplicityBounds" />
+                      <node concept="2OqwBi" id="39xV3dTyp0Q" role="37wK5m">
+                        <node concept="37vLTw" id="39xV3dTyoXw" role="2Oq$k0">
+                          <ref role="3cqZAo" node="39xV3dTyoOY" resolve="spec" />
+                        </node>
+                        <node concept="liA8E" id="39xV3dTyp0R" role="2OqNvi">
+                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$FeatureSpecializationPartContext.multiplicityPart()" resolve="multiplicityPart" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="39xV3dTyoPh" role="3cqZAp">
+                  <node concept="3y3z36" id="39xV3dTyoPi" role="3clFbw">
+                    <node concept="37vLTw" id="39xV3dTyoPj" role="3uHU7B">
+                      <ref role="3cqZAo" node="39xV3dTyoPb" resolve="bounds" />
+                    </node>
+                    <node concept="10Nm6u" id="39xV3dTyoPk" role="3uHU7w" />
+                  </node>
+                  <node concept="3clFbS" id="39xV3dTyoPm" role="3clFbx">
+                    <node concept="3cpWs8" id="39xV3dTyoPo" role="3cqZAp">
+                      <node concept="3cpWsn" id="39xV3dTyoPn" role="3cpWs9">
+                        <property role="TrG5h" value="multiplicity" />
+                        <node concept="3uibUv" id="39xV3dTyoPp" role="1tU5fm">
+                          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                        </node>
+                        <node concept="2YIFZM" id="39xV3dTyoWs" role="33vP2m">
+                          <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                          <ref role="37wK5l" node="7O9Ql6zrU6N" resolve="newMultiplicity" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="39xV3dTyoPr" role="3cqZAp">
+                      <node concept="2YIFZM" id="39xV3dTyoWv" role="3clFbG">
+                        <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
+                        <ref role="37wK5l" to="5wt7:6HQ1eJpCDbH" resolve="setBounds" />
+                        <node concept="37vLTw" id="39xV3dTyoWw" role="37wK5m">
+                          <ref role="3cqZAo" node="39xV3dTyoPn" resolve="multiplicity" />
+                        </node>
+                        <node concept="AH0OO" id="39xV3dTyoWx" role="37wK5m">
+                          <node concept="37vLTw" id="39xV3dTyoWy" role="AHHXb">
+                            <ref role="3cqZAo" node="39xV3dTyoPb" resolve="bounds" />
+                          </node>
+                          <node concept="3cmrfG" id="39xV3dTyoWz" role="AHEQo">
+                            <property role="3cmrfH" value="0" />
+                          </node>
+                        </node>
+                        <node concept="AH0OO" id="39xV3dTyoW$" role="37wK5m">
+                          <node concept="37vLTw" id="39xV3dTyoW_" role="AHHXb">
+                            <ref role="3cqZAo" node="39xV3dTyoPb" resolve="bounds" />
+                          </node>
+                          <node concept="3cmrfG" id="39xV3dTyoWA" role="AHEQo">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="39xV3dTyoP$" role="3cqZAp">
+                      <node concept="2YIFZM" id="39xV3dTyoWD" role="3clFbG">
+                        <ref role="1Pybhc" node="2JnY6EHHHxe" resolve="SysMLv2ImportConnections" />
+                        <ref role="37wK5l" node="swsL8uIi$U" resolve="setChildByRole" />
+                        <node concept="37vLTw" id="39xV3dTyoWE" role="37wK5m">
+                          <ref role="3cqZAo" node="82rUnGUFQ1" resolve="usage" />
+                        </node>
+                        <node concept="Xl_RD" id="39xV3dTyoWF" role="37wK5m">
+                          <property role="Xl_RC" value="multiplicity" />
+                        </node>
+                        <node concept="37vLTw" id="39xV3dTyoWG" role="37wK5m">
+                          <ref role="3cqZAo" node="39xV3dTyoPn" resolve="multiplicity" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbF" id="39xV3dTyoPD" role="3cqZAp">
+                  <node concept="2YIFZM" id="39xV3dTyoWJ" role="3clFbG">
+                    <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                    <ref role="37wK5l" node="7PctyxTWz$l" resolve="applyOrderingFlags" />
+                    <node concept="37vLTw" id="39xV3dTyoWK" role="37wK5m">
+                      <ref role="3cqZAo" node="82rUnGUFQ1" resolve="usage" />
+                    </node>
+                    <node concept="37vLTw" id="39xV3dTyoWL" role="37wK5m">
+                      <ref role="3cqZAo" node="39xV3dTyoOY" resolve="spec" />
                     </node>
                   </node>
                 </node>
