@@ -1775,7 +1775,7 @@ exhibitStateUsage
     ;
 
 transitionUsage
-    : TRANSITION ( usageDeclaration? FIRST )? featureChainMember emptyParameterMember ( emptyParameterMember triggerActionMember )? ( guardExpressionMember )? ( effectBehaviorMember )? THEN transitionSuccessionMember actionBody
+    : TRANSITION ( usageDeclaration? FIRST featureChainMember | usageDeclaration? ) emptyParameterMember ( emptyParameterMember triggerActionMember )? ( guardExpressionMember )? ( effectBehaviorMember )? THEN transitionSuccessionMember actionBody
     ;
 
 targetTransitionUsage

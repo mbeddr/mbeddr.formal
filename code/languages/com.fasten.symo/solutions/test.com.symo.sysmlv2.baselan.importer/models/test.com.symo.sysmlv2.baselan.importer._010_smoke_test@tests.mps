@@ -25552,7 +25552,7 @@
       </node>
     </node>
     <node concept="1LZb2c" id="7O9Ql6Ca1gw" role="1SL9yI">
-      <property role="TrG5h" value="testStateTransitionBodyRejected" />
+      <property role="TrG5h" value="testStateTransitionRedefinitionRejected" />
       <node concept="3cqZAl" id="7O9Ql6Ca1gx" role="3clF45" />
       <node concept="3clFbS" id="7O9Ql6Ca1gy" role="3clF47">
         <node concept="3J1_TO" id="7O9Ql6Ca1gz" role="3cqZAp">
@@ -25564,10 +25564,10 @@
                   <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
                   <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
                   <node concept="Xl_RD" id="7O9Ql6Ca1gC" role="37wK5m">
-                    <property role="Xl_RC" value="package P { state def S { transition t first a then b {} } }" />
+                    <property role="Xl_RC" value="package P { state def S { transition t :&gt;&gt; original first a then b; } }" />
                   </node>
                   <node concept="Xl_RD" id="7O9Ql6Ca1gD" role="37wK5m">
-                    <property role="Xl_RC" value="TransitionBody" />
+                    <property role="Xl_RC" value="TransitionRedefinition" />
                   </node>
                   <node concept="1jxXqW" id="7O9Ql6Ca1gE" role="37wK5m" />
                 </node>
@@ -25577,7 +25577,7 @@
             <node concept="3xETmq" id="7O9Ql6Ca1gG" role="3cqZAp">
               <node concept="3_1$Yv" id="7O9Ql6Ca1gH" role="3_9lra">
                 <node concept="Xl_RD" id="7O9Ql6Ca1gI" role="3_1BAH">
-                  <property role="Xl_RC" value="Transition Body expected rejection" />
+                  <property role="Xl_RC" value="Transition redefinition expected rejection" />
                 </node>
               </node>
             </node>
@@ -25604,7 +25604,7 @@
             <node concept="3clFbS" id="7O9Ql6Ca1gR" role="1zc67A">
               <node concept="3vlDli" id="7O9Ql6Ca1gS" role="3cqZAp">
                 <node concept="Xl_RD" id="7O9Ql6Ca1gT" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: transition form" />
+                  <property role="Xl_RC" value="Unsupported SysML v2 construct: transition declaration" />
                 </node>
                 <node concept="2OqwBi" id="7O9Ql6Ca1gU" role="3tpDZA">
                   <node concept="37vLTw" id="7O9Ql6Ca1gV" role="2Oq$k0">

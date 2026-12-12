@@ -1823,6 +1823,14 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="6i6xKq_EIhj" resolve="SysMLv2TransitionSuccession" />
     </node>
+    <node concept="PrWs8" id="6Ew2z8gmxgf" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
+    <node concept="1TJgyi" id="6Ew2z8gmxxG" role="1TKVEl">
+      <property role="IQ2nx" value="7683152174433048684" />
+      <property role="TrG5h" value="omitTransitionKeyword" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6Cf9IB">
     <property role="EcuMT" value="9009971474269510567" />
@@ -2482,6 +2490,9 @@
     </node>
     <node concept="PrWs8" id="ghNkf80Rk$" role="PzmwI">
       <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
+    </node>
+    <node concept="PrWs8" id="6Ew2z8gmwOo" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
   </node>
   <node concept="1TIwiD" id="6i6xKqwZdb5">
