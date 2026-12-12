@@ -976,8 +976,7 @@ described here is committed, so those markers are gone.
 
 **Working rules agreed with the user (also in memory)**: small increments, wait for the user's cross-check before committing (commit only on "commit");
 every new test is mutation-checked; model checking must be green (annotate expected errors, point rule references at the exact rule); constraint logic stays
-in the constraints aspect; reuse existing style classes (`com.mpsbasics.core.editor`); never read/edit raw `.mps`; tool argument shapes and MCP-only authoring recipes are in
-the root `docs/agents/mps-mcp-recipes.md`, gotchas in `docs/agents/mps-gotchas.md` (no helper scripts).
+in the constraints aspect; reuse existing style classes (`com.mpsbasics.core.editor`); never read/edit raw `.mps`; use the [MPS MCP recipes](../../../../../docs/agents/mps-mcp-recipes.md) and [gotchas](../../../../../docs/agents/mps-gotchas.md). For deep blueprints, generate the input with the toolkit’s [blueprint.py](../../../../../.claude/skills/mps-node-editing/scripts/blueprint.py).
 
 **Next steps, in order**
 1. Name resolution for KerML — **done**: `KerMLNamespace` is the `ScopeProvider`; `getScope(kind, child)` returns `KerMLElement.qualifiedScope(...)` (resolves `A::B::C`,
