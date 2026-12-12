@@ -25690,7 +25690,7 @@
       </node>
     </node>
     <node concept="1LZb2c" id="6wXJlauLbHm" role="1SL9yI">
-      <property role="TrG5h" value="testGuardedSuccessionDeclarationInActionDefinitionRejected" />
+      <property role="TrG5h" value="testGuardedSuccessionMultiplicityInActionDefinitionRejected" />
       <node concept="3cqZAl" id="6wXJlauLbHn" role="3clF45" />
       <node concept="3clFbS" id="6wXJlauLbHo" role="3clF47">
         <node concept="3J1_TO" id="6wXJlauLbHp" role="3cqZAp">
@@ -25702,10 +25702,10 @@
                   <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
                   <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
                   <node concept="Xl_RD" id="6wXJlauLbHu" role="37wK5m">
-                    <property role="Xl_RC" value="package P { action def A { action a; action b; succession s first a if g then b; } }" />
+                    <property role="Xl_RC" value="package P { action def A { action a; action b; succession s[1] first a if g then b; } }" />
                   </node>
                   <node concept="Xl_RD" id="6wXJlauLbHv" role="37wK5m">
-                    <property role="Xl_RC" value="GuardedSuccession" />
+                    <property role="Xl_RC" value="GuardedSuccessionMultiplicity" />
                   </node>
                   <node concept="1jxXqW" id="6wXJlauLbHw" role="37wK5m" />
                 </node>
@@ -25715,7 +25715,7 @@
             <node concept="3xETmq" id="6wXJlauLbHy" role="3cqZAp">
               <node concept="3_1$Yv" id="6wXJlauLbHz" role="3_9lra">
                 <node concept="Xl_RD" id="6wXJlauLbH$" role="3_1BAH">
-                  <property role="Xl_RC" value="GuardedSuccession expected rejection" />
+                  <property role="Xl_RC" value="Guarded succession with multiplicity expected rejection" />
                 </node>
               </node>
             </node>
