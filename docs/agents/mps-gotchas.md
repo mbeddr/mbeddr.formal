@@ -26,6 +26,9 @@ method limit. Adding any further cell containing a RefNode to the `SysMLv2Render
 plain collection, or a separate editor component, which is inlined) fails the language Make. Rendering conditions
 on existing cells are fine. Workarounds: drop or merge existing grammar cells to free budget, or split the grammar
 actions. Hence the short `render x;` form still displays as `render rendering ;` in the editor (textgen is correct).
+**Resolved 2026-12-12** by an upstream grammarCells fix for this limit; editors in this language no longer
+need to budget grammar cells (first used by `SysMLv2VariantReference_Editor`). Keep this entry only for checkouts
+with an older grammarCells build: if the error reappears, update grammarCells before trimming cells.
 
 ## A `canBeParent` violation is reported on the parent, not on the rejected child (2026-12-06)
 

@@ -3947,5 +3947,13 @@
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
     </node>
   </node>
+  <node concept="1TIwiD" id="ghNkf6gQqP">
+    <property role="EcuMT" value="293241141728601781" />
+    <property role="TrG5h" value="SysMLv2VariantReference" />
+    <property role="34LRSv" value="variant" />
+    <property role="R4oN_" value="SysML v2 VariantReference (8.2.2.6.4): variant &lt;feature ref&gt; [specializations] [body]; a nameless ReferenceUsage that reference-subsets an existing usage, isVariant always true (ADR 0061)" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+  </node>
 </model>
 

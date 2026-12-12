@@ -181,6 +181,17 @@ Node counts are from the audit snapshot and indicate migration cost.
 >   a variation usage, in a plain definition and in a plain package. Mutation-checked: dropping the
 >   `isVariation` conjunct fails exactly the plain-definition case. Existing variants (tutorial
 >   part H, sandbox `_330`, editor test `_132`) stay free of the error.
+>   **Extended 2026-12-12 (fidelity audit F1/F4):** `variation` on every definition and usage, `variant`
+>   on every usage, and the `variant <ref>` form (`SysMLv2VariantReference`,
+>   [ADR 0061](../adr/0061-variant-references-are-a-reference-usage-twin.md)) are supported in importer,
+>   editor and textgen. The four missing checks were added: a variation definition/usage may own only variants
+>   (`check_ISysMLv2Usage_onlyVariantsInVariation`, 8.3.6.2/8.3.6.4 `validate*VariationMembership`), and a
+>   variation definition/usage may not specialize a variation (`check_ISysMLv2Type_variationSpecialization`,
+>   `validate*VariationSpecialization`). `_520_VariantPlacementCheck` covers all four plus two negative cases,
+>   mutation-checked. The new specialization check caught tutorial part H (`variation part payload[1] :
+>   PayloadChoices`); H1 `_030`/`_050` and H2 `_020` now write `part payload[1] : PayloadChoices`, and the H1
+>   prose explains why the `variation` keyword is not repeated. Sandbox `_330` was corrected (non-variants
+>   moved out of the variation definition into `part def Fleet`).
 >
 > **Remaining real gap (score 2): `return` owning a non-reference/non-attribute usage.**
 > - Grammar: `ReturnParameterMember : ReturnParameterMembership = MemberPrefix? 'return' ownedRelatedElement += UsageElement`,

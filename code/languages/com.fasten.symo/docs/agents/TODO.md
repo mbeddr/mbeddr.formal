@@ -5,16 +5,24 @@ per [ADR 0005](../../../../../docs/adr/0005-localize-project-specific-knowledge-
 general MPS/MCP-tool gotchas stay in the root `docs/agents/mps-gotchas.md`; this file is for
 investigations specific to this project's own domain and generator pipeline).
 
-## Editor: short `render x;` form displays as `render rendering ;` (opened 2026-12-11)
+## Editor: short `render x;` form displays as `render rendering ;` (opened 2026-12-11, unblocked 2026-12-12)
 
 The model, importer and textgen support `render <ref>;` (`isRender` + `references`, no name), but the
 `SysMLv2RenderingUsage` editor has no cell for `references` and always shows the `rendering` keyword and name.
 Intended fix: show `::> <references>` and hide the `rendering` keyword and name when
 `isRender && references != null && name == null` (rendering conditions on the existing cells are fine).
-Blocked: any extra cell with a RefNode makes the language Make fail with "code too large for try statement" in
-`GrammarActionsDescriptor.doGetSideTransformActions` (64KB limit; see `docs/agents/mps-gotchas.md`).
-Options: free budget by dropping or merging grammar cells (`default`, `:=`, value cell) in this editor or others,
-or split the generated grammar actions. Sandbox example: `_620_view_rendering`.
+No longer blocked (2026-12-12): the grammar-cells fix for the 64KB "code too large for try statement" limit in
+`GrammarActionsDescriptor.doGetSideTransformActions` is in, and `SysMLv2VariantReference_Editor` (ADR 0061)
+already added grammar cells with RefNodes without hitting it. Implement the editor change in the purist form
+(plain optional grammar cells, no budget workarounds). Sandbox example: `_620_view_rendering`.
+
+## Abstract/variation prefixes on action and control nodes (opened 2026-12-12)
+
+Found while fixing audit F1 (variation/variant on every definition and usage). The importer, editor and textgen
+now accept `variation`/`variant` on definitions and usages generally, but action nodes (accept, send, assign, if,
+loop, ...) and control nodes (fork, join, merge, decide) do not yet accept the `abstract`/`variation` prefixes
+that SysML v2 8.2.2.x allows on them via `OccurrenceUsagePrefix`. Out of F1's scope; add when those prefixes are
+needed, with importer, editor, textgen and a round-trip test.
 
 ## Current test status (2026-11-21) — read this before trusting a count below
 

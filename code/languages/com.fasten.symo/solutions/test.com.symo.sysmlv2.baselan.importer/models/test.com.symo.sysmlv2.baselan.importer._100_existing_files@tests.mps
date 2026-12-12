@@ -4522,6 +4522,364 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="ghNkf738Od" role="1SL9yI">
+      <property role="TrG5h" value="testVariationAndVariantOnNonPartUsages" />
+      <node concept="3cqZAl" id="ghNkf738Oe" role="3clF45" />
+      <node concept="3clFbS" id="ghNkf738Of" role="3clF47">
+        <node concept="3cpWs8" id="ghNkf738Og" role="3cqZAp">
+          <node concept="3cpWsn" id="ghNkf738Oh" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="17QB3L" id="ghNkf738Oi" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738PB" role="3cqZAp">
+          <node concept="37vLTI" id="ghNkf738PC" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738PD" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738PE" role="37vLTx">
+              <property role="Xl_RC" value="package Garage {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738PF" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738PG" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738PH" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738PI" role="37vLTx">
+              <property role="Xl_RC" value="  part def Unit {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738PJ" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738PK" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738PL" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738PM" role="37vLTx">
+              <property role="Xl_RC" value="    variation attribute mode : Mode {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738PN" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738PO" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738PP" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738PQ" role="37vLTx">
+              <property role="Xl_RC" value="      variant attribute fast : Mode;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738PR" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738PS" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738PT" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738PU" role="37vLTx">
+              <property role="Xl_RC" value="      private variant attribute slow : Mode;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738PV" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738PW" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738PX" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738PY" role="37vLTx">
+              <property role="Xl_RC" value="    }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738PZ" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Q0" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Q1" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Q2" role="37vLTx">
+              <property role="Xl_RC" value="    variation item cargo : Load {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Q3" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Q4" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Q5" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Q6" role="37vLTx">
+              <property role="Xl_RC" value="      variant item box : Load;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Q7" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Q8" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Q9" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Qa" role="37vLTx">
+              <property role="Xl_RC" value="    }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Qb" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Qc" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Qd" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Qe" role="37vLTx">
+              <property role="Xl_RC" value="    variation port plug : Socket {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Qf" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Qg" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Qh" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Qi" role="37vLTx">
+              <property role="Xl_RC" value="      variant port typeA : Socket;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Qj" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Qk" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Ql" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Qm" role="37vLTx">
+              <property role="Xl_RC" value="    }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Qn" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Qo" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Qp" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Qq" role="37vLTx">
+              <property role="Xl_RC" value="    variation action run : Run {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Qr" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Qs" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Qt" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Qu" role="37vLTx">
+              <property role="Xl_RC" value="      variant action quick : Run;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Qv" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Qw" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Qx" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738Qy" role="37vLTx">
+              <property role="Xl_RC" value="    }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738Qz" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738Q$" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738Q_" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738QA" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf738QB" role="3cqZAp">
+          <node concept="d57v9" id="ghNkf738QC" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf738QD" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf738QE" role="37vLTx">
+              <property role="Xl_RC" value="}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="ghNkf738OJ" role="3cqZAp">
+          <node concept="3cpWsn" id="ghNkf738OK" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="17QB3L" id="ghNkf738OL" role="1tU5fm" />
+            <node concept="2YIFZM" id="ghNkf738OM" role="33vP2m">
+              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <node concept="37vLTw" id="ghNkf738ON" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="ghNkf738OO" role="37wK5m">
+                <property role="Xl_RC" value="TestVariationNonPartUsages" />
+              </node>
+              <node concept="1jxXqW" id="ghNkf738OP" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="ghNkf738OQ" role="3cqZAp">
+          <node concept="2OqwBi" id="ghNkf738OR" role="1gVkn0">
+            <node concept="2YIFZM" id="ghNkf738OS" role="2Oq$k0">
+              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <node concept="37vLTw" id="ghNkf738OT" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="ghNkf738OU" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738OK" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="ghNkf738OV" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="ghNkf738OW" role="1gVpfI">
+            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+            <node concept="37vLTw" id="ghNkf738OX" role="37wK5m">
+              <ref role="3cqZAo" node="ghNkf738Oh" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="ghNkf738OY" role="37wK5m">
+              <ref role="3cqZAo" node="ghNkf738OK" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="ghNkf738Nr" role="1SL9yI">
+      <property role="TrG5h" value="testVariationOnNonPartDefinitions" />
+      <node concept="3cqZAl" id="ghNkf738Ns" role="3clF45" />
+      <node concept="3clFbS" id="ghNkf738Nt" role="3clF47">
+        <node concept="3cpWs8" id="ghNkf738Nu" role="3cqZAp">
+          <node concept="3cpWsn" id="ghNkf738Nv" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="17QB3L" id="ghNkf738Nw" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf73bbA" role="3cqZAp">
+          <node concept="37vLTI" id="ghNkf73bbB" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf73bbC" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738Nv" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf73bbD" role="37vLTx">
+              <property role="Xl_RC" value="package Garage {\n  variation attribute def Mode {\n    variant attribute fast;\n    variant attribute slow;\n  }\n  variation item def Load {\n    variant item box;\n  }\n  variation port def Socket {\n    variant port typeA;\n  }\n  variation action def Run {\n    variant action quick;\n  }\n}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="ghNkf738NX" role="3cqZAp">
+          <node concept="3cpWsn" id="ghNkf738NY" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="17QB3L" id="ghNkf738NZ" role="1tU5fm" />
+            <node concept="2YIFZM" id="ghNkf738O0" role="33vP2m">
+              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <node concept="37vLTw" id="ghNkf738O1" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738Nv" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="ghNkf738O2" role="37wK5m">
+                <property role="Xl_RC" value="TestVariationNonPartDefinitions" />
+              </node>
+              <node concept="1jxXqW" id="ghNkf738O3" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="ghNkf738O4" role="3cqZAp">
+          <node concept="2OqwBi" id="ghNkf738O5" role="1gVkn0">
+            <node concept="2YIFZM" id="ghNkf738O6" role="2Oq$k0">
+              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <node concept="37vLTw" id="ghNkf738O7" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738Nv" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="ghNkf738O8" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738NY" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="ghNkf738O9" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="ghNkf738Oa" role="1gVpfI">
+            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+            <node concept="37vLTw" id="ghNkf738Ob" role="37wK5m">
+              <ref role="3cqZAo" node="ghNkf738Nv" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="ghNkf738Oc" role="37wK5m">
+              <ref role="3cqZAo" node="ghNkf738NY" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="ghNkf738M2" role="1SL9yI">
+      <property role="TrG5h" value="testVariantReference" />
+      <node concept="3cqZAl" id="ghNkf738M3" role="3clF45" />
+      <node concept="3clFbS" id="ghNkf738M4" role="3clF47">
+        <node concept="3cpWs8" id="ghNkf738M5" role="3cqZAp">
+          <node concept="3cpWsn" id="ghNkf738M6" role="3cpWs9">
+            <property role="TrG5h" value="content" />
+            <node concept="17QB3L" id="ghNkf738M7" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="ghNkf73dv$" role="3cqZAp">
+          <node concept="37vLTI" id="ghNkf73dv_" role="3clFbG">
+            <node concept="37vLTw" id="ghNkf73dvA" role="37vLTJ">
+              <ref role="3cqZAo" node="ghNkf738M6" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="ghNkf73dvB" role="37vLTx">
+              <property role="Xl_RC" value="package Garage {\n  part def Unit {\n    part left : Wheel;\n    part right : Wheel;\n    variation part choice : Wheel {\n      variant left;\n      variant right : Wheel :&gt; left {\n        attribute size : Real;\n      }\n    }\n  }\n}\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="ghNkf738M$" role="3cqZAp">
+          <node concept="3cpWsn" id="ghNkf738M_" role="3cpWs9">
+            <property role="TrG5h" value="generated" />
+            <node concept="17QB3L" id="ghNkf738MA" role="1tU5fm" />
+            <node concept="2YIFZM" id="ghNkf738MB" role="33vP2m">
+              <ref role="37wK5l" to="qhou:2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
+              <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+              <node concept="37vLTw" id="ghNkf738MC" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738M6" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="ghNkf738MD" role="37wK5m">
+                <property role="Xl_RC" value="TestVariantReference" />
+              </node>
+              <node concept="1jxXqW" id="ghNkf738ME" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="1gVbGN" id="ghNkf738MF" role="3cqZAp">
+          <node concept="2OqwBi" id="ghNkf738MG" role="1gVkn0">
+            <node concept="2YIFZM" id="ghNkf738MH" role="2Oq$k0">
+              <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <node concept="37vLTw" id="ghNkf738MI" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738M6" resolve="content" />
+              </node>
+              <node concept="37vLTw" id="ghNkf738MJ" role="37wK5m">
+                <ref role="3cqZAo" node="ghNkf738M_" resolve="generated" />
+              </node>
+            </node>
+            <node concept="liA8E" id="ghNkf738MK" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="ghNkf738ML" role="1gVpfI">
+            <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+            <node concept="37vLTw" id="ghNkf738MM" role="37wK5m">
+              <ref role="3cqZAo" node="ghNkf738M6" resolve="content" />
+            </node>
+            <node concept="37vLTw" id="ghNkf738MN" role="37wK5m">
+              <ref role="3cqZAo" node="ghNkf738M_" resolve="generated" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1LZb2c" id="j1yGxNQDdV" role="1SL9yI">
       <property role="TrG5h" value="testVisibilityOnBodyItems" />
       <node concept="3cqZAl" id="j1yGxNQDdX" role="3clF45" />

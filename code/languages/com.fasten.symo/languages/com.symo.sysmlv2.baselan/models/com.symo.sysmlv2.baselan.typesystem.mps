@@ -9849,5 +9849,205 @@
       </node>
     </node>
   </node>
+  <node concept="18kY7G" id="ghNkf76l1v">
+    <property role="TrG5h" value="check_ISysMLv2Usage_onlyVariantsInVariation" />
+    <property role="3GE5qa" value="variation" />
+    <node concept="1YaCAy" id="ghNkf76l1w" role="1YuTPh">
+      <property role="TrG5h" value="usage" />
+      <ref role="1YaFvo" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+    </node>
+    <node concept="3clFbS" id="ghNkf76l1x" role="18ibNy">
+      <node concept="3clFbJ" id="ghNkf76l1y" role="3cqZAp">
+        <node concept="3fqX7Q" id="ghNkf76l1z" role="3clFbw">
+          <node concept="2OqwBi" id="ghNkf76l1$" role="3fr31v">
+            <node concept="1YBJjd" id="ghNkf76l1_" role="2Oq$k0">
+              <ref role="1YBMHb" node="ghNkf76l1w" resolve="usage" />
+            </node>
+            <node concept="3TrcHB" id="ghNkf76l1A" role="2OqNvi">
+              <ref role="3TsBF5" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="ghNkf76l1B" role="3clFbx">
+          <node concept="3cpWs8" id="ghNkf76l1C" role="3cqZAp">
+            <node concept="3cpWsn" id="ghNkf76l1D" role="3cpWs9">
+              <property role="TrG5h" value="owner" />
+              <node concept="3Tqbb2" id="ghNkf76l1E" role="1tU5fm" />
+              <node concept="2YIFZM" id="ghNkf76l1F" role="33vP2m">
+                <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+                <ref role="37wK5l" to="5wt7:3aEYHD9EzLD" resolve="owningNamespace" />
+                <node concept="1YBJjd" id="ghNkf76l1G" role="37wK5m">
+                  <ref role="1YBMHb" node="ghNkf76l1w" resolve="usage" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="ghNkf76l1H" role="3cqZAp">
+            <node concept="1Wc70l" id="ghNkf76l1I" role="3clFbw">
+              <node concept="2OqwBi" id="ghNkf76l1J" role="3uHU7B">
+                <node concept="37vLTw" id="ghNkf76l1K" role="2Oq$k0">
+                  <ref role="3cqZAo" node="ghNkf76l1D" resolve="owner" />
+                </node>
+                <node concept="1mIQ4w" id="ghNkf76l1L" role="2OqNvi">
+                  <node concept="chp4Y" id="ghNkf76l1M" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:6jpO12Ek_66" resolve="ISysMLv2Type" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="ghNkf76l1N" role="3uHU7w">
+                <node concept="1PxgMI" id="ghNkf76l1O" role="2Oq$k0">
+                  <node concept="37vLTw" id="ghNkf76l1P" role="1m5AlR">
+                    <ref role="3cqZAo" node="ghNkf76l1D" resolve="owner" />
+                  </node>
+                  <node concept="chp4Y" id="ghNkf76l1Q" role="3oSUPX">
+                    <ref role="cht4Q" to="5rf1:6jpO12Ek_66" resolve="ISysMLv2Type" />
+                  </node>
+                </node>
+                <node concept="3TrcHB" id="ghNkf76l1R" role="2OqNvi">
+                  <ref role="3TsBF5" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbS" id="ghNkf76l1S" role="3clFbx">
+              <node concept="3clFbJ" id="ghNkf76l1T" role="3cqZAp">
+                <node concept="2OqwBi" id="ghNkf76l1U" role="3clFbw">
+                  <node concept="37vLTw" id="ghNkf76l1V" role="2Oq$k0">
+                    <ref role="3cqZAo" node="ghNkf76l1D" resolve="owner" />
+                  </node>
+                  <node concept="1mIQ4w" id="ghNkf76l1W" role="2OqNvi">
+                    <node concept="chp4Y" id="ghNkf76l1X" role="cj9EA">
+                      <ref role="cht4Q" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="ghNkf76l1Y" role="3clFbx">
+                  <node concept="2MkqsV" id="ghNkf76l1Z" role="3cqZAp">
+                    <node concept="Xl_RD" id="ghNkf76l20" role="2MkJ7o">
+                      <property role="Xl_RC" value="[variation-usage-owns-non-variant] A variation usage may own features only as variants (SysML v2 8.3.6.4, validateUsageVariationMembership)" />
+                    </node>
+                    <node concept="1YBJjd" id="ghNkf76l21" role="1urrMF">
+                      <ref role="1YBMHb" node="ghNkf76l1w" resolve="usage" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="9aQIb" id="ghNkf76l22" role="9aQIa">
+                  <node concept="3clFbS" id="ghNkf76l23" role="9aQI4">
+                    <node concept="2MkqsV" id="ghNkf76l24" role="3cqZAp">
+                      <node concept="Xl_RD" id="ghNkf76l25" role="2MkJ7o">
+                        <property role="Xl_RC" value="[variation-definition-owns-non-variant] A variation definition may own features only as variants (SysML v2 8.3.6.2, validateDefinitionVariationMembership)" />
+                      </node>
+                      <node concept="1YBJjd" id="ghNkf76l26" role="1urrMF">
+                        <ref role="1YBMHb" node="ghNkf76l1w" resolve="usage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="18kY7G" id="ghNkf76l27">
+    <property role="TrG5h" value="check_ISysMLv2Type_variationSpecialization" />
+    <property role="3GE5qa" value="variation" />
+    <node concept="1YaCAy" id="ghNkf76l28" role="1YuTPh">
+      <property role="TrG5h" value="type" />
+      <ref role="1YaFvo" to="5rf1:6jpO12Ek_66" resolve="ISysMLv2Type" />
+    </node>
+    <node concept="3clFbS" id="ghNkf76l29" role="18ibNy">
+      <node concept="3clFbJ" id="ghNkf76l2a" role="3cqZAp">
+        <node concept="2OqwBi" id="ghNkf76l2b" role="3clFbw">
+          <node concept="1YBJjd" id="ghNkf76l2c" role="2Oq$k0">
+            <ref role="1YBMHb" node="ghNkf76l28" resolve="type" />
+          </node>
+          <node concept="3TrcHB" id="ghNkf76l2d" role="2OqNvi">
+            <ref role="3TsBF5" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="ghNkf76l2e" role="3clFbx">
+          <node concept="1DcWWT" id="ghNkf76l2f" role="3cqZAp">
+            <node concept="3cpWsn" id="ghNkf76l2h" role="1Duv9x">
+              <property role="TrG5h" value="general" />
+              <node concept="3Tqbb2" id="ghNkf76l2i" role="1tU5fm" />
+            </node>
+            <node concept="2YIFZM" id="ghNkf76l2j" role="1DdaDG">
+              <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+              <ref role="37wK5l" to="5wt7:6wXJlaskCQq" resolve="explicitSupertypes" />
+              <node concept="1YBJjd" id="ghNkf76l2k" role="37wK5m">
+                <ref role="1YBMHb" node="ghNkf76l28" resolve="type" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="ghNkf76l2l" role="2LFqv$">
+              <node concept="3clFbJ" id="ghNkf76l2m" role="3cqZAp">
+                <node concept="1Wc70l" id="ghNkf76l2n" role="3clFbw">
+                  <node concept="2OqwBi" id="ghNkf76l2o" role="3uHU7B">
+                    <node concept="37vLTw" id="ghNkf76l2p" role="2Oq$k0">
+                      <ref role="3cqZAo" node="ghNkf76l2h" resolve="general" />
+                    </node>
+                    <node concept="1mIQ4w" id="ghNkf76l2q" role="2OqNvi">
+                      <node concept="chp4Y" id="ghNkf76l2r" role="cj9EA">
+                        <ref role="cht4Q" to="5rf1:6jpO12Ek_66" resolve="ISysMLv2Type" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="ghNkf76l2s" role="3uHU7w">
+                    <node concept="1PxgMI" id="ghNkf76l2t" role="2Oq$k0">
+                      <node concept="37vLTw" id="ghNkf76l2u" role="1m5AlR">
+                        <ref role="3cqZAo" node="ghNkf76l2h" resolve="general" />
+                      </node>
+                      <node concept="chp4Y" id="ghNkf76l2v" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:6jpO12Ek_66" resolve="ISysMLv2Type" />
+                      </node>
+                    </node>
+                    <node concept="3TrcHB" id="ghNkf76l2w" role="2OqNvi">
+                      <ref role="3TsBF5" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="ghNkf76l2x" role="3clFbx">
+                  <node concept="3clFbJ" id="ghNkf76l2y" role="3cqZAp">
+                    <node concept="2OqwBi" id="ghNkf76l2z" role="3clFbw">
+                      <node concept="1YBJjd" id="ghNkf76l2$" role="2Oq$k0">
+                        <ref role="1YBMHb" node="ghNkf76l28" resolve="type" />
+                      </node>
+                      <node concept="1mIQ4w" id="ghNkf76l2_" role="2OqNvi">
+                        <node concept="chp4Y" id="ghNkf76l2A" role="cj9EA">
+                          <ref role="cht4Q" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbS" id="ghNkf76l2B" role="3clFbx">
+                      <node concept="2MkqsV" id="ghNkf76l2C" role="3cqZAp">
+                        <node concept="Xl_RD" id="ghNkf76l2D" role="2MkJ7o">
+                          <property role="Xl_RC" value="[variation-usage-specializes-variation] A variation usage may not specialize a variation definition or usage (SysML v2 8.3.6.4, validateUsageVariationSpecialization)" />
+                        </node>
+                        <node concept="1YBJjd" id="ghNkf76l2E" role="1urrMF">
+                          <ref role="1YBMHb" node="ghNkf76l28" resolve="type" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="9aQIb" id="ghNkf76l2F" role="9aQIa">
+                      <node concept="3clFbS" id="ghNkf76l2G" role="9aQI4">
+                        <node concept="2MkqsV" id="ghNkf76l2H" role="3cqZAp">
+                          <node concept="Xl_RD" id="ghNkf76l2I" role="2MkJ7o">
+                            <property role="Xl_RC" value="[variation-definition-specializes-variation] A variation definition may not specialize another variation definition (SysML v2 8.3.6.2, validateDefinitionVariationSpecialization)" />
+                          </node>
+                          <node concept="1YBJjd" id="ghNkf76l2J" role="1urrMF">
+                            <ref role="1YBMHb" node="ghNkf76l28" resolve="type" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

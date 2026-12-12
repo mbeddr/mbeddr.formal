@@ -885,13 +885,13 @@
       <node concept="PMmxH" id="fNDJb49jjt" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
-      <node concept="PMmxH" id="1AFN7w022Qz" role="3EZMnx">
-        <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
-      </node>
       <node concept="1kHk_G" id="3$z5ynNJ7Hp" role="3EZMnx">
         <property role="ZjSer" value="variant" />
         <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="PMmxH" id="1AFN7w022Qz" role="3EZMnx">
+        <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="4mJZS3mQnvs" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
@@ -1146,6 +1146,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKq_" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5oZmK$O8rSL" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -1216,6 +1221,11 @@
       <node concept="PMmxH" id="fNDJb49jjK" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqA" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPwbZ" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPwbT" resolve="SysMLv2AttributeUsage_Declaration" />
       </node>
@@ -1278,6 +1288,11 @@
       <node concept="1kHk_G" id="6jpO12Endp$" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqB" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="5oZmK$O8rSO" role="3EZMnx">
@@ -1349,6 +1364,11 @@
       <node concept="PMmxH" id="fNDJb4FmO5" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqD" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="3F0ifn" id="BOR0Mn7wQ5" role="3EZMnx">
         <property role="3F0ifm" value="end" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
@@ -1376,6 +1396,11 @@
       <node concept="1kHk_G" id="4mJZS3mQnvm" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqC" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="fNDJb6O9Jd" role="3EZMnx">
@@ -1572,6 +1597,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqE" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="VFfRM4IMbR" role="3EZMnx">
         <ref role="PMmxG" node="VFfRM4IMbk" resolve="SysMLv2OccurrenceDefinition_Individual" />
         <node concept="2jxsUO" id="VFfRM7se_v" role="lGtFl" />
@@ -1645,6 +1675,11 @@
       <node concept="PMmxH" id="fNDJb4FmOb" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqG" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="3F0ifn" id="BOR0Mn7wQp" role="3EZMnx">
         <property role="3F0ifm" value="end" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
@@ -1677,6 +1712,11 @@
       <node concept="1kHk_G" id="4mJZS3mQnvp" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqF" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6jBzJl_bSw7" role="3EZMnx">
@@ -2381,6 +2421,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqH" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5oZmK$O8rSR" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -2890,6 +2935,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqI" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="BOR0Mn7tsp" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -2961,12 +3011,22 @@
       <node concept="PMmxH" id="fNDJb49jk9" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqK" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7w0238E" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6ohPCNYGp47" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqJ" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="BOR0Mn7w_X" role="3EZMnx">
@@ -3316,6 +3376,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqL" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="3MUZSeG2ph9" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -3387,12 +3452,22 @@
       <node concept="PMmxH" id="fNDJb49jjQ" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqN" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7w023qc" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6ohPCNYGp4a" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqM" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="3MUZSeG2phC" role="3EZMnx">
@@ -3601,12 +3676,22 @@
       <node concept="PMmxH" id="7ij$NeBPTaq" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqP" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZw2J" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="7ij$NeBPTar" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqO" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="7ij$NeBPTas" role="3EZMnx">
@@ -3765,6 +3850,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqQ" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="3MUZSeHP9Yd" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -3836,12 +3926,22 @@
       <node concept="PMmxH" id="fNDJb5ewyE" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqS" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZvzJ" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6ohPCNYGp4d" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqR" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="3WfSgMNgLX1" role="3EZMnx">
@@ -4461,6 +4561,11 @@
         <node concept="PMmxH" id="6i6xKqx2xPK" role="3EZMnx">
           <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
         </node>
+        <node concept="1kHk_G" id="6ompZTTSKqU" role="3EZMnx">
+          <property role="ZjSer" value="variant" />
+          <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+          <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+        </node>
         <node concept="1kHk_G" id="6i6xKqx2xPL" role="3EZMnx">
           <property role="ZjSer" value="end" />
           <ref role="1NtTu8" to="5rf1:BOR0Mn7teG" resolve="isEnd" />
@@ -4477,6 +4582,11 @@
         <node concept="1kHk_G" id="6i6xKqx2xPQ" role="3EZMnx">
           <property role="ZjSer" value="abstract" />
           <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+          <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+        </node>
+        <node concept="1kHk_G" id="6ompZTTSKqT" role="3EZMnx">
+          <property role="ZjSer" value="variation" />
+          <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
           <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
         </node>
         <node concept="PMmxH" id="6i6xKqx2xPR" role="3EZMnx">
@@ -4759,6 +4869,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqV" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5wFVtxsUzvm" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -4801,6 +4916,11 @@
       <node concept="1kHk_G" id="5wFVtxuhh5p" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqW" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="VFfRM4IMcb" role="3EZMnx">
@@ -4849,6 +4969,11 @@
       <node concept="1kHk_G" id="5wFVtxuhhJI" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqX" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="VFfRM4IMcf" role="3EZMnx">
@@ -4902,6 +5027,11 @@
       <node concept="1kHk_G" id="5wFVtxuhhKj" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKqY" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="5wFVtxuhhKk" role="3EZMnx">
@@ -4991,6 +5121,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKqZ" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5wFVtxuhhKT" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -5033,6 +5168,11 @@
       <node concept="1kHk_G" id="5wFVtxuhhLt" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKr0" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="5wFVtxuhhLu" role="3EZMnx">
@@ -5079,6 +5219,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKr1" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5wFVtxuhhM3" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -5121,6 +5266,11 @@
       <node concept="1kHk_G" id="5wFVtxuhhMB" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKr2" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="5wFVtxuhhMC" role="3EZMnx">
@@ -5167,6 +5317,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKr3" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5wFVtxuhhNd" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -5209,6 +5364,11 @@
       <node concept="1kHk_G" id="5wFVtxuhhNL" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKr4" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="5wFVtxuhhNM" role="3EZMnx">
@@ -5255,6 +5415,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKr5" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5wFVtxuhhOn" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -5297,6 +5462,11 @@
       <node concept="1kHk_G" id="5wFVtxuhhOV" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKr6" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="5wFVtxuhhOW" role="3EZMnx">
@@ -5343,6 +5513,11 @@
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKr7" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="5wFVtxuhhPx" role="3EZMnx">
         <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
@@ -5385,6 +5560,11 @@
       <node concept="1kHk_G" id="5wFVtxuhhQ5" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKr8" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="5wFVtxuhhQ6" role="3EZMnx">
@@ -5522,6 +5702,11 @@
       <node concept="PMmxH" id="3WfSgMMqljh" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKra" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="1kHk_G" id="VFfRMaJQVX" role="3EZMnx">
         <property role="ZjSer" value="end" />
         <ref role="1NtTu8" to="5rf1:BOR0Mn7teG" resolve="isEnd" />
@@ -5533,6 +5718,11 @@
       <node concept="1kHk_G" id="3WfSgMMqljr" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKr9" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="3WfSgMMqljs" role="3EZMnx">
@@ -6048,6 +6238,11 @@
       <node concept="PMmxH" id="6jBzJlxr2Ib" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKrc" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="3F0ifn" id="6jBzJlxr2Ic" role="3EZMnx">
         <property role="3F0ifm" value="end" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
@@ -6080,6 +6275,11 @@
       <node concept="1kHk_G" id="6jBzJlxr2Ip" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrb" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6jBzJl_bSww" role="3EZMnx">
@@ -6268,12 +6468,22 @@
       <node concept="PMmxH" id="3WfSgMNgLRR" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKre" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZejK" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="3WfSgMNgLS1" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrd" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="3WfSgMNgLS2" role="3EZMnx">
@@ -6345,12 +6555,22 @@
       <node concept="PMmxH" id="3WfSgMNgLTE" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKrg" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZezz" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="3WfSgMNgLTO" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrf" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="3WfSgMNgLTP" role="3EZMnx">
@@ -6427,12 +6647,22 @@
       <node concept="PMmxH" id="6p3MfvyWS$H" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKri" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZeOQ" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6p3MfvyWS$K" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrh" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6p3MfvyWS$L" role="3EZMnx">
@@ -6566,12 +6796,22 @@
       <node concept="PMmxH" id="3WfSgMNgLYs" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKrk" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZcph" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="3WfSgMNgLYA" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrj" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="3WfSgMNgLYB" role="3EZMnx">
@@ -7273,12 +7513,22 @@
       <node concept="PMmxH" id="7ij$NeFQBhQ" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKrm" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZcBQ" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="7ij$NeFQBhT" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrl" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="7ij$NeFQBhU" role="3EZMnx">
@@ -7793,12 +8043,22 @@
       <node concept="PMmxH" id="6_caVgneDMj" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKro" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZcT1" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6_caVgneDMm" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrn" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6_caVgneDMn" role="3EZMnx">
@@ -7908,12 +8168,22 @@
       <node concept="PMmxH" id="6_caVgneDNK" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKrq" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZd7S" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6_caVgneDNN" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrp" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6_caVgneDNO" role="3EZMnx">
@@ -8023,12 +8293,22 @@
       <node concept="PMmxH" id="6_caVgneDPd" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKrs" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZdoB" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6_caVgneDPg" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrr" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6_caVgneDPh" role="3EZMnx">
@@ -8638,6 +8918,11 @@
       <node concept="PMmxH" id="5wFVtxyoljr" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKru" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="3F0ifn" id="5wFVtxyoljs" role="3EZMnx">
         <property role="3F0ifm" value="end" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
@@ -8665,6 +8950,11 @@
       <node concept="1kHk_G" id="5wFVtxyoljD" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrt" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="5wFVtxyoljE" role="3EZMnx">
@@ -8698,6 +8988,11 @@
       <node concept="1kHk_G" id="4mJZS3mQnvj" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrv" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6jBzJl_bSwd" role="3EZMnx">
@@ -9219,6 +9514,11 @@
       <node concept="PMmxH" id="3Igz0sTouNx" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKrx" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="3F0ifn" id="3Igz0sTouNy" role="3EZMnx">
         <property role="3F0ifm" value="end" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
@@ -9246,6 +9546,11 @@
       <node concept="1kHk_G" id="3Igz0sTouNH" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrw" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="3Igz0sTouNI" role="3EZMnx">
@@ -10983,6 +11288,11 @@
       <node concept="1kHk_G" id="44nD5HpNsxi" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKry" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="PMmxH" id="VFfRM4IMbN" role="3EZMnx">
@@ -18547,12 +18857,22 @@
       <node concept="PMmxH" id="6HQ1eJ71ZYc" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
+      <node concept="1kHk_G" id="6ompZTTSKr$" role="3EZMnx">
+        <property role="ZjSer" value="variant" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="6HQ1eJ71ZYd" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
       <node concept="1kHk_G" id="6HQ1eJ71ZYe" role="3EZMnx">
         <property role="ZjSer" value="abstract" />
         <ref role="1NtTu8" to="5rf1:6jpO12Ek_68" resolve="isAbstract" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="1kHk_G" id="6ompZTTSKrz" role="3EZMnx">
+        <property role="ZjSer" value="variation" />
+        <ref role="1NtTu8" to="5rf1:3$z5ynMHEOR" resolve="isVariation" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
       </node>
       <node concept="1kHk_G" id="6HQ1eJ71ZYf" role="3EZMnx">
@@ -19045,6 +19365,120 @@
             <node concept="3clFbF" id="6HQ1eJjLETh" role="3cqZAp">
               <node concept="Xl_RD" id="6HQ1eJjLETi" role="3clFbG">
                 <property role="Xl_RC" value="Boolean literal" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="ghNkf6gXNU">
+    <property role="TrG5h" value="SysMLv2VariantReference_Editor" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1XX52x" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+    <node concept="3EZMnI" id="ghNkf6gXMU" role="2wV5jI">
+      <node concept="l2Vlx" id="ghNkf6gXMV" role="2iSdaV" />
+      <node concept="PMmxH" id="ghNkf6gXRM" role="3EZMnx">
+        <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
+      </node>
+      <node concept="3F0ifn" id="ghNkf6gXSt" role="3EZMnx">
+        <property role="3F0ifm" value="variant" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="3F1sOY" id="ghNkf6gXSx" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:3$z5ynQZkHY" resolve="references" />
+      </node>
+      <node concept="_tjkj" id="ghNkf6gXN2" role="3EZMnx">
+        <node concept="3EZMnI" id="ghNkf6gXN3" role="_tjki">
+          <node concept="3F0ifn" id="ghNkf6gXN4" role="3EZMnx">
+            <property role="3F0ifm" value=":" />
+          </node>
+          <node concept="3F2HdR" id="ghNkf6gXN5" role="3EZMnx">
+            <property role="2czwfO" value="," />
+            <ref role="1NtTu8" to="5rf1:5wFVtxwZ4u1" resolve="types" />
+            <node concept="l2Vlx" id="ghNkf6gXN6" role="2czzBx" />
+          </node>
+        </node>
+      </node>
+      <node concept="_tjkj" id="ghNkf6gXN7" role="3EZMnx">
+        <node concept="3EZMnI" id="ghNkf6gXN8" role="_tjki">
+          <node concept="3F0ifn" id="ghNkf6gXN9" role="3EZMnx">
+            <property role="3F0ifm" value=":&gt;" />
+          </node>
+          <node concept="3F2HdR" id="ghNkf6gXNa" role="3EZMnx">
+            <property role="2czwfN" value="false" />
+            <property role="2czwfO" value="," />
+            <ref role="1NtTu8" to="5rf1:6coPuU3buuy" resolve="subsets" />
+            <node concept="l2Vlx" id="ghNkf6gXNb" role="2czzBx" />
+          </node>
+        </node>
+      </node>
+      <node concept="_tjkj" id="ghNkf6gXNc" role="3EZMnx">
+        <node concept="3EZMnI" id="ghNkf6gXNd" role="_tjki">
+          <node concept="3F0ifn" id="ghNkf6gXNe" role="3EZMnx">
+            <property role="3F0ifm" value=":&gt;&gt;" />
+          </node>
+          <node concept="3F2HdR" id="ghNkf6gXNf" role="3EZMnx">
+            <property role="2czwfN" value="false" />
+            <property role="2czwfO" value="," />
+            <ref role="1NtTu8" to="5rf1:6coPuU3buuz" resolve="redefines" />
+            <node concept="l2Vlx" id="ghNkf6gXNg" role="2czzBx" />
+          </node>
+        </node>
+      </node>
+      <node concept="_tjkj" id="ghNkf6gXNu" role="3EZMnx">
+        <node concept="3EZMnI" id="ghNkf6gXNv" role="_tjki">
+          <node concept="3F0ifn" id="ghNkf6gXNw" role="3EZMnx">
+            <property role="3F0ifm" value="{" />
+            <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
+            <node concept="11L4FC" id="ghNkf6gXNx" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="3F2HdR" id="ghNkf6gXNy" role="3EZMnx">
+            <ref role="1NtTu8" to="5rf1:7PctyxVpiJA" resolve="content" />
+            <node concept="4$FPG" id="ghNkf6gXNz" role="4_6I_">
+              <node concept="3clFbS" id="ghNkf6gXN$" role="2VODD2">
+                <node concept="3clFbF" id="ghNkf6gXN_" role="3cqZAp">
+                  <node concept="2pJPEk" id="ghNkf6gXNA" role="3clFbG">
+                    <node concept="2pJPED" id="ghNkf6gXNB" role="2pJPEn">
+                      <ref role="2pJxaS" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="l2Vlx" id="ghNkf6gXNC" role="2czzBx" />
+            <node concept="pVoyu" id="ghNkf6gXND" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+            <node concept="lj46D" id="ghNkf6gXNE" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+            <node concept="pj6Ft" id="ghNkf6gXNF" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="3F0ifn" id="ghNkf6gXNG" role="3EZMnx">
+            <property role="3F0ifm" value="}" />
+            <ref role="1k5W1q" to="1ks0:2CEi94dh36z" resolve="ParensStyle" />
+          </node>
+          <node concept="l2Vlx" id="ghNkf6gXNH" role="2iSdaV" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="ghNkf6gXNI" role="3EZMnx">
+        <property role="3F0ifm" value=";" />
+        <node concept="pkWqt" id="ghNkf6gXNJ" role="pqm2j">
+          <node concept="3clFbS" id="ghNkf6gXNK" role="2VODD2">
+            <node concept="3cpWs6" id="ghNkf6gXNL" role="3cqZAp">
+              <node concept="2OqwBi" id="ghNkf6gXNM" role="3cqZAk">
+                <node concept="2OqwBi" id="ghNkf6gXNN" role="2Oq$k0">
+                  <node concept="pncrf" id="ghNkf6gXNO" role="2Oq$k0" />
+                  <node concept="3Tsc0h" id="ghNkf6gXNP" role="2OqNvi">
+                    <ref role="3TtcxE" to="5rf1:7PctyxVpiJA" resolve="content" />
+                  </node>
+                </node>
+                <node concept="1v1jN8" id="ghNkf6gXNQ" role="2OqNvi" />
               </node>
             </node>
           </node>

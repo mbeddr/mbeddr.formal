@@ -671,7 +671,6 @@
           </node>
         </node>
         <node concept="8GF0z" id="4WRUqFfWGQU" role="3w00ZY">
-          <property role="3b_rGi" value="true" />
           <property role="TrG5h" value="payload" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="8EhVq" id="4WRUqFfWGQY" role="SPUDo">
@@ -688,7 +687,6 @@
           </node>
         </node>
         <node concept="8GF0z" id="4WRUqFfWGQZ" role="3w00ZY">
-          <property role="3b_rGi" value="true" />
           <property role="TrG5h" value="battery" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="8EhVq" id="4WRUqFfWGR3" role="SPUDo">

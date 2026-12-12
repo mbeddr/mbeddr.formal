@@ -24728,7 +24728,7 @@
                   <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
                   <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
                   <node concept="Xl_RD" id="4mJZS3nnz5Q" role="37wK5m">
-                    <property role="Xl_RC" value="package P { part def D { variation attribute a : D; } }" />
+                    <property role="Xl_RC" value="package P { part def D { part a; part b; variation part v { variant a ::&gt; b; } } }" />
                   </node>
                   <node concept="Xl_RD" id="4mJZS3nnz5R" role="37wK5m">
                     <property role="Xl_RC" value="MatrixCase34" />
@@ -24768,7 +24768,7 @@
             <node concept="3clFbS" id="4mJZS3nnz6b" role="1zc67A">
               <node concept="3vlDli" id="4mJZS3nnz6c" role="3cqZAp">
                 <node concept="Xl_RD" id="4mJZS3nnz6f" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: variation usage prefix" />
+                  <property role="Xl_RC" value="Unsupported SysML v2 construct: reference subsetting / crossing on variant reference" />
                 </node>
                 <node concept="2OqwBi" id="4mJZS3nnz6g" role="3tpDZA">
                   <node concept="37vLTw" id="4mJZS3nnz6j" role="2Oq$k0">

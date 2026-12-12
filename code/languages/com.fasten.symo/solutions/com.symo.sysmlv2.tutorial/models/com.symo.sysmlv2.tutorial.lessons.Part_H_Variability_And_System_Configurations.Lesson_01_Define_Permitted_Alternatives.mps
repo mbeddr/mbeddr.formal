@@ -92,7 +92,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfWGGF" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 1 - Define permitted alternatives (about 30 minutes)&#10;&#10;Goal: describe the permitted design alternatives without selecting a particular configuration.&#10;&#10;Before you start: C5 specialization, C6 redefinition, C7 subsetting, and the behavior and analysis lessons. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- variation part def declares a reusable set of allowed alternatives&#10;- variant part names each permitted choice, typed by a component definition&#10;- variation part uses that choice set in a system family&#10;- specialization describes a kind; a variation explicitly lists the choices permitted here&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_payload_types - the common payload kind and the reusable component definitions&#10;_030_payload_choices - declare the allowed variants and a variation usage&#10;_040_exercise - your turn: permit two battery alternatives&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: H2, assemble a valid configuration." />
+      <property role="1_pRss" value="Lesson 1 - Define permitted alternatives (about 30 minutes)&#10;&#10;Goal: describe the permitted design alternatives without selecting a particular configuration.&#10;&#10;Before you start: C5 specialization, C6 redefinition, C7 subsetting, and the behavior and analysis lessons. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- variation part def declares a reusable set of allowed alternatives&#10;- variant part names each permitted choice, typed by a component definition&#10;- a part typed by the variation definition uses that choice set in a system family&#10;- specialization describes a kind; a variation explicitly lists the choices permitted here&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_payload_types - the common payload kind and the reusable component definitions&#10;_030_payload_choices - declare the allowed variants and use them in a system family&#10;_040_exercise - your turn: permit two battery alternatives&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: H2, assemble a valid configuration." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWGGG">
@@ -336,7 +336,6 @@
         <property role="TrG5h" value="DroneFamily" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="8GF0z" id="4WRUqFfWGHP" role="3w00ZY">
-          <property role="3b_rGi" value="true" />
           <property role="TrG5h" value="payload" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="8EhVq" id="4WRUqFfWGHT" role="SPUDo">
@@ -355,7 +354,7 @@
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGHU" role="3Z9vGx">
         <property role="TrG5h" value="review" />
-        <property role="1_pRss" value="DroneFamily has a variation usage payload typed by PayloadChoices. The multiplicity [1] says a configuration has one payload. It does not install both alternatives as two ordinary owned components. PayloadChoices lists the permitted choices; this family still leaves the choice open. An additional specialization of Payload is not automatically added to that list. H2 makes a selection by binding the variation role to one of its declared variants.&#10;&#10;This is a design choice. Operating modes and transitions describe what a configured system does over time; selecting a design alternative does not by itself model replacing a payload during a mission.&#10;&#10;The common language mechanism can also describe alternatives for other model elements, including attributes, actions and requirements. The payload example keeps this first lesson focused, while its performed actions and H2 mass calculation show the effect across concerns." />
+        <property role="1_pRss" value="DroneFamily has a part payload typed by PayloadChoices. Because PayloadChoices is a variation definition, payload is a variation point: its value must be one of the declared variants. Do not repeat the variation keyword on payload; a variation usage may not be typed by a variation definition. The multiplicity [1] says a configuration has one payload. It does not install both alternatives as two ordinary owned components. PayloadChoices lists the permitted choices; this family still leaves the choice open. An additional specialization of Payload is not automatically added to that list. H2 makes a selection by binding the variation role to one of its declared variants.&#10;&#10;This is a design choice. Operating modes and transitions describe what a configured system does over time; selecting a design alternative does not by itself model replacing a payload during a mission.&#10;&#10;The common language mechanism can also describe alternatives for other model elements, including attributes, actions and requirements. The payload example keeps this first lesson focused, while its performed actions and H2 mass calculation show the effect across concerns." />
       </node>
     </node>
   </node>
@@ -384,7 +383,7 @@
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGI3" role="3Z9vGx">
         <property role="TrG5h" value="task" />
-        <property role="1_pRss" value="Exercise (about 10 minutes). The battery kinds and their masses are supplied.&#10;1. Declare variation part def BatteryChoices specializing Battery.&#10;2. Inside it, declare variant part lipo typed by LiPoBattery and variant part solidState typed by SolidStateBattery.&#10;3. Give the supplied abstract DroneFamily a variation part battery typed by BatteryChoices, with multiplicity one.&#10;4. Explain why the model does not install both batteries, and why adding another specialization of Battery would not automatically make it an allowed choice.&#10;&#10;Review: identify a common kind, two variant usages, their variation definition and the variation usage in the family. H2 will make a selection." />
+        <property role="1_pRss" value="Exercise (about 10 minutes). The battery kinds and their masses are supplied.&#10;1. Declare variation part def BatteryChoices specializing Battery.&#10;2. Inside it, declare variant part lipo typed by LiPoBattery and variant part solidState typed by SolidStateBattery.&#10;3. Give the supplied abstract DroneFamily a part battery typed by BatteryChoices, with multiplicity one.&#10;4. Explain why the model does not install both batteries, and why adding another specialization of Battery would not automatically make it an allowed choice.&#10;&#10;Review: identify a common kind, two variant usages, their variation definition and the part in the family that it types. H2 will make a selection." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGI4" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
@@ -533,7 +532,7 @@
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGIG" role="3Z9vGx">
         <property role="TrG5h" value="answer" />
-        <property role="1_pRss" value="One possible solution. BatteryChoices specializes Battery and declares exactly two named alternatives: lipo : LiPoBattery and solidState : SolidStateBattery. The abstract DroneFamily uses that set through variation part battery : BatteryChoices [1]. No battery configuration is selected yet. Declaring two plain battery parts would describe two installed components instead of this choice." />
+        <property role="1_pRss" value="One possible solution. BatteryChoices specializes Battery and declares exactly two named alternatives: lipo : LiPoBattery and solidState : SolidStateBattery. The abstract DroneFamily uses that set through part battery[1] : BatteryChoices. No battery configuration is selected yet. Declaring two plain battery parts would describe two installed components instead of this choice." />
       </node>
       <node concept="3ZUotO" id="4WRUqFfWGIH" role="3Z9vGx">
         <property role="TrG5h" value="Battery" />
@@ -691,7 +690,6 @@
         <property role="TrG5h" value="DroneFamily" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="8GF0z" id="4WRUqFfWGJp" role="3w00ZY">
-          <property role="3b_rGi" value="true" />
           <property role="TrG5h" value="battery" />
           <property role="3815tZ" value="6mYk_gjY8wN/public" />
           <node concept="8EhVq" id="4WRUqFfWGJt" role="SPUDo">

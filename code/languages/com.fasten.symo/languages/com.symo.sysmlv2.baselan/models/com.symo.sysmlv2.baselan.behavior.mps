@@ -87176,5 +87176,26 @@
       </node>
     </node>
   </node>
+  <node concept="13h7C7" id="ghNkf6hptr">
+    <property role="3GE5qa" value="reference" />
+    <ref role="13h7C2" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+    <node concept="13hLZK" id="ghNkf6hpts" role="13h7CW">
+      <node concept="3clFbS" id="ghNkf6hptt" role="2VODD2">
+        <node concept="3clFbF" id="ghNkf6hpu9" role="3cqZAp">
+          <node concept="37vLTI" id="ghNkf6hpua" role="3clFbG">
+            <node concept="2OqwBi" id="ghNkf6hpub" role="37vLTJ">
+              <node concept="13iPFW" id="ghNkf6hpvJ" role="2Oq$k0" />
+              <node concept="3TrcHB" id="ghNkf6hpwq" role="2OqNvi">
+                <ref role="3TsBF5" to="5rf1:3$z5ynMHEOV" resolve="isVariant" />
+              </node>
+            </node>
+            <node concept="3clFbT" id="ghNkf6hpue" role="37vLTx">
+              <property role="3clFbU" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
