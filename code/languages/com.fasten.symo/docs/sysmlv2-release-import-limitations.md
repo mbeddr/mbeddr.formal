@@ -1,0 +1,34 @@
+# SysML v2 release corpus importer limitations
+
+The SyMO baselan importer recursively scanned `SysML-v2-Release/sysml/src` using the `importDirectoryCollectingErrors` call from `_010_ExistingFiles`. It attached 182 of 252 files. The attached models contained 4,575 textual qualified names before reification.
+
+The table counts the first importer rejection for each of the 70 rejected files. A file may contain further unsupported constructs after its first rejection. The labels are the importer diagnostics with the common prefix removed. Some diagnostics cover several forms, so the count applies to the whole diagnostic. This inventory measures import into baselan, before name reification.
+
+| Importer diagnostic | Files | Example |
+|---|---:|---|
+| transition, entry, do, exit or succession inside state body | 13 | `10c-Fuel Economy Analysis.sysml` |
+| event usage referencing an occurrence | 9 | `14c-Language Extensions.sysml` |
+| succession member | 9 | `17a-Sequence-Modeling.sysml` |
+| end usage with prefix metadata | 4 | `MedicalDeviceFailure.sysml` |
+| reference subsetting / crossing on usage | 4 | `ProductSelection_UnownedEnds.sysml` |
+| anonymous item usage | 3 | `Action Shorthand Example.sysml` |
+| assert of a referenced constraint | 3 | `ConstraintTest.sysml` |
+| specialization on perform reference | 3 | `12b-Allocation-1.sysml` |
+| transition form | 3 | `5-State-based Behavior-1a.sysml` |
+| guarded succession inside use case body | 2 | `18-Use Case.sysml` |
+| non-package, non-part, non-attribute, non-port, non-item definition element | 2 | `AHFNorwayTopics.sysml` |
+| 'then' before a member inside analysis body | 1 | `Analysis Case Definition Example.sysml` |
+| guarded succession prefix inside action body | 1 | `DecisionTest.sysml` |
+| named accept trigger expression | 1 | `ActionTest.sysml` |
+| named or bodied accept action | 1 | `3a-Function-based Behavior-1.sysml` |
+| non-attribute non-occurrence usage element | 1 | `EnumerationTest.sysml` |
+| non-attribute usage in interface body | 1 | `2a-Parts Interconnection.sysml` |
+| package inside definition or usage body | 1 | `PartTest.sysml` |
+| prefix metadata on requirement constraint | 1 | `RequirementMetadataExample.sysml` |
+| qualified name in feature chain | 1 | `FeaturePathTest.sysml` |
+| specialization on requirement constraint reference | 1 | `RequirementTest.sysml` |
+| specialization on verified requirement reference | 1 | `9-Verification-simplified.sysml` |
+| specialization part on render member | 1 | `ViewTest.sysml` |
+| typing, multiplicity, subsetting or redefinition on enumerated value | 1 | `MetadataTest.sysml` |
+| value assignment on behavior usage | 1 | `7a1-Variant Configuration - General Concept-a.sysml` |
+| value assignment on interface usage | 1 | `InterfaceTest.sysml` |
