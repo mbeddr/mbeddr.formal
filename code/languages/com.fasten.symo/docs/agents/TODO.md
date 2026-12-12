@@ -30,9 +30,11 @@ Side effects: the derived/constant cells added to the PartUsage/PortUsage/Render
 generated cell ids, so the caret annotations of `_093`, `_120`, `_719`–`_723`, `_726`, `_728` were
 re-anchored by keyword. `SysMLv2PartUsage_PortionKindContribution` used the grammar-cells `Before`
 location; it now uses a LEFT side transform like its siblings (`_093` green again).
-Open: the importer smoke suite run once after this showed 3 `IllegalModelAccessError` failures in
-`_660_TransitionGuardContracts` (read outside a read action in generated `getNodeById`, unrelated to
-these changes); the rerun froze MPS on the Wayland clipboard deadlock (see mps-gotchas, 2026-11-13).
+Follow-up fix: `_660_TransitionGuardContracts` (`accessMode=none` for its round trips) also carried three
+`has error transition_guard_result` checks, which crashed with `IllegalModelAccessError` outside a read action.
+The checks moved to the new root `_661_TransitionGuardChecks` (`accessMode=command`, copies of the three
+invalid-literal fixtures); `_660` keeps its fixtures without the checks. Mutation-checked: with the rule's
+condition retargeted to `UNKNOWN`, all three `_661` checks failed. Importer smoke: 559/559.
 
 ## Fidelity audit F2/F3/F5/F6/F8: placement and prefix checks (done 2026-12-12)
 

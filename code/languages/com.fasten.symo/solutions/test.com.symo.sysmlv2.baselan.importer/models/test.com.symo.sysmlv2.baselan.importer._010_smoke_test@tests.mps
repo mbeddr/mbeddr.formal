@@ -68258,13 +68258,6 @@
                 <node concept="3xLA65" id="3ruyclnFtbs" role="lGtFl">
                   <property role="TrG5h" value="guardIntegerLiteralIsInvalidMember" />
                 </node>
-                <node concept="7CXmI" id="15j4QwH_zQ8" role="lGtFl">
-                  <node concept="1TM$A" id="15j4QwH_B6p" role="7EUXB">
-                    <node concept="2PYRI3" id="15j4QwH_B6q" role="3lydEf">
-                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
-                    </node>
-                  </node>
-                </node>
               </node>
               <node concept="3xLA65" id="3ruyclnFtbt" role="lGtFl">
                 <property role="TrG5h" value="guardIntegerLiteralIsInvalidTransition" />
@@ -68337,13 +68330,6 @@
                 <node concept="3xLA65" id="3ruyclnFtdg" role="lGtFl">
                   <property role="TrG5h" value="guardDecimalLiteralIsInvalidMember" />
                 </node>
-                <node concept="7CXmI" id="15j4QwH_w_P" role="lGtFl">
-                  <node concept="1TM$A" id="15j4QwH_zQ6" role="7EUXB">
-                    <node concept="2PYRI3" id="15j4QwH_zQ7" role="3lydEf">
-                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
-                    </node>
-                  </node>
-                </node>
               </node>
               <node concept="3xLA65" id="3ruyclnFtdh" role="lGtFl">
                 <property role="TrG5h" value="guardDecimalLiteralIsInvalidTransition" />
@@ -68415,13 +68401,6 @@
                 </node>
                 <node concept="3xLA65" id="3ruyclnFtf_" role="lGtFl">
                   <property role="TrG5h" value="guardStringLiteralIsInvalidMember" />
-                </node>
-                <node concept="7CXmI" id="15j4QwH_qZH" role="lGtFl">
-                  <node concept="1TM$A" id="15j4QwH_ufY" role="7EUXB">
-                    <node concept="2PYRI3" id="15j4QwH_ufZ" role="3lydEf">
-                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
-                    </node>
-                  </node>
                 </node>
               </node>
               <node concept="3xLA65" id="3ruyclnFtfA" role="lGtFl">
@@ -129813,6 +129792,247 @@
             </node>
             <node concept="1jxXqW" id="6HQ1eJ7Esz2" role="37wK5m" />
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="39xV3dThBx7">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_661_TransitionGuardChecks" />
+    <node concept="1qefOq" id="39xV3dThBIO" role="1SKRRt">
+      <node concept="2h0jOr" id="39xV3dThBIP" role="1qenE9">
+        <property role="TrG5h" value="transitionGuards" />
+        <node concept="3Z9vzX" id="39xV3dThBIQ" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="66U8J" id="39xV3dThBIR" role="3Z9vGx">
+            <property role="TrG5h" value="Holder" />
+            <node concept="SPUEG" id="39xV3dThBIS" role="66U86">
+              <property role="TrG5h" value="a" />
+              <node concept="3xLA65" id="39xV3dThBIT" role="lGtFl">
+                <property role="TrG5h" value="guardIntegerLiteralIsInvalid4" />
+              </node>
+            </node>
+            <node concept="SPUEG" id="39xV3dThBIU" role="66U86">
+              <property role="TrG5h" value="b" />
+              <node concept="3xLA65" id="39xV3dThBIV" role="lGtFl">
+                <property role="TrG5h" value="guardIntegerLiteralIsInvalid6" />
+              </node>
+            </node>
+            <node concept="3oOLx2" id="39xV3dThBIW" role="66U86">
+              <property role="TrG5h" value="t" />
+              <node concept="31b6dk" id="39xV3dThBIX" role="31b6dK">
+                <node concept="3ldkbQ" id="39xV3dThBIY" role="31b6dj">
+                  <node concept="fooMJ" id="39xV3dThBIZ" role="3rczFo">
+                    <node concept="AsIwX" id="39xV3dThBJ0" role="fooMH">
+                      <node concept="AsIwU" id="39xV3dThBJ1" role="AsIwY">
+                        <ref role="AsIwW" node="39xV3dThBIS" resolve="a" />
+                        <node concept="3xLA65" id="39xV3dThBJ2" role="lGtFl">
+                          <property role="TrG5h" value="guardIntegerLiteralIsInvalid3" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="31b6dl" id="39xV3dThBJ3" role="31b6dW">
+                <node concept="2uUmlD" id="39xV3dThBJ4" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="39xV3dThBJ5" role="3fR_Pr">
+                    <node concept="AsIwX" id="39xV3dThBJ6" role="fooMH">
+                      <node concept="AsIwU" id="39xV3dThBJ7" role="AsIwY">
+                        <ref role="AsIwW" node="39xV3dThBIU" resolve="b" />
+                        <node concept="3xLA65" id="39xV3dThBJ8" role="lGtFl">
+                          <property role="TrG5h" value="guardIntegerLiteralIsInvalid5" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="37YT6C" id="39xV3dThBJ9" role="3QFEA6">
+                <node concept="2SUQDZ" id="39xV3dThBJa" role="37YT6D">
+                  <property role="2SUQDL" value="42" />
+                  <node concept="3xLA65" id="39xV3dThBJb" role="lGtFl">
+                    <property role="TrG5h" value="guardIntegerLiteralIsInvalidExpression" />
+                  </node>
+                </node>
+                <node concept="3xLA65" id="39xV3dThBJc" role="lGtFl">
+                  <property role="TrG5h" value="guardIntegerLiteralIsInvalidMember" />
+                </node>
+                <node concept="7CXmI" id="39xV3dThBJd" role="lGtFl">
+                  <node concept="1TM$A" id="39xV3dThBJe" role="7EUXB">
+                    <node concept="2PYRI3" id="39xV3dThBJf" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="39xV3dThBJg" role="lGtFl">
+                <property role="TrG5h" value="guardIntegerLiteralIsInvalidTransition" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="39xV3dThBJh" role="lGtFl">
+          <property role="TrG5h" value="expectedGuardIntegerLiteralIsInvalid" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="39xV3dThBJi" role="1SKRRt">
+      <node concept="2h0jOr" id="39xV3dThBJj" role="1qenE9">
+        <property role="TrG5h" value="transitionGuards" />
+        <node concept="3Z9vzX" id="39xV3dThBJk" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="66U8J" id="39xV3dThBJl" role="3Z9vGx">
+            <property role="TrG5h" value="Holder" />
+            <node concept="SPUEG" id="39xV3dThBJm" role="66U86">
+              <property role="TrG5h" value="a" />
+              <node concept="3xLA65" id="39xV3dThBJn" role="lGtFl">
+                <property role="TrG5h" value="guardDecimalLiteralIsInvalid4" />
+              </node>
+            </node>
+            <node concept="SPUEG" id="39xV3dThBJo" role="66U86">
+              <property role="TrG5h" value="b" />
+              <node concept="3xLA65" id="39xV3dThBJp" role="lGtFl">
+                <property role="TrG5h" value="guardDecimalLiteralIsInvalid6" />
+              </node>
+            </node>
+            <node concept="3oOLx2" id="39xV3dThBJq" role="66U86">
+              <property role="TrG5h" value="t" />
+              <node concept="31b6dk" id="39xV3dThBJr" role="31b6dK">
+                <node concept="3ldkbQ" id="39xV3dThBJs" role="31b6dj">
+                  <node concept="fooMJ" id="39xV3dThBJt" role="3rczFo">
+                    <node concept="AsIwX" id="39xV3dThBJu" role="fooMH">
+                      <node concept="AsIwU" id="39xV3dThBJv" role="AsIwY">
+                        <ref role="AsIwW" node="39xV3dThBJm" resolve="a" />
+                        <node concept="3xLA65" id="39xV3dThBJw" role="lGtFl">
+                          <property role="TrG5h" value="guardDecimalLiteralIsInvalid3" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="31b6dl" id="39xV3dThBJx" role="31b6dW">
+                <node concept="2uUmlD" id="39xV3dThBJy" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="39xV3dThBJz" role="3fR_Pr">
+                    <node concept="AsIwX" id="39xV3dThBJ$" role="fooMH">
+                      <node concept="AsIwU" id="39xV3dThBJ_" role="AsIwY">
+                        <ref role="AsIwW" node="39xV3dThBJo" resolve="b" />
+                        <node concept="3xLA65" id="39xV3dThBJA" role="lGtFl">
+                          <property role="TrG5h" value="guardDecimalLiteralIsInvalid5" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="37YT6C" id="39xV3dThBJB" role="3QFEA6">
+                <node concept="2SUQDY" id="39xV3dThBJC" role="37YT6D">
+                  <property role="2SUQDK" value="2.5" />
+                  <node concept="3xLA65" id="39xV3dThBJD" role="lGtFl">
+                    <property role="TrG5h" value="guardDecimalLiteralIsInvalidExpression" />
+                  </node>
+                </node>
+                <node concept="3xLA65" id="39xV3dThBJE" role="lGtFl">
+                  <property role="TrG5h" value="guardDecimalLiteralIsInvalidMember" />
+                </node>
+                <node concept="7CXmI" id="39xV3dThBJF" role="lGtFl">
+                  <node concept="1TM$A" id="39xV3dThBJG" role="7EUXB">
+                    <node concept="2PYRI3" id="39xV3dThBJH" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="39xV3dThBJI" role="lGtFl">
+                <property role="TrG5h" value="guardDecimalLiteralIsInvalidTransition" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="39xV3dThBJJ" role="lGtFl">
+          <property role="TrG5h" value="expectedGuardDecimalLiteralIsInvalid" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="39xV3dThBJK" role="1SKRRt">
+      <node concept="2h0jOr" id="39xV3dThBJL" role="1qenE9">
+        <property role="TrG5h" value="transitionGuards" />
+        <node concept="3Z9vzX" id="39xV3dThBJM" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="66U8J" id="39xV3dThBJN" role="3Z9vGx">
+            <property role="TrG5h" value="Holder" />
+            <node concept="SPUEG" id="39xV3dThBJO" role="66U86">
+              <property role="TrG5h" value="a" />
+              <node concept="3xLA65" id="39xV3dThBJP" role="lGtFl">
+                <property role="TrG5h" value="guardStringLiteralIsInvalid4" />
+              </node>
+            </node>
+            <node concept="SPUEG" id="39xV3dThBJQ" role="66U86">
+              <property role="TrG5h" value="b" />
+              <node concept="3xLA65" id="39xV3dThBJR" role="lGtFl">
+                <property role="TrG5h" value="guardStringLiteralIsInvalid6" />
+              </node>
+            </node>
+            <node concept="3oOLx2" id="39xV3dThBJS" role="66U86">
+              <property role="TrG5h" value="t" />
+              <node concept="31b6dk" id="39xV3dThBJT" role="31b6dK">
+                <node concept="3ldkbQ" id="39xV3dThBJU" role="31b6dj">
+                  <node concept="fooMJ" id="39xV3dThBJV" role="3rczFo">
+                    <node concept="AsIwX" id="39xV3dThBJW" role="fooMH">
+                      <node concept="AsIwU" id="39xV3dThBJX" role="AsIwY">
+                        <ref role="AsIwW" node="39xV3dThBJO" resolve="a" />
+                        <node concept="3xLA65" id="39xV3dThBJY" role="lGtFl">
+                          <property role="TrG5h" value="guardStringLiteralIsInvalid3" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="31b6dl" id="39xV3dThBJZ" role="31b6dW">
+                <node concept="2uUmlD" id="39xV3dThBK0" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="39xV3dThBK1" role="3fR_Pr">
+                    <node concept="AsIwX" id="39xV3dThBK2" role="fooMH">
+                      <node concept="AsIwU" id="39xV3dThBK3" role="AsIwY">
+                        <ref role="AsIwW" node="39xV3dThBJQ" resolve="b" />
+                        <node concept="3xLA65" id="39xV3dThBK4" role="lGtFl">
+                          <property role="TrG5h" value="guardStringLiteralIsInvalid5" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="37YT6C" id="39xV3dThBK5" role="3QFEA6">
+                <node concept="2SUQDX" id="39xV3dThBK6" role="37YT6D">
+                  <property role="2SUQDR" value="ready" />
+                  <node concept="3xLA65" id="39xV3dThBK7" role="lGtFl">
+                    <property role="TrG5h" value="guardStringLiteralIsInvalidExpression" />
+                  </node>
+                </node>
+                <node concept="3xLA65" id="39xV3dThBK8" role="lGtFl">
+                  <property role="TrG5h" value="guardStringLiteralIsInvalidMember" />
+                </node>
+                <node concept="7CXmI" id="39xV3dThBK9" role="lGtFl">
+                  <node concept="1TM$A" id="39xV3dThBKa" role="7EUXB">
+                    <node concept="2PYRI3" id="39xV3dThBKb" role="3lydEf">
+                      <ref role="39XzEq" to="6e71:6i6xKqzBnFK" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3xLA65" id="39xV3dThBKc" role="lGtFl">
+                <property role="TrG5h" value="guardStringLiteralIsInvalidTransition" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="39xV3dThBKd" role="lGtFl">
+          <property role="TrG5h" value="expectedGuardStringLiteralIsInvalid" />
         </node>
       </node>
     </node>

@@ -11,6 +11,17 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## `has error` checks in an `accessMode=none` NodesTestCase crash outside a read action (2026-12-12)
+
+A `NodesTestCase` set to `accessMode=none` (needed for round-trip methods, see the command-mode deadlock entry
+below) runs its generated node checks (`test_Node<label>Check…`, from `has error` / `has warning` annotations in
+`nodesToCheck`) without a read action too. They then fail before checking anything:
+`IllegalModelAccessError: You can read model only inside read actions` at `BaseTestBody.getNodeById`.
+Fix: keep node checks in a separate root with `accessMode=command`. If methods of the `none` root compare
+against the labeled fixtures, `COPY_NODE` the root, keep only the checked fixtures in the copy (drop its
+methods), and remove the check annotations from the original. A `has error` annotation does not hide the
+expected error from `check_root_node_problems`, so the original root's problem count stays the same.
+
 ## Renaming a helper called from generator queries leaves stale query classes (2026-12-11)
 
 After renaming a static method that generator template queries call, but which lives in a non-generator model
