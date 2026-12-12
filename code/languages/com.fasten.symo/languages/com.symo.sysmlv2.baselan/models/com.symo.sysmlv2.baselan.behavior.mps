@@ -13264,6 +13264,25 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="39xV3dUf7tZ" role="3cqZAp">
+          <node concept="2OqwBi" id="39xV3dUf7u0" role="3clFbw">
+            <node concept="37vLTw" id="39xV3dUf7u1" role="2Oq$k0">
+              <ref role="3cqZAo" node="1AFN7wme9T8" resolve="usage" />
+            </node>
+            <node concept="1mIQ4w" id="39xV3dUf7u2" role="2OqNvi">
+              <node concept="chp4Y" id="39xV3dUf7u3" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="39xV3dUf7u4" role="3clFbx">
+            <node concept="3cpWs6" id="39xV3dUf7u5" role="3cqZAp">
+              <node concept="3clFbT" id="39xV3dUf7u6" role="3cqZAk">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3cpWs6" id="1AFN7wme9Tg" role="3cqZAp">
           <node concept="22lmx$" id="1AFN7wme9Th" role="3cqZAk">
             <node concept="22lmx$" id="1AFN7wme9Ti" role="3uHU7B">
@@ -46680,6 +46699,39 @@
           <node concept="3clFbS" id="61dxE2jSwhm" role="3clFbx">
             <node concept="3cpWs6" id="61dxE2jSwhk" role="3cqZAp">
               <node concept="35c_gC" id="61dxE2jSM48" role="3cqZAk">
+                <ref role="35c_gD" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="39xV3dUf6$I" role="3cqZAp">
+          <node concept="1Wc70l" id="39xV3dUf6$J" role="3clFbw">
+            <node concept="2OqwBi" id="39xV3dUf6$K" role="3uHU7B">
+              <node concept="37vLTw" id="39xV3dUf6$L" role="2Oq$k0">
+                <ref role="3cqZAo" node="5LhAU6C8Tbm" resolve="owner" />
+              </node>
+              <node concept="1mIQ4w" id="39xV3dUf6$M" role="2OqNvi">
+                <node concept="chp4Y" id="39xV3dUf6$N" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="39xV3dUf6$O" role="3uHU7w">
+              <node concept="359W_D" id="39xV3dUf6$P" role="2Oq$k0">
+                <ref role="359W_E" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+                <ref role="359W_F" to="5rf1:3$z5ynQZkHY" resolve="references" />
+              </node>
+              <node concept="liA8E" id="39xV3dUf6$Q" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                <node concept="37vLTw" id="39xV3dUf6$R" role="37wK5m">
+                  <ref role="3cqZAo" node="5LhAU6C8Tbo" resolve="role" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="39xV3dUf6$S" role="3clFbx">
+            <node concept="3cpWs6" id="39xV3dUf6$T" role="3cqZAp">
+              <node concept="35c_gC" id="39xV3dUf6$U" role="3cqZAk">
                 <ref role="35c_gD" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
               </node>
             </node>
