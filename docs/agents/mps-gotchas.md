@@ -12,6 +12,14 @@ project's own) for open investigations.
 Tool argument shapes and step-by-step authoring workflows (editors, behavior, tests, structure changes) are in
 [mps-mcp-recipes.md](mps-mcp-recipes.md).
 
+## Renaming a helper called from generator queries leaves stale query classes (2026-12-11)
+
+After renaming a static method that generator template queries call, but which lives in a non-generator model
+(e.g. `GeneratorUtils` in the language), an incremental `MAKE` of the language and generator reports success.
+The template model did not change, so its compiled `QueriesGenerated` is not regenerated and still calls the old
+name. Generating a consumer then fails with `NoSuchMethodError: …<oldName>(SNode)` / "IF macro condition failed".
+Fix: `MAKE` the generator module with `rebuild: true`.
+
 ## "code too large for try statement" in `GrammarActionsDescriptor` when adding editor cells (2026-12-11)
 
 In `com.symo.sysmlv2.baselan`, the generated `GrammarActionsDescriptor.doGetSideTransformActions` is at Java's 64KB
