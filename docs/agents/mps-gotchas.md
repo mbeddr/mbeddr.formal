@@ -355,7 +355,7 @@ These came up while removing `SysMLv2PortUsage.conjugated` (audit D11).
 - To unwrap an expression (e.g. turn `assert !x` into `assert x`), `alter_nodes MOVE_NODE_TO_PARENT`
   refuses a single-valued role that is already occupied. Add an empty holder (`update_node ADD CHILD`
   with `{"concept": "...AssertStatement"}`), move the inner expression into it, then delete the old
-  statement with `SET CHILD` and no `childJson`. The inner subtree keeps its node ids.
+  statement with `SET CHILD` (no `childJson`). The inner subtree keeps its node ids.
 
 ## Helper parameters typed `Iterable<node<>>` reject typed node lists (2026-12-02)
 
@@ -465,14 +465,27 @@ Launching several run configurations (`execute_run_configuration`) in parallel o
 in the MPS IDE and produces spurious failures in all of them. Start the next suite only after the
 previous run has finished. With `waitForExit:false`, the call returns at launch. Follow its full output for the final suite summary.
 
-## A whole-module MAKE that exceeds the MCP timeout is cancelled and leaves stale classes (2026-11-27)
+## MAKE timeouts and recovery (2026-11-27)
 
-A cancelled language MAKE left the SysML module with generated Java and stale classes. Tests then failed with
-`NoClassDefFoundError` or unexpected scope errors. In the cancelled run, the log said
-"No input. Skipping optional target ... reloadClasses". Compare the affected `source_gen` Java file’s
-timestamp with its corresponding `classes_gen` class file to see whether compilation caught up. If TextGen finished, retry MAKE on the owning module with
-`rebuild:false` to compile the dirty sources. Check the build result before rerunning the suites. See the
-[incremental MAKE and recovery rules](../../.claude/skills/mps-mcp-workflow/references/node-editing-rules.md).
+Observed on 2026-11-16, 2026-11-17, 2026-11-19 and 2026-11-27.
+
+A cancelled baselan MAKE left fresh Java in `source_gen` and stale bytecode in `classes_gen`. Tests
+failed with `NoClassDefFoundError` or unexpected scope errors. The log showed
+"No input. Skipping optional target ... reloadClasses". Compare the affected Java file’s timestamp
+with its corresponding class file. In a MAKE of the language, importer and tests together, the log
+showed only the language cycle before `JobCancellationException`. Make any remaining modules in dependency order.
+
+- **Compilation interrupted after TextGen.** Retry MAKE on the owning module with `rebuild:false`.
+  It compiles dirty generated Java and generates dirty models. Check the build result before rerunning
+  the suites. See [incremental MAKE](../../.claude/skills/mps-mcp-workflow/references/node-editing-rules.md).
+- **Clean module rebuild repeatedly times out.** Split generation by affected aspect model. Making
+  just the changed typesystem model took seconds and returned `runtimeReady:true` during mutation
+  checks. In another run, making one small model after TextGen compiled the whole module against the
+  regenerated sources. A model MAKE can also finish with stale bytecode, so verify compilation before
+  running tests. See [compile before running](../../.claude/skills/mps-run-configurations/references/compile-before-run.md).
+- **A behavior method was recreated.** Its generated name included its new ID
+  (`hasAllocationKeyword_id6p3Mfvy3Gw9`). Compiling the behavior model alone failed because the
+  editor and TextGen sources still used the old name. Regenerate those caller models too.
 
 ## The `ResolveQualifiedNameText` intention silently does nothing for names not in scope (2026-11-27)
 
@@ -645,12 +658,6 @@ twice, without and then with the used language, shows the difference in one run.
   mutation in `ApplicationManager.getApplication().invokeAndWait(closure { command with
   project.getRepository() { ... } })`, as `TestUtils.parseFileIntoModel` does.
 
-## Recreating a behavior method can invalidate generated callers (2026-11-17)
-
-A recreated method got a new generated name (`hasAllocationKeyword_id6p3Mfvy3Gw9`). Compiling the
-behavior model alone failed because the editor and TextGen sources still used the old name. Regenerate
-the affected caller models as well. If a timeout interrupts compilation, use the incremental module retry above.
-
 ## Large editor TextGen can be dominated by anonymous-class names for debug information (2026-11-17)
 
 A JFR recording of a successful SysML editor rebuild (about 50 s) found
@@ -699,11 +706,8 @@ the case, and verify component refactorings with MAKE, not only root checks.
   therefore need no user rebuild: mutate, MAKE `{"models":[<importer model>]}`, run the suite, restore
   the saved `print_node deep` JSON with `SET CHILD`, then MAKE again.
 
-## Interrupted multi-module MAKE, grammar-cell editor builders and trace.info spans (2026-11-17)
+## Grammar-cell editor builders and trace.info spans (2026-11-17)
 
-- With several modules in one MAKE (language + importer + tests), cancellation can drop
-  every module after the one still building. The log showed only the language cycle before
-  `JobCancellationException`. Make the remaining dependent modules in order.
 - **Editors built with grammar cells generate `<Concept>_EditorBuilder_a.java`.** `<Concept>_Editor.java`
   is only a stub that delegates, so its timestamp and content do not change when the editor changes.
   Grep (or wait on) the `_EditorBuilder_a.java` file to confirm a regeneration.
@@ -759,15 +763,6 @@ behavior silently tests nothing; cover such behavior with a sandbox or tutorial 
 Start with a model check. In the 58-root SysML library it timed out. In that case enumerate the model’s roots
 and check them individually. A completed model check already covers its roots.
 
-## Model-scoped MAKE can shorten an expensive clean rebuild (2026-11-16)
-
-A clean module rebuild of baselan repeatedly timed out. Splitting generation by changed aspect model
-helped on this language. Making the changed typesystem model took seconds and reported `runtimeReady:true`
-during mutation checks. On another baselan run, after TextGen finished but compilation timed out, making
-one small model compiled the whole module against the regenerated sources. A model MAKE can also finish
-after generation with stale bytecode. Incremental module MAKE covers both dirty models and dirty generated
-Java before a test launch. See [compile before running](../../.claude/skills/mps-run-configurations/references/compile-before-run.md).
-
 ## Replacing a method with `parse_java_and_insert` gives it a new id and orphans its callers (2026-11-15)
 
 Re-inserting a method (to change its body) creates a new node id. Callers that pointed at the old id
@@ -785,7 +780,7 @@ child first, then move.
 
 The first rebuild of a language often returns "The operation timed out". An immediate second call
 answers `Another make session is already active` while the cancelled session is cleaned up. A timed-out
-MAKE is cancelled and can leave stale classes (see the 2026-11-17 and 2026-11-27 entries): check the
+MAKE is cancelled and can leave stale classes (see [MAKE timeouts and recovery](#make-timeouts-and-recovery-2026-11-27)): check the
 state, then retry deliberately, with a narrower scope if possible.
 
 ## `model_used_language ADD` can time out (2026-11-15)
@@ -916,9 +911,7 @@ source text, then inspect generated Java or run the roundtrip test.
 
 - Node references must include the model name: `r:<uuid>(<model name>)/<id>`; without it the call
   fails with `INVALID_REFERENCE`.
-- `update_node` has only `ADD` and `SET`; deletion is `SET CHILD` with `childNodeRef` and no
-  `childJson`. `alter_nodes` has no `DELETE`. `SET CHILD` with `childNodeRef` + `childJson` (inline JSON
-  or an absolute file path) replaces a subtree in place.
+- For child deletion and replacement with `SET CHILD`, see [mps-node-editing](../../.claude/skills/mps-node-editing/SKILL.md).
 - Plain Java in a behavior model resolves `SNode` only fully qualified and with an MPS.OpenAPI dependency; prefer smodel code.
 - Use `Node_GetSConceptOperation` (`node.concept` is deprecated); `isSuperConceptOf` is on it.
 - JDK method references need the full target reference as printed
@@ -970,7 +963,7 @@ source text, then inspect generated Java or run the roundtrip test.
 
 ## Scopes over imported models, behavior calls in tests (2026-11-07)
 
-- Deleting a property from a concept (`update_node SET CHILD` without json on the PropertyDeclaration, or `alter_structure UPDATE_CONCEPT_PROPERTY` without `dataType`) leaves the old values on every instance as unknown properties: MPS keeps and re-saves them, the registry line `<property id=... name="x" index=...>` stays in each model file, and `update_node SET PROPERTY` refuses the name ("not found in concept"). Migrate data first, then clean the stale values (hundreds of "Property X does not belong to the concept" errors otherwise). What worked: a console `BLCommand` (insert with `insert_console_command_from_json`, run with `run_console_command`) looping `for (SNode n : #instances(TheConcept))`, collecting `n.getProperties()` whose `getName()` equals the old name into a list and calling `n.setProperty(p, null)` on each; the Java part was inserted with `parse_java_and_insert` (featureKind STATEMENTS, `parentRef` = the body StatementList, `role` statement; FQNs `org.jetbrains.mps.openapi.model.SNode` / `...language.SProperty` resolve) and the iterable swapped to `#instances` with `update_node SET CHILD`.
+- Deleting a property from a concept (deleting the PropertyDeclaration with `update_node SET CHILD` and no `childJson`, or `alter_structure UPDATE_CONCEPT_PROPERTY` without `dataType`) leaves the old values on every instance as unknown properties: MPS keeps and re-saves them, the registry line `<property id=... name="x" index=...>` stays in each model file, and `update_node SET PROPERTY` refuses the name ("not found in concept"). Migrate data first, then clean the stale values (hundreds of "Property X does not belong to the concept" errors otherwise). What worked: a console `BLCommand` (insert with `insert_console_command_from_json`, run with `run_console_command`) looping `for (SNode n : #instances(TheConcept))`, collecting `n.getProperties()` whose `getName()` equals the old name into a list and calling `n.setProperty(p, null)` on each; the Java part was inserted with `parse_java_and_insert` (featureKind STATEMENTS, `parentRef` = the body StatementList, `role` statement; FQNs `org.jetbrains.mps.openapi.model.SNode` / `...language.SProperty` resolve) and the iterable swapped to `#instances` with `update_node SET CHILD`.
 - A scope that collects roots with `model.roots(C)` sees only the current model. Use `model.rootsIncludingImported(C)` so imported models (and accessory/library models) are visible; adding the model dependency alone does not help ("reference X is out of search scope").
 - A behavior method is called from a `NodesTestCase` with the lang.behavior `Node_ConceptMethodCall`, bound to the method's BASE declaration (e.g. the interface's abstract method). `InstanceMethodCallOperation` is out of scope there; the smodel one is deprecated.
 - `AssertStatement` by name in a test resolves to lang.typesystem's; use the full baseLanguage concept ref.
@@ -978,7 +971,7 @@ source text, then inspect generated Java or run the roundtrip test.
 
 ## Mutation checks and BaseLanguage edits through MCP (2026-11-05)
 
-- `trace.info` node ids and line numbers are unreliable for choosing which node to delete. A mutation check that deleted two nodes picked from `trace.info` removed the `isAbstract` assignments instead of the intended calls. Always `print_node` (PLAIN TEXT) the exact node before `update_node SET CHILD` without `childJson` (that deletes it).
+- `trace.info` node ids and line numbers are unreliable for choosing which node to delete. A mutation check that deleted two nodes picked from `trace.info` removed the `isAbstract` assignments instead of the intended calls. Always `print_node` (PLAIN TEXT) the exact node before deleting it with `SET CHILD`.
 - `parse_java_and_insert` cannot resolve a bare `SNode` type inside a method body (it yields "Unresolved reference: SNode" and a compile error on make). Use `org.jetbrains.mps.openapi.model.SNode`, or avoid a local of that type. Always MAKE after a restore, as the type error only shows at make time.
 - `parse_java_and_insert` replace mode on a `StatementList` wipes the old list; replace a single statement node, or insert with `mode: child` and `position` to restore one.
 - `print_node` ignores `outputFile`; with a small `maxInlineBytes` it returns a temp-file path instead.
@@ -1006,23 +999,91 @@ source text, then inspect generated Java or run the roundtrip test.
 - A replaced method gets a new node id and a fresh set of `SNode` ClassifierTypes that must be repointed (role `classifier`) each time. Edit the code once, not in several replace rounds.
 - Mind the helper's return type: `extractAbstractFor` returns a boolean and does not set anything, so check what a helper does before using it as a setter.
 
-## Moving a containment link to a super-concept strands persisted children; `children.ofConcept` needs `.toList` (2026-11-04)
+## Structure changes can strand stored data (2026-11-04)
 
-- A containment link is identified by (declaring concept, link id). If you move a link declaration from concept `A` up into an abstract super-concept `B` (even keeping the same link id), every persisted `A` instance has its children stored under a role that is no longer `A`'s own link: `print_node` shows `declared:false`, editors and tests fail, and the full suite breaks (14 failures, 116 instances in our case). Do not move it without a versioned migration. An alternative is to leave the link where it is and give the second concept its own link, with a common abstract base carrying behavior (scopes, helpers) reading `this.children.ofConcept<X>`. Moving it back (`alter_nodes MOVE_NODE_TO_PARENT`) restores validity.
+Observed on 2026-08-28, 2026-10-20, 2026-10-21 and 2026-11-04. The November 8 migration check is recorded below.
+
+- **Moving a containment link.** The declaring concept and link ID together identify a role. After
+  moving a link from `A` to abstract superconcept `B` with its ID intact, the old children disappeared
+  from editors. The full suite had 14 failures across 116 affected instances. Do not move a link
+  declaration without a versioned migration (see below). Moving the declaration
+  back with `alter_nodes MOVE_NODE_TO_PARENT` restored validity. Another design kept a distinct link on
+  each concept and shared the scope/helper behavior on a common abstract base using `this.children.ofConcept<X>`.
+- **Deleting or retargeting a child link.** Removing a `LinkDeclaration` (including a narrowed
+  `substructure` override) leaves its stored children under the old identity. Even sandbox models can
+  lose visible content. Language checks can pass and instance checks can miss the orphaned children.
+  Inspect `declared:false` roles with `print_node`. `AssertNodeEquals` and editor tests still count
+  both slots, reporting "Different children count in role: type [was: 0, expected: 1]" beside its
+  mirror "[was: 1, expected: 0]". `reload_all` did not restore the children.
+- **Recovering children.** Use `query_nodes FIND_INSTANCES` on the child concept to get its ID and
+  old `parentReference`. Reattach it with `alter_nodes MOVE_NODE_TO_PARENT` (`nodeReference`,
+  `newParentRef`, new `role`). This preserved annotations. When switching `extends`, rename the old
+  link’s `role`/ `name` to `legacyX` first and rebuild the language. Before the rebuild the move
+  reported success but moved nothing because it resolved roles against the compiled structure.
+  Move the children before deleting the old links. For a fixture whose orphan cannot be addressed,
+  replace the owning node with `update_node SET CHILD` using `childNodeRef` and `childJson`.
 - Verified migration route (2026-11-08): use native `PureMigrationScript` / `MoveContainmentLink` (and `MoveProperty` for flags), with explicit cached source and target identities. Their ID fields use base-36 strings. Keep temporary old-owner declarations with the original feature IDs while compiling the migration; apply it before removing them. A copied declaration's feature-ID property must be checked explicitly. `ReflectionNodeReference` plus cached source IDs allows the migration to survive removal of the old declaration. Rebuild the language to expose its new version, then use `run_migrations CHECK/APPLY`; APPLY also saves/unloads models, so compare semantic snapshots after reloading to verify preservation. Keeping the moved declaration's node ID does not replace this migration.
 - Narrowing a child role's type (`source: ConnectorEnd` to `FeatureChainEnd`) leaves persisted children of the old type in place ("Incompatible target concept in the child role"). Find the owners with `query_nodes FIND_INSTANCES`, then replace each child with `update_node SET CHILD` (`childNodeRef` plus `childJson`). References of the new child (e.g. `usage`) are set in a second `update_node SET REFERENCE` call. Read the actual child IDs from the resulting tree.
-- In behavior code, `this.children.ofConcept<X>` generates `CollectionSequence.fromCollection(Iterable)`, which does not compile. Insert `.toList` after `children`; when you then call `.get(i)`, add another `.toList` after `ofConcept<X>` (`.last` only needs the first one).
+- **Deleted property or reference.** Removing a `PropertyDeclaration` or reference link leaves stored
+  values in existing instances. Both `get_concept_details` and `check_root_node_problems` could report
+  clean while the live editor flagged the data. `update_node SET PROPERTY` or `SET REFERENCE` refused
+  with "Property/Reference link '...' not found in concept '...'". Reusing the name for a child left
+  both the old `references` and new `children` entries even after a clean rebuild. Migrate values
+  while the old role is still accessible.
+- **Inherited property.** After a direct `name` was replaced by `INamedConcept.name`, `SET PROPERTY`
+  succeeded and `print_node` showed the value. Only a per-root check exposed the stale association:
+  "Property <Concept>.name does not belong to the concept <Concept>".
+- **Check the child count after replacement.** An older session found an extra sibling on a concept with
+  a seeding constructor. The current [blueprint rules](../../.claude/skills/mps-node-editing/SKILL.md)
+  clear an explicitly supplied child role before filling it. If this recurs, inspect the parent and the
+  constructor’s side effects.
+
+## Materialize children before filtering by concept (2026-11-04)
+
+In behavior code, `this.children.ofConcept<X>` generates `CollectionSequence.fromCollection(Iterable)`, which does not compile. Insert `.toList` after `children`; when you then call `.get(i)`, add another `.toList` after `ofConcept<X>` (`.last` only needs the first one).
 
 ## Importer tests do not see placement constraints (2026-11-03)
 
 - A new concept can round-trip through the importer and still be unusable in the editor: parsing builds the tree without checking `can be child`. Always check a sandbox root (`check_root_node_problems`) for "cannot be child" errors, and add a nested usage to a placement test (`_030_PartUsagePlacement`).
 - A short-name `SNode` in `parse_java_and_insert` input stays unresolved (it shows in the response's `problems`); write it fully qualified, or fix it with `update_node SET REFERENCE` on the `classifier` role of each type node.
-- Test-method MCP time-outs are not always memory: see the `accessMode=command` entry above.
+- Test-method MCP time-outs are not always memory: see [command mode and async text generation](#nodestestcase-command-mode-deadlocks-async-text-generation-2026-11-03).
 - A new `if (...) { return true; }` guard added to a `can be child` function must be moved to position 0 (`alter_nodes MOVE_CHILD`, `position: 0`), because `ADD CHILD` appends after the final expression statement that carries the function's result.
 
-## NodesTestCase `accessMode=command` deadlocks tests that generate text in-process (2026-11-03)
+## NodesTestCase command mode deadlocks async text generation (2026-11-03)
 
-A `NodesTestCase` with `accessMode=command` runs its body inside a write command on the EDT. A test that calls `RoundtripTestUtils.generateText` (it waits on a background `FutureTask` that needs the model lock) then blocks forever: the UI freezes in 30 s slices, the log shows `Unsafe.park` under `generateText`, and `execute_run_configuration` only reports "The operation timed out" (not memory). Round-trip roots must use `accessMode=none`. Rejection tests that assert on an unwrapped `RuntimeException` message need `command` (otherwise the message is prefixed with `java.lang.RuntimeException:`), so keep them in a separate root. Moving test methods between roots: `alter_nodes MOVE_NODE_TO_PARENT` with `newParentRef` and `role` (`MOVE_CHILD` only reorders within one parent).
+Observed on 2026-10-10, 2026-10-12, 2026-10-31 and 2026-11-03.
+
+A `NodesTestCase` created with `mps_mcp_create_root_node` defaults to `accessMode=command`.
+Compare its `print_node` output with a working IDE-authored root, which may use `none`.
+`BaseTestBody.runWithinCommand` runs the whole `SimpleNodeTest` on the EDT under a write lock.
+`jetbrains.mps.text.TextGeneratorEngine.generateText(model)` returns a `Future<TextGenResult>`.
+The thread dump showed `AWT-EventQueue-0` waiting in `Future.get` and `textgen-thread-1` waiting for
+the read permit held up by that write lock. Compilation and `check_root_node_problems` both passed.
+
+- **Symptoms.** The UI froze in 30-second intervals with `Unsafe.park` under `generateText`.
+  `execute_run_configuration` reported "The operation timed out". On `.get(30, TimeUnit.SECONDS)`,
+  `FutureTask.get` threw a message-less `TimeoutException`. Returning `e.getMessage()` from
+  `RoundtripTestUtils.generateText` turned it into `expected:<...text...> but was:<null>`.
+  The library probe spent about 12 minutes on 25 importable files at 30 seconds each
+  ("the TextGeneratorEngine worker never got its lock"). With `none`, a 151 KB file took about
+  70 ms to parse and build and 15 ms to generate text.
+- **Round-trip tests.** Set the root’s `accessMode` to the enum literal `"none"` with
+  `update_node SET PROPERTY`. In the helper, start generation inside a narrow `read action`
+  (`ExecuteLightweightCommandStatement` / `runReadAction`) and wait for the future outside it.
+  The read action works on the pooled thread. Its body is a statement list: declare the result
+  variable (e.g. `string generateText;`) outside the block and assign inside when obtaining a value there.
+- **Mutations on the pooled thread.** Wrap `TemporaryModels.getInstance().createEditable(...)`,
+  `SysMLv2Importer.importText(...)` and `TemporaryModels.getInstance().dispose(...)` in EDT write commands.
+  `ExecuteCommandStatement` asserts `ThreadingAssertions.assertEventDispatchThread`. For the helper and
+  `ApplicationManager` stub reference, see [test write commands](#test-write-commands-on-pooled-threads-require-invokeandwait-2026-10-12).
+  When authoring the Java wrapper with `mps_mcp_parse_java_and_insert`, find the stub with
+  `mps_mcp_search_root_node_by_name(scope: "all")`. Concept search excludes Java stub classes.
+  The generator handles effectively-final captures without an array holder.
+- **Rejection tests.** Tests asserting the unwrapped `RuntimeException` message needed `command`,
+  otherwise the message gained the prefix `java.lang.RuntimeException:`. Keep these in a separate
+  root. Move methods with `alter_nodes MOVE_NODE_TO_PARENT` (`newParentRef`, `role`).
+  `MOVE_CHILD` reorders within one parent.
+- **Rule of thumb.** `command{}` (write lock) is EDT-only; `read action{}` (read lock) works from any thread; `accessMode=command` on the whole test is only safe when nothing in the body blocks waiting on another thread that needs a lock.
 
 ## A constraint change can turn a test in a different test module red (2026-11-02)
 
@@ -1062,10 +1123,6 @@ whose declarations were outside the copied subtree. Repoint them to the destinat
 - After a language MAKE or an explicit `reload_all`, previously created JUnit configurations disappeared in this project. If the runner reports "not found", check `get_run_configurations` and recreate the missing configuration with the original `nodeReference` and `configurationName`.
 - A blueprint that references an editor component by id (`CellModel_Component.editorComponent`) is only checked for "resolves to something". Taking the id from another component's neighbour gave `ISysMLv2Member_Visibility` instead of the wanted short-name component and nothing failed: the round-trip tests (textGen only) stayed green and only the editor was wrong. After patching editors, run `check_root_node_problems` and read the `target` names of the `CellModel_Component` references, or print the sandbox node (`print_node PLAIN TEXT`) to see the cells.
 
-## A NodesTestCase with `accessMode` = `command` makes every `TextGeneratorEngine` call wait 30 s (2026-10-31)
-
-A test root created through `create_root_node` defaults to `accessMode` `command`. At that setting the test body runs inside a write command, and `RoundtripTestUtils.generateText` hands the work to a `TextGeneratorEngine` worker that never gets its lock, so each call ends in the 30 s timeout ("the TextGeneratorEngine worker never got its lock"). The library probe looked like a 12-minute slow importer for this reason alone: 25 importable files x 30 s. Measured with `accessMode` `none`, the importer handles a 151 KB file in about 70 ms (parse + build) and 15 ms (text generation). Before optimizing, time the phases; set the root to `none` with `update_node` kind `PROPERTY`, operation `SET`, property `accessMode`, value `"none"`.
-
 ## Heavy test runs under memory pressure (2026-10-31)
 
 - `execute_run_configuration` can return before the run ends or report "The operation timed out" while MPS keeps running; the result carries `fullOutputPath` (a log under `<MPS>/system/tmp/ij_run_*.log`). Poll that log for `FINISH_RUN_TEST` and `TEST_FAILURE_BEGIN` instead of re-running (a second run waits on the first's lock and times out too).
@@ -1073,7 +1130,7 @@ A test root created through `create_root_node` defaults to `accessMode` `command
 
 ## A parsed call to a method that does not exist yet stays an `UnknownInstanceMethodCall`; `FIX_REFERENCES` does not repair it (2026-10-31)
 
-Inserting a method with `parse_java_and_insert` whose body calls a *not yet existing* instance method (`this.importEnumeratedValue(x)`) produces an `UnknownInstanceMethodCall` (property `callee`); creating the callee afterwards and running `alter_nodes FIX_REFERENCES` still reports "All references are already correctly resolved". Insert the callee first, or rebuild the call by hand: `DotExpression` (operand `ThisExpression`, operation `InstanceMethodCallOperation` with `baseMethodDeclaration` and `actualArgument`), `ADD CHILD` it at the old position and remove the unknown node with `SET CHILD` + `childNodeRef` (no `childJson`). A parsed call can also bind to the wrong overload by name: `applyMemberVisibility` took `node<ISysMLv2Member>` where `applyBodyVisibility(SNode, ...)` was meant; repoint with `SET REFERENCE baseMethodDeclaration`. `STATEMENTS` snippets can be inserted into a method body with `featureKind: "STATEMENTS"`, `insert: {mode: "child", role: "statement", parentRef: <StatementList>, position}`. `update_node SET PROPERTY` takes `properties` as triplets `[[nodeRef, name, value]]`, not an object.
+Inserting a method with `parse_java_and_insert` whose body calls a *not yet existing* instance method (`this.importEnumeratedValue(x)`) produces an `UnknownInstanceMethodCall` (property `callee`); creating the callee afterwards and running `alter_nodes FIX_REFERENCES` still reports "All references are already correctly resolved". Insert the callee first, or rebuild the call by hand: `DotExpression` (operand `ThisExpression`, operation `InstanceMethodCallOperation` with `baseMethodDeclaration` and `actualArgument`), `ADD CHILD` it at the old position and delete the unknown node with `SET CHILD`. A parsed call can also bind to the wrong overload by name: `applyMemberVisibility` took `node<ISysMLv2Member>` where `applyBodyVisibility(SNode, ...)` was meant; repoint with `SET REFERENCE baseMethodDeclaration`. `STATEMENTS` snippets can be inserted into a method body with `featureKind: "STATEMENTS"`, `insert: {mode: "child", role: "statement", parentRef: <StatementList>, position}`. `update_node SET PROPERTY` takes `properties` as triplets `[[nodeRef, name, value]]`, not an object.
 
 ## smodel nesting and parsed-method fixes (2026-10-31)
 
@@ -1544,14 +1601,6 @@ the referencing node, with `checkingReference` and the expected nodes bound by e
   3-arg `getScope(kind, link, index)`).
 - **Module folder / registration**: new modules appear in `.mps/modules.xml` and must also be registered by hand in `com.fasten.meta.architecture` (repo_admin project).
 
-## Moving a link declaration orphans stored children — but they stay addressable by node id (2026-10-21)
-
-After `MOVE_NODE_TO_PARENT` of a link declaration to another concept (ids kept), existing nodes' children in that role disappear
-from editors (`print_node` lists them under a `declared:false` role), yet they still sit in the model: comparisons count them ("Different children count in role"
-mirrored `was 1 / expected 0`) and `reload_all` does not bring them back. They are still found by `query_nodes FIND_INSTANCES`
-of their own concept (which lists them with their old `parentReference`), and `alter_nodes MOVE_NODE_TO_PARENT` with their
-id and the new `role` re-attaches them losslessly (annotations included). Better than re-creating fixtures by hand.
-
 ## Link specialization (`specializedLink`) is not a safe way to narrow an inherited slot (2026-10-21)
 
 Making a subconcept's `type` child link a `specializedLink` of the super concept's `type`, with the target concept narrowed to a
@@ -1569,20 +1618,6 @@ Also: when concept A becomes a subconcept of B, every `isInstanceOf(B)` branch a
 (`typeDefinition` returned the wrong link until the order was swapped). Moving a link declaration to another concept keeps its id but
 fixtures can still show hidden orphan children afterwards; rebuild the owning fixture node.
 
-## Deleting a child link declaration orphans its children invisibly — they still count in comparisons (2026-10-20)
-
-Removing a `LinkDeclaration` (e.g. when a concept now inherits an equivalent slot from a new super concept) leaves existing
-children in that role as *orphans*: `check_root_node_problems` does not show them (`print_node` lists them under a `declared:false` role) and nothing fails, but test
-comparisons (`AssertNodeEquals`, editor test results) still count them as children of a role of the same name ("Different
-children count in role: type [was: 0, expected: 1]" next to its mirror "[was: 1, expected: 0]"). Also models you do not own
-(sandbox) silently lose their content.
-
-**How to migrate:** first switch `extends`, *rename* the old links (`role`/`name` -> `legacyX`) so role names are unambiguous,
-**rebuild the language** (the move resolves roles against the compiled structure; before the rebuild it moved nothing and still
-reported success), then `mps_mcp_alter_nodes MOVE_NODE_TO_PARENT` (`nodeReference`, `newParentRef`, `role`) each child into the
-inherited role; only then delete the old links. For fixtures that cannot be migrated (orphans are not addressable), replace the
-whole owning node with `update_node SET CHILD` (parent, role, `childNodeRef`, `childJson`).
-
 ## Test `has error` can point at the exact `error` statement — one statement per cause (2026-10-20)
 
 A checking-rule test annotation created as plain `has error` (`NodeUnknownErrorCheckOperation`) accepts *any* error on
@@ -1597,7 +1632,7 @@ view maps back to the statement; (3) through MCP replace the annotation with `up
 `errorRef` → `ReportErrorStatementReference` with a `declaration` reference whose `targetReference` is the statement).
 
 Tool traps hit on the way: `update_node SET PROPERTY` takes `properties` as an array of **triplets**
-`[nodeRef, name, value]`; deleting a list element is `SET CHILD` with `childNodeRef` and no `childJson`; when
+`[nodeRef, name, value]`. When
 generating JSON from a *printed* node, `target` holds the **current** name of a referenced declaration — so after
 renaming a method, a script that matches `target == oldName` silently changes nothing (the call kept pointing at the
 renamed method; found only because a test failed). Always verify the printed rule after a scripted rewrite.
@@ -1874,12 +1909,6 @@ fresh IDs. A stale variable reference printed as a blank operand (`if ( != null)
 structural check passed. A snapshot intended for replay needs unambiguous local names for those
 targets. External targets keep their persistent refs. See [blueprint reference resolution](../../.claude/skills/mps-node-editing/references/json-format.md).
 
-## `mps_mcp_create_root_node`'s `NodesTestCase` default `accessMode` isn't `"none"` — a test calling an async engine (e.g. `TextGeneratorEngine`) deadlocks for exactly 30s and reports the result as `null` (2026-10-12)
-
-A `NodesTestCase` root created via `mps_mcp_create_root_node` (no explicit `accessMode` property set) does **not** default to `accessMode="none"` the way a hand-authored one in the IDE typically does. Left at its actual default, the generated test body runs entirely inside `BaseTestBody.runWithinCommand` — on the EDT, holding the write lock — for the whole method, not just mutating statements. A test that calls a helper wrapping an async engine with its own worker-thread pool (e.g. `jetbrains.mps.text.TextGeneratorEngine.generateText(model)`, returning a `Future<TextGenResult>` that the helper blocks on via `.get(30, TimeUnit.SECONDS)`) then hits the exact deadlock described below ("self-deadlocks ... EDT holds the write lock"): the worker thread can never get the read permit it needs, the EDT is blocked in `.get()` waiting for it, and after exactly 30 seconds `FutureTask.get` throws `TimeoutException` (no message) — which a catch-and-return-`e.getMessage()` helper (as `RoundtripTestUtils.generateText` does) turns into a plain `null`, so the test fails with `expected:<...text...> but was:<null>` and gives no hint that it's a threading/timeout issue rather than a generation bug. The failure is deterministic and reproducible across reruns, and it is not model-content-specific — it is purely a property of the test root's `accessMode`.
-
-**How to apply:** after `mps_mcp_create_root_node` for a `NodesTestCase` that will call a roundtrip/textgen helper (or any other async-engine-backed utility), explicitly `SET PROPERTY accessMode = "none"` on the root before adding test methods — don't assume the tool's default matches what a same-shaped existing test (copied by hand in the IDE) already has. Confirm by comparing `print_node` on your new root against a known-good sibling test root's `accessMode` value rather than assuming parity. Once set to `"none"`, the existing production-utility pattern (mutating calls wrapped in their own `command`+`invokeAndWait`, the async-engine call wrapped only in `read action{}`) runs correctly off-EDT with no further changes needed.
-
 ## A `LinkDeclaration`'s `metaClass`/`sourceCardinality` enum properties silently stay at their default when set via a guessed encoded value (2026-10-12)
 
 Writing a JSON blueprint (or `mps_mcp_update_node` `SET PROPERTY`) for `jetbrains.mps.lang.structure.structure.LinkDeclaration`'s `metaClass` or `sourceCardinality` property using a guessed `"<prefix>/<member>"` string (e.g. `"fLJjDmT/aggregation"`, `"fLJekj5/_0__1"` — copying the *shape* of a value seen in a `print_node` dump of a different link) does not error. The insert/update call reports success, but the property silently reverts to its **default** (`aggregation` for `metaClass`, `_0__n` for `sourceCardinality`) instead of taking the intended value — there is no feedback that the write was rejected. This surfaces much later as a confusing editor/constraint error on an unrelated node (e.g. `CellModel_RefCell`/`CellModel_RefNode` reporting "multiple cardinality link is not applicable" or "out of search scope" on a link that looks, from its own `print_node` output, like it should be fine).
@@ -1888,7 +1917,7 @@ Writing a JSON blueprint (or `mps_mcp_update_node` `SET PROPERTY`) for `jetbrain
 
 **How to apply:** set these two properties via `mps_mcp_update_node` `SET PROPERTY` using the **plain enum member name** as the value — `"reference"` / `"aggregation"` for `metaClass`, `"_0__1"` / `"_1"` / `"_0__n"` / `"_1__n"` for `sourceCardinality` — not a guessed prefixed string, and not through the initial JSON blueprint if avoidable. After writing, don't trust an unchanged `print_node` dump as confirmation — re-run `mps_mcp_check_root_node_problems` on a node that actually *uses* the link (an editor cell, a behavior/textgen access) to confirm the cardinality/kind took effect, since a correctly-defaulted property and a silently-reverted one both read the same way in isolation.
 
-## `command { … }` / `undo-transparent command { … }` statements inside a JUnit-launched `NodesTestCase` body require the EDT and throw off a pooled test thread — wrap the model-mutating call behind a hand-written utility that hops via `invokeAndWait` (2026-10-12)
+## Test write commands on pooled threads require invokeAndWait (2026-10-12)
 
 A `NodesTestCase` test method's body (with `accessMode="none"`, the common case for tests that otherwise self-wrap their own model access) runs on a JUnit worker thread, not the EDT. Writing the mutation directly inline as a DSL `command { ... }` or `undo-transparent command { ... }` block (`jetbrains.mps.lang.access.structure.ExecuteCommandStatement` / `ExecuteTransparentCommandStatement`) fails at runtime with `com.intellij.openapi.diagnostic.RuntimeExceptionWithAttachments: Access is allowed from Event Dispatch Thread (EDT) only` — both statement kinds assume they're invoked already on EDT; neither hops there itself. Setting the **test case's own** `accessMode` property to `"command"` does not fix this either — it does not visibly change the generated test body's threading at all in this MPS version. A plain `read action { ... }` block (`ExecuteLightweightCommandStatement`), by contrast, works fine off-EDT for pure reads (lightweight read locks don't require EDT) — so reads and writes need different handling.
 
@@ -1922,52 +1951,6 @@ CHILD`), or skip the parser entirely for that statement and hand-build it as JSO
 `references/property-and-mutation-ops.md` (`SPropertyAccess`, `SLinkListAccess`,
 `AddElementOperation`). After patching, re-run `mps_mcp_check_root_node_problems` — a clean result
 confirms the swap landed on every broken node, not just the first one found.
-
-## `NodesTestCase.accessMode="command"` self-deadlocks a test that blocks on an async engine's `Future.get()` — EDT holds the write lock the async worker needs a read permit for (2026-10-10)
-
-A `SimpleNodeTest` with `accessMode="command"` runs its **entire method body** on the EDT under
-the write lock (`ExecuteCommandStatement`/`command{}` semantics applied to the whole test, not just
-a block inside it). If that body calls into an API that does its own work asynchronously on worker
-threads and then blocks the calling thread waiting for the result — e.g.
-`jetbrains.mps.text.TextGeneratorEngine.generateText(model)` returns a `Future<TextGenResult>` and
-the test does `.get(timeout, unit)` — the test freezes MPS solid: the EDT (holding the write lock)
-blocks on the future; the engine's worker thread (`textgen-thread-N`) can never acquire the read
-permit it needs to do its work, because the write lock it's waiting to be released is held by the
-very EDT thread that's blocked waiting for it. Confirmed via thread-dump analysis (3-thread cycle:
-`AWT-EventQueue-0` → `Future.get` → `textgen-thread-1` → blocked acquiring read permit → never
-released because the EDT never reaches the point of releasing the write lock). Compiles clean,
-`check_root_node_problems` passes, only a live run hangs — so it surfaces late and looks like "MPS
-froze" with no obvious cause.
-
-**How to apply:** for a `NodesTestCase` method that both (a) mutates/creates nodes and (b) calls an
-async engine that does its own locking internally, don't put the whole method under
-`accessMode="command"`. Instead set `accessMode="none"` and wrap each concern in the narrowest
-correct primitive by hand:
-- Mutating statements (anything needing a **write** action, e.g.
-  `TemporaryModels.getInstance().createEditable(...)`, `SysMLv2Importer.importText(...)`,
-  `TemporaryModels.getInstance().dispose(...)`) go inside a plain `command { ... }` block — but
-  `ExecuteCommandStatement` asserts `ThreadingAssertions.assertEventDispatchThread`, so when the
-  surrounding `accessMode="none"` test runs on a background pooled thread (not the EDT), wrap the
-  whole `command{}` block in
-  `ApplicationManager.getApplication().invokeAndWait(new Runnable() { public void run() { command { ... } } });`
-  (plain Java via `mps_mcp_parse_java_and_insert`, needs a model dependency on
-  `498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.application(MPS.IDEA/)` for
-  `ApplicationManager` — find it with `mps_mcp_search_root_node_by_name(scope: "all")`, since
-  `mps_mcp_search_concepts` doesn't search Java stub classes). MPS's generator handles the Java
-  effectively-final-capture requirement automatically — no manual array-holder workaround needed.
-- A call into an async engine that itself only needs a **read** lock (like
-  `TextGeneratorEngine.generateText`, which does synchronous read-access work before dispatching to
-  worker threads that take their own read actions) goes inside `read action { ... }`
-  (`ExecuteLightweightCommandStatement`) instead — this maps to `runReadAction`, which does **not**
-  require the EDT, so it needs no `invokeAndWait` wrapping and can run directly from the
-  `accessMode="none"` test's background thread.
-- Declare the result variable (`string generateText;`) outside the `read action` block with no
-  initializer, then assign it inside — `ExecuteLightweightCommandStatement`'s body is a statement
-  list, not an expression, so it can't be used as an initializer directly.
-
-The general rule: `command{}` (write lock) is EDT-only; `read action{}` (read lock) works from any
-thread; `accessMode="command"` on the whole test method is only safe when nothing in the body ever
-blocks waiting on another thread that itself needs a lock the EDT is holding.
 
 ## `de.itemis.mps.compare`'s `assert node equals` crashes with an unrelated `IllegalModelAccessError` when the compared nodes genuinely differ — the crash is a plugin bug, not a clue; go find the real mismatch (2026-10-12)
 
@@ -2420,42 +2403,6 @@ concepts needs its own polymorphic dispatch axis not tied to an existing shared 
 **new** abstract method on their own genuine common base instead of borrowing an unrelated interface's
 method. After wiring any override, verify at runtime with one console call — a clean rebuild and
 `check_root_node_problems` are not sufficient evidence it actually works.
-
-## Deleting a property/reference leaves orphaned values invisible to the usual checks (2026-08-28)
-
-Several related gotchas around structural changes to an existing concept:
-
-**Orphaned values aren't caught by structural checks.** After deleting a `PropertyDeclaration` (or a
-reference link) from a concept, existing instance nodes that still had a value for that role keep it in
-the serialized model — but `check_root_node_problems` and `get_concept_details` both report clean,
-since they iterate the concept's *currently-declared* features, not raw instance data. The live MPS
-editor correctly flags it as a real error; `mps_mcp_update_node SET PROPERTY`/`SET REFERENCE` refuses
-to touch it outright ("Property/Reference link '...' not found in concept '...'"). If a deleted role is
-later replaced by a **child** under the *same role name*, existing instances can end up with both the
-old orphaned `references` entry and the new `children` entry simultaneously — both
-`check_root_node_problems` and a full rebuild report clean; only the live editor surfaces it.
-
-**`SET PROPERTY` can silently write into a stale/wrong association.** After swapping a direct property
-for an inherited one (e.g. a plain `name` property replaced by implementing `INamedConcept`), using
-`SET PROPERTY` to "restore" the value on an existing instance can return success and even show
-correctly in `print_node`/presentation — while actually being written under a stale association that
-fails validation only on a **per-root** `check_root_node_problems` check (`"Property <Concept>.name
-does not belong to the concept <Concept>"`).
-
-**Check the actual child count after a replacement.** An older session reported an extra sibling on a
-concept with a seeding constructor. The current [blueprint rules](../../.claude/skills/mps-node-editing/SKILL.md)
-clear an explicitly supplied child role before filling it. If the extra sibling recurs, inspect the
-parent and the constructor’s side effects.
-
-**Orphaning also applies to containment children, not just properties/references.** Deleting or
-retargeting a concept's own child-link override (e.g. removing a narrowed `substructure` link so the
-concept falls back to an inherited one) does not migrate or clear children that were already inserted
-under the old role. `check_root_node_problems` on the *language* side stays clean throughout (it
-validates the concept declarations, not stale instance data); `print_node` lists the data under roles
-marked `declared:false`.
-
-Inspect `declared:false` entries on affected instances. Migrate values while the old role is still
-accessible. Already-stranded children can sometimes be reattached by ID (see the October 21 entry).
 
 ## `get_concept_details` can serve a stale or incomplete descriptor after a structural edit (2026-08-28)
 
