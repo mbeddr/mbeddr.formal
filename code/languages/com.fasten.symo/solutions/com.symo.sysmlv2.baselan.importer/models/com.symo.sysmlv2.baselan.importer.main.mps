@@ -6615,12 +6615,22 @@
                 </node>
                 <node concept="1eOMI4" id="5oZmK$Od9Rc" role="33vP2m">
                   <node concept="3K4zz7" id="5oZmK$Od9Rb" role="1eOMHV">
-                    <node concept="2ZW3vV" id="5oZmK$Od9R5" role="3K4Cdx">
-                      <node concept="37vLTw" id="5oZmK$Od9R3" role="2ZW6bz">
-                        <ref role="3cqZAo" node="5oZmK$Od9Ri" resolve="kw" />
+                    <node concept="22lmx$" id="6Ew2z8jdtF3" role="3K4Cdx">
+                      <node concept="2ZW3vV" id="6Ew2z8jdtF6" role="3uHU7B">
+                        <node concept="37vLTw" id="6Ew2z8jdtF4" role="2ZW6bz">
+                          <ref role="3cqZAo" node="5oZmK$Od9Ri" resolve="kw" />
+                        </node>
+                        <node concept="3uibUv" id="6Ew2z8jdtF5" role="2ZW6by">
+                          <ref role="3uigEE" to="guqe:~SysMLv2Parser$PrefixMetadataMemberContext" resolve="SysMLv2Parser.PrefixMetadataMemberContext" />
+                        </node>
                       </node>
-                      <node concept="3uibUv" id="5oZmK$Od9R4" role="2ZW6by">
-                        <ref role="3uigEE" to="guqe:~SysMLv2Parser$PrefixMetadataMemberContext" resolve="SysMLv2Parser.PrefixMetadataMemberContext" />
+                      <node concept="2ZW3vV" id="6Ew2z8jdtF9" role="3uHU7w">
+                        <node concept="37vLTw" id="6Ew2z8jdtF7" role="2ZW6bz">
+                          <ref role="3cqZAo" node="5oZmK$Od9Ri" resolve="kw" />
+                        </node>
+                        <node concept="3uibUv" id="6Ew2z8jdtF8" role="2ZW6by">
+                          <ref role="3uigEE" to="guqe:~SysMLv2Parser$PrefixMetadataAnnotationContext" resolve="SysMLv2Parser.PrefixMetadataAnnotationContext" />
+                        </node>
                       </node>
                     </node>
                     <node concept="37vLTw" id="5oZmK$Od9R6" role="3K4E3e">
@@ -23144,37 +23154,6 @@
         </node>
       </node>
       <node concept="3clFbS" id="4K3gUKPg8pt" role="3clF47">
-        <node concept="3clFbJ" id="4K3gUKPg8pu" role="3cqZAp">
-          <node concept="3fqX7Q" id="4K3gUKPg8pv" role="3clFbw">
-            <node concept="1eOMI4" id="4K3gUKPg8py" role="3fr31v">
-              <node concept="2OqwBi" id="4K3gUKPg8Op" role="1eOMHV">
-                <node concept="2OqwBi" id="4K3gUKPg8Je" role="2Oq$k0">
-                  <node concept="37vLTw" id="4K3gUKPg8t_" role="2Oq$k0">
-                    <ref role="3cqZAo" node="4K3gUKPg8pr" resolve="ctx" />
-                  </node>
-                  <node concept="liA8E" id="4K3gUKPg8Jf" role="2OqNvi">
-                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$DependencyContext.prefixMetadataAnnotation()" resolve="prefixMetadataAnnotation" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="4K3gUKPg8Oq" role="2OqNvi">
-                  <ref role="37wK5l" to="33ny:~List.isEmpty()" resolve="isEmpty" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="4K3gUKPg8p$" role="3clFbx">
-            <node concept="YS8fn" id="4K3gUKPg8pB" role="3cqZAp">
-              <node concept="2ShNRf" id="4K3gUKPg8tB" role="YScLw">
-                <node concept="1pGfFk" id="4K3gUKPg8zM" role="2ShVmc">
-                  <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
-                  <node concept="Xl_RD" id="4K3gUKPg8zN" role="37wK5m">
-                    <property role="Xl_RC" value="Unsupported SysML v2 construct: prefix metadata on dependency" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3clFbJ" id="4K3gUKPg8pC" role="3cqZAp">
           <node concept="3fqX7Q" id="4K3gUKPg8pD" role="3clFbw">
             <node concept="1eOMI4" id="4K3gUKPg8pI" role="3fr31v">
@@ -23458,6 +23437,27 @@
                       </node>
                     </node>
                   </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6Ew2z8jdW03" role="3cqZAp">
+          <node concept="2YIFZM" id="6Ew2z8jdW0d" role="3clFbG">
+            <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+            <ref role="37wK5l" node="5oZmK$Od9Rr" resolve="addPrefixMetadata" />
+            <node concept="37vLTw" id="6Ew2z8jdW0e" role="37wK5m">
+              <ref role="3cqZAo" node="4K3gUKPg8qg" resolve="dep" />
+            </node>
+            <node concept="2YIFZM" id="6Ew2z8jdW0m" role="37wK5m">
+              <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+              <ref role="37wK5l" node="5oZmK$Od9QL" resolve="extractPrefixMetadataNames" />
+              <node concept="2OqwBi" id="6Ew2z8jdW0C" role="37wK5m">
+                <node concept="37vLTw" id="6Ew2z8jdW0t" role="2Oq$k0">
+                  <ref role="3cqZAo" node="4K3gUKPg8pr" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="6Ew2z8jdW0D" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$DependencyContext.prefixMetadataAnnotation()" resolve="prefixMetadataAnnotation" />
                 </node>
               </node>
             </node>

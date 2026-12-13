@@ -2948,6 +2948,9 @@
     <node concept="PrWs8" id="4K3gUKPg0td" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
+    <node concept="PrWs8" id="6Ew2z8iBkMi" role="PzmwI">
+      <ref role="PrY4T" node="5oZmK$O6sP8" resolve="ISysMLv2PrefixMetadataOwner" />
+    </node>
   </node>
   <node concept="25R3W" id="44cY$czMfDQ">
     <property role="3F6X1D" value="4687396478455970422" />
