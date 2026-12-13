@@ -58,7 +58,9 @@
       <concept id="4544097993703497188" name="com.symo.sysmlv2.baselan.structure.SysMLv2MessageUsage" flags="ng" index="2cjfNC">
         <child id="7743382020003444941" name="messageEvents" index="2H1rKA" />
       </concept>
-      <concept id="4544097993703497189" name="com.symo.sysmlv2.baselan.structure.SysMLv2EventOccurrenceUsage" flags="ng" index="2cjfND" />
+      <concept id="4544097993703497189" name="com.symo.sysmlv2.baselan.structure.SysMLv2EventOccurrenceUsage" flags="ng" index="2cjfND">
+        <property id="7683152174456399083" name="omitOccurrenceKeyword" index="1V7AVp" />
+      </concept>
       <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
       <concept id="4544097993703497186" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingUsage" flags="ng" index="2cjfNI">
         <property id="144800896464345595" name="isRender" index="3IU3pu" />
@@ -12506,6 +12508,101 @@
             <node concept="AsIwX" id="82rUnHyQHr" role="fooMH">
               <node concept="AsIwU" id="82rUnHyQIZ" role="AsIwY">
                 <ref role="AsIwW" node="82rUnHyQHa" resolve="tableStyle" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="6Ew2z8iqvIf">
+    <property role="TrG5h" value="_630_referenced_event_occurrences" />
+    <node concept="3Z9vzX" id="6Ew2z8iqvIg" role="2h0jOs">
+      <property role="TrG5h" value="DeliveryEvents" />
+      <node concept="oh8db" id="6Ew2z8iqvIh" role="3Z9vGx">
+        <property role="TrG5h" value="Milestone" />
+      </node>
+      <node concept="3ZUotO" id="6Ew2z8iqvIi" role="3Z9vGx">
+        <property role="TrG5h" value="RoutePlan" />
+        <node concept="2cjfND" id="6Ew2z8iqvIj" role="3w00ZY">
+          <property role="TrG5h" value="completion" />
+        </node>
+      </node>
+      <node concept="3ZUotO" id="6Ew2z8iqvIk" role="3Z9vGx">
+        <property role="TrG5h" value="ParcelDelivery" />
+        <node concept="35c6Ng" id="6Ew2z8iqvIl" role="66U85">
+          <node concept="AsIwX" id="6Ew2z8iqvIn" role="2_tBl3">
+            <node concept="AsIwU" id="6Ew2z8iqvIo" role="AsIwY">
+              <ref role="AsIwW" node="6Ew2z8iqvIi" resolve="RoutePlan" />
+            </node>
+          </node>
+        </node>
+        <node concept="5yUm7" id="6Ew2z8iqvIp" role="3w00ZY">
+          <property role="TrG5h" value="dispatch" />
+          <node concept="35c6Ng" id="6Ew2z8iqvIq" role="SPUDp">
+            <node concept="AsIwX" id="6Ew2z8iqvIs" role="2_tBl3">
+              <node concept="AsIwU" id="6Ew2z8iqvIt" role="AsIwY">
+                <ref role="AsIwW" node="6Ew2z8iqvIh" resolve="Milestone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="5yUm7" id="6Ew2z8iqvIu" role="3w00ZY">
+          <property role="TrG5h" value="shipment" />
+          <node concept="5yUm7" id="6Ew2z8iqvIv" role="SPUDq">
+            <property role="TrG5h" value="arrival" />
+            <node concept="35c6Ng" id="6Ew2z8iqvIw" role="SPUDp">
+              <node concept="AsIwX" id="6Ew2z8iqvIy" role="2_tBl3">
+                <node concept="AsIwU" id="6Ew2z8iqvIz" role="AsIwY">
+                  <ref role="AsIwW" node="6Ew2z8iqvIh" resolve="Milestone" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfND" id="6Ew2z8iqvI$" role="3w00ZY">
+          <property role="1V7AVp" value="true" />
+          <node concept="fooMJ" id="6Ew2z8iqvI_" role="3fR_Pr">
+            <node concept="AsIwX" id="6Ew2z8iqvID" role="fooMH">
+              <node concept="AsIwU" id="6Ew2z8iqvIE" role="AsIwY">
+                <ref role="AsIwW" node="6Ew2z8iqvIp" resolve="dispatch" />
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="6Ew2z8iqvIF" role="SPUDp">
+            <node concept="AsIwX" id="6Ew2z8iqvIH" role="2_tBl3">
+              <node concept="AsIwU" id="6Ew2z8iqvII" role="AsIwY">
+                <ref role="AsIwW" node="6Ew2z8iqvIh" resolve="Milestone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfND" id="6Ew2z8iqvIJ" role="3w00ZY">
+          <property role="1V7AVp" value="true" />
+          <node concept="2xFi1x" id="6Ew2z8iqvIK" role="3fR_Pr">
+            <node concept="AsIwX" id="6Ew2z8iqvIL" role="2xFi1w">
+              <node concept="AsIwU" id="6Ew2z8iqvIM" role="AsIwY">
+                <ref role="AsIwW" node="6Ew2z8iqvIu" resolve="shipment" />
+              </node>
+            </node>
+            <node concept="AsIwX" id="6Ew2z8iqvIN" role="2xFi1w">
+              <node concept="AsIwU" id="6Ew2z8iqvIO" role="AsIwY">
+                <ref role="AsIwW" node="6Ew2z8iqvIv" resolve="arrival" />
+              </node>
+            </node>
+          </node>
+          <node concept="8EhVq" id="6Ew2z8iqvIP" role="SPUDo">
+            <node concept="2SUQDZ" id="6Ew2z8iqvIS" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="fooMJ" id="6Ew2z8iqvIT" role="3wdj9d">
+            <node concept="AsIwX" id="6Ew2z8iqvIX" role="fooMH">
+              <node concept="AsIwU" id="6Ew2z8iqvIY" role="AsIwY">
+                <ref role="AsIwW" node="6Ew2z8iqvIi" resolve="RoutePlan" />
+              </node>
+              <node concept="AsIwU" id="6Ew2z8iqvIZ" role="AsIwY">
+                <ref role="AsIwW" node="6Ew2z8iqvIj" resolve="completion" />
               </node>
             </node>
           </node>
