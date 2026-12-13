@@ -55,6 +55,7 @@
     <import index="i51s" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.lang.smodel.generator.smodelAdapter(MPS.Core/)" />
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
     <import index="6e71" ref="r:a0154fd8-5b98-4555-9e7b-4d71515b1ca1(com.symo.sysmlv2.baselan.typesystem)" />
+    <import index="dush" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.persistence(MPS.OpenAPI/)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
@@ -446,7 +447,6 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
-      <concept id="7743382020098053595" name="com.symo.sysmlv2.baselan.structure.SysMLv2SourceSuccession" flags="ng" index="2Bol4K" />
       <concept id="7743382020098053596" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptySourceEnd" flags="ng" index="2Bol4R" />
       <concept id="513536879213106823" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceEnd" flags="ng" index="BFMml" />
       <concept id="229037784138182260" name="com.symo.sysmlv2.baselan.structure.SysMLv2RangeExpression" flags="ng" index="2KBPFi" />
@@ -616,6 +616,9 @@
       <concept id="7511367916054388009" name="com.symo.sysmlv2.baselan.structure.SysMLv2GuardedTargetSuccession" flags="ng" index="3Pzq1V" />
       <concept id="6939350625132162848" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionEffectMembership" flags="ng" index="3QFEA0">
         <child id="6939350625132162850" name="action" index="3QFEA2" />
+      </concept>
+      <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
+        <property id="7683152174536561380" name="withThen" index="1W9pzm" />
       </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -42608,7 +42611,7 @@
     <property role="TrG5h" value="_550_ActionBodySequencingTest" />
     <property role="3DII0k" value="2hh8MJdVwqT/none" />
     <node concept="1LZb2c" id="6HQ1eJhmLge" role="1SL9yI">
-      <property role="TrG5h" value="testImportThenAsSiblingSuccession" />
+      <property role="TrG5h" value="testImportsThenFlagsOnActionMembers" />
       <node concept="3cqZAl" id="6HQ1eJhmLgf" role="3clF45" />
       <node concept="3clFbS" id="6HQ1eJhmLgg" role="3clF47">
         <node concept="3cpWs8" id="6HQ1eJhmLgh" role="3cqZAp">
@@ -42726,7 +42729,7 @@
               <ref role="3cqZAo" node="6HQ1eJhmLht" resolve="tmp" />
             </node>
             <node concept="3xONca" id="6HQ1eJhmLhQ" role="37wK5m">
-              <ref role="3xOPvv" node="6HQ1eJhmLf2" resolve="then_sibling_file" />
+              <ref role="3xOPvv" node="6HQ1eJhmLf2" resolve="then_prefixed_members_file" />
             </node>
             <node concept="1jxXqW" id="6HQ1eJhmLhR" role="37wK5m" />
           </node>
@@ -43996,12 +43999,12 @@
             <node concept="SPUEF" id="6HQ1eJhmLb$" role="66U86">
               <property role="TrG5h" value="a" />
             </node>
-            <node concept="2Bol4K" id="6HQ1eJhmLb_" role="66U86" />
             <node concept="SPUEF" id="6HQ1eJhmLbA" role="66U86">
               <property role="TrG5h" value="b" />
+              <property role="1W9pzm" value="true" />
             </node>
-            <node concept="2Bol4K" id="6HQ1eJhmLbB" role="66U86" />
             <node concept="3sj5Jf" id="6HQ1eJhmLbC" role="66U86">
+              <property role="1W9pzm" value="true" />
               <node concept="3bnkR8" id="6HQ1eJhmLbD" role="3sj5CN">
                 <property role="3bnkR9" value="x" />
               </node>
@@ -44012,7 +44015,7 @@
           </node>
         </node>
         <node concept="3xLA65" id="6HQ1eJhmLf2" role="lGtFl">
-          <property role="TrG5h" value="then_sibling_file" />
+          <property role="TrG5h" value="then_prefixed_members_file" />
         </node>
       </node>
     </node>

@@ -18,6 +18,10 @@
         <reference id="1075010451642646892" name="defaultMember" index="1H5jkz" />
         <child id="3348158742936976577" name="members" index="25R1y" />
       </concept>
+      <concept id="1224240836180" name="jetbrains.mps.lang.structure.structure.DeprecatedNodeAnnotation" flags="ig" index="asaX9">
+        <property id="1225118929411" name="build" index="YLPcu" />
+        <property id="1225118933224" name="comment" index="YLQ7P" />
+      </concept>
       <concept id="7862711839422615209" name="jetbrains.mps.lang.structure.structure.DocumentedNodeAnnotation" flags="ng" index="t5JxF">
         <property id="7862711839422615217" name="text" index="t5JxN" />
       </concept>
@@ -940,6 +944,9 @@
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
+    <node concept="PrWs8" id="5CIG3cxONK3" role="PzmwI">
+      <ref role="PrY4T" node="5CIG3cxOLZN" resolve="ISysMLv2SupportSourceSuccession" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aJ">
     <property role="EcuMT" value="4376090928965370543" />
@@ -3895,8 +3902,12 @@
     <property role="TrG5h" value="SysMLv2SourceSuccession" />
     <property role="34LRSv" value="then" />
     <property role="R4oN_" value="'then' before an action: a succession from the preceding member to the next one (SysML 2.0 8.2.2.17.8 SourceSuccessionMember)." />
-    <property role="3GE5qa" value="succession" />
+    <property role="3GE5qa" value="deprecated" />
     <ref role="1TJDcQ" node="7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+    <node concept="asaX9" id="6L2zd1sLLx1" role="lGtFl">
+      <property role="YLPcu" value="2026-12-13" />
+      <property role="YLQ7P" value="Use ISysMLv2SupportSourceSuccession.withThen for a bare then prefix. Kept for compatibility with existing models." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJc5Pns">
     <property role="EcuMT" value="7743382020098053596" />
@@ -4006,6 +4017,17 @@
     <property role="TrG5h" value="ISysMLv2ActionBodyItem" />
     <property role="R4oN_" value="element that only an action body may own: action nodes (send, accept, assign, if, while, for, terminate, control nodes) and first (SysML v2 8.2.2.17 ActionBodyItem, validateControlNodeOwningType)" />
     <property role="3GE5qa" value="behavior" />
+  </node>
+  <node concept="PlHQZ" id="5CIG3cxOLZN">
+    <property role="EcuMT" value="6498325045999509491" />
+    <property role="TrG5h" value="ISysMLv2SupportSourceSuccession" />
+    <property role="R4oN_" value="A body member that can follow a shorthand source succession." />
+    <property role="3GE5qa" value="succession" />
+    <node concept="1TJgyi" id="6Ew2z8mxpb$" role="1TKVEl">
+      <property role="IQ2nx" value="7683152174536561380" />
+      <property role="TrG5h" value="withThen" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
 </model>
 

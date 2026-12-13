@@ -33266,40 +33266,20 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbJ" id="39xV3dUPyvI" role="3cqZAp">
-          <node concept="3y3z36" id="39xV3dUPyvJ" role="3clFbw">
-            <node concept="2OqwBi" id="39xV3dUPywC" role="3uHU7B">
-              <node concept="37vLTw" id="39xV3dUPywk" role="2Oq$k0">
+        <node concept="3cpWs6" id="5CIG3cyr$k0" role="3cqZAp">
+          <node concept="2YIFZM" id="5CIG3cyr$k6" role="3cqZAk">
+            <ref role="1Pybhc" node="2JnY6EHHHBr" resolve="SysMLv2ImportBehavior" />
+            <ref role="37wK5l" node="5CIG3cyq_2q" resolve="withSourceSuccession" />
+            <node concept="37vLTw" id="5CIG3cyr$k7" role="37wK5m">
+              <ref role="3cqZAo" node="39xV3dUPyvC" resolve="member" />
+            </node>
+            <node concept="2OqwBi" id="5CIG3cyr$km" role="37wK5m">
+              <node concept="37vLTw" id="5CIG3cyr$kb" role="2Oq$k0">
                 <ref role="3cqZAo" node="39xV3dUPyv_" resolve="item" />
               </node>
-              <node concept="liA8E" id="39xV3dUPywD" role="2OqNvi">
+              <node concept="liA8E" id="5CIG3cyr$kn" role="2OqNvi">
                 <ref role="37wK5l" to="guqe:~SysMLv2Parser$DefinitionBodyItemContext.sourceSuccessionMember()" resolve="sourceSuccessionMember" />
               </node>
-            </node>
-            <node concept="10Nm6u" id="39xV3dUPyvL" role="3uHU7w" />
-          </node>
-          <node concept="3clFbS" id="39xV3dUPyvN" role="3clFbx">
-            <node concept="3cpWs6" id="39xV3dUPyvO" role="3cqZAp">
-              <node concept="2YIFZM" id="39xV3dUPywo" role="3cqZAk">
-                <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
-                <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
-                <node concept="2YIFZM" id="39xV3dUPywG" role="37wK5m">
-                  <ref role="1Pybhc" node="2JnY6EHHHBr" resolve="SysMLv2ImportBehavior" />
-                  <ref role="37wK5l" node="39xV3dUKWcz" resolve="newSourceSuccession" />
-                </node>
-                <node concept="37vLTw" id="39xV3dUPywq" role="37wK5m">
-                  <ref role="3cqZAo" node="39xV3dUPyvC" resolve="member" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs6" id="39xV3dUPyvS" role="3cqZAp">
-          <node concept="2YIFZM" id="39xV3dUPywt" role="3cqZAk">
-            <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
-            <ref role="37wK5l" to="33ny:~Collections.singletonList(java.lang.Object)" resolve="singletonList" />
-            <node concept="37vLTw" id="39xV3dUPywu" role="37wK5m">
-              <ref role="3cqZAo" node="39xV3dUPyvC" resolve="member" />
             </node>
           </node>
         </node>
@@ -48869,50 +48849,34 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbJ" id="6Ew2z8h3yID" role="3cqZAp">
-          <node concept="3y3z36" id="6Ew2z8h3yIE" role="3clFbw">
-            <node concept="2OqwBi" id="6Ew2z8h3yJc" role="3uHU7B">
-              <node concept="37vLTw" id="6Ew2z8h3yIW" role="2Oq$k0">
-                <ref role="3cqZAo" node="6HQ1eJd$l9N" resolve="item" />
-              </node>
-              <node concept="liA8E" id="6Ew2z8h3yJd" role="2OqNvi">
-                <ref role="37wK5l" to="guqe:~SysMLv2Parser$StateBodyItemContext.sourceSuccessionMember()" resolve="sourceSuccessionMember" />
-              </node>
-            </node>
-            <node concept="10Nm6u" id="6Ew2z8h3yIG" role="3uHU7w" />
-          </node>
-          <node concept="3clFbS" id="6Ew2z8h3yII" role="3clFbx">
-            <node concept="3clFbF" id="6Ew2z8h3yIJ" role="3cqZAp">
-              <node concept="2OqwBi" id="6Ew2z8h3yLw" role="3clFbG">
-                <node concept="37vLTw" id="6Ew2z8h3yJ0" role="2Oq$k0">
-                  <ref role="3cqZAo" node="6HQ1eJd$l9S" resolve="result" />
-                </node>
-                <node concept="liA8E" id="6Ew2z8h3yLx" role="2OqNvi">
-                  <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                  <node concept="1rXfSq" id="6Ew2z8h3yLy" role="37wK5m">
-                    <ref role="37wK5l" node="39xV3dUKWcz" resolve="newSourceSuccession" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="6HQ1eJd$l9Y" role="3cqZAp">
-          <node concept="2OqwBi" id="6HQ1eJd$lha" role="3clFbG">
-            <node concept="37vLTw" id="6HQ1eJd$ldP" role="2Oq$k0">
+        <node concept="3clFbF" id="5CIG3cytiJn" role="3cqZAp">
+          <node concept="2OqwBi" id="5CIG3cytiM3" role="3clFbG">
+            <node concept="37vLTw" id="5CIG3cytiJD" role="2Oq$k0">
               <ref role="3cqZAo" node="6HQ1eJd$l9S" resolve="result" />
             </node>
-            <node concept="liA8E" id="6HQ1eJd$lhb" role="2OqNvi">
-              <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-              <node concept="2OqwBi" id="6HQ1eJd$lng" role="37wK5m">
-                <node concept="Xjq3P" id="6HQ1eJd$lhd" role="2Oq$k0" />
-                <node concept="liA8E" id="6HQ1eJd$lnh" role="2OqNvi">
-                  <ref role="37wK5l" node="5wFVtxy_0Rg" resolve="importStateBodyItemOf" />
-                  <node concept="37vLTw" id="6HQ1eJd$lni" role="37wK5m">
+            <node concept="liA8E" id="5CIG3cytiM4" role="2OqNvi">
+              <ref role="37wK5l" to="33ny:~List.addAll(java.util.Collection)" resolve="addAll" />
+              <node concept="2YIFZM" id="5CIG3cytiMd" role="37wK5m">
+                <ref role="1Pybhc" node="2JnY6EHHHBr" resolve="SysMLv2ImportBehavior" />
+                <ref role="37wK5l" node="5CIG3cyq_2q" resolve="withSourceSuccession" />
+                <node concept="2OqwBi" id="5CIG3cytiMs" role="37wK5m">
+                  <node concept="Xjq3P" id="5CIG3cytiMf" role="2Oq$k0" />
+                  <node concept="liA8E" id="5CIG3cytiMt" role="2OqNvi">
+                    <ref role="37wK5l" node="5wFVtxy_0Rg" resolve="importStateBodyItemOf" />
+                    <node concept="37vLTw" id="5CIG3cytiMu" role="37wK5m">
+                      <ref role="3cqZAo" node="6HQ1eJd$l9N" resolve="item" />
+                    </node>
+                    <node concept="37vLTw" id="5CIG3cytiMv" role="37wK5m">
+                      <ref role="3cqZAo" node="6HQ1eJd$l9P" resolve="owner" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="5CIG3cytiMH" role="37wK5m">
+                  <node concept="37vLTw" id="5CIG3cytiMy" role="2Oq$k0">
                     <ref role="3cqZAo" node="6HQ1eJd$l9N" resolve="item" />
                   </node>
-                  <node concept="37vLTw" id="6HQ1eJd$lnj" role="37wK5m">
-                    <ref role="3cqZAo" node="6HQ1eJd$l9P" resolve="owner" />
+                  <node concept="liA8E" id="5CIG3cytiMI" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$StateBodyItemContext.sourceSuccessionMember()" resolve="sourceSuccessionMember" />
                   </node>
                 </node>
               </node>
@@ -54543,50 +54507,34 @@
             </node>
             <node concept="9aQIb" id="6HQ1eJdzrYW" role="9aQIa">
               <node concept="3clFbS" id="6HQ1eJdzrYX" role="9aQI4">
-                <node concept="3clFbJ" id="6HQ1eJdzrYY" role="3cqZAp">
-                  <node concept="3y3z36" id="6HQ1eJdzrYZ" role="3clFbw">
-                    <node concept="2OqwBi" id="6HQ1eJdzs0T" role="3uHU7B">
-                      <node concept="37vLTw" id="6HQ1eJdzrZT" role="2Oq$k0">
-                        <ref role="3cqZAo" node="6wXJlat03qn" resolve="item" />
-                      </node>
-                      <node concept="liA8E" id="6HQ1eJdzs0U" role="2OqNvi">
-                        <ref role="37wK5l" to="guqe:~SysMLv2Parser$ActionBodyItemContext.sourceSuccessionMember()" resolve="sourceSuccessionMember" />
-                      </node>
-                    </node>
-                    <node concept="10Nm6u" id="6HQ1eJdzrZ1" role="3uHU7w" />
-                  </node>
-                  <node concept="3clFbS" id="6HQ1eJdzrZ3" role="3clFbx">
-                    <node concept="3clFbF" id="6HQ1eJdzrZ4" role="3cqZAp">
-                      <node concept="2OqwBi" id="6HQ1eJdzs3d" role="3clFbG">
-                        <node concept="37vLTw" id="6HQ1eJdzrZX" role="2Oq$k0">
-                          <ref role="3cqZAo" node="6wXJlat03qs" resolve="result" />
-                        </node>
-                        <node concept="liA8E" id="6HQ1eJdzs3e" role="2OqNvi">
-                          <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                          <node concept="1rXfSq" id="39xV3dUZaFz" role="37wK5m">
-                            <ref role="37wK5l" node="39xV3dUKWcz" resolve="newSourceSuccession" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3clFbF" id="6HQ1eJdzrZ9" role="3cqZAp">
-                  <node concept="2OqwBi" id="6HQ1eJdzs5$" role="3clFbG">
-                    <node concept="37vLTw" id="6HQ1eJdzs04" role="2Oq$k0">
+                <node concept="3clFbF" id="5CIG3cyufEg" role="3cqZAp">
+                  <node concept="2OqwBi" id="5CIG3cyufGW" role="3clFbG">
+                    <node concept="37vLTw" id="5CIG3cyufEy" role="2Oq$k0">
                       <ref role="3cqZAo" node="6wXJlat03qs" resolve="result" />
                     </node>
-                    <node concept="liA8E" id="6HQ1eJdzs5_" role="2OqNvi">
-                      <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                      <node concept="2OqwBi" id="6HQ1eJdzsaz" role="37wK5m">
-                        <node concept="Xjq3P" id="6HQ1eJdzs5B" role="2Oq$k0" />
-                        <node concept="liA8E" id="6HQ1eJdzsa$" role="2OqNvi">
-                          <ref role="37wK5l" node="7ij$NeE6Xl3" resolve="importActionMemberOf" />
-                          <node concept="37vLTw" id="6HQ1eJdzsa_" role="37wK5m">
+                    <node concept="liA8E" id="5CIG3cyufGX" role="2OqNvi">
+                      <ref role="37wK5l" to="33ny:~List.addAll(java.util.Collection)" resolve="addAll" />
+                      <node concept="2YIFZM" id="5CIG3cyufH6" role="37wK5m">
+                        <ref role="1Pybhc" node="2JnY6EHHHBr" resolve="SysMLv2ImportBehavior" />
+                        <ref role="37wK5l" node="5CIG3cyq_2q" resolve="withSourceSuccession" />
+                        <node concept="2OqwBi" id="5CIG3cyufHl" role="37wK5m">
+                          <node concept="Xjq3P" id="5CIG3cyufH8" role="2Oq$k0" />
+                          <node concept="liA8E" id="5CIG3cyufHm" role="2OqNvi">
+                            <ref role="37wK5l" node="7ij$NeE6Xl3" resolve="importActionMemberOf" />
+                            <node concept="37vLTw" id="5CIG3cyufHn" role="37wK5m">
+                              <ref role="3cqZAo" node="6wXJlat03qn" resolve="item" />
+                            </node>
+                            <node concept="37vLTw" id="5CIG3cyufHo" role="37wK5m">
+                              <ref role="3cqZAo" node="6wXJlat03qp" resolve="owner" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="5CIG3cyufHA" role="37wK5m">
+                          <node concept="37vLTw" id="5CIG3cyufHr" role="2Oq$k0">
                             <ref role="3cqZAo" node="6wXJlat03qn" resolve="item" />
                           </node>
-                          <node concept="37vLTw" id="6HQ1eJdzsaA" role="37wK5m">
-                            <ref role="3cqZAo" node="6wXJlat03qp" resolve="owner" />
+                          <node concept="liA8E" id="5CIG3cyufHB" role="2OqNvi">
+                            <ref role="37wK5l" to="guqe:~SysMLv2Parser$ActionBodyItemContext.sourceSuccessionMember()" resolve="sourceSuccessionMember" />
                           </node>
                         </node>
                       </node>
@@ -59729,6 +59677,151 @@
       <node concept="3Tm6S6" id="6Ew2z8gY3ev" role="1B3o_S" />
       <node concept="3uibUv" id="6Ew2z8gY3ey" role="3clF45">
         <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="5CIG3cyq_2q" role="jymVt">
+      <property role="TrG5h" value="withSourceSuccession" />
+      <node concept="37vLTG" id="5CIG3cyq_2r" role="3clF46">
+        <property role="TrG5h" value="member" />
+        <node concept="3uibUv" id="5CIG3cyq_2s" role="1tU5fm">
+          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5CIG3cyq_2t" role="3clF46">
+        <property role="TrG5h" value="prefix" />
+        <node concept="3uibUv" id="5CIG3cyq_2u" role="1tU5fm">
+          <ref role="3uigEE" to="guqe:~SysMLv2Parser$SourceSuccessionMemberContext" resolve="SysMLv2Parser.SourceSuccessionMemberContext" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5CIG3cyq_2v" role="3clF47">
+        <node concept="3clFbJ" id="5CIG3cyq_2w" role="3cqZAp">
+          <node concept="3clFbC" id="5CIG3cyq_2x" role="3clFbw">
+            <node concept="37vLTw" id="5CIG3cyq_2y" role="3uHU7B">
+              <ref role="3cqZAo" node="5CIG3cyq_2t" resolve="prefix" />
+            </node>
+            <node concept="10Nm6u" id="5CIG3cyq_2z" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="5CIG3cyq_2_" role="3clFbx">
+            <node concept="3cpWs6" id="5CIG3cyq_2A" role="3cqZAp">
+              <node concept="2YIFZM" id="5CIG3cyqB8j" role="3cqZAk">
+                <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
+                <ref role="37wK5l" to="33ny:~Collections.singletonList(java.lang.Object)" resolve="singletonList" />
+                <node concept="37vLTw" id="5CIG3cyqB8k" role="37wK5m">
+                  <ref role="3cqZAo" node="5CIG3cyq_2r" resolve="member" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="5CIG3cyq_2D" role="3cqZAp">
+          <node concept="2OqwBi" id="5CIG3cyqCcx" role="3clFbw">
+            <node concept="2OqwBi" id="5CIG3cyqCbv" role="2Oq$k0">
+              <node concept="2OqwBi" id="5CIG3cyqB9I" role="2Oq$k0">
+                <node concept="37vLTw" id="5CIG3cyqB8B" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5CIG3cyq_2t" resolve="prefix" />
+                </node>
+                <node concept="liA8E" id="5CIG3cyqB9J" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$SourceSuccessionMemberContext.sourceSuccession()" resolve="sourceSuccession" />
+                </node>
+              </node>
+              <node concept="liA8E" id="5CIG3cyqCbw" role="2OqNvi">
+                <ref role="37wK5l" to="p3ir:~RuleContext.getText()" resolve="getText" />
+              </node>
+            </node>
+            <node concept="liA8E" id="5CIG3cyqCcy" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="5CIG3cyq_2I" role="3clFbx">
+            <node concept="1DcWWT" id="5CIG3cyq_2J" role="3cqZAp">
+              <node concept="2OqwBi" id="5CIG3cyqCbK" role="1DdaDG">
+                <node concept="2OqwBi" id="5CIG3cyqBa1" role="2Oq$k0">
+                  <node concept="37vLTw" id="5CIG3cyqB8N" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5CIG3cyq_2r" resolve="member" />
+                  </node>
+                  <node concept="liA8E" id="5CIG3cyqBa2" role="2OqNvi">
+                    <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="5CIG3cyqCbL" role="2OqNvi">
+                  <ref role="37wK5l" to="c17a:~SAbstractConcept.getProperties()" resolve="getProperties" />
+                </node>
+              </node>
+              <node concept="3cpWsn" id="5CIG3cyq_2Z" role="1Duv9x">
+                <property role="TrG5h" value="property" />
+                <node concept="3uibUv" id="5CIG3cyq_31" role="1tU5fm">
+                  <ref role="3uigEE" to="c17a:~SProperty" resolve="SProperty" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="5CIG3cyq_2L" role="2LFqv$">
+                <node concept="3clFbJ" id="5CIG3cyq_2M" role="3cqZAp">
+                  <node concept="2OqwBi" id="5CIG3cyqB93" role="3clFbw">
+                    <node concept="Xl_RD" id="5CIG3cyq_2O" role="2Oq$k0">
+                      <property role="Xl_RC" value="withThen" />
+                    </node>
+                    <node concept="liA8E" id="5CIG3cyqB94" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="2OqwBi" id="5CIG3cyqCbV" role="37wK5m">
+                        <node concept="37vLTw" id="5CIG3cyqBa5" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5CIG3cyq_2Z" resolve="property" />
+                        </node>
+                        <node concept="liA8E" id="5CIG3cyqCbW" role="2OqNvi">
+                          <ref role="37wK5l" to="c17a:~SProperty.getName()" resolve="getName" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="5CIG3cyq_2R" role="3clFbx">
+                    <node concept="3clFbF" id="5CIG3cyq_2S" role="3cqZAp">
+                      <node concept="2OqwBi" id="5CIG3cyqBag" role="3clFbG">
+                        <node concept="37vLTw" id="5CIG3cyqB98" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5CIG3cyq_2r" resolve="member" />
+                        </node>
+                        <node concept="liA8E" id="5CIG3cyqBah" role="2OqNvi">
+                          <ref role="37wK5l" to="mhbf:~SNode.setProperty(org.jetbrains.mps.openapi.language.SProperty,java.lang.String)" resolve="setProperty" />
+                          <node concept="37vLTw" id="5CIG3cyqBai" role="37wK5m">
+                            <ref role="3cqZAo" node="5CIG3cyq_2Z" resolve="property" />
+                          </node>
+                          <node concept="Xl_RD" id="5CIG3cyqBaj" role="37wK5m">
+                            <property role="Xl_RC" value="true" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs6" id="5CIG3cyq_2W" role="3cqZAp">
+                      <node concept="2YIFZM" id="5CIG3cyqB9e" role="3cqZAk">
+                        <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
+                        <ref role="37wK5l" to="33ny:~Collections.singletonList(java.lang.Object)" resolve="singletonList" />
+                        <node concept="37vLTw" id="5CIG3cyqB9f" role="37wK5m">
+                          <ref role="3cqZAo" node="5CIG3cyq_2r" resolve="member" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="5CIG3cyq_34" role="3cqZAp">
+          <node concept="2YIFZM" id="5CIG3cyqB9i" role="3cqZAk">
+            <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
+            <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
+            <node concept="1rXfSq" id="5CIG3cyqB9j" role="37wK5m">
+              <ref role="37wK5l" node="39xV3dUKWcz" resolve="newSourceSuccession" />
+            </node>
+            <node concept="37vLTw" id="5CIG3cyqB9k" role="37wK5m">
+              <ref role="3cqZAo" node="5CIG3cyq_2r" resolve="member" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5CIG3cyq_38" role="1B3o_S" />
+      <node concept="3uibUv" id="5CIG3cyq_39" role="3clF45">
+        <ref role="3uigEE" to="33ny:~List" resolve="List" />
+        <node concept="3uibUv" id="5CIG3cyq_3a" role="11_B2D">
+          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        </node>
       </node>
     </node>
   </node>

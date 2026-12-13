@@ -105,6 +105,7 @@
       </concept>
       <concept id="1638911550608610798" name="jetbrains.mps.lang.editor.structure.QueryFunction_TransformationMenu_Execute" flags="ig" index="IWg2L" />
       <concept id="1638911550608610278" name="jetbrains.mps.lang.editor.structure.TransformationMenuPart_Action" flags="ng" index="IWgqT">
+        <child id="6202297022026447496" name="canExecuteFunction" index="2jiSrf" />
         <child id="1638911550608610281" name="executeFunction" index="IWgqQ" />
         <child id="5692353713941573325" name="textFunction" index="1hCUd6" />
       </concept>
@@ -461,12 +462,15 @@
       <concept id="7363578995839203705" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell" flags="sg" stub="1984422498400729024" index="1kHk_G">
         <property id="5304871968609388228" name="inverted" index="2UvnoQ" />
         <property id="7617962380315063287" name="flagText" index="ZjSer" />
+        <property id="8224407690718723337" name="doNotGenerateNodeSubstituteAction" index="ZpkCL" />
+        <child id="621193272061064649" name="sideTransformCondition" index="1m$hSO" />
       </concept>
       <concept id="7363578995839435357" name="com.mbeddr.mpsutil.grammarcells.structure.WrapperCell" flags="ng" index="1kIj98">
         <child id="1984422498404562223" name="rightTransformationText" index="2ee62g" />
         <child id="1984422498404558693" name="leftTransformationText" index="2ee7bq" />
         <child id="7363578995839435358" name="wrapped" index="1kIj9b" />
       </concept>
+      <concept id="621193272061064420" name="com.mbeddr.mpsutil.grammarcells.structure.FlagCell_SideTransformationCondition" flags="ig" index="1m$hWp" />
       <concept id="2862331529394479412" name="com.mbeddr.mpsutil.grammarcells.structure.GrammarConstantQuery" flags="ig" index="1Lj6DC" />
       <concept id="2862331529394479405" name="com.mbeddr.mpsutil.grammarcells.structure.GrammarConstantQueryCell" flags="ng" index="1Lj6DL">
         <child id="2862331529394487726" name="query" index="1Lj8FM" />
@@ -882,6 +886,9 @@
     <ref role="1XX52x" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="3EZMnI" id="7JKstLNgOTM" role="2wV5jI">
       <node concept="l2Vlx" id="7JKstLNgOTN" role="2iSdaV" />
+      <node concept="PMmxH" id="6L2zd1rK6Y0" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="fNDJb49jjt" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -1350,6 +1357,9 @@
     <property role="3GE5qa" value="part.port" />
     <ref role="1XX52x" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
     <node concept="3EZMnI" id="6coPuU2TGa4" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rCqe0" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="fNDJb4FmO5" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -1675,6 +1685,9 @@
     <property role="TrG5h" value="SysMLv2ItemUsage_Editor" />
     <ref role="1XX52x" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
     <node concept="3EZMnI" id="6coPuU36OFJ" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rCS6V" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="fNDJb4FmOb" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -3019,6 +3032,12 @@
     <property role="TrG5h" value="SysMLv2ConnectionUsage_Editor" />
     <ref role="1XX52x" to="5rf1:BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
     <node concept="3EZMnI" id="BOR0Mn7w_W" role="2wV5jI">
+      <node concept="1kHk_G" id="6L2zd1sf5pZ" role="3EZMnx">
+        <property role="ZjSer" value="then" />
+        <property role="ZpkCL" value="true" />
+        <ref role="1NtTu8" to="5rf1:6Ew2z8mxpb$" resolve="withThen" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="fNDJb49jk9" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -3460,6 +3479,9 @@
     <property role="3GE5qa" value="interface" />
     <ref role="1XX52x" to="5rf1:3MUZSeG2mDe" resolve="SysMLv2InterfaceUsage" />
     <node concept="3EZMnI" id="3MUZSeG2phB" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rwL0I" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="fNDJb49jjQ" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -3967,6 +3989,9 @@
     <property role="3GE5qa" value="flow" />
     <ref role="1XX52x" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
     <node concept="3EZMnI" id="3MUZSeHPa0Z" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rxiTt" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="fNDJb5ewyE" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -5660,6 +5685,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
     <node concept="3EZMnI" id="5wFVtxyolhI" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1r0$RC" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw62" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -5723,6 +5751,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
     <node concept="3EZMnI" id="5wFVtxyoljq" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rzyfx" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw6r" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -5756,6 +5787,12 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="3EZMnI" id="3WfSgMMqljg" role="2wV5jI">
+      <node concept="1kHk_G" id="6L2zd1seBxd" role="3EZMnx">
+        <property role="ZjSer" value="then" />
+        <property role="ZpkCL" value="true" />
+        <ref role="1NtTu8" to="5rf1:6Ew2z8mxpb$" resolve="withThen" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
       <node concept="PMmxH" id="3WfSgMMqljh" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -5848,6 +5885,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tQ" resolve="SysMLv2ConcernUsage" />
     <node concept="3EZMnI" id="5wFVtxyolmM" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1r$qZx" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw6O" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -5876,6 +5916,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
     <node concept="3EZMnI" id="5wFVtxyolou" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1r$PHO" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw7d" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -5904,6 +5947,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tS" resolve="SysMLv2AnalysisCaseUsage" />
     <node concept="3EZMnI" id="5wFVtxyolqa" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1r_jAJ" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw7A" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -5932,6 +5978,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tT" resolve="SysMLv2VerificationCaseUsage" />
     <node concept="3EZMnI" id="5wFVtxyolrQ" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1r_LzE" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw7Z" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -5960,6 +6009,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tU" resolve="SysMLv2UseCaseUsage" />
     <node concept="3EZMnI" id="5wFVtxyolty" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rAchZ" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw8o" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -5988,6 +6040,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tV" resolve="SysMLv2ViewpointUsage" />
     <node concept="3EZMnI" id="5wFVtxyolve" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rAEf3" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw8L" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -6016,6 +6071,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
     <node concept="3EZMnI" id="5wFVtxyomAr" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rB4Xo" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw9a" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -6079,6 +6137,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
     <node concept="3EZMnI" id="5wFVtxyomCA" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rBxxg" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw9z" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -6180,6 +6241,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
     <node concept="3EZMnI" id="5wFVtxyomEL" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rBZsr" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPw9W" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -6359,6 +6423,9 @@
     <property role="TrG5h" value="SysMLv2PlainOccurrenceUsage_Editor" />
     <ref role="1XX52x" to="5rf1:6jBzJlxr2HM" resolve="SysMLv2PlainOccurrenceUsage" />
     <node concept="3EZMnI" id="6jBzJlxr2Ia" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rEeFa" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6jBzJlxr2Ib" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -6589,6 +6656,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:3WfSgMNgLRx" resolve="SysMLv2ViewUsage" />
     <node concept="3EZMnI" id="3WfSgMNgLRQ" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rxHBM" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="3WfSgMNgLRR" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -6676,6 +6746,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:3WfSgMNgLRy" resolve="SysMLv2RenderingUsage" />
     <node concept="3EZMnI" id="3WfSgMNgLTD" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rybyH" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="3WfSgMNgLTE" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -6782,6 +6855,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
     <node concept="3EZMnI" id="6p3MfvyWS$G" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1ryAji" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6p3MfvyWS$H" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -6931,6 +7007,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:3WfSgMNgLR_" resolve="SysMLv2EventOccurrenceUsage" />
     <node concept="3EZMnI" id="3WfSgMNgLYr" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1r15rz" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="3WfSgMNgLYs" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -6963,6 +7042,48 @@
       <node concept="3F0ifn" id="3WfSgMNgLYD" role="3EZMnx">
         <property role="3F0ifm" value="event occurrence" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+        <node concept="pkWqt" id="6Ew2z8n9lJM" role="pqm2j">
+          <node concept="3clFbS" id="6Ew2z8n9lJN" role="2VODD2">
+            <node concept="3clFbF" id="6Ew2z8n9lJO" role="3cqZAp">
+              <node concept="3fqX7Q" id="6Ew2z8n9lJP" role="3clFbG">
+                <node concept="2YIFZM" id="6Ew2z8n9lJQ" role="3fr31v">
+                  <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                  <ref role="37wK5l" to="5wt7:1AFN7wmerpx" resolve="isShortReferenceForm" />
+                  <node concept="pncrf" id="6Ew2z8n9lJR" role="37wK5m" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3F0ifn" id="6Ew2z8n9lKD" role="3EZMnx">
+        <property role="3F0ifm" value="event" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+        <node concept="pkWqt" id="6Ew2z8n9lKE" role="pqm2j">
+          <node concept="3clFbS" id="6Ew2z8n9lKF" role="2VODD2">
+            <node concept="3clFbF" id="6Ew2z8n9lKG" role="3cqZAp">
+              <node concept="2YIFZM" id="6Ew2z8n9lKH" role="3clFbG">
+                <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                <ref role="37wK5l" to="5wt7:1AFN7wmerpx" resolve="isShortReferenceForm" />
+                <node concept="pncrf" id="6Ew2z8n9lKI" role="37wK5m" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3F1sOY" id="6Ew2z8n9lKR" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:3$z5ynQZkHY" resolve="references" />
+        <node concept="pkWqt" id="6Ew2z8n9lKS" role="pqm2j">
+          <node concept="3clFbS" id="6Ew2z8n9lKT" role="2VODD2">
+            <node concept="3clFbF" id="6Ew2z8n9lKU" role="3cqZAp">
+              <node concept="2YIFZM" id="6Ew2z8n9lKV" role="3clFbG">
+                <ref role="1Pybhc" to="5wt7:61dxE2jSwe8" resolve="UsageReferencePolicy" />
+                <ref role="37wK5l" to="5wt7:1AFN7wmerpx" resolve="isShortReferenceForm" />
+                <node concept="pncrf" id="6Ew2z8n9lKW" role="37wK5m" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="PMmxH" id="3WfSgMNgLYE" role="3EZMnx">
         <ref role="PMmxG" node="7PctyxVRF3T" resolve="ISysMLv2IdentifierNameConcept_ShortName" />
@@ -7435,6 +7556,9 @@
     <property role="TrG5h" value="SysMLv2AssignActionUsage_Editor" />
     <ref role="1XX52x" to="5rf1:7ij$NeCRWzW" resolve="SysMLv2AssignActionUsage" />
     <node concept="3EZMnI" id="7ij$NeCS0Bw" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rHsZi" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="7ij$NeCS0Bx" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -7583,6 +7707,9 @@
     <property role="TrG5h" value="SysMLv2WhileLoopUsage_Editor" />
     <ref role="1XX52x" to="5rf1:7ij$NeCRWzX" resolve="SysMLv2WhileLoopUsage" />
     <node concept="3EZMnI" id="5Z2_GkWy5aK" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rHRHB" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="5Z2_GkWy5aL" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -7706,6 +7833,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:7ij$NeFzM0c" resolve="SysMLv2SatisfyRequirementUsage" />
     <node concept="3EZMnI" id="7ij$NeFQBhP" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rIlCi" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="7ij$NeFQBhQ" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -7886,6 +8016,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:7ij$NeFzM09" resolve="SysMLv2PerformActionUsage" />
     <node concept="3EZMnI" id="7ij$NeFQBdh" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rINxb" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPwal" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -8033,6 +8166,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:7ij$NeFzM0a" resolve="SysMLv2ExhibitStateUsage" />
     <node concept="3EZMnI" id="7ij$NeFQBf1" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rJeiK" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPwaI" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -8137,6 +8273,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:7ij$NeFzM0b" resolve="SysMLv2IncludeUseCaseUsage" />
     <node concept="3EZMnI" id="7ij$NeFQBgr" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rJGdF" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="2JnY6EKPwb7" role="3EZMnx">
         <ref role="PMmxG" node="2JnY6EKPw5W" resolve="SysMLv2BodiedUsage_Prefix" />
       </node>
@@ -10125,6 +10264,9 @@
     <property role="3GE5qa" value="state" />
     <ref role="1XX52x" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
     <node concept="3EZMnI" id="6i6xKqx2xQI" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rDKIZ" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="1AFN7vYZvMI" role="3EZMnx">
         <ref role="PMmxG" node="1AFN7vYZa3p" resolve="ISysMLv2Usage_Direction" />
       </node>
@@ -10256,6 +10398,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:6wXJlaqEpfq" resolve="SysMLv2ForkNode" />
     <node concept="3EZMnI" id="6wXJlaqEuP2" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rEGed" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6wXJlaqEuP3" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -10359,6 +10504,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:6wXJlaqEpfp" resolve="SysMLv2JoinNode" />
     <node concept="3EZMnI" id="6wXJlaqEuPQ" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rFaaC" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6wXJlaqEuPR" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -10462,6 +10610,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:6wXJlaqEpfn" resolve="SysMLv2MergeNode" />
     <node concept="3EZMnI" id="6wXJlaqEuRa" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rF$SX" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6wXJlaqEuRb" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -10565,6 +10716,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:6wXJlaqEpfo" resolve="SysMLv2DecisionNode" />
     <node concept="3EZMnI" id="6wXJlaqEuRY" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rG2LQ" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6wXJlaqEuRZ" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -10668,6 +10822,9 @@
     <property role="3GE5qa" value="behavior" />
     <ref role="1XX52x" to="5rf1:6wXJlaqEpfr" resolve="SysMLv2IfActionUsage" />
     <node concept="3EZMnI" id="6wXJlaqEuSM" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rGwEL" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6wXJlaqEuSN" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -11102,6 +11259,9 @@
     <property role="TrG5h" value="SysMLv2ForLoopUsage_Editor" />
     <ref role="1XX52x" to="5rf1:3$z5ynSjIIX" resolve="SysMLv2ForLoopUsage" />
     <node concept="3EZMnI" id="5Z2_GkSd$mP" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rvSgh" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="5Z2_GkSd$mQ" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -11194,6 +11354,9 @@
     <property role="TrG5h" value="SysMLv2TerminateNode_Editor" />
     <ref role="1XX52x" to="5rf1:3$z5ynSjIIY" resolve="SysMLv2TerminateNode" />
     <node concept="3EZMnI" id="3$z5ynUoyFW" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rvSgl" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="3$z5ynUoyFX" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -11339,6 +11502,9 @@
     <property role="TrG5h" value="SysMLv2SendActionUsage_Editor" />
     <ref role="1XX52x" to="5rf1:3$z5ynSjIIW" resolve="SysMLv2SendActionUsage" />
     <node concept="3EZMnI" id="3$z5ynUoyHm" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rwmgp" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="3$z5ynUoyHn" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -18283,6 +18449,9 @@
     <property role="3GE5qa" value="connection" />
     <ref role="1XX52x" to="5rf1:swsL8wzPq7" resolve="SysMLv2InterfaceEnd" />
     <node concept="3EZMnI" id="swsL8x0uWC" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rz4ft" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="_tjkj" id="swsL8x0uWD" role="3EZMnx">
         <node concept="3F1sOY" id="swsL8x0uWE" role="_tjki">
           <ref role="1NtTu8" to="5rf1:7ij$Ne$bej0" resolve="endFeature" />
@@ -19012,6 +19181,9 @@
     <property role="3GE5qa" value="flow" />
     <ref role="1XX52x" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
     <node concept="3EZMnI" id="6HQ1eJ71ZYb" role="2wV5jI">
+      <node concept="PMmxH" id="6L2zd1rGZ3u" role="3EZMnx">
+        <ref role="PMmxG" node="6L2zd1r06Rt" resolve="SourceSuccessionFlag" />
+      </node>
       <node concept="PMmxH" id="6HQ1eJ71ZYc" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
       </node>
@@ -19672,6 +19844,111 @@
           <ref role="A1WHt" node="BOR0Mn0IWN" resolve="AddPrefixMetadata" />
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="3INDKC" id="5CIG3cz2jHi">
+    <property role="TrG5h" value="ISysMLv2SupportSourceSuccession_ThenContribution" />
+    <property role="3GE5qa" value="succession" />
+    <node concept="A1WHr" id="5CIG3cz2jHj" role="AmTjC">
+      <ref role="2ZyFGn" to="5rf1:5CIG3cxOLZN" resolve="ISysMLv2SupportSourceSuccession" />
+    </node>
+    <node concept="1Qtc8_" id="5CIG3cz2jHk" role="IW6Ez">
+      <node concept="3cWJ9i" id="6L2zd1qv5IK" role="1Qtc8$">
+        <node concept="CtIbL" id="6L2zd1qv5IL" role="CtIbM">
+          <property role="CtIbK" value="1A4kJjlVmVt/LEFT" />
+        </node>
+      </node>
+      <node concept="IWgqT" id="5CIG3cz2jHm" role="1Qtc8A">
+        <node concept="1hCUdq" id="5CIG3cz2jHn" role="1hCUd6">
+          <node concept="3clFbS" id="5CIG3cz2jHo" role="2VODD2">
+            <node concept="3clFbF" id="5CIG3cz2jHp" role="3cqZAp">
+              <node concept="Xl_RD" id="5CIG3cz2jHq" role="3clFbG">
+                <property role="Xl_RC" value="then" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="27VH4U" id="5CIG3cz2jHr" role="2jiSrf">
+          <node concept="3clFbS" id="5CIG3cz2jHs" role="2VODD2">
+            <node concept="3clFbF" id="5CIG3cz2jHt" role="3cqZAp">
+              <node concept="1Wc70l" id="6L2zd1seBwM" role="3clFbG">
+                <node concept="1Wc70l" id="6L2zd1seBwN" role="3uHU7B">
+                  <node concept="3fqX7Q" id="6L2zd1seBwO" role="3uHU7B">
+                    <node concept="2OqwBi" id="6L2zd1seBwP" role="3fr31v">
+                      <node concept="7Obwk" id="6L2zd1seBwQ" role="2Oq$k0" />
+                      <node concept="3TrcHB" id="6L2zd1seBwR" role="2OqNvi">
+                        <ref role="3TsBF5" to="5rf1:6Ew2z8mxpb$" resolve="withThen" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3fqX7Q" id="6L2zd1seBwS" role="3uHU7w">
+                    <node concept="2OqwBi" id="6L2zd1seBwT" role="3fr31v">
+                      <node concept="7Obwk" id="6L2zd1seBwU" role="2Oq$k0" />
+                      <node concept="1mIQ4w" id="6L2zd1seBwV" role="2OqNvi">
+                        <node concept="chp4Y" id="6L2zd1seBwW" role="cj9EA">
+                          <ref role="cht4Q" to="5rf1:BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3fqX7Q" id="6L2zd1seBwX" role="3uHU7w">
+                  <node concept="2OqwBi" id="6L2zd1seBwY" role="3fr31v">
+                    <node concept="7Obwk" id="6L2zd1seBwZ" role="2Oq$k0" />
+                    <node concept="1mIQ4w" id="6L2zd1seBx0" role="2OqNvi">
+                      <node concept="chp4Y" id="6L2zd1seBx1" role="cj9EA">
+                        <ref role="cht4Q" to="5rf1:5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="IWg2L" id="5CIG3cz2jHy" role="IWgqQ">
+          <node concept="3clFbS" id="5CIG3cz2jHz" role="2VODD2">
+            <node concept="3clFbF" id="5CIG3cz2jH$" role="3cqZAp">
+              <node concept="2OqwBi" id="5CIG3cz2jH_" role="3clFbG">
+                <node concept="2OqwBi" id="5CIG3cz2jHA" role="2Oq$k0">
+                  <node concept="7Obwk" id="5CIG3cz2jHB" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="5CIG3cz2jHC" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:6Ew2z8mxpb$" resolve="withThen" />
+                  </node>
+                </node>
+                <node concept="tyxLq" id="5CIG3cz2jHD" role="2OqNvi">
+                  <node concept="3clFbT" id="5CIG3cz2jHE" role="tz02z">
+                    <property role="3clFbU" value="true" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="PKFIW" id="6L2zd1r06Rt">
+    <property role="TrG5h" value="SourceSuccessionFlag" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:5CIG3cxOLZN" resolve="ISysMLv2SupportSourceSuccession" />
+    <node concept="3EZMnI" id="6L2zd1r06Ru" role="2wV5jI">
+      <node concept="1kHk_G" id="6L2zd1r06Rv" role="3EZMnx">
+        <property role="ZjSer" value="then" />
+        <property role="ZpkCL" value="true" />
+        <ref role="1NtTu8" to="5rf1:6Ew2z8mxpb$" resolve="withThen" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+        <node concept="1m$hWp" id="6L2zd1r06Rw" role="1m$hSO">
+          <node concept="3clFbS" id="6L2zd1r06Rx" role="2VODD2">
+            <node concept="3clFbF" id="6L2zd1r06Ry" role="3cqZAp">
+              <node concept="3clFbT" id="6L2zd1r06Rz" role="3clFbG">
+                <property role="3clFbU" value="false" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="l2Vlx" id="6L2zd1r06R$" role="2iSdaV" />
     </node>
   </node>
 </model>

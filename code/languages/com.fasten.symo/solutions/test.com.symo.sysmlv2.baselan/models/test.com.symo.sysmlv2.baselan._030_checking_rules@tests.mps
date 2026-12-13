@@ -317,7 +317,6 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
-      <concept id="7743382020098053595" name="com.symo.sysmlv2.baselan.structure.SysMLv2SourceSuccession" flags="ng" index="2Bol4K" />
       <concept id="7743382020098053596" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptySourceEnd" flags="ng" index="2Bol4R" />
       <concept id="513536879213106823" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceEnd" flags="ng" index="BFMml" />
       <concept id="7743382020003444899" name="com.symo.sysmlv2.baselan.structure.SysMLv2MessageEvent" flags="ng" index="2H1rL8" />
@@ -502,6 +501,9 @@
         <property id="7587487524690947777" name="kind" index="1ZDklP" />
       </concept>
       <concept id="7406476705817406956" name="com.symo.sysmlv2.baselan.structure.SysMLv2StakeholderUsage" flags="ng" index="3TIFEY" />
+      <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
+        <property id="7683152174536561380" name="withThen" index="1W9pzm" />
+      </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -18946,9 +18948,9 @@
                 </node>
               </node>
             </node>
-            <node concept="2Bol4K" id="6HQ1eJeYe$p" role="66U86" />
             <node concept="3M_2U5" id="44cY$cw6xKI" role="66U86">
               <property role="TrG5h" value="again" />
+              <property role="1W9pzm" value="true" />
             </node>
             <node concept="3OLW3S" id="44cY$cw6z8y" role="66U86">
               <node concept="2Bol4R" id="6HQ1eJeYe$q" role="2uUmly">

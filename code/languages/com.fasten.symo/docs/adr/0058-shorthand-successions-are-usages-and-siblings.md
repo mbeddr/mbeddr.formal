@@ -8,6 +8,12 @@
   [ADR 0023](0023-nodes-declared-after-then-are-owned-members.md) and the target-succession half of
   [ADR 0021](0021-succession-shorthands-in-action-bodies.md). The initial-node part of ADR 0021 stays.
 
+The source-succession representation was refined after this decision. A bare prefix is stored as
+`ISysMLv2SupportSourceSuccession.withThen` on the following occurrence usage. Its source is the
+preceding feature and its target is the flagged usage. The editor and TextGen emit the prefix on
+that usage's line. The deprecated standalone `SysMLv2SourceSuccession` representation remains
+readable in older models. The explicit target and guarded succession decisions below still apply.
+
 ## Context and Problem Statement
 
 Five shorthand forms were `BaseConcept`s with `ISysMLv2SemanticSuccession`:

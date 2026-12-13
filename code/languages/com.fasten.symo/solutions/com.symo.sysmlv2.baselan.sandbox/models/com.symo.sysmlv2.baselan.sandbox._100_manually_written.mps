@@ -170,7 +170,6 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
-      <concept id="7743382020098053595" name="com.symo.sysmlv2.baselan.structure.SysMLv2SourceSuccession" flags="ng" index="2Bol4K" />
       <concept id="7743382020098053596" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptySourceEnd" flags="ng" index="2Bol4R" />
       <concept id="513536879213106823" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceEnd" flags="ng" index="BFMml" />
       <concept id="7743382020003444899" name="com.symo.sysmlv2.baselan.structure.SysMLv2MessageEvent" flags="ng" index="2H1rL8" />
@@ -404,6 +403,9 @@
         <property id="7587487524690947777" name="kind" index="1ZDklP" />
       </concept>
       <concept id="7406476705817406956" name="com.symo.sysmlv2.baselan.structure.SysMLv2StakeholderUsage" flags="ng" index="3TIFEY" />
+      <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
+        <property id="7683152174536561380" name="withThen" index="1W9pzm" />
+      </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -3583,8 +3585,8 @@
             <property role="3bnkR9" value="0" />
           </node>
         </node>
-        <node concept="2Bol4K" id="6HQ1eJeYe_H" role="66U86" />
         <node concept="3sj5Jf" id="7ij$NeEZ$yW" role="66U86">
+          <property role="1W9pzm" value="true" />
           <node concept="3bnkR8" id="7ij$NeEZ$yX" role="3sj5CN">
             <property role="3bnkR9" value="index" />
           </node>
@@ -3592,8 +3594,8 @@
             <property role="3bnkR9" value="index + 1" />
           </node>
         </node>
-        <node concept="2Bol4K" id="6HQ1eJeYe_I" role="66U86" />
         <node concept="3sj5Je" id="7ij$NeEZ$z0" role="66U86">
+          <property role="1W9pzm" value="true" />
           <node concept="3bnkR8" id="7ij$NeEZ$z1" role="3sj5CL">
             <property role="3bnkR9" value="index &lt;= 3" />
           </node>
@@ -12788,9 +12790,9 @@
           <node concept="2cjfND" id="6Ew2z8lPDCy" role="2gGRGy">
             <property role="TrG5h" value="received" />
           </node>
-          <node concept="2Bol4K" id="6Ew2z8ms7aU" role="2gGRGy" />
           <node concept="2cjfND" id="6Ew2z8lPDC$" role="2gGRGy">
             <property role="1V7AVp" value="true" />
+            <property role="1W9pzm" value="true" />
             <node concept="2xFi1x" id="6Ew2z8lPDC_" role="3fR_Pr">
               <node concept="AsIwX" id="6Ew2z8lPDCA" role="2xFi1w">
                 <node concept="AsIwU" id="6Ew2z8lPDCB" role="AsIwY">
@@ -12845,9 +12847,9 @@
               </node>
             </node>
           </node>
-          <node concept="2Bol4K" id="6Ew2z8lPDD9" role="3Vm5u7" />
           <node concept="2cjfND" id="6Ew2z8lPDDa" role="3Vm5u7">
             <property role="1V7AVp" value="true" />
+            <property role="1W9pzm" value="true" />
             <node concept="2xFi1x" id="6Ew2z8lPDDb" role="3fR_Pr">
               <node concept="AsIwX" id="6Ew2z8lPDDc" role="2xFi1w">
                 <node concept="AsIwU" id="6Ew2z8lPDDd" role="AsIwY">
@@ -12866,9 +12868,9 @@
               </node>
             </node>
           </node>
-          <node concept="2Bol4K" id="6Ew2z8lPDDk" role="3Vm5u7" />
           <node concept="2cjfND" id="6Ew2z8lPDDl" role="3Vm5u7">
             <property role="1V7AVp" value="true" />
+            <property role="1W9pzm" value="true" />
             <node concept="2xFi1x" id="6Ew2z8lPDDm" role="3fR_Pr">
               <node concept="AsIwX" id="6Ew2z8lPDDn" role="2xFi1w">
                 <node concept="AsIwU" id="6Ew2z8lPDDo" role="AsIwY">

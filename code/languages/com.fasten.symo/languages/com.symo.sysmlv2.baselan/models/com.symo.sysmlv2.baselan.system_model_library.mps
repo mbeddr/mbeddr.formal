@@ -101,7 +101,6 @@
         <property id="8642959026948349262" name="text" index="AsIwZ" />
         <child id="8642959026948349263" name="segments" index="AsIwY" />
       </concept>
-      <concept id="7743382020098053595" name="com.symo.sysmlv2.baselan.structure.SysMLv2SourceSuccession" flags="ng" index="2Bol4K" />
       <concept id="7743382019974047952" name="com.symo.sysmlv2.baselan.structure.SysMLv2CrossMultiplicity" flags="ng" index="2JLiKV" />
       <concept id="3445538194673068546" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryAllocationUsage" flags="ng" index="2QlAyT" />
       <concept id="3445538194673068544" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryInterfaceUsage" flags="ng" index="2QlAyV" />
@@ -243,6 +242,9 @@
       <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
+      <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
+        <property id="7683152174536561380" name="withThen" index="1W9pzm" />
+      </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
         <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
@@ -111652,10 +111654,10 @@
             <property role="3bnkR9" value="1" />
           </node>
         </node>
-        <node concept="2Bol4K" id="6HQ1eJeYe_P" role="66U86" />
         <node concept="3sj5Je" id="4QEfSMD5_tH" role="66U86">
           <property role="TrG5h" value="whileLoop" />
           <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+          <property role="1W9pzm" value="true" />
           <node concept="3bnkR8" id="4QEfSMD5_tI" role="3sj5CL">
             <property role="3bnkR9" value="index &lt;= size(seq)" />
           </node>
@@ -111668,8 +111670,8 @@
                 <property role="3bnkR9" value="seq#(index)" />
               </node>
             </node>
-            <node concept="2Bol4K" id="6HQ1eJeYe_N" role="SPUDq" />
             <node concept="3v7bcU" id="4QEfSMD5_tN" role="SPUDq">
+              <property role="1W9pzm" value="true" />
               <node concept="fooMJ" id="5LhAU6DfUc$" role="3fR_Pr">
                 <node concept="AsIwX" id="5LhAU6DfUcy" role="fooMH">
                   <node concept="AsIwU" id="5LhAU6DfUcz" role="AsIwY">
@@ -111678,8 +111680,8 @@
                 </node>
               </node>
             </node>
-            <node concept="2Bol4K" id="6HQ1eJeYe_O" role="SPUDq" />
             <node concept="3sj5Jf" id="4QEfSMD5_tQ" role="SPUDq">
+              <property role="1W9pzm" value="true" />
               <node concept="3bnkR8" id="4QEfSMD5_tR" role="3sj5CN">
                 <property role="3bnkR9" value="index" />
               </node>

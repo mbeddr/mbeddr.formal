@@ -142,6 +142,7 @@
       <concept id="1849796888015742000" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ResultExpressionOwner" flags="ngI" index="9pIx8">
         <child id="6353433212932081546" name="result" index="SPUDi" />
       </concept>
+      <concept id="4544097993703497189" name="com.symo.sysmlv2.baselan.structure.SysMLv2EventOccurrenceUsage" flags="ng" index="2cjfND" />
       <concept id="4544097993703497185" name="com.symo.sysmlv2.baselan.structure.SysMLv2ViewUsage" flags="ng" index="2cjfNH" />
       <concept id="4544097993703497186" name="com.symo.sysmlv2.baselan.structure.SysMLv2RenderingUsage" flags="ng" index="2cjfNI" />
       <concept id="1075022740044631124" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConditionalExpression" flags="ng" index="2fefcC">
@@ -384,6 +385,9 @@
       </concept>
       <concept id="6939350625132162848" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionEffectMembership" flags="ng" index="3QFEA0">
         <child id="6939350625132162850" name="action" index="3QFEA2" />
+      </concept>
+      <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
+        <property id="7683152174536561380" name="withThen" index="1W9pzm" />
       </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
@@ -2115,7 +2119,7 @@
           <property role="TrG5h" value="Car" />
           <node concept="2QlAH5" id="3MUZSeFZHnZ" role="3w00ZY">
             <node concept="LIFWc" id="3MUZSeFZHoa" role="lGtFl">
-              <property role="LIFWd" value="Constant_yj3wp4_a0v0a" />
+              <property role="LIFWd" value="Constant_yj3wp4_a0w0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -5335,7 +5339,7 @@
           <property role="TrG5h" value="Fly" />
           <node concept="3sj5Jf" id="7TWXuyhfSjH" role="66U86">
             <node concept="LIFWc" id="7TWXuyhfSjI" role="lGtFl">
-              <property role="LIFWd" value="Constant_la88m4_e0a" />
+              <property role="LIFWd" value="Constant_la88m4_f0a" />
             </node>
           </node>
         </node>
@@ -5368,7 +5372,7 @@
           <property role="TrG5h" value="Fly" />
           <node concept="3sj5Je" id="7TWXuyhfWhz" role="66U86">
             <node concept="LIFWc" id="7TWXuyhfWh$" role="lGtFl">
-              <property role="LIFWd" value="Constant_hp7zfw_a5a0" />
+              <property role="LIFWd" value="Constant_hp7zfw_a6a0" />
             </node>
             <node concept="1Csidz" id="5Z2_GkShQNp" role="1CtIU3" />
           </node>
@@ -5614,7 +5618,7 @@
           <node concept="8GF0z" id="VFfRM9Omfs" role="8GFem">
             <property role="TrG5h" value="engine" />
             <node concept="LIFWc" id="VFfRM9Omft" role="lGtFl">
-              <property role="LIFWd" value="Constant_bu76z7_n0a" />
+              <property role="LIFWd" value="Constant_bu76z7_o0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -12482,7 +12486,7 @@
         <node concept="5yUm7" id="VFfRM5PgkW" role="2h0jOs">
           <property role="TrG5h" value="delivery" />
           <node concept="LIFWc" id="VFfRM5PgkX" role="lGtFl">
-            <property role="LIFWd" value="Constant_9y6173_n0a" />
+            <property role="LIFWd" value="Constant_9y6173_o0a" />
             <property role="LIFWa" value="0" />
             <property role="OXtK3" value="true" />
             <property role="p6zMq" value="0" />
@@ -12548,7 +12552,7 @@
           <node concept="5yUm7" id="VFfRM7U9rn" role="8GFem">
             <property role="TrG5h" value="delivery" />
             <node concept="LIFWc" id="VFfRM7U9ro" role="lGtFl">
-              <property role="LIFWd" value="Constant_9y6173_n0a" />
+              <property role="LIFWd" value="Constant_9y6173_o0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -12596,7 +12600,7 @@
           <node concept="5yUm7" id="VFfRM7U9rs" role="8GFem">
             <property role="TrG5h" value="delivery" />
             <node concept="LIFWc" id="VFfRM7U9rt" role="lGtFl">
-              <property role="LIFWd" value="Constant_9y6173_n0a" />
+              <property role="LIFWd" value="Constant_9y6173_o0a" />
               <property role="LIFWa" value="0" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
@@ -12779,7 +12783,7 @@
           <node concept="8GF0z" id="VFfRMaHfr0" role="3w00ZY">
             <property role="TrG5h" value="readings" />
             <node concept="LIFWc" id="VFfRMaHfr1" role="lGtFl">
-              <property role="LIFWd" value="Constant_bu76z7_gb0a" />
+              <property role="LIFWd" value="Constant_bu76z7_hb0a" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
               <property role="p6zMs" value="0" />
@@ -12885,7 +12889,7 @@
           <node concept="SPUEH" id="VFfRMbhSgO" role="3w00ZY">
             <property role="TrG5h" value="missionEnd" />
             <node concept="LIFWc" id="VFfRMbhSgP" role="lGtFl">
-              <property role="LIFWd" value="Constant_7nxr0z_i0a" />
+              <property role="LIFWd" value="Constant_7nxr0z_j0a" />
               <property role="OXtK3" value="true" />
               <property role="p6zMq" value="0" />
               <property role="p6zMs" value="0" />
@@ -13633,6 +13637,102 @@
     <node concept="3clFbS" id="6Ew2z8kH$C0" role="LjaKd">
       <node concept="2TK7Tu" id="6Ew2z8kH$C1" role="3cqZAp">
         <property role="2TTd_B" value="#" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5CIG3cz1J$3">
+    <property role="TrG5h" value="_430_Actions_SourceSuccessionFlag" />
+    <property role="3YCmrE" value="Typing then before an existing action marks that action as the succession target." />
+    <node concept="1qefOq" id="5CIG3cz1J$4" role="25YQCW">
+      <node concept="2h0jOr" id="5CIG3cz1J$5" role="1qenE9">
+        <property role="TrG5h" value="ThenOnAction" />
+        <node concept="66U8D" id="5CIG3cz1J$6" role="2h0jOs">
+          <property role="TrG5h" value="Sequence" />
+          <node concept="SPUEF" id="5CIG3cz1J$7" role="66U86">
+            <property role="TrG5h" value="prepare" />
+          </node>
+          <node concept="SPUEF" id="5CIG3cz1J$8" role="66U86">
+            <property role="TrG5h" value="finish" />
+            <node concept="LIFWc" id="5CIG3cz1J$9" role="lGtFl">
+              <property role="LIFWd" value="Constant_ahvz41_c0a" />
+              <property role="LIFWa" value="0" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5CIG3cz1J$a" role="25YQFr">
+      <node concept="2h0jOr" id="5CIG3cz1J$b" role="1qenE9">
+        <property role="TrG5h" value="ThenOnAction" />
+        <node concept="66U8D" id="5CIG3cz1J$c" role="2h0jOs">
+          <property role="TrG5h" value="Sequence" />
+          <node concept="SPUEF" id="5CIG3cz1J$d" role="66U86">
+            <property role="TrG5h" value="prepare" />
+          </node>
+          <node concept="SPUEF" id="5CIG3cz1J$e" role="66U86">
+            <property role="TrG5h" value="finish" />
+            <property role="1W9pzm" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5CIG3cz1J$f" role="LjaKd">
+      <node concept="2TK7Tu" id="5CIG3cz1J$g" role="3cqZAp">
+        <property role="2TTd_B" value="then" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="6L2zd1qYnSZ">
+    <property role="TrG5h" value="_431_Events_SourceSuccessionFlag" />
+    <property role="3YCmrE" value="Typing then before a port event sets the succession flag on that event." />
+    <node concept="1qefOq" id="6L2zd1qYnT0" role="25YQCW">
+      <node concept="2h0jOr" id="6L2zd1qYnT1" role="1qenE9">
+        <property role="TrG5h" value="ThenOnEvent" />
+        <node concept="3ZUotO" id="6L2zd1qYnT2" role="2h0jOs">
+          <property role="TrG5h" value="Controller" />
+          <node concept="3xZtmn" id="6L2zd1qYnT3" role="3w00ZY">
+            <property role="TrG5h" value="receiver" />
+            <node concept="2cjfND" id="6L2zd1qYnT4" role="2gGRGy">
+              <property role="TrG5h" value="received" />
+            </node>
+            <node concept="2cjfND" id="6L2zd1qYnT5" role="2gGRGy">
+              <property role="TrG5h" value="delivered" />
+              <node concept="LIFWc" id="6L2zd1qYnT6" role="lGtFl">
+                <property role="LIFWd" value="Constant_lvg83b_i0a" />
+                <property role="LIFWa" value="0" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="6L2zd1qYnT7" role="25YQFr">
+      <node concept="2h0jOr" id="6L2zd1qYnT8" role="1qenE9">
+        <property role="TrG5h" value="ThenOnEvent" />
+        <node concept="3ZUotO" id="6L2zd1qYnT9" role="2h0jOs">
+          <property role="TrG5h" value="Controller" />
+          <node concept="3xZtmn" id="6L2zd1qYnTa" role="3w00ZY">
+            <property role="TrG5h" value="receiver" />
+            <node concept="2cjfND" id="6L2zd1qYnTb" role="2gGRGy">
+              <property role="TrG5h" value="received" />
+            </node>
+            <node concept="2cjfND" id="6L2zd1qYnTc" role="2gGRGy">
+              <property role="TrG5h" value="delivered" />
+              <property role="1W9pzm" value="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="6L2zd1qYnTd" role="LjaKd">
+      <node concept="2TK7Tu" id="6L2zd1qYnTe" role="3cqZAp">
+        <property role="2TTd_B" value="then" />
       </node>
     </node>
   </node>

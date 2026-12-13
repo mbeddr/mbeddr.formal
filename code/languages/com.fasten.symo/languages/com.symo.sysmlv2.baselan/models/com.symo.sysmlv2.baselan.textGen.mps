@@ -33559,6 +33559,40 @@
                 <node concept="1bpajm" id="6HQ1eJc5Pwn" role="3cqZAp" />
               </node>
             </node>
+            <node concept="3clFbJ" id="5CIG3cyvetZ" role="3cqZAp">
+              <node concept="1Wc70l" id="5CIG3cyveu0" role="3clFbw">
+                <node concept="2OqwBi" id="5CIG3cyveu1" role="3uHU7B">
+                  <node concept="2GrUjf" id="5CIG3cyveu2" role="2Oq$k0">
+                    <ref role="2Gs0qQ" node="6HQ1eJc5Pwa" resolve="item" />
+                  </node>
+                  <node concept="1mIQ4w" id="5CIG3cyveu3" role="2OqNvi">
+                    <node concept="chp4Y" id="5CIG3cyveu4" role="cj9EA">
+                      <ref role="cht4Q" to="5rf1:5CIG3cxOLZN" resolve="ISysMLv2SupportSourceSuccession" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="5CIG3cyveu5" role="3uHU7w">
+                  <node concept="1PxgMI" id="5CIG3cyveu6" role="2Oq$k0">
+                    <node concept="2GrUjf" id="5CIG3cyveu7" role="1m5AlR">
+                      <ref role="2Gs0qQ" node="6HQ1eJc5Pwa" resolve="item" />
+                    </node>
+                    <node concept="chp4Y" id="5CIG3cyveu8" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:5CIG3cxOLZN" resolve="ISysMLv2SupportSourceSuccession" />
+                    </node>
+                  </node>
+                  <node concept="3TrcHB" id="5CIG3cyveu9" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:6Ew2z8mxpb$" resolve="withThen" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="5CIG3cyveua" role="3clFbx">
+                <node concept="lc7rE" id="5CIG3cyveub" role="3cqZAp">
+                  <node concept="la8eA" id="5CIG3cyveuc" role="lcghm">
+                    <property role="lacIc" value="then " />
+                  </node>
+                </node>
+              </node>
+            </node>
             <node concept="lc7rE" id="6HQ1eJc5Pwo" role="3cqZAp">
               <node concept="l9hG8" id="6HQ1eJc5Pwp" role="lcghm">
                 <node concept="2GrUjf" id="6HQ1eJc5Pwq" role="lb14g">
