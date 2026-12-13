@@ -53927,52 +53927,6 @@
         </node>
       </node>
       <node concept="3clFbS" id="6wXJlasYHGG" role="3clF47">
-        <node concept="3clFbJ" id="6wXJlasYHGH" role="3cqZAp">
-          <node concept="3fqX7Q" id="6wXJlasYHGI" role="3clFbw">
-            <node concept="1eOMI4" id="6wXJlasYHGM" role="3fr31v">
-              <node concept="2OqwBi" id="6wXJlasYIqO" role="1eOMHV">
-                <node concept="2OqwBi" id="6wXJlasYIp2" role="2Oq$k0">
-                  <node concept="2OqwBi" id="6wXJlasYIlj" role="2Oq$k0">
-                    <node concept="37vLTw" id="6wXJlasYHIV" role="2Oq$k0">
-                      <ref role="3cqZAo" node="6wXJlasYHGC" resolve="ctx" />
-                    </node>
-                    <node concept="liA8E" id="6wXJlasYIlk" role="2OqNvi">
-                      <ref role="37wK5l" to="guqe:~SysMLv2Parser$InitialNodeMemberContext.memberPrefix()" resolve="memberPrefix" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="6wXJlasYIp3" role="2OqNvi">
-                    <ref role="37wK5l" to="p3ir:~RuleContext.getText()" resolve="getText" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="6wXJlasYIqP" role="2OqNvi">
-                  <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="6wXJlasYHGO" role="3clFbx">
-            <node concept="YS8fn" id="6wXJlasYHGV" role="3cqZAp">
-              <node concept="2ShNRf" id="6wXJlasYHIX" role="YScLw">
-                <node concept="1pGfFk" id="6wXJlasYHVc" role="2ShVmc">
-                  <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
-                  <node concept="3cpWs3" id="6wXJlasYHVd" role="37wK5m">
-                    <node concept="3cpWs3" id="6wXJlasYHVe" role="3uHU7B">
-                      <node concept="Xl_RD" id="6wXJlasYHVf" role="3uHU7B">
-                        <property role="Xl_RC" value="Unsupported SysML v2 construct: initial node prefix inside " />
-                      </node>
-                      <node concept="37vLTw" id="6wXJlasYHVg" role="3uHU7w">
-                        <ref role="3cqZAo" node="6wXJlasYHGE" resolve="owner" />
-                      </node>
-                    </node>
-                    <node concept="Xl_RD" id="6wXJlasYHVh" role="3uHU7w">
-                      <property role="Xl_RC" value=" body" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3clFbJ" id="6wXJlasYHGW" role="3cqZAp">
           <node concept="3fqX7Q" id="6wXJlasYHGX" role="3clFbw">
             <node concept="1eOMI4" id="6wXJlasYHH2" role="3fr31v">
@@ -54134,6 +54088,28 @@
               <ref role="37wK5l" node="7O9Ql6CwnpB" resolve="createFeatureChainEnd" />
               <node concept="37vLTw" id="6wXJlasYIo$" role="37wK5m">
                 <ref role="3cqZAo" node="6wXJlasYHHq" resolve="chain" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6Ew2z8lkOOa" role="3cqZAp">
+          <node concept="2YIFZM" id="6Ew2z8lkOOp" role="3clFbG">
+            <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+            <ref role="37wK5l" node="fNDJb4kg1s" resolve="applyBodyVisibility" />
+            <node concept="37vLTw" id="6Ew2z8lkOOq" role="37wK5m">
+              <ref role="3cqZAo" node="6wXJlasYHH$" resolve="first" />
+            </node>
+            <node concept="2OqwBi" id="6Ew2z8lkOPh" role="37wK5m">
+              <node concept="2OqwBi" id="6Ew2z8lkOOU" role="2Oq$k0">
+                <node concept="37vLTw" id="6Ew2z8lkOOB" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6wXJlasYHGC" resolve="ctx" />
+                </node>
+                <node concept="liA8E" id="6Ew2z8lkOOV" role="2OqNvi">
+                  <ref role="37wK5l" to="guqe:~SysMLv2Parser$InitialNodeMemberContext.memberPrefix()" resolve="memberPrefix" />
+                </node>
+              </node>
+              <node concept="liA8E" id="6Ew2z8lkOPi" role="2OqNvi">
+                <ref role="37wK5l" to="guqe:~SysMLv2Parser$MemberPrefixContext.visibilityIndicator()" resolve="visibilityIndicator" />
               </node>
             </node>
           </node>

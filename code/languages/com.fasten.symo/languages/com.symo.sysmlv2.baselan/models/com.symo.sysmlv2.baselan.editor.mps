@@ -10765,6 +10765,14 @@
     <property role="3GE5qa" value="succession" />
     <ref role="1XX52x" to="5rf1:6wXJlasYBQD" resolve="SysMLv2InitialNodeMember" />
     <node concept="3EZMnI" id="6wXJlasYHkH" role="2wV5jI">
+      <node concept="2uKrtP" id="6Ew2z8llK2Y" role="3EZMnx">
+        <node concept="1Qtc8_" id="6Ew2z8llK32" role="2vkWV5">
+          <node concept="wWMWC" id="6Ew2z8llK33" role="1Qtc8$" />
+        </node>
+      </node>
+      <node concept="PMmxH" id="6Ew2z8llK2U" role="3EZMnx">
+        <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
+      </node>
       <node concept="3F0ifn" id="6wXJlasYHkI" role="3EZMnx">
         <property role="3F0ifm" value="first" />
         <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />

@@ -2728,6 +2728,9 @@
     <node concept="PrWs8" id="ghNkf84O8o" role="PzmwI">
       <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
+    <node concept="PrWs8" id="6Ew2z8kHHXv" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlasYBQE">
     <property role="EcuMT" value="7511367916042485162" />
