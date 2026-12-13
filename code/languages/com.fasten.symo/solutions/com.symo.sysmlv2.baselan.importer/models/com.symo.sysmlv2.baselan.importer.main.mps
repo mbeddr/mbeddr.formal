@@ -41619,7 +41619,7 @@
               </node>
             </node>
             <node concept="2YIFZM" id="6r95PanydHe" role="33vP2m">
-              <ref role="37wK5l" node="7O9Ql6zAFCt" resolve="extractConnectorEndChain" />
+              <ref role="37wK5l" node="6i6xKqA4i8Y" resolve="extractConnectorEndChain" />
               <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
               <node concept="2OqwBi" id="6r95PanywJ0" role="37wK5m">
                 <node concept="2OqwBi" id="6r95PanyrYN" role="2Oq$k0">
@@ -41637,6 +41637,9 @@
                   <ref role="37wK5l" to="guqe:~SysMLv2Parser$ConnectorEndMemberContext.connectorEnd()" resolve="connectorEnd" />
                 </node>
               </node>
+              <node concept="3clFbT" id="6Ew2z8iuKVX" role="37wK5m">
+                <property role="3clFbU" value="true" />
+              </node>
             </node>
           </node>
         </node>
@@ -41650,7 +41653,7 @@
               </node>
             </node>
             <node concept="2YIFZM" id="6r95PanydHm" role="33vP2m">
-              <ref role="37wK5l" node="7O9Ql6zAFCt" resolve="extractConnectorEndChain" />
+              <ref role="37wK5l" node="6i6xKqA4i8Y" resolve="extractConnectorEndChain" />
               <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
               <node concept="2OqwBi" id="6r95PanywJn" role="37wK5m">
                 <node concept="2OqwBi" id="6r95PanyrZ7" role="2Oq$k0">
@@ -41667,6 +41670,9 @@
                 <node concept="liA8E" id="6r95PanywJo" role="2OqNvi">
                   <ref role="37wK5l" to="guqe:~SysMLv2Parser$ConnectorEndMemberContext.connectorEnd()" resolve="connectorEnd" />
                 </node>
+              </node>
+              <node concept="3clFbT" id="6Ew2z8iuKVY" role="37wK5m">
+                <property role="3clFbU" value="true" />
               </node>
             </node>
           </node>
@@ -43514,7 +43520,7 @@
                       <ref role="37wK5l" node="7O9Ql6zrU7A" resolve="createConnectorEnd" />
                       <node concept="2YIFZM" id="swsL8x_eWq" role="37wK5m">
                         <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
-                        <ref role="37wK5l" node="7O9Ql6zAFCt" resolve="extractConnectorEndChain" />
+                        <ref role="37wK5l" node="6i6xKqA4i8Y" resolve="extractConnectorEndChain" />
                         <node concept="2OqwBi" id="swsL8x_eWE" role="37wK5m">
                           <node concept="37vLTw" id="swsL8x_eWv" role="2Oq$k0">
                             <ref role="3cqZAo" node="swsL8x_eVO" resolve="member" />
@@ -43522,6 +43528,9 @@
                           <node concept="liA8E" id="swsL8x_eWF" role="2OqNvi">
                             <ref role="37wK5l" to="guqe:~SysMLv2Parser$ConnectorEndMemberContext.connectorEnd()" resolve="connectorEnd" />
                           </node>
+                        </node>
+                        <node concept="3clFbT" id="6Ew2z8iuKVZ" role="37wK5m">
+                          <property role="3clFbU" value="true" />
                         </node>
                       </node>
                     </node>
