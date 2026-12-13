@@ -2531,8 +2531,16 @@
     <property role="3GE5qa" value="metadata" />
     <ref role="1XX52x" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
     <node concept="3EZMnI" id="5oZmK$NPe47" role="2wV5jI">
+      <node concept="2uKrtP" id="6Ew2z8kdAZs" role="3EZMnx">
+        <node concept="1Qtc8_" id="6Ew2z8kdAZw" role="2vkWV5">
+          <node concept="wWMWC" id="6Ew2z8kdAZx" role="1Qtc8$" />
+        </node>
+      </node>
       <node concept="PMmxH" id="fNDJb4FmOh" role="3EZMnx">
         <ref role="PMmxG" node="fNDJb1yvmt" resolve="ISysMLv2Member_Visibility" />
+      </node>
+      <node concept="PMmxH" id="6Ew2z8kdAlI" role="3EZMnx">
+        <ref role="PMmxG" node="5oZmK$O8rSw" resolve="ISysMLv2PrefixMetadataOwner_PrefixMetadata" />
       </node>
       <node concept="3F0ifn" id="5oZmK$NPe48" role="3EZMnx">
         <property role="3F0ifm" value="@" />
@@ -19638,6 +19646,21 @@
       <node concept="wWMWC" id="6Ew2z8jGL43" role="1Qtc8$" />
       <node concept="mvV$s" id="6Ew2z8jGL44" role="1Qtc8A">
         <node concept="A1WHu" id="6Ew2z8jGL45" role="A14EM">
+          <ref role="A1WHt" node="BOR0Mn0IWN" resolve="AddPrefixMetadata" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="3INDKC" id="6Ew2z8kdBqa">
+    <property role="TrG5h" value="SysMLv2MetadataUsage_PrefixMetadataContribution" />
+    <property role="3GE5qa" value="package" />
+    <node concept="A1WHr" id="6Ew2z8kdBqb" role="AmTjC">
+      <ref role="2ZyFGn" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    </node>
+    <node concept="1Qtc8_" id="6Ew2z8kdBqc" role="IW6Ez">
+      <node concept="wWMWC" id="6Ew2z8kdBqd" role="1Qtc8$" />
+      <node concept="mvV$s" id="6Ew2z8kdBqe" role="1Qtc8A">
+        <node concept="A1WHu" id="6Ew2z8kdBqf" role="A14EM">
           <ref role="A1WHt" node="BOR0Mn0IWN" resolve="AddPrefixMetadata" />
         </node>
       </node>
