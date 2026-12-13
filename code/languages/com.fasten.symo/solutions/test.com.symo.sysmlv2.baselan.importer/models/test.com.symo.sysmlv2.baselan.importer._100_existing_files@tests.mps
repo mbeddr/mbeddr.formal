@@ -25380,77 +25380,299 @@
         </node>
       </node>
     </node>
-    <node concept="1LZb2c" id="39xV3dTtX0x" role="1SL9yI">
-      <property role="TrG5h" value="testImportsCrossingOnAttributeUsage" />
-      <node concept="3cqZAl" id="39xV3dTtX0y" role="3clF45" />
-      <node concept="3clFbS" id="39xV3dTuCgq" role="3clF47">
-        <node concept="3cpWs8" id="39xV3dTuCg0" role="3cqZAp">
-          <node concept="3cpWsn" id="39xV3dTuCfZ" role="3cpWs9">
+    <node concept="1LZb2c" id="6FgYjNH0" role="1SL9yI">
+      <property role="TrG5h" value="testImportsAttributeReferenceSubsettingWithValue" />
+      <node concept="3cqZAl" id="6FgYjNH1" role="3clF45" />
+      <node concept="3clFbS" id="6FgYjNH2" role="3clF47">
+        <node concept="3cpWs8" id="6FgYjNH3" role="3cqZAp">
+          <node concept="3cpWsn" id="6FgYjNH4" role="3cpWs9">
             <property role="TrG5h" value="content" />
-            <node concept="17QB3L" id="39xV3dTuDxt" role="1tU5fm" />
+            <node concept="17QB3L" id="6FgYjNH5" role="1tU5fm" />
           </node>
         </node>
-        <node concept="3clFbF" id="39xV3dTuCg2" role="3cqZAp">
-          <node concept="37vLTI" id="39xV3dTuCg3" role="3clFbG">
-            <node concept="37vLTw" id="39xV3dTuCg4" role="37vLTJ">
-              <ref role="3cqZAo" node="39xV3dTuCfZ" resolve="content" />
+        <node concept="3clFbF" id="6FgYjNH6" role="3cqZAp">
+          <node concept="37vLTI" id="6FgYjNH7" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH8" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
             </node>
-            <node concept="Xl_RD" id="39xV3dTuCg5" role="37vLTx">
-              <property role="Xl_RC" value="package P {\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="39xV3dTuCg6" role="3cqZAp">
-          <node concept="d57v9" id="39xV3dTuCg7" role="3clFbG">
-            <node concept="37vLTw" id="39xV3dTuCg8" role="37vLTJ">
-              <ref role="3cqZAo" node="39xV3dTuCfZ" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="39xV3dTuCg9" role="37vLTx">
-              <property role="Xl_RC" value="  part p {\n" />
+            <node concept="Xl_RD" id="6FgYjNH9" role="37vLTx">
+              <property role="Xl_RC" value="package CalculationExample {\n" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="39xV3dTuCga" role="3cqZAp">
-          <node concept="d57v9" id="39xV3dTuCgb" role="3clFbG">
-            <node concept="37vLTw" id="39xV3dTuCgc" role="37vLTJ">
-              <ref role="3cqZAo" node="39xV3dTuCfZ" resolve="content" />
+        <node concept="3clFbF" id="6FgYjNH10" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH11" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH12" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
             </node>
-            <node concept="Xl_RD" id="39xV3dTuCgd" role="37vLTx">
-              <property role="Xl_RC" value="    attribute ::&gt; m = ms.totalMass;\n" />
+            <node concept="Xl_RD" id="6FgYjNH13" role="37vLTx">
+              <property role="Xl_RC" value="  part def VehiclePart {\n" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="39xV3dTuCge" role="3cqZAp">
-          <node concept="d57v9" id="39xV3dTuCgf" role="3clFbG">
-            <node concept="37vLTw" id="39xV3dTuCgg" role="37vLTJ">
-              <ref role="3cqZAo" node="39xV3dTuCfZ" resolve="content" />
+        <node concept="3clFbF" id="6FgYjNH14" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH15" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH16" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
             </node>
-            <node concept="Xl_RD" id="39xV3dTuCgh" role="37vLTx">
+            <node concept="Xl_RD" id="6FgYjNH17" role="37vLTx">
+              <property role="Xl_RC" value="    attribute m;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6FgYjNH18" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH19" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH20" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="6FgYjNH21" role="37vLTx">
               <property role="Xl_RC" value="  }\n" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="39xV3dTuCgi" role="3cqZAp">
-          <node concept="d57v9" id="39xV3dTuCgj" role="3clFbG">
-            <node concept="37vLTw" id="39xV3dTuCgk" role="37vLTJ">
-              <ref role="3cqZAo" node="39xV3dTuCfZ" resolve="content" />
+        <node concept="3clFbF" id="6FgYjNH22" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH23" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH24" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
             </node>
-            <node concept="Xl_RD" id="39xV3dTuCgl" role="37vLTx">
+            <node concept="Xl_RD" id="6FgYjNH25" role="37vLTx">
+              <property role="Xl_RC" value="  part ms {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6FgYjNH26" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH27" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH28" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="6FgYjNH29" role="37vLTx">
+              <property role="Xl_RC" value="    attribute totalMass;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6FgYjNH30" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH31" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH32" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="6FgYjNH33" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6FgYjNH34" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH35" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH36" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="6FgYjNH37" role="37vLTx">
+              <property role="Xl_RC" value="  part vehicle : VehiclePart {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6FgYjNH38" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH39" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH40" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="6FgYjNH41" role="37vLTx">
+              <property role="Xl_RC" value="    attribute ::&gt; m = ms.totalMass;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6FgYjNH42" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH43" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH44" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="6FgYjNH45" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6FgYjNH46" role="3cqZAp">
+          <node concept="d57v9" id="6FgYjNH47" role="3clFbG">
+            <node concept="37vLTw" id="6FgYjNH48" role="37vLTJ">
+              <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="6FgYjNH49" role="37vLTx">
               <property role="Xl_RC" value="}\n" />
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="39xV3dTuCgm" role="3cqZAp">
-          <node concept="2YIFZM" id="39xV3dTuCgr" role="3clFbG">
-            <ref role="1Pybhc" to="uj5z:5PDtixSTyh2" resolve="SysMLv2Importer" />
-            <ref role="37wK5l" to="uj5z:5GrCtd8nNO1" resolve="importTextAsDetachedRoot" />
-            <node concept="37vLTw" id="39xV3dTuCgs" role="37wK5m">
-              <ref role="3cqZAo" node="39xV3dTuCfZ" resolve="content" />
+        <node concept="3cpWs8" id="6FgYjNH50" role="3cqZAp">
+          <node concept="3cpWsn" id="6FgYjNH51" role="3cpWs9">
+            <property role="TrG5h" value="mpsProject" />
+            <node concept="3uibUv" id="6FgYjNH52" role="1tU5fm">
+              <ref role="3uigEE" to="z1c3:~Project" resolve="Project" />
             </node>
-            <node concept="Xl_RD" id="39xV3dTuCgt" role="37wK5m">
-              <property role="Xl_RC" value="ImportsCrossingOnAttributeUsage" />
+            <node concept="1jxXqW" id="6FgYjNH53" role="33vP2m" />
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6FgYjNH54" role="3cqZAp">
+          <node concept="3cpWsn" id="6FgYjNH55" role="3cpWs9">
+            <property role="TrG5h" value="model" />
+            <node concept="3uibUv" id="6FgYjNH56" role="1tU5fm">
+              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+            </node>
+            <node concept="2YIFZM" id="6FgYjNH57" role="33vP2m">
+              <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" to="qhou:44cY$cy0Icv" resolve="parseFileIntoSysMLModel" />
+              <node concept="37vLTw" id="6FgYjNH58" role="37wK5m">
+                <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+              </node>
+              <node concept="Xl_RD" id="6FgYjNH59" role="37wK5m">
+                <property role="Xl_RC" value="ImportsAttributeReferenceSubsettingWithValue" />
+              </node>
+              <node concept="37vLTw" id="6FgYjNH60" role="37wK5m">
+                <ref role="3cqZAo" node="6FgYjNH51" resolve="mpsProject" />
+              </node>
             </node>
           </node>
+        </node>
+        <node concept="3J1_TO" id="6FgYjNH61" role="3cqZAp">
+          <node concept="1wplmZ" id="6FgYjNH62" role="1zxBo6">
+            <node concept="3clFbS" id="6FgYjNH63" role="1wplMD">
+              <node concept="3clFbF" id="6FgYjNH64" role="3cqZAp">
+                <node concept="2YIFZM" id="6FgYjNH65" role="3clFbG">
+                  <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" to="qhou:3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="6FgYjNH66" role="37wK5m">
+                    <ref role="3cqZAo" node="6FgYjNH55" resolve="model" />
+                  </node>
+                  <node concept="37vLTw" id="6FgYjNH67" role="37wK5m">
+                    <ref role="3cqZAo" node="6FgYjNH51" resolve="mpsProject" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="6FgYjNH68" role="1zxBo7">
+            <node concept="3clFbF" id="6FgYjNH69" role="3cqZAp">
+              <node concept="2YIFZM" id="6FgYjNH70" role="3clFbG">
+                <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+                <ref role="37wK5l" to="qhou:3PUPjB2rug2" resolve="checkFirstRoot" />
+                <node concept="37vLTw" id="6FgYjNH71" role="37wK5m">
+                  <ref role="3cqZAo" node="6FgYjNH55" resolve="model" />
+                </node>
+                <node concept="3xONca" id="6FgYjNH72" role="37wK5m">
+                  <ref role="3xOPvv" node="6FgYjNK29" resolve="expectedAttributeReferenceSubsettingWithValue" />
+                </node>
+                <node concept="37vLTw" id="6FgYjNH73" role="37wK5m">
+                  <ref role="3cqZAo" node="6FgYjNH51" resolve="mpsProject" />
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="6FgYjNH74" role="3cqZAp">
+              <node concept="3cpWsn" id="6FgYjNH75" role="3cpWs9">
+                <property role="TrG5h" value="generated" />
+                <node concept="3uibUv" id="6FgYjNH76" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="2YIFZM" id="6FgYjNH77" role="33vP2m">
+                  <ref role="1Pybhc" to="qhou:5PDtixT1pDg" resolve="RoundtripTestUtils" />
+                  <ref role="37wK5l" to="qhou:2YEARL0VTF2" resolve="generateText" />
+                  <node concept="37vLTw" id="6FgYjNH78" role="37wK5m">
+                    <ref role="3cqZAo" node="6FgYjNH55" resolve="model" />
+                  </node>
+                  <node concept="37vLTw" id="6FgYjNH79" role="37wK5m">
+                    <ref role="3cqZAo" node="6FgYjNH51" resolve="mpsProject" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="6FgYjNH80" role="3cqZAp">
+              <node concept="3cpWsn" id="6FgYjNH81" role="3cpWs9">
+                <property role="TrG5h" value="difference" />
+                <node concept="3uibUv" id="6FgYjNH82" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="2YIFZM" id="6FgYjNH83" role="33vP2m">
+                  <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" to="qhou:6PmNqjRPlGY" resolve="tokenDifference" />
+                  <node concept="37vLTw" id="6FgYjNH84" role="37wK5m">
+                    <ref role="3cqZAo" node="6FgYjNH4" resolve="content" />
+                  </node>
+                  <node concept="37vLTw" id="6FgYjNH85" role="37wK5m">
+                    <ref role="3cqZAo" node="6FgYjNH75" resolve="generated" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1gVbGN" id="6FgYjNH86" role="3cqZAp">
+              <node concept="2OqwBi" id="6FgYjNH87" role="1gVkn0">
+                <node concept="37vLTw" id="6FgYjNH88" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6FgYjNH81" resolve="difference" />
+                </node>
+                <node concept="liA8E" id="6FgYjNH89" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.isEmpty()" resolve="isEmpty" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="6FgYjNH90" role="1gVpfI">
+                <ref role="3cqZAo" node="6FgYjNH81" resolve="difference" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="6FgYjNK0" role="1SKRRt">
+      <node concept="2h0jOr" id="6FgYjNK1" role="1qenE9">
+        <property role="TrG5h" value="ImportsAttributeReferenceSubsettingWithValue" />
+        <node concept="3Z9vzX" id="6FgYjNK2" role="2h0jOs">
+          <property role="TrG5h" value="CalculationExample" />
+          <node concept="3ZUotO" id="6FgYjNK3" role="3Z9vGx">
+            <property role="TrG5h" value="VehiclePart" />
+            <node concept="8EhU9" id="6FgYjNK4" role="3w00ZY">
+              <property role="TrG5h" value="m" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="6FgYjNK5" role="3Z9vGx">
+            <property role="TrG5h" value="ms" />
+            <node concept="8EhU9" id="6FgYjNK6" role="8GFem">
+              <property role="TrG5h" value="totalMass" />
+            </node>
+          </node>
+          <node concept="8GF0z" id="6FgYjNK7" role="3Z9vGx">
+            <property role="TrG5h" value="vehicle" />
+            <node concept="35c6Ng" id="6FgYjNK8" role="SPUDp">
+              <node concept="AsIwX" id="6FgYjNK9" role="2_tBl3">
+                <node concept="AsIwU" id="6FgYjNK10" role="AsIwY">
+                  <ref role="AsIwW" node="6FgYjNK3" resolve="VehiclePart" />
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="6FgYjNK11" role="8GFem">
+              <node concept="fooMJ" id="6FgYjNK12" role="3fR_Pr">
+                <node concept="AsIwX" id="6FgYjNK13" role="fooMH">
+                  <node concept="AsIwU" id="6FgYjNK14" role="AsIwY">
+                    <ref role="AsIwW" node="6FgYjNK4" resolve="m" />
+                  </node>
+                </node>
+              </node>
+              <node concept="OOehv" id="6FgYjNK15" role="7Qp9p">
+                <node concept="8d1xg" id="6FgYjNK16" role="OOeht">
+                  <node concept="fooMJ" id="6FgYjNK17" role="OOehQ">
+                    <node concept="AsIwX" id="6FgYjNK18" role="fooMH">
+                      <node concept="AsIwU" id="6FgYjNK19" role="AsIwY">
+                        <ref role="AsIwW" node="6FgYjNK5" resolve="ms" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="fooMJ" id="6FgYjNK20" role="OOehs">
+                  <node concept="AsIwX" id="6FgYjNK21" role="fooMH">
+                    <node concept="AsIwU" id="6FgYjNK22" role="AsIwY">
+                      <ref role="AsIwW" node="6FgYjNK6" resolve="totalMass" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="6FgYjNK29" role="lGtFl">
+          <property role="TrG5h" value="expectedAttributeReferenceSubsettingWithValue" />
         </node>
       </node>
     </node>
