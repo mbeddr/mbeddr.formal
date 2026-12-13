@@ -27353,24 +27353,32 @@
             </node>
           </node>
           <node concept="3clFbS" id="7PctyxTtL1t" role="2LFqv$">
-            <node concept="3clFbF" id="7PctyxTtL1u" role="3cqZAp">
-              <node concept="2YIFZM" id="7PctyxTtL1w" role="3clFbG">
-                <ref role="1Pybhc" node="2JnY6EHHHkO" resolve="SysMLv2ImportStructure" />
-                <ref role="37wK5l" node="3MUZSeG7bT3" resolve="addPortContent" />
-                <node concept="37vLTw" id="7PctyxTtL1x" role="37wK5m">
-                  <ref role="3cqZAo" node="7PctyxTtKWr" resolve="pu" />
-                </node>
-                <node concept="2OqwBi" id="7PctyxTtL1y" role="37wK5m">
-                  <node concept="liA8E" id="7PctyxTtL1A" role="2OqNvi">
-                    <ref role="37wK5l" to="6xeh:~ParseTreeVisitor.visit(org.antlr.v4.runtime.tree.ParseTree)" resolve="visit" />
-                    <node concept="37vLTw" id="7PctyxTtL1B" role="37wK5m">
-                      <ref role="3cqZAo" node="7PctyxTtL1q" resolve="item" />
-                    </node>
+            <node concept="1DcWWT" id="6Ew2z8iysIK" role="3cqZAp">
+              <node concept="2OqwBi" id="6Ew2z8iysJe" role="1DdaDG">
+                <node concept="Xjq3P" id="6Ew2z8iysIV" role="2Oq$k0" />
+                <node concept="liA8E" id="6Ew2z8iysJf" role="2OqNvi">
+                  <ref role="37wK5l" node="39xV3dUPyv$" resolve="importDefinitionBodyItems" />
+                  <node concept="37vLTw" id="6Ew2z8iysJg" role="37wK5m">
+                    <ref role="3cqZAo" node="7PctyxTtL1q" resolve="item" />
                   </node>
-                  <node concept="2OqwBi" id="2JnY6EJ1UzJ" role="2Oq$k0">
-                    <node concept="Xjq3P" id="2JnY6EJ1UzI" role="2Oq$k0" />
-                    <node concept="2OwXpG" id="2JnY6EJ1UzH" role="2OqNvi">
-                      <ref role="2Oxat5" node="2JnY6EHHHkQ" resolve="context" />
+                </node>
+              </node>
+              <node concept="3cpWsn" id="6Ew2z8iysIR" role="1Duv9x">
+                <property role="TrG5h" value="member" />
+                <node concept="3uibUv" id="6Ew2z8iysIT" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="6Ew2z8iysIM" role="2LFqv$">
+                <node concept="3clFbF" id="6Ew2z8iysIN" role="3cqZAp">
+                  <node concept="2YIFZM" id="6Ew2z8iysJj" role="3clFbG">
+                    <ref role="1Pybhc" node="2JnY6EHHHkO" resolve="SysMLv2ImportStructure" />
+                    <ref role="37wK5l" node="3MUZSeG7bT3" resolve="addPortContent" />
+                    <node concept="37vLTw" id="6Ew2z8iysJk" role="37wK5m">
+                      <ref role="3cqZAo" node="7PctyxTtKWr" resolve="pu" />
+                    </node>
+                    <node concept="37vLTw" id="6Ew2z8iysJl" role="37wK5m">
+                      <ref role="3cqZAo" node="6Ew2z8iysIR" resolve="member" />
                     </node>
                   </node>
                 </node>
@@ -43066,24 +43074,42 @@
             </node>
           </node>
           <node concept="3clFbS" id="swsL8uNC12" role="2LFqv$">
-            <node concept="3clFbF" id="swsL8uNC13" role="3cqZAp">
-              <node concept="2YIFZM" id="swsL8uNCka" role="3clFbG">
-                <ref role="1Pybhc" node="2JnY6EHHHxe" resolve="SysMLv2ImportConnections" />
-                <ref role="37wK5l" node="6r95PatShN7" resolve="addFlowUsageContent" />
-                <node concept="37vLTw" id="swsL8uNCkb" role="37wK5m">
-                  <ref role="3cqZAo" node="swsL8uNC0t" resolve="fusage" />
-                </node>
-                <node concept="2OqwBi" id="swsL8uNCxP" role="37wK5m">
-                  <node concept="2OqwBi" id="swsL8uNCkd" role="2Oq$k0">
-                    <node concept="Xjq3P" id="swsL8uNCke" role="2Oq$k0" />
-                    <node concept="2OwXpG" id="swsL8uNCkf" role="2OqNvi">
+            <node concept="1DcWWT" id="6Ew2z8i$aSe" role="3cqZAp">
+              <node concept="2OqwBi" id="6Ew2z8i$b15" role="1DdaDG">
+                <node concept="2OqwBi" id="6Ew2z8i$b0_" role="2Oq$k0">
+                  <node concept="2OqwBi" id="6Ew2z8i$aSq" role="2Oq$k0">
+                    <node concept="Xjq3P" id="6Ew2z8i$aSr" role="2Oq$k0" />
+                    <node concept="2OwXpG" id="6Ew2z8i$aSs" role="2OqNvi">
                       <ref role="2Oxat5" node="2JnY6EHHHxg" resolve="context" />
                     </node>
                   </node>
-                  <node concept="liA8E" id="swsL8uNCxQ" role="2OqNvi">
-                    <ref role="37wK5l" to="6xeh:~ParseTreeVisitor.visit(org.antlr.v4.runtime.tree.ParseTree)" resolve="visit" />
-                    <node concept="37vLTw" id="swsL8uNCxR" role="37wK5m">
-                      <ref role="3cqZAo" node="swsL8uNC1b" resolve="item" />
+                  <node concept="liA8E" id="6Ew2z8i$b0A" role="2OqNvi">
+                    <ref role="37wK5l" node="2JnY6EIxVD5" resolve="structure" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="6Ew2z8i$b16" role="2OqNvi">
+                  <ref role="37wK5l" node="39xV3dUPyv$" resolve="importDefinitionBodyItems" />
+                  <node concept="37vLTw" id="6Ew2z8i$b17" role="37wK5m">
+                    <ref role="3cqZAo" node="swsL8uNC1b" resolve="item" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3cpWsn" id="6Ew2z8i$aSl" role="1Duv9x">
+                <property role="TrG5h" value="member" />
+                <node concept="3uibUv" id="6Ew2z8i$aSn" role="1tU5fm">
+                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="6Ew2z8i$aSg" role="2LFqv$">
+                <node concept="3clFbF" id="6Ew2z8i$aSh" role="3cqZAp">
+                  <node concept="2YIFZM" id="6Ew2z8i$b0E" role="3clFbG">
+                    <ref role="1Pybhc" node="2JnY6EHHHxe" resolve="SysMLv2ImportConnections" />
+                    <ref role="37wK5l" node="6r95PatShN7" resolve="addFlowUsageContent" />
+                    <node concept="37vLTw" id="6Ew2z8i$b0F" role="37wK5m">
+                      <ref role="3cqZAo" node="swsL8uNC0t" resolve="fusage" />
+                    </node>
+                    <node concept="37vLTw" id="6Ew2z8i$b0G" role="37wK5m">
+                      <ref role="3cqZAo" node="6Ew2z8i$aSl" resolve="member" />
                     </node>
                   </node>
                 </node>
