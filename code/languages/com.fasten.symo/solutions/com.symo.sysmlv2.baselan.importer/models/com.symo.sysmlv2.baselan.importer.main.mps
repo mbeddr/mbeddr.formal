@@ -68319,27 +68319,20 @@
             </node>
           </node>
           <node concept="3clFbS" id="6r95Pai0ni9" role="3clFbx">
-            <node concept="3clFbF" id="6r95Pai0nia" role="3cqZAp">
-              <node concept="2YIFZM" id="6r95Pai0nib" role="3clFbG">
-                <ref role="37wK5l" node="7ij$NeFQBQG" resolve="rejectSpecializationAndValue" />
+            <node concept="3clFbF" id="6Ew2z8iqHZK" role="3cqZAp">
+              <node concept="2YIFZM" id="6Ew2z8iqHZR" role="3clFbG">
                 <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
-                <node concept="2OqwBi" id="6r95Pai0qUU" role="37wK5m">
-                  <node concept="37vLTw" id="6r95Pai0pla" role="2Oq$k0">
+                <ref role="37wK5l" node="7ij$NeFQBQG" resolve="rejectSpecializationAndValue" />
+                <node concept="10Nm6u" id="6Ew2z8iqHZS" role="37wK5m" />
+                <node concept="2OqwBi" id="6Ew2z8iqI08" role="37wK5m">
+                  <node concept="37vLTw" id="6Ew2z8iqHZX" role="2Oq$k0">
                     <ref role="3cqZAo" node="6r95Pai0nhX" resolve="ctx" />
                   </node>
-                  <node concept="liA8E" id="6r95Pai0qUV" role="2OqNvi">
-                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$IncludeUseCaseUsageContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
-                  </node>
-                </node>
-                <node concept="2OqwBi" id="6r95Pai0qV5" role="37wK5m">
-                  <node concept="37vLTw" id="6r95Pai0pz_" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6r95Pai0nhX" resolve="ctx" />
-                  </node>
-                  <node concept="liA8E" id="6r95Pai0qV6" role="2OqNvi">
+                  <node concept="liA8E" id="6Ew2z8iqI09" role="2OqNvi">
                     <ref role="37wK5l" to="guqe:~SysMLv2Parser$IncludeUseCaseUsageContext.valuePart()" resolve="valuePart" />
                   </node>
                 </node>
-                <node concept="Xl_RD" id="6r95Pai0nie" role="37wK5m">
+                <node concept="Xl_RD" id="6Ew2z8iqHZU" role="37wK5m">
                   <property role="Xl_RC" value="include" />
                 </node>
               </node>
@@ -68394,6 +68387,26 @@
                   <node concept="liA8E" id="6r95Pai0rpg" role="2OqNvi">
                     <ref role="37wK5l" to="p3ir:~RuleContext.getText()" resolve="getText" />
                   </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="6Ew2z8irnyU" role="3cqZAp">
+              <node concept="2YIFZM" id="6Ew2z8irnCc" role="3clFbG">
+                <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                <ref role="37wK5l" node="39xV3dUbTX5" resolve="applyReferenceSuffix" />
+                <node concept="37vLTw" id="6Ew2z8irnCd" role="37wK5m">
+                  <ref role="3cqZAo" node="6r95Pai0ni0" resolve="usage" />
+                </node>
+                <node concept="2OqwBi" id="6Ew2z8irnCt" role="37wK5m">
+                  <node concept="37vLTw" id="6Ew2z8irnCi" role="2Oq$k0">
+                    <ref role="3cqZAo" node="6r95Pai0nhX" resolve="ctx" />
+                  </node>
+                  <node concept="liA8E" id="6Ew2z8irnCu" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$IncludeUseCaseUsageContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="6Ew2z8irnCf" role="37wK5m">
+                  <property role="Xl_RC" value="include" />
                 </node>
               </node>
             </node>
@@ -69160,24 +69173,6 @@
             </node>
           </node>
           <node concept="3clFbS" id="6_caVgn$O0z" role="3clFbx">
-            <node concept="3clFbF" id="6_caVgn$O0$" role="3cqZAp">
-              <node concept="2YIFZM" id="6_caVgn$O0_" role="3clFbG">
-                <ref role="37wK5l" node="7ij$NeFQBQG" resolve="rejectSpecializationAndValue" />
-                <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
-                <node concept="2OqwBi" id="6_caVgn_8yI" role="37wK5m">
-                  <node concept="37vLTw" id="6_caVgn_2Xb" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6_caVgn$O0f" resolve="fc" />
-                  </node>
-                  <node concept="liA8E" id="6_caVgn_8yJ" role="2OqNvi">
-                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$FramedConcernUsageContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
-                  </node>
-                </node>
-                <node concept="10Nm6u" id="6_caVgn$O0B" role="37wK5m" />
-                <node concept="Xl_RD" id="6_caVgn$O0C" role="37wK5m">
-                  <property role="Xl_RC" value="framed concern" />
-                </node>
-              </node>
-            </node>
             <node concept="3clFbF" id="6_caVgn$O0D" role="3cqZAp">
               <node concept="2OqwBi" id="6_caVgn_3bH" role="3clFbG">
                 <node concept="liA8E" id="6_caVgn_3bI" role="2OqNvi">
@@ -69224,6 +69219,26 @@
                   <node concept="liA8E" id="6_caVgn_b5Q" role="2OqNvi">
                     <ref role="37wK5l" to="p3ir:~RuleContext.getText()" resolve="getText" />
                   </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="6Ew2z8is1c7" role="3cqZAp">
+              <node concept="2YIFZM" id="6Ew2z8is1ce" role="3clFbG">
+                <ref role="1Pybhc" node="2JnY6EHHH8q" resolve="SysMLv2ImportFeatures" />
+                <ref role="37wK5l" node="39xV3dUbTX5" resolve="applyReferenceSuffix" />
+                <node concept="37vLTw" id="6Ew2z8is1cf" role="37wK5m">
+                  <ref role="3cqZAo" node="6_caVgn$O0q" resolve="usage" />
+                </node>
+                <node concept="2OqwBi" id="6Ew2z8is1cw" role="37wK5m">
+                  <node concept="37vLTw" id="6Ew2z8is1ck" role="2Oq$k0">
+                    <ref role="3cqZAo" node="6_caVgn$O0f" resolve="fc" />
+                  </node>
+                  <node concept="liA8E" id="6Ew2z8is1cx" role="2OqNvi">
+                    <ref role="37wK5l" to="guqe:~SysMLv2Parser$FramedConcernUsageContext.featureSpecializationPart()" resolve="featureSpecializationPart" />
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="6Ew2z8is1ch" role="37wK5m">
+                  <property role="Xl_RC" value="framed concern" />
                 </node>
               </node>
             </node>
