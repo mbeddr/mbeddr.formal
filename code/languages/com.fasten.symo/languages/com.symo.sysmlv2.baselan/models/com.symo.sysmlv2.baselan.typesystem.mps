@@ -10161,13 +10161,25 @@
         </node>
       </node>
       <node concept="3clFbJ" id="ghNkf8bt0Y" role="3cqZAp">
-        <node concept="2OqwBi" id="ghNkf8bt0Z" role="3clFbw">
-          <node concept="1YBJjd" id="ghNkf8bt10" role="2Oq$k0">
-            <ref role="1YBMHb" node="ghNkf8aMaR" resolve="usage" />
+        <node concept="22lmx$" id="6Ew2z8lPL9G" role="3clFbw">
+          <node concept="2OqwBi" id="6Ew2z8lPL9H" role="3uHU7B">
+            <node concept="1YBJjd" id="6Ew2z8lPL9I" role="2Oq$k0">
+              <ref role="1YBMHb" node="ghNkf8aMaR" resolve="usage" />
+            </node>
+            <node concept="1mIQ4w" id="6Ew2z8lPL9J" role="2OqNvi">
+              <node concept="chp4Y" id="6Ew2z8lPL9K" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
           </node>
-          <node concept="1mIQ4w" id="ghNkf8bt11" role="2OqNvi">
-            <node concept="chp4Y" id="ghNkf8bt12" role="cj9EA">
-              <ref role="cht4Q" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+          <node concept="2OqwBi" id="6Ew2z8lPL9L" role="3uHU7w">
+            <node concept="1YBJjd" id="6Ew2z8lPL9M" role="2Oq$k0">
+              <ref role="1YBMHb" node="ghNkf8aMaR" resolve="usage" />
+            </node>
+            <node concept="1mIQ4w" id="6Ew2z8lPL9N" role="2OqNvi">
+              <node concept="chp4Y" id="6Ew2z8lPL9O" role="cj9EA">
+                <ref role="cht4Q" to="5rf1:6HQ1eJc5Pnr" resolve="SysMLv2SourceSuccession" />
+              </node>
             </node>
           </node>
         </node>

@@ -31,6 +31,7 @@
     <import index="mqum" ref="r:ec874b45-e888-42e6-995a-a298cefdff55(de.itemis.mps.comparator.code)" />
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
     <import index="6e71" ref="r:a0154fd8-5b98-4555-9e7b-4d71515b1ca1(com.symo.sysmlv2.baselan.typesystem)" />
+    <import index="tp6m" ref="r:00000000-0000-4000-0000-011c895903a2(jetbrains.mps.lang.test.runtime)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
@@ -60,6 +61,9 @@
       <concept id="1225978065297" name="jetbrains.mps.lang.test.structure.SimpleNodeTest" flags="ng" index="1LZb2c" />
     </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
+      <concept id="1082485599095" name="jetbrains.mps.baseLanguage.structure.BlockStatement" flags="nn" index="9aQIb">
+        <child id="1082485599096" name="statements" index="9aQI4" />
+      </concept>
       <concept id="1215693861676" name="jetbrains.mps.baseLanguage.structure.BaseAssignmentExpression" flags="nn" index="d038R">
         <child id="1068498886297" name="rValue" index="37vLTx" />
         <child id="1068498886295" name="lValue" index="37vLTJ" />
@@ -117,7 +121,9 @@
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
       </concept>
-      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT" />
+      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT">
+        <property id="1068580123138" name="value" index="3clFbU" />
+      </concept>
       <concept id="1068581242864" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" flags="nn" index="3cpWs8">
         <child id="1068581242865" name="localVariableDeclaration" index="3cpWs9" />
       </concept>
@@ -15305,6 +15311,93 @@
                 </node>
                 <node concept="37vLTw" id="6Ew2z8iyaRZ" role="37wK5m">
                   <ref role="3cqZAo" node="6Ew2z8iyaRc" resolve="mpsProject" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="6Ew2z8lPG3e" role="3cqZAp">
+              <node concept="2OqwBi" id="6Ew2z8lPGaP" role="3clFbG">
+                <node concept="2OqwBi" id="6Ew2z8lPG8C" role="2Oq$k0">
+                  <node concept="2OqwBi" id="6Ew2z8lPG7m" role="2Oq$k0">
+                    <node concept="37vLTw" id="6Ew2z8lPG4_" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6Ew2z8iyaRc" resolve="mpsProject" />
+                    </node>
+                    <node concept="liA8E" id="6Ew2z8lPG7n" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="6Ew2z8lPG8D" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="6Ew2z8lPGaQ" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.runReadAction(java.lang.Runnable)" resolve="runReadAction" />
+                  <node concept="1bVj0M" id="6Ew2z8lPGaR" role="37wK5m">
+                    <node concept="3clFbS" id="6Ew2z8lPGaS" role="1bW5cS">
+                      <node concept="9aQIb" id="6Ew2z8lPGaT" role="3cqZAp">
+                        <node concept="3clFbS" id="6Ew2z8lPGaU" role="9aQI4">
+                          <node concept="3cpWs8" id="6Ew2z8lPGaV" role="3cqZAp">
+                            <node concept="3cpWsn" id="6Ew2z8lPGaW" role="3cpWs9">
+                              <property role="TrG5h" value="root" />
+                              <node concept="3uibUv" id="6Ew2z8lPGaX" role="1tU5fm">
+                                <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                              </node>
+                              <node concept="2OqwBi" id="6Ew2z8lPGcS" role="33vP2m">
+                                <node concept="2OqwBi" id="6Ew2z8lPGaZ" role="2Oq$k0">
+                                  <node concept="2OqwBi" id="6Ew2z8lPGb0" role="2Oq$k0">
+                                    <node concept="37vLTw" id="6Ew2z8lPGb1" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="6Ew2z8iyaRg" resolve="model" />
+                                    </node>
+                                    <node concept="liA8E" id="6Ew2z8lPGb2" role="2OqNvi">
+                                      <ref role="37wK5l" to="mhbf:~SModel.getRootNodes()" resolve="getRootNodes" />
+                                    </node>
+                                  </node>
+                                  <node concept="liA8E" id="6Ew2z8lPGb3" role="2OqNvi">
+                                    <ref role="37wK5l" to="wyt6:~Iterable.iterator()" resolve="iterator" />
+                                  </node>
+                                </node>
+                                <node concept="liA8E" id="6Ew2z8lPGcT" role="2OqNvi">
+                                  <ref role="37wK5l" to="33ny:~Iterator.next()" resolve="next" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3clFbF" id="6Ew2z8lPGb4" role="3cqZAp">
+                            <node concept="2OqwBi" id="6Ew2z8lPGb5" role="3clFbG">
+                              <node concept="2OqwBi" id="6Ew2z8lPGb6" role="2Oq$k0">
+                                <node concept="2ShNRf" id="6Ew2z8lPGb7" role="2Oq$k0">
+                                  <node concept="1pGfFk" id="6Ew2z8lPGb8" role="2ShVmc">
+                                    <ref role="37wK5l" to="tp6m:6MWlVHU2Nwl" resolve="CheckErrorMessagesRunnable" />
+                                    <node concept="37vLTw" id="6Ew2z8lPGb9" role="37wK5m">
+                                      <ref role="3cqZAo" node="6Ew2z8lPGaW" resolve="root" />
+                                    </node>
+                                    <node concept="3clFbT" id="6Ew2z8lPGba" role="37wK5m" />
+                                    <node concept="3clFbT" id="6Ew2z8lPGbb" role="37wK5m" />
+                                    <node concept="2OqwBi" id="6Ew2z8lPGd5" role="37wK5m">
+                                      <node concept="37vLTw" id="6Ew2z8lPGcU" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="6Ew2z8iyaRc" resolve="mpsProject" />
+                                      </node>
+                                      <node concept="liA8E" id="6Ew2z8lPGd6" role="2OqNvi">
+                                        <ref role="37wK5l" to="z1c3:~Project.getPlatform()" resolve="getPlatform" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                                <node concept="liA8E" id="6Ew2z8lPGbd" role="2OqNvi">
+                                  <ref role="37wK5l" to="tp6m:3fN3QovyBqU" resolve="includeSelf" />
+                                  <node concept="3clFbT" id="6Ew2z8lPGbe" role="37wK5m">
+                                    <property role="3clFbU" value="true" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="liA8E" id="6Ew2z8lPGbf" role="2OqNvi">
+                                <ref role="37wK5l" to="tp6m:6MWlVHU2NwM" resolve="run" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>

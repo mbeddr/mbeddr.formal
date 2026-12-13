@@ -1985,11 +1985,21 @@
                 </node>
               </node>
             </node>
-            <node concept="2OqwBi" id="6HQ1eJcPgtc" role="3uHU7w">
-              <node concept="nLn13" id="6HQ1eJcPgtd" role="2Oq$k0" />
-              <node concept="1mIQ4w" id="6HQ1eJcPgte" role="2OqNvi">
-                <node concept="chp4Y" id="6HQ1eJcPgtf" role="cj9EA">
-                  <ref role="cht4Q" to="5rf1:3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
+            <node concept="22lmx$" id="6Ew2z8lPL9w" role="3uHU7w">
+              <node concept="2OqwBi" id="6Ew2z8lPL9x" role="3uHU7B">
+                <node concept="nLn13" id="6Ew2z8lPL9y" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6Ew2z8lPL9z" role="2OqNvi">
+                  <node concept="chp4Y" id="6Ew2z8lPL9$" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="6Ew2z8lPL9_" role="3uHU7w">
+                <node concept="nLn13" id="6Ew2z8lPL9A" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6Ew2z8lPL9B" role="2OqNvi">
+                  <node concept="chp4Y" id="6Ew2z8lPL9C" role="cj9EA">
+                    <ref role="cht4Q" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+                  </node>
                 </node>
               </node>
             </node>
