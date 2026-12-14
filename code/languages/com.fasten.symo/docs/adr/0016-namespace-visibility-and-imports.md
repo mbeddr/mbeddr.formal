@@ -43,9 +43,35 @@ collection to the common projection. `SysMLv2ImportScope` retains short-name
 resolution and delegates import collection, eliminating its separate traversal.
 
 Each lookup has its own cache and active-path guard. Results affected by a cycle
-cut are not cached because they depend on the active path. There is no persistent
-cache to invalidate after editing a model. Import-name resolution excludes the
-containing import from its own candidate set.
+cut are not cached because they depend on the active path. Outside bulk
+reification there is no persistent cache to invalidate after editing a model.
+Import-name resolution excludes the containing import from its own candidate set.
+
+Amendment (2026-12-14): bulk reification may share one lookup across names.
+The behavior only offers the seam: `SysMLv2NamespaceMembers.shareLookups(true)`
+installs a thread-local `Lookup` that every query reuses until
+`shareLookups(false)`. It tracks no dependencies and never invalidates; outside
+a shared section each query still starts afresh, so editor scoping is
+unchanged. A per-lookup cache made each name rebuild every enclosing
+namespace's member set, which froze MPS when reifying large imports.
+
+`FastReifier` owns the lifetime and the ordering. It resolves names in three
+stages: import names, then references a declaration owns directly (typings,
+specializations, redefinitions), then all other names. Each stage runs passes
+to a fixpoint, and each pass opens a fresh shared lookup. Names resolved during
+a pass can make the shared lookup stale, so a name that misses after another
+name resolved is retried at once with a fresh lookup; a stale miss could
+otherwise become permanent once a later redefinition gives a nearer element the
+same name. Misses on a lookup that cannot be stale are not retried, because
+rebuilding the library scope for every unresolvable name is expensive.
+
+A shared lookup must not reuse results that depend on the querying context:
+when the context lies inside an import of the owner, hiding that import counts
+as a cycle cut and the result is not cached. On a 249-file subset, reification
+dropped from 303 s to 89 s. One name binds differently from before:
+`syncCall.timeout` now resolves to `syncCall`'s own `:>> timeout`
+redefinition instead of the inherited feature, because staging resolves the
+redefinition first.
 
 The local, non-private and public projections have separate caches. A public
 source import skips private and protected import declarations before traversing

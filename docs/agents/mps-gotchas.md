@@ -11,6 +11,27 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## In-IDE test suites slow down progressively in a long MPS session (2026-12-14)
+
+After ~6 in-process runs of the importer suite, each small test took ~120 s instead of ~1 s. A
+thread dump showed thousands of idle `textgen-thread-*` executor threads that were never shut down,
+and an EDT saturated by coroutine dispatch. The test thread itself was idle (2.8 s CPU in 11 min),
+parked in `invokeAndWait` (`TestUtils.parseFileIntoModel` / `disposeTemporaryModel`). Before timing
+or validating, restart MPS and close large editors (e.g. `_010_ExistingFiles`). Do not blame the
+code under test until its thread shows real CPU time.
+
+## `parse_java_and_insert` with `CLASS_CONTENT` inserts a wrapper `class X {}` literally (2026-12-14)
+
+Passing members wrapped in `class X { ... }` with `featureKind: CLASS_CONTENT` inserts a nested class `X`
+holding them. Pass the bare members instead, or move them out with `alter_nodes MOVE_NODE_TO_PARENT` and
+delete `X` with `update_node SET CHILD` (no `childJson`).
+
+## `parse_java_and_insert` of a lone `//` comment also inserts an empty `<statement>` (2026-12-14)
+
+Inserting only a line comment (`featureKind: STATEMENTS`, `mode: child`) creates the `SingleLineComment`
+plus an empty abstract `Statement` placeholder after it. Delete the placeholder with `update_node SET CHILD`
+(`childNodeRef` = its reference, no `childJson`), or MAKE fails on it.
+
 ## `has error` checks in an `accessMode=none` NodesTestCase crash outside a read action (2026-12-12)
 
 A `NodesTestCase` set to `accessMode=none` (needed for round-trip methods, see the command-mode deadlock entry
