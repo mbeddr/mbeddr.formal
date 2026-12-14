@@ -11,6 +11,17 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## `Scope.getScope` hides custom scope classes behind a `DelegatingScope` (2026-12-14)
+
+`Scope.getScope(node, child, kind)` wraps the provider's result in a `DelegatingScope`
+(`withAdditionalDependencies`), so an `instanceof` check for your own scope class fails on the
+result. To keep a custom scope type, such as a name-indexed scope that later layers can query
+cheaply, walk the ancestors yourself and call `(node:ScopeProvider).getScope(kind, child)`.
+`parse_java` also has two related traps. On a parsed `SNode`, `obj.getParent()` becomes an
+`UnknownInstanceMethodCall`; fix it with `ResolvedUnknownNode_QuickFix`. A `SNodeTypeCastExpression`
+needs a `conceptArgument` child, because its `concept` reference is deprecated. The first timed
+run right after a MAKE was 4× slower (264 s vs 58 s), so discard it when benchmarking.
+
 ## In-IDE test suites slow down progressively in a long MPS session (2026-12-14)
 
 After ~6 in-process runs of the importer suite, each small test took ~120 s instead of ~1 s. A

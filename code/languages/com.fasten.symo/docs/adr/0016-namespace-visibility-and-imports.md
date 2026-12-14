@@ -73,6 +73,20 @@ dropped from 303 s to 89 s. One name binds differently from before:
 redefinition instead of the inherited feature, because staging resolves the
 redefinition first.
 
+Amendment (2026-12-14, lazy scopes): name lookup no longer materializes every
+visible member. `shadowing`, `NamespaceInheritance.scope`, `withEnclosingUsages`
+and `visibleOnlyForKind` return small scope classes (`IndexedMemberScope`,
+`ShadowingScope`, `FilteredMemberScope`, behind `NamedMemberScope`). `resolve`
+checks the own layer's name index first and then delegates outward;
+`getAvailableElements` stays eager for completion. Each index is built lazily,
+belongs to one short-lived scope instance and is never shared, so editing
+cannot desynchronize it. Their semantics match the former `ListScope` ones:
+duplicate names resolve to null, inner names hide outer ones regardless of kind,
+and short names are a fallback. `NamespaceInheritance.enclosing` walks the
+`ScopeProvider` ancestors directly, because `Scope.getScope` wraps results in a
+`DelegatingScope` that hides these classes. On the same subset, reification
+dropped further from 89 s to 58 s, with identical bindings.
+
 The local, non-private and public projections have separate caches. A public
 source import skips private and protected import declarations before traversing
 them; specialization skips private import declarations. Filtering only after
