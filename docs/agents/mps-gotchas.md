@@ -629,7 +629,7 @@ parent with `role: "value"`. A rerun of the model check afterwards confirms it.
 
 When roots are created by importing SysML text from a console Java snippet (importer `main` solution), cross-root names such as
 `private import Recap::*;` or `Recap::Order` stay unresolved text if the target root did not exist at that moment or its package was
-renamed afterwards. `reload_all` does not fix it. Run `com.symo.sysmlv2.baselan.importer.main.SysMLv2TypeReifier.reifyEverything(model)`
+renamed afterwards. `reload_all` does not fix it. Run `com.symo.sysmlv2.baselan.importer.reifier.FastReifier.reify(model)`
 over the whole model once all roots exist. Related console facts: inside a console snippet roots are deleted with `model.removeRootNode(r)`; importing the same text twice duplicates the roots; a `then` cannot follow a flow line in an action body, so write flows after `then done;`.
 
 ## `MPSNodeComparator` does not see a reference bound to a wrong target with the same name (2026-11-21)
