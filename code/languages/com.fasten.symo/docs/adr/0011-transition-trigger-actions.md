@@ -35,8 +35,9 @@ The behavior constructor creates both parameters, including their directions.
 The trigger-membership constructor creates its accept action. These are real
 feature nodes, not action-typing slots or duplicate payload strings.
 
-`Memberships.ownedUsage`, `validFeature` and the existing immediate-owner contract
-recognize trigger memberships. `TransitionTriggers` derives trigger actions and
+`Memberships.ownedUsage` and the existing immediate-owner contract recognize
+trigger memberships. The feature kind needs no checking rule: the trigger slot is
+an exactly typed child link with cardinality 1, so the structure guarantees it. `TransitionTriggers` derives trigger actions and
 provides shared construction and parameter-context predicates. All new model code
 uses native smodel types, role access, construction, instance checks and collections.
 
