@@ -503,18 +503,14 @@
         <node concept="3cpWs6" id="3Igz0sPMNk8" role="3cqZAp">
           <node concept="22lmx$" id="3Igz0sPMNk9" role="3cqZAk">
             <node concept="3fqX7Q" id="3Igz0sPMNka" role="3uHU7B">
-              <node concept="2OqwBi" id="3Igz0sPMNl9" role="3fr31v">
-                <node concept="Xl_RD" id="3Igz0sPMNkc" role="2Oq$k0">
-                  <property role="Xl_RC" value="action" />
+              <node concept="2OqwBi" id="5yvYm00uqa8" role="3fr31v">
+                <node concept="359W_D" id="5yvYm00uqa9" role="2Oq$k0">
+                  <ref role="359W_E" to="5rf1:7O9Ql6xWDXP" resolve="SysMLv2StateActionMember" />
+                  <ref role="359W_F" to="5rf1:7O9Ql6xWDXT" resolve="action" />
                 </node>
-                <node concept="liA8E" id="3Igz0sPMNla" role="2OqNvi">
-                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-                  <node concept="2OqwBi" id="3Igz0sPMNl$" role="37wK5m">
-                    <node concept="2DA6wF" id="3Igz0sPMNlc" role="2Oq$k0" />
-                    <node concept="liA8E" id="3Igz0sPMNl_" role="2OqNvi">
-                      <ref role="37wK5l" to="c17a:~SNamedElement.getName()" resolve="getName" />
-                    </node>
-                  </node>
+                <node concept="liA8E" id="5yvYm00uqaa" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="2DA6wF" id="5yvYm00uqab" role="37wK5m" />
                 </node>
               </node>
             </node>
@@ -1976,8 +1972,8 @@
     <node concept="9S07l" id="6HQ1eJcPgt4" role="9Vyp8">
       <node concept="3clFbS" id="6HQ1eJcPgt5" role="2VODD2">
         <node concept="3clFbF" id="6HQ1eJcPgt6" role="3cqZAp">
-          <node concept="22lmx$" id="6Ew2z8lPL9w" role="3clFbG">
-            <node concept="22lmx$" id="6HQ1eJcPgt7" role="3uHU7B">
+          <node concept="22lmx$" id="6HQ1eJcPgt7" role="3clFbG">
+            <node concept="22lmx$" id="5yvYm00X$VN" role="3uHU7B">
               <node concept="2OqwBi" id="6HQ1eJcPgt8" role="3uHU7B">
                 <node concept="nLn13" id="6HQ1eJcPgt9" role="2Oq$k0" />
                 <node concept="1mIQ4w" id="6HQ1eJcPgta" role="2OqNvi">
