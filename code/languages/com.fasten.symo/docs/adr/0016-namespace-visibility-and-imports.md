@@ -210,3 +210,28 @@ the alias name. An unresolved or cyclic alias contributes no members to a namesp
 import. Qualified navigation through an alias (`N::Member`) already unaliased the
 previous segment and is unchanged. Projections still keep alias nodes and do not
 canonicalize memberships.
+
+## Amendment: semantic metadata implies specialization (2026-12-15)
+
+SysML 2.0 semantic metadata lets metadata whose definition specializes
+`Metaobjects::SemanticMetadata` and redefines `baseType = f meta T` add an implied
+specialization to the element it annotates. The library's `Metaobjects` package now
+declares `SemanticMetadata` and its `baseType`, and the importer maps `f meta T` and
+`f @@ T` to `SysMLv2MetaclassificationExpression`.
+
+`NamespaceInheritance.directSupertypes` appends the result of
+`SemanticMetadataSpecialization.impliedSupertypes(owner)` after the explicit, portion and
+implicit library supertypes, without duplicates. Every metadata usage owned by the element
+counts, prefix (`#m`) or body, unless it has an `about` clause. The definition's `baseType`
+redefinition is found on the metadata definition or, transitively, on its supertypes. For
+a usage, the implied supertype is the feature `f` itself (subsetting). For a definition,
+it is the types of `f` (or `f` when it is not a usage).
+
+The rule reads only references that are already resolved and performs no scope lookup, so
+it cannot recurse into scoping. A `visited` set guards cycles in metadata-definition
+specialization. Nothing is cached.
+
+An element can now reach a supertype both directly (implied) and through an explicit
+supertype that redefines its members. `removeRedefined` already hides an inherited member
+that another inherited member redefines; the heuristic reifier applies the same rule to
+its candidate set.

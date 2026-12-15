@@ -4029,5 +4029,49 @@
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
   </node>
+  <node concept="25R3W" id="2WI4P5iYxyl">
+    <property role="3F6X1D" value="3399676008716703893" />
+    <property role="TrG5h" value="SysMLv2MetaOperator" />
+    <ref role="1H5jkz" node="2WI4P5iYxyn" resolve="meta" />
+    <node concept="25R33" id="2WI4P5iYxyn" role="25R1y">
+      <property role="3tVfz5" value="5038206220341703327" />
+      <property role="TrG5h" value="meta" />
+      <property role="1L1pqM" value="meta" />
+    </node>
+    <node concept="25R33" id="2WI4P5iYxyo" role="25R1y">
+      <property role="3tVfz5" value="6455161179272233994" />
+      <property role="TrG5h" value="metaclassificationTest" />
+      <property role="1L1pqM" value="@@" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="2WI4P5iYxz5">
+    <property role="EcuMT" value="3399676008716703941" />
+    <property role="TrG5h" value="SysMLv2MetaclassificationExpression" />
+    <property role="R4oN_" value="meta-cast (x meta T) or metaclassification test (x @@ T)" />
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="2WI4P5iYxz6" role="1TKVEl">
+      <property role="IQ2nx" value="3399676008716703942" />
+      <property role="TrG5h" value="operator" />
+      <ref role="AX2Wp" node="2WI4P5iYxyl" resolve="SysMLv2MetaOperator" />
+    </node>
+    <node concept="1TJgyj" id="2WI4P5iYxz7" role="1TKVEi">
+      <property role="IQ2ns" value="3399676008716703943" />
+      <property role="20kJfa" value="operand" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+    </node>
+    <node concept="1TJgyj" id="2WI4P5iYxz8" role="1TKVEi">
+      <property role="IQ2ns" value="3399676008716703944" />
+      <property role="20kJfa" value="metaclass" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
+    </node>
+    <node concept="PrWs8" id="2WI4P5iYxz9" role="PzmwI">
+      <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
 </model>
 

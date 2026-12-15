@@ -125950,6 +125950,47 @@
           </node>
         </node>
       </node>
+      <node concept="1_WVX2" id="2WI4P5jvauI" role="3Z9vGx">
+        <property role="TrG5h" value="SemanticMetadata" />
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="3HG_t4" id="2WI4P5jvauJ" role="3w00ZY">
+          <property role="1_pRss" value="SemanticMetadata maps an annotated Type to a semantic library Type: a definition annotated by it specializes the types of baseType, a usage subsets baseType." />
+          <property role="TrG5h" value="note" />
+        </node>
+        <node concept="35c6Nh" id="2WI4P5jvauK" role="3w00ZY">
+          <property role="TrG5h" value="baseType" />
+          <property role="1Bdp3X" value="true" />
+          <property role="3815tZ" value="6mYk_gjY8wN/public" />
+          <node concept="8EhVq" id="2WI4P5jvawk" role="SPUDo">
+            <node concept="2SUQDZ" id="2WI4P5jvawl" role="2MuO0c">
+              <property role="2SUQDL" value="1" />
+            </node>
+            <node concept="2SUQDZ" id="2WI4P5jvawn" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="2WI4P5jvauP" role="SPUDp">
+            <node concept="AsIwX" id="2WI4P5jvauR" role="2_tBl3">
+              <node concept="AsIwU" id="2WI4P5jvauS" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfWQhN" resolve="KerML" />
+              </node>
+              <node concept="AsIwU" id="2WI4P5jvauT" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfWQiF" resolve="Core" />
+              </node>
+              <node concept="AsIwU" id="2WI4P5jvauU" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfWQjk" resolve="Type" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="2WI4P5jvauV" role="66U85">
+          <node concept="AsIwX" id="2WI4P5jvauX" role="2_tBl3">
+            <node concept="AsIwU" id="2WI4P5jvauY" role="AsIwY">
+              <ref role="AsIwW" node="4WRUqFfWQnw" resolve="Metaobject" />
+            </node>
+          </node>
+        </node>
+      </node>
       <node concept="1_WVX4" id="4WRUqFfWQnF" role="3Z9vGx">
         <property role="TrG5h" value="metaobjects" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />

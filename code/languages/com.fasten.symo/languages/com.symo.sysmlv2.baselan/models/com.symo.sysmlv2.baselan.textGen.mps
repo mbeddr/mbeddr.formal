@@ -183,6 +183,7 @@
       <concept id="1138056282393" name="jetbrains.mps.lang.smodel.structure.SLinkListAccess" flags="nn" index="3Tsc0h">
         <reference id="1138056546658" name="link" index="3TtcxE" />
       </concept>
+      <concept id="5779574625832259537" name="jetbrains.mps.lang.smodel.structure.EnumMember_PresentationOperation" flags="ng" index="1XCIdh" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
@@ -33880,6 +33881,49 @@
             <node concept="lc7rE" id="ghNkf6gZUM" role="3cqZAp">
               <node concept="la8eA" id="ghNkf6gZUN" role="lcghm">
                 <property role="lacIc" value=";" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="WtQ9Q" id="2WI4P5iYEEK">
+    <property role="3GE5qa" value="expressions" />
+    <ref role="WuzLi" to="5rf1:2WI4P5iYxz5" resolve="SysMLv2MetaclassificationExpression" />
+    <node concept="11bSqf" id="2WI4P5iYEEL" role="11c4hB">
+      <node concept="3clFbS" id="2WI4P5iYEEM" role="2VODD2">
+        <node concept="lc7rE" id="2WI4P5iYEEN" role="3cqZAp">
+          <node concept="l9hG8" id="2WI4P5iYEEO" role="lcghm">
+            <node concept="2OqwBi" id="2WI4P5iYEEP" role="lb14g">
+              <node concept="117lpO" id="2WI4P5iYEEQ" role="2Oq$k0" />
+              <node concept="3TrEf2" id="2WI4P5iYEER" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:2WI4P5iYxz7" resolve="operand" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="2WI4P5iYEES" role="lcghm">
+            <property role="lacIc" value=" " />
+          </node>
+          <node concept="l9hG8" id="2WI4P5iYEET" role="lcghm">
+            <node concept="2OqwBi" id="2WI4P5iYEEU" role="lb14g">
+              <node concept="2OqwBi" id="2WI4P5iYEEV" role="2Oq$k0">
+                <node concept="117lpO" id="2WI4P5iYEEW" role="2Oq$k0" />
+                <node concept="3TrcHB" id="2WI4P5iYEEX" role="2OqNvi">
+                  <ref role="3TsBF5" to="5rf1:2WI4P5iYxz6" resolve="operator" />
+                </node>
+              </node>
+              <node concept="1XCIdh" id="2WI4P5iYEEY" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="la8eA" id="2WI4P5iYEEZ" role="lcghm">
+            <property role="lacIc" value=" " />
+          </node>
+          <node concept="l9hG8" id="2WI4P5iYEF0" role="lcghm">
+            <node concept="2OqwBi" id="2WI4P5iYEF1" role="lb14g">
+              <node concept="117lpO" id="2WI4P5iYEF2" role="2Oq$k0" />
+              <node concept="3TrEf2" id="2WI4P5iYEF3" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:2WI4P5iYxz8" resolve="metaclass" />
               </node>
             </node>
           </node>

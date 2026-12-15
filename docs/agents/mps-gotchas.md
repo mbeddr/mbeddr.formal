@@ -11,6 +11,13 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## A constructor can seed defaults that a JSON blueprint does not overwrite (2026-12-15)
+
+Inserting a node with MCP runs its behavior constructor, which can seed children that the
+blueprint omits or that are added separately. In this repo, `SysMLv2Multiplicity` is seeded with
+lower bound `0` and upper bound `1`, so a `[1]` multiplicity built from a blueprint came out as
+`[0..1]`. After inserting such a node, print it and set the seeded values explicitly.
+
 ## In-IDE tests run with working directory `/`: `new File("")` is the filesystem root (2026-12-15)
 
 MPS (macOS app) starts with `/` as its working directory, so a test that builds a path from

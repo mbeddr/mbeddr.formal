@@ -7680,6 +7680,35 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbF" id="2WI4P5jxeuc" role="3cqZAp">
+          <node concept="2OqwBi" id="2WI4P5jxewW" role="3clFbG">
+            <node concept="37vLTw" id="2WI4P5jxeuK" role="2Oq$k0">
+              <ref role="3cqZAo" node="2WI4P5ipFnB" resolve="found" />
+            </node>
+            <node concept="liA8E" id="2WI4P5jxewX" role="2OqNvi">
+              <ref role="37wK5l" to="33ny:~Set.retainAll(java.util.Collection)" resolve="retainAll" />
+              <node concept="2YIFZM" id="2WI4P5jxex5" role="37wK5m">
+                <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+                <ref role="37wK5l" to="5wt7:6i6xKqEboMq" resolve="removeRedefined" />
+                <node concept="37vLTw" id="2WI4P5jxex6" role="37wK5m">
+                  <ref role="3cqZAo" node="2WI4P5ipFn3" resolve="owner" />
+                </node>
+                <node concept="2ShNRf" id="2WI4P5jxexa" role="37wK5m">
+                  <node concept="1pGfFk" id="2WI4P5jxfnS" role="2ShVmc">
+                    <property role="373rjd" value="true" />
+                    <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;(java.util.Collection)" resolve="ArrayList" />
+                    <node concept="37vLTw" id="2WI4P5jxfnT" role="37wK5m">
+                      <ref role="3cqZAo" node="2WI4P5ipFnB" resolve="found" />
+                    </node>
+                    <node concept="3uibUv" id="2WI4P5jxfnU" role="1pMfVU">
+                      <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbJ" id="2WI4P5ipFo0" role="3cqZAp">
           <node concept="3y3z36" id="2WI4P5ipFo1" role="3clFbw">
             <node concept="2OqwBi" id="2WI4P5ipGsQ" role="3uHU7B">
@@ -9163,6 +9192,87 @@
                 <node concept="3cpWs6" id="2WI4P5i_JVZ" role="3cqZAp">
                   <node concept="37vLTw" id="2WI4P5i_JW0" role="3cqZAk">
                     <ref role="3cqZAo" node="3G_MeNxqXkm" resolve="AMBIGUOUS" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2WI4P5jxeur" role="3cqZAp">
+          <node concept="1PaTwC" id="2WI4P5jxeus" role="1aUNEU">
+            <node concept="3oM_SD" id="2WI4P5jxeuu" role="1PaTwD">
+              <property role="3oM_SC" value="A" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuv" role="1PaTwD">
+              <property role="3oM_SC" value="member" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuw" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeux" role="1PaTwD">
+              <property role="3oM_SC" value="another" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuy" role="1PaTwD">
+              <property role="3oM_SC" value="inherited" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuz" role="1PaTwD">
+              <property role="3oM_SC" value="member" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeu$" role="1PaTwD">
+              <property role="3oM_SC" value="redefines" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeu_" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuA" role="1PaTwD">
+              <property role="3oM_SC" value="hidden" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuB" role="1PaTwD">
+              <property role="3oM_SC" value="(several" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuC" role="1PaTwD">
+              <property role="3oM_SC" value="generals" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuD" role="1PaTwD">
+              <property role="3oM_SC" value="can" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuE" role="1PaTwD">
+              <property role="3oM_SC" value="reach" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuF" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuG" role="1PaTwD">
+              <property role="3oM_SC" value="same" />
+            </node>
+            <node concept="3oM_SD" id="2WI4P5jxeuH" role="1PaTwD">
+              <property role="3oM_SC" value="base)." />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2WI4P5jxeuk" role="3cqZAp">
+          <node concept="2OqwBi" id="2WI4P5jxQDz" role="3clFbG">
+            <node concept="37vLTw" id="2WI4P5jxQBn" role="2Oq$k0">
+              <ref role="3cqZAo" node="2WI4P5i_JVG" resolve="found" />
+            </node>
+            <node concept="liA8E" id="2WI4P5jxQD$" role="2OqNvi">
+              <ref role="37wK5l" to="33ny:~Set.retainAll(java.util.Collection)" resolve="retainAll" />
+              <node concept="2YIFZM" id="2WI4P5jxQDG" role="37wK5m">
+                <ref role="1Pybhc" to="5wt7:6i6xKqEboHL" resolve="NamespaceInheritance" />
+                <ref role="37wK5l" to="5wt7:6i6xKqEboMq" resolve="removeRedefined" />
+                <node concept="37vLTw" id="2WI4P5jxQDH" role="37wK5m">
+                  <ref role="3cqZAo" node="2WI4P5i_JVc" resolve="namespace" />
+                </node>
+                <node concept="2ShNRf" id="2WI4P5jxQDL" role="37wK5m">
+                  <node concept="1pGfFk" id="2WI4P5jxRwv" role="2ShVmc">
+                    <property role="373rjd" value="true" />
+                    <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;(java.util.Collection)" resolve="ArrayList" />
+                    <node concept="37vLTw" id="2WI4P5jxRww" role="37wK5m">
+                      <ref role="3cqZAo" node="2WI4P5i_JVG" resolve="found" />
+                    </node>
+                    <node concept="3uibUv" id="2WI4P5jxRwx" role="1pMfVU">
+                      <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                    </node>
                   </node>
                 </node>
               </node>

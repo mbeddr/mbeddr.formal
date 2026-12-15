@@ -19951,5 +19951,21 @@
       <node concept="l2Vlx" id="6L2zd1r06R$" role="2iSdaV" />
     </node>
   </node>
+  <node concept="24kQdi" id="2WI4P5iYEqT">
+    <property role="3GE5qa" value="expressions" />
+    <ref role="1XX52x" to="5rf1:2WI4P5iYxz5" resolve="SysMLv2MetaclassificationExpression" />
+    <node concept="3EZMnI" id="2WI4P5iYEqU" role="2wV5jI">
+      <node concept="l2Vlx" id="2WI4P5iYEqV" role="2iSdaV" />
+      <node concept="3F1sOY" id="2WI4P5iYEqW" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:2WI4P5iYxz7" resolve="operand" />
+      </node>
+      <node concept="3F0A7n" id="2WI4P5iYEqX" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:2WI4P5iYxz6" resolve="operator" />
+      </node>
+      <node concept="3F1sOY" id="2WI4P5iYEqY" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:2WI4P5iYxz8" resolve="metaclass" />
+      </node>
+    </node>
+  </node>
 </model>
 
