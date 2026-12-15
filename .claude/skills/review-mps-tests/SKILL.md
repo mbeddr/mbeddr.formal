@@ -107,6 +107,19 @@ weak (only positive case, only indirect) / missing. Report low-risk artifacts as
 - Tests of the DSL library (see B) and render-only "editor tests".
 - Tests that cannot fail: empty bodies, comparing a node with itself, unannotated clean nodes, assertions on
   values the test itself just set.
+- **Constructive redundancy — the DSL already guarantees it.** A test, and often the rule it tests, of a state the
+  structure makes impossible: a child link typed with exactly the required concept and cardinality `1` (MPS reports
+  the empty slot itself), an `isInstanceOf(X)` condition that every concrete implementor satisfies by its
+  super-concept chain, a canBe rule that the link type already enforces. Prove it from the concept hierarchy and link
+  types (`mps_mcp_get_concept_details` → `superConcept`/`superInterfaces`, `children[].type`/`cardinality`). Report
+  the dead rule branch and its tests together; removing the rule is the user's call.
+- **Sub-concept clones.** `isInstanceOf(X)` also matches every sub-concept of `X`, so N tests that differ only in a
+  sub-concept of a branch's concept exercise one branch. Map each test to the branch it hits and keep one per branch
+  (plus the cases that hit a real difference: alias, duplicate, unresolved…). The same goes for the same violation
+  annotated on both nodes of a pair, and for the same case repeated in two roots.
+- **Find the candidates mechanically.** Dump the model (`mps_mcp_get_project_structure`, `includeNodes`) and group
+  `ReportErrorStatementReference` / `UnknownRuleReference` / `WarningStatementReference` by their `declaration`
+  target, with the annotated node's concept and parent concept. Rules checked many times are where clones live.
 - Claim redundancy only with evidence: name the subsuming test and why it fails in every case the other does.
   Where you are not sure, mark it *suspected* and propose a mutation that would separate the two
   (break X — if only test T1 fails, T2 is redundant).
