@@ -95,6 +95,22 @@ references (`FeatureRefPolicy.withLexicalFallback`) is lazy as well: a
 elements and the first one of each name, as the eager union did; the outer
 scope comes from `NamespaceInheritance.enclosing` (37–39 s, identical bindings).
 
+Amendment (2026-12-15, heuristic stage): bulk import may run
+`SysMLv2HeuristicFastReifier.reifyModels` (importer reifier model) before
+`FastReifier.reifyBulk`. It assumes a conformant corpus with mostly unique
+names, builds one name index over the input and library models, and binds a
+name only when its target is unambiguous: a globally unique, kind-compatible
+name; a redefinition found in settled supertypes; or the nearest owned or
+inherited member along the enclosing namespaces, stopping at any namespace
+with imports. Declared names are matched as written (quoted names keep their
+quotes), and a name never binds to itself or an enclosing element. Everything
+else stays text for the thorough stage, which follows this ADR's rules. The
+class lives outside the behavior aspect; other code calls only its entry point.
+On the subset, 16.8k names bind heuristically in 1.4 s and the thorough stage
+binds another 1.2k in 5 s (about 6.4 s total, against 39 s thorough-only).
+Compared with the thorough-only result, 136 more names bind and 2 bind to a
+nearer local feature that hides a global one.
+
 The local, non-private and public projections have separate caches. A public
 source import skips private and protected import declarations before traversing
 them; specialization skips private import declarations. Filtering only after

@@ -11,6 +11,13 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## In-IDE tests run with working directory `/`: `new File("")` is the filesystem root (2026-12-15)
+
+MPS (macOS app) starts with `/` as its working directory, so a test that builds a path from
+`new File("")` or a relative path walks the whole disk — including cloud-sync folders such as
+OneDrive, whose placeholder files block on download — and freezes the EDT. Build test input paths
+from an absolute directory or a path macro, never from the process working directory.
+
 ## `Scope.getScope` hides custom scope classes behind a `DelegatingScope` (2026-12-14)
 
 `Scope.getScope(node, child, kind)` wraps the provider's result in a `DelegatingScope`
