@@ -89,7 +89,11 @@ dropped further from 89 s to 58 s, with identical bindings. A follow-up made
 the index cheaper: `NamespaceInheritance.memberNames` walks the redefinition
 chain once for both name and short name, the short-name index is built only
 when the name lookup misses, and single-entry buckets stay singleton sets
-(46 s on the same subset, identical bindings).
+(46 s on the same subset, identical bindings). The lexical fallback of feature
+references (`FeatureRefPolicy.withLexicalFallback`) is lazy as well: a
+`ShadowingScope` over `FirstNamedScope`, which keeps only the named outer
+elements and the first one of each name, as the eager union did; the outer
+scope comes from `NamespaceInheritance.enclosing` (37–39 s, identical bindings).
 
 The local, non-private and public projections have separate caches. A public
 source import skips private and protected import declarations before traversing

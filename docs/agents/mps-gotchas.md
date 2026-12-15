@@ -29,7 +29,10 @@ thread dump showed thousands of idle `textgen-thread-*` executor threads that we
 and an EDT saturated by coroutine dispatch. The test thread itself was idle (2.8 s CPU in 11 min),
 parked in `invokeAndWait` (`TestUtils.parseFileIntoModel` / `disposeTemporaryModel`). Before timing
 or validating, restart MPS and close large editors (e.g. `_010_ExistingFiles`). Do not blame the
-code under test until its thread shows real CPU time.
+code under test until its thread shows real CPU time. An open Project view has the same effect
+much sooner: after one bulk import, its coroutine workers spin at 500–1500% CPU
+(`LogicalProjectViewNode.contains` / `IdeaFileSystem.fromVirtualFile`), and the next benchmark
+run took 78 s instead of 37 s. Close the Project view before timing.
 
 ## `parse_java_and_insert` with `CLASS_CONTENT` inserts a wrapper `class X {}` literally (2026-12-14)
 

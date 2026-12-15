@@ -197,6 +197,7 @@
       </concept>
       <concept id="1143226024141" name="jetbrains.mps.lang.smodel.structure.SModelType" flags="in" index="H_c77" />
       <concept id="1143234257716" name="jetbrains.mps.lang.smodel.structure.Node_GetModelOperation" flags="nn" index="I4A8Y" />
+      <concept id="7504436213544206332" name="jetbrains.mps.lang.smodel.structure.Node_ContainingLinkOperation" flags="nn" index="2NL2c5" />
       <concept id="1171323947159" name="jetbrains.mps.lang.smodel.structure.Model_NodesOperation" flags="nn" index="2SmgA7">
         <child id="1758937410080001570" name="conceptArgument" index="1dBWTz" />
       </concept>
@@ -2425,9 +2426,7 @@
                   <node concept="37vLTw" id="6L2zd1tQaI4" role="2Oq$k0">
                     <ref role="3cqZAo" node="6L2zd1tQaBk" resolve="reference" />
                   </node>
-                  <node concept="liA8E" id="6L2zd1tQaLe" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getContainmentLink()" resolve="getContainmentLink" />
-                  </node>
+                  <node concept="2NL2c5" id="3G_MeNwRhDL" role="2OqNvi" />
                 </node>
               </node>
             </node>
@@ -2495,9 +2494,7 @@
                   <node concept="37vLTw" id="6L2zd1tQaIS" role="2Oq$k0">
                     <ref role="3cqZAo" node="6L2zd1tQaBf" resolve="name" />
                   </node>
-                  <node concept="liA8E" id="6L2zd1tQaMl" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SNode.getContainmentLink()" resolve="getContainmentLink" />
-                  </node>
+                  <node concept="2NL2c5" id="3G_MeNwRtpY" role="2OqNvi" />
                 </node>
               </node>
             </node>

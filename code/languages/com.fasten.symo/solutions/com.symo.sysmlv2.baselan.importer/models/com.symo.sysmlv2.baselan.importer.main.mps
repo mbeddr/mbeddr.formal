@@ -31060,9 +31060,7 @@
               </node>
               <node concept="3cpWsn" id="39xV3dV2hSa" role="1Duv9x">
                 <property role="TrG5h" value="childNode" />
-                <node concept="3uibUv" id="39xV3dV2hSc" role="1tU5fm">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-                </node>
+                <node concept="3Tqbb2" id="3G_MeNwQl2C" role="1tU5fm" />
               </node>
               <node concept="3clFbS" id="39xV3dV2hS9" role="2LFqv$">
                 <node concept="3clFbJ" id="44nD5HpNuM5" role="3cqZAp">
