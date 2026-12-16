@@ -2312,6 +2312,12 @@
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
     </node>
+    <node concept="1TJgyj" id="5yvYm066XEZ" role="1TKVEi">
+      <property role="IQ2ns" value="6386096987449318079" />
+      <property role="20kJfa" value="crosses" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+    </node>
   </node>
   <node concept="PlHQZ" id="3Igz0sRBrH8">
     <property role="EcuMT" value="4292084407509826376" />

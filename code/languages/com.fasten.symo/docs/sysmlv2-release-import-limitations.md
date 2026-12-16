@@ -3,13 +3,16 @@
 ## Rescan 2026-12-16
 
 All 252 `.sysml` files under `sysml/src` of SysML-v2-Release (commit `15e8a46`) were parsed with
-`SysMLv2Importer.importTextAsDetachedRoot`, one file at a time. The importer accepted 250 of them. It rejected
-the two files below:
+`SysMLv2Importer.importTextAsDetachedRoot`, one file at a time. The importer accepted all 252.
 
-| Importer diagnostic | File | Construct |
-|---|---|---|
-| non-attribute usage in interface body | `AHFSequences.sysml` | `flow ... of ... from ... to ...;` inside the body of an `interface ... connect (...)` usage |
-| reference subsetting / crossing on usage | `ProductSelection_UnownedEnds.sysml` | `end item cart : ShoppingCart[1] crosses selectedProduct.inCart;` (an end feature in a connection definition with `crosses` and a feature chain) |
+The last two rejections of the earlier rescan that day are fixed:
+
+| Former importer diagnostic | File | Fix | Test |
+|---|---|---|---|
+| non-attribute usage in interface body | `AHFSequences.sysml` | successions and enumeration usages are imported in interface bodies | `testImportsSuccessionAndEnumInInterfaceBody` |
+| reference subsetting / crossing on usage | `ProductSelection_UnownedEnds.sysml` | `crosses` (owned cross subsetting) is imported into the new `ISysMLv2Usage.crosses` child | `testImportsCrossSubsettingOnConnectionEnds` |
+
+Both tests are in `_100_PortsAndInterfacesGapsTest`.
 
 Every row of the first scan below now imports. The `testImports*` tests in `_100_existing_files` cover these
 rows, and they pass. That scan recorded only the first rejection of each file. Some of those files also had

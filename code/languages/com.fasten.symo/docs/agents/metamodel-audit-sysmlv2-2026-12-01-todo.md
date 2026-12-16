@@ -860,7 +860,9 @@ Node counts are from the audit snapshot and indicate migration cost.
 - **Definitions/usages:**
   - [ ] `isSufficient` on Type (and ConnectionDefinition's default of true).
   - [ ] ConjugatedPortDefinition as an element (see D11).
-  - [ ] `crosses` / owned cross subsetting on non-end features.
+  - [x] ~~`crosses` / owned cross subsetting on non-end features.~~ `ISysMLv2Usage.crosses` (0..1 `ISysMLv2FeatureRef`) holds
+    it for every usage, end usages in connection definitions included. Editors and textGens print it after `::>`
+    wherever they print `references`; the importer fills it at the same sites (2026-12-16).
   - [ ] Type featuring (`featured by`).
   - [ ] Disjoining, unioning, intersecting and differencing on SysML definitions/usages (KerML only today).
   - [ ] Standalone `specialization` / `subclassification` relationship declarations.

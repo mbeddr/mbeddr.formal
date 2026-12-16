@@ -11,6 +11,14 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## In console OpenAPI code, `SNode.getName()` is null for editor and textGen roots with derived names (2026-12-16)
+
+A console script that walked `model.getRootNodes()` of an editor or textGen model and skipped roots
+by `root.getName()` still processed `SysMLv2FlowEnd_Editor`: for `ConceptEditorDeclaration` and
+`ConceptTextGenDeclaration` roots whose name is derived from the concept (no stored `name`
+property), OpenAPI `getName()` returns `null`, while the project view and MCP `print_node` show the
+derived name. Skip such roots by node reference or by their `conceptDeclaration` target, not by name.
+
 ## After a concept rename, `CREATE_CONCEPTS make:true` leaves stale aspect `source_gen` behind (2026-12-16)
 
 A concept was renamed (`update_node SET PROPERTY name`, see the 2026-11-02 entry). Then new
