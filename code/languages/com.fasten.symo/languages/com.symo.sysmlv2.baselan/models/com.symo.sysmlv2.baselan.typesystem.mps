@@ -11213,5 +11213,38 @@
       </node>
     </node>
   </node>
+  <node concept="18kY7G" id="5yvYm05bPNV">
+    <property role="TrG5h" value="check_SysMLv2PlainUsage_hasPrefixMetadata" />
+    <property role="3GE5qa" value="base" />
+    <node concept="1YaCAy" id="5yvYm05bPNW" role="1YuTPh">
+      <property role="TrG5h" value="usage" />
+      <ref role="1YaFvo" to="5rf1:5yvYm05bI7m" resolve="SysMLv2PlainUsage" />
+    </node>
+    <node concept="3clFbS" id="5yvYm05bPNX" role="18ibNy">
+      <node concept="3clFbJ" id="5yvYm05bPNY" role="3cqZAp">
+        <node concept="2OqwBi" id="5yvYm05bPNZ" role="3clFbw">
+          <node concept="2OqwBi" id="5yvYm05bPO0" role="2Oq$k0">
+            <node concept="1YBJjd" id="5yvYm05bPO1" role="2Oq$k0">
+              <ref role="1YBMHb" node="5yvYm05bPNW" resolve="usage" />
+            </node>
+            <node concept="3Tsc0h" id="5yvYm05bPO2" role="2OqNvi">
+              <ref role="3TtcxE" to="5rf1:5oZmK$O6sPa" resolve="prefixMetadata" />
+            </node>
+          </node>
+          <node concept="1v1jN8" id="5yvYm05Plur" role="2OqNvi" />
+        </node>
+        <node concept="3clFbS" id="5yvYm05bPO4" role="3clFbx">
+          <node concept="2MkqsV" id="5yvYm05bPO5" role="3cqZAp">
+            <node concept="Xl_RD" id="5yvYm05bPO6" role="2MkJ7o">
+              <property role="Xl_RC" value="[plain-usage-without-prefix-metadata] A usage without a kind keyword needs at least one prefix metadata keyword: #Meta name ... (SysML v2 grammar rule ExtendedUsage)" />
+            </node>
+            <node concept="1YBJjd" id="5yvYm05bPO7" role="1urrMF">
+              <ref role="1YBMHb" node="5yvYm05bPNW" resolve="usage" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

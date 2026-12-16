@@ -10,7 +10,7 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
-      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM">
+      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationUsage" flags="ng" index="0AGBM">
         <property id="4117158836746483856" name="omitKeyword" index="350mUP" />
       </concept>
       <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
@@ -330,6 +330,7 @@
       <concept id="9009971474163998583" name="com.symo.sysmlv2.baselan.structure.SysMLv2DoActionMember" flags="ng" index="3sYOoA" />
       <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB" />
       <concept id="9009971474163998584" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExitActionMember" flags="ng" index="3sYOoD" />
+      <concept id="6386096987433787862" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainUsage" flags="ng" index="1tGhyQ" />
       <concept id="8400219580107005963" name="com.symo.sysmlv2.baselan.structure.SysMLv2IncludeUseCaseUsage" flags="ng" index="3v7bcS" />
       <concept id="8400219580107005962" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExhibitStateUsage" flags="ng" index="3v7bcT" />
       <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU" />
@@ -11302,22 +11303,21 @@
       <node concept="3ZUotO" id="82rUnEdDod" role="3Z9vGx">
         <property role="TrG5h" value="Gadget" />
       </node>
-      <node concept="35c6Nh" id="82rUnEdDoe" role="3Z9vGx">
+      <node concept="1tGhyQ" id="5yvYm05PyeD" role="3Z9vGx">
         <property role="TrG5h" value="gadget" />
-        <property role="1Bdp3X" value="true" />
-        <node concept="35c6Ng" id="82rUnEdDof" role="SPUDp">
-          <node concept="AsIwX" id="82rUnEdDog" role="2_tBl3">
-            <node concept="AsIwU" id="82rUnEdDzY" role="AsIwY">
-              <ref role="AsIwW" node="82rUnEdDod" resolve="Gadget" />
+        <node concept="sG$4X" id="5yvYm05PyeE" role="1y9Dp3">
+          <node concept="35c6Ng" id="5yvYm05PyeF" role="SPUDp">
+            <node concept="AsIwX" id="5yvYm05PyeH" role="2_tBl3">
+              <node concept="AsIwU" id="5yvYm05PyeI" role="AsIwY">
+                <ref role="AsIwW" node="82rUnEdDoc" resolve="marker" />
+              </node>
             </node>
           </node>
         </node>
-        <node concept="sG$4X" id="82rUnEdDoh" role="1y9Dp3">
-          <node concept="35c6Ng" id="82rUnEdDoi" role="SPUDp">
-            <node concept="AsIwX" id="82rUnEdDoj" role="2_tBl3">
-              <node concept="AsIwU" id="82rUnEdDzZ" role="AsIwY">
-                <ref role="AsIwW" node="82rUnEdDoc" resolve="marker" />
-              </node>
+        <node concept="35c6Ng" id="5yvYm05PyeJ" role="SPUDp">
+          <node concept="AsIwX" id="5yvYm05PyeL" role="2_tBl3">
+            <node concept="AsIwU" id="5yvYm05PyeM" role="AsIwY">
+              <ref role="AsIwW" node="82rUnEdDod" resolve="Gadget" />
             </node>
           </node>
         </node>
@@ -11333,22 +11333,21 @@
       </node>
       <node concept="3ZUotO" id="82rUnEdDon" role="3Z9vGx">
         <property role="TrG5h" value="Unit" />
-        <node concept="35c6Nh" id="82rUnEdDoo" role="3w00ZY">
+        <node concept="1tGhyQ" id="5yvYm05Pyft" role="3w00ZY">
           <property role="TrG5h" value="gadget" />
-          <property role="1Bdp3X" value="true" />
-          <node concept="35c6Ng" id="82rUnEdDop" role="SPUDp">
-            <node concept="AsIwX" id="82rUnEdDoq" role="2_tBl3">
-              <node concept="AsIwU" id="82rUnEdD$0" role="AsIwY">
-                <ref role="AsIwW" node="82rUnEdDom" resolve="Gadget" />
+          <node concept="sG$4X" id="5yvYm05Pyfu" role="1y9Dp3">
+            <node concept="35c6Ng" id="5yvYm05Pyfv" role="SPUDp">
+              <node concept="AsIwX" id="5yvYm05Pyfx" role="2_tBl3">
+                <node concept="AsIwU" id="5yvYm05Pyfy" role="AsIwY">
+                  <ref role="AsIwW" node="82rUnEdDol" resolve="marker" />
+                </node>
               </node>
             </node>
           </node>
-          <node concept="sG$4X" id="82rUnEdDor" role="1y9Dp3">
-            <node concept="35c6Ng" id="82rUnEdDos" role="SPUDp">
-              <node concept="AsIwX" id="82rUnEdDot" role="2_tBl3">
-                <node concept="AsIwU" id="82rUnEdD$1" role="AsIwY">
-                  <ref role="AsIwW" node="82rUnEdDol" resolve="marker" />
-                </node>
+          <node concept="35c6Ng" id="5yvYm05Pyfz" role="SPUDp">
+            <node concept="AsIwX" id="5yvYm05Pyf_" role="2_tBl3">
+              <node concept="AsIwU" id="5yvYm05PyfA" role="AsIwY">
+                <ref role="AsIwW" node="82rUnEdDom" resolve="Gadget" />
               </node>
             </node>
           </node>

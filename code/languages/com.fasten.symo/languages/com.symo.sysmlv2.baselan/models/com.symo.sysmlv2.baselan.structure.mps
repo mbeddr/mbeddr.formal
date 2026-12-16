@@ -4094,5 +4094,45 @@
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
   </node>
+  <node concept="1TIwiD" id="5yvYm05bI7m">
+    <property role="EcuMT" value="6386096987433787862" />
+    <property role="TrG5h" value="SysMLv2PlainUsage" />
+    <property role="34LRSv" value="usage" />
+    <property role="R4oN_" value="SysML v2 Usage written with prefix metadata and no kind keyword (grammar rule ExtendedUsage): #Meta name : Type = value { body }" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
+    <node concept="1TJgyi" id="5yvYm05bI7n" role="1TKVEl">
+      <property role="IQ2nx" value="6386096987433787863" />
+      <property role="TrG5h" value="isMultiplicityAfterTyping" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7o" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7p" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7q" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7r" role="PzmwI">
+      <ref role="PrY4T" node="4N4m7hrYNgR" resolve="ISysMLv2FeatureOwner" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7s" role="PzmwI">
+      <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7t" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7u" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7v" role="PzmwI">
+      <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+    </node>
+    <node concept="PrWs8" id="5yvYm05bI7w" role="PzmwI">
+      <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
+  </node>
 </model>
 

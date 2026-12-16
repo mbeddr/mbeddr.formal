@@ -78,6 +78,10 @@ Option 3: the four `Plain*` concepts stay, and their bases stay abstract.
   Update 2026-12-16: the definition side follows this ADR's pattern. `SysMLv2PlainDefinition` is the concrete
   twin of the abstract `SysMLv2Definition` for `#Meta def X;`. The checking rule
   `check_SysMLv2PlainDefinition_hasPrefixMetadata` requires at least one prefix metadata keyword, as the
-  `ExtendedDefinition` grammar does. `#Meta x;` (`ExtendedUsage`) is still open.
+  `ExtendedDefinition` grammar does.
+  Update 2026-12-16: the usage side follows too. `SysMLv2PlainUsage` is the concrete twin of the abstract
+  `SysMLv2Usage` for `#Meta x;`, with the checking rule `check_SysMLv2PlainUsage_hasPrefixMetadata`. The
+  importer used to map `ExtendedUsage` to `SysMLv2ReferenceUsage` with `isImplicitRef`, which is a different
+  metaclass; it now produces `SysMLv2PlainUsage`.
 * [ADR 0001](0001-base-languages-mirror-the-source-spec.md) lists the abstract placeholders as a known
   deviation. This ADR records why the deviation is kept for these four metaclasses.

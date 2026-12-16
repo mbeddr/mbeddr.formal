@@ -441,6 +441,7 @@
       <concept id="9009971474207081768" name="com.symo.sysmlv2.baselan.structure.SysMLv2SuccessionUsage" flags="ng" index="3pztLT" />
       <concept id="6386096987388759446" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainDefinition" flags="ng" index="1qS3jQ" />
       <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB" />
+      <concept id="6386096987433787862" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainUsage" flags="ng" index="1tGhyQ" />
       <concept id="8400219580107005963" name="com.symo.sysmlv2.baselan.structure.SysMLv2IncludeUseCaseUsage" flags="ng" index="3v7bcS" />
       <concept id="8400219580107005962" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExhibitStateUsage" flags="ng" index="3v7bcT" />
       <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU" />
@@ -42086,6 +42087,16 @@
               <node concept="1TM$A" id="5yvYm04b3K1" role="7EUXB">
                 <node concept="2PYRI3" id="5yvYm04b3K2" role="3lydEf">
                   <ref role="39XzEq" to="6e71:5yvYm035Q4p" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1tGhyQ" id="5yvYm05OyaD" role="3Z9vGx">
+            <property role="TrG5h" value="plainWithoutPrefix" />
+            <node concept="7CXmI" id="5yvYm05OyaE" role="lGtFl">
+              <node concept="1TM$A" id="5yvYm05OyaF" role="7EUXB">
+                <node concept="2PYRI3" id="5yvYm05OyaG" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:5yvYm05bPO5" />
                 </node>
               </node>
             </node>

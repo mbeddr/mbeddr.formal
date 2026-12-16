@@ -865,14 +865,17 @@ Node counts are from the audit snapshot and indicate migration cost.
   - [ ] Disjoining, unioning, intersecting and differencing on SysML definitions/usages (KerML only today).
   - [ ] Standalone `specialization` / `subclassification` relationship declarations.
   - [ ] KerML classifiers as Usage types.
-  - [ ] `ExtendedDefinition` / `ExtendedUsage` (`#Meta def X;`, `#Meta x;`, 8.2.2.27). Needs concrete concepts of
+  - [x] `ExtendedDefinition` / `ExtendedUsage` (`#Meta def X;`, `#Meta x;`, 8.2.2.27). Needs concrete concepts of
     their own under `SysMLv2Definition` / `SysMLv2Usage`: syntax, editor, textgen and importer (from D7,
     [ADR 0048](../adr/0048-plain-keyword-form-twins-under-abstract-metaclasses.md)).
     - [x] Definition side done 2026-12-16: `SysMLv2PlainDefinition` (editor, textgen, importer
       `importExtendedDefinition`, checking rule `check_SysMLv2PlainDefinition_hasPrefixMetadata`), pinned by
       `_050_PartDefinitionTest.testRoundtripPlainDefinitionWithPrefixMetadata`, `_100/_020` and
       `_550_PlacementAndPrefixChecks`.
-    - [ ] Usage side (`#Meta x;`, `ExtendedUsage`) still open.
+    - [x] Usage side done 2026-12-16: `SysMLv2PlainUsage` (editor, textgen, importer `importExtendedUsage`,
+      checking rule `check_SysMLv2PlainUsage_hasPrefixMetadata`). It replaces the former mapping to
+      `SysMLv2ReferenceUsage` with `isImplicitRef`. Pinned by `_710_PlainUsageTest`, `_100/_020`, `_100/_050`
+      and `_550_PlacementAndPrefixChecks`.
 - **Connections/interfaces/allocations:**
   - [x] ~~`allocate` ends on AllocationUsage.~~ Done with ADR 0053/0054: allocation usages own their ends like
     connections, pinned by `_515.testNaryConnectorEndsRoundtrip`.
