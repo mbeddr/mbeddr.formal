@@ -4,7 +4,7 @@ The SyMO baselan importer recursively scanned `SysML-v2-Release/sysml/src` using
 
 The table counts the first importer rejection for each of the 70 rejected files. A file may contain further unsupported constructs after its first rejection. The labels are the importer diagnostics with the common prefix removed. Some diagnostics cover several forms, so the count applies to the whole diagnostic. This inventory measures import into baselan, before name reification.
 
-This is a snapshot from the scan; the counts are not updated. Rows struck through are imported now (event references and perform specialization/redefinition, referenced asserts and packages inside bodies: commits `ad1b93117`, `68891f294`); their rejection tests were removed and positive import tests cover them.
+This is a snapshot from the scan; the counts are not updated. Rows struck through are imported now (event references and perform specialization/redefinition, referenced asserts and packages inside bodies: commits `ad1b93117`, `68891f294`; reference subsetting on usages and qualified names in feature chains: commit `c25f65cee`); their rejection tests were removed and positive import tests cover them.
 
 | Importer diagnostic | Files | Example |
 |---|---:|---|
@@ -12,7 +12,7 @@ This is a snapshot from the scan; the counts are not updated. Rows struck throug
 | ~~event usage referencing an occurrence~~ (imported since this scan) | 9 | `14c-Language Extensions.sysml` |
 | succession member | 9 | `17a-Sequence-Modeling.sysml` |
 | end usage with prefix metadata | 4 | `MedicalDeviceFailure.sysml` |
-| reference subsetting / crossing on usage | 4 | `ProductSelection_UnownedEnds.sysml` |
+| ~~reference subsetting / crossing on usage~~ (imported since this scan) | 4 | `ProductSelection_UnownedEnds.sysml` |
 | anonymous item usage | 3 | `Action Shorthand Example.sysml` |
 | ~~assert of a referenced constraint~~ (imported since this scan) | 3 | `ConstraintTest.sysml` |
 | ~~specialization on perform reference~~ (imported since this scan) | 3 | `12b-Allocation-1.sysml` |
@@ -27,7 +27,7 @@ This is a snapshot from the scan; the counts are not updated. Rows struck throug
 | non-attribute usage in interface body | 1 | `2a-Parts Interconnection.sysml` |
 | ~~package inside definition or usage body~~ (imported since this scan) | 1 | `PartTest.sysml` |
 | prefix metadata on requirement constraint | 1 | `RequirementMetadataExample.sysml` |
-| qualified name in feature chain | 1 | `FeaturePathTest.sysml` |
+| ~~qualified name in feature chain~~ (imported since this scan) | 1 | `FeaturePathTest.sysml` |
 | specialization on requirement constraint reference | 1 | `RequirementTest.sysml` |
 | specialization on verified requirement reference | 1 | `9-Verification-simplified.sysml` |
 | specialization part on render member | 1 | `ViewTest.sysml` |

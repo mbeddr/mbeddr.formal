@@ -18,6 +18,7 @@
     <use id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers" version="0" />
     <use id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem" version="5" />
     <use id="de1ad86d-6e50-4a02-b306-d4d17f64c375" name="jetbrains.mps.console.base" version="0" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
   </languages>
   <imports>
     <import index="71r6" ref="r:a5a86a9b-5fa8-46e7-b53b-43778292c2a9(com.symo.sysmlv2.baselan.importer.reifier)" />
@@ -637,6 +638,12 @@
         <child id="1199569916463" name="body" index="1bW5cS" />
       </concept>
       <concept id="8992394414545679616" name="jetbrains.mps.baseLanguage.closures.structure.ClosureVarType" flags="ig" index="3VYd8j" />
+    </language>
+    <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
+      <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers">
       <concept id="1205752633985" name="jetbrains.mps.baseLanguage.classifiers.structure.ThisClassifierExpression" flags="nn" index="2WthIp">
@@ -7684,6 +7691,211 @@
       </node>
       <node concept="3Tm1VV" id="7Ay_afpczPu" role="1B3o_S" />
       <node concept="3cqZAl" id="7Ay_afpczPv" role="3clF45" />
+    </node>
+    <node concept="2YIFZL" id="5yvYm01ObtB" role="jymVt">
+      <property role="TrG5h" value="assertRejected" />
+      <node concept="37vLTG" id="5yvYm01ObtC" role="3clF46">
+        <property role="TrG5h" value="content" />
+        <node concept="3uibUv" id="5yvYm01ObtD" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5yvYm01ObtE" role="3clF46">
+        <property role="TrG5h" value="expectedMessage" />
+        <node concept="3uibUv" id="5yvYm01ObtF" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5yvYm01ObtG" role="3clF47">
+        <node concept="3cpWs8" id="5yvYm01ObtI" role="3cqZAp">
+          <node concept="3cpWsn" id="5yvYm01ObtH" role="3cpWs9">
+            <property role="TrG5h" value="tmp" />
+            <node concept="H_c77" id="5yvYm01ON4q" role="1tU5fm" />
+            <node concept="2OqwBi" id="5yvYm01OdWy" role="33vP2m">
+              <node concept="2YIFZM" id="5yvYm01OdSP" role="2Oq$k0">
+                <ref role="1Pybhc" to="tqvn:~TemporaryModels" resolve="TemporaryModels" />
+                <ref role="37wK5l" to="tqvn:~TemporaryModels.getInstance()" resolve="getInstance" />
+              </node>
+              <node concept="liA8E" id="5yvYm01OdWz" role="2OqNvi">
+                <ref role="37wK5l" to="tqvn:~TemporaryModels.createEditable(boolean,jetbrains.mps.smodel.tempmodel.TempModuleOptions)" resolve="createEditable" />
+                <node concept="3clFbT" id="5yvYm01OdW$" role="37wK5m" />
+                <node concept="2YIFZM" id="5yvYm01OdW_" role="37wK5m">
+                  <ref role="1Pybhc" to="tqvn:~TempModuleOptions" resolve="TempModuleOptions" />
+                  <ref role="37wK5l" to="tqvn:~TempModuleOptions.forDefaultModule()" resolve="forDefaultModule" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="5yvYm01Obuf" role="3cqZAp">
+          <node concept="3uVAMA" id="5yvYm01Obug" role="1zxBo5">
+            <node concept="3clFbS" id="5yvYm01Obua" role="1zc67A">
+              <node concept="3vlDli" id="5yvYm01ON5a" role="3cqZAp">
+                <node concept="37vLTw" id="5yvYm01ON5b" role="3tpDZB">
+                  <ref role="3cqZAo" node="5yvYm01ObtE" resolve="expectedMessage" />
+                </node>
+                <node concept="2OqwBi" id="5yvYm01ON5c" role="3tpDZA">
+                  <node concept="37vLTw" id="5yvYm01ON5d" role="2Oq$k0">
+                    <ref role="3cqZAo" node="5yvYm01Obu6" resolve="e" />
+                  </node>
+                  <node concept="liA8E" id="5yvYm01ON5e" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="XOnhg" id="5yvYm01Obu6" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="5yvYm01Obu8" role="1tU5fm">
+                <node concept="3uibUv" id="5yvYm01Obu7" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="5yvYm01Obuh" role="1zxBo6">
+            <node concept="3clFbS" id="5yvYm01Obu1" role="1wplMD">
+              <node concept="3clFbF" id="5yvYm01Obu2" role="3cqZAp">
+                <node concept="2OqwBi" id="5yvYm01OdXy" role="3clFbG">
+                  <node concept="2YIFZM" id="5yvYm01OdVd" role="2Oq$k0">
+                    <ref role="1Pybhc" to="tqvn:~TemporaryModels" resolve="TemporaryModels" />
+                    <ref role="37wK5l" to="tqvn:~TemporaryModels.getInstance()" resolve="getInstance" />
+                  </node>
+                  <node concept="liA8E" id="5yvYm01OdXz" role="2OqNvi">
+                    <ref role="37wK5l" to="tqvn:~TemporaryModels.dispose(org.jetbrains.mps.openapi.model.SModel)" resolve="dispose" />
+                    <node concept="37vLTw" id="5yvYm01OdX$" role="37wK5m">
+                      <ref role="3cqZAo" node="5yvYm01ObtH" resolve="tmp" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="5yvYm01ObtP" role="1zxBo7">
+            <node concept="3clFbF" id="5yvYm01ObtQ" role="3cqZAp">
+              <node concept="2YIFZM" id="5yvYm01OdVL" role="3clFbG">
+                <ref role="1Pybhc" to="uj5z:5PDtixSTyh2" resolve="SysMLv2Importer" />
+                <ref role="37wK5l" to="uj5z:5PDtixSTyh4" resolve="importTextAndAddRootToModel" />
+                <node concept="37vLTw" id="5yvYm01OdVM" role="37wK5m">
+                  <ref role="3cqZAo" node="5yvYm01ObtC" resolve="content" />
+                </node>
+                <node concept="Xl_RD" id="5yvYm01OdVN" role="37wK5m">
+                  <property role="Xl_RC" value="Rejected" />
+                </node>
+                <node concept="37vLTw" id="5yvYm01OdVO" role="37wK5m">
+                  <ref role="3cqZAo" node="5yvYm01ObtH" resolve="tmp" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="5yvYm021y_g" role="3cqZAp">
+              <node concept="2YIFZM" id="5yvYm021y_h" role="3clFbG">
+                <ref role="1Pybhc" to="71r6:6L2zd1tpQ6b" resolve="FastReifier" />
+                <ref role="37wK5l" to="71r6:7hLrEcx23" resolve="reify" />
+                <node concept="37vLTw" id="5yvYm021y_i" role="37wK5m">
+                  <ref role="3cqZAo" node="5yvYm01ObtH" resolve="tmp" />
+                </node>
+              </node>
+            </node>
+            <node concept="3xETmq" id="5yvYm01ON4r" role="3cqZAp">
+              <node concept="3_1$Yv" id="5yvYm01ON4s" role="3_9lra">
+                <node concept="3cpWs3" id="5yvYm01ON4t" role="3_1BAH">
+                  <node concept="Xl_RD" id="5yvYm01ON4u" role="3uHU7B">
+                    <property role="Xl_RC" value="expected rejection: " />
+                  </node>
+                  <node concept="37vLTw" id="5yvYm01ON4v" role="3uHU7w">
+                    <ref role="3cqZAo" node="5yvYm01ObtE" resolve="expectedMessage" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="5yvYm01Obui" role="1B3o_S" />
+      <node concept="3cqZAl" id="5yvYm01Obuj" role="3clF45" />
+      <node concept="P$JXv" id="5yvYm01Obuk" role="lGtFl">
+        <node concept="1PaTwC" id="5yvYm01Obul" role="1Vez_I">
+          <node concept="3oM_SD" id="5yvYm01Obum" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="5yvYm01Obun" role="1Vez_I">
+          <node concept="3oM_SD" id="5yvYm01Obuo" role="1PaTwD">
+            <property role="3oM_SC" value="Asserts" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obup" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obuq" role="1PaTwD">
+            <property role="3oM_SC" value="importing" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm022NA6" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm022NA7" role="1PaTwD">
+            <property role="3oM_SC" value="reifying" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obur" role="1PaTwD">
+            <property role="3oM_SC" value="content" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obus" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obut" role="1PaTwD">
+            <property role="3oM_SC" value="rejected" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obuu" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obuv" role="1PaTwD">
+            <property role="3oM_SC" value="exactly" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obuw" role="1PaTwD">
+            <property role="3oM_SC" value="expectedMessage." />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="5yvYm01Obux" role="1Vez_I">
+          <node concept="3oM_SD" id="5yvYm01Obuy" role="1PaTwD">
+            <property role="3oM_SC" value="Call" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obuz" role="1PaTwD">
+            <property role="3oM_SC" value="inside" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obu$" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01Obu_" role="1PaTwD">
+            <property role="3oM_SC" value="command" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuA" role="1PaTwD">
+            <property role="3oM_SC" value="(accessMode=command)." />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuB" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuC" role="1PaTwD">
+            <property role="3oM_SC" value="temporary" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuD" role="1PaTwD">
+            <property role="3oM_SC" value="model" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuE" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuF" role="1PaTwD">
+            <property role="3oM_SC" value="disposed" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuG" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuH" role="1PaTwD">
+            <property role="3oM_SC" value="every" />
+          </node>
+          <node concept="3oM_SD" id="5yvYm01ObuI" role="1PaTwD">
+            <property role="3oM_SC" value="case." />
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="1lH9Xt" id="3PUPjB2qhEE">
@@ -23825,66 +24037,15 @@
       <property role="TrG5h" value="testMatrixCase18" />
       <node concept="3cqZAl" id="6jpO12DnwDb" role="3clF45" />
       <node concept="3clFbS" id="6jpO12DnwDc" role="3clF47">
-        <node concept="3J1_TO" id="6jpO12DnwDd" role="3cqZAp">
-          <node concept="3clFbS" id="6jpO12DnwDf" role="1zxBo7">
-            <node concept="3cpWs8" id="6jpO12DnwDg" role="3cqZAp">
-              <node concept="3cpWsn" id="6jpO12DnwDj" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="6jpO12DnwDl" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6jpO12DnwDm" role="37wK5m">
-                    <property role="Xl_RC" value="package P { part def D { end derived x : D; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="6jpO12DnwDn" role="37wK5m">
-                    <property role="Xl_RC" value="MatrixCase18" />
-                  </node>
-                  <node concept="1jxXqW" id="6jpO12DnwDo" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6jpO12DnwDp" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnS5" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnS6" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnS7" role="37wK5m">
+              <property role="Xl_RC" value="package P { part def D { end derived x : D; } }" />
             </node>
-            <node concept="3xETmq" id="6jpO12EyaL_" role="3cqZAp">
-              <node concept="3_1$Yv" id="6jpO12EyaLA" role="3_9lra">
-                <node concept="Xl_RD" id="6jpO12EyaLB" role="3_1BAH">
-                  <property role="Xl_RC" value="MatrixCase18 expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6jpO12DnwDq" role="3cqZAp">
-              <node concept="2YIFZM" id="6jpO12DnwDs" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6jpO12DnwDt" role="37wK5m">
-                  <ref role="3cqZAo" node="6jpO12DnwDj" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6jpO12DnwDu" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6jpO12DnwDv" role="1zxBo5">
-            <node concept="XOnhg" id="6jpO12DnwDz" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="6jpO12DnwD_" role="1tU5fm">
-                <node concept="3uibUv" id="6jpO12DnwDB" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6jpO12DnwDC" role="1zc67A">
-              <node concept="3vlDli" id="6jpO12DnwDD" role="3cqZAp">
-                <node concept="Xl_RD" id="6jpO12DnwDG" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: modifier on end feature usage" />
-                </node>
-                <node concept="2OqwBi" id="6jpO12DnwDH" role="3tpDZA">
-                  <node concept="37vLTw" id="6jpO12DnwDK" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6jpO12DnwDz" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6jpO12DnwDL" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnS8" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: modifier on end feature usage" />
             </node>
           </node>
         </node>
@@ -23894,66 +24055,15 @@
       <property role="TrG5h" value="testMatrixCase33" />
       <node concept="3cqZAl" id="4mJZS3nnz3v" role="3clF45" />
       <node concept="3clFbS" id="4mJZS3nnz3w" role="3clF47">
-        <node concept="3J1_TO" id="4mJZS3nnz3x" role="3cqZAp">
-          <node concept="3clFbS" id="4mJZS3nnz3z" role="1zxBo7">
-            <node concept="3cpWs8" id="4mJZS3nnz3$" role="3cqZAp">
-              <node concept="3cpWsn" id="4mJZS3nnz3B" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="4mJZS3nnz3D" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="4mJZS3nnz3E" role="37wK5m">
-                    <property role="Xl_RC" value="package P { part def D { derived abstract action a; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="4mJZS3nnz3F" role="37wK5m">
-                    <property role="Xl_RC" value="MatrixCase33" />
-                  </node>
-                  <node concept="1jxXqW" id="4mJZS3nnz3G" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="4mJZS3nnz3H" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnSG" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnSH" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnSI" role="37wK5m">
+              <property role="Xl_RC" value="package P { part def D { derived abstract action a; } }" />
             </node>
-            <node concept="3xETmq" id="4mJZS3nnz3I" role="3cqZAp">
-              <node concept="3_1$Yv" id="4mJZS3nnz3J" role="3_9lra">
-                <node concept="Xl_RD" id="4mJZS3nnz3K" role="3_1BAH">
-                  <property role="Xl_RC" value="MatrixCase33 expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="4mJZS3nnz3L" role="3cqZAp">
-              <node concept="2YIFZM" id="4mJZS3nnz3N" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="4mJZS3nnz3O" role="37wK5m">
-                  <ref role="3cqZAo" node="4mJZS3nnz3B" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="4mJZS3nnz3P" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="4mJZS3nnz3Q" role="1zxBo5">
-            <node concept="XOnhg" id="4mJZS3nnz3U" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="4mJZS3nnz3W" role="1tU5fm">
-                <node concept="3uibUv" id="4mJZS3nnz3Y" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="4mJZS3nnz3Z" role="1zc67A">
-              <node concept="3vlDli" id="4mJZS3nnz40" role="3cqZAp">
-                <node concept="Xl_RD" id="4mJZS3nnz43" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
-                </node>
-                <node concept="2OqwBi" id="4mJZS3nnz44" role="3tpDZA">
-                  <node concept="37vLTw" id="4mJZS3nnz47" role="2Oq$k0">
-                    <ref role="3cqZAo" node="4mJZS3nnz3U" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="4mJZS3nnz48" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnSJ" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
             </node>
           </node>
         </node>
@@ -23963,66 +24073,15 @@
       <property role="TrG5h" value="testMatrixCase34" />
       <node concept="3cqZAl" id="4mJZS3nnz5F" role="3clF45" />
       <node concept="3clFbS" id="4mJZS3nnz5G" role="3clF47">
-        <node concept="3J1_TO" id="4mJZS3nnz5H" role="3cqZAp">
-          <node concept="3clFbS" id="4mJZS3nnz5J" role="1zxBo7">
-            <node concept="3cpWs8" id="4mJZS3nnz5K" role="3cqZAp">
-              <node concept="3cpWsn" id="4mJZS3nnz5N" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="4mJZS3nnz5P" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="4mJZS3nnz5Q" role="37wK5m">
-                    <property role="Xl_RC" value="package P { part def D { part a; part b; variation part v { variant a ::&gt; b; } } }" />
-                  </node>
-                  <node concept="Xl_RD" id="4mJZS3nnz5R" role="37wK5m">
-                    <property role="Xl_RC" value="MatrixCase34" />
-                  </node>
-                  <node concept="1jxXqW" id="4mJZS3nnz5S" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="4mJZS3nnz5T" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnTj" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnTk" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnTl" role="37wK5m">
+              <property role="Xl_RC" value="package P { part def D { part a; part b; variation part v { variant a ::&gt; b; } } }" />
             </node>
-            <node concept="3xETmq" id="4mJZS3nnz5U" role="3cqZAp">
-              <node concept="3_1$Yv" id="4mJZS3nnz5V" role="3_9lra">
-                <node concept="Xl_RD" id="4mJZS3nnz5W" role="3_1BAH">
-                  <property role="Xl_RC" value="MatrixCase34 expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="4mJZS3nnz5X" role="3cqZAp">
-              <node concept="2YIFZM" id="4mJZS3nnz5Z" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="4mJZS3nnz60" role="37wK5m">
-                  <ref role="3cqZAo" node="4mJZS3nnz5N" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="4mJZS3nnz61" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="4mJZS3nnz62" role="1zxBo5">
-            <node concept="XOnhg" id="4mJZS3nnz66" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="4mJZS3nnz68" role="1tU5fm">
-                <node concept="3uibUv" id="4mJZS3nnz6a" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="4mJZS3nnz6b" role="1zc67A">
-              <node concept="3vlDli" id="4mJZS3nnz6c" role="3cqZAp">
-                <node concept="Xl_RD" id="4mJZS3nnz6f" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: reference subsetting / crossing on variant reference" />
-                </node>
-                <node concept="2OqwBi" id="4mJZS3nnz6g" role="3tpDZA">
-                  <node concept="37vLTw" id="4mJZS3nnz6j" role="2Oq$k0">
-                    <ref role="3cqZAo" node="4mJZS3nnz66" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="4mJZS3nnz6k" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnTm" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: reference subsetting / crossing on variant reference" />
             </node>
           </node>
         </node>
@@ -24032,66 +24091,15 @@
       <property role="TrG5h" value="testMatrixCase39" />
       <node concept="3cqZAl" id="6ohPCNZxSfe" role="3clF45" />
       <node concept="3clFbS" id="6ohPCNZxSff" role="3clF47">
-        <node concept="3J1_TO" id="6ohPCNZxSfg" role="3cqZAp">
-          <node concept="3clFbS" id="6ohPCNZxSfi" role="1zxBo7">
-            <node concept="3cpWs8" id="6ohPCNZxSfj" role="3cqZAp">
-              <node concept="3cpWsn" id="6ohPCNZxSfm" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="6ohPCNZxSfo" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6ohPCNZxSfp" role="37wK5m">
-                    <property role="Xl_RC" value="package P { part def D { derived abstract connection c connect a to b; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="6ohPCNZxSfq" role="37wK5m">
-                    <property role="Xl_RC" value="MatrixCase39" />
-                  </node>
-                  <node concept="1jxXqW" id="6ohPCNZxSfr" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6ohPCNZxSfs" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnU$" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnU_" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnUA" role="37wK5m">
+              <property role="Xl_RC" value="package P { part def D { derived abstract connection c connect a to b; } }" />
             </node>
-            <node concept="3xETmq" id="6ohPCNZxSft" role="3cqZAp">
-              <node concept="3_1$Yv" id="6ohPCNZxSfu" role="3_9lra">
-                <node concept="Xl_RD" id="6ohPCNZxSfv" role="3_1BAH">
-                  <property role="Xl_RC" value="MatrixCase39 expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6ohPCNZxSfw" role="3cqZAp">
-              <node concept="2YIFZM" id="6ohPCNZxSfy" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6ohPCNZxSfz" role="37wK5m">
-                  <ref role="3cqZAo" node="6ohPCNZxSfm" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6ohPCNZxSf$" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6ohPCNZxSf_" role="1zxBo5">
-            <node concept="XOnhg" id="6ohPCNZxSfD" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="6ohPCNZxSfF" role="1tU5fm">
-                <node concept="3uibUv" id="6ohPCNZxSfH" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6ohPCNZxSfI" role="1zc67A">
-              <node concept="3vlDli" id="6ohPCNZxSfJ" role="3cqZAp">
-                <node concept="Xl_RD" id="6ohPCNZxSfM" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
-                </node>
-                <node concept="2OqwBi" id="6ohPCNZxSfN" role="3tpDZA">
-                  <node concept="37vLTw" id="6ohPCNZxSfQ" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6ohPCNZxSfD" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6ohPCNZxSfR" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnUB" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
             </node>
           </node>
         </node>
@@ -24101,70 +24109,15 @@
       <property role="TrG5h" value="testAliasBodyWithDefinitionIsSyntaxError" />
       <node concept="3cqZAl" id="6ohPCO11nL9" role="3clF45" />
       <node concept="3clFbS" id="6ohPCO11nLa" role="3clF47">
-        <node concept="3J1_TO" id="6ohPCO11nLb" role="3cqZAp">
-          <node concept="3clFbS" id="6ohPCO11nLd" role="1zxBo7">
-            <node concept="3cpWs8" id="6ohPCO11nLe" role="3cqZAp">
-              <node concept="3cpWsn" id="6ohPCO11nLh" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <property role="OYnhT" value="local variable" />
-                <property role="2Lvdk3" value="tmp" />
-                <node concept="2YIFZM" id="6ohPCO11nLj" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6ohPCO11nLk" role="37wK5m">
-                    <property role="Xl_RC" value="package P { alias X for Y { part def Z; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="6ohPCO11nLl" role="37wK5m">
-                    <property role="Xl_RC" value="AliasBody" />
-                  </node>
-                  <node concept="1jxXqW" id="6ohPCO11nLm" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6ohPCO11nLn" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnVb" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnVc" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnVd" role="37wK5m">
+              <property role="Xl_RC" value="package P { alias X for Y { part def Z; } }" />
             </node>
-            <node concept="3xETmq" id="6ohPCO11nLo" role="3cqZAp">
-              <node concept="3_1$Yv" id="6ohPCO11nLp" role="3_9lra">
-                <node concept="Xl_RD" id="6ohPCO11nLq" role="3_1BAH">
-                  <property role="Xl_RC" value="AliasBody expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6ohPCO11nLr" role="3cqZAp">
-              <node concept="2YIFZM" id="6ohPCO11nLt" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6ohPCO11nLu" role="37wK5m">
-                  <ref role="3cqZAo" node="6ohPCO11nLh" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6ohPCO11nLv" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6ohPCO11nLw" role="1zxBo5">
-            <node concept="XOnhg" id="6ohPCO11nL$" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <property role="OYnhT" value="local variable" />
-              <property role="2Lvdk3" value="e" />
-              <node concept="nSUau" id="6ohPCO11nLA" role="1tU5fm">
-                <node concept="3uibUv" id="6ohPCO11nLC" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6ohPCO11nLD" role="1zc67A">
-              <node concept="3vlDli" id="6ohPCO11nLE" role="3cqZAp">
-                <node concept="Xl_RD" id="6ohPCO11nLH" role="3tpDZB">
-                  <property role="Xl_RC" value="SysML v2 syntax errors while importing AliasBody" />
-                </node>
-                <node concept="2OqwBi" id="6ohPCO11nLI" role="3tpDZA">
-                  <node concept="37vLTw" id="6ohPCO11nLL" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6ohPCO11nL$" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6ohPCO11nLM" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnVe" role="37wK5m">
+              <property role="Xl_RC" value="SysML v2 syntax errors while importing Rejected" />
             </node>
           </node>
         </node>
@@ -24174,66 +24127,15 @@
       <property role="TrG5h" value="testSecondReferenceSubsettingRejected" />
       <node concept="3cqZAl" id="1AFN7wnnfCp" role="3clF45" />
       <node concept="3clFbS" id="1AFN7wnnfCq" role="3clF47">
-        <node concept="3J1_TO" id="1AFN7wnnfCr" role="3cqZAp">
-          <node concept="3clFbS" id="1AFN7wnnfCs" role="1zxBo7">
-            <node concept="3cpWs8" id="1AFN7wnnfCt" role="3cqZAp">
-              <node concept="3cpWsn" id="1AFN7wnnfCu" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="1AFN7wnnfCv" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="1AFN7wnnfCw" role="37wK5m">
-                    <property role="Xl_RC" value="package P { part def Q { action a; action b; perform action doIt ::&gt; a ::&gt; b; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="1AFN7wnnfCx" role="37wK5m">
-                    <property role="Xl_RC" value="SecondReferenceSubsetting" />
-                  </node>
-                  <node concept="1jxXqW" id="1AFN7wnnfCy" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="1AFN7wnnfCz" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnVM" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnVN" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnVO" role="37wK5m">
+              <property role="Xl_RC" value="package P { part def Q { action a; action b; perform action doIt ::&gt; a ::&gt; b; } }" />
             </node>
-            <node concept="3xETmq" id="1AFN7wnnfC$" role="3cqZAp">
-              <node concept="3_1$Yv" id="1AFN7wnnfC_" role="3_9lra">
-                <node concept="Xl_RD" id="1AFN7wnnfCA" role="3_1BAH">
-                  <property role="Xl_RC" value="SecondReferenceSubsetting expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="1AFN7wnnfCB" role="3cqZAp">
-              <node concept="2YIFZM" id="1AFN7wnnfCC" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="1AFN7wnnfCD" role="37wK5m">
-                  <ref role="3cqZAo" node="1AFN7wnnfCu" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="1AFN7wnnfCE" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="1AFN7wnnfCF" role="1zxBo5">
-            <node concept="XOnhg" id="1AFN7wnnfCG" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="1AFN7wnnfCH" role="1tU5fm">
-                <node concept="3uibUv" id="1AFN7wnnfCI" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="1AFN7wnnfCJ" role="1zc67A">
-              <node concept="3vlDli" id="1AFN7wnnfCK" role="3cqZAp">
-                <node concept="Xl_RD" id="1AFN7wnnfCL" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: more than one reference subsetting (::&gt;) on one feature" />
-                </node>
-                <node concept="2OqwBi" id="1AFN7wnnfCM" role="3tpDZA">
-                  <node concept="37vLTw" id="1AFN7wnnfCN" role="2Oq$k0">
-                    <ref role="3cqZAo" node="1AFN7wnnfCG" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="1AFN7wnnfCO" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnVP" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: more than one reference subsetting (::&gt;) on one feature" />
             </node>
           </node>
         </node>
@@ -24243,70 +24145,15 @@
       <property role="TrG5h" value="testDerivedReferenceUsageRejected" />
       <node concept="3cqZAl" id="fNDJb7F8G7" role="3clF45" />
       <node concept="3clFbS" id="fNDJb7F8G8" role="3clF47">
-        <node concept="3J1_TO" id="fNDJb7F8G9" role="3cqZAp">
-          <node concept="3clFbS" id="fNDJb7F8Gb" role="1zxBo7">
-            <node concept="3cpWs8" id="fNDJb7F8Gc" role="3cqZAp">
-              <node concept="3cpWsn" id="fNDJb7F8Gf" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <property role="OYnhT" value="local variable" />
-                <property role="2Lvdk3" value="tmp" />
-                <node concept="2YIFZM" id="fNDJb7F8Gh" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="fNDJb7F8Gi" role="37wK5m">
-                    <property role="Xl_RC" value="package P { part def D { derived ref x : D; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="fNDJb7F8Gj" role="37wK5m">
-                    <property role="Xl_RC" value="DerivedReferenceUsage" />
-                  </node>
-                  <node concept="1jxXqW" id="fNDJb7F8Gk" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="fNDJb7F8Gl" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnX3" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnX4" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnX5" role="37wK5m">
+              <property role="Xl_RC" value="package P { part def D { derived ref x : D; } }" />
             </node>
-            <node concept="3xETmq" id="fNDJb7F8Gm" role="3cqZAp">
-              <node concept="3_1$Yv" id="fNDJb7F8Gn" role="3_9lra">
-                <node concept="Xl_RD" id="fNDJb7F8Go" role="3_1BAH">
-                  <property role="Xl_RC" value="DerivedReferenceUsage expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="fNDJb7F8Gp" role="3cqZAp">
-              <node concept="2YIFZM" id="fNDJb7F8Gr" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="fNDJb7F8Gs" role="37wK5m">
-                  <ref role="3cqZAo" node="fNDJb7F8Gf" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="fNDJb7F8Gt" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="fNDJb7F8Gu" role="1zxBo5">
-            <node concept="XOnhg" id="fNDJb7F8Gy" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <property role="OYnhT" value="local variable" />
-              <property role="2Lvdk3" value="e" />
-              <node concept="nSUau" id="fNDJb7F8G$" role="1tU5fm">
-                <node concept="3uibUv" id="fNDJb7F8GA" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="fNDJb7F8GB" role="1zc67A">
-              <node concept="3vlDli" id="fNDJb7F8GC" role="3cqZAp">
-                <node concept="Xl_RD" id="fNDJb7F8GF" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
-                </node>
-                <node concept="2OqwBi" id="fNDJb7F8GG" role="3tpDZA">
-                  <node concept="37vLTw" id="fNDJb7F8GJ" role="2Oq$k0">
-                    <ref role="3cqZAo" node="fNDJb7F8Gy" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="fNDJb7F8GK" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnX6" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
             </node>
           </node>
         </node>
@@ -24316,66 +24163,15 @@
       <property role="TrG5h" value="testValueOnBehaviorUsageRejected" />
       <node concept="3cqZAl" id="5wFVtxydXqs" role="3clF45" />
       <node concept="3clFbS" id="5wFVtxydXqt" role="3clF47">
-        <node concept="3J1_TO" id="5wFVtxydXqu" role="3cqZAp">
-          <node concept="3clFbS" id="5wFVtxydXqw" role="1zxBo7">
-            <node concept="3cpWs8" id="5wFVtxydXqx" role="3cqZAp">
-              <node concept="3cpWsn" id="5wFVtxydXq$" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="5wFVtxydXqA" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="5wFVtxydXqB" role="37wK5m">
-                    <property role="Xl_RC" value="package P { state s = 1; }" />
-                  </node>
-                  <node concept="Xl_RD" id="5wFVtxydXqC" role="37wK5m">
-                    <property role="Xl_RC" value="BehaviorUsageValue" />
-                  </node>
-                  <node concept="1jxXqW" id="5wFVtxydXqD" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="5wFVtxydXqE" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnXE" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnXF" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnXG" role="37wK5m">
+              <property role="Xl_RC" value="package P { state s = 1; }" />
             </node>
-            <node concept="3xETmq" id="5wFVtxydXqF" role="3cqZAp">
-              <node concept="3_1$Yv" id="5wFVtxydXqG" role="3_9lra">
-                <node concept="Xl_RD" id="5wFVtxydXqH" role="3_1BAH">
-                  <property role="Xl_RC" value="BehaviorUsageValue expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="5wFVtxydXqI" role="3cqZAp">
-              <node concept="2YIFZM" id="5wFVtxydXqK" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="5wFVtxydXqL" role="37wK5m">
-                  <ref role="3cqZAo" node="5wFVtxydXq$" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="5wFVtxydXqM" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="5wFVtxydXqN" role="1zxBo5">
-            <node concept="XOnhg" id="5wFVtxydXqR" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="5wFVtxydXqT" role="1tU5fm">
-                <node concept="3uibUv" id="5wFVtxydXqV" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="5wFVtxydXqW" role="1zc67A">
-              <node concept="3vlDli" id="5wFVtxydXqX" role="3cqZAp">
-                <node concept="Xl_RD" id="5wFVtxydXr0" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: value assignment on behavior usage" />
-                </node>
-                <node concept="2OqwBi" id="5wFVtxydXr1" role="3tpDZA">
-                  <node concept="37vLTw" id="5wFVtxydXr4" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5wFVtxydXqR" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="5wFVtxydXr5" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnXH" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: value assignment on behavior usage" />
             </node>
           </node>
         </node>
@@ -24385,66 +24181,15 @@
       <property role="TrG5h" value="testRequirementStakeholderRejected" />
       <node concept="3cqZAl" id="5wFVtxydXv4" role="3clF45" />
       <node concept="3clFbS" id="5wFVtxydXv5" role="3clF47">
-        <node concept="3J1_TO" id="5wFVtxydXv6" role="3cqZAp">
-          <node concept="3clFbS" id="5wFVtxydXv8" role="1zxBo7">
-            <node concept="3cpWs8" id="5wFVtxydXv9" role="3cqZAp">
-              <node concept="3cpWsn" id="5wFVtxydXvc" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="5wFVtxydXve" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="5wFVtxydXvf" role="37wK5m">
-                    <property role="Xl_RC" value="package P { requirement r { stakeholder #M s; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="5wFVtxydXvg" role="37wK5m">
-                    <property role="Xl_RC" value="RequirementStakeholder" />
-                  </node>
-                  <node concept="1jxXqW" id="5wFVtxydXvh" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="5wFVtxydXvi" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnYh" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnYi" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnYj" role="37wK5m">
+              <property role="Xl_RC" value="package P { requirement r { stakeholder #M s; } }" />
             </node>
-            <node concept="3xETmq" id="5wFVtxydXvj" role="3cqZAp">
-              <node concept="3_1$Yv" id="5wFVtxydXvk" role="3_9lra">
-                <node concept="Xl_RD" id="5wFVtxydXvl" role="3_1BAH">
-                  <property role="Xl_RC" value="RequirementStakeholder expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="5wFVtxydXvm" role="3cqZAp">
-              <node concept="2YIFZM" id="5wFVtxydXvo" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="5wFVtxydXvp" role="37wK5m">
-                  <ref role="3cqZAo" node="5wFVtxydXvc" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="5wFVtxydXvq" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="5wFVtxydXvr" role="1zxBo5">
-            <node concept="XOnhg" id="5wFVtxydXvv" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="5wFVtxydXvx" role="1tU5fm">
-                <node concept="3uibUv" id="5wFVtxydXvz" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="5wFVtxydXv$" role="1zc67A">
-              <node concept="3vlDli" id="5wFVtxydXv_" role="3cqZAp">
-                <node concept="Xl_RD" id="5wFVtxydXvC" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: prefix metadata on stakeholder" />
-                </node>
-                <node concept="2OqwBi" id="5wFVtxydXvD" role="3tpDZA">
-                  <node concept="37vLTw" id="5wFVtxydXvG" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5wFVtxydXvv" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="5wFVtxydXvH" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnYk" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: prefix metadata on stakeholder" />
             </node>
           </node>
         </node>
@@ -24454,66 +24199,15 @@
       <property role="TrG5h" value="testStateTransitionTriggerValueRejected" />
       <node concept="3cqZAl" id="6jBzJlwGYo3" role="3clF45" />
       <node concept="3clFbS" id="6jBzJlwGYo4" role="3clF47">
-        <node concept="3J1_TO" id="6jBzJlwGYo5" role="3cqZAp">
-          <node concept="3clFbS" id="6jBzJlwGYo7" role="1zxBo7">
-            <node concept="3cpWs8" id="6jBzJlwGYo8" role="3cqZAp">
-              <node concept="3cpWsn" id="6jBzJlwGYob" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="6jBzJlwGYod" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6jBzJlwGYoe" role="37wK5m">
-                    <property role="Xl_RC" value="package P { state def S { transition t first a accept payload : T = 1 then b; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="6jBzJlwGYof" role="37wK5m">
-                    <property role="Xl_RC" value="StateTransitionTrigger" />
-                  </node>
-                  <node concept="1jxXqW" id="6jBzJlwGYog" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6jBzJlwGYoh" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01PnZy" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01PnZz" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01PnZ$" role="37wK5m">
+              <property role="Xl_RC" value="package P { state def S { transition t first a accept payload : T = 1 then b; } }" />
             </node>
-            <node concept="3xETmq" id="6jBzJlwGYoi" role="3cqZAp">
-              <node concept="3_1$Yv" id="6jBzJlwGYoj" role="3_9lra">
-                <node concept="Xl_RD" id="6jBzJlwGYok" role="3_1BAH">
-                  <property role="Xl_RC" value="State transition trigger expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6jBzJlwGYol" role="3cqZAp">
-              <node concept="2YIFZM" id="6jBzJlwGYon" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6jBzJlwGYoo" role="37wK5m">
-                  <ref role="3cqZAo" node="6jBzJlwGYob" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6jBzJlwGYop" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6jBzJlwGYoq" role="1zxBo5">
-            <node concept="XOnhg" id="6jBzJlwGYou" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="6jBzJlwGYow" role="1tU5fm">
-                <node concept="3uibUv" id="6jBzJlwGYoy" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6jBzJlwGYoz" role="1zc67A">
-              <node concept="3vlDli" id="6jBzJlwGYo$" role="3cqZAp">
-                <node concept="Xl_RD" id="6jBzJlwGYoB" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: accept trigger payload form" />
-                </node>
-                <node concept="2OqwBi" id="6jBzJlwGYoC" role="3tpDZA">
-                  <node concept="37vLTw" id="6jBzJlwGYoF" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6jBzJlwGYou" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6jBzJlwGYoG" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01PnZ_" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: accept trigger payload form" />
             </node>
           </node>
         </node>
@@ -24523,66 +24217,15 @@
       <property role="TrG5h" value="testStateTransitionRedefinitionRejected" />
       <node concept="3cqZAl" id="7O9Ql6Ca1gx" role="3clF45" />
       <node concept="3clFbS" id="7O9Ql6Ca1gy" role="3clF47">
-        <node concept="3J1_TO" id="7O9Ql6Ca1gz" role="3cqZAp">
-          <node concept="3clFbS" id="7O9Ql6Ca1g$" role="1zxBo7">
-            <node concept="3cpWs8" id="7O9Ql6Ca1g_" role="3cqZAp">
-              <node concept="3cpWsn" id="7O9Ql6Ca1gA" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="7O9Ql6Ca1gB" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="7O9Ql6Ca1gC" role="37wK5m">
-                    <property role="Xl_RC" value="package P { state def S { transition t :&gt;&gt; original first a then b; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="7O9Ql6Ca1gD" role="37wK5m">
-                    <property role="Xl_RC" value="TransitionRedefinition" />
-                  </node>
-                  <node concept="1jxXqW" id="7O9Ql6Ca1gE" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="7O9Ql6Ca1gF" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01Po09" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01Po0a" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01Po0b" role="37wK5m">
+              <property role="Xl_RC" value="package P { state def S { transition t :&gt;&gt; original first a then b; } }" />
             </node>
-            <node concept="3xETmq" id="7O9Ql6Ca1gG" role="3cqZAp">
-              <node concept="3_1$Yv" id="7O9Ql6Ca1gH" role="3_9lra">
-                <node concept="Xl_RD" id="7O9Ql6Ca1gI" role="3_1BAH">
-                  <property role="Xl_RC" value="Transition redefinition expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="7O9Ql6Ca1gJ" role="3cqZAp">
-              <node concept="2YIFZM" id="7O9Ql6Ca1gK" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="7O9Ql6Ca1gL" role="37wK5m">
-                  <ref role="3cqZAo" node="7O9Ql6Ca1gA" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="7O9Ql6Ca1gM" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="7O9Ql6Ca1gN" role="1zxBo5">
-            <node concept="XOnhg" id="7O9Ql6Ca1gO" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="7O9Ql6Ca1gP" role="1tU5fm">
-                <node concept="3uibUv" id="7O9Ql6Ca1gQ" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="7O9Ql6Ca1gR" role="1zc67A">
-              <node concept="3vlDli" id="7O9Ql6Ca1gS" role="3cqZAp">
-                <node concept="Xl_RD" id="7O9Ql6Ca1gT" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: transition declaration" />
-                </node>
-                <node concept="2OqwBi" id="7O9Ql6Ca1gU" role="3tpDZA">
-                  <node concept="37vLTw" id="7O9Ql6Ca1gV" role="2Oq$k0">
-                    <ref role="3cqZAo" node="7O9Ql6Ca1gO" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="7O9Ql6Ca1gW" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01Po0c" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: transition declaration" />
             </node>
           </node>
         </node>
@@ -24592,66 +24235,15 @@
       <property role="TrG5h" value="testTargetSuccessionBodyInActionDefinitionRejected" />
       <node concept="3cqZAl" id="6jBzJlwGYqn" role="3clF45" />
       <node concept="3clFbS" id="6jBzJlwGYqo" role="3clF47">
-        <node concept="3J1_TO" id="6jBzJlwGYqp" role="3cqZAp">
-          <node concept="3clFbS" id="6jBzJlwGYqr" role="1zxBo7">
-            <node concept="3cpWs8" id="6jBzJlwGYqs" role="3cqZAp">
-              <node concept="3cpWsn" id="6jBzJlwGYqv" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="6jBzJlwGYqx" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6jBzJlwGYqy" role="37wK5m">
-                    <property role="Xl_RC" value="package P { action def A { action a; then b { } } }" />
-                  </node>
-                  <node concept="Xl_RD" id="6jBzJlwGYqz" role="37wK5m">
-                    <property role="Xl_RC" value="ActionSuccession" />
-                  </node>
-                  <node concept="1jxXqW" id="6jBzJlwGYq$" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6jBzJlwGYq_" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01Po0K" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01Po0L" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01Po0M" role="37wK5m">
+              <property role="Xl_RC" value="package P { action def A { action a; then b { } } }" />
             </node>
-            <node concept="3xETmq" id="6jBzJlwGYqA" role="3cqZAp">
-              <node concept="3_1$Yv" id="6jBzJlwGYqB" role="3_9lra">
-                <node concept="Xl_RD" id="6jBzJlwGYqC" role="3_1BAH">
-                  <property role="Xl_RC" value="ActionSuccession expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6jBzJlwGYqD" role="3cqZAp">
-              <node concept="2YIFZM" id="6jBzJlwGYqF" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6jBzJlwGYqG" role="37wK5m">
-                  <ref role="3cqZAo" node="6jBzJlwGYqv" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6jBzJlwGYqH" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6jBzJlwGYqI" role="1zxBo5">
-            <node concept="XOnhg" id="6jBzJlwGYqM" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="6jBzJlwGYqO" role="1tU5fm">
-                <node concept="3uibUv" id="6jBzJlwGYqQ" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6jBzJlwGYqR" role="1zc67A">
-              <node concept="3vlDli" id="6jBzJlwGYqS" role="3cqZAp">
-                <node concept="Xl_RD" id="6jBzJlwGYqV" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: target succession body inside action body" />
-                </node>
-                <node concept="2OqwBi" id="6jBzJlwGYqW" role="3tpDZA">
-                  <node concept="37vLTw" id="6jBzJlwGYqZ" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6jBzJlwGYqM" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6jBzJlwGYr0" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01Po0N" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: target succession body inside action body" />
             </node>
           </node>
         </node>
@@ -24661,66 +24253,15 @@
       <property role="TrG5h" value="testGuardedSuccessionMultiplicityInActionDefinitionRejected" />
       <node concept="3cqZAl" id="6wXJlauLbHn" role="3clF45" />
       <node concept="3clFbS" id="6wXJlauLbHo" role="3clF47">
-        <node concept="3J1_TO" id="6wXJlauLbHp" role="3cqZAp">
-          <node concept="3clFbS" id="6wXJlauLbHq" role="1zxBo7">
-            <node concept="3cpWs8" id="6wXJlauLbHr" role="3cqZAp">
-              <node concept="3cpWsn" id="6wXJlauLbHs" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="6wXJlauLbHt" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6wXJlauLbHu" role="37wK5m">
-                    <property role="Xl_RC" value="package P { action def A { action a; action b; succession s[1] first a if g then b; } }" />
-                  </node>
-                  <node concept="Xl_RD" id="6wXJlauLbHv" role="37wK5m">
-                    <property role="Xl_RC" value="GuardedSuccessionMultiplicity" />
-                  </node>
-                  <node concept="1jxXqW" id="6wXJlauLbHw" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6wXJlauLbHx" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01Po21" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01Po22" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01Po23" role="37wK5m">
+              <property role="Xl_RC" value="package P { action def A { action a; action b; succession s[1] first a if g then b; } }" />
             </node>
-            <node concept="3xETmq" id="6wXJlauLbHy" role="3cqZAp">
-              <node concept="3_1$Yv" id="6wXJlauLbHz" role="3_9lra">
-                <node concept="Xl_RD" id="6wXJlauLbH$" role="3_1BAH">
-                  <property role="Xl_RC" value="Guarded succession with multiplicity expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6wXJlauLbH_" role="3cqZAp">
-              <node concept="2YIFZM" id="6wXJlauLbHA" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6wXJlauLbHB" role="37wK5m">
-                  <ref role="3cqZAo" node="6wXJlauLbHs" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6wXJlauLbHC" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6wXJlauLbHD" role="1zxBo5">
-            <node concept="XOnhg" id="6wXJlauLbHE" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="6wXJlauLbHF" role="1tU5fm">
-                <node concept="3uibUv" id="6wXJlauLbHG" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6wXJlauLbHH" role="1zc67A">
-              <node concept="3vlDli" id="6wXJlauLbHI" role="3cqZAp">
-                <node concept="Xl_RD" id="6wXJlauLbHJ" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: guarded succession declaration inside action body" />
-                </node>
-                <node concept="2OqwBi" id="6wXJlauLbHK" role="3tpDZA">
-                  <node concept="37vLTw" id="6wXJlauLbHL" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6wXJlauLbHE" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6wXJlauLbHM" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01Po24" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: guarded succession declaration inside action body" />
             </node>
           </node>
         </node>
@@ -24730,66 +24271,15 @@
       <property role="TrG5h" value="testDerivedOnStateRejected" />
       <node concept="3cqZAl" id="6jBzJl_Q4Il" role="3clF45" />
       <node concept="3clFbS" id="6jBzJl_Q4Im" role="3clF47">
-        <node concept="3J1_TO" id="6jBzJl_Q4In" role="3cqZAp">
-          <node concept="3clFbS" id="6jBzJl_Q4Ip" role="1zxBo7">
-            <node concept="3cpWs8" id="6jBzJl_Q4Iq" role="3cqZAp">
-              <node concept="3cpWsn" id="6jBzJl_Q4It" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="6jBzJl_Q4Iv" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6jBzJl_Q4Iw" role="37wK5m">
-                    <property role="Xl_RC" value="package P { derived state s; }" />
-                  </node>
-                  <node concept="Xl_RD" id="6jBzJl_Q4Ix" role="37wK5m">
-                    <property role="Xl_RC" value="DerivedState" />
-                  </node>
-                  <node concept="1jxXqW" id="6jBzJl_Q4Iy" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6jBzJl_Q4Iz" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01Po2C" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01Po2D" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01Po2E" role="37wK5m">
+              <property role="Xl_RC" value="package P { derived state s; }" />
             </node>
-            <node concept="3xETmq" id="6jBzJl_Q4I$" role="3cqZAp">
-              <node concept="3_1$Yv" id="6jBzJl_Q4I_" role="3_9lra">
-                <node concept="Xl_RD" id="6jBzJl_Q4IA" role="3_1BAH">
-                  <property role="Xl_RC" value="DerivedState expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6jBzJl_Q4IB" role="3cqZAp">
-              <node concept="2YIFZM" id="6jBzJl_Q4ID" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6jBzJl_Q4IE" role="37wK5m">
-                  <ref role="3cqZAo" node="6jBzJl_Q4It" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6jBzJl_Q4IF" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6jBzJl_Q4IG" role="1zxBo5">
-            <node concept="XOnhg" id="6jBzJl_Q4IK" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="6jBzJl_Q4IM" role="1tU5fm">
-                <node concept="3uibUv" id="6jBzJl_Q4IO" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6jBzJl_Q4IP" role="1zc67A">
-              <node concept="3vlDli" id="6jBzJl_Q4IQ" role="3cqZAp">
-                <node concept="Xl_RD" id="6jBzJl_Q4IT" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
-                </node>
-                <node concept="2OqwBi" id="6jBzJl_Q4IU" role="3tpDZA">
-                  <node concept="37vLTw" id="6jBzJl_Q4IX" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6jBzJl_Q4IK" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6jBzJl_Q4IY" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01Po2F" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: derived usage prefix" />
             </node>
           </node>
         </node>
@@ -24799,66 +24289,15 @@
       <property role="TrG5h" value="testConstantOnStateRejected" />
       <node concept="3cqZAl" id="6jBzJl_Q4KD" role="3clF45" />
       <node concept="3clFbS" id="6jBzJl_Q4KE" role="3clF47">
-        <node concept="3J1_TO" id="6jBzJl_Q4KF" role="3cqZAp">
-          <node concept="3clFbS" id="6jBzJl_Q4KH" role="1zxBo7">
-            <node concept="3cpWs8" id="6jBzJl_Q4KI" role="3cqZAp">
-              <node concept="3cpWsn" id="6jBzJl_Q4KL" role="3cpWs9">
-                <property role="TrG5h" value="tmp" />
-                <node concept="2YIFZM" id="6jBzJl_Q4KN" role="33vP2m">
-                  <ref role="37wK5l" node="3PUPjB2n9DB" resolve="parseFileIntoModel" />
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <node concept="Xl_RD" id="6jBzJl_Q4KO" role="37wK5m">
-                    <property role="Xl_RC" value="package P { constant state s; }" />
-                  </node>
-                  <node concept="Xl_RD" id="6jBzJl_Q4KP" role="37wK5m">
-                    <property role="Xl_RC" value="ConstantState" />
-                  </node>
-                  <node concept="1jxXqW" id="6jBzJl_Q4KQ" role="37wK5m" />
-                </node>
-                <node concept="H_c77" id="6jBzJl_Q4KR" role="1tU5fm" />
-              </node>
+        <node concept="3clFbF" id="5yvYm01Po3f" role="3cqZAp">
+          <node concept="2YIFZM" id="5yvYm01Po3g" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="5yvYm01Po3h" role="37wK5m">
+              <property role="Xl_RC" value="package P { constant state s; }" />
             </node>
-            <node concept="3xETmq" id="6jBzJl_Q4KS" role="3cqZAp">
-              <node concept="3_1$Yv" id="6jBzJl_Q4KT" role="3_9lra">
-                <node concept="Xl_RD" id="6jBzJl_Q4KU" role="3_1BAH">
-                  <property role="Xl_RC" value="ConstantState expected rejection" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbF" id="6jBzJl_Q4KV" role="3cqZAp">
-              <node concept="2YIFZM" id="6jBzJl_Q4KX" role="3clFbG">
-                <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
-                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                <node concept="37vLTw" id="6jBzJl_Q4KY" role="37wK5m">
-                  <ref role="3cqZAo" node="6jBzJl_Q4KL" resolve="tmp" />
-                </node>
-                <node concept="1jxXqW" id="6jBzJl_Q4KZ" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-          <node concept="3uVAMA" id="6jBzJl_Q4L0" role="1zxBo5">
-            <node concept="XOnhg" id="6jBzJl_Q4L4" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="6jBzJl_Q4L6" role="1tU5fm">
-                <node concept="3uibUv" id="6jBzJl_Q4L8" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6jBzJl_Q4L9" role="1zc67A">
-              <node concept="3vlDli" id="6jBzJl_Q4La" role="3cqZAp">
-                <node concept="Xl_RD" id="6jBzJl_Q4Ld" role="3tpDZB">
-                  <property role="Xl_RC" value="Unsupported SysML v2 construct: constant usage prefix" />
-                </node>
-                <node concept="2OqwBi" id="6jBzJl_Q4Le" role="3tpDZA">
-                  <node concept="37vLTw" id="6jBzJl_Q4Lh" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6jBzJl_Q4L4" resolve="e" />
-                  </node>
-                  <node concept="liA8E" id="6jBzJl_Q4Li" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                  </node>
-                </node>
-              </node>
+            <node concept="Xl_RD" id="5yvYm01Po3i" role="37wK5m">
+              <property role="Xl_RC" value="Unsupported SysML v2 construct: constant usage prefix" />
             </node>
           </node>
         </node>
@@ -32642,478 +32081,6 @@
           </node>
           <node concept="37vLTw" id="5wFVtxtSBUk" role="3tpDZA">
             <ref role="3cqZAo" node="5wFVtxtSBU9" resolve="generateText" />
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="1lH9Xt" id="5wFVtxuaT5R">
-    <property role="3DII0k" value="2hh8MJdVwqT/none" />
-    <property role="TrG5h" value="_999_LibraryProbe" />
-    <node concept="1LZb2c" id="5wFVtxuaT6i" role="1SL9yI">
-      <property role="TrG5h" value="probe" />
-      <node concept="3cqZAl" id="5wFVtxuaT6l" role="3clF45" />
-      <node concept="3clFbS" id="5wFVtxubggJ" role="3clF47">
-        <node concept="1X3_iC" id="7vLXn5dSRrf" role="lGtFl">
-          <property role="3V$3am" value="statement" />
-          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
-          <node concept="3J1_TO" id="5wFVtxubgj5" role="8Wnug">
-            <node concept="3uVAMA" id="5wFVtxubgj6" role="1zxBo5">
-              <node concept="3clFbS" id="5wFVtxubgj1" role="1zc67A">
-                <node concept="YS8fn" id="5wFVtxubgj4" role="3cqZAp">
-                  <node concept="2ShNRf" id="5wFVtxubgj7" role="YScLw">
-                    <node concept="1pGfFk" id="5wFVtxubgjr" role="2ShVmc">
-                      <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.Throwable)" resolve="RuntimeException" />
-                      <node concept="37vLTw" id="5wFVtxubgjs" role="37wK5m">
-                        <ref role="3cqZAo" node="5wFVtxubgiX" resolve="e" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="XOnhg" id="5wFVtxubgiX" role="1zc67B">
-                <property role="TrG5h" value="e" />
-                <node concept="nSUau" id="5wFVtxubgiZ" role="1tU5fm">
-                  <node concept="3uibUv" id="5wFVtxubgiY" role="nSUat">
-                    <ref role="3uigEE" to="wyt6:~Throwable" resolve="Throwable" />
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="5wFVtxubggZ" role="1zxBo7">
-              <node concept="3cpWs8" id="5wFVtxubgh1" role="3cqZAp">
-                <node concept="3cpWsn" id="5wFVtxubgh0" role="3cpWs9">
-                  <property role="TrG5h" value="files" />
-                  <node concept="3uibUv" id="5wFVtxubgh2" role="1tU5fm">
-                    <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                    <node concept="3uibUv" id="5wFVtxubgh3" role="11_B2D">
-                      <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
-                    </node>
-                  </node>
-                  <node concept="2ShNRf" id="5wFVtxubgjt" role="33vP2m">
-                    <node concept="1pGfFk" id="5wFVtxubgjy" role="2ShVmc">
-                      <property role="373rjd" value="true" />
-                      <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
-                      <node concept="3uibUv" id="5wFVtxubgjz" role="1pMfVU">
-                        <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs8" id="5wFVtxubgh7" role="3cqZAp">
-                <node concept="3cpWsn" id="5wFVtxubgh6" role="3cpWs9">
-                  <property role="TrG5h" value="root" />
-                  <node concept="3uibUv" id="5wFVtxubgh8" role="1tU5fm">
-                    <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
-                  </node>
-                  <node concept="2OqwBi" id="5wFVtxubg_V" role="33vP2m">
-                    <node concept="2ShNRf" id="5wFVtxubgjG" role="2Oq$k0">
-                      <node concept="1pGfFk" id="5wFVtxubgvJ" role="2ShVmc">
-                        <ref role="37wK5l" to="guwi:~File.&lt;init&gt;(java.lang.String)" resolve="File" />
-                        <node concept="Xl_RD" id="5wFVtxubgvK" role="37wK5m">
-                          <property role="Xl_RC" value="/home/dan/work/sysmlv2/SysML-v2-Release/sysml.library" />
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="5wFVtxubg_W" role="2OqNvi">
-                      <ref role="37wK5l" to="guwi:~File.toPath()" resolve="toPath" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3clFbF" id="5wFVtxubghc" role="3cqZAp">
-                <node concept="2OqwBi" id="5wFVtxubhdz" role="3clFbG">
-                  <node concept="2OqwBi" id="5wFVtxubh3a" role="2Oq$k0">
-                    <node concept="2OqwBi" id="5wFVtxubgDV" role="2Oq$k0">
-                      <node concept="2YIFZM" id="5wFVtxubgw9" role="2Oq$k0">
-                        <ref role="1Pybhc" to="eoo2:~Files" resolve="Files" />
-                        <ref role="37wK5l" to="eoo2:~Files.walk(java.nio.file.Path,java.nio.file.FileVisitOption...)" resolve="walk" />
-                        <node concept="37vLTw" id="5wFVtxubgwa" role="37wK5m">
-                          <ref role="3cqZAo" node="5wFVtxubgh6" resolve="root" />
-                        </node>
-                      </node>
-                      <node concept="liA8E" id="5wFVtxubgDW" role="2OqNvi">
-                        <ref role="37wK5l" to="1ctc:~Stream.filter(java.util.function.Predicate)" resolve="filter" />
-                        <node concept="1bVj0M" id="5wFVtxubgDX" role="37wK5m">
-                          <node concept="37vLTG" id="5wFVtxubgDY" role="1bW2Oz">
-                            <property role="TrG5h" value="p" />
-                            <node concept="3VYd8j" id="5wFVtxubgDZ" role="1tU5fm" />
-                          </node>
-                          <node concept="3clFbS" id="5wFVtxubgE0" role="1bW5cS">
-                            <node concept="3clFbF" id="5wFVtxubgE1" role="3cqZAp">
-                              <node concept="2OqwBi" id="5wFVtxubhHU" role="3clFbG">
-                                <node concept="2OqwBi" id="5wFVtxubhA7" role="2Oq$k0">
-                                  <node concept="37vLTw" id="5wFVtxubgE4" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="5wFVtxubgDY" resolve="p" />
-                                  </node>
-                                  <node concept="liA8E" id="5wFVtxubhA8" role="2OqNvi">
-                                    <ref role="37wK5l" to="eoo2:~Path.toString()" resolve="toString" />
-                                  </node>
-                                </node>
-                                <node concept="liA8E" id="5wFVtxubhHV" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~String.endsWith(java.lang.String)" resolve="endsWith" />
-                                  <node concept="Xl_RD" id="5wFVtxubhHW" role="37wK5m">
-                                    <property role="Xl_RC" value=".sysml" />
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="5wFVtxubh3b" role="2OqNvi">
-                      <ref role="37wK5l" to="1ctc:~Stream.sorted()" resolve="sorted" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="5wFVtxubhd$" role="2OqNvi">
-                    <ref role="37wK5l" to="1ctc:~Stream.forEach(java.util.function.Consumer)" resolve="forEach" />
-                    <node concept="1bVj0M" id="5wFVtxubhd_" role="37wK5m">
-                      <node concept="37vLTG" id="5wFVtxubhdA" role="1bW2Oz">
-                        <property role="TrG5h" value="p" />
-                        <node concept="3VYd8j" id="5wFVtxubhdB" role="1tU5fm" />
-                      </node>
-                      <node concept="3clFbS" id="5wFVtxubhdC" role="1bW5cS">
-                        <node concept="3clFbF" id="5wFVtxubhdD" role="3cqZAp">
-                          <node concept="2OqwBi" id="5wFVtxubhdE" role="3clFbG">
-                            <node concept="37vLTw" id="5wFVtxubhdF" role="2Oq$k0">
-                              <ref role="3cqZAo" node="5wFVtxubgh0" resolve="files" />
-                            </node>
-                            <node concept="liA8E" id="5wFVtxubhdG" role="2OqNvi">
-                              <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                              <node concept="37vLTw" id="5wFVtxubhdH" role="37wK5m">
-                                <ref role="3cqZAo" node="5wFVtxubhdA" resolve="p" />
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3cpWs8" id="5wFVtxubghy" role="3cqZAp">
-                <node concept="3cpWsn" id="5wFVtxubghx" role="3cpWs9">
-                  <property role="TrG5h" value="out" />
-                  <node concept="3uibUv" id="5wFVtxubghz" role="1tU5fm">
-                    <ref role="3uigEE" to="wyt6:~StringBuilder" resolve="StringBuilder" />
-                  </node>
-                  <node concept="2ShNRf" id="5wFVtxubgwo" role="33vP2m">
-                    <node concept="1pGfFk" id="5wFVtxubgwt" role="2ShVmc">
-                      <ref role="37wK5l" to="wyt6:~StringBuilder.&lt;init&gt;()" resolve="StringBuilder" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="1DcWWT" id="5wFVtxubgh_" role="3cqZAp">
-                <node concept="37vLTw" id="5wFVtxubgiO" role="1DdaDG">
-                  <ref role="3cqZAo" node="5wFVtxubgh0" resolve="files" />
-                </node>
-                <node concept="3cpWsn" id="5wFVtxubgiL" role="1Duv9x">
-                  <property role="TrG5h" value="p" />
-                  <node concept="3uibUv" id="5wFVtxubgiN" role="1tU5fm">
-                    <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
-                  </node>
-                </node>
-                <node concept="3clFbS" id="5wFVtxubghB" role="2LFqv$">
-                  <node concept="3cpWs8" id="5wFVtxubghD" role="3cqZAp">
-                    <node concept="3cpWsn" id="5wFVtxubghC" role="3cpWs9">
-                      <property role="TrG5h" value="content" />
-                      <node concept="3uibUv" id="5wFVtxubghE" role="1tU5fm">
-                        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                      </node>
-                      <node concept="2ShNRf" id="5wFVtxubgwu" role="33vP2m">
-                        <node concept="1pGfFk" id="5wFVtxubgzO" role="2ShVmc">
-                          <ref role="37wK5l" to="wyt6:~String.&lt;init&gt;(byte[],java.lang.String)" resolve="String" />
-                          <node concept="2YIFZM" id="5wFVtxubgGr" role="37wK5m">
-                            <ref role="1Pybhc" to="eoo2:~Files" resolve="Files" />
-                            <ref role="37wK5l" to="eoo2:~Files.readAllBytes(java.nio.file.Path)" resolve="readAllBytes" />
-                            <node concept="37vLTw" id="5wFVtxubgGs" role="37wK5m">
-                              <ref role="3cqZAo" node="5wFVtxubgiL" resolve="p" />
-                            </node>
-                          </node>
-                          <node concept="Xl_RD" id="5wFVtxubgzR" role="37wK5m">
-                            <property role="Xl_RC" value="UTF-8" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3cpWs8" id="5wFVtxubghK" role="3cqZAp">
-                    <node concept="3cpWsn" id="5wFVtxubghJ" role="3cpWs9">
-                      <property role="TrG5h" value="name" />
-                      <node concept="3uibUv" id="5wFVtxubghL" role="1tU5fm">
-                        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                      </node>
-                      <node concept="2OqwBi" id="5wFVtxubheg" role="33vP2m">
-                        <node concept="2OqwBi" id="5wFVtxubh3Q" role="2Oq$k0">
-                          <node concept="2OqwBi" id="5wFVtxubgH5" role="2Oq$k0">
-                            <node concept="37vLTw" id="5wFVtxubg$8" role="2Oq$k0">
-                              <ref role="3cqZAo" node="5wFVtxubgiL" resolve="p" />
-                            </node>
-                            <node concept="liA8E" id="5wFVtxubgH6" role="2OqNvi">
-                              <ref role="37wK5l" to="eoo2:~Path.getFileName()" resolve="getFileName" />
-                            </node>
-                          </node>
-                          <node concept="liA8E" id="5wFVtxubh3R" role="2OqNvi">
-                            <ref role="37wK5l" to="eoo2:~Path.toString()" resolve="toString" />
-                          </node>
-                        </node>
-                        <node concept="liA8E" id="5wFVtxubheh" role="2OqNvi">
-                          <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
-                          <node concept="Xl_RD" id="5wFVtxubhei" role="37wK5m">
-                            <property role="Xl_RC" value=".sysml" />
-                          </node>
-                          <node concept="Xl_RD" id="5wFVtxubhej" role="37wK5m">
-                            <property role="Xl_RC" value="" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3J1_TO" id="5wFVtxubgiJ" role="3cqZAp">
-                    <node concept="3uVAMA" id="5wFVtxubgiK" role="1zxBo5">
-                      <node concept="3clFbS" id="5wFVtxubgid" role="1zc67A">
-                        <node concept="3cpWs8" id="5wFVtxubgif" role="3cqZAp">
-                          <node concept="3cpWsn" id="5wFVtxubgie" role="3cpWs9">
-                            <property role="TrG5h" value="m" />
-                            <node concept="3uibUv" id="5wFVtxubgig" role="1tU5fm">
-                              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                            </node>
-                            <node concept="2OqwBi" id="5wFVtxubhts" role="33vP2m">
-                              <node concept="2YIFZM" id="5wFVtxubg$i" role="2Oq$k0">
-                                <ref role="1Pybhc" to="wyt6:~String" resolve="String" />
-                                <ref role="37wK5l" to="wyt6:~String.valueOf(java.lang.Object)" resolve="valueOf" />
-                                <node concept="2OqwBi" id="5wFVtxubh4U" role="37wK5m">
-                                  <node concept="37vLTw" id="5wFVtxubgHV" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="5wFVtxubgi9" resolve="t" />
-                                  </node>
-                                  <node concept="liA8E" id="5wFVtxubh4V" role="2OqNvi">
-                                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                                  </node>
-                                </node>
-                              </node>
-                              <node concept="liA8E" id="5wFVtxubhtt" role="2OqNvi">
-                                <ref role="37wK5l" to="wyt6:~String.replace(java.lang.CharSequence,java.lang.CharSequence)" resolve="replace" />
-                                <node concept="Xl_RD" id="5wFVtxubhtu" role="37wK5m">
-                                  <property role="Xl_RC" value="\n" />
-                                </node>
-                                <node concept="Xl_RD" id="5wFVtxubhtv" role="37wK5m">
-                                  <property role="Xl_RC" value=" " />
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="3clFbJ" id="5wFVtxubgim" role="3cqZAp">
-                          <node concept="3eOSWO" id="5wFVtxubgin" role="3clFbw">
-                            <node concept="2OqwBi" id="5wFVtxubgIb" role="3uHU7B">
-                              <node concept="37vLTw" id="5wFVtxubg$k" role="2Oq$k0">
-                                <ref role="3cqZAo" node="5wFVtxubgie" resolve="m" />
-                              </node>
-                              <node concept="liA8E" id="5wFVtxubgIc" role="2OqNvi">
-                                <ref role="37wK5l" to="wyt6:~String.length()" resolve="length" />
-                              </node>
-                            </node>
-                            <node concept="3cmrfG" id="5wFVtxubgip" role="3uHU7w">
-                              <property role="3cmrfH" value="300" />
-                            </node>
-                          </node>
-                          <node concept="3clFbS" id="5wFVtxubgir" role="3clFbx">
-                            <node concept="3clFbF" id="5wFVtxubgis" role="3cqZAp">
-                              <node concept="37vLTI" id="5wFVtxubgit" role="3clFbG">
-                                <node concept="37vLTw" id="5wFVtxubgiu" role="37vLTJ">
-                                  <ref role="3cqZAo" node="5wFVtxubgie" resolve="m" />
-                                </node>
-                                <node concept="2OqwBi" id="5wFVtxubgIr" role="37vLTx">
-                                  <node concept="37vLTw" id="5wFVtxubg$m" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="5wFVtxubgie" resolve="m" />
-                                  </node>
-                                  <node concept="liA8E" id="5wFVtxubgIs" role="2OqNvi">
-                                    <ref role="37wK5l" to="wyt6:~String.substring(int,int)" resolve="substring" />
-                                    <node concept="3cmrfG" id="5wFVtxubgIt" role="37wK5m">
-                                      <property role="3cmrfH" value="0" />
-                                    </node>
-                                    <node concept="3cmrfG" id="5wFVtxubgIu" role="37wK5m">
-                                      <property role="3cmrfH" value="300" />
-                                    </node>
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="3clFbF" id="5wFVtxubgiy" role="3cqZAp">
-                          <node concept="2OqwBi" id="5wFVtxubhYl" role="3clFbG">
-                            <node concept="2OqwBi" id="5wFVtxubhBf" role="2Oq$k0">
-                              <node concept="2OqwBi" id="5wFVtxubhuu" role="2Oq$k0">
-                                <node concept="2OqwBi" id="5wFVtxubh5L" role="2Oq$k0">
-                                  <node concept="2OqwBi" id="5wFVtxubgJ8" role="2Oq$k0">
-                                    <node concept="37vLTw" id="5wFVtxubg$U" role="2Oq$k0">
-                                      <ref role="3cqZAo" node="5wFVtxubghx" resolve="out" />
-                                    </node>
-                                    <node concept="liA8E" id="5wFVtxubgJ9" role="2OqNvi">
-                                      <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                                      <node concept="Xl_RD" id="5wFVtxubgJa" role="37wK5m">
-                                        <property role="Xl_RC" value="FAIL " />
-                                      </node>
-                                    </node>
-                                  </node>
-                                  <node concept="liA8E" id="5wFVtxubh5M" role="2OqNvi">
-                                    <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                                    <node concept="2OqwBi" id="5wFVtxubhYJ" role="37wK5m">
-                                      <node concept="2OqwBi" id="5wFVtxubh5O" role="2Oq$k0">
-                                        <node concept="37vLTw" id="5wFVtxubh5P" role="2Oq$k0">
-                                          <ref role="3cqZAo" node="5wFVtxubgiL" resolve="p" />
-                                        </node>
-                                        <node concept="liA8E" id="5wFVtxubh5Q" role="2OqNvi">
-                                          <ref role="37wK5l" to="eoo2:~Path.toString()" resolve="toString" />
-                                        </node>
-                                      </node>
-                                      <node concept="liA8E" id="5wFVtxubhYK" role="2OqNvi">
-                                        <ref role="37wK5l" to="wyt6:~String.substring(int)" resolve="substring" />
-                                        <node concept="3cmrfG" id="5wFVtxubhYL" role="37wK5m">
-                                          <property role="3cmrfH" value="60" />
-                                        </node>
-                                      </node>
-                                    </node>
-                                  </node>
-                                </node>
-                                <node concept="liA8E" id="5wFVtxubhuv" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                                  <node concept="Xl_RD" id="5wFVtxubhuw" role="37wK5m">
-                                    <property role="Xl_RC" value=" | " />
-                                  </node>
-                                </node>
-                              </node>
-                              <node concept="liA8E" id="5wFVtxubhBg" role="2OqNvi">
-                                <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                                <node concept="37vLTw" id="5wFVtxubhBh" role="37wK5m">
-                                  <ref role="3cqZAo" node="5wFVtxubgie" resolve="m" />
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="liA8E" id="5wFVtxubhYm" role="2OqNvi">
-                              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                              <node concept="Xl_RD" id="5wFVtxubhYn" role="37wK5m">
-                                <property role="Xl_RC" value="\n" />
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="XOnhg" id="5wFVtxubgi9" role="1zc67B">
-                        <property role="TrG5h" value="t" />
-                        <node concept="nSUau" id="5wFVtxubgib" role="1tU5fm">
-                          <node concept="3uibUv" id="5wFVtxubgia" role="nSUat">
-                            <ref role="3uigEE" to="wyt6:~Throwable" resolve="Throwable" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="3clFbS" id="5wFVtxubghS" role="1zxBo7">
-                      <node concept="3cpWs8" id="5wFVtxubghU" role="3cqZAp">
-                        <node concept="3cpWsn" id="5wFVtxubghT" role="3cpWs9">
-                          <property role="TrG5h" value="text" />
-                          <node concept="3uibUv" id="5wFVtxubghV" role="1tU5fm">
-                            <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                          </node>
-                          <node concept="2YIFZM" id="5wFVtxubg_7" role="33vP2m">
-                            <ref role="1Pybhc" node="5PDtixT1pDg" resolve="RoundtripTestUtils" />
-                            <ref role="37wK5l" node="2YEARL0VWES" resolve="parseTextIntoModelAndGenerateText" />
-                            <node concept="37vLTw" id="5wFVtxubg_8" role="37wK5m">
-                              <ref role="3cqZAo" node="5wFVtxubghC" resolve="content" />
-                            </node>
-                            <node concept="37vLTw" id="5wFVtxubg_9" role="37wK5m">
-                              <ref role="3cqZAo" node="5wFVtxubghJ" resolve="name" />
-                            </node>
-                            <node concept="1jxXqW" id="5wFVtxubOXY" role="37wK5m" />
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="3clFbF" id="5wFVtxubgi0" role="3cqZAp">
-                        <node concept="2OqwBi" id="5wFVtxubhvf" role="3clFbG">
-                          <node concept="2OqwBi" id="5wFVtxubh6t" role="2Oq$k0">
-                            <node concept="2OqwBi" id="5wFVtxubgK6" role="2Oq$k0">
-                              <node concept="37vLTw" id="5wFVtxubg_r" role="2Oq$k0">
-                                <ref role="3cqZAo" node="5wFVtxubghx" resolve="out" />
-                              </node>
-                              <node concept="liA8E" id="5wFVtxubgK7" role="2OqNvi">
-                                <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                                <node concept="Xl_RD" id="5wFVtxubgK8" role="37wK5m">
-                                  <property role="Xl_RC" value="OK   " />
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="liA8E" id="5wFVtxubh6u" role="2OqNvi">
-                              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                              <node concept="2OqwBi" id="5wFVtxubhBD" role="37wK5m">
-                                <node concept="2OqwBi" id="5wFVtxubh6w" role="2Oq$k0">
-                                  <node concept="37vLTw" id="5wFVtxubh6x" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="5wFVtxubgiL" resolve="p" />
-                                  </node>
-                                  <node concept="liA8E" id="5wFVtxubh6y" role="2OqNvi">
-                                    <ref role="37wK5l" to="eoo2:~Path.toString()" resolve="toString" />
-                                  </node>
-                                </node>
-                                <node concept="liA8E" id="5wFVtxubhBE" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~String.substring(int)" resolve="substring" />
-                                  <node concept="3cmrfG" id="5wFVtxubhBF" role="37wK5m">
-                                    <property role="3cmrfH" value="60" />
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                          <node concept="liA8E" id="5wFVtxubhvg" role="2OqNvi">
-                            <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
-                            <node concept="Xl_RD" id="5wFVtxubhvh" role="37wK5m">
-                              <property role="Xl_RC" value="\n" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3clFbF" id="5wFVtxubgiP" role="3cqZAp">
-                <node concept="2YIFZM" id="5wFVtxubg_C" role="3clFbG">
-                  <ref role="1Pybhc" to="eoo2:~Files" resolve="Files" />
-                  <ref role="37wK5l" to="eoo2:~Files.write(java.nio.file.Path,byte[],java.nio.file.OpenOption...)" resolve="write" />
-                  <node concept="2OqwBi" id="5wFVtxubh6K" role="37wK5m">
-                    <node concept="2ShNRf" id="5wFVtxubgKN" role="2Oq$k0">
-                      <node concept="1pGfFk" id="5wFVtxubgWQ" role="2ShVmc">
-                        <ref role="37wK5l" to="guwi:~File.&lt;init&gt;(java.lang.String)" resolve="File" />
-                        <node concept="Xl_RD" id="5wFVtxubgWR" role="37wK5m">
-                          <property role="Xl_RC" value="/tmp/claude-1000/-home-dan-work-mbeddr-formal-code-languages-com-mpsbasics/746701f0-6282-44a8-a81a-526bd9c1f5b6/scratchpad/probe.txt" />
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="5wFVtxubh6L" role="2OqNvi">
-                      <ref role="37wK5l" to="guwi:~File.toPath()" resolve="toPath" />
-                    </node>
-                  </node>
-                  <node concept="2OqwBi" id="5wFVtxubhvH" role="37wK5m">
-                    <node concept="2OqwBi" id="5wFVtxubh73" role="2Oq$k0">
-                      <node concept="37vLTw" id="5wFVtxubgX0" role="2Oq$k0">
-                        <ref role="3cqZAo" node="5wFVtxubghx" resolve="out" />
-                      </node>
-                      <node concept="liA8E" id="5wFVtxubh74" role="2OqNvi">
-                        <ref role="37wK5l" to="wyt6:~StringBuilder.toString()" resolve="toString" />
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="5wFVtxubhvI" role="2OqNvi">
-                      <ref role="37wK5l" to="wyt6:~String.getBytes(java.lang.String)" resolve="getBytes" />
-                      <node concept="Xl_RD" id="5wFVtxubhvJ" role="37wK5m">
-                        <property role="Xl_RC" value="UTF-8" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
           </node>
         </node>
       </node>
@@ -44981,53 +43948,6 @@
           </node>
           <node concept="37vLTw" id="5PKUUe1v9RC" role="3tpDZA">
             <ref role="3cqZAo" node="5PKUUe1v9Rw" resolve="generateText" />
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="1lH9Xt" id="6PmNqjQaaXl">
-    <property role="3DII0k" value="2hh8MJdVwqT/none" />
-    <property role="TrG5h" value="_998_FillSystemModelLibrary" />
-    <node concept="1LZb2c" id="6PmNqjQaaXm" role="1SL9yI">
-      <property role="TrG5h" value="probe" />
-      <node concept="3cqZAl" id="6PmNqjQaaXn" role="3clF45" />
-      <node concept="3clFbS" id="6PmNqjQaBCd" role="3clF47">
-        <node concept="1X3_iC" id="7vLXn5f8TCm" role="lGtFl">
-          <property role="3V$3am" value="statement" />
-          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
-          <node concept="3J1_TO" id="6PmNqjQaBCb" role="8Wnug">
-            <node concept="3uVAMA" id="6PmNqjQaBCc" role="1zxBo5">
-              <node concept="3clFbS" id="6PmNqjQaBC7" role="1zc67A">
-                <node concept="YS8fn" id="6PmNqjQaBCa" role="3cqZAp">
-                  <node concept="2ShNRf" id="6PmNqjQaBCe" role="YScLw">
-                    <node concept="1pGfFk" id="6PmNqjQaBDf" role="2ShVmc">
-                      <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.Throwable)" resolve="RuntimeException" />
-                      <node concept="37vLTw" id="6PmNqjQaBDg" role="37wK5m">
-                        <ref role="3cqZAo" node="6PmNqjQaBC3" resolve="e" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="XOnhg" id="6PmNqjQaBC3" role="1zc67B">
-                <property role="TrG5h" value="e" />
-                <node concept="nSUau" id="6PmNqjQaBC5" role="1tU5fm">
-                  <node concept="3uibUv" id="6PmNqjQaBC4" role="nSUat">
-                    <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbS" id="6PmNqjQaBBZ" role="1zxBo7">
-              <node concept="3clFbF" id="6PmNqjQaBC0" role="3cqZAp">
-                <node concept="2YIFZM" id="6PmNqjQaBDh" role="3clFbG">
-                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-                  <ref role="37wK5l" node="6PmNqjQydXl" resolve="fillSystemModelLibrary" />
-                  <node concept="1jxXqW" id="6PmNqjQaBNc" role="37wK5m" />
-                </node>
-              </node>
-            </node>
           </node>
         </node>
       </node>
