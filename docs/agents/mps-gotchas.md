@@ -11,6 +11,15 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## After a concept rename, `CREATE_CONCEPTS make:true` leaves stale aspect `source_gen` behind (2026-12-16)
+
+A concept was renamed (`update_node SET PROPERTY name`, see the 2026-11-02 entry). Then new
+concepts were created with `alter_structure CREATE_CONCEPTS make:true`, which regenerates only the
+structure model. The next language MAKE failed to compile with `cannot find symbol <OldName>`: the
+textGen (and other aspects') `source_gen` still used the old concept name, and the incremental make
+did not regenerate those models. Fix: run `alter_nodes MAKE` on the language module with
+`rebuild=true` once after any concept rename.
+
 ## A constructor can seed defaults that a JSON blueprint does not overwrite (2026-12-15)
 
 Inserting a node with MCP runs its behavior constructor, which can seed children that the
