@@ -1,5 +1,22 @@
 # SysML v2 release corpus importer limitations
 
+## Rescan 2026-12-16
+
+All 252 `.sysml` files under `sysml/src` of SysML-v2-Release (commit `15e8a46`) were parsed with
+`SysMLv2Importer.importTextAsDetachedRoot`, one file at a time. The importer accepted 250 of them. It rejected
+the two files below:
+
+| Importer diagnostic | File | Construct |
+|---|---|---|
+| non-attribute usage in interface body | `AHFSequences.sysml` | `flow ... of ... from ... to ...;` inside the body of an `interface ... connect (...)` usage |
+| reference subsetting / crossing on usage | `ProductSelection_UnownedEnds.sysml` | `end item cart : ShoppingCart[1] crosses selectedProduct.inCart;` (an end feature in a connection definition with `crosses` and a feature chain) |
+
+Every row of the first scan below now imports. The `testImports*` tests in `_100_existing_files` cover these
+rows, and they pass. That scan recorded only the first rejection of each file. Some of those files also had
+later unsupported constructs, which were fixed afterwards.
+
+## First scan (historical)
+
 The SyMO baselan importer recursively scanned `SysML-v2-Release/sysml/src` using the `importDirectoryCollectingErrors` call from `_010_ExistingFiles`. It attached 182 of 252 files. The attached models contained 4,575 textual qualified names before reification.
 
 The table counts the first importer rejection for each of the 70 rejected files. A file may contain further unsupported constructs after its first rejection. The labels are the importer diagnostics with the common prefix removed. Some diagnostics cover several forms, so the count applies to the whole diagnostic. This inventory measures import into baselan, before name reification.
@@ -11,7 +28,7 @@ This is a snapshot from the scan; the counts are not updated. Rows struck throug
 | transition, entry, do, exit or succession inside state body | 13 | `10c-Fuel Economy Analysis.sysml` |
 | ~~event usage referencing an occurrence~~ (imported since this scan) | 9 | `14c-Language Extensions.sysml` |
 | succession member | 9 | `17a-Sequence-Modeling.sysml` |
-| end usage with prefix metadata | 4 | `MedicalDeviceFailure.sysml` |
+| ~~end usage with prefix metadata~~ (imported since this scan) | 4 | `MedicalDeviceFailure.sysml` |
 | ~~reference subsetting / crossing on usage~~ (imported since this scan) | 4 | `ProductSelection_UnownedEnds.sysml` |
 | anonymous item usage | 3 | `Action Shorthand Example.sysml` |
 | ~~assert of a referenced constraint~~ (imported since this scan) | 3 | `ConstraintTest.sysml` |
@@ -26,7 +43,7 @@ This is a snapshot from the scan; the counts are not updated. Rows struck throug
 | ~~non-attribute non-occurrence usage element~~ (`enum x : E;` imported since this scan) | 1 | `EnumerationTest.sysml` |
 | non-attribute usage in interface body | 1 | `2a-Parts Interconnection.sysml` |
 | ~~package inside definition or usage body~~ (imported since this scan) | 1 | `PartTest.sysml` |
-| prefix metadata on requirement constraint | 1 | `RequirementMetadataExample.sysml` |
+| ~~prefix metadata on requirement constraint~~ (imported since this scan) | 1 | `RequirementMetadataExample.sysml` |
 | ~~qualified name in feature chain~~ (imported since this scan) | 1 | `FeaturePathTest.sysml` |
 | specialization on requirement constraint reference | 1 | `RequirementTest.sysml` |
 | specialization on verified requirement reference | 1 | `9-Verification-simplified.sysml` |
