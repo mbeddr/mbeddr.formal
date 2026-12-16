@@ -11,6 +11,23 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## Java `assert` in a parsed test body becomes BaseLanguage `AssertStatement`: say nothing on failure, no-op without `-ea` (2026-12-16)
+
+`mps_mcp_parse_java_and_insert` turns `assert cond;` into BaseLanguage `AssertStatement`. That
+generates the Java `assert` keyword, not a JUnit call. When it fails, you get a bare
+`AssertionError` with no expected or actual value. When the JVM runs without `-ea`, it does not run
+at all. The SysML v2 test solutions had 835 of them. In test models, write unitTest assertions
+instead:
+- `assert equals expected actual` (`AssertEquals`), not `assert x.equals(y)`,
+  `x :eq: y`, `Objects.equals(x, y)`, or `==` on enums, ints or strings.
+- `assert true cond : "message"` and `assert false`.
+- `assert x is null` and `is not null`.
+
+If you author in Java, call `Assert.assertEquals(...)` in the source text, or convert afterwards.
+A console script can move the operand subtrees into the new unitTest nodes, so their node ids are
+kept. The `@tests` models of `test.com.symo.sysmlv2.*` are not in any CI test script
+(`build-all-tests.xml`), so only IDE runs execute them.
+
 ## In console OpenAPI code, `SNode.getName()` is null for editor and textGen roots with derived names (2026-12-16)
 
 A console script that walked `model.getRootNodes()` of an editor or textGen model and skipped roots

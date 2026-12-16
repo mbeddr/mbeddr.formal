@@ -157,7 +157,9 @@ Chosen option: **2**.
 
   Test: `_260_UsageNamespaceContracts.testWrappedUsageIsPlacedByItsSemanticOwner` asks the
   constraints facade whether a part may stand where `return part spare;` stands in a calculation
-  definition (yes) and where `then attribute x;` stands in a reference usage (no). Mutation check:
+  definition (yes) and where `attribute x;` stands in a flow usage (no; a flow usage owns no
+  structural usages; since commit 78b732dba a plain reference usage may own them, so the negative
+  case no longer uses one). Mutation check:
   with `semanticOwner(parentNode)` replaced by `parentNode`, it is the only failing test of the scopes
   suite.
 * **Coverage guard (implemented).** `_260_UsageNamespaceContracts.testEveryMemberLinkGoesThroughTheProjections`

@@ -1129,6 +1129,9 @@
             </node>
           </node>
         </node>
+        <node concept="2SqB2G" id="5yvYm07FZGP" role="2SqHTX">
+          <property role="TrG5h" value="partUsage_semicolon" />
+        </node>
       </node>
     </node>
   </node>
