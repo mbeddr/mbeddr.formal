@@ -4,16 +4,18 @@ The SyMO baselan importer recursively scanned `SysML-v2-Release/sysml/src` using
 
 The table counts the first importer rejection for each of the 70 rejected files. A file may contain further unsupported constructs after its first rejection. The labels are the importer diagnostics with the common prefix removed. Some diagnostics cover several forms, so the count applies to the whole diagnostic. This inventory measures import into baselan, before name reification.
 
+This is a snapshot from the scan; the counts are not updated. Rows struck through are imported now (event references and perform specialization/redefinition, referenced asserts and packages inside bodies: commits `ad1b93117`, `68891f294`); their rejection tests were removed and positive import tests cover them.
+
 | Importer diagnostic | Files | Example |
 |---|---:|---|
 | transition, entry, do, exit or succession inside state body | 13 | `10c-Fuel Economy Analysis.sysml` |
-| event usage referencing an occurrence | 9 | `14c-Language Extensions.sysml` |
+| ~~event usage referencing an occurrence~~ (imported since this scan) | 9 | `14c-Language Extensions.sysml` |
 | succession member | 9 | `17a-Sequence-Modeling.sysml` |
 | end usage with prefix metadata | 4 | `MedicalDeviceFailure.sysml` |
 | reference subsetting / crossing on usage | 4 | `ProductSelection_UnownedEnds.sysml` |
 | anonymous item usage | 3 | `Action Shorthand Example.sysml` |
-| assert of a referenced constraint | 3 | `ConstraintTest.sysml` |
-| specialization on perform reference | 3 | `12b-Allocation-1.sysml` |
+| ~~assert of a referenced constraint~~ (imported since this scan) | 3 | `ConstraintTest.sysml` |
+| ~~specialization on perform reference~~ (imported since this scan) | 3 | `12b-Allocation-1.sysml` |
 | transition form | 3 | `5-State-based Behavior-1a.sysml` |
 | guarded succession inside use case body | 2 | `18-Use Case.sysml` |
 | non-package, non-part, non-attribute, non-port, non-item definition element | 2 | `AHFNorwayTopics.sysml` |
@@ -23,7 +25,7 @@ The table counts the first importer rejection for each of the 70 rejected files.
 | named or bodied accept action | 1 | `3a-Function-based Behavior-1.sysml` |
 | non-attribute non-occurrence usage element | 1 | `EnumerationTest.sysml` |
 | non-attribute usage in interface body | 1 | `2a-Parts Interconnection.sysml` |
-| package inside definition or usage body | 1 | `PartTest.sysml` |
+| ~~package inside definition or usage body~~ (imported since this scan) | 1 | `PartTest.sysml` |
 | prefix metadata on requirement constraint | 1 | `RequirementMetadataExample.sysml` |
 | qualified name in feature chain | 1 | `FeaturePathTest.sysml` |
 | specialization on requirement constraint reference | 1 | `RequirementTest.sysml` |
