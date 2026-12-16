@@ -1213,8 +1213,8 @@
   </node>
   <node concept="1TIwiD" id="7PctyxXPFZq">
     <property role="EcuMT" value="9028721269252997082" />
-    <property role="TrG5h" value="SysMLv2EnumeratedValue" />
-    <property role="R4oN_" value="SysML v2 enumerated value (8.3.8.3): an enumeration usage, only inside an enum def" />
+    <property role="TrG5h" value="SysMLv2EnumerationUsage" />
+    <property role="R4oN_" value="SysML v2 enumeration usage (8.3.8.3): an attribute usage typed by an enumeration; written 'enum x' anywhere attributes may appear, and as a bare enumerated value (omitKeyword) inside an enum def" />
     <property role="3GE5qa" value="part.attribute" />
     <property role="34LRSv" value="enum" />
     <ref role="1TJDcQ" node="7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
@@ -4071,6 +4071,27 @@
     </node>
     <node concept="PrWs8" id="2WI4P5iYxz9" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5yvYm02vWQm">
+    <property role="EcuMT" value="6386096987388759446" />
+    <property role="TrG5h" value="SysMLv2PlainDefinition" />
+    <property role="34LRSv" value="def" />
+    <property role="R4oN_" value="SysML v2 Definition (8.3.6.2) written with prefix metadata and the bare def keyword (ExtendedDefinition, 8.2.2.6.2)" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1TJDcQ" node="3MUZSeI$44h" resolve="SysMLv2Definition" />
+    <node concept="1TJgyj" id="5yvYm02vWQn" role="1TKVEi">
+      <property role="IQ2ns" value="6386096987388759447" />
+      <property role="20kJfa" value="content" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="6coPuU36dCe" resolve="ISysMLv2ItemBodyContent" />
+    </node>
+    <node concept="PrWs8" id="5yvYm02vWQo" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
+    <node concept="PrWs8" id="5yvYm02vWQp" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
   </node>
 </model>

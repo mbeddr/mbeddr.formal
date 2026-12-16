@@ -75,5 +75,9 @@ Option 3: the four `Plain*` concepts stay, and their bases stay abstract.
 * Negative: `#Meta def X;` / `#Meta x;` (spec `ExtendedDefinition`, `ExtendedUsage`, which instantiate
   `Definition` and `Usage` directly) remain unrepresentable. They need concrete concepts of their own (syntax,
   editor, textgen, importer). This is tracked separately and is not blocked by this ADR.
+  Update 2026-12-16: the definition side follows this ADR's pattern. `SysMLv2PlainDefinition` is the concrete
+  twin of the abstract `SysMLv2Definition` for `#Meta def X;`. The checking rule
+  `check_SysMLv2PlainDefinition_hasPrefixMetadata` requires at least one prefix metadata keyword, as the
+  `ExtendedDefinition` grammar does. `#Meta x;` (`ExtendedUsage`) is still open.
 * [ADR 0001](0001-base-languages-mirror-the-source-spec.md) lists the abstract placeholders as a known
   deviation. This ADR records why the deviation is kept for these four metaclasses.

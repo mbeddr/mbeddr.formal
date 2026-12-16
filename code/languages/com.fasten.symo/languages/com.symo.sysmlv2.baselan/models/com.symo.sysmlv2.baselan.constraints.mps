@@ -111,6 +111,7 @@
         <reference id="1147467295099" name="applicableProperty" index="EomxK" />
         <child id="1212097481299" name="propertyValidator" index="QCWH9" />
       </concept>
+      <concept id="1147468365020" name="jetbrains.mps.lang.constraints.structure.ConstraintsFunctionParameter_node" flags="nn" index="EsrRn" />
       <concept id="1212096972063" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_PropertyValidator" flags="in" index="QB0g5" />
       <concept id="8401916545537438642" name="jetbrains.mps.lang.constraints.structure.InheritedNodeScopeFactory" flags="ng" index="1dDu$B">
         <reference id="8401916545537438643" name="kind" index="1dDu$A" />
@@ -147,6 +148,9 @@
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2" />
+      <concept id="1138056022639" name="jetbrains.mps.lang.smodel.structure.SPropertyAccess" flags="nn" index="3TrcHB">
+        <reference id="1138056395725" name="property" index="3TsBF5" />
+      </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
@@ -358,17 +362,33 @@
     <ref role="1MND4H" to="5rf1:6HQ1eJjBmUk" resolve="SysMLv2LiteralInteger" />
   </node>
   <node concept="1M2fIO" id="5wFVtxs_64f">
-    <property role="TrG5h" value="SysMLv2EnumeratedValue_Constraints" />
+    <property role="TrG5h" value="SysMLv2EnumerationUsage_Constraints" />
     <property role="3GE5qa" value="part.attribute" />
-    <ref role="1M2myG" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumeratedValue" />
+    <ref role="1M2myG" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumerationUsage" />
     <node concept="9S07l" id="5wFVtxs_64g" role="9Vyp8">
       <node concept="3clFbS" id="5wFVtxs_64i" role="2VODD2">
         <node concept="3clFbF" id="5wFVtxs_64j" role="3cqZAp">
-          <node concept="2OqwBi" id="5wFVtxs_64l" role="3clFbG">
-            <node concept="nLn13" id="5wFVtxs_64o" role="2Oq$k0" />
-            <node concept="1mIQ4w" id="5wFVtxs_64p" role="2OqNvi">
-              <node concept="chp4Y" id="5wFVtxs_64r" role="cj9EA">
-                <ref role="cht4Q" to="5rf1:7PctyxXPFZp" resolve="SysMLv2EnumerationDefinition" />
+          <node concept="22lmx$" id="5yvYm02vWuI" role="3clFbG">
+            <node concept="22lmx$" id="5yvYm02vWuJ" role="3uHU7B">
+              <node concept="3clFbC" id="5yvYm02vWuK" role="3uHU7B">
+                <node concept="EsrRn" id="5yvYm02vWuL" role="3uHU7B" />
+                <node concept="10Nm6u" id="5yvYm02vWuM" role="3uHU7w" />
+              </node>
+              <node concept="3fqX7Q" id="5yvYm02vWuN" role="3uHU7w">
+                <node concept="2OqwBi" id="5yvYm02vWuO" role="3fr31v">
+                  <node concept="EsrRn" id="5yvYm02vWuP" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="5yvYm02vWuQ" role="2OqNvi">
+                    <ref role="3TsBF5" to="5rf1:3$z5ynW8Byg" resolve="omitKeyword" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="5yvYm02vWuR" role="3uHU7w">
+              <node concept="nLn13" id="5yvYm02vWuS" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="5yvYm02vWuT" role="2OqNvi">
+                <node concept="chp4Y" id="5yvYm02vWuU" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:7PctyxXPFZp" resolve="SysMLv2EnumerationDefinition" />
+                </node>
               </node>
             </node>
           </node>
@@ -2167,7 +2187,7 @@
                 <node concept="liA8E" id="ghNkf8886Q" role="2OqNvi">
                   <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
                   <node concept="35c_gC" id="ghNkf8886R" role="37wK5m">
-                    <ref role="35c_gD" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumeratedValue" />
+                    <ref role="35c_gD" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumerationUsage" />
                   </node>
                 </node>
               </node>

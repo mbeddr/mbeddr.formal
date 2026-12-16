@@ -178,7 +178,7 @@
     </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
-      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
+      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationUsage" flags="ng" index="0AGBM" />
       <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
       <concept id="7270937308072120588" name="com.symo.sysmlv2.baselan.structure.SysMLv2ActorUsage" flags="ng" index="38pZT" />
       <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
@@ -439,6 +439,7 @@
         <child id="6939350625132162854" name="transitionFeatures" index="3QFEA6" />
       </concept>
       <concept id="9009971474207081768" name="com.symo.sysmlv2.baselan.structure.SysMLv2SuccessionUsage" flags="ng" index="3pztLT" />
+      <concept id="6386096987388759446" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainDefinition" flags="ng" index="1qS3jQ" />
       <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB" />
       <concept id="8400219580107005963" name="com.symo.sysmlv2.baselan.structure.SysMLv2IncludeUseCaseUsage" flags="ng" index="3v7bcS" />
       <concept id="8400219580107005962" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExhibitStateUsage" flags="ng" index="3v7bcT" />
@@ -42041,6 +42042,16 @@
                   <node concept="2PYRI3" id="ghNkf9qsxi" role="3lydEf">
                     <ref role="39XzEq" to="6e71:ghNkf8nUGf" />
                   </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1qS3jQ" id="5yvYm04b3JZ" role="3Z9vGx">
+            <property role="TrG5h" value="PlainWithoutPrefix" />
+            <node concept="7CXmI" id="5yvYm04b3K0" role="lGtFl">
+              <node concept="1TM$A" id="5yvYm04b3K1" role="7EUXB">
+                <node concept="2PYRI3" id="5yvYm04b3K2" role="3lydEf">
+                  <ref role="39XzEq" to="6e71:5yvYm035Q4p" />
                 </node>
               </node>
             </node>

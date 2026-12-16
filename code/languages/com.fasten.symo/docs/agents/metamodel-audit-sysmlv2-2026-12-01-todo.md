@@ -831,14 +831,15 @@ Node counts are from the audit snapshot and indicate migration cost.
 ### Severity 1
 - [ ] **D28 — Syntax-preservation flags stored as meta-model properties:** `withKeyword` (Binding,
   Connection, Succession), `bare` (Comment, TextualRepresentation), `MetadataUsage.atSign`,
-  `EnumeratedValue.omitKeyword`, `WhileLoopUsage.useLoopKeyword`, `LoopBodyActionUsage.isExplicitAction`,
+  `EnumerationUsage.omitKeyword` (was `EnumeratedValue`), `WhileLoopUsage.useLoopKeyword`, `LoopBodyActionUsage.isExplicitAction`,
   `PlainOccurrenceUsage.isMultiplicityAfterTyping`, `ReferenceUsage.isImplicitRef`,
   `SatisfyRequirementUsage.isAsserted` (see U4).
 - [ ] **D29 — Concept names differ from spec metaclass names:**
   - `ForLoopUsage` → `ForLoopActionUsage`
   - `WhileLoopUsage` → `WhileLoopActionUsage`
   - `TerminateNode` → `TerminateActionUsage` ("Node" wrongly suggests a ControlNode)
-  - `EnumeratedValue` → `EnumerationUsage`
+  - [x] ~~`EnumeratedValue` → `EnumerationUsage`~~ Done 2026-12-16: renamed to `SysMLv2EnumerationUsage` and
+    generalized to `enum x : E;` outside enum defs (see U2).
   - `QualifiedCalcRef` → `InvocationExpression`
   - `SequenceExpression` (the spec's `,` operator)
   - `SuccessionUsage` → `SuccessionAsUsage`, `BindingUsage` → `BindingConnectorAsUsage` (from D8)
@@ -867,6 +868,11 @@ Node counts are from the audit snapshot and indicate migration cost.
   - [ ] `ExtendedDefinition` / `ExtendedUsage` (`#Meta def X;`, `#Meta x;`, 8.2.2.27). Needs concrete concepts of
     their own under `SysMLv2Definition` / `SysMLv2Usage`: syntax, editor, textgen and importer (from D7,
     [ADR 0048](../adr/0048-plain-keyword-form-twins-under-abstract-metaclasses.md)).
+    - [x] Definition side done 2026-12-16: `SysMLv2PlainDefinition` (editor, textgen, importer
+      `importExtendedDefinition`, checking rule `check_SysMLv2PlainDefinition_hasPrefixMetadata`), pinned by
+      `_050_PartDefinitionTest.testRoundtripPlainDefinitionWithPrefixMetadata`, `_100/_020` and
+      `_550_PlacementAndPrefixChecks`.
+    - [ ] Usage side (`#Meta x;`, `ExtendedUsage`) still open.
 - **Connections/interfaces/allocations:**
   - [x] ~~`allocate` ends on AllocationUsage.~~ Done with ADR 0053/0054: allocation usages own their ends like
     connections, pinned by `_515.testNaryConnectorEndsRoundtrip`.
@@ -913,9 +919,12 @@ Node counts are from the audit snapshot and indicate migration cost.
     `SysMLv2PlainTextExpression` (1,800 nodes).
   - They are extra concepts (B), but they are MPS infrastructure and do not distort other concepts.
   - Proposal: accept as B-1.
-- [ ] **U2 — `SysMLv2EnumeratedValue` only inside an enum def.**
+- [x] **U2 — `SysMLv2EnumeratedValue` only inside an enum def.**
   - The general `EnumerationUsage` (`enum x : E;` anywhere, 8.2.2.8) is missing, which is A.
   - Reusing this concept for it needs the rename (D29), which is B.
+  - Done 2026-12-16: renamed to `SysMLv2EnumerationUsage` and allowed wherever a usage may appear; the importer
+    maps `enumerationUsage`. Pinned by `_050_PartDefinitionTest.testRoundtripEnumerationUsageInPartDefinition`
+    and `_100/_080.testImportsEnumerationUsageInPackage`.
 - [ ] **U3 — `FlowUsage.isAll`.**
   - `all` appears in neither the 2.1 Beta 2 flow grammar nor the pilot master grammar; the formal 2.0 PDF
     was not checked.

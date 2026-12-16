@@ -241,7 +241,7 @@
     </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
-      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
+      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationUsage" flags="ng" index="0AGBM" />
       <concept id="7270937307965565810" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceUsage" flags="ng" index="5yUm7" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
@@ -19587,116 +19587,6 @@
                   <ref role="3cqZAo" node="6Ew2z8iBefn" resolve="difference" />
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="1lH9Xt" id="5Zik4DSCQZL">
-    <property role="3DII0k" value="2hh8MJdVwqX/command" />
-    <property role="TrG5h" value="_140_ExistingFilesLimitationsTest" />
-    <node concept="1LZb2c" id="5Zik4DSCShN" role="1SL9yI">
-      <property role="TrG5h" value="testRejectsNonAttributeNonOccurrenceUsageElement" />
-      <node concept="3cqZAl" id="5Zik4DSCShO" role="3clF45" />
-      <node concept="3clFbS" id="5Zik4DSCShP" role="3clF47">
-        <node concept="3cpWs8" id="5Zik4DTFrQy" role="3cqZAp">
-          <node concept="3cpWsn" id="5Zik4DTFrQx" role="3cpWs9">
-            <property role="TrG5h" value="content" />
-            <node concept="3uibUv" id="5Zik4DTFrQz" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrQC" role="3cqZAp">
-          <node concept="37vLTI" id="5Zik4DTFrQF" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrQG" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrQI" role="37vLTx">
-              <property role="Xl_RC" value="package P {\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrQK" role="3cqZAp">
-          <node concept="d57v9" id="5Zik4DTFrQM" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrQO" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrQQ" role="37vLTx">
-              <property role="Xl_RC" value="  enum def E {\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrQS" role="3cqZAp">
-          <node concept="d57v9" id="5Zik4DTFrQT" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrQV" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrQY" role="37vLTx">
-              <property role="Xl_RC" value="    a;\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrR0" role="3cqZAp">
-          <node concept="d57v9" id="5Zik4DTFrR1" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrR2" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrR4" role="37vLTx">
-              <property role="Xl_RC" value="  }\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrR7" role="3cqZAp">
-          <node concept="d57v9" id="5Zik4DTFrR9" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrRa" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrRb" role="37vLTx">
-              <property role="Xl_RC" value="  part def D {\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrRf" role="3cqZAp">
-          <node concept="d57v9" id="5Zik4DTFrRh" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrRi" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrRj" role="37vLTx">
-              <property role="Xl_RC" value="    enum e : E;\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrRn" role="3cqZAp">
-          <node concept="d57v9" id="5Zik4DTFrRp" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrRq" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrRr" role="37vLTx">
-              <property role="Xl_RC" value="  }\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5Zik4DTFrRt" role="3cqZAp">
-          <node concept="d57v9" id="5Zik4DTFrRw" role="3clFbG">
-            <node concept="37vLTw" id="5Zik4DTFrRx" role="37vLTJ">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5Zik4DTFrRz" role="37vLTx">
-              <property role="Xl_RC" value="}\n" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="5yvYm01Pq7P" role="3cqZAp">
-          <node concept="2YIFZM" id="5yvYm01Pq7Q" role="3clFbG">
-            <ref role="1Pybhc" to="qhou:3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" to="qhou:5yvYm01ObtB" resolve="assertRejected" />
-            <node concept="37vLTw" id="5yvYm01Pq7R" role="37wK5m">
-              <ref role="3cqZAo" node="5Zik4DTFrQx" resolve="content" />
-            </node>
-            <node concept="Xl_RD" id="5yvYm01Pq7S" role="37wK5m">
-              <property role="Xl_RC" value="Unsupported SysML v2 construct: non-attribute non-occurrence usage element" />
             </node>
           </node>
         </node>

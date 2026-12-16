@@ -11180,5 +11180,38 @@
       </node>
     </node>
   </node>
+  <node concept="18kY7G" id="5yvYm035Q4i">
+    <property role="TrG5h" value="check_SysMLv2PlainDefinition_hasPrefixMetadata" />
+    <property role="3GE5qa" value="base" />
+    <node concept="1YaCAy" id="5yvYm035Q4j" role="1YuTPh">
+      <property role="TrG5h" value="definition" />
+      <ref role="1YaFvo" to="5rf1:5yvYm02vWQm" resolve="SysMLv2PlainDefinition" />
+    </node>
+    <node concept="3clFbS" id="5yvYm035Q4k" role="18ibNy">
+      <node concept="3clFbJ" id="5yvYm035Q4l" role="3cqZAp">
+        <node concept="2OqwBi" id="5yvYm035Q6G" role="3clFbw">
+          <node concept="2OqwBi" id="5yvYm035Q6H" role="2Oq$k0">
+            <node concept="1YBJjd" id="5yvYm035Q6I" role="2Oq$k0">
+              <ref role="1YBMHb" node="5yvYm035Q4j" resolve="definition" />
+            </node>
+            <node concept="3Tsc0h" id="5yvYm035Q6J" role="2OqNvi">
+              <ref role="3TtcxE" to="5rf1:5oZmK$O6sPa" resolve="prefixMetadata" />
+            </node>
+          </node>
+          <node concept="1v1jN8" id="5yvYm04dvX5" role="2OqNvi" />
+        </node>
+        <node concept="3clFbS" id="5yvYm035Q4o" role="3clFbx">
+          <node concept="2MkqsV" id="5yvYm035Q4p" role="3cqZAp">
+            <node concept="Xl_RD" id="5yvYm035Q4q" role="2MkJ7o">
+              <property role="Xl_RC" value="[plain-def-without-prefix-metadata] A def without a kind keyword needs at least one prefix metadata keyword: #Meta def ... (SysML v2 8.2.2.6.2, ExtendedDefinition)" />
+            </node>
+            <node concept="1YBJjd" id="5yvYm035Q4r" role="1urrMF">
+              <ref role="1YBMHb" node="5yvYm035Q4j" resolve="definition" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
