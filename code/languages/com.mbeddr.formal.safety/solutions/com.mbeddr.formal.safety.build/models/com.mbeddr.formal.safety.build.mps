@@ -17928,6 +17928,11 @@
             </node>
           </node>
         </node>
+        <node concept="1SiIV0" id="5uXpunflEhX" role="3bR37C">
+          <node concept="3bR9La" id="5uXpunflEhY" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="7Ru_IKEbDt$" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -18011,6 +18016,11 @@
         <node concept="1SiIV0" id="5Z2_Gl3ceNM" role="3bR37C">
           <node concept="3bR9La" id="5Z2_Gl3ceNN" role="1SiIV1">
             <ref role="3bR37D" to="90a9:77YfcvOLBqQ" resolve="de.itemis.mps.comparator" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="5uXpunflEih" role="3bR37C">
+          <node concept="3bR9La" id="5uXpunflEii" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:ymnOULAU1u" resolve="jetbrains.mps.lang.test.runtime" />
           </node>
         </node>
       </node>
