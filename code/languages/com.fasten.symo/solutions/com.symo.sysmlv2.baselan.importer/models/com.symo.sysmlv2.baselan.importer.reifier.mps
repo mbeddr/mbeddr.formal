@@ -2046,17 +2046,10 @@
                     <node concept="37vLTw" id="6L2zd1tpRcx" role="37wK5m">
                       <ref role="3cqZAo" node="7hLrEaz59" resolve="word" />
                     </node>
-                    <node concept="1eOMI4" id="27_WM9Pxdpz" role="37wK5m">
-                      <node concept="10QFUN" id="27_WM9Pxdpy" role="1eOMHV">
-                        <node concept="2YIFZM" id="27_WM9Pxdpx" role="10QFUP">
-                          <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
-                          <ref role="37wK5l" to="33ny:~Collections.emptyList()" resolve="emptyList" />
-                        </node>
-                        <node concept="3uibUv" id="27_WM9Pxdpv" role="10QFUM">
-                          <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                          <node concept="3Tqbb2" id="27_WM9Pxdpw" role="11_B2D" />
-                        </node>
-                      </node>
+                    <node concept="2YIFZM" id="27_WM9PCkDo" role="37wK5m">
+                      <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
+                      <ref role="37wK5l" to="33ny:~Collections.emptyList()" resolve="emptyList" />
+                      <node concept="3Tqbb2" id="27_WM9PCkDp" role="3PaCim" />
                     </node>
                   </node>
                 </node>
