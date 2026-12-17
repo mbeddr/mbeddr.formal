@@ -11,6 +11,15 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## Replacing a local variable or comment word leaves stale references and split words (2026-12-18)
+
+Replacing a `LocalVariableDeclarationStatement` via `parse_java_and_insert` (`mode: replace`) creates a
+new declaration node; existing `VariableReference`s to the old one go stale and generate as an empty
+expression (`if () {`), and `FIX_REFERENCES` does not repoint them. Reset them with `update_node`
+REFERENCE SET `variableDeclaration`. Setting a `jetbrains.mps.lang.text` `Word.value` to several words
+splits it into new `Word` siblings, so the old text after it stays; delete the extra words or replace
+the `Line` instead.
+
 ## Heuristic reifier must not gate binding on typing validity (2026-12-18)
 
 `DefinitionTypingPolicy.accepts` is only a validation (`check_SysMLv2Ref_resolves`); scoping filters

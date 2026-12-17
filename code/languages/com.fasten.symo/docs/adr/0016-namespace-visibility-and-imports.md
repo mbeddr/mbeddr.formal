@@ -141,6 +141,16 @@ names (was 133,839), the thorough residue drops from 8,450 to 787, heuristic
 4.3 s to 5.8 s, thorough 8.7 s to 2.9 s, total 13.0 s to 8.7 s; every name has
 the same target as before.
 
+Amendment (2026-12-18, heuristic speed): profiling the heuristic on 1,786 files
+(641k names) showed time going to repeated child scans and uncached supertypes.
+The reifier now records import declarations per namespace during its scan,
+marks metadata-usage owners during the scan instead of checking children on each
+call, skips duplicate appends to name buckets, and routes `collect` and
+`tryRedefine` through the same supertype cache as `inherited`. Heuristic time
+drops from 38.2 s to 16.9 s; every name has the same target as before. Caching
+supertypes of metadata owners once their names are bound gave no measurable gain
+and was dropped.
+
 The local, non-private and public projections have separate caches. A public
 source import skips private and protected import declarations before traversing
 them; specialization skips private import declarations. Filtering only after
