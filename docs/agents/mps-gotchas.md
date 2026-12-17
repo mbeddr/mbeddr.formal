@@ -11,6 +11,21 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## Heuristic reifier must not gate binding on typing validity (2026-12-18)
+
+`DefinitionTypingPolicy.accepts` is only a validation (`check_SysMLv2Ref_resolves`); scoping filters
+by element kind. A heuristic that also required `accepts` left e.g. `ref occurrence x : Collections::Set`
+(an attribute definition) unbound, which left the owner unsettled, blocked `inherited`/`nearest`, and
+cascaded to thousands of chain names. Keep the heuristic kind-only. Also: a cache of
+`NamespaceInheritance.directSupertypes` must skip namespaces with MetadataUsage children (implied
+supertypes depend on names that bind later; a cache gave stale results).
+
+## `parse_java_and_insert` quirks (2026-12-18)
+
+Use fully qualified types; snippets cannot see locals or not-yet-existing members (insert fields,
+then methods, then run `alter_nodes` FIX_REFERENCES); `mode: replace` leaves callers dangling until
+FIX_REFERENCES, and drops the old javadoc.
+
 ## `execute_run_configuration` output hides end-of-run stats; read `fullOutputPath` (2026-12-17)
 
 Long test output (e.g. debug prints from `_010_ExistingFiles`) is truncated in the tool response,

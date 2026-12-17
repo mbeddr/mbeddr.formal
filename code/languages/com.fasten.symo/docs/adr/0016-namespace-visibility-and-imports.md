@@ -124,8 +124,22 @@ Names written inside an import do not count as unresolved declaring
 relationships of the importing namespace. On the hcp1 subset (394 files) the
 heuristic binds 126.9k of 142.9k names in 3.2 s (was 105.4k), with no binding
 changed or lost; on 1,786 files it binds 621.6k of 641.2k names, about 26 µs
-per name. The remaining `[N]` units mostly sit under `:>> elements`, which
-waits for KerML `Collections` in the library.
+per name. The remaining `[N]` units mostly sat under `:>> elements`, which
+waited for KerML `Collections` in the library.
+
+Amendment (2026-12-18, typing is not scoping): the heuristic no longer asks
+`DefinitionTypingPolicy.accepts` whether a typing target is valid for its owner.
+That check is a validation; scoping (and the thorough stage) filters by element
+kind only. The gate left `ref occurrence inhibitedBy : Collections::Set` unbound
+(`Set` is an attribute definition), so the usage and every nested `:>> elements`
+stayed unsettled, `inherited` answered ambiguous, `nearest` stopped, and the
+chain heads `dem`/`platform_dem` and their members failed. The same gate blocked
+`eventCode : ReturnCodeEnum`. Additionally `inherited` caches direct supertypes
+of settled namespaces without metadata usages (their implied supertypes depend
+on names bound later). On the hcp1 subset the heuristic binds 141,502 of 142,933
+names (was 133,839), the thorough residue drops from 8,450 to 787, heuristic
+4.3 s to 5.8 s, thorough 8.7 s to 2.9 s, total 13.0 s to 8.7 s; every name has
+the same target as before.
 
 The local, non-private and public projections have separate caches. A public
 source import skips private and protected import declarations before traversing
