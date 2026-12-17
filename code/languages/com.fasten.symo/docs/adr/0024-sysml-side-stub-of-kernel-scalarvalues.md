@@ -65,3 +65,26 @@ node ID, so it stays valid whatever the stub contains, and the test cannot fail.
 
 Part D Lesson 4 (`_020_mission_recap`, `_060_exercise`, `_070_exercise_solution`) is green after
 re-import.
+
+## Amendment (2026-12-17): `Collections` stub
+
+The same approach now covers the KerML data type library package `Collections` (KerML 1.0, §9.3.3).
+SysML models use `Array`, `dimensions` and `:>> elements` (e.g. `attribute x : Array { :>> elements … }`).
+Without the package, the `:>> elements` redefinition stayed unresolved and every name inside such a
+body stayed unbound (about 13k names in a 394-file corpus subset).
+
+* Root `Collections` in virtual package `Kernel Library`, written as SysML (`standard library package
+  Collections`, `private import ScalarValues::*`). It was imported from a hand-written `.sysml`
+  projection of the upstream `Collections.kerml` with `SysMLv2Importer.importTextAndAddRootToModel`.
+* Each KerML datatype becomes an `attribute def` and each feature an `attribute` with the same name,
+  typing, multiplicity, `ordered`/`nonunique` and `:>>` redefinitions. Doc comments are kept.
+* Not projected: the invariants, the derivation expressions of `rank` and `flattenedSize`, and the
+  `Base::Anything` typing of `KeyValuePair::key`/`val` (`Base` is not stubbed). The package doc says so.
+* `FastReifier.reify` over the library model also bound 3,060 previously unresolved names in other
+  library roots (e.g. `quantity`, `exponent`, `Real`, `Item::self`, `Metaobject::self`); no existing
+  reference target changed.
+* Scope tests: `Collections` was added to the 12 exact-set `ScopesTest`s that list `ScalarValues`.
+  In `_510_MetadataBodyRedefinitionScope`, `Item::self` and `Metaobject::self` left the expected sets:
+  `MetadataItem::self` now resolves its redefinition of both and hides them.
+* `_998_FillSystemModelLibrary` deletes all roots and re-imports only the release `.sysml` files, so a
+  refill drops the hand-written stubs (`ScalarValues`, `KerML`, `Collections`); re-add them afterwards.
