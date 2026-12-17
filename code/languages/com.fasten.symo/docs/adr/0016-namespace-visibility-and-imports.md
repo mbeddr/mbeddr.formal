@@ -111,6 +111,22 @@ binds another 1.2k in 5 s (about 6.4 s total, against 39 s thorough-only).
 Compared with the thorough-only result, 136 more names bind and 2 bind to a
 nearer local feature that hides a global one.
 
+Amendment (2026-12-17, heuristic imports and chains): the lexical walk no
+longer stops at namespaces with imports. At each enclosing namespace it checks
+owned, then inherited, then imported members, following public re-exports
+(`public import X::*`, and recursive `X::**` / `X::*::**` over the public
+members of nested namespaces); a walk with no hit ends in the root namespace.
+Feature-chain steps and chain-expression starts resolve the same way. Because
+the input is assumed conformant, a single concrete hit among a namespace's
+imports wins even when another import (filtered, unresolved, or outside the
+scanned models) cannot be followed; with no hit such an import stops the walk.
+Names written inside an import do not count as unresolved declaring
+relationships of the importing namespace. On the hcp1 subset (394 files) the
+heuristic binds 126.9k of 142.9k names in 3.2 s (was 105.4k), with no binding
+changed or lost; on 1,786 files it binds 621.6k of 641.2k names, about 26 µs
+per name. The remaining `[N]` units mostly sit under `:>> elements`, which
+waits for KerML `Collections` in the library.
+
 The local, non-private and public projections have separate caches. A public
 source import skips private and protected import declarations before traversing
 them; specialization skips private import declarations. Filtering only after

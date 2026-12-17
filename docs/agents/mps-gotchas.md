@@ -11,6 +11,13 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## `execute_run_configuration` output hides end-of-run stats; read `fullOutputPath` (2026-12-17)
+
+Long test output (e.g. debug prints from `_010_ExistingFiles`) is truncated in the tool response,
+and the summary lines printed at the end are lost. Grep the log file named in `fullOutputPath`
+instead. A suite that outlasts the MCP request timeout keeps running in MPS and makes the next call
+fail with a modal-dialog timeout until it finishes.
+
 ## Java `assert` in a parsed test body becomes BaseLanguage `AssertStatement`: say nothing on failure, no-op without `-ea` (2026-12-16)
 
 `mps_mcp_parse_java_and_insert` turns `assert cond;` into BaseLanguage `AssertStatement`. That
