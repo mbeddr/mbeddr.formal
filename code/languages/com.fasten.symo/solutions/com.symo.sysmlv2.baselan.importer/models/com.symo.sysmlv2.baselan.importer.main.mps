@@ -13061,8 +13061,14 @@
           <node concept="2YIFZM" id="6HQ1eJpMVor" role="3clFbG">
             <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
             <ref role="37wK5l" to="5wt7:6HQ1eJpCDbH" resolve="setBounds" />
-            <node concept="37vLTw" id="6HQ1eJpMVos" role="37wK5m">
-              <ref role="3cqZAo" node="7O9Ql6zrU5s" resolve="connEnd" />
+            <node concept="1PxgMI" id="7uKG$VZhMdN" role="37wK5m">
+              <property role="1BlNFB" value="false" />
+              <node concept="37vLTw" id="7uKG$VZhMdO" role="1m5AlR">
+                <ref role="3cqZAo" node="7O9Ql6zrU5s" resolve="connEnd" />
+              </node>
+              <node concept="chp4Y" id="7uKG$VZhMdP" role="3oSUPX">
+                <ref role="cht4Q" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+              </node>
             </node>
             <node concept="37vLTw" id="6HQ1eJpMVot" role="37wK5m">
               <ref role="3cqZAo" node="7O9Ql6zrU5u" resolve="text" />
@@ -13096,14 +13102,26 @@
           <node concept="2YIFZM" id="6HQ1eJpNtxl" role="3clFbG">
             <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
             <ref role="37wK5l" to="5wt7:6HQ1eJpCDbH" resolve="setBounds" />
-            <node concept="37vLTw" id="6HQ1eJpNtxm" role="37wK5m">
-              <ref role="3cqZAo" node="7O9Ql6zrU5G" resolve="connEnd" />
+            <node concept="1PxgMI" id="7uKG$VZhPgl" role="37wK5m">
+              <property role="1BlNFB" value="false" />
+              <node concept="37vLTw" id="7uKG$VZhPgm" role="1m5AlR">
+                <ref role="3cqZAo" node="7O9Ql6zrU5G" resolve="connEnd" />
+              </node>
+              <node concept="chp4Y" id="7uKG$VZhPgn" role="3oSUPX">
+                <ref role="cht4Q" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+              </node>
             </node>
             <node concept="2YIFZM" id="6HQ1eJpNtxv" role="37wK5m">
               <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
               <ref role="37wK5l" to="5wt7:6HQ1eJpCD9E" resolve="lowerText" />
-              <node concept="37vLTw" id="6HQ1eJpNtxw" role="37wK5m">
-                <ref role="3cqZAo" node="7O9Ql6zrU5G" resolve="connEnd" />
+              <node concept="1PxgMI" id="7uKG$VZhSkm" role="37wK5m">
+                <property role="1BlNFB" value="false" />
+                <node concept="37vLTw" id="7uKG$VZhSkn" role="1m5AlR">
+                  <ref role="3cqZAo" node="7O9Ql6zrU5G" resolve="connEnd" />
+                </node>
+                <node concept="chp4Y" id="7uKG$VZhSko" role="3oSUPX">
+                  <ref role="cht4Q" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+                </node>
               </node>
             </node>
             <node concept="37vLTw" id="6HQ1eJpNtxp" role="37wK5m">
@@ -17475,8 +17493,14 @@
                   <node concept="2YIFZM" id="39xV3dUbk1Y" role="3clFbG">
                     <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
                     <ref role="37wK5l" to="5wt7:6HQ1eJpCDbH" resolve="setBounds" />
-                    <node concept="37vLTw" id="39xV3dUbk1Z" role="37wK5m">
-                      <ref role="3cqZAo" node="39xV3dUbjO1" resolve="bound" />
+                    <node concept="1PxgMI" id="7uKG$VZhTbD" role="37wK5m">
+                      <property role="1BlNFB" value="false" />
+                      <node concept="37vLTw" id="7uKG$VZhTbE" role="1m5AlR">
+                        <ref role="3cqZAo" node="39xV3dUbjO1" resolve="bound" />
+                      </node>
+                      <node concept="chp4Y" id="7uKG$VZhTbF" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+                      </node>
                     </node>
                     <node concept="AH0OO" id="39xV3dUbk20" role="37wK5m">
                       <node concept="37vLTw" id="39xV3dUbk21" role="AHHXb">
@@ -22022,8 +22046,14 @@
                   <node concept="2YIFZM" id="39xV3dTBPyF" role="3clFbG">
                     <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
                     <ref role="37wK5l" to="5wt7:6HQ1eJpCDbH" resolve="setBounds" />
-                    <node concept="37vLTw" id="39xV3dTBPyG" role="37wK5m">
-                      <ref role="3cqZAo" node="39xV3dTBPrv" resolve="multiplicity" />
+                    <node concept="1PxgMI" id="7uKG$VZhWf1" role="37wK5m">
+                      <property role="1BlNFB" value="false" />
+                      <node concept="37vLTw" id="7uKG$VZhWf2" role="1m5AlR">
+                        <ref role="3cqZAo" node="39xV3dTBPrv" resolve="multiplicity" />
+                      </node>
+                      <node concept="chp4Y" id="7uKG$VZhWf3" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+                      </node>
                     </node>
                     <node concept="AH0OO" id="39xV3dTBPyH" role="37wK5m">
                       <node concept="37vLTw" id="39xV3dTBPyI" role="AHHXb">
@@ -71259,8 +71289,14 @@
                       <node concept="2YIFZM" id="39xV3dTyoWv" role="3clFbG">
                         <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
                         <ref role="37wK5l" to="5wt7:6HQ1eJpCDbH" resolve="setBounds" />
-                        <node concept="37vLTw" id="39xV3dTyoWw" role="37wK5m">
-                          <ref role="3cqZAo" node="39xV3dTyoPn" resolve="multiplicity" />
+                        <node concept="1PxgMI" id="7uKG$VZhX6k" role="37wK5m">
+                          <property role="1BlNFB" value="false" />
+                          <node concept="37vLTw" id="7uKG$VZhX6l" role="1m5AlR">
+                            <ref role="3cqZAo" node="39xV3dTyoPn" resolve="multiplicity" />
+                          </node>
+                          <node concept="chp4Y" id="7uKG$VZhX6m" role="3oSUPX">
+                            <ref role="cht4Q" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+                          </node>
                         </node>
                         <node concept="AH0OO" id="39xV3dTyoWx" role="37wK5m">
                           <node concept="37vLTw" id="39xV3dTyoWy" role="AHHXb">
@@ -74632,8 +74668,13 @@
                 <node concept="2YIFZM" id="1xZ6N05Qre8" role="3fr31v">
                   <ref role="1Pybhc" to="5wt7:1xZ6N05OKJI" resolve="ControlFunctionCalls" />
                   <ref role="37wK5l" to="5wt7:1xZ6N05P1CB" resolve="hasTrailingCallableArgument" />
-                  <node concept="37vLTw" id="1xZ6N05Qre9" role="37wK5m">
-                    <ref role="3cqZAo" node="1xZ6N05QqXz" resolve="invocation" />
+                  <node concept="1PxgMI" id="7uKG$W0PqHs" role="37wK5m">
+                    <node concept="37vLTw" id="7uKG$W0PqHt" role="1m5AlR">
+                      <ref role="3cqZAo" node="1xZ6N05QqXz" resolve="invocation" />
+                    </node>
+                    <node concept="chp4Y" id="7uKG$W0PqHu" role="3oSUPX">
+                      <ref role="cht4Q" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -75869,8 +75910,13 @@
           <node concept="2YIFZM" id="1xZ6N05QB9H" role="3clFbG">
             <ref role="1Pybhc" to="5wt7:1xZ6N05OKJI" resolve="ControlFunctionCalls" />
             <ref role="37wK5l" to="5wt7:1xZ6N05P1GI" resolve="initializeShorthand" />
-            <node concept="37vLTw" id="1xZ6N05QB9I" role="37wK5m">
-              <ref role="3cqZAo" node="1xZ6N05QB9u" resolve="call" />
+            <node concept="1PxgMI" id="7uKG$W0Prom" role="37wK5m">
+              <node concept="37vLTw" id="7uKG$W0Pron" role="1m5AlR">
+                <ref role="3cqZAo" node="1xZ6N05QB9u" resolve="call" />
+              </node>
+              <node concept="chp4Y" id="7uKG$W0Proo" role="3oSUPX">
+                <ref role="cht4Q" to="5rf1:QOfrkleBq" resolve="SysMLv2QualifiedCalcRef" />
+              </node>
             </node>
             <node concept="2OqwBi" id="1xZ6N05QB9J" role="37wK5m">
               <node concept="Xl_RD" id="1xZ6N05QB9K" role="2Oq$k0">

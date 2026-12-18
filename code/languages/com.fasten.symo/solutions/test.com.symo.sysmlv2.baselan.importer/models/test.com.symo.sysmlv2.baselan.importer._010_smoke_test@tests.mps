@@ -67100,8 +67100,13 @@
             <node concept="2YIFZM" id="2XaKQ3QJNBy" role="33vP2m">
               <ref role="1Pybhc" to="5wt7:5LhAU6C8Tbg" resolve="FeatureRefPolicy" />
               <ref role="37wK5l" to="5wt7:2XaKQ3OX_6B" resolve="endTargets" />
-              <node concept="37vLTw" id="2XaKQ3QJNBz" role="37wK5m">
-                <ref role="3cqZAo" node="2XaKQ3QJLlw" resolve="end" />
+              <node concept="1PxgMI" id="7uKG$W1Ep3r" role="37wK5m">
+                <node concept="37vLTw" id="7uKG$W1Ep3s" role="1m5AlR">
+                  <ref role="3cqZAo" node="2XaKQ3QJLlw" resolve="end" />
+                </node>
+                <node concept="chp4Y" id="7uKG$W1Ep3t" role="3oSUPX">
+                  <ref role="cht4Q" to="5rf1:swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
+                </node>
               </node>
             </node>
           </node>

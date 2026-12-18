@@ -5447,8 +5447,13 @@
               <node concept="2YIFZM" id="27_WM9JzQqN" role="3uHU7B">
                 <ref role="1Pybhc" to="5wt7:5LhAU6C8Tbg" resolve="FeatureRefPolicy" />
                 <ref role="37wK5l" to="5wt7:53JXwH$Jvaj" resolve="chainExpressionOf" />
-                <node concept="37vLTw" id="27_WM9JzQqO" role="37wK5m">
-                  <ref role="3cqZAo" node="27_WM9JzQgq" resolve="name" />
+                <node concept="1PxgMI" id="7uKG$W1Eop7" role="37wK5m">
+                  <node concept="37vLTw" id="7uKG$W1Eop8" role="1m5AlR">
+                    <ref role="3cqZAo" node="27_WM9JzQgq" resolve="name" />
+                  </node>
+                  <node concept="chp4Y" id="7uKG$W1Eop9" role="3oSUPX">
+                    <ref role="cht4Q" to="5rf1:7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+                  </node>
                 </node>
               </node>
               <node concept="10Nm6u" id="27_WM9JzQha" role="3uHU7w" />
@@ -5494,8 +5499,13 @@
                     <node concept="2YIFZM" id="27_WM9JzQqV" role="3K4GZi">
                       <ref role="1Pybhc" to="5wt7:5LhAU6C8Tbg" resolve="FeatureRefPolicy" />
                       <ref role="37wK5l" to="5wt7:53JXwH$Jvbp" resolve="chainExpressionContext" />
-                      <node concept="37vLTw" id="27_WM9JzQqW" role="37wK5m">
-                        <ref role="3cqZAo" node="27_WM9JzQgq" resolve="name" />
+                      <node concept="1PxgMI" id="7uKG$W1Eopa" role="37wK5m">
+                        <node concept="37vLTw" id="7uKG$W1Eopb" role="1m5AlR">
+                          <ref role="3cqZAo" node="27_WM9JzQgq" resolve="name" />
+                        </node>
+                        <node concept="chp4Y" id="7uKG$W1Eopc" role="3oSUPX">
+                          <ref role="cht4Q" to="5rf1:7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+                        </node>
                       </node>
                     </node>
                   </node>

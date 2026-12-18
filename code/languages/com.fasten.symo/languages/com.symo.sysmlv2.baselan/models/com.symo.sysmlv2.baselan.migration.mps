@@ -258,6 +258,9 @@
       </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
+        <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
+      </concept>
       <concept id="6911370362349121511" name="jetbrains.mps.lang.smodel.structure.ConceptId" flags="nn" index="2x4n5u">
         <property id="6911370362349122519" name="conceptName" index="2x4mPI" />
         <property id="6911370362349121516" name="conceptId" index="2x4n5l" />
@@ -268,6 +271,10 @@
         <property id="6911370362349167457" name="propertyId" index="2x5zRo" />
         <property id="6911370362349167455" name="propertyName" index="2x5zRA" />
         <child id="6911370362349167460" name="conceptIdentity" index="2x5zRt" />
+      </concept>
+      <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
+        <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
+        <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
       <concept id="8415841354032330471" name="jetbrains.mps.lang.smodel.structure.ContainmentLinkId" flags="ng" index="HUanS">
         <property id="8415841354032330474" name="linkName" index="HUanP" />
@@ -291,6 +298,9 @@
       </concept>
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
+      </concept>
+      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI">
+        <property id="1238684351431" name="asCast" index="1BlNFB" />
       </concept>
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
@@ -25414,9 +25424,8 @@
                 </node>
                 <node concept="liA8E" id="6HQ1eJqjtuc" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
-                  <node concept="10M0yZ" id="6HQ1eJqjtud" role="37wK5m">
-                    <ref role="1PxDUh" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
-                    <ref role="3cqZAo" to="5wt7:6HQ1eJpCD72" resolve="MULTIPLICITY" />
+                  <node concept="35c_gC" id="7uKG$VYXiF0" role="37wK5m">
+                    <ref role="35c_gD" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
                   </node>
                 </node>
               </node>
@@ -25495,8 +25504,14 @@
           <node concept="2YIFZM" id="6HQ1eJqjtn2" role="3clFbG">
             <ref role="1Pybhc" to="5wt7:6HQ1eJpCD70" resolve="MultiplicityBounds" />
             <ref role="37wK5l" to="5wt7:6HQ1eJpCDbH" resolve="setBounds" />
-            <node concept="37vLTw" id="6HQ1eJqjtn3" role="37wK5m">
-              <ref role="3cqZAo" node="6HQ1eJqjtjf" resolve="node" />
+            <node concept="1PxgMI" id="7uKG$VZi0ed" role="37wK5m">
+              <property role="1BlNFB" value="false" />
+              <node concept="37vLTw" id="7uKG$VZi0ee" role="1m5AlR">
+                <ref role="3cqZAo" node="6HQ1eJqjtjf" resolve="node" />
+              </node>
+              <node concept="chp4Y" id="7uKG$VZi0ef" role="3oSUPX">
+                <ref role="cht4Q" to="5rf1:6coPuU2Lo0D" resolve="SysMLv2Multiplicity" />
+              </node>
             </node>
             <node concept="1eOMI4" id="6HQ1eJqjtn4" role="37wK5m">
               <node concept="3K4zz7" id="6HQ1eJqjtn5" role="1eOMHV">
