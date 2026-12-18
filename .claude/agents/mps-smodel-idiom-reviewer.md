@@ -4,8 +4,9 @@ description: >
   Invoke explicitly to review MPS model code (behavior, constraints, typesystem, editor queries,
   intentions, actions, generator queries, plugins, tests) for low-level Java API use where a core
   MPS language construct exists: MetaAdapterFactory ids and other magic constants, string-keyed
-  SNode API calls, SNode-typed signatures, PersistenceFacade/SNodePointer identities, and plain Java
-  collections instead of smodel and collections-language constructs. Such code breaks silently on
+  SNode API calls, SNode-typed signatures, isInstanceOf tests followed by repeated casts (where
+  ifInstanceOf fits), PersistenceFacade/SNodePointer identities, and plain Java collections instead
+  of smodel and collections-language constructs. Such code breaks silently on
   rename and does not show up in Find Usages. Read-only: reports findings with the smodel replacement,
   never edits the model. Not triggered automatically.
 tools: Read, Grep, Glob, Bash(git diff:*), Bash(git log:*), Bash(git status:*), mcp__mps__mps_mcp_list_open_projects, mcp__mps__mps_mcp_get_current_editor_root_node, mcp__mps__mps_mcp_get_project_structure, mcp__mps__mps_mcp_get_compact_project_structure, mcp__mps__mps_mcp_search_root_node_by_name, mcp__mps__mps_mcp_print_node, mcp__mps__mps_mcp_query_nodes, mcp__mps__mps_mcp_query_structure, mcp__mps__mps_mcp_get_concept_details, mcp__mps__mps_mcp_search_concepts, mcp__mps__mps_mcp_query_types
@@ -90,6 +91,14 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
    | `getParent()` + concept test | `.parent`, `.ancestor<C>` |
    | `getConcept().equals(…)` / `isSubConceptOf` / `instanceof` | `.isInstanceOf(C)`, `.isExactly(C)`, `node:C`, `node as C` |
    | Java `==` / `.equals` on nodes | `:eq:` / `:ne:` |
+   | `if (x.isInstanceOf(C)) { … x:C … x:C … }`, or a Java `(node<C>) x` cast after the test | `ifInstanceOf (x is C c) { … c … }` |
+
+   The last row is about checking a node's concept once and then casting it again and again:
+   - Flag an `isInstanceOf(C)` test, or a `getConcept().isSubConceptOf(C)` test, whose branch casts the
+     same node to `C` more than once.
+   - The `ifInstanceOf` statement (`jetbrains.mps.lang.smodel.structure.IfInstanceOfStatement`) tests
+     the node and binds a variable already typed `node<C>`, so the casts disappear.
+   - A single cast after the test is not a finding; a chain of them is `minor`.
 
 3. **Stringly-typed values**
    - `"true".equals(node.getProperty(…))`, `setProperty(p, b ? "true" : null)`;
