@@ -11,6 +11,17 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## smodel typing traps when retyping SNode code to `node<C>` (2026-12-19)
+
+Three checker errors show up when you tighten a Java `SNode` signature to `node<C>`:
+`isExactly` is only applicable to a `concept<>`, not to a node, so write `node.concept.isExactly(concept/X/)`
+(`Node_GetSConceptOperation` then `Concept_IsExactlyOperation`); `Node_GetConceptOperation` (`.conceptNode`) is
+deprecated, so do not use it for that. Java `SNode` API calls (`getNodeId`, `getProperties`, `removeChild`, ...) on a
+`node<C>` variable report "not a strong subtype of SNode"; wrap the receiver in the downcast `node/` (`SemanticDowncastExpression`).
+`isInstanceOf` on a Java `SNode`-typed variable is "not applicable to SNode"; use a `node<>` variable or a cast local.
+`EnumMemberReference` as an assignment right-hand side is "out of search scope"; use `enum/E/.member` (`EnumerationIdRefExpression`
+in a `DotExpression` with `Enum_MemberLiteral`) instead.
+
 ## `new nlist<C>` has no init values: swapping a `{a, b}` creator drops them silently (2026-12-19)
 
 `SNodeListCreator` (`new nlist<C>`) only has a `createdType` child. `ListCreatorWithInit`
