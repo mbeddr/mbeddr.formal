@@ -27953,7 +27953,7 @@
               <ref role="3cqZAo" node="5PKUUe1v9af" resolve="expected" />
             </node>
             <node concept="Xl_RD" id="5PKUUe1v9aC" role="37vLTx">
-              <property role="Xl_RC" value="    end target[1] : Q :&gt;&gt; D::target;\n" />
+              <property role="Xl_RC" value="    end target :&gt;&gt; D::target[1] : Q;\n" />
             </node>
           </node>
         </node>
