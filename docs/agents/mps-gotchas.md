@@ -11,6 +11,27 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## Merging "identical" helpers: `x:C` casts, and a blueprint `VariableReference` needs a plain name (2026-12-19)
+
+Two traps when de-duplicating private helpers into one shared static method:
+
+- Look-alike bodies are not interchangeable. `node<ISysMLv2Ref> r; r.resolvedTarget()` dispatches virtually
+  and never casts, while `node:ISysMLv2Ref.resolvedTarget()` is a real `SNodeOperations.cast` that throws
+  `NodeCastException` for a node of another concept (here a `SysMLv2QualifiedCalcRef`). Compare the
+  callers' runtime concepts, not just the printed body, and run the check-rule and scope tests: the model
+  check stays green (0 errors) while ~180 tests fail.
+- In a `childJson` blueprint, a `VariableReference` whose `variableDeclaration` target is a full `r:...`
+  node reference is stored unresolved (warning "did not resolve; stored it unresolved"). Give the plain
+  variable name (`"target":"call"`), or fix it afterwards with SET REFERENCE and the parameter's `r:` ref.
+
+## Use of an `ifInstanceOf` variable in a blueprint is an `IfInstanceOfVarReference` (2026-12-19)
+
+In a JSON blueprint, a use of the variable bound by `ifInstanceOf (x is C v)` must be a
+`jetbrains.mps.lang.smodel.structure.IfInstanceOfVarReference`, whose `baseVariableDeclaration` resolves by plain name
+(`{"role":"baseVariableDeclaration","target":"v"}`). A plain `VariableReference` to that variable stays unresolved
+("did not resolve; stored it unresolved", `fixReferences.stillBroken > 0`), although it looks right in the printed text.
+The `IfInstanceOfVariable` itself (child `variable`, with `type` and `name`) is created together with the statement.
+
 ## Java API on `model<>` / `node<>` values needs the `/` downcast (2026-12-19)
 
 `node<>` is not a strong subtype of `SNode`, and `model` (from `node.model`) is not one of `SModel`: a Java
