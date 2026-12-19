@@ -5,8 +5,9 @@ description: >
   intentions, actions, generator queries, plugins, tests) for low-level Java API use where a core
   MPS language construct exists: MetaAdapterFactory ids and other magic constants, string-keyed
   SNode API calls, SNode-typed signatures, isInstanceOf tests followed by repeated casts (where
-  ifInstanceOf fits), PersistenceFacade/SNodePointer identities, and plain Java collections instead
-  of smodel and collections-language constructs. Such code breaks silently on
+  ifInstanceOf fits), PersistenceFacade/SNodePointer identities, plain Java collections instead
+  of smodel and collections-language constructs, and list<node<C>> where nlist<C> fits. Such code
+  breaks silently on
   rename and does not show up in Find Usages. Read-only: reports findings with the smodel replacement,
   never edits the model. Not triggered automatically.
 tools: Read, Grep, Glob, Bash(git diff:*), Bash(git log:*), Bash(git status:*), mcp__mps__mps_mcp_list_open_projects, mcp__mps__mps_mcp_get_current_editor_root_node, mcp__mps__mps_mcp_get_project_structure, mcp__mps__mps_mcp_get_compact_project_structure, mcp__mps__mps_mcp_search_root_node_by_name, mcp__mps__mps_mcp_print_node, mcp__mps__mps_mcp_query_nodes, mcp__mps__mps_mcp_query_structure, mcp__mps__mps_mcp_get_concept_details, mcp__mps__mps_mcp_search_concepts, mcp__mps__mps_mcp_query_types
@@ -124,8 +125,15 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
    - `new ArrayList<SNode>()`, `List<SNode>` / `Iterable<SNode>` in signatures;
    - index loops, iterator loops, streams or `instanceof` filters over nodes.
 
-   Replace with `list<node<C>>`, `new arraylist<…>`, `sequence<…>`, `.where`, `.select`,
+   Replace with `nlist<C>`, `new nlist<C>`, `sequence<…>`, `.where`, `.select`,
    `.ofConcept<C>`, `.any`, `.first`, `foreach`.
+
+   Lists of nodes are `nlist<C>` / `nlist<>` (`jetbrains.mps.lang.smodel.structure.SNodeListType`)
+   and are created with `new nlist<C>` (`SNodeListCreator`), not `list<node<C>>` /
+   `new arraylist<node<C>>`. Flag a `list<node<…>>` declaration or creator as `minor`. The two
+   types are subtypes of each other, so the swap never breaks a caller. Lists of non-node values
+   stay `list<T>`. Exception: `new arraylist<node<C>>{a, b}` with init values (or `copyFrom`)
+   stays, because `new nlist<C>` has no init values. Don't flag it.
 7. **Bypassing behavior and generated runtime helpers**
    - `BHReflection.invoke` or behavior methods called by string name;
    - hand-called `SPropertyOperations`, `SLinkOperations`, `SNodeOperations`, `SConceptOperations`

@@ -11,6 +11,15 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## `new nlist<C>` has no init values: swapping a `{a, b}` creator drops them silently (2026-12-19)
+
+`SNodeListCreator` (`new nlist<C>`) only has a `createdType` child. `ListCreatorWithInit`
+(`new arraylist<node<C>>{a, b}`) also has `initValue`, `copyFrom` and `initSize`. If you replace
+a creator with an `SNodeListCreator` blueprint through `update_node` SET CHILD, those children
+are discarded without any error or warning. The model check stays clean, and the code silently
+builds an empty list. Before a bulk `list<node<…>>` → `nlist<…>` sweep, skip creators that
+have any of these children.
+
 ## Replacing a local variable or comment word leaves stale references and split words (2026-12-18)
 
 Replacing a `LocalVariableDeclarationStatement` via `parse_java_and_insert` (`mode: replace`) creates a
