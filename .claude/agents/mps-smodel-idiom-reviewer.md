@@ -166,6 +166,15 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
   that `SNode` spreads into the code's own signatures.
 - **Plain Java files** outside MPS models: hand-written `.java` in a regular source root, where the
   MPS languages are not available.
+- **Migration code.** `MigrationScript` / `PureMigrationScript` roots in a language's `migration`
+  model, and the helper classes they call. A migration runs on models saved with an older version
+  of the language and addresses the meta-model *as it was at that version*: by `MetaAdapterFactory`
+  id, through the raw `SNode` API, with string role names. That holds for features that still exist
+  as well as removed ones: a `concept/…/` / `link/…/` literal or `node<C>` typing would tie the
+  migration to the current structure and break it, or silently change its meaning, when the language
+  changes later. Don't suggest literals, typed access or smodel collections there. Report only real
+  defects, such as a migration that moves children into a role no later migration picks up; check
+  the later migrations (by `fromVersion`) before calling something a dead end.
 - **The `.getProperty` / `.setProperty` on `node/` exception** that the skill names for a class that
   already keeps `LINKS` / `CONCEPTS` constants. Report it as a nit: a candidate to migrate as a
   whole, not line by line.
@@ -184,7 +193,7 @@ Group findings by root. For each finding give:
   concept, link or property you verified with `get_concept_details`, and any import the model needs.
 - **Severity:**
   - `important`: magic ids or strings that bind to the meta-model, design-time identities, stringly
-    values;
+    values (except in migration code, see "Not a finding");
   - `minor`: untyped signatures and Java collections that still work after a rename;
   - `nit`: style and deprecated forms.
 
