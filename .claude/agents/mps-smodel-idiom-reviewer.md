@@ -121,6 +121,20 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
 
    Replace with `node<C>`, `nlist<C>`, `sequence<node<C>>` or `concept<C>`, so that smodel access
    and Find Usages work through them.
+
+   For a fixed-role or fixed-property lookup on an `SNode`, trace the receiver back to its
+   parameter or producer. If the concept is guaranteed there, propose a `node<C>` type at that
+   boundary and direct access through the declared feature. If the receiver can have different
+   concepts, use `node<>` and bind the specific concept with `ifInstanceOf` before accessing its
+   features. For example, replace `SNode lhs = child(expression, LEFT)` with
+   `node<ISysMLv2Expression> lhs = binary.left`, where `binary` is a typed parameter or a bound
+   `SysMLv2BinaryExpression`. Flag `:BaseConcept` casts used only to make smodel operations available.
+
+   Report the signature, lookup, and affected callers as one finding. Use `FIND_USAGES` before
+   proposing a signature change. Scan the rest of the affected method for the same pattern,
+   including sibling roles and Java node collections, and include those sites in the replacement.
+   In the handoff, ask the implementer to review the resulting method and check affected callers
+   in MPS before marking the finding fixed.
 6. **Java collections where the collections language fits**
    - `new ArrayList<SNode>()`, `List<SNode>` / `Iterable<SNode>` in signatures;
    - index loops, iterator loops, streams or `instanceof` filters over nodes.
