@@ -11,6 +11,26 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## Java API on `model<>` / `node<>` values needs the `/` downcast (2026-12-19)
+
+`node<>` is not a strong subtype of `SNode`, and `model` (from `node.model`) is not one of `SModel`: a Java
+call such as `getRepository()` or `getChildren(SContainmentLink)` on it is reported "type … is not a strong
+subtype" plus "out of search scope". Wrap the operand in a `SemanticDowncastExpression` (`(node.model)/.getRepository()`),
+and for a possibly-null receiver put a `CheckedDotExpression` (`?.`) as the outer dot. `node-ptr<>` resolves with the smodel
+`NodePointer_ResolveOperation` (child `repositoryArg`), not the Java `resolve`. Collection operations on `set<>` need the
+collections ops (`add`, `addAll`, `testAdd`, `remove` element), not Java `Set` calls.
+
+## `node:C` is not a null-returning cast; `node as C` is (2026-12-19)
+
+`x:C` (`SNodeTypeCastExpression` without `asCast`) does not return null for a node of another concept.
+`SNodeOperations.cast` checks `isInstanceOf` and, on a mismatch, throws `NodeCastException` when cast
+exceptions are enabled, otherwise logs a warning and returns the node unchanged. Only `x as C`
+(`asCast=true`) yields null. So replacing `node.getChildren(dynamicLink)` (empty list for any node
+without that link) by `node:C.link` silently changes behavior for non-C nodes; use
+`(node as C).link` (link access on null gives null / an empty list) or guard with `isInstanceOf` /
+`ifInstanceOf`. `x:C` is only safe where `x` is already known to be a C (e.g. inside
+`while (x.isInstanceOf(C))`).
+
 ## `has error … with message` must include the `Error: ` prefix (2026-12-19)
 
 A `NodeErrorCheckOperation` can carry an `expectedMessage` (`ExpectedMessageContainer.text`, shown as
