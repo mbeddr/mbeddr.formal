@@ -30738,13 +30738,8 @@
                     <node concept="2YIFZM" id="fNDJb86qpY" role="3uHU7B">
                       <ref role="37wK5l" node="fNDJb8ybuL" resolve="rawText" />
                       <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
-                      <node concept="2OqwBi" id="fNDJb86BiZ" role="37wK5m">
-                        <node concept="37vLTw" id="fNDJb86Axd" role="2Oq$k0">
-                          <ref role="3cqZAo" node="fNDJb86qp_" resolve="cross" />
-                        </node>
-                        <node concept="liA8E" id="fNDJb86Bj0" role="2OqNvi">
-                          <ref role="37wK5l" to="guqe:~SysMLv2Parser$OwnedCrossFeatureContext.basicUsagePrefix()" resolve="basicUsagePrefix" />
-                        </node>
+                      <node concept="37vLTw" id="5ZAYj_1wM_n" role="37wK5m">
+                        <ref role="3cqZAo" node="fNDJb86qp_" resolve="cross" />
                       </node>
                     </node>
                     <node concept="Xl_RD" id="fNDJb86qq0" role="3uHU7w">

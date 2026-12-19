@@ -144,6 +144,7 @@ name
 // Keywords that appear as names in the official OMG standard library.
 // These are contextually unreserved — valid as identifiers in name positions.
 // CLASS: KerML-only keyword, not reserved in SysML v2 (e.g. `attribute class : DiagnosticClassEnum`).
+// IN, OUT, STATE: used as item names and qualified-name segments in the OMG release files (`item in : Data`, `lib.if_lib.state`).
 unreservedKeyword
     : TYPE
     | MULTIPLICITY
@@ -160,6 +161,9 @@ unreservedKeyword
     | INTERACTION
     | METACLASS
     | CLASS
+    | IN
+    | OUT
+    | STATE
     ;
 
 // ===== Parser rules =====
