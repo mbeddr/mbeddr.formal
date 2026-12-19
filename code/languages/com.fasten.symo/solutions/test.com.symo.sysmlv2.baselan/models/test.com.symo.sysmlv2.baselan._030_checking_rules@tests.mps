@@ -21837,6 +21837,19 @@
         <property role="TrG5h" value="TriggerArgumentContracts" />
         <node concept="3Z9vzX" id="cHHaqM4a22" role="2h0jOs">
           <property role="TrG5h" value="TimingContracts" />
+          <node concept="8EhVW" id="Kx9n48AFnL" role="3Z9vGx">
+            <property role="TrG5h" value="Label" />
+            <node concept="35c6Ng" id="Kx9n48AFnM" role="66U85">
+              <node concept="AsIwX" id="Kx9n48AFnO" role="2_tBl3">
+                <node concept="AsIwU" id="Kx9n48AFnP" role="AsIwY">
+                  <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="Kx9n48AFnQ" role="AsIwY">
+                  <ref role="AsIwW" to="l681:44cY$cuHoAm" resolve="String" />
+                </node>
+              </node>
+            </node>
+          </node>
           <node concept="66U8D" id="cHHaqM4a23" role="3Z9vGx">
             <property role="TrG5h" value="CheckRadioTiming" />
             <node concept="8EhU9" id="cHHaqM4a24" role="66U86">
@@ -21887,6 +21900,16 @@
                   </node>
                   <node concept="AsIwU" id="cHHaqM4a2r" role="AsIwY">
                     <ref role="AsIwW" to="l681:44cY$cuHoAC" resolve="Integer" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8EhU9" id="Kx9n48AGBa" role="66U86">
+              <property role="TrG5h" value="label" />
+              <node concept="35c6Ng" id="Kx9n48AGBb" role="SPUDp">
+                <node concept="AsIwX" id="Kx9n48AGBd" role="2_tBl3">
+                  <node concept="AsIwU" id="Kx9n48AGBe" role="AsIwY">
+                    <ref role="AsIwW" node="Kx9n48AFnL" resolve="Label" />
                   </node>
                 </node>
               </node>
@@ -22365,6 +22388,57 @@
                 </node>
               </node>
               <node concept="35c6Nh" id="cHHaqM4a7m" role="34u_n1">
+                <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+              </node>
+            </node>
+            <node concept="34u_n2" id="Kx9n48AHm2" role="66U86">
+              <property role="TrG5h" value="stringSubtypeCondition" />
+              <node concept="35c6Nh" id="Kx9n48AHm3" role="34u_n0">
+                <property role="3BsQkQ" value="mwptYtLWO0/inout" />
+                <node concept="3a$voH" id="Kx9n48AHm4" role="7Qp9p">
+                  <property role="3a$voE" value="64MdQhhrQXw/when" />
+                  <node concept="2fefcC" id="Kx9n48AI55" role="3a$voF">
+                    <node concept="7CXmI" id="Kx9n48AI56" role="lGtFl">
+                      <node concept="1TM$A" id="Kx9n48AI57" role="7EUXB">
+                        <node concept="2PYRI3" id="Kx9n48AI58" role="3lydEf">
+                          <ref role="39XzEq" to="6e71:cHHaqM3bhR" />
+                        </node>
+                        <node concept="1DMPye" id="Kx9n48AI59" role="1DMPz9">
+                          <property role="1DMPyf" value="Error: [trigger-argument-type] 'when' requires a Boolean argument; found String." />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="8d1xg" id="Kx9n48AI5a" role="2fefcB">
+                      <node concept="fooMJ" id="Kx9n48AI5b" role="OOehQ">
+                        <node concept="AsIwX" id="Kx9n48AI5f" role="fooMH">
+                          <node concept="AsIwU" id="Kx9n48AI5g" role="AsIwY">
+                            <ref role="AsIwW" node="cHHaqM4a2g" resolve="ready" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="8d1xg" id="Kx9n48AI5h" role="2fefcu">
+                      <node concept="fooMJ" id="Kx9n48AI5i" role="OOehQ">
+                        <node concept="AsIwX" id="Kx9n48AI5m" role="fooMH">
+                          <node concept="AsIwU" id="Kx9n48AI5n" role="AsIwY">
+                            <ref role="AsIwW" node="Kx9n48AGBa" resolve="label" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="8d1xg" id="Kx9n48AI5o" role="2feffR">
+                      <node concept="fooMJ" id="Kx9n48AI5p" role="OOehQ">
+                        <node concept="AsIwX" id="Kx9n48AI5t" role="fooMH">
+                          <node concept="AsIwU" id="Kx9n48AI5u" role="AsIwY">
+                            <ref role="AsIwW" node="Kx9n48AGBa" resolve="label" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="35c6Nh" id="Kx9n48AHmh" role="34u_n1">
                 <property role="3BsQkQ" value="14BVFjUMGE9/in" />
               </node>
             </node>

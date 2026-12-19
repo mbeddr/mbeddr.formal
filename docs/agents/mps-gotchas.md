@@ -11,6 +11,16 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## `has error … with message` must include the `Error: ` prefix (2026-12-19)
+
+A `NodeErrorCheckOperation` can carry an `expectedMessage` (`ExpectedMessageContainer.text`, shown as
+`has error <rule> with message "…"`). The runtime (`CheckExpectedMessageRunnable.isMessageExpected`) compares it with
+`Objects.equals` against `NodeReportItem.getMessage()`, and in MPS 2026.1 that message includes the severity
+prefix: write `Error: [my-rule] text.`, not the string the checking rule passes to `error`. Without the prefix, both the
+per-node check and the file's `check … for error messages` fail ("does not have the expected 'error' message",
+"Error: … Node '…'"), even though the rule fired correctly. `mps_mcp_check_root_node_problems` prints the message in the
+exact form to copy. An empty text means "any message from this rule".
+
 ## smodel typing traps when retyping SNode code to `node<C>` (2026-12-19)
 
 Three checker errors show up when you tighten a Java `SNode` signature to `node<C>`:
