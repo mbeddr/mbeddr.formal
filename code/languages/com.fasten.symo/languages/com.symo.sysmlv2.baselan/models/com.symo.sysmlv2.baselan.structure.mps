@@ -185,11 +185,19 @@
       <property role="IQ2nx" value="7267068243728800124" />
       <property role="TrG5h" value="isRecursive" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+      <node concept="asaX9" id="36QEctTrGg0" role="lGtFl">
+        <property role="YLPcu" value="language version 41" />
+        <property role="YLQ7P" value="Use SysMLv2RecursiveImportSuffix in importedName.segments" />
+      </node>
     </node>
     <node concept="1TJgyi" id="6jpO12DYx_Z" role="1TKVEl">
       <property role="IQ2nx" value="7267068243728800127" />
       <property role="TrG5h" value="isNamespace" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+      <node concept="asaX9" id="36QEctTrGfW" role="lGtFl">
+        <property role="YLPcu" value="language version 41" />
+        <property role="YLQ7P" value="Use SysMLv2NamespaceImportSuffix in importedName.segments" />
+      </node>
     </node>
     <node concept="PrWs8" id="fNDJb3A_y6" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
@@ -2054,7 +2062,7 @@
     <property role="TrG5h" value="SysMLv2QualifiedNameSegment" />
     <property role="3GE5qa" value="references" />
     <property role="R4oN_" value="One segment of a qualified name: a plain reference to a named element, resolved in the scope narrowed by the previous segment." />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <ref role="1TJDcQ" node="5ZAYj_5X4$W" resolve="SysMLv2AbstractQualifiedNameSegment" />
     <node concept="1TJgyj" id="7vLXn5hwLPd" role="1TKVEi">
       <property role="IQ2ns" value="8642959026948349261" />
       <property role="20kJfa" value="target" />
@@ -2070,7 +2078,7 @@
   <node concept="1TIwiD" id="7vLXn5hwLPc">
     <property role="EcuMT" value="8642959026948349260" />
     <property role="TrG5h" value="SysMLv2QualifiedName" />
-    <property role="R4oN_" value="Qualified name A::B::C: either a chain of reference segments (reified) or a plain text (not reified), never both." />
+    <property role="R4oN_" value="A qualified name has either named reference segments or unresolved plain text. An import or expose may end with wildcard segments after the base name in either form." />
     <property role="3GE5qa" value="references" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="7vLXn5hwLPe" role="1TKVEl">
@@ -2083,7 +2091,7 @@
       <property role="20kJfa" value="segments" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="7vLXn5hwLPb" resolve="SysMLv2QualifiedNameSegment" />
+      <ref role="20lvS9" node="5ZAYj_5X4$W" resolve="SysMLv2AbstractQualifiedNameSegment" />
     </node>
     <node concept="PrWs8" id="7vLXn5hRnX8" role="PzmwI">
       <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
@@ -4139,6 +4147,38 @@
     <node concept="PrWs8" id="5yvYm05bI7w" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+  </node>
+  <node concept="1TIwiD" id="5ZAYj_23Gtu">
+    <property role="EcuMT" value="6910484702563321694" />
+    <property role="TrG5h" value="SysMLv2ImportSuffix" />
+    <property role="R4oN_" value="Suffix of an import or expose qualified name" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="references" />
+    <ref role="1TJDcQ" node="5ZAYj_5X4$W" resolve="SysMLv2AbstractQualifiedNameSegment" />
+  </node>
+  <node concept="1TIwiD" id="5ZAYj_23Gtv">
+    <property role="EcuMT" value="6910484702563321695" />
+    <property role="TrG5h" value="SysMLv2NamespaceImportSuffix" />
+    <property role="34LRSv" value="::*" />
+    <property role="R4oN_" value="Namespace import suffix" />
+    <property role="3GE5qa" value="references" />
+    <ref role="1TJDcQ" node="5ZAYj_23Gtu" resolve="SysMLv2ImportSuffix" />
+  </node>
+  <node concept="1TIwiD" id="5ZAYj_23Gtw">
+    <property role="EcuMT" value="6910484702563321696" />
+    <property role="TrG5h" value="SysMLv2RecursiveImportSuffix" />
+    <property role="34LRSv" value="::**" />
+    <property role="R4oN_" value="Recursive import suffix" />
+    <property role="3GE5qa" value="references" />
+    <ref role="1TJDcQ" node="5ZAYj_23Gtu" resolve="SysMLv2ImportSuffix" />
+  </node>
+  <node concept="1TIwiD" id="5ZAYj_5X4$W">
+    <property role="EcuMT" value="6910484702628694332" />
+    <property role="TrG5h" value="SysMLv2AbstractQualifiedNameSegment" />
+    <property role="R4oN_" value="A named segment or wildcard suffix of a qualified name" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="references" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
   </node>
 </model>
 

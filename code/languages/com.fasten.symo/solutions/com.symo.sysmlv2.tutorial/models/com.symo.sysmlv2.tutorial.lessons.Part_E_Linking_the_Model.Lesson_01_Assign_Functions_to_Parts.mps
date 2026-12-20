@@ -2,7 +2,7 @@
 <model ref="r:b72c5de8-703c-4579-b9f4-0ac2015a7bfe(com.symo.sysmlv2.tutorial.lessons.Part_E_Linking_the_Model.Lesson_01_Assign_Functions_to_Parts)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports />
   <registry>
@@ -22,6 +22,7 @@
       <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
         <child id="717440187291777390" name="connectorEnds" index="2uUmly" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
         <property id="717440187291777388" name="withKeyword" index="2uUmlw" />
@@ -67,7 +68,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -178,12 +178,12 @@
         <property role="1_pRss" value="The delivery system holds both views side by side: the functions it performs and the parts it is made of. Each allocate statement links one function to the part that performs it. The function stays where it is, in the action; the part stays where it is, in the drone or the ground station. The allocation is the link between them." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFiGq" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5Y_BWoWFiGr" role="AsIwy">
           <node concept="AsIwU" id="5Y_BWoWFiJQ" role="AsIwY">
             <ref role="AsIwW" node="5Y_BWoWFiFZ" resolve="DroneDesign" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa1" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="5Y_BWoWFiGs" role="3Z9vGx">
@@ -358,12 +358,12 @@
         <property role="1_pRss" value="Two steps for a larger model. First, say once what kind of link an allocation is: an allocation def with one end for the function and one for the part that performs it. Second, write the coarse decision first, the delivery is done by the drone, and refine it inside: the allocations in the body say which part of the drone does which step. Name an allocation when you want to refer to it later, for example in a review or from a requirement." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFiHm" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5Y_BWoWFiHn" role="AsIwy">
           <node concept="AsIwU" id="5Y_BWoWFiJV" role="AsIwY">
             <ref role="AsIwW" node="5Y_BWoWFiFZ" resolve="DroneDesign" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa2" role="AsIwY" />
         </node>
       </node>
       <node concept="66VQu" id="5Y_BWoWFiHo" role="3Z9vGx">

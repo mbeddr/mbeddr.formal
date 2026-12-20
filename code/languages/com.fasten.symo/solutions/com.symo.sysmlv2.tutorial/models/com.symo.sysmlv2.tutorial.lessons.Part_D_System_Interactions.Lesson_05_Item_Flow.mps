@@ -2,7 +2,7 @@
 <model ref="r:59543e9d-f164-47b4-bc4b-f1f011dd4d1e(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_05_Item_Flow)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
@@ -27,6 +27,7 @@
       </concept>
       <concept id="513536879153478586" name="com.symo.sysmlv2.baselan.structure.SysMLv2PayloadFeature" flags="ng" index="q8gyC" />
       <concept id="513536879153478585" name="com.symo.sysmlv2.baselan.structure.SysMLv2SuccessionFlowUsage" flags="ng" index="q8gyF" />
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="7743382020033104810" name="com.symo.sysmlv2.baselan.structure.SysMLv2FlowEnd" flags="ng" index="2zj$X1">
         <child id="7743382020033104812" name="flowFeature" index="2zj$X7" />
@@ -78,7 +79,6 @@
         <property id="7683152174536561380" name="withThen" index="1W9pzm" />
       </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -242,12 +242,12 @@
         <property role="1_pRss" value="In Lesson 4 the steps of the mission got an order. Now they get content: a flow says which item travels from one step to the next. The source is an out item of an earlier step, the target is an in item of a later step. The words of tell the type of the item that is passed; it must fit both ends. A flow does not order the steps. The order comes from first and then, as before." />
       </node>
       <node concept="3Z0THl" id="QOfr92JrC" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfr92JrD" role="AsIwy">
           <node concept="AsIwU" id="QOfr93iWx" role="AsIwY">
             <ref role="AsIwW" node="QOfr92JqR" resolve="ItemFlowRecap" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9W" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="QOfr92JrE" role="3Z9vGx">
@@ -495,12 +495,12 @@
         <property role="1_pRss" value="A flow can have a name, so that other parts of the model can refer to it, and a type, a flow def that says what kind of transfer it is. The name comes right after the word flow, the type after a colon: flow parcelToFly : ParcelTransfer of Parcel from ... The words of Parcel may stay, they make the item visible at a glance. flow from ... to ... without of leaves the item type open; use it only for a first sketch. flow all carries every item that the source offers." />
       </node>
       <node concept="3Z0THl" id="QOfr92JsK" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfr92JsL" role="AsIwy">
           <node concept="AsIwU" id="QOfr93iWE" role="AsIwY">
             <ref role="AsIwW" node="QOfr92JqR" resolve="ItemFlowRecap" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9X" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="QOfr92JsM" role="3Z9vGx">
@@ -1023,12 +1023,12 @@
         <property role="1_pRss" value="Often a step may start only after the item has arrived. Then the flow and the order say the same thing twice: first pickUp then fly; and flow of Parcel from pickUp.parcel to fly.parcel;. A succession flow says both at once: it is a flow, and its source step must finish before its target step starts. Use it where the item is the reason for the order. Keep plain then for steps that follow each other without passing anything." />
       </node>
       <node concept="3Z0THl" id="QOfr93bsI" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfr93bsJ" role="AsIwy">
           <node concept="AsIwU" id="QOfr93iWS" role="AsIwY">
             <ref role="AsIwW" node="QOfr92JqR" resolve="ItemFlowRecap" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9Y" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="QOfr93bsK" role="3Z9vGx">

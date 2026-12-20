@@ -2,7 +2,7 @@
 <model ref="r:7c24c376-0540-4ba2-bd1d-71586919325f(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_04_Define_Domain_Concepts_With_Semantic_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -29,6 +29,7 @@
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
       <concept id="513536879129408047" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadataUsage" flags="ng" index="sG$4X" />
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -70,7 +71,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -98,11 +98,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VqGf0" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="2XaKQ3VqGf1" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VqJYy" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcH" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="2XaKQ3VqGf2" role="3Z9vGx">
@@ -157,11 +157,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VqGff" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="2XaKQ3VqGfg" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VqJYA" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcI" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="2XaKQ3VqGfh" role="3Z9vGx">
@@ -296,11 +296,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VqGfV" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="2XaKQ3VqGfW" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VqJYJ" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcJ" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="2XaKQ3VqGfX" role="3Z9vGx">
@@ -399,11 +399,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VqGgm" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="2XaKQ3VqGgn" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VqJYR" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcK" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="2XaKQ3VqGgo" role="3Z9vGx">

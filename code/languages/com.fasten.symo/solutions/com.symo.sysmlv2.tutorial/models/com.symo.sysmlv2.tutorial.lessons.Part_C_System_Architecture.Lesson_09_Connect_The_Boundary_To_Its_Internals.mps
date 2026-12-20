@@ -2,7 +2,7 @@
 <model ref="r:1b158135-05d7-4c53-8f45-fe6bb6bb7a83(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_09_Connect_The_Boundary_To_Its_Internals)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -23,6 +23,7 @@
       <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
         <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
@@ -63,7 +64,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -275,12 +275,12 @@
       <property role="TrG5h" value="ControllerReplacement" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="4WRUqFfWGXu" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="4WRUqFfWGXv" role="AsIwy">
           <node concept="AsIwU" id="4WRUqFfWGXw" role="AsIwY">
             <ref role="AsIwW" node="4WRUqFfWGWu" resolve="CommandBoundary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9D" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="4WRUqFfWGXx" role="3Z9vGx">

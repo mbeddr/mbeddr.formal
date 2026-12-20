@@ -2,7 +2,7 @@
 <model ref="r:da387516-5be4-4159-abd8-d326e850d9ed(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_02_Reuse_And_Restrict_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -10,7 +10,7 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
-      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
+      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationUsage" flags="ng" index="0AGBM" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
@@ -32,6 +32,7 @@
         <property id="7270937307996101792" name="isDefaultValue" index="7Qp9l" />
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="513536879086209026" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataBodyUsage" flags="ng" index="vRRGg" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -84,7 +85,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -115,12 +115,12 @@
         <property role="1_pRss" value="A project vocabulary is easier to reuse when it has one library owner. ReviewLibrary repeats the J1 vocabulary so this lesson is self-contained. ReviewRecord remains the general record. ActionReview specializes it, inherits reviewer, status and safetyRelevant, and adds evidenceId.&#10;&#10;The two anonymous reference features subset annotatedElement, the feature inherited through the standard metadata base type. Each is typed by a reflective metaclass: SysML::ActionDefinition describes action definitions in the model; SysML::ActionUsage describes action usages. These are metaclasses, not the project action definitions being annotated. The two restrictions permit either kind of target." />
       </node>
       <node concept="3Z0THl" id="5GrCtd940mf" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd940mg" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd940mh" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcq" role="AsIwY" />
         </node>
       </node>
       <node concept="0AGBL" id="5GrCtd940mi" role="3Z9vGx">
@@ -267,12 +267,12 @@
       <property role="TrG5h" value="ReviewedActions" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="5GrCtd940n3" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd940n4" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd940n5" role="AsIwY">
             <ref role="AsIwW" node="5GrCtd940md" resolve="ReviewLibrary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcr" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940n6" role="3Z9vGx">
@@ -513,12 +513,12 @@
       <property role="TrG5h" value="FlightCommandReviewExercise" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="5GrCtd940oh" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd940oi" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd940oj" role="AsIwY">
             <ref role="AsIwW" node="5GrCtd940md" resolve="ReviewLibrary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcs" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940ok" role="3Z9vGx">
@@ -556,12 +556,12 @@
       <property role="TrG5h" value="FlightCommandReviewSolution" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="5GrCtd940ou" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd940ov" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd940ow" role="AsIwY">
             <ref role="AsIwW" node="5GrCtd940md" resolve="ReviewLibrary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZct" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd940ox" role="3Z9vGx">

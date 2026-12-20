@@ -2,7 +2,7 @@
 <model ref="r:9bcdd646-fc9a-4708-aadb-bcea16a50d16(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_02_Use_Cases)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports />
   <registry>
@@ -24,6 +24,7 @@
       <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -57,7 +58,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -121,12 +121,12 @@
         <property role="1_pRss" value="A use case def describes one goal that is reached with the system. Its subject is the system the use case is about; there is exactly one. Its actors are the parties outside the system that take part. Its objective says when the goal counts as reached. The doc of the use case says in one sentence what happens; the steps themselves come in the next lessons, as actions." />
       </node>
       <node concept="3Z0THl" id="7TWXuyi9eYX" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="7TWXuyi9eYY" role="AsIwy">
           <node concept="AsIwU" id="7TWXuyi9f2D" role="AsIwY">
             <ref role="AsIwW" node="7TWXuyi9eYK" resolve="DeliveryActors" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9H" role="AsIwY" />
         </node>
       </node>
       <node concept="66VRQ" id="7TWXuyi9eYZ" role="3Z9vGx">
@@ -202,12 +202,12 @@
         <property role="1_pRss" value="Before any delivery flight, and before any flight that brings a parcel back, the air traffic service must approve the flight plan. Instead of describing this step twice, it is its own use case def, ApproveFlight, and both use cases include it. An include is a use case usage inside another use case: here it has a name (approve) and the use case def it stands for." />
       </node>
       <node concept="3Z0THl" id="7TWXuyi9eZm" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="7TWXuyi9eZn" role="AsIwy">
           <node concept="AsIwU" id="7TWXuyi9f2I" role="AsIwY">
             <ref role="AsIwW" node="7TWXuyi9eYK" resolve="DeliveryActors" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9I" role="AsIwY" />
         </node>
       </node>
       <node concept="66VRQ" id="7TWXuyi9eZo" role="3Z9vGx">
@@ -354,30 +354,30 @@
         <property role="1_pRss" value="The use case defs say which roles take part: a subject and some actors. In the context, a use case usage fills these roles with real parts. subject :&gt;&gt; system = deliverySystem reads: the subject of this use case is the part deliverySystem of the context. The role names (system, customer) and the part names (deliverySystem, recipient) are different on purpose: a role says what someone does in the use case, a part says who it is in the context." />
       </node>
       <node concept="3Z0THl" id="7TWXuyi9f05" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="7TWXuyi9f06" role="AsIwy">
           <node concept="AsIwU" id="7TWXuyi9f2T" role="AsIwY">
             <ref role="AsIwW" node="7TWXuyi9eYK" resolve="DeliveryActors" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9J" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="7TWXuyi9f07" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="7TWXuyi9f08" role="AsIwy">
           <node concept="AsIwU" id="7TWXuyi9f2U" role="AsIwY">
             <ref role="AsIwW" node="7TWXuyi9eYV" resolve="DeliveryUseCases" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9K" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="7TWXuyi9f09" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="7TWXuyi9f0a" role="AsIwy">
           <node concept="AsIwU" id="7TWXuyi9f2V" role="AsIwY">
             <ref role="AsIwW" node="7TWXuyi9eZk" resolve="SharedSteps" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9L" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="7TWXuyi9f0b" role="3Z9vGx">

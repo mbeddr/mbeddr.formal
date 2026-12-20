@@ -2,7 +2,7 @@
 <model ref="r:bd92b617-a3e0-4186-9caf-10002013d0d9(com.symo.sysmlv2.tutorial.lessons.Part_I_Capstone.Lesson_02_Add_Behavior_And_Verification)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -39,6 +39,7 @@
       <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -110,7 +111,6 @@
       <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -139,21 +139,21 @@
     <node concept="3Z9vzX" id="QOfrm8GLc" role="2h0jOs">
       <property role="TrG5h" value="CameraContext" />
       <node concept="3Z0THl" id="QOfrm8GLd" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GLe" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOA" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZc5" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GLf" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GLg" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOB" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZc6" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GLh" role="3Z9vGx">
@@ -320,12 +320,12 @@
     <node concept="3Z9vzX" id="QOfrm8GLN" role="2h0jOs">
       <property role="TrG5h" value="CameraBehavior" />
       <node concept="3Z0THl" id="QOfrm8GLO" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GLP" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOK" role="AsIwY">
             <ref role="AsIwW" node="QOfrm8GLc" resolve="CameraContext" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZc7" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GLQ" role="3Z9vGx">
@@ -374,39 +374,39 @@
     <node concept="3Z9vzX" id="QOfrm8GM3" role="2h0jOs">
       <property role="TrG5h" value="CameraVerification" />
       <node concept="3Z0THl" id="QOfrm8GM4" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GM5" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOO" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZc8" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GM6" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GM7" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOP" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZc9" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GM8" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GM9" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOQ" role="AsIwY">
             <ref role="AsIwW" node="QOfrm8GLc" resolve="CameraContext" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZca" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GMa" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GMb" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOR" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcb" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GMc" role="3Z9vGx">
@@ -522,30 +522,30 @@
     <node concept="3Z9vzX" id="QOfrm8GMy" role="2h0jOs">
       <property role="TrG5h" value="CameraCampaign" />
       <node concept="3Z0THl" id="QOfrm8GMz" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GM$" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOY" role="AsIwY">
             <ref role="AsIwW" node="QOfrm8GLc" resolve="CameraContext" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcc" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GM_" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GMA" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GOZ" role="AsIwY">
             <ref role="AsIwW" node="QOfrm8GLN" resolve="CameraBehavior" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcd" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GMB" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GMC" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GP0" role="AsIwY">
             <ref role="AsIwW" node="QOfrm8GM3" resolve="CameraVerification" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZce" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GMD" role="3Z9vGx">
@@ -645,30 +645,30 @@
     <node concept="3Z9vzX" id="QOfrm8GN0" role="2h0jOs">
       <property role="TrG5h" value="GimbalCaseExercise" />
       <node concept="3Z0THl" id="QOfrm8GN1" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GN2" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GP4" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcf" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GN3" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GN4" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GP5" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcg" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GN5" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GN6" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GP6" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZch" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrm8GN7" role="3Z9vGx">
@@ -797,30 +797,30 @@
     <node concept="3Z9vzX" id="QOfrm8GNt" role="2h0jOs">
       <property role="TrG5h" value="GimbalCaseExerciseSolution" />
       <node concept="3Z0THl" id="QOfrm8GNu" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GNv" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GPc" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZci" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GNw" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GNx" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GPd" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcj" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrm8GNy" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm8GNz" role="AsIwy">
           <node concept="AsIwU" id="QOfrm8GPe" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5A2$" resolve="VerificationCases" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZck" role="AsIwY" />
         </node>
       </node>
       <node concept="3w00Z_" id="QOfrm8GN$" role="3Z9vGx">

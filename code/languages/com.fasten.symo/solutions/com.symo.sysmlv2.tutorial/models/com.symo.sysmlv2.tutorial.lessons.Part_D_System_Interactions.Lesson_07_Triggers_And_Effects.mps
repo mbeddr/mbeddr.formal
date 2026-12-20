@@ -2,7 +2,7 @@
 <model ref="r:1bf1db0a-f02d-4738-9ad1-c96d805eb558(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_07_Triggers_And_Effects)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -32,6 +32,7 @@
       <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -112,7 +113,6 @@
         <child id="6939350625132162850" name="action" index="3QFEA2" />
       </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -556,11 +556,11 @@
     <node concept="3Z9vzX" id="QOfraDETb" role="2h0jOs">
       <property role="TrG5h" value="DroneTimeAndChangeTriggers" />
       <node concept="3Z0THl" id="QOfraDETc" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="QOfraDETd" role="AsIwy">
           <node concept="AsIwU" id="QOfraDEY0" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9Z" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfraDETe" role="3Z9vGx">
@@ -969,11 +969,11 @@
     <node concept="3Z9vzX" id="QOfraDEVR" role="2h0jOs">
       <property role="TrG5h" value="InspectionEventsSolution" />
       <node concept="3Z0THl" id="QOfraDEVS" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="QOfraDEVT" role="AsIwy">
           <node concept="AsIwU" id="QOfraDEY8" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa0" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfraDEVU" role="3Z9vGx">

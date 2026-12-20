@@ -2,7 +2,7 @@
 <model ref="r:283f07df-19ce-4879-9828-572c67cdce45(com.symo.sysmlv2.tutorial.lessons.Part_E_Linking_the_Model.Lesson_02_Satisfy_a_Requirement)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -40,6 +40,7 @@
       <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -99,7 +100,6 @@
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -125,21 +125,21 @@
     <node concept="3Z9vzX" id="QOfrfCNP9" role="2h0jOs">
       <property role="TrG5h" value="DroneRequirements" />
       <node concept="3Z0THl" id="QOfrfCNPa" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNPb" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSw" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa3" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrfCNPc" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNPd" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSx" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa4" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrfCNPe" role="3Z9vGx">
@@ -376,12 +376,12 @@
         <property role="1_pRss" value="A requirement says what must hold; a design says what the system is. The satisfy statement joins the two: it names a requirement and the part that has to meet it. The part takes the place of the requirement's subject, so drone.mass in MaxTakeOffMass means the mass of this drone. The statement is written in the part that owns the drone, here the delivery system." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNPU" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNPV" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSJ" role="AsIwY">
             <ref role="AsIwW" node="QOfrfCNP9" resolve="DroneRequirements" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa5" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="QOfrfCNPW" role="3Z9vGx">
@@ -445,12 +445,12 @@
         <property role="1_pRss" value="Two more forms. Inside a part, satisfy without by says that this part meets the requirement: the enclosing part is the subject. Assert not satisfy records the opposite: the experimental drone is known to be too heavy, and the model says so openly instead of leaving it out." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNQ9" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNQa" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSL" role="AsIwY">
             <ref role="AsIwW" node="QOfrfCNP9" resolve="DroneRequirements" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa6" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="QOfrfCNQb" role="3Z9vGx">
@@ -516,30 +516,30 @@
         <property role="1_pRss" value="The short form refers to a requirement usage that exists already. The long form, satisfy requirement, declares a new requirement usage of a requirement definition at the place where it is satisfied. It gets a name, so that it can be referred to, and its body can give a project value to a limit of the definition: here the heavy-lift variant is allowed 4 kg instead of 2.5 kg. The definition stays unchanged." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNQq" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNQr" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSO" role="AsIwY">
             <ref role="AsIwW" node="QOfrfCNP9" resolve="DroneRequirements" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa7" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrfCNQs" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNQt" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSP" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa8" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrfCNQu" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNQv" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSQ" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZa9" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="QOfrfCNQw" role="3Z9vGx">
@@ -610,21 +610,21 @@
         <property role="1_pRss" value="Exercise (about 10 minutes). The inspection drone carries a camera. The requirement definitions and the requirement usages are given. Complete the InspectionSystem:&#10;1. Say that the drone satisfies cameraMassReq.&#10;2. Say that the camera of the drone satisfies exposureReq. The subject is the path drone.camera.&#10;3. The prototype is known to be too heavy: record that it does not satisfy cameraMassReq, with assert not satisfy." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNQI" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNQJ" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNST" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaa" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrfCNQK" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNQL" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNSU" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZab" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="QOfrfCNQM" role="3Z9vGx">
@@ -891,21 +891,21 @@
         <property role="1_pRss" value="One possible solution. The subject of a satisfy statement is given with by, as a part or as a path to a part: the first statement names the drone, the second the camera inside it, which is the subject of MaxExposureTime. The last statement records that the prototype does not meet the mass requirement." />
       </node>
       <node concept="3Z0THl" id="QOfrfCNR$" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNR_" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNTc" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZac" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrfCNRA" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrfCNRB" role="AsIwy">
           <node concept="AsIwU" id="QOfrfCNTd" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZad" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="QOfrfCNRC" role="3Z9vGx">

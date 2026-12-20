@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin" version="6" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
@@ -296,6 +296,8 @@
       <concept id="513536879129408047" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadataUsage" flags="ng" index="sG$4X" />
       <concept id="1765159472022591763" name="com.symo.sysmlv2.baselan.structure.SysMLv2SelectExpression" flags="ng" index="tFo8z" />
       <concept id="1765159472022591764" name="com.symo.sysmlv2.baselan.structure.SysMLv2CollectExpression" flags="ng" index="tFo8$" />
+      <concept id="6910484702563321696" name="com.symo.sysmlv2.baselan.structure.SysMLv2RecursiveImportSuffix" flags="ng" index="tU3Tp" />
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
@@ -465,6 +467,7 @@
       <concept id="6900243352872269222" name="com.symo.sysmlv2.baselan.structure.SysMLv2LoopBodyActionUsage" flags="ng" index="1Csidz" />
       <concept id="6900243352839394399" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopVariable" flags="ng" index="1Ev8aq" />
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
+      <concept id="8910126785829468666" name="com.symo.sysmlv2.baselan.structure.SysMLv2Expose" flags="ng" index="3IEtzw" />
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
       </concept>
@@ -476,7 +479,6 @@
       </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
         <property id="7267068243728800121" name="isImportAll" index="3d8W_D" />
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -8187,12 +8189,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWURx" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWURy" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWURz" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8_" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWUR$" role="3Z9vGx">
@@ -8218,12 +8220,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWURE" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWURF" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWURG" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8A" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWURH" role="3Z9vGx">
@@ -8271,12 +8273,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWURW" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWURX" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWURY" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8B" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWURZ" role="3Z9vGx">
@@ -8307,12 +8309,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWUS7" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWUS8" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWUS9" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8C" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWUSa" role="3Z9vGx">
@@ -8365,12 +8367,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWUSr" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWUSs" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWUSt" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8D" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWUSu" role="3Z9vGx">
@@ -8395,12 +8397,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWUS$" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWUS_" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWUSA" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8E" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWUSB" role="3Z9vGx">
@@ -8446,12 +8448,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWUSQ" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWUSR" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWUSS" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8F" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWUST" role="3Z9vGx">
@@ -8476,12 +8478,12 @@
           <property role="TrG5h" value="Bench" />
           <node concept="3Z0THl" id="zudXjPWUSZ" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <property role="3d8W_D" value="false" />
             <node concept="AsIwX" id="zudXjPWUT0" role="AsIwy">
               <node concept="AsIwU" id="zudXjPWUT1" role="AsIwY">
                 <ref role="AsIwW" to="l681:zudXjPt3WV" resolve="SequenceFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8G" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="zudXjPWUT2" role="3Z9vGx">
@@ -9999,20 +10001,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08juwU" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juwV" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juwW" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8H" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juwX" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juwY" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juwZ" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8I" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08jux0" role="3Z9vGx">
@@ -10046,20 +10048,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08jux9" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juxa" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juxb" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8J" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juxc" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juxd" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juxe" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8K" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08juxf" role="3Z9vGx">
@@ -10104,20 +10106,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08juxs" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juxt" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juxu" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8L" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juxv" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juxw" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juxx" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8M" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08juxy" role="3Z9vGx">
@@ -10151,20 +10153,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08juxF" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juxG" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juxH" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8N" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juxI" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juxJ" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juxK" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8O" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08juxL" role="3Z9vGx">
@@ -10209,20 +10211,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08juxY" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juxZ" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juy0" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8P" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juy1" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juy2" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juy3" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8Q" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08juy4" role="3Z9vGx">
@@ -10251,20 +10253,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08juyb" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juyc" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juyd" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8R" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juye" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juyf" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juyg" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8S" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08juyh" role="3Z9vGx">
@@ -10312,20 +10314,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08juyx" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juyy" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juyz" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8T" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juy$" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juy_" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juyA" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8U" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08juyB" role="3Z9vGx">
@@ -10354,20 +10356,20 @@
           <property role="TrG5h" value="ArithmeticEditor" />
           <node concept="3Z0THl" id="1xZ6N08juyI" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juyJ" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juyK" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8V" role="AsIwY" />
             </node>
           </node>
           <node concept="3Z0THl" id="1xZ6N08juyL" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="1xZ6N08juyM" role="AsIwy">
               <node concept="AsIwU" id="1xZ6N08juyN" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N07Iy7e" resolve="RealFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8W" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="1xZ6N08juyO" role="3Z9vGx">
@@ -11614,11 +11616,11 @@
           <property role="TrG5h" value="QuantifierEditor" />
           <node concept="3Z0THl" id="VFfRM1yPZ4" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="VFfRM1yPZ5" role="AsIwy">
               <node concept="AsIwU" id="VFfRM1yPZ6" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8X" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="VFfRM1yPZ7" role="3Z9vGx">
@@ -11647,11 +11649,11 @@
           <property role="TrG5h" value="QuantifierEditor" />
           <node concept="3Z0THl" id="VFfRM1yPZe" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="VFfRM1yPZf" role="AsIwy">
               <node concept="AsIwU" id="VFfRM1yPZg" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8Y" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="VFfRM1yPZh" role="3Z9vGx">
@@ -11699,11 +11701,11 @@
           <property role="TrG5h" value="QuantifierEditor" />
           <node concept="3Z0THl" id="VFfRM1yPZx" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="VFfRM1yPZy" role="AsIwy">
               <node concept="AsIwU" id="VFfRM1yPZz" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ8Z" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="VFfRM1yPZ$" role="3Z9vGx">
@@ -11732,11 +11734,11 @@
           <property role="TrG5h" value="QuantifierEditor" />
           <node concept="3Z0THl" id="VFfRM1yPZF" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="VFfRM1yPZG" role="AsIwy">
               <node concept="AsIwU" id="VFfRM1yPZH" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ90" role="AsIwY" />
             </node>
           </node>
           <node concept="8EhU9" id="VFfRM1yPZI" role="3Z9vGx">
@@ -11784,11 +11786,11 @@
           <property role="TrG5h" value="QuantifierMemberEditor" />
           <node concept="3Z0THl" id="VFfRM1EpIh" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="VFfRM1EpIi" role="AsIwy">
               <node concept="AsIwU" id="VFfRM1EpIj" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ91" role="AsIwY" />
             </node>
           </node>
           <node concept="3ZUotO" id="VFfRM1EpIk" role="3Z9vGx">
@@ -11905,11 +11907,11 @@
           <property role="TrG5h" value="QuantifierMemberEditor" />
           <node concept="3Z0THl" id="VFfRM1EpJa" role="3Z9vGx">
             <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-            <property role="3d8W_J" value="true" />
             <node concept="AsIwX" id="VFfRM1EpJb" role="AsIwy">
               <node concept="AsIwU" id="VFfRM1EpJc" role="AsIwY">
                 <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
               </node>
+              <node concept="tU3TA" id="36QEctUlZ92" role="AsIwY" />
             </node>
           </node>
           <node concept="3ZUotO" id="VFfRM1EpJd" role="3Z9vGx">
@@ -13588,6 +13590,428 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_442V_">
+    <property role="TrG5h" value="_120_Import_DeleteNamespaceSuffix" />
+    <property role="3YCmrE" value="Deleting the namespace suffix keeps the recursive suffix" />
+    <node concept="1qefOq" id="5ZAYj_442VA" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_442VB" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442VC" role="2h0jOs">
+          <property role="TrG5h" value="DeleteSuffixLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_442VD" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_442VE" role="AsIwy">
+            <property role="AsIwZ" value="DeleteSuffixLib" />
+            <node concept="tU3TA" id="5ZAYj_442VF" role="AsIwY">
+              <node concept="LIFWc" id="5ZAYj_442VG" role="lGtFl">
+                <property role="LIFWd" value="importSuffix" />
+                <property role="ZRATv" value="false" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="1" />
+              </node>
+            </node>
+            <node concept="tU3Tp" id="5ZAYj_442VH" role="AsIwY" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_442VI" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_442VJ" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442VK" role="2h0jOs">
+          <property role="TrG5h" value="DeleteSuffixLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_442VL" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_442VM" role="AsIwy">
+            <property role="AsIwZ" value="DeleteSuffixLib" />
+            <node concept="tU3Tp" id="5ZAYj_442VN" role="AsIwY" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_442VO" role="LjaKd">
+      <node concept="2HxZob" id="5ZAYj_442VP" role="3cqZAp">
+        <node concept="3iKlGA" id="5ZAYj_442VQ" role="3iKnsn">
+          <property role="3iKnse" value="jetbrains.mps.ide.editor.actions.Delete_Action" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_442VR">
+    <property role="TrG5h" value="_121_Import_TypeNamespaceSuffix" />
+    <property role="3YCmrE" value="Typing ::* after a resolved import name creates a namespace wildcard." />
+    <node concept="1qefOq" id="5ZAYj_442VS" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_442VT" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442VU" role="2h0jOs">
+          <property role="TrG5h" value="TypeNamespaceLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_442VV" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_442VW" role="AsIwy">
+            <node concept="AsIwU" id="5ZAYj_442VX" role="AsIwY">
+              <ref role="AsIwW" node="5ZAYj_442VU" resolve="TypeNamespaceLib" />
+              <node concept="LIFWc" id="5ZAYj_442VY" role="lGtFl">
+                <property role="LIFWd" value="targetName" />
+                <property role="ZRATv" value="true" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_442VZ" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_442W0" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442W1" role="2h0jOs">
+          <property role="TrG5h" value="TypeNamespaceLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_442W2" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_442W3" role="AsIwy">
+            <node concept="AsIwU" id="5ZAYj_442W4" role="AsIwY">
+              <ref role="AsIwW" node="5ZAYj_442W1" resolve="TypeNamespaceLib" />
+            </node>
+            <node concept="tU3TA" id="5ZAYj_442W5" role="AsIwY" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_442W6" role="LjaKd">
+      <node concept="2TK7Tu" id="5ZAYj_442W7" role="3cqZAp">
+        <property role="2TTd_B" value="::*" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_442W8">
+    <property role="TrG5h" value="_122_Import_TypeRecursiveSuffix" />
+    <property role="3YCmrE" value="Typing ::** after a resolved expose name creates a recursive wildcard." />
+    <node concept="1qefOq" id="5ZAYj_442W9" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_442Wa" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442Wb" role="2h0jOs">
+          <property role="TrG5h" value="TypeRecursiveLib" />
+        </node>
+        <node concept="2cjfNH" id="5ZAYj_442Wc" role="2h0jOs">
+          <property role="TrG5h" value="ViewSuffixProbe" />
+          <node concept="3IEtzw" id="5ZAYj_442Wd" role="8GFem">
+            <node concept="AsIwX" id="5ZAYj_442We" role="AsIwy">
+              <node concept="AsIwU" id="5ZAYj_442Wf" role="AsIwY">
+                <ref role="AsIwW" node="5ZAYj_442Wb" resolve="TypeRecursiveLib" />
+                <node concept="LIFWc" id="5ZAYj_442Wg" role="lGtFl">
+                  <property role="LIFWd" value="targetName" />
+                  <property role="ZRATv" value="true" />
+                  <property role="OXtK3" value="true" />
+                  <property role="p6zMq" value="0" />
+                  <property role="p6zMs" value="0" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_442Wh" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_442Wi" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442Wj" role="2h0jOs">
+          <property role="TrG5h" value="TypeRecursiveLib" />
+        </node>
+        <node concept="2cjfNH" id="5ZAYj_442Wk" role="2h0jOs">
+          <property role="TrG5h" value="ViewSuffixProbe" />
+          <node concept="3IEtzw" id="5ZAYj_442Wl" role="8GFem">
+            <node concept="AsIwX" id="5ZAYj_442Wm" role="AsIwy">
+              <node concept="AsIwU" id="5ZAYj_442Wn" role="AsIwY">
+                <ref role="AsIwW" node="5ZAYj_442Wj" resolve="TypeRecursiveLib" />
+              </node>
+              <node concept="tU3Tp" id="5ZAYj_442Wo" role="AsIwY" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_442Wp" role="LjaKd">
+      <node concept="2TK7Tu" id="5ZAYj_442Wq" role="3cqZAp">
+        <property role="2TTd_B" value="::**" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_442Wr">
+    <property role="TrG5h" value="_123_Import_TypeCombinedSuffixes" />
+    <property role="3YCmrE" value="Typing ::*::** after a resolved import name creates namespace and recursive wildcards in that order." />
+    <node concept="1qefOq" id="5ZAYj_442Ws" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_442Wt" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442Wu" role="2h0jOs">
+          <property role="TrG5h" value="TypeCombinedLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_442Wv" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_442Ww" role="AsIwy">
+            <node concept="AsIwU" id="5ZAYj_442Wx" role="AsIwY">
+              <ref role="AsIwW" node="5ZAYj_442Wu" resolve="TypeCombinedLib" />
+              <node concept="LIFWc" id="5ZAYj_442Wy" role="lGtFl">
+                <property role="LIFWd" value="targetName" />
+                <property role="ZRATv" value="true" />
+                <property role="OXtK3" value="true" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_442Wz" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_442W$" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442W_" role="2h0jOs">
+          <property role="TrG5h" value="TypeCombinedLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_442WA" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_442WB" role="AsIwy">
+            <node concept="AsIwU" id="5ZAYj_442WC" role="AsIwY">
+              <ref role="AsIwW" node="5ZAYj_442W_" resolve="TypeCombinedLib" />
+            </node>
+            <node concept="tU3TA" id="5ZAYj_442WD" role="AsIwY" />
+            <node concept="tU3Tp" id="5ZAYj_442WE" role="AsIwY" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_442WF" role="LjaKd">
+      <node concept="2TK7Tu" id="5ZAYj_442WG" role="3cqZAp">
+        <property role="2TTd_B" value="::*::**" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_442WH">
+    <property role="TrG5h" value="_124_Import_ResolveQualifiedTextWithSuffixes" />
+    <property role="3YCmrE" value="Resolve pasted qualified text with whitespace into named segments and ordered suffix nodes" />
+    <node concept="1qefOq" id="5ZAYj_4H9xW" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_4H9xX" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_4H9xY" role="2h0jOs">
+          <property role="TrG5h" value="ResolveTextClient" />
+          <node concept="3Z9vzX" id="5ZAYj_4H9xZ" role="3Z9vGx">
+            <property role="TrG5h" value="ResolveTextSuffixLib" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="3Z9vzX" id="5ZAYj_4H9y0" role="3Z9vGx">
+              <property role="TrG5h" value="NestedSuffixPackage" />
+              <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            </node>
+          </node>
+          <node concept="3Z0THl" id="5ZAYj_4H9y1" role="3Z9vGx">
+            <node concept="AsIwX" id="5ZAYj_4H9y2" role="AsIwy">
+              <property role="AsIwZ" value="ResolveTextSuffixLib :: NestedSuffixPackage :: * :: **" />
+              <node concept="LIFWc" id="5ZAYj_4H9y3" role="lGtFl">
+                <property role="LIFWd" value="property_text" />
+                <property role="ZRATv" value="false" />
+                <property role="OXtK3" value="false" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_4H9y4" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_4H9y5" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_4H9y6" role="2h0jOs">
+          <property role="TrG5h" value="ResolveTextClient" />
+          <node concept="3Z9vzX" id="5ZAYj_4H9y7" role="3Z9vGx">
+            <property role="TrG5h" value="ResolveTextSuffixLib" />
+            <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            <node concept="3Z9vzX" id="5ZAYj_4H9y8" role="3Z9vGx">
+              <property role="TrG5h" value="NestedSuffixPackage" />
+              <property role="3815tZ" value="6mYk_gjY8wN/public" />
+            </node>
+          </node>
+          <node concept="3Z0THl" id="5ZAYj_4H9y9" role="3Z9vGx">
+            <node concept="AsIwX" id="5ZAYj_4H9ya" role="AsIwy">
+              <node concept="AsIwU" id="5ZAYj_4H9yb" role="AsIwY">
+                <ref role="AsIwW" node="5ZAYj_4H9y7" resolve="ResolveTextSuffixLib" />
+              </node>
+              <node concept="AsIwU" id="5ZAYj_4H9yc" role="AsIwY">
+                <ref role="AsIwW" node="5ZAYj_4H9y8" resolve="NestedSuffixPackage" />
+              </node>
+              <node concept="tU3TA" id="5ZAYj_4H9yd" role="AsIwY" />
+              <node concept="tU3Tp" id="5ZAYj_4H9ye" role="AsIwY" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_442WW" role="LjaKd">
+      <node concept="1MFPAf" id="5ZAYj_442WX" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:7vLXn5jHBgS" resolve="ResolveQualifiedNameText" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_442WY">
+    <property role="TrG5h" value="_125_Import_ResolveUnboundTextWithSuffix" />
+    <property role="3YCmrE" value="Resolve extracts the suffix even if the base path remains unbound" />
+    <node concept="1qefOq" id="5ZAYj_442WZ" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_442X0" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442X1" role="2h0jOs">
+          <property role="TrG5h" value="UnboundSuffixLib" />
+        </node>
+        <node concept="2cjfNH" id="5ZAYj_442X2" role="2h0jOs">
+          <property role="TrG5h" value="ViewSuffixProbe" />
+          <node concept="3IEtzw" id="5ZAYj_442X3" role="8GFem">
+            <node concept="AsIwX" id="5ZAYj_442X4" role="AsIwy">
+              <property role="AsIwZ" value="'Missing :: Namespace' :: **" />
+              <node concept="LIFWc" id="5ZAYj_442X5" role="lGtFl">
+                <property role="LIFWd" value="property_text" />
+                <property role="ZRATv" value="false" />
+                <property role="OXtK3" value="false" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_442X6" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_442X7" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_442X8" role="2h0jOs">
+          <property role="TrG5h" value="UnboundSuffixLib" />
+        </node>
+        <node concept="2cjfNH" id="5ZAYj_442X9" role="2h0jOs">
+          <property role="TrG5h" value="ViewSuffixProbe" />
+          <node concept="3IEtzw" id="5ZAYj_442Xa" role="8GFem">
+            <node concept="AsIwX" id="5ZAYj_442Xb" role="AsIwy">
+              <property role="AsIwZ" value="'Missing :: Namespace'" />
+              <node concept="tU3Tp" id="5ZAYj_442Xc" role="AsIwY" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_442Xd" role="LjaKd">
+      <node concept="1MFPAf" id="5ZAYj_442Xe" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:7vLXn5jHBgS" resolve="ResolveQualifiedNameText" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_4H9yf">
+    <property role="TrG5h" value="_126_Import_TypeSuffixAfterPlainPath" />
+    <property role="3YCmrE" value="Typing a wildcard after a plain unbound path creates a suffix node and preserves the path" />
+    <node concept="1qefOq" id="5ZAYj_4H9yg" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_4H9yh" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_4H9yi" role="2h0jOs">
+          <property role="TrG5h" value="PlainTypingLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_4H9yj" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_4H9yk" role="AsIwy">
+            <property role="AsIwZ" value="MissingPlain::Domain" />
+            <node concept="LIFWc" id="5ZAYj_4H9yl" role="lGtFl">
+              <property role="LIFWd" value="property_text" />
+              <property role="ZRATv" value="true" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_4H9ym" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_4H9yn" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z9vzX" id="5ZAYj_4H9yo" role="2h0jOs">
+          <property role="TrG5h" value="PlainTypingLib" />
+        </node>
+        <node concept="3Z0THl" id="5ZAYj_4H9yp" role="2h0jOs">
+          <node concept="AsIwX" id="5ZAYj_4H9yq" role="AsIwy">
+            <property role="AsIwZ" value="MissingPlain::Domain" />
+            <node concept="tU3TA" id="5ZAYj_4H9yr" role="AsIwY" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_4H9ys" role="LjaKd">
+      <node concept="2TK7Tu" id="5ZAYj_4H9yt" role="3cqZAp">
+        <property role="2TTd_B" value="::*" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5ZAYj_4H9yu">
+    <property role="TrG5h" value="_127_Import_SuffixTextOutsideImport" />
+    <property role="3YCmrE" value="Resolving wildcard text in an ordinary qualified name does not create import suffixes" />
+    <node concept="1qefOq" id="5ZAYj_4H9yv" role="25YQCW">
+      <node concept="2h0jOr" id="5ZAYj_4H9yw" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="1AcQlj" id="5ZAYj_4H9yx" role="2h0jOs">
+          <property role="TrG5h" value="AliasWithUnresolvedText" />
+          <node concept="AsIwX" id="5ZAYj_4H9yy" role="2Z$kEI">
+            <property role="AsIwZ" value="MissingPlain::Domain::*" />
+            <node concept="LIFWc" id="5ZAYj_4H9yz" role="lGtFl">
+              <property role="LIFWd" value="property_text" />
+              <property role="ZRATv" value="false" />
+              <property role="OXtK3" value="false" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5ZAYj_4H9y$" role="25YQFr">
+      <node concept="2h0jOr" id="5ZAYj_4H9y_" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="1AcQlj" id="5ZAYj_4H9yA" role="2h0jOs">
+          <property role="TrG5h" value="AliasWithUnresolvedText" />
+          <node concept="AsIwX" id="5ZAYj_4H9yB" role="2Z$kEI">
+            <property role="AsIwZ" value="MissingPlain::Domain::*" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5ZAYj_4H9yC" role="LjaKd">
+      <node concept="1MFPAf" id="5ZAYj_4H9yD" role="3cqZAp">
+        <ref role="1MFYO6" to="pw9y:7vLXn5jHBgS" resolve="ResolveQualifiedNameText" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="36QEctSBsek">
+    <property role="TrG5h" value="_128_Import_TypeRecursiveSuffixAfterPlainPath" />
+    <property role="3YCmrE" value="Typing a second star after an unbound name replaces the namespace marker with the recursive marker" />
+    <node concept="1qefOq" id="36QEctSBsel" role="25YQCW">
+      <node concept="2h0jOr" id="36QEctSBsem" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z0THl" id="36QEctSBsen" role="2h0jOs">
+          <node concept="AsIwX" id="36QEctSBseo" role="AsIwy">
+            <property role="AsIwZ" value="MissingPlain::Domain" />
+            <node concept="LIFWc" id="36QEctSBsep" role="lGtFl">
+              <property role="LIFWd" value="property_text" />
+              <property role="ZRATv" value="true" />
+              <property role="OXtK3" value="true" />
+              <property role="p6zMq" value="0" />
+              <property role="p6zMs" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="36QEctSBseq" role="25YQFr">
+      <node concept="2h0jOr" id="36QEctSBser" role="1qenE9">
+        <property role="TrG5h" value="SuffixEditorProbe" />
+        <node concept="3Z0THl" id="36QEctSBses" role="2h0jOs">
+          <node concept="AsIwX" id="36QEctSBset" role="AsIwy">
+            <property role="AsIwZ" value="MissingPlain::Domain" />
+            <node concept="tU3Tp" id="36QEctSBseu" role="AsIwY" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="36QEctSBsev" role="LjaKd">
+      <node concept="2TK7Tu" id="36QEctSBsew" role="3cqZAp">
+        <property role="2TTd_B" value="::**" />
       </node>
     </node>
   </node>

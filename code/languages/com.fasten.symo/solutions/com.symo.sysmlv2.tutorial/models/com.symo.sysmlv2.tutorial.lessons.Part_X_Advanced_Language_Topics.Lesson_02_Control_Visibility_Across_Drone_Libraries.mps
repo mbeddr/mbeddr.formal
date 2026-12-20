@@ -2,7 +2,7 @@
 <model ref="r:26ed52de-7e9c-4744-9f76-b75d1ae663a9(com.symo.sysmlv2.tutorial.lessons.Part_X_Advanced_Language_Topics.Lesson_02_Control_Visibility_Across_Drone_Libraries)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -30,6 +30,8 @@
         <property id="7270937307996101792" name="isDefaultValue" index="7Qp9l" />
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321696" name="com.symo.sysmlv2.baselan.structure.SysMLv2RecursiveImportSuffix" flags="ng" index="tU3Tp" />
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -60,8 +62,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800124" name="isRecursive" index="3d8W_G" />
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -89,12 +89,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnKo" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnKp" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3Vrrxy" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcQ" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="2XaKQ3VrnKq" role="3Z9vGx">
@@ -344,8 +343,6 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnLk" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="false" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnLl" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VrrxP" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
@@ -373,12 +370,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnLr" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnLs" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VrrxS" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcR" role="AsIwY" />
         </node>
       </node>
       <node concept="8GF0z" id="2XaKQ3VrnLt" role="3Z9vGx">
@@ -413,12 +409,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnL_" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="false" />
-        <property role="3d8W_G" value="true" />
         <node concept="AsIwX" id="2XaKQ3VrnLA" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VrrxW" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
           </node>
+          <node concept="tU3Tp" id="36QEctUlZcS" role="AsIwY" />
         </node>
       </node>
       <node concept="8GF0z" id="2XaKQ3VrnLB" role="3Z9vGx">
@@ -457,8 +452,6 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnLL" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="false" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnLM" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VrrxZ" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
@@ -470,8 +463,6 @@
       </node>
       <node concept="3Z0THl" id="2XaKQ3VrnLN" role="3Z9vGx">
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <property role="3d8W_J" value="false" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnLO" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3Vrry1" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
@@ -564,12 +555,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnM9" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnMa" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3Vrryc" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnLK" resolve="X2DispatchLibrary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcT" role="AsIwY" />
         </node>
       </node>
       <node concept="8GF0z" id="2XaKQ3VrnMb" role="3Z9vGx">
@@ -630,8 +620,6 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnMr" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="false" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnMs" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3Vrryh" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
@@ -709,12 +697,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnMH" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnMI" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3Vrryr" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnMq" resolve="X2DispatchExercise" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcU" role="AsIwY" />
         </node>
       </node>
       <node concept="8GF0z" id="2XaKQ3VrnMJ" role="3Z9vGx">
@@ -741,8 +728,6 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnMP" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="false" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnMQ" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3Vrryt" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
@@ -754,8 +739,6 @@
       </node>
       <node concept="3Z0THl" id="2XaKQ3VrnMR" role="3Z9vGx">
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <property role="3d8W_J" value="false" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnMS" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3Vrryv" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnKn" resolve="X2DroneEnergyLibrary" />
@@ -848,12 +831,11 @@
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="2XaKQ3VrnNd" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
-        <property role="3d8W_G" value="false" />
         <node concept="AsIwX" id="2XaKQ3VrnNe" role="AsIwy">
           <node concept="AsIwU" id="2XaKQ3VrryE" role="AsIwY">
             <ref role="AsIwW" node="2XaKQ3VrnMO" resolve="X2DispatchSolution" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcV" role="AsIwY" />
         </node>
       </node>
       <node concept="8GF0z" id="2XaKQ3VrnNf" role="3Z9vGx">

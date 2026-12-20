@@ -2,7 +2,7 @@
 <model ref="r:e9f4aced-40bd-455d-b45b-d9a6a0c648d5(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_04_Control_Flow)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
@@ -23,6 +23,7 @@
       <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
         <child id="717440187291777390" name="connectorEnds" index="2uUmly" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -89,7 +90,6 @@
         <property id="7683152174536561380" name="withThen" index="1W9pzm" />
       </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -285,12 +285,12 @@
         <property role="1_pRss" value="In Lesson 3 the sub-actions of the mission were only listed. Now they get an order. Every action begins at start and ends at done. You do not declare them: every action def inherits them from the standard library. first start; marks where the mission begins. then action planFlight : PlanFlight; does two things at once: it declares the step planFlight and says that it comes right after the item before it. The last line, then done;, says that the mission is finished after the hand-over." />
       </node>
       <node concept="3Z0THl" id="44cY$cw6xpe" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="44cY$cw6xpf" role="AsIwy">
           <node concept="AsIwU" id="44cY$cw6xu8" role="AsIwY">
             <ref role="AsIwW" node="44cY$cw6xoj" resolve="MissionRecap" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9T" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xpg" role="3Z9vGx">
@@ -558,12 +558,12 @@
         <property role="1_pRss" value="Charging the battery and picking up the parcel do not depend on each other, so the drone does both at the same time. fork prepare; splits the flow: each then after the fork starts one branch. join ready; waits until all branches have finished. Each branch ends with then ready;. Only after the join does the drone fly." />
       </node>
       <node concept="3Z0THl" id="44cY$cw6xqq" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="44cY$cw6xqr" role="AsIwy">
           <node concept="AsIwU" id="44cY$cw6xuj" role="AsIwY">
             <ref role="AsIwW" node="44cY$cw6xoj" resolve="MissionRecap" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9U" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xqs" role="3Z9vGx">
@@ -740,12 +740,12 @@
         <property role="1_pRss" value="The drone flies only when the wind allows it. decide windCheck; is a decision: exactly one of the ways after it is taken. if checkWind.calm then fly; is taken when the guard checkWind.calm is true; else postpone; is taken otherwise. The guard is a structured reference to the Boolean output of checkWind. Trace which branch is enabled; the tutorial does not execute the action. Both ways meet again at merge finish;, and the customer gets a message in either case. A merge is also how a loop is written with control nodes: a then back to a merge before an earlier step repeats that step. D10 develops structured for, while and loop ... until actions, including scoped loop variables and named bodies. D11 then adds timing and bounded acknowledgement waits." />
       </node>
       <node concept="3Z0THl" id="44cY$cw6xrc" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="44cY$cw6xrd" role="AsIwy">
           <node concept="AsIwU" id="44cY$cw6xuq" role="AsIwY">
             <ref role="AsIwW" node="44cY$cw6xoj" resolve="MissionRecap" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9V" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="44cY$cw6xre" role="3Z9vGx">

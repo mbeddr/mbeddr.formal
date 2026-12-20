@@ -2,7 +2,7 @@
 <model ref="r:ea5f8043-5dd9-44e2-a354-c73f4848a7c7(com.symo.sysmlv2.tutorial.lessons.Part_F_Analysis.Lesson_03_Compare_Two_Designs)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -34,6 +34,7 @@
       <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -88,7 +89,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -117,21 +117,21 @@
     <node concept="3Z9vzX" id="QOfrkkvYf" role="2h0jOs">
       <property role="TrG5h" value="TwoDesigns" />
       <node concept="3Z0THl" id="QOfrkkvYg" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvYh" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1G" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaH" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvYi" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvYj" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1H" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaI" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvYk" role="3Z9vGx">
@@ -294,30 +294,30 @@
     <node concept="3Z9vzX" id="QOfrkkvYJ" role="2h0jOs">
       <property role="TrG5h" value="AnalysisDefinition" />
       <node concept="3Z0THl" id="QOfrkkvYK" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvYL" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1O" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaJ" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvYM" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvYN" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1P" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaK" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvYO" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvYP" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1Q" role="AsIwY">
             <ref role="AsIwW" node="QOfrkkvYf" resolve="TwoDesigns" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaL" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvYQ" role="3Z9vGx">
@@ -416,39 +416,39 @@
     <node concept="3Z9vzX" id="QOfrkkvZ6" role="2h0jOs">
       <property role="TrG5h" value="AnalysisUsage" />
       <node concept="3Z0THl" id="QOfrkkvZ7" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZ8" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1V" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaM" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvZ9" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZa" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1W" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaN" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvZb" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZc" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1X" role="AsIwY">
             <ref role="AsIwW" node="QOfrkkvYf" resolve="TwoDesigns" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaO" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvZd" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZe" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw1Y" role="AsIwY">
             <ref role="AsIwW" node="QOfrkkvYJ" resolve="AnalysisDefinition" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaP" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvZf" role="3Z9vGx">
@@ -558,39 +558,39 @@
     <node concept="3Z9vzX" id="QOfrkkvZD" role="2h0jOs">
       <property role="TrG5h" value="SecondAnalysis" />
       <node concept="3Z0THl" id="QOfrkkvZE" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZF" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw24" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaQ" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvZG" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZH" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw25" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaR" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvZI" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZJ" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw26" role="AsIwY">
             <ref role="AsIwW" node="QOfrkkvYf" resolve="TwoDesigns" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaS" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkvZK" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkvZL" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw27" role="AsIwY">
             <ref role="AsIwW" node="QOfrkkvYJ" resolve="AnalysisDefinition" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaT" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkvZM" role="3Z9vGx">
@@ -669,21 +669,21 @@
     <node concept="3Z9vzX" id="QOfrkkw06" role="2h0jOs">
       <property role="TrG5h" value="RangeComparisonExercise" />
       <node concept="3Z0THl" id="QOfrkkw07" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkw08" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw2b" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaU" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkw09" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkw0a" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw2c" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaV" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkw0b" role="3Z9vGx">
@@ -869,21 +869,21 @@
     <node concept="3Z9vzX" id="QOfrkkw0H" role="2h0jOs">
       <property role="TrG5h" value="RangeComparisonSolution" />
       <node concept="3Z0THl" id="QOfrkkw0I" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkw0J" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw2l" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaW" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrkkw0K" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrkkw0L" role="AsIwy">
           <node concept="AsIwU" id="QOfrkkw2m" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaX" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrkkw0M" role="3Z9vGx">

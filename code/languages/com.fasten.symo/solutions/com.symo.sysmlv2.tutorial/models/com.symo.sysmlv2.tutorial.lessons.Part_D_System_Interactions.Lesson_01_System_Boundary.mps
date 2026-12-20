@@ -2,7 +2,7 @@
 <model ref="r:c5270148-6d7e-4114-882a-f9d76502f9e3(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_01_System_Boundary)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports />
   <registry>
@@ -17,6 +17,7 @@
       <concept id="4376090928965370545" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ConnectorAsUsage" flags="ngI" index="2hsbOM">
         <child id="717440187291777390" name="connectorEnds" index="2uUmly" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
@@ -59,7 +60,6 @@
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="7406476705817406956" name="com.symo.sysmlv2.baselan.structure.SysMLv2StakeholderUsage" flags="ng" index="3TIFEY" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -222,12 +222,12 @@
         <property role="1_pRss" value="The context is a part def like any other. It holds the system of interest and the parts around it, side by side. The external parts get the conjugated ports (~) of the system's ports, so that what goes out of one comes into the other. The connections are the boundary: everything the system exchanges with its surroundings goes through one of them." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFqXI" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5Y_BWoWFqXJ" role="AsIwy">
           <node concept="AsIwU" id="5Y_BWoWFr1I" role="AsIwY">
             <ref role="AsIwW" node="5Y_BWoWFqX0" resolve="DeliveryBoundary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9E" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="5Y_BWoWFqXK" role="3Z9vGx">
@@ -490,21 +490,21 @@
         <property role="1_pRss" value="A requirement is always about one system: its subject. It can also name the parties outside the system that take part in it, its actors, and the parties that have a concern about it without taking part, its stakeholders. Actors and stakeholders are typed by the external parts of the context, so the requirement and the context use the same names. The next lesson uses actors again, in use cases." />
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFqZ3" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5Y_BWoWFqZ4" role="AsIwy">
           <node concept="AsIwU" id="5Y_BWoWFr1S" role="AsIwY">
             <ref role="AsIwW" node="5Y_BWoWFqX0" resolve="DeliveryBoundary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9F" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="5Y_BWoWFqZ5" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5Y_BWoWFqZ6" role="AsIwy">
           <node concept="AsIwU" id="5Y_BWoWFr1T" role="AsIwY">
             <ref role="AsIwW" node="5Y_BWoWFqXG" resolve="OperationalContext" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9G" role="AsIwY" />
         </node>
       </node>
       <node concept="66VRr" id="5Y_BWoWFqZ7" role="3Z9vGx">

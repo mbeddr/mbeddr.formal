@@ -54,6 +54,7 @@
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
       <concept id="1225271221393" name="jetbrains.mps.baseLanguage.structure.NPENotEqualsExpression" flags="nn" index="17QLQc" />
+      <concept id="1225271283259" name="jetbrains.mps.baseLanguage.structure.NPEEqualsExpression" flags="nn" index="17R0WA" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
@@ -147,6 +148,10 @@
       </concept>
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
+      </concept>
+      <concept id="1144195091934" name="jetbrains.mps.lang.smodel.structure.Node_IsRoleOperation" flags="nn" index="1BlSNk">
+        <reference id="1144195362400" name="conceptOfParent" index="1BmUXE" />
+        <reference id="1144195396777" name="linkInParent" index="1Bn3mz" />
       </concept>
       <concept id="1172326502327" name="jetbrains.mps.lang.smodel.structure.Concept_IsExactlyOperation" flags="nn" index="3O6GUB">
         <child id="1206733650006" name="conceptArgument" index="3QVz_e" />
@@ -2393,6 +2398,32 @@
                 <node concept="35c_gC" id="ghNkf8886V" role="37wK5m">
                   <ref role="35c_gD" to="5rf1:3DMRBeFsYdF" resolve="SysMLv2EmptyLine" />
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="5ZAYj_2F8_s">
+    <property role="3GE5qa" value="references" />
+    <ref role="1M2myG" to="5rf1:5ZAYj_23Gtu" resolve="SysMLv2ImportSuffix" />
+    <node concept="9S07l" id="5ZAYj_2F8_t" role="9Vyp8">
+      <node concept="3clFbS" id="5ZAYj_2F8_u" role="2VODD2">
+        <node concept="3clFbF" id="5ZAYj_2F8_v" role="3cqZAp">
+          <node concept="1Wc70l" id="5ZAYj_2F8_w" role="3clFbG">
+            <node concept="17R0WA" id="36QEctRhgda" role="3uHU7B">
+              <node concept="2DA6wF" id="36QEctRhgdb" role="3uHU7B" />
+              <node concept="359W_D" id="36QEctRhgdc" role="3uHU7w">
+                <ref role="359W_E" to="5rf1:7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+                <ref role="359W_F" to="5rf1:7vLXn5hwLPf" resolve="segments" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="5ZAYj_2F8_$" role="3uHU7w">
+              <node concept="nLn13" id="5ZAYj_2F8__" role="2Oq$k0" />
+              <node concept="1BlSNk" id="5ZAYj_2F8_A" role="2OqNvi">
+                <ref role="1BmUXE" to="5rf1:3PUPjB2ukTG" resolve="SysMLv2Import" />
+                <ref role="1Bn3mz" to="5rf1:7vLXn5hwLPj" resolve="importedName" />
               </node>
             </node>
           </node>

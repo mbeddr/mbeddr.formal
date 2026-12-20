@@ -2,7 +2,7 @@
 <model ref="r:4fd27074-07bd-4638-9247-f35c1022283a(com.symo.sysmlv2.tutorial.lessons.Part_C_System_Architecture.Lesson_08_Organize_a_Larger_Model)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -20,6 +20,8 @@
       <concept id="3997211576372409960" name="com.symo.sysmlv2.baselan.structure.ISysMLv2IdentifierNameConcept" flags="ngI" index="iIkiC">
         <property id="9028721269218146631" name="declaredShortName" index="6zCXJ" />
       </concept>
+      <concept id="6910484702563321696" name="com.symo.sysmlv2.baselan.structure.SysMLv2RecursiveImportSuffix" flags="ng" index="tU3Tp" />
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
       </concept>
@@ -53,8 +55,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800124" name="isRecursive" index="3d8W_G" />
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -224,11 +224,11 @@
       </node>
       <node concept="3Z0THl" id="6p3MfvrijhF" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="6p3MfvrijhG" role="AsIwy">
           <node concept="AsIwU" id="6p3MfvrijhH" role="AsIwY">
             <ref role="AsIwW" node="6p3MfvrijfU" resolve="Propulsion" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9x" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="6p3MfvrijhI" role="3Z9vGx">
@@ -244,12 +244,12 @@
       </node>
       <node concept="3Z0THl" id="6p3MfvrijhM" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
-        <property role="3d8W_G" value="true" />
         <node concept="AsIwX" id="6p3MfvrijhN" role="AsIwy">
           <node concept="AsIwU" id="6p3MfvrijhO" role="AsIwY">
             <ref role="AsIwW" node="6p3MfvrijgZ" resolve="Avionics" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9y" role="AsIwY" />
+          <node concept="tU3Tp" id="36QEctUlZ9z" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvrijhP" role="3Z9vGx">
@@ -338,20 +338,20 @@
       </node>
       <node concept="3Z0THl" id="6p3Mfvrijik" role="3Z9vGx">
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="6p3Mfvrijil" role="AsIwy">
           <node concept="AsIwU" id="6p3Mfvrijim" role="AsIwY">
             <ref role="AsIwW" node="6p3MfvrijfU" resolve="Propulsion" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9$" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="6p3Mfvrijin" role="3Z9vGx">
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="6p3Mfvrijio" role="AsIwy">
           <node concept="AsIwU" id="6p3Mfvrijip" role="AsIwY">
             <ref role="AsIwW" node="6p3MfvrijgF" resolve="Power" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9_" role="AsIwY" />
         </node>
       </node>
     </node>
@@ -363,11 +363,11 @@
       </node>
       <node concept="3Z0THl" id="6p3Mfvrijis" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="6p3Mfvrijit" role="AsIwy">
           <node concept="AsIwU" id="6p3Mfvrijiu" role="AsIwY">
             <ref role="AsIwW" node="6p3Mfvrijii" resolve="DroneSubsystems" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9A" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3Mfvrijiv" role="3Z9vGx">
@@ -490,11 +490,11 @@
       </node>
       <node concept="3Z0THl" id="6p3MfvrijjA" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="6p3MfvrijjB" role="AsIwy">
           <node concept="AsIwU" id="6p3MfvrijjC" role="AsIwY">
             <ref role="AsIwW" node="6p3Mfvrijjf" resolve="DronePartsCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9B" role="AsIwY" />
         </node>
       </node>
       <node concept="3ZUotO" id="6p3MfvrijjD" role="3Z9vGx">
@@ -716,11 +716,11 @@
       </node>
       <node concept="3Z0THl" id="6p3MfvrijlP" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
-        <property role="3d8W_J" value="true" />
         <node concept="AsIwX" id="6p3MfvrijlQ" role="AsIwy">
           <node concept="AsIwU" id="6p3MfvrijlR" role="AsIwY">
             <ref role="AsIwW" node="6p3MfvrijkZ" resolve="Payload" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9C" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="6p3MfvrijlS" role="3Z9vGx">

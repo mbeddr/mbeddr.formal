@@ -2,7 +2,7 @@
 <model ref="r:09751805-42b6-4b78-90e8-7875a16380e0(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_01_Define_And_Apply_Project_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -10,7 +10,7 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
-      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
+      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationUsage" flags="ng" index="0AGBM" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
@@ -29,6 +29,7 @@
         <property id="7270937307996101792" name="isDefaultValue" index="7Qp9l" />
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="513536879086209026" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataBodyUsage" flags="ng" index="vRRGg" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -72,7 +73,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -103,12 +103,12 @@
         <property role="1_pRss" value="The drone project needs to record who reviewed a model element, its review status, and whether it is safety relevant. These are facts about the model and its review process. They are different from engineering properties such as battery mass or camera resolution.&#10;&#10;ReviewRecord defines this project vocabulary. reviewer is a String, status uses the project enumeration ReviewStatus, and safetyRelevant is a Boolean. An enumeration gives the team agreed values rather than free text such as &quot;nearly approved&quot;. The three fields belong to a metadata definition; an annotation supplies their values for particular model elements." />
       </node>
       <node concept="3Z0THl" id="5GrCtd93ZNP" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd93ZNQ" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd93ZNR" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcl" role="AsIwY" />
         </node>
       </node>
       <node concept="0AGBL" id="5GrCtd93ZNS" role="3Z9vGx">
@@ -185,12 +185,12 @@
       <property role="TrG5h" value="ReviewedDroneDesign" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="5GrCtd93ZOh" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd93ZOi" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd93ZOj" role="AsIwY">
             <ref role="AsIwW" node="5GrCtd93ZNN" resolve="ReviewVocabulary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcm" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZOk" role="3Z9vGx">
@@ -280,12 +280,12 @@
       <property role="TrG5h" value="ExternalReviewRecords" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="5GrCtd93ZOJ" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd93ZOK" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd93ZOL" role="AsIwY">
             <ref role="AsIwW" node="5GrCtd93ZNN" resolve="ReviewVocabulary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcn" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZOM" role="3Z9vGx">
@@ -380,12 +380,12 @@
       <property role="TrG5h" value="CameraReviewExercise" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="5GrCtd93ZPg" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd93ZPh" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd93ZPi" role="AsIwY">
             <ref role="AsIwW" node="5GrCtd93ZNN" resolve="ReviewVocabulary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZco" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZPj" role="3Z9vGx">
@@ -412,12 +412,12 @@
       <property role="TrG5h" value="CameraReviewSolution" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="5GrCtd93ZPp" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="5GrCtd93ZPq" role="AsIwy">
           <node concept="AsIwU" id="5GrCtd93ZPr" role="AsIwY">
             <ref role="AsIwW" node="5GrCtd93ZNN" resolve="ReviewVocabulary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcp" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="5GrCtd93ZPs" role="3Z9vGx">

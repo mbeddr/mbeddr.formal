@@ -2,7 +2,7 @@
 <model ref="r:1a0f92ce-ea19-4853-b130-ed5d490a1350(com.symo.sysmlv2.tutorial.lessons.Part_D_System_Interactions.Lesson_03_Actions)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports />
   <registry>
@@ -26,6 +26,7 @@
       <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
         <child id="6353433212885159901" name="specializes" index="66U85" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
         <child id="8764731256241894595" name="elements" index="2xFi1w" />
       </concept>
@@ -71,7 +72,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -153,12 +153,12 @@
         <property role="1_pRss" value="An action def describes something the system does. Like a part def, it is written once and used in many places. Its parameters say what goes in and what comes out: in item order : Order means the action needs an order, out item plan : FlightPlan means it produces a flight plan. The doc says in one sentence what the action does." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8ui" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="6wXJlaqE8uj" role="AsIwy">
           <node concept="AsIwU" id="6wXJlaqE8xL" role="AsIwY">
             <ref role="AsIwW" node="6wXJlaqE8tZ" resolve="MissionItems" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9M" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="6wXJlaqE8uk" role="3Z9vGx">
@@ -273,21 +273,21 @@
         <property role="1_pRss" value="A big action is made of smaller ones. Inside an action def, action planFlight : PlanFlight; is a sub-action: one step of the mission, typed by the action def that says what it does. The order in which the sub-actions run is not said here; that is Lesson 4." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8uV" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="6wXJlaqE8uW" role="AsIwy">
           <node concept="AsIwU" id="6wXJlaqE8xT" role="AsIwY">
             <ref role="AsIwW" node="6wXJlaqE8tZ" resolve="MissionItems" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9N" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8uX" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="6wXJlaqE8uY" role="AsIwy">
           <node concept="AsIwU" id="6wXJlaqE8xU" role="AsIwY">
             <ref role="AsIwW" node="6wXJlaqE8ug" resolve="MissionActions" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9O" role="AsIwY" />
         </node>
       </node>
       <node concept="66U8D" id="6wXJlaqE8uZ" role="3Z9vGx">
@@ -395,21 +395,21 @@
         <property role="1_pRss" value="In Lesson 2 the use case DeliverParcel said what the goal is, but not what the system does to reach it. An action inside a use case def is one of its steps. Here the whole delivery mission is the step. The use case says why and for whom; the action def DeliveryMission says what is done." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8vv" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="6wXJlaqE8vw" role="AsIwy">
           <node concept="AsIwU" id="6wXJlaqE8y1" role="AsIwY">
             <ref role="AsIwW" node="6wXJlaqE8tZ" resolve="MissionItems" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9P" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8vx" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="6wXJlaqE8vy" role="AsIwy">
           <node concept="AsIwU" id="6wXJlaqE8y2" role="AsIwY">
             <ref role="AsIwW" node="6wXJlaqE8uT" resolve="Missions" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9Q" role="AsIwY" />
         </node>
       </node>
       <node concept="66VRQ" id="6wXJlaqE8vz" role="3Z9vGx">
@@ -464,21 +464,21 @@
         <property role="1_pRss" value="So far nothing says which part does an action. perform says it: perform deliveryMission; in the delivery system means the system carries out the whole mission. Inside it, the drone performs three sub-actions and the ground station one. A path such as deliveryMission.fly names the sub-action fly of this particular mission: each name after a dot is looked up inside the one before it." />
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8vN" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="6wXJlaqE8vO" role="AsIwy">
           <node concept="AsIwU" id="6wXJlaqE8y6" role="AsIwY">
             <ref role="AsIwW" node="6wXJlaqE8tZ" resolve="MissionItems" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9R" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="6wXJlaqE8vP" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="6wXJlaqE8vQ" role="AsIwy">
           <node concept="AsIwU" id="6wXJlaqE8y7" role="AsIwY">
             <ref role="AsIwW" node="6wXJlaqE8uT" resolve="Missions" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZ9S" role="AsIwY" />
         </node>
       </node>
       <node concept="SPUEF" id="6wXJlaqE8vR" role="3Z9vGx">

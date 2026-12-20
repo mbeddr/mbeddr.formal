@@ -2,7 +2,7 @@
 <model ref="r:7bd37d6a-8619-4a29-9302-472fa68e7bab(com.symo.sysmlv2.tutorial.lessons.Part_F_Analysis.Lesson_01_Compute_a_Value)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -47,6 +47,7 @@
         <property id="7270937307996101792" name="isDefaultValue" index="7Qp9l" />
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="1765159472055648154" name="com.symo.sysmlv2.baselan.structure.SysMLv2AddExpression" flags="ng" index="vHuiE" />
       <concept id="8764731256241894594" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChain" flags="ng" index="2xFi1x">
@@ -110,7 +111,6 @@
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
       </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
@@ -136,21 +136,21 @@
     <node concept="3Z9vzX" id="QOfrlWa8G" role="2h0jOs">
       <property role="TrG5h" value="DroneMasses" />
       <node concept="3Z0THl" id="QOfrlWa8H" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa8I" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWabM" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZae" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWa8J" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa8K" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWabN" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaf" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWa8L" role="3Z9vGx">
@@ -320,21 +320,21 @@
     <node concept="3Z9vzX" id="QOfrlWa9c" role="2h0jOs">
       <property role="TrG5h" value="MassCalculation" />
       <node concept="3Z0THl" id="QOfrlWa9d" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa9e" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWabX" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZag" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWa9f" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa9g" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWabY" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZah" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWa9h" role="3Z9vGx">
@@ -443,39 +443,39 @@
     <node concept="3Z9vzX" id="QOfrlWa9$" role="2h0jOs">
       <property role="TrG5h" value="UsingCalculation" />
       <node concept="3Z0THl" id="QOfrlWa9_" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa9A" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWac7" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZai" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWa9B" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa9C" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWac8" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaj" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWa9D" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa9E" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWac9" role="AsIwY">
             <ref role="AsIwW" node="QOfrlWa8G" resolve="DroneMasses" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZak" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWa9F" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWa9G" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWaca" role="AsIwY">
             <ref role="AsIwW" node="QOfrlWa9c" resolve="MassCalculation" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZal" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWa9H" role="3Z9vGx">
@@ -836,30 +836,30 @@
     <node concept="3Z9vzX" id="QOfrlWaat" role="2h0jOs">
       <property role="TrG5h" value="NestedCalculation" />
       <node concept="3Z0THl" id="QOfrlWaau" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWaav" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWacj" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZam" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWaaw" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWaax" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWack" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZan" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWaay" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWaaz" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWacl" role="AsIwY">
             <ref role="AsIwW" node="QOfrlWa9c" resolve="MassCalculation" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZao" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="QOfrlWaa$" role="3Z9vGx">
@@ -1001,21 +1001,21 @@
         <property role="1_pRss" value="Exercise (10 minutes). Plan the range available after keeping a mission-dependent time reserve. FlightRange is supplied, as are the inputs and usableTime property of MissionRange. Drone supplies a false highReserve flag and an initially fixed reserveTime of 300 seconds.&#10;&#10;1. Replace the fixed reserveTime value with a conditional expression: choose 600 seconds when highReserve is true and 300 seconds otherwise. Follow the worked expression in _050. Keep reserveTime typed as DurationValue and explain why both alternatives fit that type.&#10;2. Complete the return value of MissionRange by invoking FlightRange with speed and usableTime. Read its supplied usableTime expression: flightTime - reserveTime. This nested call is required.&#10;3. Inside Drone, add a calc usage rangeCalculation typed by MissionRange. Add three explicit bind statements: cruiseSpeed = rangeCalculation.speed, maxFlightTime = rangeCalculation.flightTime, and reserveTime = rangeCalculation.reserveTime.&#10;4. Add an attribute range typed by ISQBase::LengthValue whose value is rangeCalculation.range.&#10;5. Trace both policies by hand at 15 m/s and 1500 seconds of flight time. Predict the reserve, usable time and range for highReserve false, then true. Restore false after comparing. Explain why changing one flag affects the nested calculation through an existing binding.&#10;&#10;Review: identify the conditional value, calculation definition, nested invocation, named calculation usage, explicit bindings and result reference. All belong to the core exercise. This simple estimate assumes positive usable time and constant speed; it is not a complete flight-performance model." />
       </node>
       <node concept="3Z0THl" id="QOfrlWaaX" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWaaY" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWacw" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZap" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWaaZ" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWab0" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWacx" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZaq" role="AsIwY" />
         </node>
       </node>
       <node concept="4Zb4U" id="4WRUqFfWiay" role="3Z9vGx">
@@ -1329,21 +1329,21 @@
         <property role="1_pRss" value="One possible solution. Drone.reserveTime uses if highReserve ? 600 [SI::second] else 300 [SI::second]. The condition is one Boolean and each alternative is a DurationValue. The expression produces one reserve value, which is equated to rangeCalculation.reserveTime by the same explicit binding for either policy.&#10;&#10;FlightRange is the reusable distance rule. MissionRange derives usableTime from flightTime minus reserveTime and invokes FlightRange(speed, usableTime) in its return value. The named rangeCalculation uses MissionRange; its three inputs are equated to the drone properties by explicit bindings, and range reads rangeCalculation.range. Both the nested call and all three bindings are required.&#10;&#10;With highReserve false, reserveTime is 300 s, usableTime is 1500 s - 300 s = 1200 s, and range is 15 m/s * 1200 s = 18000 m (18 km). With highReserve true, the 600 s reserve leaves 900 s and a range of 13500 m (13.5 km). The higher reserve reduces the estimated available range by 4500 m. Restore false after comparing.&#10;&#10;The conditional chooses the input value; the binding connects it to the calculation; the nested call reuses the distance rule. No evaluator is run here. Verify both cases manually and explain that chain before considering the exercise complete." />
       </node>
       <node concept="3Z0THl" id="QOfrlWabd" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWabe" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWacA" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5vYj" resolve="ISQ" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZar" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="QOfrlWabf" role="3Z9vGx">
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrlWabg" role="AsIwy">
           <node concept="AsIwU" id="QOfrlWacB" role="AsIwY">
             <ref role="AsIwW" to="l681:4QEfSMD5$u6" resolve="SI" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZas" role="AsIwY" />
         </node>
       </node>
       <node concept="4Zb4U" id="QOfrlWabh" role="3Z9vGx">

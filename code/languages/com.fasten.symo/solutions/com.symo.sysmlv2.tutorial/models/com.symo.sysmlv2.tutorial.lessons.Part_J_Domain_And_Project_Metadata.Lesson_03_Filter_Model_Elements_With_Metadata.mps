@@ -2,7 +2,7 @@
 <model ref="r:a9d6d85a-538d-4046-aab7-25232feac200(com.symo.sysmlv2.tutorial.lessons.Part_J_Domain_And_Project_Metadata.Lesson_03_Filter_Model_Elements_With_Metadata)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="40" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -10,7 +10,7 @@
   <registry>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
-      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumeratedValue" flags="ng" index="0AGBM" />
+      <concept id="9028721269252997082" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationUsage" flags="ng" index="0AGBM" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
@@ -45,6 +45,8 @@
         <child id="6565018810658700190" name="operand" index="i2xDd" />
       </concept>
       <concept id="6565018810720554055" name="com.symo.sysmlv2.baselan.structure.SysMLv2ParensExpression" flags="ng" index="nQyQk" />
+      <concept id="6910484702563321696" name="com.symo.sysmlv2.baselan.structure.SysMLv2RecursiveImportSuffix" flags="ng" index="tU3Tp" />
+      <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="513536879086209026" name="com.symo.sysmlv2.baselan.structure.SysMLv2MetadataBodyUsage" flags="ng" index="vRRGg" />
       <concept id="50764132512836853" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedDefinitionRef" flags="ng" index="2_tBl0">
         <child id="50764132512836854" name="qualifiedName" index="2_tBl3" />
@@ -94,8 +96,6 @@
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
       </concept>
       <concept id="4430087627524886124" name="com.symo.sysmlv2.baselan.structure.SysMLv2Import" flags="ng" index="3Z0THl">
-        <property id="7267068243728800124" name="isRecursive" index="3d8W_G" />
-        <property id="7267068243728800127" name="isNamespace" index="3d8W_J" />
         <child id="8642959026948349267" name="importedName" index="AsIwy" />
         <child id="8910126785829468675" name="filters" index="3IEtGp" />
       </concept>
@@ -127,13 +127,12 @@
         <property role="1_pRss" value="Reuse the J1 review fields: reviewer, status, and safetyRelevant. reviewLevel is one additional Integer field: in this project, 0 means not reviewed, 1 means preliminary review, and 2 means detailed review. It is independent of the recorded status. The definitions are supplied; this lesson concentrates on selecting model elements." />
       </node>
       <node concept="3Z0THl" id="1WalqJ4ZfP1" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfP2" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBbw" role="AsIwY">
             <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcu" role="AsIwY" />
         </node>
       </node>
       <node concept="0AGBL" id="1WalqJ4ZfP3" role="3Z9vGx">
@@ -214,13 +213,12 @@
       <property role="TrG5h" value="J3DesignCatalog" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfPp" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfPq" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBbC" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcv" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="1WalqJ4ZfPr" role="3Z9vGx">
@@ -629,23 +627,21 @@
       <property role="TrG5h" value="J3HasReview" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfSq" role="3Z9vGx">
-        <property role="3d8W_G" value="true" />
-        <property role="3d8W_J" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfSr" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcd" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
           </node>
+          <node concept="tU3Tp" id="36QEctUlZcw" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="1WalqJ4ZfSs" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="AsIwX" id="1WalqJ4ZfSt" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBce" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfPo" resolve="J3DesignCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcx" role="AsIwY" />
         </node>
         <node concept="i2xDa" id="1WalqJ4ZfSu" role="3IEtGp">
           <node concept="35c6Ng" id="1WalqJ4ZfSv" role="i2xDN">
@@ -662,23 +658,21 @@
       <property role="TrG5h" value="J3ApprovedDesign" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfSz" role="3Z9vGx">
-        <property role="3d8W_G" value="true" />
-        <property role="3d8W_J" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfS$" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcg" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
           </node>
+          <node concept="tU3Tp" id="36QEctUlZcy" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="1WalqJ4ZfS_" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="AsIwX" id="1WalqJ4ZfSA" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBch" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfPo" resolve="J3DesignCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcz" role="AsIwY" />
         </node>
         <node concept="hRFjc" id="1WalqJ4ZfSB" role="3IEtGp">
           <node concept="i2xDa" id="1WalqJ4ZfSC" role="i2xD8">
@@ -720,23 +714,21 @@
       <property role="TrG5h" value="J3SafetyRelease" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfSU" role="3Z9vGx">
-        <property role="3d8W_G" value="true" />
-        <property role="3d8W_J" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfSV" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcm" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
           </node>
+          <node concept="tU3Tp" id="36QEctUlZc$" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="1WalqJ4ZfSW" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="AsIwX" id="1WalqJ4ZfSX" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcn" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfPo" resolve="J3DesignCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZc_" role="AsIwY" />
         </node>
         <node concept="hRFjc" id="1WalqJ4ZfSY" role="3IEtGp">
           <node concept="hRFjc" id="1WalqJ4ZfSZ" role="i2xD8">
@@ -812,23 +804,21 @@
       <property role="TrG5h" value="J3SafetyOrNotApproved" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfTz" role="3Z9vGx">
-        <property role="3d8W_G" value="true" />
-        <property role="3d8W_J" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfT$" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcu" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
           </node>
+          <node concept="tU3Tp" id="36QEctUlZcA" role="AsIwY" />
         </node>
       </node>
       <node concept="3Z0THl" id="1WalqJ4ZfT_" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="AsIwX" id="1WalqJ4ZfTA" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcv" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfPo" resolve="J3DesignCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcB" role="AsIwY" />
         </node>
         <node concept="hRFjc" id="1WalqJ4ZfTB" role="3IEtGp">
           <node concept="i2xDa" id="1WalqJ4ZfTC" role="i2xD8">
@@ -887,13 +877,12 @@
       <property role="TrG5h" value="J3PackageFilteredSafety" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfU4" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="AsIwX" id="1WalqJ4ZfU5" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBc_" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfPo" resolve="J3DesignCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcC" role="AsIwY" />
         </node>
       </node>
       <node concept="3IEtzz" id="1WalqJ4ZfU6" role="3Z9vGx">
@@ -936,13 +925,12 @@
       <property role="TrG5h" value="J3ReviewQueueExercise" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfUk" role="3Z9vGx">
-        <property role="3d8W_G" value="true" />
-        <property role="3d8W_J" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfUl" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcF" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
           </node>
+          <node concept="tU3Tp" id="36QEctUlZcD" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="1WalqJ4ZfUm" role="3Z9vGx">
@@ -950,13 +938,12 @@
         <property role="1_pRss" value="Exercise (about 10 minutes). Build a focused review queue using the supplied J3DesignCatalog. Select only elements with a ReviewRecord that are safety relevant and either have a status other than approved OR have reviewLevel below 2.&#10;&#10;1. Before editing, list the expected definitions. Consider BatteryPack and NavigationController separately: they need attention for different reasons.&#10;2. Add one bracketed filter to the public catalog import below. Use @ReviewRecord, the safetyRelevant field, status != ReviewStatus::approved, reviewLevel &lt; 2, and explicit parentheses around the or condition. Keep the private recursive vocabulary import unchanged.&#10;3. Use completion for the field references and the enumeration value. Explain why and between the last two comparisons would produce a different queue.&#10;4. Temporarily change NavigationController's reviewLevel in _020 from 1 to 2. Predict and check which member leaves the queue and which member joins J3SafetyRelease. Restore the value to 1 afterward.&#10;&#10;Review: does the filter perform a review, create a new design definition, or select existing definitions based on recorded information? Compare your model with _060 after attempting every step." />
       </node>
       <node concept="3Z0THl" id="1WalqJ4ZfUn" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="AsIwX" id="1WalqJ4ZfUo" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcG" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfPo" resolve="J3DesignCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcE" role="AsIwY" />
         </node>
       </node>
     </node>
@@ -967,13 +954,12 @@
       <property role="TrG5h" value="J3ReviewQueueSolution" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3Z0THl" id="1WalqJ4ZfUr" role="3Z9vGx">
-        <property role="3d8W_G" value="true" />
-        <property role="3d8W_J" value="false" />
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="1WalqJ4ZfUs" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcH" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfOZ" resolve="J3ReviewVocabulary" />
           </node>
+          <node concept="tU3Tp" id="36QEctUlZcF" role="AsIwY" />
         </node>
       </node>
       <node concept="3HG_t4" id="1WalqJ4ZfUt" role="3Z9vGx">
@@ -981,13 +967,12 @@
         <property role="1_pRss" value="One possible solution. The outer and conditions require the record and safety relevance. The parenthesized or accepts either an unapproved status or insufficient review depth.&#10;&#10;Expected members: BatteryPack and NavigationController. BatteryPack is reviewed rather than approved even though its level is 2. NavigationController is approved but has level 1. Replacing or with and would select neither of them. FlightController already meets both release conditions; PayloadCamera and GroundStation are not safety relevant; RadioLink has no record.&#10;&#10;With NavigationController changed to level 2, only BatteryPack remains in this queue, and NavigationController also becomes a member of J3SafetyRelease. Restore level 1 to recover the supplied examples. The changed selection follows the edited metadata; it does not carry out a review or change the modeled equipment." />
       </node>
       <node concept="3Z0THl" id="1WalqJ4ZfUu" role="3Z9vGx">
-        <property role="3d8W_G" value="false" />
-        <property role="3d8W_J" value="true" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="AsIwX" id="1WalqJ4ZfUv" role="AsIwy">
           <node concept="AsIwU" id="1WalqJ4ZBcI" role="AsIwY">
             <ref role="AsIwW" node="1WalqJ4ZfPo" resolve="J3DesignCatalog" />
           </node>
+          <node concept="tU3TA" id="36QEctUlZcG" role="AsIwY" />
         </node>
         <node concept="hRFjc" id="1WalqJ4ZfUw" role="3IEtGp">
           <node concept="hRFjc" id="1WalqJ4ZfUx" role="i2xD8">
