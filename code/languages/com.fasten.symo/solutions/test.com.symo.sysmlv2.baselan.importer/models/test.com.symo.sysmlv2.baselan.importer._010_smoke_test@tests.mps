@@ -7909,7 +7909,7 @@
       </node>
     </node>
     <node concept="2YIFZL" id="5rLs7VMY51g" role="jymVt">
-      <property role="TrG5h" value="assertApolloReferences" />
+      <property role="TrG5h" value="assertReifiedTargets" />
       <node concept="37vLTG" id="5rLs7VMY51h" role="3clF46">
         <property role="TrG5h" value="project" />
         <node concept="3uibUv" id="5rLs7VMY51i" role="1tU5fm">
@@ -8146,7 +8146,7 @@
                                                   <ref role="3cqZAo" node="5rLs7VMY51j" resolve="source" />
                                                 </node>
                                                 <node concept="Xl_RD" id="5rLs7VMY62i" role="37wK5m">
-                                                  <property role="Xl_RC" value="ApolloReferenceTest" />
+                                                  <property role="Xl_RC" value="ReferenceBindingTest" />
                                                 </node>
                                                 <node concept="AH0OO" id="5rLs7VMY62j" role="37wK5m">
                                                   <node concept="37vLTw" id="5rLs7VMY62k" role="AHHXb">
@@ -16026,7 +16026,7 @@
         <node concept="3clFbF" id="VtUqHkvTPZ" role="3cqZAp">
           <node concept="2YIFZM" id="VtUqHkvTQ0" role="3clFbG">
             <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertApolloReferences" />
+            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertReifiedTargets" />
             <node concept="1jxXqW" id="VtUqHkvTQ1" role="37wK5m" />
             <node concept="Xl_RD" id="VtUqHkvTQ2" role="37wK5m">
               <property role="Xl_RC" value="package Example {\n  private import ScalarFunctions::*;\n  private import NumericalFunctions::*;\n  calc def Aggregate {\n    in samples[0..*];\n    attribute total = NumericalFunctions::max(sum(samples), ScalarFunctions::max(0, samples-&gt;sum()));\n  }\n}" />
@@ -16048,7 +16048,7 @@
         <node concept="3clFbF" id="VtUqHkvTQ9" role="3cqZAp">
           <node concept="2YIFZM" id="VtUqHkvTQa" role="3clFbG">
             <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertApolloReferences" />
+            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertReifiedTargets" />
             <node concept="1jxXqW" id="VtUqHkvTQb" role="37wK5m" />
             <node concept="Xl_RD" id="VtUqHkvTQc" role="37wK5m">
               <property role="Xl_RC" value="package Example {\n  private import OccurrenceFunctions::*;\n  occurrence phase;\n  occurrence recordedEvent {\n    assert constraint { isDuring(phase) }\n  }\n}" />
@@ -22267,7 +22267,7 @@
         <node concept="3clFbF" id="5rLs7VMYTOJ" role="3cqZAp">
           <node concept="2YIFZM" id="5rLs7VMYTOK" role="3clFbG">
             <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertApolloReferences" />
+            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertReifiedTargets" />
             <node concept="1jxXqW" id="5rLs7VMYTOL" role="37wK5m" />
             <node concept="Xl_RD" id="5rLs7VMYTOM" role="37wK5m">
               <property role="Xl_RC" value="package P {&#10;  port def DataPort;&#10;  interface def DataLink {&#10;    end port sensor : DataPort;&#10;    end port controller : ~DataPort;&#10;  }&#10;  part def Sensor { port output : DataPort; }&#10;  part def Controller { port input : ~DataPort; }&#10;  part def Assembly {&#10;    part sensor : Sensor;&#10;    part controller : Controller;&#10;    interface link : DataLink connect sensor.output to controller.input;&#10;  }&#10;}" />
@@ -123876,7 +123876,7 @@
         <node concept="3clFbF" id="5rLs7VMYTPG" role="3cqZAp">
           <node concept="2YIFZM" id="5rLs7VMYTPH" role="3clFbG">
             <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
-            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertApolloReferences" />
+            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertReifiedTargets" />
             <node concept="1jxXqW" id="5rLs7VMYTPI" role="37wK5m" />
             <node concept="Xl_RD" id="5rLs7VMYTPJ" role="37wK5m">
               <property role="Xl_RC" value="package Units {&#10;  attribute &lt;kN&gt; kilonewton;&#10;  attribute &lt;lb&gt; pound;&#10;  attribute 'lb';&#10;}&#10;package P {&#10;  private import Units::*;&#10;  attribute thrust = 10 ['kN'] + 1 ['lb'];&#10;}" />
