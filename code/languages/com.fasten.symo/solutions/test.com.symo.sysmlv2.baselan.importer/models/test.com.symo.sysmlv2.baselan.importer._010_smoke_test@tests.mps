@@ -8111,6 +8111,33 @@
                                                 </node>
                                               </node>
                                             </node>
+                                            <node concept="3clFbF" id="VtUqHkvCjW" role="3cqZAp">
+                                              <node concept="2OqwBi" id="VtUqHkvCjX" role="3clFbG">
+                                                <node concept="2ShNRf" id="VtUqHkvCjY" role="2Oq$k0">
+                                                  <node concept="1pGfFk" id="VtUqHkvCjZ" role="2ShVmc">
+                                                    <property role="373rjd" value="true" />
+                                                    <ref role="37wK5l" to="w1kc:~ModelImports.&lt;init&gt;(org.jetbrains.mps.openapi.model.SModel)" resolve="ModelImports" />
+                                                    <node concept="AH0OO" id="VtUqHkvCk0" role="37wK5m">
+                                                      <node concept="37vLTw" id="VtUqHkvCk1" role="AHHXb">
+                                                        <ref role="3cqZAo" node="5rLs7VMY51t" resolve="temporary" />
+                                                      </node>
+                                                      <node concept="3cmrfG" id="VtUqHkvCk2" role="AHEQo">
+                                                        <property role="3cmrfH" value="0" />
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                                <node concept="liA8E" id="VtUqHkvCk3" role="2OqNvi">
+                                                  <ref role="37wK5l" to="w1kc:~ModelImports.addUsedLanguage(org.jetbrains.mps.openapi.language.SLanguage)" resolve="addUsedLanguage" />
+                                                  <node concept="pHN19" id="VtUqHkvCk4" role="37wK5m">
+                                                    <node concept="2V$Bhx" id="VtUqHkvCk5" role="2V$M_3">
+                                                      <property role="2V$B1Q" value="com.symo.sysmlv2.baselan" />
+                                                      <property role="2V$B1T" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
                                             <node concept="3clFbF" id="5rLs7VMY62f" role="3cqZAp">
                                               <node concept="2YIFZM" id="5rLs7VMY62g" role="3clFbG">
                                                 <ref role="1Pybhc" to="uj5z:5PDtixSTyh2" resolve="SysMLv2Importer" />
@@ -15988,6 +16015,50 @@
               <ref role="3cqZAo" node="44cY$cx1Qll" resolve="m" />
             </node>
             <node concept="1jxXqW" id="44cY$cx1QlT" role="37wK5m" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VtUqHkvTPV" role="1SL9yI">
+      <property role="TrG5h" value="testReifiesKernelNumericalFunctions" />
+      <node concept="3cqZAl" id="VtUqHkvTPX" role="3clF45" />
+      <node concept="3clFbS" id="VtUqHkvTPY" role="3clF47">
+        <node concept="3clFbF" id="VtUqHkvTPZ" role="3cqZAp">
+          <node concept="2YIFZM" id="VtUqHkvTQ0" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertApolloReferences" />
+            <node concept="1jxXqW" id="VtUqHkvTQ1" role="37wK5m" />
+            <node concept="Xl_RD" id="VtUqHkvTQ2" role="37wK5m">
+              <property role="Xl_RC" value="package Example {\n  private import ScalarFunctions::*;\n  private import NumericalFunctions::*;\n  calc def Aggregate {\n    in samples[0..*];\n    attribute total = NumericalFunctions::max(sum(samples), ScalarFunctions::max(0, samples-&gt;sum()));\n  }\n}" />
+            </node>
+            <node concept="Xl_RD" id="VtUqHkvTQ3" role="37wK5m">
+              <property role="Xl_RC" value="total" />
+            </node>
+            <node concept="Xl_RD" id="VtUqHkvTQ4" role="37wK5m">
+              <property role="Xl_RC" value="NumericalFunctions::NumericalFunctions, NumericalFunctions::max, NumericalFunctions::sum, Aggregate::samples, ScalarFunctions::ScalarFunctions, ScalarFunctions::max, NumericalFunctions::sum, Aggregate::samples" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="VtUqHkvTQ5" role="1SL9yI">
+      <property role="TrG5h" value="testReifiesKernelOccurrenceFunctions" />
+      <node concept="3cqZAl" id="VtUqHkvTQ7" role="3clF45" />
+      <node concept="3clFbS" id="VtUqHkvTQ8" role="3clF47">
+        <node concept="3clFbF" id="VtUqHkvTQ9" role="3cqZAp">
+          <node concept="2YIFZM" id="VtUqHkvTQa" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5rLs7VMY51g" resolve="assertApolloReferences" />
+            <node concept="1jxXqW" id="VtUqHkvTQb" role="37wK5m" />
+            <node concept="Xl_RD" id="VtUqHkvTQc" role="37wK5m">
+              <property role="Xl_RC" value="package Example {\n  private import OccurrenceFunctions::*;\n  occurrence phase;\n  occurrence recordedEvent {\n    assert constraint { isDuring(phase) }\n  }\n}" />
+            </node>
+            <node concept="Xl_RD" id="VtUqHkvTQd" role="37wK5m">
+              <property role="Xl_RC" value="recordedEvent" />
+            </node>
+            <node concept="Xl_RD" id="VtUqHkvTQe" role="37wK5m">
+              <property role="Xl_RC" value="OccurrenceFunctions::isDuring, Example::phase" />
+            </node>
           </node>
         </node>
       </node>

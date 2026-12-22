@@ -82,6 +82,7 @@
       <concept id="6565018810709752424" name="com.symo.sysmlv2.baselan.structure.SysMLv2UnaryExpression" flags="ng" index="n1LIV">
         <child id="6565018810658700190" name="operand" index="i2xDd" />
       </concept>
+      <concept id="4690398249177261840" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceDefinition" flags="ng" index="oh8db" />
       <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
@@ -134064,6 +134065,375 @@
             <node concept="AsIwX" id="27_WM9KPhWr" role="2_tBl3">
               <node concept="AsIwU" id="27_WM9KPj6l" role="AsIwY">
                 <ref role="AsIwW" node="27_WM9KPhV_" resolve="KeyValuePair" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="VtUqHkv2cU">
+    <property role="TrG5h" value="ScalarFunctions" />
+    <property role="3GE5qa" value="Kernel Library" />
+    <node concept="31n9r3" id="VtUqHkv2cV" role="2h0jOs">
+      <property role="TrG5h" value="ScalarFunctions" />
+      <property role="31n9r4" value="true" />
+      <node concept="3HG_t4" id="VtUqHkv2cW" role="3Z9vGx">
+        <property role="1_pRss" value="SysML-side signature projection of the KerML ScalarFunctions package. The scalar maximum signature supports the numerical specialization." />
+      </node>
+      <node concept="3Z0THl" id="VtUqHkv2cX" role="3Z9vGx">
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="AsIwX" id="VtUqHkv2cY" role="AsIwy">
+          <node concept="AsIwU" id="VtUqHkv2cZ" role="AsIwY">
+            <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+          </node>
+          <node concept="tU3TA" id="VtUqHkv2d0" role="AsIwY" />
+        </node>
+      </node>
+      <node concept="4Zb4U" id="VtUqHkv2d1" role="3Z9vGx">
+        <property role="TrG5h" value="max" />
+        <property role="3eyS6o" value="true" />
+        <node concept="35c6Nh" id="VtUqHkv2d2" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <property role="TrG5h" value="x" />
+          <node concept="8EhVq" id="VtUqHkv2d3" role="SPUDo">
+            <node concept="2SUQDZ" id="VtUqHkv2d4" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDZ" id="VtUqHkv2d6" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="VtUqHkv2d7" role="SPUDp">
+            <node concept="AsIwX" id="VtUqHkv2d9" role="2_tBl3">
+              <node concept="AsIwU" id="VtUqHkv2da" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="VtUqHkv2db" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAi" resolve="ScalarValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Nh" id="VtUqHkv2dc" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <property role="TrG5h" value="y" />
+          <node concept="8EhVq" id="VtUqHkv2dd" role="SPUDo">
+            <node concept="2SUQDZ" id="VtUqHkv2de" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDZ" id="VtUqHkv2dg" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="VtUqHkv2dh" role="SPUDp">
+            <node concept="AsIwX" id="VtUqHkv2dj" role="2_tBl3">
+              <node concept="AsIwU" id="VtUqHkv2dk" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="VtUqHkv2dl" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAi" resolve="ScalarValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1B_F36" id="VtUqHkv2dm" role="66U86">
+          <node concept="35c6Nh" id="VtUqHkv2dn" role="1B_F37">
+            <property role="1Bdp3X" value="true" />
+            <node concept="8EhVq" id="VtUqHkv2do" role="SPUDo">
+              <node concept="2SUQDZ" id="VtUqHkv2dp" role="2MuO0c">
+                <property role="2SUQDL" value="0" />
+              </node>
+              <node concept="2SUQDZ" id="VtUqHkv2dr" role="2MuO00">
+                <property role="2SUQDL" value="1" />
+              </node>
+            </node>
+            <node concept="35c6Ng" id="VtUqHkv2ds" role="SPUDp">
+              <node concept="AsIwX" id="VtUqHkv2du" role="2_tBl3">
+                <node concept="AsIwU" id="VtUqHkv2dv" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="VtUqHkv2dw" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAi" resolve="ScalarValue" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="VtUqHkv2dx">
+    <property role="TrG5h" value="Occurrences" />
+    <property role="3GE5qa" value="Kernel Library" />
+    <node concept="31n9r3" id="VtUqHkv2dy" role="2h0jOs">
+      <property role="TrG5h" value="Occurrences" />
+      <property role="31n9r4" value="true" />
+      <node concept="3HG_t4" id="VtUqHkv2dz" role="3Z9vGx">
+        <property role="1_pRss" value="SysML-side projection of the KerML Occurrence type used by standard occurrence-function signatures." />
+      </node>
+      <node concept="oh8db" id="VtUqHkv2d$" role="3Z9vGx">
+        <property role="TrG5h" value="Occurrence" />
+        <property role="3eyS6o" value="true" />
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="VtUqHkve4s">
+    <property role="TrG5h" value="NumericalFunctions" />
+    <property role="3GE5qa" value="Kernel Library" />
+    <node concept="31n9r3" id="VtUqHkve4t" role="2h0jOs">
+      <property role="TrG5h" value="NumericalFunctions" />
+      <property role="31n9r4" value="true" />
+      <node concept="3HG_t4" id="VtUqHkve4u" role="3Z9vGx">
+        <property role="1_pRss" value="SysML-side signatures for standard numerical aggregation and comparison. These declarations expose the KerML contracts for sum, max and abs." />
+      </node>
+      <node concept="3Z0THl" id="VtUqHkve4v" role="3Z9vGx">
+        <property role="3815tZ" value="6mYk_gjY8wN/public" />
+        <node concept="AsIwX" id="VtUqHkve4w" role="AsIwy">
+          <node concept="AsIwU" id="VtUqHkve4x" role="AsIwY">
+            <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+          </node>
+          <node concept="tU3TA" id="VtUqHkve4y" role="AsIwY" />
+        </node>
+      </node>
+      <node concept="4Zb4U" id="VtUqHkve4z" role="3Z9vGx">
+        <property role="TrG5h" value="sum" />
+        <property role="3eyS6o" value="true" />
+        <node concept="35c6Nh" id="VtUqHkve4$" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <property role="TrG5h" value="collection" />
+          <node concept="8EhVq" id="VtUqHkve4_" role="SPUDo">
+            <node concept="2SUQDZ" id="VtUqHkve4C" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDW" id="VtUqHkve4D" role="2MuO00" />
+          </node>
+          <node concept="35c6Ng" id="VtUqHkve4E" role="SPUDp">
+            <node concept="AsIwX" id="VtUqHkve4G" role="2_tBl3">
+              <node concept="AsIwU" id="VtUqHkve4H" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="VtUqHkve4I" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAi" resolve="ScalarValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1B_F36" id="VtUqHkve4J" role="66U86">
+          <node concept="35c6Nh" id="VtUqHkve4K" role="1B_F37">
+            <property role="1Bdp3X" value="true" />
+            <node concept="8EhVq" id="VtUqHkve4L" role="SPUDo">
+              <node concept="2SUQDZ" id="VtUqHkve4M" role="2MuO0c">
+                <property role="2SUQDL" value="0" />
+              </node>
+              <node concept="2SUQDZ" id="VtUqHkve4O" role="2MuO00">
+                <property role="2SUQDL" value="1" />
+              </node>
+            </node>
+            <node concept="35c6Ng" id="VtUqHkve4P" role="SPUDp">
+              <node concept="AsIwX" id="VtUqHkve4R" role="2_tBl3">
+                <node concept="AsIwU" id="VtUqHkve4S" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="VtUqHkve4T" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAi" resolve="ScalarValue" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Zb4U" id="VtUqHkve4U" role="3Z9vGx">
+        <property role="TrG5h" value="max" />
+        <property role="3eyS6o" value="true" />
+        <node concept="35c6Nh" id="VtUqHkve4V" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <property role="TrG5h" value="x" />
+          <node concept="8EhVq" id="VtUqHkve4W" role="SPUDo">
+            <node concept="2SUQDZ" id="VtUqHkve4X" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDZ" id="VtUqHkve4Z" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="VtUqHkve50" role="SPUDp">
+            <node concept="AsIwX" id="VtUqHkve52" role="2_tBl3">
+              <node concept="AsIwU" id="VtUqHkve53" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="VtUqHkve54" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAp" resolve="NumericalValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Nh" id="VtUqHkve55" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <property role="TrG5h" value="y" />
+          <node concept="8EhVq" id="VtUqHkve56" role="SPUDo">
+            <node concept="2SUQDZ" id="VtUqHkve57" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDZ" id="VtUqHkve59" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="VtUqHkve5a" role="SPUDp">
+            <node concept="AsIwX" id="VtUqHkve5c" role="2_tBl3">
+              <node concept="AsIwU" id="VtUqHkve5d" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="VtUqHkve5e" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAp" resolve="NumericalValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1B_F36" id="VtUqHkve5f" role="66U86">
+          <node concept="35c6Nh" id="VtUqHkve5g" role="1B_F37">
+            <property role="1Bdp3X" value="true" />
+            <node concept="8EhVq" id="VtUqHkve5h" role="SPUDo">
+              <node concept="2SUQDZ" id="VtUqHkve5i" role="2MuO0c">
+                <property role="2SUQDL" value="0" />
+              </node>
+              <node concept="2SUQDZ" id="VtUqHkve5k" role="2MuO00">
+                <property role="2SUQDL" value="1" />
+              </node>
+            </node>
+            <node concept="35c6Ng" id="VtUqHkve5l" role="SPUDp">
+              <node concept="AsIwX" id="VtUqHkve5n" role="2_tBl3">
+                <node concept="AsIwU" id="VtUqHkve5o" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="VtUqHkve5p" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAp" resolve="NumericalValue" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="35c6Ng" id="VtUqHkve5q" role="66U85">
+          <node concept="AsIwX" id="VtUqHkve5s" role="2_tBl3">
+            <node concept="AsIwU" id="VtUqHkve5t" role="AsIwY">
+              <ref role="AsIwW" node="VtUqHkv2cV" resolve="ScalarFunctions" />
+            </node>
+            <node concept="AsIwU" id="VtUqHkve5u" role="AsIwY">
+              <ref role="AsIwW" node="VtUqHkv2d1" resolve="max" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Zb4U" id="VtUqHkve5v" role="3Z9vGx">
+        <property role="TrG5h" value="abs" />
+        <property role="3eyS6o" value="true" />
+        <node concept="35c6Nh" id="VtUqHkve5w" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <property role="TrG5h" value="x" />
+          <node concept="8EhVq" id="VtUqHkve5x" role="SPUDo">
+            <node concept="2SUQDZ" id="VtUqHkve5y" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDZ" id="VtUqHkve5$" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="VtUqHkve5_" role="SPUDp">
+            <node concept="AsIwX" id="VtUqHkve5B" role="2_tBl3">
+              <node concept="AsIwU" id="VtUqHkve5C" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="VtUqHkve5D" role="AsIwY">
+                <ref role="AsIwW" node="44cY$cuHoAp" resolve="NumericalValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1B_F36" id="VtUqHkve5E" role="66U86">
+          <node concept="35c6Nh" id="VtUqHkve5F" role="1B_F37">
+            <property role="1Bdp3X" value="true" />
+            <node concept="8EhVq" id="VtUqHkve5G" role="SPUDo">
+              <node concept="2SUQDZ" id="VtUqHkve5H" role="2MuO0c">
+                <property role="2SUQDL" value="0" />
+              </node>
+              <node concept="2SUQDZ" id="VtUqHkve5J" role="2MuO00">
+                <property role="2SUQDL" value="1" />
+              </node>
+            </node>
+            <node concept="35c6Ng" id="VtUqHkve5K" role="SPUDp">
+              <node concept="AsIwX" id="VtUqHkve5M" role="2_tBl3">
+                <node concept="AsIwU" id="VtUqHkve5N" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="VtUqHkve5O" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAp" resolve="NumericalValue" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="VtUqHkve5P">
+    <property role="TrG5h" value="OccurrenceFunctions" />
+    <property role="3GE5qa" value="Kernel Library" />
+    <node concept="31n9r3" id="VtUqHkve5Q" role="2h0jOs">
+      <property role="TrG5h" value="OccurrenceFunctions" />
+      <property role="31n9r4" value="true" />
+      <node concept="3HG_t4" id="VtUqHkve5R" role="3Z9vGx">
+        <property role="1_pRss" value="SysML-side signature for the standard KerML temporal predicate. It reports whether its performance happens during the input occurrence." />
+      </node>
+      <node concept="4Zb4U" id="VtUqHkve5S" role="3Z9vGx">
+        <property role="TrG5h" value="isDuring" />
+        <node concept="35c6Nh" id="VtUqHkve5T" role="66U86">
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <property role="TrG5h" value="occ" />
+          <node concept="8EhVq" id="VtUqHkve5U" role="SPUDo">
+            <node concept="2SUQDZ" id="VtUqHkve5V" role="2MuO0c">
+              <property role="2SUQDL" value="0" />
+            </node>
+            <node concept="2SUQDZ" id="VtUqHkve5X" role="2MuO00">
+              <property role="2SUQDL" value="1" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="VtUqHkve5Y" role="SPUDp">
+            <node concept="AsIwX" id="VtUqHkve60" role="2_tBl3">
+              <node concept="AsIwU" id="VtUqHkve61" role="AsIwY">
+                <ref role="AsIwW" node="VtUqHkv2dy" resolve="Occurrences" />
+              </node>
+              <node concept="AsIwU" id="VtUqHkve62" role="AsIwY">
+                <ref role="AsIwW" node="VtUqHkv2d$" resolve="Occurrence" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1B_F36" id="VtUqHkve63" role="66U86">
+          <node concept="35c6Nh" id="VtUqHkve64" role="1B_F37">
+            <property role="1Bdp3X" value="true" />
+            <node concept="8EhVq" id="VtUqHkve65" role="SPUDo">
+              <node concept="2SUQDZ" id="VtUqHkve66" role="2MuO0c">
+                <property role="2SUQDL" value="0" />
+              </node>
+              <node concept="2SUQDZ" id="VtUqHkve68" role="2MuO00">
+                <property role="2SUQDL" value="1" />
+              </node>
+            </node>
+            <node concept="35c6Ng" id="VtUqHkve69" role="SPUDp">
+              <node concept="AsIwX" id="VtUqHkve6b" role="2_tBl3">
+                <node concept="AsIwU" id="VtUqHkve6c" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="VtUqHkve6d" role="AsIwY">
+                  <ref role="AsIwW" node="44cY$cuHoAj" resolve="Boolean" />
+                </node>
               </node>
             </node>
           </node>
