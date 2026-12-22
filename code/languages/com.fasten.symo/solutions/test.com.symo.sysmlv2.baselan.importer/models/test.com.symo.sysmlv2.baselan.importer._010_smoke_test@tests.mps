@@ -112628,6 +112628,233 @@
         </node>
       </node>
     </node>
+    <node concept="1qefOq" id="5fqlAz_e$wF" role="1SKRRt">
+      <node concept="2h0jOr" id="5fqlAz_e$wG" role="1qenE9">
+        <property role="TrG5h" value="inheritedSubparts" />
+        <node concept="3Z9vzX" id="5fqlAz_e$wH" role="2h0jOs">
+          <property role="TrG5h" value="Example" />
+          <node concept="3ZUotO" id="5fqlAz_e$wI" role="3Z9vGx">
+            <property role="TrG5h" value="Assembly" />
+          </node>
+          <node concept="3ZUotO" id="5fqlAz_e$wJ" role="3Z9vGx">
+            <property role="TrG5h" value="SpecializedAssembly" />
+            <node concept="35c6Ng" id="5fqlAz_e$wK" role="66U85">
+              <node concept="AsIwX" id="5fqlAz_e$wM" role="2_tBl3">
+                <node concept="AsIwU" id="5fqlAz_e$wN" role="AsIwY">
+                  <ref role="AsIwW" node="5fqlAz_e$wI" resolve="Assembly" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="4Zb4U" id="5fqlAz_e$wO" role="3Z9vGx">
+            <property role="TrG5h" value="Inspect" />
+            <node concept="35c6Nh" id="5fqlAz_e$wP" role="66U86">
+              <property role="TrG5h" value="assembly" />
+              <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+              <property role="1Bdp3X" value="true" />
+              <node concept="35c6Ng" id="5fqlAz_e$wQ" role="SPUDp">
+                <node concept="AsIwX" id="5fqlAz_e$wS" role="2_tBl3">
+                  <node concept="AsIwU" id="5fqlAz_e$wT" role="AsIwY">
+                    <ref role="AsIwW" node="5fqlAz_e$wJ" resolve="SpecializedAssembly" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1B_F36" id="5fqlAz_e$wU" role="66U86">
+              <node concept="8GF0z" id="5fqlAz_e$wV" role="1B_F37">
+                <property role="TrG5h" value="members" />
+                <node concept="OOehv" id="5fqlAz_e$wW" role="7Qp9p">
+                  <node concept="8d1xg" id="5fqlAz_e$wX" role="OOeht">
+                    <node concept="fooMJ" id="5fqlAz_e$wY" role="OOehQ">
+                      <node concept="AsIwX" id="5fqlAz_e$x2" role="fooMH">
+                        <node concept="AsIwU" id="5fqlAz_e$x3" role="AsIwY">
+                          <ref role="AsIwW" node="5fqlAz_e$wP" resolve="assembly" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="fooMJ" id="5fqlAz_e$x4" role="OOehs">
+                    <node concept="AsIwX" id="5fqlAz_e$x8" role="fooMH">
+                      <node concept="AsIwU" id="5fqlAz_e$x9" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_Be" resolve="subparts" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="5fqlAz_e$xa" role="lGtFl">
+          <property role="TrG5h" value="expectedInheritedSubparts" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5fqlAz_eEMu" role="1SL9yI">
+      <property role="TrG5h" value="testReifiesInheritedSubpartsThroughTypedReceiver" />
+      <node concept="3cqZAl" id="5fqlAz_eEMw" role="3clF45" />
+      <node concept="3clFbS" id="5fqlAz_eEMx" role="3clF47">
+        <node concept="3cpWs8" id="5fqlAz_eEMy" role="3cqZAp">
+          <node concept="3cpWsn" id="5fqlAz_eEMz" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5fqlAz_eEM$" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEM_" role="3cqZAp">
+          <node concept="37vLTI" id="5fqlAz_eEMA" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEMB" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEMC" role="37vLTx">
+              <property role="Xl_RC" value="package Example {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEMD" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz_eEME" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEMF" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEMG" role="37vLTx">
+              <property role="Xl_RC" value="  part def Assembly;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEMH" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz_eEMI" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEMJ" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEMK" role="37vLTx">
+              <property role="Xl_RC" value="  part def SpecializedAssembly :&gt; Assembly;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEML" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz_eEMM" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEMN" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEMO" role="37vLTx">
+              <property role="Xl_RC" value="  calc def Inspect {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEMP" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz_eEMQ" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEMR" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEMS" role="37vLTx">
+              <property role="Xl_RC" value="    in assembly : SpecializedAssembly;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEMT" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz_eEMU" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEMV" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEMW" role="37vLTx">
+              <property role="Xl_RC" value="    return part members = assembly.subparts;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEMX" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz_eEMY" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEMZ" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEN0" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz_eEN1" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz_eEN2" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz_eEN3" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz_eEN4" role="37vLTx">
+              <property role="Xl_RC" value="}" />
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="5fqlAz_eEN5" role="3cqZAp">
+          <node concept="2ShNRf" id="5fqlAz_eEN7" role="1DdaDG">
+            <node concept="3g6Rrh" id="5fqlAz_eEN8" role="2ShVmc">
+              <node concept="10P_77" id="5fqlAz_eEN9" role="3g7fb8" />
+              <node concept="3clFbT" id="5fqlAz_eENa" role="3g7hyw" />
+              <node concept="3clFbT" id="5fqlAz_eENb" role="3g7hyw">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="3cpWsn" id="5fqlAz_eENc" role="1Duv9x">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="heuristic" />
+            <node concept="10P_77" id="5fqlAz_eENd" role="1tU5fm" />
+          </node>
+          <node concept="3clFbS" id="5fqlAz_eENe" role="2LFqv$">
+            <node concept="3cpWs8" id="5fqlAz_eENf" role="3cqZAp">
+              <node concept="3cpWsn" id="5fqlAz_eENg" role="3cpWs9">
+                <property role="OYnhT" value="local variable" />
+                <property role="TrG5h" value="imported" />
+                <node concept="2YIFZM" id="5fqlAz_eENh" role="33vP2m">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="5fqlAzzRL5N" resolve="parseFileIntoSysMLModel" />
+                  <node concept="37vLTw" id="5fqlAz_eENi" role="37wK5m">
+                    <ref role="3cqZAo" node="5fqlAz_eEMz" resolve="content" />
+                  </node>
+                  <node concept="Xl_RD" id="5fqlAz_eENj" role="37wK5m">
+                    <property role="Xl_RC" value="inheritedSubparts" />
+                  </node>
+                  <node concept="1jxXqW" id="5fqlAz_eENk" role="37wK5m" />
+                  <node concept="37vLTw" id="5fqlAz_eENl" role="37wK5m">
+                    <ref role="3cqZAo" node="5fqlAz_eENc" resolve="heuristic" />
+                  </node>
+                </node>
+                <node concept="H_c77" id="5fqlAz_eENm" role="1tU5fm" />
+              </node>
+            </node>
+            <node concept="3J1_TO" id="5fqlAz_eENn" role="3cqZAp">
+              <node concept="3clFbS" id="5fqlAz_eENo" role="1zxBo7">
+                <node concept="3clFbF" id="5fqlAz_eENp" role="3cqZAp">
+                  <node concept="2YIFZM" id="5fqlAz_eENq" role="3clFbG">
+                    <ref role="37wK5l" node="3PUPjB2rug2" resolve="checkFirstRoot" />
+                    <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                    <node concept="37vLTw" id="5fqlAz_eENr" role="37wK5m">
+                      <ref role="3cqZAo" node="5fqlAz_eENg" resolve="imported" />
+                    </node>
+                    <node concept="3xONca" id="5fqlAz_eENs" role="37wK5m">
+                      <ref role="3xOPvv" node="5fqlAz_e$xa" resolve="expectedInheritedSubparts" />
+                    </node>
+                    <node concept="1jxXqW" id="5fqlAz_eENt" role="37wK5m" />
+                  </node>
+                </node>
+              </node>
+              <node concept="1wplmZ" id="5fqlAz_eENu" role="1zxBo6">
+                <node concept="3clFbS" id="5fqlAz_eENv" role="1wplMD">
+                  <node concept="3clFbF" id="5fqlAz_eENw" role="3cqZAp">
+                    <node concept="2YIFZM" id="5fqlAz_eENx" role="3clFbG">
+                      <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                      <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                      <node concept="37vLTw" id="5fqlAz_eENy" role="37wK5m">
+                        <ref role="3cqZAo" node="5fqlAz_eENg" resolve="imported" />
+                      </node>
+                      <node concept="1jxXqW" id="5fqlAz_eENz" role="37wK5m" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="cHHaqP6Z3Z">
     <property role="3DII0k" value="2hh8MJdVwqT/none" />

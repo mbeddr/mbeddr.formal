@@ -29667,6 +29667,60 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="5fqlAz_ny9i" role="3cqZAp">
+          <node concept="1Wc70l" id="5fqlAz_ny9j" role="3clFbw">
+            <node concept="2OqwBi" id="5fqlAz_ny9k" role="3uHU7B">
+              <node concept="37vLTw" id="5fqlAz_ny9l" role="2Oq$k0">
+                <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+              </node>
+              <node concept="1mIQ4w" id="5fqlAz_ny9m" role="2OqNvi">
+                <node concept="chp4Y" id="5fqlAz_ny9n" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+                </node>
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="5fqlAz_ny9o" role="3uHU7w">
+              <node concept="2OqwBi" id="5fqlAz_ny9p" role="3fr31v">
+                <node concept="37vLTw" id="5fqlAz_ny9q" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+                </node>
+                <node concept="1QLmlb" id="5fqlAz_ny9r" role="2OqNvi">
+                  <node concept="ZC_QK" id="5fqlAz_ny9s" role="1QLmnL">
+                    <ref role="2aWVGs" to="l681:4QEfSMD5_C6" resolve="Parts" />
+                    <node concept="ZC_QK" id="5fqlAz_ny9t" role="2aWVGa">
+                      <ref role="2aWVGs" to="l681:4QEfSMD5_C7" resolve="Parts" />
+                      <node concept="ZC_QK" id="5fqlAz_ny9u" role="2aWVGa">
+                        <ref role="2aWVGs" to="l681:4QEfSMD5_Ct" resolve="Part" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="5fqlAz_ny9v" role="3clFbx">
+            <node concept="3cpWs6" id="5fqlAz_ny9w" role="3cqZAp">
+              <node concept="2YIFZM" id="5fqlAz_ny9x" role="3cqZAk">
+                <ref role="1Pybhc" node="5ZAYj$XKkfP" resolve="StandardLibrary" />
+                <ref role="37wK5l" node="5ZAYj$XKkfR" resolve="library" />
+                <node concept="37vLTw" id="5fqlAz_ny9y" role="37wK5m">
+                  <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+                </node>
+                <node concept="2tJFMh" id="5fqlAz_ny9z" role="37wK5m">
+                  <node concept="ZC_QK" id="5fqlAz_ny9$" role="2tJFKM">
+                    <ref role="2aWVGs" to="l681:4QEfSMD5_C6" resolve="Parts" />
+                    <node concept="ZC_QK" id="5fqlAz_ny9_" role="2aWVGa">
+                      <ref role="2aWVGs" to="l681:4QEfSMD5_C7" resolve="Parts" />
+                      <node concept="ZC_QK" id="5fqlAz_ny9A" role="2aWVGa">
+                        <ref role="2aWVGs" to="l681:4QEfSMD5_Ct" resolve="Part" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbJ" id="VtUqHlakZ$" role="3cqZAp">
           <node concept="1Wc70l" id="VtUqHlakZ_" role="3clFbw">
             <node concept="2OqwBi" id="VtUqHlakZA" role="3uHU7B">
