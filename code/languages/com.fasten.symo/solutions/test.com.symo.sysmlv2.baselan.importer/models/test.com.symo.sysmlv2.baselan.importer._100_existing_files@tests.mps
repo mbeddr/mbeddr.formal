@@ -546,6 +546,11 @@
         <child id="1204796294226" name="closure" index="23t8la" />
       </concept>
       <concept id="1204980550705" name="jetbrains.mps.baseLanguage.collections.structure.VisitAllOperation" flags="nn" index="2es0OD" />
+      <concept id="1237721394592" name="jetbrains.mps.baseLanguage.collections.structure.AbstractContainerCreator" flags="nn" index="HWqM0">
+        <child id="1237721435808" name="initValue" index="HW$Y0" />
+        <child id="1237721435807" name="elementType" index="HW$YZ" />
+      </concept>
+      <concept id="1160600644654" name="jetbrains.mps.baseLanguage.collections.structure.ListCreatorWithInit" flags="nn" index="Tc6Ow" />
       <concept id="1165525191778" name="jetbrains.mps.baseLanguage.collections.structure.GetFirstOperation" flags="nn" index="1uHKPH" />
       <concept id="1165530316231" name="jetbrains.mps.baseLanguage.collections.structure.IsEmptyOperation" flags="nn" index="1v1jN8" />
     </language>
@@ -619,7 +624,9 @@
               <node concept="1pGfFk" id="j1yGxNNb44" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="guwi:~File.&lt;init&gt;(java.lang.String)" resolve="File" />
-                <node concept="Xl_RD" id="j1yGxNNbhZ" role="37wK5m" />
+                <node concept="Xl_RD" id="j1yGxNNbhZ" role="37wK5m">
+                  <property role="Xl_RC" value="/home/dan/work/projects/sysmlv2/apollo-11-sysml-v2" />
+                </node>
               </node>
             </node>
           </node>
@@ -695,11 +702,16 @@
           <node concept="3cpWsn" id="2WeTvVqajmW" role="3cpWs9">
             <property role="TrG5h" value="resolvedNames" />
             <node concept="10Oyi0" id="2WeTvVqajmY" role="1tU5fm" />
-            <node concept="2YIFZM" id="2WeTvVqaled" role="33vP2m">
-              <ref role="1Pybhc" to="71r6:6L2zd1tpQ6b" resolve="FastReifier" />
-              <ref role="37wK5l" to="71r6:7hLrEcx23" resolve="reify" />
-              <node concept="37vLTw" id="2WeTvVqalee" role="37wK5m">
-                <ref role="3cqZAo" node="j1yGxNN589" resolve="targetModel" />
+            <node concept="2YIFZM" id="2pIkmJ2XKn3" role="33vP2m">
+              <ref role="37wK5l" to="71r6:3G_MeNxqXl6" resolve="reifyModels" />
+              <ref role="1Pybhc" to="71r6:3G_MeNxqXjc" resolve="SysMLv2HeuristicFastReifier" />
+              <node concept="2ShNRf" id="2pIkmJ2XLib" role="37wK5m">
+                <node concept="Tc6Ow" id="2pIkmJ2XOAD" role="2ShVmc">
+                  <node concept="H_c77" id="2pIkmJ2XPUk" role="HW$YZ" />
+                  <node concept="37vLTw" id="2pIkmJ2XT9_" role="HW$Y0">
+                    <ref role="3cqZAo" node="j1yGxNN589" resolve="targetModel" />
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -27797,12 +27809,19 @@
           </node>
         </node>
         <node concept="1DcWWT" id="6L2zd1tsV8u" role="3cqZAp">
-          <node concept="2OqwBi" id="7gRrbLVC35" role="1DdaDG">
-            <node concept="37vLTw" id="6L2zd1tsWHM" role="2Oq$k0">
-              <ref role="3cqZAo" node="6L2zd1tsV8b" resolve="name" />
+          <node concept="2OqwBi" id="VtUqHl0qiw" role="1DdaDG">
+            <node concept="2OqwBi" id="7gRrbLVC35" role="2Oq$k0">
+              <node concept="37vLTw" id="6L2zd1tsWHM" role="2Oq$k0">
+                <ref role="3cqZAo" node="6L2zd1tsV8b" resolve="name" />
+              </node>
+              <node concept="3Tsc0h" id="7gRrbLVC34" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:7vLXn5hwLPf" resolve="segments" />
+              </node>
             </node>
-            <node concept="3Tsc0h" id="7gRrbLVC34" role="2OqNvi">
-              <ref role="3TtcxE" to="5rf1:7vLXn5hwLPf" resolve="segments" />
+            <node concept="v3k3i" id="VtUqHl0xxi" role="2OqNvi">
+              <node concept="chp4Y" id="VtUqHl0_l0" role="v3oSu">
+                <ref role="cht4Q" to="5rf1:7vLXn5hwLPb" resolve="SysMLv2QualifiedNameSegment" />
+              </node>
             </node>
           </node>
           <node concept="3cpWsn" id="6L2zd1tsV92" role="1Duv9x">
