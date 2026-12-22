@@ -9027,6 +9027,72 @@
         </node>
       </node>
     </node>
+    <node concept="1qefOq" id="4efYLuYgs6O" role="1SKRRt">
+      <node concept="2h0jOr" id="4efYLuYgs6P" role="1qenE9">
+        <property role="TrG5h" value="Vehicle.v2" />
+        <node concept="3Z9vzX" id="4efYLuYgs6Q" role="2h0jOs">
+          <property role="TrG5h" value="Vehicle" />
+        </node>
+        <node concept="3xLA65" id="4efYLuYgs6R" role="lGtFl">
+          <property role="TrG5h" value="fileWithoutExtension" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="4efYLuYgs8a" role="1SL9yI">
+      <property role="TrG5h" value="testImportRemovesFinalSysMLExtension" />
+      <node concept="3cqZAl" id="4efYLuYgs8c" role="3clF45" />
+      <node concept="3clFbS" id="4efYLuYgs8d" role="3clF47">
+        <node concept="3cpWs8" id="4efYLuYgs8e" role="3cqZAp">
+          <node concept="3cpWsn" id="4efYLuYgs8f" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="imported" />
+            <node concept="2YIFZM" id="4efYLuYgs8g" role="33vP2m">
+              <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+              <ref role="37wK5l" node="44cY$cy0Icv" resolve="parseFileIntoSysMLModel" />
+              <node concept="Xl_RD" id="4efYLuYgs8h" role="37wK5m">
+                <property role="Xl_RC" value="package Vehicle {}" />
+              </node>
+              <node concept="Xl_RD" id="4efYLuYgs8i" role="37wK5m">
+                <property role="Xl_RC" value="Vehicle.v2.sysml" />
+              </node>
+              <node concept="1jxXqW" id="4efYLuYgs8j" role="37wK5m" />
+            </node>
+            <node concept="H_c77" id="4efYLuYgs8k" role="1tU5fm" />
+          </node>
+        </node>
+        <node concept="3J1_TO" id="4efYLuYgs8l" role="3cqZAp">
+          <node concept="3clFbS" id="4efYLuYgs8m" role="1zxBo7">
+            <node concept="3clFbF" id="4efYLuYgs8n" role="3cqZAp">
+              <node concept="2YIFZM" id="4efYLuYgs8o" role="3clFbG">
+                <ref role="37wK5l" node="3PUPjB2rug2" resolve="checkFirstRoot" />
+                <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                <node concept="37vLTw" id="4efYLuYgs8p" role="37wK5m">
+                  <ref role="3cqZAo" node="4efYLuYgs8f" resolve="imported" />
+                </node>
+                <node concept="3xONca" id="4efYLuYgs8q" role="37wK5m">
+                  <ref role="3xOPvv" node="4efYLuYgs6R" resolve="fileWithoutExtension" />
+                </node>
+                <node concept="1jxXqW" id="4efYLuYgs8r" role="37wK5m" />
+              </node>
+            </node>
+          </node>
+          <node concept="1wplmZ" id="4efYLuYgs8s" role="1zxBo6">
+            <node concept="3clFbS" id="4efYLuYgs8t" role="1wplMD">
+              <node concept="3clFbF" id="4efYLuYgs8u" role="3cqZAp">
+                <node concept="2YIFZM" id="4efYLuYgs8v" role="3clFbG">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                  <node concept="37vLTw" id="4efYLuYgs8w" role="37wK5m">
+                    <ref role="3cqZAo" node="4efYLuYgs8f" resolve="imported" />
+                  </node>
+                  <node concept="1jxXqW" id="4efYLuYgs8x" role="37wK5m" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="3PUPjB2vxxt">
     <property role="TrG5h" value="_040_ImportStatementTest" />

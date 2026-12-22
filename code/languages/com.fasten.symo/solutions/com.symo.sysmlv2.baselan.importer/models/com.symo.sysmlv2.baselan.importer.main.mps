@@ -736,8 +736,20 @@
                 <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
               </node>
             </node>
-            <node concept="37vLTw" id="5GrCtd8nNOo" role="37vLTx">
-              <ref role="3cqZAo" node="5GrCtd8nNO4" resolve="rootName" />
+            <node concept="2OqwBi" id="4efYLuYpg8s" role="37vLTx">
+              <node concept="10M0yZ" id="4efYLuYpg8t" role="2Oq$k0">
+                <ref role="1PxDUh" to="btm1:~Strings" resolve="Strings" />
+                <ref role="3cqZAo" to="btm1:~Strings.CS" resolve="CS" />
+              </node>
+              <node concept="liA8E" id="4efYLuYpg8u" role="2OqNvi">
+                <ref role="37wK5l" to="btm1:~Strings.removeEnd(java.lang.String,java.lang.CharSequence)" resolve="removeEnd" />
+                <node concept="37vLTw" id="4efYLuYpg8v" role="37wK5m">
+                  <ref role="3cqZAo" node="5GrCtd8nNO4" resolve="rootName" />
+                </node>
+                <node concept="Xl_RD" id="4efYLuYpg8w" role="37wK5m">
+                  <property role="Xl_RC" value=".sysml" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
