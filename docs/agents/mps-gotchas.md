@@ -11,6 +11,30 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## FastReifier never re-binds a stale name, and reifying a whole test model binds fixture text too (2026-12-22)
+
+`FastReifier.reify(SModel)` only binds a `QualifiedName` that is still plain text: the `text`
+property is set and there are no segment children. It never looks at a name that already has
+segments.
+
+* **Stale bindings after a library change.** When new library roots shadow or redefine a target,
+  names that bound to the old target keep it. They show up as ambiguity errors ("'x' is ambiguous: A::x
+  and B::x"), not as unresolved names. Reifying again does not fix them. Adding six kernel stubs left 4
+  stale names among about 12k bound segments. To find them, sweep all bound segments and compare each
+  stored target with what the scope resolves now.
+* **Re-binding recipe.** Delete the segment children, set `text` to the qualified name, then reify
+  only that model. Build the text from the old segment targets (or the editor's presentation), not
+  from `SysMLv2QualifiedNameSegment.getName()`, which returns null because the name comes from the
+  target. A script that concatenated `getName()` set `text` to `"null"`.
+* **Don't reify a whole `@tests` model to fix one name.** It also binds fixture names that are left as
+  plain text on purpose, for example so that a test can expect an "unresolved" warning (`_360`
+  `wheel`/`sensor`). The test then fails with "does not have the expected 'warning' message". Re-bind
+  the name with a targeted edit instead. If you did reify, look for newly created segment node IDs
+  and undo the ones that belong to fixtures.
+
+Related: "Heuristic reifier must not gate binding on typing validity" (2026-12-18) and "Roots created
+from a console snippet keep unresolved qualified names until the reifier runs" (2026-11-21).
+
 ## An element can be both a slot target and a namespace prefix: don't subtract one from the other (2026-12-19)
 
 When a completion menu offers both "the element itself" and "the element as a qualifier prefix" (`name::`),
