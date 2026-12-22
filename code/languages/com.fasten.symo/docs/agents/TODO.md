@@ -5,6 +5,20 @@ per [ADR 0005](../../../../../docs/adr/0005-localize-project-specific-knowledge-
 general MPS/MCP-tool gotchas stay in the root `docs/agents/mps-gotchas.md`; this file is for
 investigations specific to this project's own domain and generator pipeline).
 
+## Self-referential qualified redefinitions do not resolve (opened 2026-12-22)
+
+In ShapeItems, `item :>> revolvedCurve : Rectangle { attribute :>> revolvedCurve::isClosed, Rectangle::isClosed; }`
+and `item :>> base : CircularDisc { ref :>> base::edges, CircularDisc::edges; }` (also `af::edges`): the first
+redefinition, whose head names the enclosing usage itself, is not bound in the library model. Only the
+second redefinition (`Rectangle::isClosed`, `CircularDisc::edges`) has a target, so the inherited
+`Toroid::revolvedCurve::isClosed` / `ConeOrCylinder::base::edges` / `::af::edges` stay in the inherited
+members. The new `[inherited-name-clash]` check (KerML 7.3.2.1, rule
+`check_ISysMLv2Namespace_distinctMemberNames`) reported them until `NamespaceInheritance.mayRedefineImplicitly`
+started skipping unnamed members, whose names come from what they redefine. Fix the resolver so that
+`revolvedCurve::isClosed` inside `revolvedCurve` resolves (KerML 8.2.3.5: the head resolves to the enclosing
+redefining usage, and its members include the inherited `isClosed`). Then the skip for unnamed members can
+be narrowed back.
+
 ## Editor: short `render x;` form displays as `render rendering ;` (opened 2026-12-11, unblocked 2026-12-12)
 
 The model, importer and textgen support `render <ref>;` (`isRender` + `references`, no name), but the
