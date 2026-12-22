@@ -880,6 +880,18 @@
                     <node concept="3KTrbX" id="5fqlAz_3DIU" role="3KTr4d">
                       <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
                     </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfuv" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfuw" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfux" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfuy" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -1137,6 +1149,18 @@
                   </node>
                   <node concept="3KTrbX" id="5fqlAz_3DIV" role="3KTr4d">
                     <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfuz" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfu$" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfu_" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfuA" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
                   </node>
                 </node>
               </node>
@@ -1496,6 +1520,18 @@
                       <node concept="3KTrbX" id="5fqlAz_3DIX" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
                       </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuB" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuC" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuD" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuE" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -1793,6 +1829,18 @@
                       <node concept="3KTrbX" id="5fqlAz_3DIW" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
                       </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuF" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuG" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuH" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuI" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -2049,6 +2097,18 @@
                   </node>
                   <node concept="3KTrbX" id="5fqlAz_3DIY" role="3KTr4d">
                     <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfuJ" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfuK" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfuL" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                  </node>
+                  <node concept="3KTrbX" id="1kdpSsBPfuM" role="3KTr4d">
+                    <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
                   </node>
                 </node>
               </node>
@@ -2541,6 +2601,18 @@
                       <node concept="3KTrbX" id="5fqlAz_3DIZ" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
                       </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuN" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuO" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuP" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuQ" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -2829,6 +2901,18 @@
                       <node concept="3KTrbX" id="5fqlAz_3DJ0" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
                       </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuR" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuS" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuT" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuU" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -3104,6 +3188,18 @@
                       <node concept="3KTrbX" id="5fqlAz_3DJ2" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
                       </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuV" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuW" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuX" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuY" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -3345,6 +3441,18 @@
                       </node>
                       <node concept="3KTrbX" id="5fqlAz_3DJ1" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfuZ" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfv0" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfv1" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfv2" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
                       </node>
                     </node>
                   </node>
@@ -3602,6 +3710,18 @@
                     </node>
                     <node concept="3KTrbX" id="5fqlAz_3DJ3" role="3KTr4d">
                       <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfv3" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfv4" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfv5" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfv6" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
                     </node>
                   </node>
                 </node>
@@ -4154,6 +4274,18 @@
                       <node concept="3KTrbX" id="5fqlAz_3DJ4" role="3KTr4d">
                         <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
                       </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfv7" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfv8" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfv9" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                      </node>
+                      <node concept="3KTrbX" id="1kdpSsBPfva" role="3KTr4d">
+                        <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -4432,6 +4564,18 @@
                     </node>
                     <node concept="3KTrbX" id="5fqlAz_3DJ5" role="3KTr4d">
                       <ref role="3AHY9a" to="l681:5fqlAz$Uepq" resolve="Base" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfvb" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBCW6" resolve="Links" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfvc" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBD8X" resolve="Objects" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfvd" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBDdE" resolve="Performances" />
+                    </node>
+                    <node concept="3KTrbX" id="1kdpSsBPfve" role="3KTr4d">
+                      <ref role="3AHY9a" to="l681:1kdpSsBBDgc" resolve="Transfers" />
                     </node>
                   </node>
                 </node>
@@ -50705,6 +50849,111 @@
                         <node concept="3KTrbX" id="swsL8rhQzy" role="3KTr4d">
                           <ref role="3AHY9a" to="l681:4QEfSMD5_Ai" resolve="shape" />
                         </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvf" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCY_" resolve="sameLifeOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvg" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCYM" resolve="this" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvh" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCYT" resolve="localClock" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvi" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCYY" resolve="suboccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvj" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZb" resolve="withoutOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvk" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZj" resolve="timeEnclosedOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvl" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZw" resolve="timeCoincidentOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvm" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZH" resolve="spaceEnclosedOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvn" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZU" resolve="spaceTimeEnclosedOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvo" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0c" resolve="spaceTimeCoincidentOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvp" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0z" resolve="outsideOfOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvq" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0K" resolve="justOutsideOfOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvr" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0X" resolve="matingOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvs" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1a" resolve="innerSpaceDimension" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvt" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1h" resolve="outerSpaceDimension" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvu" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1p" resolve="portions" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvv" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1A" resolve="timeSlices" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvw" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1N" resolve="snapshots" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvx" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD2o" resolve="spaceSlices" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvy" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD2_" resolve="spaceShots" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvz" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD2Z" resolve="unionsOf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfv$" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD37" resolve="intersectionsOf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfv_" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3s" resolve="isClosed" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvA" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3z" resolve="incomingTransfers" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvB" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3K" resolve="isDispatch" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvC" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3R" resolve="dispatchScope" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvD" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3Y" resolve="incomingTransferSort" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvE" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD46" resolve="incomingTransfersToSelf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvF" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD4c" resolve="outgoingTransfers" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvG" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD4p" resolve="outgoingTransfersFromSelf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvH" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD9r" resolve="subobjects" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvI" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD9I" resolve="involvingPerformances" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvJ" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD9V" resolve="enactedPerformances" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvK" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBDad" resolve="ownedPerformances" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvL" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBDa$" resolve="structuredSpaceBoundary" />
+                        </node>
                       </node>
                     </node>
                   </node>
@@ -50762,6 +51011,111 @@
                         </node>
                         <node concept="3KTrbX" id="swsL8rhQzN" role="3KTr4d">
                           <ref role="3AHY9a" to="l681:4QEfSMD5_Ai" resolve="shape" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvM" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCY_" resolve="sameLifeOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvN" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCYM" resolve="this" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvO" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCYT" resolve="localClock" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvP" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCYY" resolve="suboccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvQ" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZb" resolve="withoutOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvR" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZj" resolve="timeEnclosedOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvS" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZw" resolve="timeCoincidentOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvT" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZH" resolve="spaceEnclosedOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvU" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBCZU" resolve="spaceTimeEnclosedOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvV" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0c" resolve="spaceTimeCoincidentOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvW" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0z" resolve="outsideOfOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvX" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0K" resolve="justOutsideOfOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvY" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD0X" resolve="matingOccurrences" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfvZ" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1a" resolve="innerSpaceDimension" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw0" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1h" resolve="outerSpaceDimension" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw1" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1p" resolve="portions" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw2" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1A" resolve="timeSlices" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw3" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD1N" resolve="snapshots" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw4" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD2o" resolve="spaceSlices" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw5" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD2_" resolve="spaceShots" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw6" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD2Z" resolve="unionsOf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw7" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD37" resolve="intersectionsOf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw8" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3s" resolve="isClosed" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfw9" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3z" resolve="incomingTransfers" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwa" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3K" resolve="isDispatch" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwb" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3R" resolve="dispatchScope" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwc" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD3Y" resolve="incomingTransferSort" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwd" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD46" resolve="incomingTransfersToSelf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwe" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD4c" resolve="outgoingTransfers" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwf" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD4p" resolve="outgoingTransfersFromSelf" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwg" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD9r" resolve="subobjects" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwh" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD9I" resolve="involvingPerformances" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwi" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBD9V" resolve="enactedPerformances" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwj" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBDad" resolve="ownedPerformances" />
+                        </node>
+                        <node concept="3KTrbX" id="1kdpSsBPfwk" role="3KTr4d">
+                          <ref role="3AHY9a" to="l681:1kdpSsBBDa$" resolve="structuredSpaceBoundary" />
                         </node>
                       </node>
                     </node>
