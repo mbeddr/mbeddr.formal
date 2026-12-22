@@ -112089,6 +112089,322 @@
         </node>
       </node>
     </node>
+    <node concept="1qefOq" id="5fqlAz$v9yq" role="1SKRRt">
+      <node concept="2h0jOr" id="5fqlAz$v9yr" role="1qenE9">
+        <property role="TrG5h" value="snapshotFeatureChain" />
+        <node concept="3Z9vzX" id="5fqlAz$v9ys" role="2h0jOs">
+          <property role="TrG5h" value="Example" />
+          <node concept="3ZUotO" id="5fqlAz$v9yt" role="3Z9vGx">
+            <property role="TrG5h" value="Stage" />
+            <node concept="8EhU9" id="5fqlAz$v9yu" role="3w00ZY">
+              <property role="TrG5h" value="thrust" />
+            </node>
+          </node>
+          <node concept="3ZUotO" id="5fqlAz$v9yv" role="3Z9vGx">
+            <property role="TrG5h" value="Vehicle" />
+            <node concept="8GF0z" id="5fqlAz$v9yw" role="3w00ZY">
+              <property role="TrG5h" value="stage1" />
+              <node concept="35c6Ng" id="5fqlAz$v9yx" role="SPUDp">
+                <node concept="AsIwX" id="5fqlAz$v9yz" role="2_tBl3">
+                  <node concept="AsIwU" id="5fqlAz$v9y$" role="AsIwY">
+                    <ref role="AsIwW" node="5fqlAz$v9yt" resolve="Stage" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3ZUotO" id="5fqlAz$v9y_" role="3Z9vGx">
+            <property role="TrG5h" value="Mission" />
+            <node concept="8GF0z" id="5fqlAz$v9yA" role="3w00ZY">
+              <property role="TrG5h" value="vehicle" />
+              <node concept="35c6Ng" id="5fqlAz$v9yB" role="SPUDp">
+                <node concept="AsIwX" id="5fqlAz$v9yD" role="2_tBl3">
+                  <node concept="AsIwU" id="5fqlAz$v9yE" role="AsIwY">
+                    <ref role="AsIwW" node="5fqlAz$v9yv" resolve="Vehicle" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="5yUm7" id="5fqlAz$v9yF" role="3w00ZY">
+              <property role="TrG5h" value="atLiftoff" />
+              <property role="3b_rGq" value="2Mvixj3y0p4/snapshot" />
+              <node concept="8GF0z" id="5fqlAz$v9yG" role="SPUDq">
+                <node concept="fooMJ" id="5fqlAz$v9yH" role="3wdj9d">
+                  <node concept="AsIwX" id="5fqlAz$v9yL" role="fooMH">
+                    <node concept="AsIwU" id="5fqlAz$v9yM" role="AsIwY">
+                      <ref role="AsIwW" node="5fqlAz$v9yA" resolve="vehicle" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="8GF0z" id="5fqlAz$v9yN" role="8GFem">
+                  <node concept="fooMJ" id="5fqlAz$v9yO" role="3wdj9d">
+                    <node concept="AsIwX" id="5fqlAz$v9yS" role="fooMH">
+                      <node concept="AsIwU" id="5fqlAz$v9yT" role="AsIwY">
+                        <ref role="AsIwW" node="5fqlAz$v9yw" resolve="stage1" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="8EhU9" id="5fqlAz$v9yU" role="8GFem">
+                    <property role="TrG5h" value="measured" />
+                    <node concept="OOehv" id="5fqlAz$v9yV" role="7Qp9p">
+                      <node concept="8d1xg" id="5fqlAz$v9yW" role="OOeht">
+                        <node concept="fooMJ" id="5fqlAz$v9yX" role="OOehQ">
+                          <node concept="AsIwX" id="5fqlAz$v9z1" role="fooMH">
+                            <node concept="AsIwU" id="5fqlAz$v9z2" role="AsIwY">
+                              <ref role="AsIwW" node="5fqlAz$v9yG" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="2xFi1x" id="5fqlAz$v9z3" role="OOehs">
+                        <node concept="AsIwX" id="5fqlAz$v9z4" role="2xFi1w">
+                          <node concept="AsIwU" id="5fqlAz$v9z5" role="AsIwY">
+                            <ref role="AsIwW" node="5fqlAz$v9yN" />
+                          </node>
+                        </node>
+                        <node concept="AsIwX" id="5fqlAz$v9z6" role="2xFi1w">
+                          <node concept="AsIwU" id="5fqlAz$v9z7" role="AsIwY">
+                            <ref role="AsIwW" node="5fqlAz$v9yu" resolve="thrust" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3xLA65" id="5fqlAz$v9z8" role="lGtFl">
+          <property role="TrG5h" value="expectedSnapshotFeatureChain" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="5fqlAz$vimZ" role="1SL9yI">
+      <property role="TrG5h" value="testReifiesChainThroughSnapshotRedefinitions" />
+      <node concept="3cqZAl" id="5fqlAz$vin1" role="3clF45" />
+      <node concept="3clFbS" id="5fqlAz$vin2" role="3clF47">
+        <node concept="3cpWs8" id="5fqlAz$vin3" role="3cqZAp">
+          <node concept="3cpWsn" id="5fqlAz$vin4" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="content" />
+            <node concept="3uibUv" id="5fqlAz$vin5" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vin6" role="3cqZAp">
+          <node concept="37vLTI" id="5fqlAz$vin7" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vin8" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vin9" role="37vLTx">
+              <property role="Xl_RC" value="package Example {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vina" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinb" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinc" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vind" role="37vLTx">
+              <property role="Xl_RC" value="  part def Stage { attribute thrust; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vine" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinf" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$ving" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinh" role="37vLTx">
+              <property role="Xl_RC" value="  part def Vehicle { part stage1 : Stage; }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vini" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinj" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vink" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinl" role="37vLTx">
+              <property role="Xl_RC" value="  part def Mission {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinm" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinn" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vino" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinp" role="37vLTx">
+              <property role="Xl_RC" value="    part vehicle : Vehicle;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinq" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinr" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vins" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vint" role="37vLTx">
+              <property role="Xl_RC" value="    snapshot atLiftoff {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinu" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinv" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinw" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinx" role="37vLTx">
+              <property role="Xl_RC" value="      part :&gt;&gt; vehicle {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$viny" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinz" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vin$" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vin_" role="37vLTx">
+              <property role="Xl_RC" value="        part :&gt;&gt; stage1 {\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinA" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinB" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinC" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinD" role="37vLTx">
+              <property role="Xl_RC" value="          attribute measured = vehicle.stage1.thrust;\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinE" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinF" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinG" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinH" role="37vLTx">
+              <property role="Xl_RC" value="        }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinI" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinJ" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinK" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinL" role="37vLTx">
+              <property role="Xl_RC" value="      }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinM" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinN" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinO" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinP" role="37vLTx">
+              <property role="Xl_RC" value="    }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinQ" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinR" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinS" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinT" role="37vLTx">
+              <property role="Xl_RC" value="  }\n" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5fqlAz$vinU" role="3cqZAp">
+          <node concept="d57v9" id="5fqlAz$vinV" role="3clFbG">
+            <node concept="37vLTw" id="5fqlAz$vinW" role="37vLTJ">
+              <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+            </node>
+            <node concept="Xl_RD" id="5fqlAz$vinX" role="37vLTx">
+              <property role="Xl_RC" value="}" />
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="5fqlAz$vinY" role="3cqZAp">
+          <node concept="2ShNRf" id="5fqlAz$vio0" role="1DdaDG">
+            <node concept="3g6Rrh" id="5fqlAz$vio1" role="2ShVmc">
+              <node concept="10P_77" id="5fqlAz$vio2" role="3g7fb8" />
+              <node concept="3clFbT" id="5fqlAz$vio3" role="3g7hyw" />
+              <node concept="3clFbT" id="5fqlAz$vio4" role="3g7hyw">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+          <node concept="3cpWsn" id="5fqlAz$vio5" role="1Duv9x">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="heuristic" />
+            <node concept="10P_77" id="5fqlAz$vio6" role="1tU5fm" />
+          </node>
+          <node concept="3clFbS" id="5fqlAz$vio7" role="2LFqv$">
+            <node concept="3cpWs8" id="5fqlAz$vio8" role="3cqZAp">
+              <node concept="3cpWsn" id="5fqlAz$vio9" role="3cpWs9">
+                <property role="OYnhT" value="local variable" />
+                <property role="TrG5h" value="imported" />
+                <node concept="2YIFZM" id="5fqlAz$vioa" role="33vP2m">
+                  <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                  <ref role="37wK5l" node="5fqlAzzRL5N" resolve="parseFileIntoSysMLModel" />
+                  <node concept="37vLTw" id="5fqlAz$viob" role="37wK5m">
+                    <ref role="3cqZAo" node="5fqlAz$vin4" resolve="content" />
+                  </node>
+                  <node concept="Xl_RD" id="5fqlAz$vioc" role="37wK5m">
+                    <property role="Xl_RC" value="snapshotFeatureChain" />
+                  </node>
+                  <node concept="1jxXqW" id="5fqlAz$viod" role="37wK5m" />
+                  <node concept="37vLTw" id="5fqlAz$vioe" role="37wK5m">
+                    <ref role="3cqZAo" node="5fqlAz$vio5" resolve="heuristic" />
+                  </node>
+                </node>
+                <node concept="H_c77" id="5fqlAz$viof" role="1tU5fm" />
+              </node>
+            </node>
+            <node concept="3J1_TO" id="5fqlAz$viog" role="3cqZAp">
+              <node concept="3clFbS" id="5fqlAz$vioh" role="1zxBo7">
+                <node concept="3clFbF" id="5fqlAz$vioi" role="3cqZAp">
+                  <node concept="2YIFZM" id="5fqlAz$vioj" role="3clFbG">
+                    <ref role="37wK5l" node="3PUPjB2rug2" resolve="checkFirstRoot" />
+                    <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                    <node concept="37vLTw" id="5fqlAz$viok" role="37wK5m">
+                      <ref role="3cqZAo" node="5fqlAz$vio9" resolve="imported" />
+                    </node>
+                    <node concept="3xONca" id="5fqlAz$viol" role="37wK5m">
+                      <ref role="3xOPvv" node="5fqlAz$v9z8" resolve="expectedSnapshotFeatureChain" />
+                    </node>
+                    <node concept="1jxXqW" id="5fqlAz$viom" role="37wK5m" />
+                  </node>
+                </node>
+              </node>
+              <node concept="1wplmZ" id="5fqlAz$vion" role="1zxBo6">
+                <node concept="3clFbS" id="5fqlAz$vioo" role="1wplMD">
+                  <node concept="3clFbF" id="5fqlAz$viop" role="3cqZAp">
+                    <node concept="2YIFZM" id="5fqlAz$vioq" role="3clFbG">
+                      <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+                      <ref role="37wK5l" node="3PUPjB2nhCo" resolve="disposeTemporaryModel" />
+                      <node concept="37vLTw" id="5fqlAz$vior" role="37wK5m">
+                        <ref role="3cqZAo" node="5fqlAz$vio9" resolve="imported" />
+                      </node>
+                      <node concept="1jxXqW" id="5fqlAz$vios" role="37wK5m" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="cHHaqP6Z3Z">
     <property role="3DII0k" value="2hh8MJdVwqT/none" />
