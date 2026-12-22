@@ -5292,16 +5292,21 @@
             <ref role="3xOPvv" node="7vLXn5k4kP$" resolve="outer" />
           </node>
           <node concept="2OqwBi" id="7vLXn5k4Peq" role="3tpDZA">
-            <node concept="2OqwBi" id="7vLXn5k4Per" role="2Oq$k0">
-              <node concept="2OqwBi" id="7vLXn5k4Pes" role="2Oq$k0">
-                <node concept="3xONca" id="7vLXn5k4Pet" role="2Oq$k0">
-                  <ref role="3xOPvv" node="7vLXn5k4kPH" resolve="qn1" />
-                </node>
-                <node concept="3Tsc0h" id="7vLXn5k4Peu" role="2OqNvi">
-                  <ref role="3TtcxE" to="5rf1:7vLXn5hwLPf" resolve="segments" />
-                </node>
+            <node concept="1PxgMI" id="5$h5kmBy_Sp" role="2Oq$k0">
+              <node concept="chp4Y" id="5$h5kmByAbX" role="3oSUPX">
+                <ref role="cht4Q" to="5rf1:7vLXn5hwLPb" resolve="SysMLv2QualifiedNameSegment" />
               </node>
-              <node concept="1uHKPH" id="7vLXn5k4Pev" role="2OqNvi" />
+              <node concept="2OqwBi" id="7vLXn5k4Per" role="1m5AlR">
+                <node concept="2OqwBi" id="7vLXn5k4Pes" role="2Oq$k0">
+                  <node concept="3xONca" id="7vLXn5k4Pet" role="2Oq$k0">
+                    <ref role="3xOPvv" node="7vLXn5k4kPH" resolve="qn1" />
+                  </node>
+                  <node concept="3Tsc0h" id="7vLXn5k4Peu" role="2OqNvi">
+                    <ref role="3TtcxE" to="5rf1:7vLXn5hwLPf" resolve="segments" />
+                  </node>
+                </node>
+                <node concept="1uHKPH" id="7vLXn5k4Pev" role="2OqNvi" />
+              </node>
             </node>
             <node concept="3TrEf2" id="7vLXn5k4Pew" role="2OqNvi">
               <ref role="3Tt5mk" to="5rf1:7vLXn5hwLPd" resolve="target" />
@@ -5313,16 +5318,21 @@
             <ref role="3xOPvv" node="7vLXn5k4kPE" resolve="deep" />
           </node>
           <node concept="2OqwBi" id="7vLXn5k4Pez" role="3tpDZA">
-            <node concept="2OqwBi" id="7vLXn5k4Pe$" role="2Oq$k0">
-              <node concept="2OqwBi" id="7vLXn5k4Pe_" role="2Oq$k0">
-                <node concept="3xONca" id="7vLXn5k4PeA" role="2Oq$k0">
-                  <ref role="3xOPvv" node="7vLXn5k4kPH" resolve="qn1" />
-                </node>
-                <node concept="3Tsc0h" id="7vLXn5k4PeB" role="2OqNvi">
-                  <ref role="3TtcxE" to="5rf1:7vLXn5hwLPf" resolve="segments" />
-                </node>
+            <node concept="1PxgMI" id="5$h5kmByCQD" role="2Oq$k0">
+              <node concept="chp4Y" id="5$h5kmByD15" role="3oSUPX">
+                <ref role="cht4Q" to="5rf1:7vLXn5hwLPb" resolve="SysMLv2QualifiedNameSegment" />
               </node>
-              <node concept="1yVyf7" id="7vLXn5k4PeC" role="2OqNvi" />
+              <node concept="2OqwBi" id="7vLXn5k4Pe$" role="1m5AlR">
+                <node concept="2OqwBi" id="7vLXn5k4Pe_" role="2Oq$k0">
+                  <node concept="3xONca" id="7vLXn5k4PeA" role="2Oq$k0">
+                    <ref role="3xOPvv" node="7vLXn5k4kPH" resolve="qn1" />
+                  </node>
+                  <node concept="3Tsc0h" id="7vLXn5k4PeB" role="2OqNvi">
+                    <ref role="3TtcxE" to="5rf1:7vLXn5hwLPf" resolve="segments" />
+                  </node>
+                </node>
+                <node concept="1yVyf7" id="7vLXn5k4PeC" role="2OqNvi" />
+              </node>
             </node>
             <node concept="3TrEf2" id="7vLXn5k4PeD" role="2OqNvi">
               <ref role="3Tt5mk" to="5rf1:7vLXn5hwLPd" resolve="target" />

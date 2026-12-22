@@ -511,7 +511,9 @@
         <property id="3542851458883439832" name="languageId" index="2V$B1T" />
       </concept>
       <concept id="1171500988903" name="jetbrains.mps.lang.smodel.structure.Node_GetChildrenOperation" flags="nn" index="32TBzR" />
-      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
+      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI">
+        <property id="1238684351431" name="asCast" index="1BlNFB" />
+      </concept>
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
       </concept>
@@ -27827,7 +27829,7 @@
           <node concept="3cpWsn" id="6L2zd1tsV92" role="1Duv9x">
             <property role="TrG5h" value="part" />
             <node concept="3Tqbb2" id="6L2zd1tsV94" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:7vLXn5hwLPb" resolve="SysMLv2QualifiedNameSegment" />
+              <ref role="ehGHo" to="5rf1:5ZAYj_5X4$W" resolve="SysMLv2AbstractQualifiedNameSegment" />
             </node>
           </node>
           <node concept="3clFbS" id="6L2zd1tsV8w" role="2LFqv$">
@@ -27848,8 +27850,14 @@
                   </node>
                   <node concept="3clFbC" id="6L2zd1tsV8B" role="3uHU7w">
                     <node concept="2OqwBi" id="7gRrbLVC37" role="3uHU7B">
-                      <node concept="37vLTw" id="6L2zd1tsWHY" role="2Oq$k0">
-                        <ref role="3cqZAo" node="6L2zd1tsV92" resolve="part" />
+                      <node concept="1PxgMI" id="5$h5kmBXbMO" role="2Oq$k0">
+                        <property role="1BlNFB" value="true" />
+                        <node concept="chp4Y" id="5$h5kmBXga6" role="3oSUPX">
+                          <ref role="cht4Q" to="5rf1:7vLXn5hwLPb" resolve="SysMLv2QualifiedNameSegment" />
+                        </node>
+                        <node concept="37vLTw" id="6L2zd1tsWHY" role="1m5AlR">
+                          <ref role="3cqZAo" node="6L2zd1tsV92" resolve="part" />
+                        </node>
                       </node>
                       <node concept="3TrEf2" id="7gRrbLVC36" role="2OqNvi">
                         <ref role="3Tt5mk" to="5rf1:7vLXn5hwLPd" resolve="target" />
@@ -27880,8 +27888,14 @@
                 <ref role="37wK5l" node="6L2zd1tsV9N" resolve="require" />
                 <node concept="3clFbC" id="7gRrbLVC49" role="37wK5m">
                   <node concept="2OqwBi" id="7gRrbLVC47" role="3uHU7B">
-                    <node concept="37vLTw" id="7gRrbLVC45" role="2Oq$k0">
-                      <ref role="3cqZAo" node="6L2zd1tsV92" resolve="part" />
+                    <node concept="1PxgMI" id="5$h5kmBXoKA" role="2Oq$k0">
+                      <property role="1BlNFB" value="true" />
+                      <node concept="chp4Y" id="5$h5kmBXrKF" role="3oSUPX">
+                        <ref role="cht4Q" to="5rf1:7vLXn5hwLPb" resolve="SysMLv2QualifiedNameSegment" />
+                      </node>
+                      <node concept="37vLTw" id="7gRrbLVC45" role="1m5AlR">
+                        <ref role="3cqZAo" node="6L2zd1tsV92" resolve="part" />
+                      </node>
                     </node>
                     <node concept="3TrcHB" id="7gRrbLVC46" role="2OqNvi">
                       <ref role="3TsBF5" to="5rf1:2JnY6EGlz15" resolve="useShortName" />

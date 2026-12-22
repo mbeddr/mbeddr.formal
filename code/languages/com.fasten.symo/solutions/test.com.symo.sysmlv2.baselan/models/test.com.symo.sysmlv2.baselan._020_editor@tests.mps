@@ -14015,5 +14015,125 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="5$h5kmA_Zok">
+    <property role="TrG5h" value="_010_Parts_EditPartUsageWithTypePartDefInsidePartUsage" />
+    <property role="3YCmrE" value="checks entering a part usage with a qualified type using the side transform and explicit completion" />
+    <node concept="1qefOq" id="5$h5kmA_Zol" role="25YQCW">
+      <node concept="2h0jOr" id="5$h5kmA_Zom" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="5$h5kmA_Zon" role="2h0jOs">
+          <property role="TrG5h" value="pack_010_02" />
+          <node concept="3ZUotO" id="5$h5kmA_Zoo" role="3Z9vGx">
+            <property role="TrG5h" value="Engine" />
+            <node concept="2h0jOo" id="5$h5kmAA6VB" role="3w00ZY" />
+          </node>
+          <node concept="3ZUotO" id="5$h5kmAA6WW" role="3Z9vGx">
+            <property role="TrG5h" value="Car" />
+            <node concept="8GF0z" id="5$h5kmAA710" role="3w00ZY">
+              <property role="TrG5h" value="engine" />
+              <node concept="35c6Ng" id="5$h5kmAA73h" role="SPUDp">
+                <node concept="AsIwX" id="5$h5kmAA73i" role="2_tBl3">
+                  <node concept="AsIwU" id="5$h5kmAA73X" role="AsIwY">
+                    <ref role="AsIwW" node="5$h5kmA_Zoo" resolve="Engine" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3ZUotO" id="5$h5kmAA78H" role="8GFem">
+                <property role="TrG5h" value="MyPart" />
+              </node>
+            </node>
+            <node concept="8GF0z" id="5$h5kmAA7cS" role="3w00ZY">
+              <property role="TrG5h" value="myPart" />
+              <node concept="35c6Ng" id="5$h5kmAA7ii" role="SPUDp">
+                <node concept="AsIwX" id="5$h5kmAA7ij" role="2_tBl3">
+                  <node concept="AsIwU" id="5$h5kmAA7u_" role="AsIwY">
+                    <ref role="AsIwW" node="5$h5kmAA710" resolve="engine" />
+                    <node concept="LIFWc" id="5$h5kmAA7y8" role="lGtFl">
+                      <property role="ZRATv" value="true" />
+                      <property role="OXtK3" value="true" />
+                      <property role="p6zMq" value="6" />
+                      <property role="p6zMs" value="6" />
+                      <property role="LIFWd" value="targetName" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2h0jOo" id="5$h5kmA_Zot" role="2h0jOs" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="5$h5kmA_Zou" role="LjaKd">
+      <node concept="2TK7Tu" id="5$h5kmAA8J7" role="3cqZAp">
+        <property role="2TTd_B" value="::" />
+      </node>
+      <node concept="2HxZob" id="5$h5kmB5mhn" role="3cqZAp">
+        <node concept="1iFQzN" id="5$h5kmB5mho" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="5$h5kmB5miV" role="3cqZAp">
+        <node concept="pLAjd" id="5$h5kmB5miW" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+      <node concept="2TK7Tu" id="5$h5kmB5pLX" role="3cqZAp">
+        <property role="2TTd_B" value="MyPart" />
+      </node>
+      <node concept="2HxZob" id="5$h5kmB5pLY" role="3cqZAp">
+        <node concept="1iFQzN" id="5$h5kmB5pLZ" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="5$h5kmB5pMD" role="3cqZAp">
+        <node concept="pLAjd" id="5$h5kmB5pME" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="5$h5kmA_ZoD" role="25YQFr">
+      <node concept="2h0jOr" id="5$h5kmA_ZoE" role="1qenE9">
+        <property role="TrG5h" value="demo" />
+        <node concept="3Z9vzX" id="5$h5kmAA7D4" role="2h0jOs">
+          <property role="TrG5h" value="pack_010_02" />
+          <node concept="3ZUotO" id="5$h5kmAA7D5" role="3Z9vGx">
+            <property role="TrG5h" value="Engine" />
+            <node concept="2h0jOo" id="5$h5kmAA7D6" role="3w00ZY" />
+          </node>
+          <node concept="3ZUotO" id="5$h5kmAA7D7" role="3Z9vGx">
+            <property role="TrG5h" value="Car" />
+            <node concept="8GF0z" id="5$h5kmAA7D8" role="3w00ZY">
+              <property role="TrG5h" value="engine" />
+              <node concept="35c6Ng" id="5$h5kmAA7D9" role="SPUDp">
+                <node concept="AsIwX" id="5$h5kmAA7Da" role="2_tBl3">
+                  <node concept="AsIwU" id="5$h5kmAA7Db" role="AsIwY">
+                    <ref role="AsIwW" node="5$h5kmAA7D5" resolve="Engine" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3ZUotO" id="5$h5kmAA7Dc" role="8GFem">
+                <property role="TrG5h" value="MyPart" />
+              </node>
+            </node>
+            <node concept="8GF0z" id="5$h5kmAA7Dd" role="3w00ZY">
+              <property role="TrG5h" value="myPart" />
+              <node concept="35c6Ng" id="5$h5kmAA7De" role="SPUDp">
+                <node concept="AsIwX" id="5$h5kmAA7Df" role="2_tBl3">
+                  <node concept="AsIwU" id="5$h5kmAA83F" role="AsIwY">
+                    <ref role="AsIwW" node="5$h5kmAA7D8" resolve="engine" />
+                  </node>
+                  <node concept="AsIwU" id="5$h5kmAA88T" role="AsIwY">
+                    <ref role="AsIwW" node="5$h5kmAA7Dc" resolve="MyPart" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2h0jOo" id="5$h5kmA_ZoO" role="2h0jOs" />
+      </node>
+    </node>
+  </node>
 </model>
 

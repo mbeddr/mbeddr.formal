@@ -493,6 +493,7 @@
       <concept id="4705942098322467729" name="jetbrains.mps.lang.smodel.structure.EnumMemberReference" flags="ng" index="21nZrQ">
         <reference id="4705942098322467736" name="decl" index="21nZrZ" />
       </concept>
+      <concept id="1179168000618" name="jetbrains.mps.lang.smodel.structure.Node_GetIndexInParentOperation" flags="nn" index="2bSWHS" />
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
@@ -1098,6 +1099,7 @@
       </node>
       <node concept="3F0ifn" id="7JKstLNgOTY" role="3EZMnx">
         <property role="3F0ifm" value=";" />
+        <ref role="1k5W1q" to="1ks0:hFDgi_W" resolve="Semicolon" />
         <node concept="pkWqt" id="3MUZSeFO8Fz" role="pqm2j">
           <node concept="3clFbS" id="3MUZSeFO8F_" role="2VODD2">
             <node concept="3cpWs6" id="3MUZSeFO8FA" role="3cqZAp">
@@ -9635,6 +9637,24 @@
             </node>
             <node concept="2SqB2G" id="2pIkmJ5S5MC" role="2SqHTX">
               <property role="TrG5h" value="targetName" />
+            </node>
+          </node>
+        </node>
+        <node concept="11L4FC" id="5$h5kmCq6HH" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+          <node concept="3nzxsE" id="5$h5kmDloWm" role="3n$kyP">
+            <node concept="3clFbS" id="5$h5kmDloWn" role="2VODD2">
+              <node concept="3clFbF" id="5$h5kmDlp6u" role="3cqZAp">
+                <node concept="3y3z36" id="5$h5kmDlrWR" role="3clFbG">
+                  <node concept="3cmrfG" id="5$h5kmDlsG6" role="3uHU7w">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                  <node concept="2OqwBi" id="5$h5kmDlpnN" role="3uHU7B">
+                    <node concept="pncrf" id="5$h5kmDlp6t" role="2Oq$k0" />
+                    <node concept="2bSWHS" id="5$h5kmDlpKc" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>
