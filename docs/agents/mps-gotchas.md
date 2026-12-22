@@ -11,6 +11,15 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## An element can be both a slot target and a namespace prefix: don't subtract one from the other (2026-12-19)
+
+When a completion menu offers both "the element itself" and "the element as a qualifier prefix" (`name::`),
+do not compute the prefix candidates as "all namespaces minus what the slot admits". An element can be both an
+admissible target of the slot and a namespace containing further members, so subtracting it makes the
+qualifier form unreachable: the user can never type `name::` to descend into it. Offer every namespace as a
+prefix candidate, and instead hide the prefix item in the can-substitute check only while the typed pattern
+has no qualifier separator and the slot itself admits that element.
+
 ## Merging "identical" helpers: `x:C` casts, and a blueprint `VariableReference` needs a plain name (2026-12-19)
 
 Two traps when de-duplicating private helpers into one shared static method:
