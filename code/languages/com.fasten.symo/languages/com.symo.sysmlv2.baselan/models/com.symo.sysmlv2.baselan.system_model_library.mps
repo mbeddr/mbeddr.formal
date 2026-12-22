@@ -132004,11 +132004,21 @@
       <property role="TrG5h" value="ScalarValues" />
       <property role="31n9r4" value="true" />
       <node concept="3HG_t4" id="44cY$cuHoAh" role="3Z9vGx">
-        <property role="1_pRss" value="SysML-side stub of the KerML kernel library package ScalarValues (KerML 1.0, 9.2.2). Each KerML datatype is an attribute def with the same name and specialization; ScalarValue would specialize Base::DataValue, which is not stubbed yet." />
+        <property role="1_pRss" value="SysML projection of the KerML kernel library package ScalarValues (KerML 1.0, 9.2.2). Each KerML datatype is an attribute def with the same name and specialization." />
       </node>
       <node concept="8EhVW" id="44cY$cuHoAi" role="3Z9vGx">
         <property role="TrG5h" value="ScalarValue" />
         <property role="3eyS6o" value="true" />
+        <node concept="35c6Ng" id="5fqlAz$UhBD" role="66U85">
+          <node concept="AsIwX" id="5fqlAz$UhBF" role="2_tBl3">
+            <node concept="AsIwU" id="5fqlAz$UhBG" role="AsIwY">
+              <ref role="AsIwW" node="5fqlAz$Uepq" resolve="Base" />
+            </node>
+            <node concept="AsIwU" id="5fqlAz$UhBH" role="AsIwY">
+              <ref role="AsIwW" node="5fqlAz$Ueps" resolve="DataValue" />
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="8EhVW" id="44cY$cuHoAj" role="3Z9vGx">
         <property role="TrG5h" value="Boolean" />
@@ -134438,6 +134448,21 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="5fqlAz$Uepp">
+    <property role="TrG5h" value="Base" />
+    <property role="3GE5qa" value="Kernel Library" />
+    <node concept="31n9r3" id="5fqlAz$Uepq" role="2h0jOs">
+      <property role="TrG5h" value="Base" />
+      <property role="31n9r4" value="true" />
+      <node concept="3HG_t4" id="5fqlAz$Uepr" role="3Z9vGx">
+        <property role="1_pRss" value="SysML projection of Base::DataValue from the KerML kernel semantic library. DataValue is the most general type of values that do not change over time." />
+      </node>
+      <node concept="8EhVW" id="5fqlAz$Ueps" role="3Z9vGx">
+        <property role="TrG5h" value="DataValue" />
+        <property role="3eyS6o" value="true" />
       </node>
     </node>
   </node>
