@@ -133671,7 +133671,6 @@
       <property role="TrG5h" value="KerML" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWQhO" role="3Z9vGx">
-        <property role="TrG5h" value="note" />
         <property role="1_pRss" value="Reflective metaclass hierarchy required for metadata applicability. This projection contains the inheritance of the required KerML metaclasses; reflective properties other than Metaobject::annotatedElement are outside this increment." />
       </node>
       <node concept="3Z9vzX" id="4WRUqFfWQhP" role="3Z9vGx">
@@ -134556,7 +134555,6 @@
       <property role="TrG5h" value="Metaobjects" />
       <property role="3815tZ" value="6mYk_gjY8wN/public" />
       <node concept="3HG_t4" id="4WRUqFfWQnv" role="3Z9vGx">
-        <property role="TrG5h" value="note" />
         <property role="1_pRss" value="Kernel metadata declarations projected using the existing SysML metadata concepts. The Objects inheritance and the full reflective property library are not represented here." />
       </node>
       <node concept="1_WVX2" id="4WRUqFfWQnw" role="3Z9vGx">
@@ -134564,7 +134562,6 @@
         <property role="TrG5h" value="Metaobject" />
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="3HG_t4" id="4WRUqFfWQnx" role="3w00ZY">
-          <property role="TrG5h" value="note" />
           <property role="1_pRss" value="The general metaclass for metadata. annotatedElement is supplied by an annotation, rather than by an ordinary user value binding." />
         </node>
         <node concept="35c6Nh" id="4WRUqFfWQny" role="3w00ZY">
@@ -134612,7 +134609,6 @@
         <property role="3815tZ" value="6mYk_gjY8wN/public" />
         <node concept="3HG_t4" id="2WI4P5jvauJ" role="3w00ZY">
           <property role="1_pRss" value="SemanticMetadata maps an annotated Type to a semantic library Type: a definition annotated by it specializes the types of baseType, a usage subsets baseType." />
-          <property role="TrG5h" value="note" />
         </node>
         <node concept="35c6Nh" id="2WI4P5jvauK" role="3w00ZY">
           <property role="TrG5h" value="baseType" />
@@ -134677,7 +134673,6 @@
       <property role="31n9r4" value="true" />
       <property role="TrG5h" value="SequenceFunctions" />
       <node concept="3HG_t4" id="zudXjPt3WW" role="3Z9vGx">
-        <property role="TrG5h" value="signatures" />
         <property role="1_pRss" value="SysML-side declarations of the kernel SequenceFunctions size and isEmpty signatures. The unconstrained reference input represents Anything[0..*] nonunique. These declarations expose signatures, not executable function bodies; definitions are specified by the standard Kernel Function Library." />
       </node>
       <node concept="4Zb4U" id="zudXjPt3WX" role="3Z9vGx">
@@ -134759,7 +134754,6 @@
       <property role="31n9r4" value="true" />
       <property role="TrG5h" value="ControlFunctions" />
       <node concept="3HG_t4" id="1xZ6N05ODgR" role="3Z9vGx">
-        <property role="TrG5h" value="signatures" />
         <property role="1_pRss" value="SysML-side signature projection of standard ControlFunctions select, collect, reduce, forAll and exists. Untyped reference parameters represent Anything. Callable signatures reuse calculation-usage inputs; no function evaluator is provided. forAll and exists return one Boolean, including for an empty source. For empty input, forAll is true and exists is false." />
       </node>
       <node concept="4Zb4U" id="1xZ6N05ODgS" role="3Z9vGx">
@@ -135118,7 +135112,6 @@
       <property role="31n9r4" value="true" />
       <property role="TrG5h" value="RealFunctions" />
       <node concept="3HG_t4" id="1xZ6N07Iy7f" role="3Z9vGx">
-        <property role="TrG5h" value="signatures" />
         <property role="1_pRss" value="SysML-side signature projection of standard real-valued aggregation. sum accepts Real[0..*] and returns one Real; the standard definition defaults an empty input to 0.0. Baselan exposes its contract without executing it." />
       </node>
       <node concept="4Zb4U" id="1xZ6N07Iy7g" role="3Z9vGx">
