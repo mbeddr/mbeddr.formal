@@ -29432,6 +29432,114 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="VtUqHlakZ$" role="3cqZAp">
+          <node concept="1Wc70l" id="VtUqHlakZ_" role="3clFbw">
+            <node concept="2OqwBi" id="VtUqHlakZA" role="3uHU7B">
+              <node concept="37vLTw" id="VtUqHlakZB" role="2Oq$k0">
+                <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+              </node>
+              <node concept="1mIQ4w" id="VtUqHlakZC" role="2OqNvi">
+                <node concept="chp4Y" id="VtUqHlakZD" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:5wFVtxuc4ZR" resolve="SysMLv2StateDefinition" />
+                </node>
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="VtUqHlakZE" role="3uHU7w">
+              <node concept="2OqwBi" id="VtUqHlakZF" role="3fr31v">
+                <node concept="37vLTw" id="VtUqHlakZG" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+                </node>
+                <node concept="1QLmlb" id="VtUqHlakZH" role="2OqNvi">
+                  <node concept="ZC_QK" id="VtUqHlakZI" role="1QLmnL">
+                    <ref role="2aWVGs" to="l681:4QEfSMD5_wq" resolve="Connections" />
+                    <node concept="ZC_QK" id="VtUqHlakZJ" role="2aWVGa">
+                      <ref role="2aWVGs" to="l681:4QEfSMD5_wr" resolve="Connections" />
+                      <node concept="ZC_QK" id="VtUqHlakZK" role="2aWVGa">
+                        <ref role="2aWVGs" to="l681:4QEfSMD5_Gv" resolve="StateAction" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="VtUqHlakZL" role="3clFbx">
+            <node concept="3cpWs6" id="VtUqHlakZM" role="3cqZAp">
+              <node concept="2YIFZM" id="VtUqHlakZN" role="3cqZAk">
+                <ref role="1Pybhc" node="5ZAYj$XKkfP" resolve="StandardLibrary" />
+                <ref role="37wK5l" node="5ZAYj$XKkfR" resolve="library" />
+                <node concept="37vLTw" id="VtUqHlakZO" role="37wK5m">
+                  <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+                </node>
+                <node concept="2tJFMh" id="VtUqHlakZP" role="37wK5m">
+                  <node concept="ZC_QK" id="VtUqHlakZQ" role="2tJFKM">
+                    <ref role="2aWVGs" to="l681:4QEfSMD5_wq" resolve="Connections" />
+                    <node concept="ZC_QK" id="VtUqHlakZR" role="2aWVGa">
+                      <ref role="2aWVGs" to="l681:4QEfSMD5_wr" resolve="Connections" />
+                      <node concept="ZC_QK" id="VtUqHlakZS" role="2aWVGa">
+                        <ref role="2aWVGs" to="l681:4QEfSMD5_Gv" resolve="StateAction" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="VtUqHlakZT" role="3cqZAp">
+          <node concept="1Wc70l" id="VtUqHlakZU" role="3clFbw">
+            <node concept="2OqwBi" id="VtUqHlakZV" role="3uHU7B">
+              <node concept="37vLTw" id="VtUqHlakZW" role="2Oq$k0">
+                <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+              </node>
+              <node concept="1mIQ4w" id="VtUqHlakZX" role="2OqNvi">
+                <node concept="chp4Y" id="VtUqHlakZY" role="cj9EA">
+                  <ref role="cht4Q" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="VtUqHlakZZ" role="3uHU7w">
+              <node concept="2OqwBi" id="VtUqHlal00" role="3fr31v">
+                <node concept="37vLTw" id="VtUqHlal01" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+                </node>
+                <node concept="1QLmlb" id="VtUqHlal02" role="2OqNvi">
+                  <node concept="ZC_QK" id="VtUqHlal03" role="1QLmnL">
+                    <ref role="2aWVGs" to="l681:4QEfSMD5_wq" resolve="Connections" />
+                    <node concept="ZC_QK" id="VtUqHlal04" role="2aWVGa">
+                      <ref role="2aWVGs" to="l681:4QEfSMD5_wr" resolve="Connections" />
+                      <node concept="ZC_QK" id="VtUqHlal05" role="2aWVGa">
+                        <ref role="2aWVGs" to="l681:4QEfSMD5_HQ" resolve="stateActions" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="VtUqHlal06" role="3clFbx">
+            <node concept="3cpWs6" id="VtUqHlal07" role="3cqZAp">
+              <node concept="2YIFZM" id="VtUqHlal08" role="3cqZAk">
+                <ref role="1Pybhc" node="5ZAYj$XKkfP" resolve="StandardLibrary" />
+                <ref role="37wK5l" node="5ZAYj$XKkfR" resolve="library" />
+                <node concept="37vLTw" id="VtUqHlal09" role="37wK5m">
+                  <ref role="3cqZAo" node="6wXJlaskBUu" resolve="owner" />
+                </node>
+                <node concept="2tJFMh" id="VtUqHlal0a" role="37wK5m">
+                  <node concept="ZC_QK" id="VtUqHlal0b" role="2tJFKM">
+                    <ref role="2aWVGs" to="l681:4QEfSMD5_wq" resolve="Connections" />
+                    <node concept="ZC_QK" id="VtUqHlal0c" role="2aWVGa">
+                      <ref role="2aWVGs" to="l681:4QEfSMD5_wr" resolve="Connections" />
+                      <node concept="ZC_QK" id="VtUqHlal0d" role="2aWVGa">
+                        <ref role="2aWVGs" to="l681:4QEfSMD5_HQ" resolve="stateActions" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3cpWs8" id="5ZAYj$XkaYP" role="3cqZAp">
           <node concept="3cpWsn" id="5ZAYj$XkaYQ" role="3cpWs9">
             <property role="TrG5h" value="action" />
