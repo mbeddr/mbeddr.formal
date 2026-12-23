@@ -11,6 +11,22 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## In-process test runs deadlock with concurrent MCP work and can freeze MPS (2026-12-23)
+
+`NodesTestCase` / `BTestCase` run configurations start through `JUnitInProcessRunStarter`, so the
+tests run inside the MPS process and take the same model locks as the IDE. If a model check
+(`mps_mcp_check_root_node_problems`) or other MCP read/write work runs while such a suite is running,
+the suite can hang partway through. `idea.log` then shows "checkCancelled is invoked while
+write-action is pending" at the hang, and MPS freezes or exits. The test it hangs on changes from run
+to run, which tells you it is not a bug in the code under test. The same suite run alone passes:
+the importer smoke suite went 575/575 after it had hung twice.
+
+* **Recipe.** Start the run with `waitForExit:false`. Then only poll the run log
+  (`<MPS system>/tmp/ij_run__*.log`: count `<START_TEST>`, `<FINISH_TEST>`, `<TEST_FAILURE_BEGIN>`)
+  with file tools until it stops growing. Make no `mps_mcp_*` calls until the run has finished.
+* **Diagnosing a hang.** Rerun the hanging test class alone, then the whole suite alone, before
+  blaming the code change.
+
 ## FastReifier never re-binds a stale name, and reifying a whole test model binds fixture text too (2026-12-22)
 
 `FastReifier.reify(SModel)` only binds a `QualifiedName` that is still plain text: the `text`
