@@ -95,6 +95,13 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
    | `getConcept().equals(…)` / `isSubConceptOf` / `instanceof` | `.isInstanceOf(C)`, `.isExactly(C)`, `node:C`, `node as C` |
    | Java `==` / `.equals` on nodes | `:eq:` / `:ne:` |
    | `if (x.isInstanceOf(C)) { … x:C … x:C … }`, or a Java `(node<C>) x` cast after the test | `ifInstanceOf (x is C c) { … c … }` |
+   | reflective helpers `setProp(node, "p", v)`, `setChild(node, "role", c)`, `setChildByRole`, `applyFlag(node, "isX", …)` | `x.p = v`, `x.role = c`, `x.role.add(c)` on a receiver typed with the concept that declares the feature; delete the helper once unused |
+   | copying properties/children one by one from a reparsed or temporary node into the real one (string-keyed loops over `getProperties()` / `getChildren()`) | build the real node directly (parse or create it as the typed target), and reject unsupported content explicitly |
+   | `newNode(conceptId, "fqn")` factories | `new node<C>()` |
+
+   When the replacement needs a link or property that several concepts declare under the same
+   name (`name`, `value`, `payload`), name the declaring concept in the finding; the fixer must bind
+   the access to that exact declaration, not to a name match.
 
    The last row is about checking a node's concept once and then casting it again and again:
    - Flag an `isInstanceOf(C)` test, or a `getConcept().isSubConceptOf(C)` test, whose branch casts the
@@ -112,7 +119,10 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
 4. **Design-time identities as strings**
    - `PersistenceFacade…createNodeReference/createModelReference/createModuleReference("…")`;
    - `new SNodePointer("r:…", "…")`;
-   - concept or language FQ names in strings;
+   - concept or language FQ names in strings, including concept tests on names
+     (`getConcept().getName().endsWith("ItemUsage")`, suffix or prefix lists of concept names that
+     decide whether a feature is set); replace with `.isInstanceOf(C)` / `ifInstanceOf` on the
+     concept or interface that declares the feature;
    - searches by name (`roots(C).findFirst(it.name == "…")`) for a node known at design time.
 
    Replace with `node-ptr/…/`, `model-ptr/…/`, `module-reference/…/`, `language/…/` or
@@ -124,11 +134,40 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
    Replace with `node<C>`, `nlist<C>`, `sequence<node<C>>` or `concept<C>`, so that smodel access
    and Find Usages work through them.
 
+   **Always propose a type parameter, never bare `node<>` / `nlist<>`.** The parameter is the most
+   concrete concept known at that point in the code:
+   - the concrete concept when only one is possible;
+   - otherwise the most specific abstract or interface concept common to all possible values
+     (e.g. `ISysMLv2Expression`, `ISysMLv2ActionBodyItem`).
+
+   Derive it, in this order, from:
+   1. the target type of the child role the value is stored into (`mps_mcp_get_concept_details`
+      `detail: "shape"`); for an `nlist` added into a role, that role's target type;
+   2. what the method returns on every path;
+   3. what the callers pass (`FIND_USAGES`).
+
+   Only when nothing but `BaseConcept` is common may the type be `node<BaseConcept>`, written
+   explicitly and justified in the finding. Flag an existing bare `node<>` / `nlist<>` as `minor`,
+   with the concrete type it should carry.
+
+   Verify the proposed type before reporting it:
+   - Check the hierarchy with `mps_mcp_query_structure` `IS_SUBCONCEPT_OF` / `GET_ALL_SUPERCONCEPTS`
+     for every caller's argument type. `node<A>` is assignable to `node<B>` exactly when A extends or
+     implements B, so the parameter type must be a super-concept of all of them.
+   - Do not take a parameter type from one cast inside the body alone: that cast can be narrower
+     than what other callers pass (in the importer, a parameter typed `ISysMLv2BodiedUsage` from a cast
+     broke every caller passing `SysMLv2ActionUsage`, which does not implement it).
+   - A raw `SNode` value never converts to `node<C>` without a cast, while `node<C>` converts to
+     `SNode`. So in the handoff, order the conversion bottom-up: leaf helpers that produce nodes
+     first, then their callers. Converting a caller first only moves the cast to the boundary.
+   - In `new nlist<C>` creators, check that the creator has its `createdType` child; an `nlist`
+     creator without it is an error that a root check of the caller may not surface clearly.
+
    For a fixed-role or fixed-property lookup on an `SNode`, trace the receiver back to its
    parameter or producer. If the concept is guaranteed there, propose a `node<C>` type at that
    boundary and direct access through the declared feature. If the receiver can have different
-   concepts, use `node<>` and bind the specific concept with `ifInstanceOf` before accessing its
-   features. For example, replace `SNode lhs = child(expression, LEFT)` with
+   concepts, type it with their most specific common concept and bind the specific concept with
+   `ifInstanceOf` before accessing its features. For example, replace `SNode lhs = child(expression, LEFT)` with
    `node<ISysMLv2Expression> lhs = binary.left`, where `binary` is a typed parameter or a bound
    `SysMLv2BinaryExpression`. Flag `:BaseConcept` casts used only to make smodel operations available.
 
@@ -144,7 +183,7 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
    Replace with `nlist<C>`, `new nlist<C>`, `sequence<…>`, `.where`, `.select`,
    `.ofConcept<C>`, `.any`, `.first`, `foreach`.
 
-   Lists of nodes are `nlist<C>` / `nlist<>` (`jetbrains.mps.lang.smodel.structure.SNodeListType`)
+   Lists of nodes are `nlist<C>` with a concrete `C` (category 5) (`jetbrains.mps.lang.smodel.structure.SNodeListType`)
    and are created with `new nlist<C>` (`SNodeListCreator`), not `list<node<C>>` /
    `new arraylist<node<C>>`. Flag a `list<node<…>>` declaration or creator as `minor`. The two
    types are subtypes of each other, so the swap never breaks a caller. Lists of non-node values
