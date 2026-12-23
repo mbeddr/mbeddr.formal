@@ -98,6 +98,9 @@
         <property id="6214786105868823573" name="body" index="1_pRss" />
       </concept>
       <concept id="3828348643708195210" name="com.symo.sysmlv2.baselan.structure.SysMLv2Documentation" flags="ng" index="3HG_t4" />
+      <concept id="3980823506435276259" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstructorExpression" flags="ng" index="1LDWg0">
+        <child id="3980823506435276260" name="constructedType" index="1LDWg7" />
+      </concept>
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
@@ -113,7 +116,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfVGaA" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 8 - Send a command and receive a response (about 30 minutes)&#10;&#10;Goal: connect structural interfaces to the actions that exchange commands and acknowledgements.&#10;&#10;Before you start: C4 interfaces, D4 control flow and D7 triggers. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- send an existing payload via a connected port&#10;- accept a typed payload via a port as a step in an action&#10;- order each participant separately with first/then&#10;- relate the exchange to conjugated ports and two-way interfaces&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_and_response - a complete release-command exchange over a two-way interface&#10;_030_read_the_exchange - follow the two independently ordered behaviors&#10;_040_exercise - your turn: command the camera and receive its acknowledgement&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: D9, update properties during behavior." />
+      <property role="1_pRss" value="Lesson 8 - Send a command and receive a response (about 30 minutes)&#10;&#10;Goal: connect structural interfaces to the actions that exchange commands and acknowledgements.&#10;&#10;Before you start: C4 interfaces, D4 control flow and D7 triggers. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- send an existing payload via a connected port&#10;- construct a command directly in a send action with new&#10;- accept a typed payload via a port as a step in an action&#10;- order each participant separately with first/then&#10;- relate the exchange to conjugated ports and two-way interfaces&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_and_response - a complete release-command exchange over a two-way interface&#10;_030_read_the_exchange - follow the two independently ordered behaviors&#10;_040_exercise - your turn: command the camera and receive its acknowledgement&#10;_050_exercise_solution - one possible solution&#10;_060_construct_a_command - construct the payload directly in a send action&#10;&#10;Next lesson: D9, update properties during behavior." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfVGaB">
@@ -1589,6 +1592,57 @@
               <node concept="AsIwX" id="2XaKQ3Q9eKE" role="2xFi1w">
                 <node concept="AsIwU" id="2XaKQ3Q9eKF" role="AsIwY">
                   <ref role="AsIwW" node="4WRUqFfVGgq" resolve="exchangePort" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="3sYIud77oyw">
+    <property role="TrG5h" value="_060_construct_a_command" />
+    <node concept="3Z9vzX" id="3sYIud77oyx" role="2h0jOs">
+      <property role="TrG5h" value="ConstructAReleaseCommand" />
+      <node concept="3HG_t4" id="3sYIud77oyy" role="3Z9vGx">
+        <property role="1_pRss" value="The station can create a ReleaseCommand in the send step. Use new ReleaseCommandExchange::ReleaseCommand() as the payload and send it via exchangePort. The parentheses are empty because this command defines no payload fields." />
+      </node>
+      <node concept="3ZUotO" id="3sYIud77oyz" role="3Z9vGx">
+        <property role="TrG5h" value="AutomaticGroundStation" />
+        <node concept="3xZtmn" id="3sYIud77oy$" role="3w00ZY">
+          <property role="TrG5h" value="exchangePort" />
+          <node concept="35c6Ng" id="3sYIud77oy_" role="SPUDp">
+            <node concept="AsIwX" id="3sYIud77oyB" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud77oyC" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGaC" resolve="ReleaseCommandExchange" />
+              </node>
+              <node concept="AsIwU" id="3sYIud77oyD" role="AsIwY">
+                <ref role="AsIwW" node="4WRUqFfVGaG" resolve="ReleaseExchangePort" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3v7bcU" id="3sYIud77oyE" role="3w00ZY">
+          <property role="TrG5h" value="requestRelease" />
+          <node concept="31rvQp" id="3sYIud77oyF" role="SPUDq">
+            <node concept="1LDWg0" id="3sYIud77oyG" role="31rvQq">
+              <node concept="35c6Ng" id="3sYIud77oyH" role="1LDWg7">
+                <node concept="AsIwX" id="3sYIud77oyJ" role="2_tBl3">
+                  <node concept="AsIwU" id="3sYIud77oyK" role="AsIwY">
+                    <ref role="AsIwW" node="4WRUqFfVGaC" resolve="ReleaseCommandExchange" />
+                  </node>
+                  <node concept="AsIwU" id="3sYIud77oyL" role="AsIwY">
+                    <ref role="AsIwW" node="4WRUqFfVGaE" resolve="ReleaseCommand" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="3sYIud77oyM" role="31rvR_">
+              <node concept="fooMJ" id="3sYIud77oyN" role="OOehQ">
+                <node concept="AsIwX" id="3sYIud77oyR" role="fooMH">
+                  <node concept="AsIwU" id="3sYIud77oyS" role="AsIwY">
+                    <ref role="AsIwW" node="3sYIud77oy$" resolve="exchangePort" />
+                  </node>
                 </node>
               </node>
             </node>

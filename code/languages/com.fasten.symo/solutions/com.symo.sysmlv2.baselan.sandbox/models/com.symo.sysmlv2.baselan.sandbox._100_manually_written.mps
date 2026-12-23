@@ -382,6 +382,10 @@
       <concept id="8910126785829468665" name="com.symo.sysmlv2.baselan.structure.SysMLv2ElementFilter" flags="ng" index="3IEtzz">
         <child id="8910126785829468667" name="condition" index="3IEtzx" />
       </concept>
+      <concept id="3980823506435276259" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstructorExpression" flags="ng" index="1LDWg0">
+        <child id="3980823506435276261" name="arguments" index="1LDWg6" />
+        <child id="3980823506435276260" name="constructedType" index="1LDWg7" />
+      </concept>
       <concept id="7511367916003627995" name="com.symo.sysmlv2.baselan.structure.SysMLv2IfActionUsage" flags="ng" index="3M_2U9">
         <child id="3573936434357876118" name="thenAction" index="1i8LBm" />
         <child id="7511367916003627998" name="condition" index="3M_2Uc" />
@@ -13057,6 +13061,106 @@
                 <node concept="AsIwX" id="6Ew2z8lPDFE" role="fooMH">
                   <node concept="AsIwU" id="6Ew2z8lPDFF" role="AsIwY">
                     <ref role="AsIwW" node="6Ew2z8lPDF3" resolve="completeRequest" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="3sYIud77oxK">
+    <property role="TrG5h" value="_700_constructor_expressions" />
+    <node concept="3Z9vzX" id="3sYIud77oxL" role="2h0jOs">
+      <property role="TrG5h" value="ConstructorExamples" />
+      <node concept="3HG_t4" id="3sYIud77oxM" role="3Z9vGx">
+        <property role="1_pRss" value="Use new Type(...) to construct a value. readyLabel supplies a string argument. The report action creates a ReadyNotice directly in its send payload, so it needs no separate message feature." />
+      </node>
+      <node concept="8EhVW" id="3sYIud77oxN" role="3Z9vGx">
+        <property role="TrG5h" value="StatusLabel" />
+        <node concept="8EhU9" id="3sYIud77oxO" role="8EhVZ">
+          <property role="TrG5h" value="text" />
+          <node concept="35c6Ng" id="3sYIud77oxP" role="SPUDp">
+            <node concept="AsIwX" id="3sYIud77oxR" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud77oxS" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="3sYIud77oxT" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAm" resolve="String" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="3sYIud77oxU" role="3Z9vGx">
+        <property role="TrG5h" value="readyLabel" />
+        <node concept="35c6Ng" id="3sYIud77oxV" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud77oxX" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud77oxY" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud77oxN" resolve="StatusLabel" />
+            </node>
+          </node>
+        </node>
+        <node concept="1LDWg0" id="3sYIud77oxZ" role="7Qp9p">
+          <node concept="35c6Ng" id="3sYIud77oy0" role="1LDWg7">
+            <node concept="AsIwX" id="3sYIud77oy2" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud77oy3" role="AsIwY">
+                <ref role="AsIwW" node="3sYIud77oxN" resolve="StatusLabel" />
+              </node>
+            </node>
+          </node>
+          <node concept="2SUQDX" id="3sYIud77oy4" role="1LDWg6">
+            <property role="2SUQDR" value="Ready" />
+          </node>
+        </node>
+      </node>
+      <node concept="3w00Z_" id="3sYIud77oy5" role="3Z9vGx">
+        <property role="TrG5h" value="ReadyNotice" />
+      </node>
+      <node concept="3xZtmp" id="3sYIud77oy6" role="3Z9vGx">
+        <property role="TrG5h" value="StatusPort" />
+        <node concept="3w00Zz" id="3sYIud77oy7" role="3xZtmj">
+          <property role="TrG5h" value="notice" />
+          <property role="3BsQkQ" value="3th7jSwWnJl/out" />
+          <node concept="35c6Ng" id="3sYIud77oy8" role="SPUDp">
+            <node concept="AsIwX" id="3sYIud77oya" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud77oyb" role="AsIwY">
+                <ref role="AsIwW" node="3sYIud77oy5" resolve="ReadyNotice" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="3sYIud77oyc" role="3Z9vGx">
+        <property role="TrG5h" value="Reporter" />
+        <node concept="3xZtmn" id="3sYIud77oyd" role="3w00ZY">
+          <property role="TrG5h" value="status" />
+          <node concept="35c6Ng" id="3sYIud77oye" role="SPUDp">
+            <node concept="AsIwX" id="3sYIud77oyg" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud77oyh" role="AsIwY">
+                <ref role="AsIwW" node="3sYIud77oy6" resolve="StatusPort" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3v7bcU" id="3sYIud77oyi" role="3w00ZY">
+          <property role="TrG5h" value="report" />
+          <node concept="31rvQp" id="3sYIud77oyj" role="SPUDq">
+            <node concept="1LDWg0" id="3sYIud77oyk" role="31rvQq">
+              <node concept="35c6Ng" id="3sYIud77oyl" role="1LDWg7">
+                <node concept="AsIwX" id="3sYIud77oyn" role="2_tBl3">
+                  <node concept="AsIwU" id="3sYIud77oyo" role="AsIwY">
+                    <ref role="AsIwW" node="3sYIud77oy5" resolve="ReadyNotice" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="3sYIud77oyp" role="31rvR_">
+              <node concept="fooMJ" id="3sYIud77oyq" role="OOehQ">
+                <node concept="AsIwX" id="3sYIud77oyu" role="fooMH">
+                  <node concept="AsIwU" id="3sYIud77oyv" role="AsIwY">
+                    <ref role="AsIwW" node="3sYIud77oyd" resolve="status" />
                   </node>
                 </node>
               </node>

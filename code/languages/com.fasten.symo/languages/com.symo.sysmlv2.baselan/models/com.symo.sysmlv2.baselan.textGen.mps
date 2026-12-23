@@ -35476,5 +35476,43 @@
       </node>
     </node>
   </node>
+  <node concept="WtQ9Q" id="3sYIud6AwYl">
+    <property role="3GE5qa" value="expressions" />
+    <property role="TrG5h" value="SysMLv2SequenceExpression_TextGen" />
+    <ref role="WuzLi" to="5rf1:3sYIud6AnRz" resolve="SysMLv2ConstructorExpression" />
+    <node concept="11bSqf" id="3sYIud6AwYm" role="11c4hB">
+      <node concept="3clFbS" id="3sYIud6AwYn" role="2VODD2">
+        <node concept="lc7rE" id="3sYIud6AwYo" role="3cqZAp">
+          <node concept="la8eA" id="3sYIud6AwYp" role="lcghm">
+            <property role="lacIc" value="new " />
+          </node>
+          <node concept="l9hG8" id="3sYIud6AwYq" role="lcghm">
+            <node concept="2OqwBi" id="3sYIud6AwYr" role="lb14g">
+              <node concept="117lpO" id="3sYIud6AwYs" role="2Oq$k0" />
+              <node concept="3TrEf2" id="3sYIud6AwYt" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:3sYIud6AnR$" resolve="constructedType" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="3sYIud6AwYu" role="lcghm">
+            <property role="lacIc" value="(" />
+          </node>
+          <node concept="l9S2W" id="3sYIud6AwYv" role="lcghm">
+            <property role="lbP0B" value=", " />
+            <property role="XA4eZ" value="true" />
+            <node concept="2OqwBi" id="3sYIud6AwYw" role="lbANJ">
+              <node concept="117lpO" id="3sYIud6AwYx" role="2Oq$k0" />
+              <node concept="3Tsc0h" id="3sYIud6AwYy" role="2OqNvi">
+                <ref role="3TtcxE" to="5rf1:3sYIud6AnR_" resolve="arguments" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="3sYIud6AwYz" role="lcghm">
+            <property role="lacIc" value=")" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
