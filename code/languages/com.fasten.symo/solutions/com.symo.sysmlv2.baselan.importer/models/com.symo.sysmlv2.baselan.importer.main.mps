@@ -47736,36 +47736,6 @@
         </node>
       </node>
       <node concept="3clFbS" id="7ij$Ne_VgtH" role="3clF47">
-        <node concept="3cpWs8" id="7ij$Ne_VgtI" role="3cqZAp">
-          <node concept="3cpWsn" id="7ij$Ne_VgtJ" role="3cpWs9">
-            <property role="TrG5h" value="literal" />
-            <node concept="2ShNRf" id="7ij$Ne_VgtK" role="33vP2m">
-              <node concept="3zrR0B" id="7ij$Ne_VgtL" role="2ShVmc">
-                <node concept="3Tqbb2" id="7ij$Ne_VgtM" role="3zrR0E">
-                  <ref role="ehGHo" to="5rf1:fNDJb8FIGU" resolve="SysMLv2PlainTextExpression" />
-                </node>
-              </node>
-            </node>
-            <node concept="3Tqbb2" id="7ij$Ne_VgtN" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:fNDJb8FIGU" resolve="SysMLv2PlainTextExpression" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="7ij$Ne_VgtO" role="3cqZAp">
-          <node concept="37vLTI" id="7ij$Ne_VgtP" role="3clFbG">
-            <node concept="2OqwBi" id="7ij$Ne_VgtQ" role="37vLTJ">
-              <node concept="37vLTw" id="7ij$Ne_VgtR" role="2Oq$k0">
-                <ref role="3cqZAo" node="7ij$Ne_VgtJ" resolve="literal" />
-              </node>
-              <node concept="3TrcHB" id="7ij$Ne_VgtS" role="2OqNvi">
-                <ref role="3TsBF5" to="5rf1:fNDJb8FIGV" resolve="expressionText" />
-              </node>
-            </node>
-            <node concept="37vLTw" id="7ij$Ne_VgtT" role="37vLTx">
-              <ref role="3cqZAo" node="7ij$Ne_VgtF" resolve="text" />
-            </node>
-          </node>
-        </node>
         <node concept="3clFbF" id="7ij$Ne_VgtU" role="3cqZAp">
           <node concept="37vLTI" id="7ij$Ne_VgtV" role="3clFbG">
             <node concept="2OqwBi" id="7ij$Ne_VgtW" role="37vLTJ">
@@ -47786,8 +47756,12 @@
                 <ref role="3Tt5mk" to="5rf1:6jBzJlzfxMG" resolve="value" />
               </node>
             </node>
-            <node concept="37vLTw" id="7ij$Ne_Vgu1" role="37vLTx">
-              <ref role="3cqZAo" node="7ij$Ne_VgtJ" resolve="literal" />
+            <node concept="2YIFZM" id="3sYIud7gheD" role="37vLTx">
+              <ref role="1Pybhc" node="2JnY6EHHGNO" resolve="SysMLv2ImportSyntax" />
+              <ref role="37wK5l" node="1GUTkSj4fwQ" resolve="newExpression" />
+              <node concept="37vLTw" id="3sYIud7gheE" role="37wK5m">
+                <ref role="3cqZAo" node="7ij$Ne_VgtF" resolve="text" />
+              </node>
             </node>
           </node>
         </node>
