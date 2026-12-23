@@ -60,18 +60,18 @@ qualifier form unreachable: the user can never type `name::` to descend into it.
 prefix candidate, and instead hide the prefix item in the can-substitute check only while the typed pattern
 has no qualifier separator and the slot itself admits that element.
 
-## Merging "identical" helpers: `x:C` casts, and a blueprint `VariableReference` needs a plain name (2026-12-19)
+## Merging "identical" helpers: `x:C` casts (2026-12-19)
 
-Two traps when de-duplicating private helpers into one shared static method:
+A trap when de-duplicating private helpers into one shared static method:
 
 - Look-alike bodies are not interchangeable. `node<ISysMLv2Ref> r; r.resolvedTarget()` dispatches virtually
   and never casts, while `node:ISysMLv2Ref.resolvedTarget()` is a real `SNodeOperations.cast` that throws
   `NodeCastException` for a node of another concept (here a `SysMLv2QualifiedCalcRef`). Compare the
   callers' runtime concepts, not just the printed body, and run the check-rule and scope tests: the model
   check stays green (0 errors) while ~180 tests fail.
-- In a `childJson` blueprint, a `VariableReference` whose `variableDeclaration` target is a full `r:...`
-  node reference is stored unresolved (warning "did not resolve; stored it unresolved"). Give the plain
-  variable name (`"target":"call"`), or fix it afterwards with SET REFERENCE and the parameter's `r:` ref.
+
+Fixed since: a blueprint `VariableReference` whose `variableDeclaration` target is a full `r:` reference
+used to be stored unresolved. On MPS 261.27258.1336 it resolves (`stillBroken: 0`, checked 2026-12-23).
 
 ## Use of an `ifInstanceOf` variable in a blueprint is an `IfInstanceOfVarReference` (2026-12-19)
 
@@ -201,7 +201,10 @@ did not regenerate those models. Fix: run `alter_nodes MAKE` on the language mod
 Inserting a node with MCP runs its behavior constructor, which can seed children that the
 blueprint omits or that are added separately. In this repo, `SysMLv2Multiplicity` is seeded with
 lower bound `0` and upper bound `1`, so a `[1]` multiplicity built from a blueprint came out as
-`[0..1]`. After inserting such a node, print it and set the seeded values explicitly.
+`[0..1]`. After inserting such a node, print it and set the seeded values explicitly. The rules (an omitted
+child or property keeps the constructor's value, a blueprint value wins) are now in
+[json-format.md](../../.claude/skills/mps-node-editing/references/json-format.md), "What the node gets besides
+the blueprint".
 
 ## In-IDE tests run with working directory `/`: `new File("")` is the filesystem root (2026-12-15)
 
@@ -239,11 +242,15 @@ Passing members wrapped in `class X { ... }` with `featureKind: CLASS_CONTENT` i
 holding them. Pass the bare members instead, or move them out with `alter_nodes MOVE_NODE_TO_PARENT` and
 delete `X` with `update_node SET CHILD` (no `childJson`).
 
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
+
 ## `parse_java_and_insert` of a lone `//` comment also inserts an empty `<statement>` (2026-12-14)
 
 Inserting only a line comment (`featureKind: STATEMENTS`, `mode: child`) creates the `SingleLineComment`
 plus an empty abstract `Statement` placeholder after it. Delete the placeholder with `update_node SET CHILD`
 (`childNodeRef` = its reference, no `childJson`), or MAKE fails on it.
+
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
 
 ## `has error` checks in an `accessMode=none` NodesTestCase crash outside a read action (2026-12-12)
 
@@ -377,7 +384,7 @@ the original order.
 ## `parse_java_and_insert` of a class: a `package` line becomes `packageName` (2026-12-06)
 
 A `package x;` line in the Java parsed as a class (featureKind `CLASS`) sets the inserted
-`ClassConcept`'s `packageName` property to `x`. MPS shows that class under a different package than the
+`ClassConcept`'s `packageName` property to `x` (since MPS 261.27258.1336 the response warns about it). MPS shows that class under a different package than the
 model and generates it there. Leave the `package` line out, or clear the property afterwards with
 `update_node SET PROPERTY` (`packageName` = null).
 
@@ -538,6 +545,8 @@ These came up while removing `SysMLv2PortUsage.conjugated` (audit D11).
   declaration. Model checking shows them as broken references, and make fails.
 - Run `mps_mcp_alter_nodes FIX_REFERENCES` on the method afterwards: it rebinds them by name. Alternatively,
   replace the statements that use the variable in the same call.
+
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
 
 ## Turning a child link into a property silently breaks by-name reflective lookups (2026-12-03)
 
@@ -975,11 +984,12 @@ to scoping, behavior or textgen, also run the importer model:
 `Tests in '_010_smoke_test@tests'`. The importer tests use Java `assert`, which is enabled in these
 runs (checked by a mutation that made one fail).
 
-## `print_node` is shallow unless `deep: true`; unknown parameters are ignored (2026-11-16)
+## `print_node` is shallow unless `deep: true` (2026-11-16)
 
 `print_node` with JSON format lists only the direct children's refs by default. Pass `deep: true` for
-the whole subtree, and a small `maxInlineBytes` to get it as a `/tmp/mps-node-*.json` file. Parameters it
-does not know, such as `depth` or `outputFile`, are silently ignored: no error, no file. To duplicate a
+the whole subtree, and a small `maxInlineBytes` to get it as a `/tmp/mps-node-*.json` file. Fixed since
+2026-12-23 (MPS 261.27258.1336): unknown parameters such as `depth` used to be ignored silently; they are now
+rejected with a suggestion ("did you mean `nodeDepth`?"). To duplicate a
 node (e.g. a test method to vary), `alter_nodes COPY_NODE` is quicker than print-and-reinsert: it inserts
 the copy as the next sibling, then change it with `update_node`.
 
@@ -1019,10 +1029,13 @@ become dangling references. After replacing, repoint every caller (check with `F
 rewrite of a node that others reference, for example an alternation cell that is unwrapped and rebuilt:
 its content can be equal but the node id differs, which shows up as an id-only diff in git.
 
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
+
 ## `MOVE_NODE_TO_PARENT` refuses an occupied single-valued role (2026-11-15)
 
-Moving a node into a single-valued role that already holds a child fails. Detach or delete the current
-child first, then move.
+Moving a node into a single-valued role that already holds a child fails. Since MPS 261.27258.1336 the
+refusal names the occupant (`details.occupant`) and gives the `update_node SET CHILD` call that deletes it
+(`details.recovery`); run that, then repeat the move. The tool description covers the rest.
 
 ## `alter_nodes MAKE` times out on the first call, then reports "Another make session is already active" (2026-11-15)
 
@@ -1222,7 +1235,7 @@ source text, then inspect generated Java or run the roundtrip test.
 - `trace.info` node ids and line numbers are unreliable for choosing which node to delete. A mutation check that deleted two nodes picked from `trace.info` removed the `isAbstract` assignments instead of the intended calls. Always `print_node` (PLAIN TEXT) the exact node before deleting it with `SET CHILD`.
 - `parse_java_and_insert` cannot resolve a bare `SNode` type inside a method body (it yields "Unresolved reference: SNode" and a compile error on make). Use `org.jetbrains.mps.openapi.model.SNode`, or avoid a local of that type. Always MAKE after a restore, as the type error only shows at make time.
 - `parse_java_and_insert` replace mode on a `StatementList` wipes the old list; replace a single statement node, or insert with `mode: child` and `position` to restore one.
-- `print_node` ignores `outputFile`; with a small `maxInlineBytes` it returns a temp-file path instead.
+- `print_node` has no `outputFile` (now rejected as unknown); with a small `maxInlineBytes` it returns a temp-file path instead.
 - `COPY_NODE` of a statement inside a list inserts the copy as the next sibling; edit the copy's `StringLiteral` with `update_node SET PROPERTY` (value with `\\n` escapes) instead of building a new statement.
 - A moved/copied node that was reused in another role keeps references to the old target; repoint them (see the 2026-11-04 entry).
 - SysML test strings cannot use `in` or `out` as feature names (keywords); use `src`/`dst`.
@@ -1340,7 +1353,9 @@ A constraint change can turn a test in a different test module red. Here the `ca
 ## Concept rename = `update_node SET PROPERTY name`; nested `||` needs parentheses; JUnit run configs vanish after Make (2026-11-02)
 
 - `alter_structure` has no rename for concepts. `update_node SET PROPERTY` on the concept's `name` works, and references (stored by node id) follow. The `<Concept>_Constraints` root's own `name` is a separate property and must be renamed too.
-- Replacing the right operand of an `OrExpression` with another `OrExpression` makes the checker report "Bad priority of operations" on the inner node, although the code is fine. Wrap it in a `ParenthesesExpression` (`SET CHILD` with a `childJson` whose `expression` role holds the Or). Model-check the root after every such edit; the error does not surface in tests or in the build.
+- Replacing the right operand of an `OrExpression` with another `OrExpression` makes the checker report "Bad priority of operations" on the inner node, although the code is fine. Wrap it in a `ParenthesesExpression` (`SET CHILD` with a `childJson` whose `expression` role holds the Or). Model-check the root after every such edit; the error does not surface in tests or in the build. The
+mps-node-editing skill now covers this; do not apply the "Fix syntax tree operation priorities" quick fix, it
+rotates a correct tree.
 - JUnit run configurations created with `create_run_configuration` can disappear after a language/importer Make. Recreate and run immediately; the config name equals the test root's name.
 
 ## Cloned test methods keep the template's body; a mutation check that "passes" may be testing nothing (2026-11-02)
@@ -1364,12 +1379,14 @@ whose declarations were outside the copied subtree. Repoint them to the destinat
 ## A `FlagCell` cannot lead an `OptionalCell`; `update_node ADD CHILD` does honour `position` (2026-10-31)
 
 - Putting `FlagCell`s (`default`, `:=`) as the first children of the collection inside an `OptionalCell` makes the grammarcells generator dismiss it: "Content of optional cell is not supported" (same family as the 2026-10-25 entry: the optional cell must lead with a constant). Rebuild fails with `generation completed with errors` on the editor model only. Fix: move the flag cells out, as siblings in front of the optional cell, with `alter_nodes MOVE_NODE_TO_PARENT` (`nodeReference`, `newParentRef`, `role`, `position`). A flag then renders whenever its property is true, independent of the optional cell's value.
-- `update_node` kind `CHILD` operation `ADD` honours `position` (0-based; the result reports `index`). In the recorded call, passing `index` as input silently appended the child. Check `data.index` for the actual position.
+- `update_node` kind `CHILD` operation `ADD` honours `position` (0-based; the result reports `index`). The tool description now documents this, including clamping of an out-of-range `position`.
 
 ## Run configurations vanish on a language rebuild; verify component targets by name (2026-10-31)
 
 - After a language MAKE or an explicit `reload_all`, previously created JUnit configurations disappeared in this project. If the runner reports "not found", check `get_run_configurations` and recreate the missing configuration with the original `nodeReference` and `configurationName`.
 - A blueprint that references an editor component by id (`CellModel_Component.editorComponent`) is only checked for "resolves to something". Taking the id from another component's neighbour gave `ISysMLv2Member_Visibility` instead of the wanted short-name component and nothing failed: the round-trip tests (textGen only) stayed green and only the editor was wrong. After patching editors, run `check_root_node_problems` and read the `target` names of the `CellModel_Component` references, or print the sandbox node (`print_node PLAIN TEXT`) to see the cells.
+
+*2026-12-23 (MPS 261.27258.1336): all run configurations, including one created the session before, survived an MPS restart, and `create_run_configuration` now documents configurations as permanent. The skill still lists vanishing after a rebuild as possible; that case was not re-tested.*
 
 ## Heavy test runs under memory pressure (2026-10-31)
 
@@ -1377,6 +1394,11 @@ whose declarations were outside the copied subtree. Repoint them to the destinat
 - When the machine's RAM and swap are full (`free -m`), every MPS call slows to a crawl and runs time out although the CPU is idle. Check `free -m` before blaming MPS; a library-wide probe test needs roughly 12 minutes there.
 
 ## A parsed call to a method that does not exist yet stays an `UnknownInstanceMethodCall`; `FIX_REFERENCES` does not repair it (2026-10-31)
+
+**Update 2026-12-23 (MPS 261.27258.1336):** `FIX_REFERENCES` still reports "All references are already
+correctly resolved", but once the callee exists, `check_root_node_problems` with `autoApplyQuickFixes=true` on
+the calling method resolves the call (auto-applicable fix "Resolved unknown call"). Use that instead of
+rebuilding the call by hand.
 
 Inserting a method with `parse_java_and_insert` whose body calls a *not yet existing* instance method (`this.importEnumeratedValue(x)`) produces an `UnknownInstanceMethodCall` (property `callee`); creating the callee afterwards and running `alter_nodes FIX_REFERENCES` still reports "All references are already correctly resolved". Insert the callee first, or rebuild the call by hand: `DotExpression` (operand `ThisExpression`, operation `InstanceMethodCallOperation` with `baseMethodDeclaration` and `actualArgument`), `ADD CHILD` it at the old position and delete the unknown node with `SET CHILD`. A parsed call can also bind to the wrong overload by name: `applyMemberVisibility` took `node<ISysMLv2Member>` where `applyBodyVisibility(SNode, ...)` was meant; repoint with `SET REFERENCE baseMethodDeclaration`. `STATEMENTS` snippets can be inserted into a method body with `featureKind: "STATEMENTS"`, `insert: {mode: "child", role: "statement", parentRef: <StatementList>, position}`. `update_node SET PROPERTY` takes `properties` as triplets `[[nodeRef, name, value]]`, not an object.
 
@@ -1476,6 +1498,8 @@ add a `SideTransformationSectionCell` (with a `section` child, location `before`
 ## `parse_java_and_insert` cannot parse `project`; insert a `ProjectExpression` by hand (2026-10-28)
 
 The parser inserts an unresolved `VariableReference` named `project`. Fix: `mps_mcp_update_node` SET CHILD with a `ProjectExpression` blueprint.
+
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
 
 ## A superconcept's menu applies to subconcepts, and a subconcept's own menu does not hide it; TextGen is not inherited (2026-10-28)
 
@@ -1582,6 +1606,8 @@ enum property is unset — its own heuristic (`PropertyState.isEmptyEnum`), not 
 fail the make or the JUnit run. The round-trip and editor tests that use an unset-visibility fixture pass despite the
 diagnostic. Treat it as noise for nullable enums; do not add a default member just to silence it (a default would make
 `import X;` indistinguishable from `public import X;`).
+
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
 
 ## grammarcells `OptionalCell` requires a leading constant keyword — a bare enum property is not "supported content" (2026-10-25)
 
@@ -2123,6 +2149,8 @@ solution in iteration 003 left 26 configs in place. So "may vanish on any rebuil
 (the language-module case was observed once); recreate after the last rebuild rather than assuming
 survival. A model-scoped suite is created with `modelReference`.
 
+*2026-12-23 (MPS 261.27258.1336): all run configurations, including one created the session before, survived an MPS restart, and `create_run_configuration` now documents configurations as permanent. The skill still lists vanishing after a rebuild as possible; that case was not re-tested.*
+
 ## Retargeting a child/reference link to an incompatible concept leaves existing uses silently invalid — the checkers report nothing (2026-10-12)
 
 After changing `SysMLv2PartDefinition.specializes` from `SysMLv2PartDefinitionRef[0..n]` to
@@ -2171,7 +2199,12 @@ A `NodesTestCase` test method's body (with `accessMode="none"`, the common case 
 
 **How to apply:** for a test that must mutate a model (e.g. calling an importer/reifier utility) from a pooled JUnit thread: (1) put the mutating call in a **hand-written static Java utility method** (not inline in the test body) that itself does `ApplicationManager.getApplication().invokeAndWait(new Runnable() { public void run() { command with proj.getRepository() { <the actual mutation>; } } })` — i.e. explicitly hop to EDT via `invokeAndWait` *before* opening the command, mirroring the existing pattern in this repo's own `TestUtils.parseFileIntoModel`; (2) the anonymous `Runnable`'s overridden `run()` method needs explicit `public` visibility or MAKE fails with "Trying to assign weaker privileges"; (3) back in the test body, call that utility method directly (safe off-EDT) and then wrap any subsequent bare navigation/assertions over the model in a `read action` block instead of leaving them unwrapped, since even read-only navigation throws `IllegalModelAccessError: You can read model only inside read actions` outside of one. Key JDK/platform refs for building the `invokeAndWait` call by hand: `498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.application(MPS.IDEA/)/~ApplicationManager.getApplication%28%29`, `~Application.invokeAndWait%28java.lang.Runnable%29`, and the JDK's `~Runnable` / `~Object.<init>%28%29` for the anonymous class shell.
 
-## `mps_mcp_parse_java_and_insert` mis-parses `string`/`node<C>`/`x:C` as unresolved plain-Java types (2026-10-12)
+## `mps_mcp_parse_java_and_insert` mis-parses `string`/`node<C>` as unresolved plain-Java types (2026-10-12)
+
+**Update 2026-12-23 (MPS 261.27258.1336):** a bare `x:C` cast is now rejected as a Java syntax error and
+nothing is inserted. `string` and `node<C>` are still parsed as unresolved `ClassifierType`s, but the
+response's `problems` list now names them ("Unresolved reference: string", "Unresolved reference: node").
+The rest of this entry still applies to those two.
 
 Writing MPS-smodel-flavored syntax directly in the `code` string passed to
 `mps_mcp_parse_java_and_insert` — the lowercase `string` primitive keyword, a `node<C>` generic
@@ -2662,6 +2695,10 @@ node; `get_concept_details` lags behind until a rebuild catches up (consistent w
 `"runtime_stale"`/hollow-descriptor caveat after `CREATE_CONCEPTS`, but observed here for an ordinary
 `UPDATE_CONCEPT_*` edit too, not just right after creation).
 
+Since MPS 261.27258.1336 the tool describes this case: such a record is read from the structure declaration and
+marked `source: "declaration"` / `descriptorStatus: "hollow"`, with the MAKE call to run (from the tool
+description, not re-tested).
+
 **How to apply:** don't trust `get_concept_details` immediately after a structural edit that hasn't yet
 been followed by a successful MAKE — cross-check with `print_node` on the raw `ConceptDeclaration` if
 something looks unchanged. When it matters whether a link is inherited or the concept's own override,
@@ -2682,6 +2719,8 @@ This is the same technique needed to remove an `implements` entry (delete the ma
 `InterfaceConceptReference` child) — there's no dedicated structure-level operation for either
 direction.
 
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
+
 ## Add a member to an existing enum via `ADD CHILD`, not `CREATE_ENUM` (2026-08-28)
 
 `mps_mcp_alter_structure`'s `CREATE_ENUM` only creates a brand-new `EnumerationDeclaration` from
@@ -2692,6 +2731,8 @@ scratch — there is no "add a member to an existing enum" operation.
 `presentation`, and `memberId` — **not** `memberName`/`externalValue`/`internalValue` (those don't
 exist on `EnumerationMemberDeclaration` and fail with `"Unknown property"`). Confirm the exact property
 names by printing an existing member first if unsure.
+
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
 
 ## Calling a method via an interface the receiver doesn't implement throws only at runtime (2026-08-27)
 
@@ -2793,6 +2834,8 @@ For behavior code that needs to treat a specific member as "renders as nothing,"
 instead of presentation text: `jetbrains.mps.lang.smodel.structure.EnumMember_IsOperation` (child role
 `member`, an `EnumMemberReference` targeting the specific `EnumerationMemberDeclaration`) — substitute
 `""` when true, fall through to `.presentation` otherwise.
+
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).* `SET PROPERTY` with `""` on any string property (checked on a `StringLiteral.value`) stores no value.
 
 ## A `string` property never explicitly set reads back as `null`, not `""` (2026-08-27)
 
@@ -3061,6 +3104,8 @@ passes (seen 2026-12-05 with two new `_020_MetadataGapsTest` methods), so only t
 every root that got a new string literal.
 
 Correct the literal in place with `SET PROPERTY`, then check the owning root. See [StringLiteral escaping](../../.claude/skills/mps-node-editing/references/json-format.md).
+
+*Re-verified 2026-12-23 on MPS 261.27258.1336 (MCP plugin of the same build).*
 
 ## A ternary used as a binary operand needs an explicit `ParenthesizedExpression` (2026-08-24)
 
