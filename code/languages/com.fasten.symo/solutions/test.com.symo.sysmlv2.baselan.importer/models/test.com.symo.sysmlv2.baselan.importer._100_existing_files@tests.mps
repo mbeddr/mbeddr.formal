@@ -18363,7 +18363,7 @@
               <ref role="3cqZAo" node="3$z5ynY_O1c" resolve="content" />
             </node>
             <node concept="Xl_RD" id="3$z5ynY_O1D" role="37vLTx">
-              <property role="Xl_RC" value="      assert constraint ok { rate == 1 }\n" />
+              <property role="Xl_RC" value="      assert constraint ok { (rate == 1) }\n" />
             </node>
           </node>
         </node>
