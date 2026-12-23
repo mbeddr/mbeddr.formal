@@ -37,10 +37,12 @@ The most idiomatic way to test typesystem/constraints/scope rules is to annotate
 | `NodeExpectedTypeCheckOperation` | `has expected type` | Annotated node has the given *expected* type (context type); same single `type` child |
 | `NodeTypeSetCheckOperation` | `has type in` | Inferred type is one of its `type` children (1..n) |
 | `NodeTypeSystemErrorCheckOperation` (`2DdRWr`) | `has typesystem error` | A typesystem-rule error is raised; can reference `RuleReference` |
-| `CheckNodeForErrorMessagesOperation` (`7OXhh`) | (used implicitly by `check ... for error messages`) | Wraps a subtree to check error messages |
+| `CheckNodeForErrorMessagesOperation` (`7OXhh`) | `check ... for error messages` | Every error **and warning** in the annotated subtree is expected by a `has error` / `has warning` inside it; anything else fails the test. `allowErrors` / `allowWarnings` (default `false`) let that severity through; messages on the annotated node itself count only with `includeSelf` (its node factory sets `true`, also on MCP writes) |
 | `TestNodeAnnotation` / `TestNodeReference` (`3xLA65` / `3xONca`) | "Add Test Node Label" | Tag a node with a **label**; reference it from test methods as `node<label>` |
 
 Each is a separate concept; there is no `kind` or `expected` property to switch between them. In MPS, "Add Node Operations Test Annotation" (Alt+Enter) creates them.
+
+**Annotations check only themselves.** Each operation is generated into one JUnit test of its own (`test_NodeErrorCheck<id>`), so an error or warning that no annotation names passes silently, and a snippet with no annotation tests nothing. To also prove that the rest of a snippet is clean (no `Unreachable node`, no `Unused assignment` where none belongs), put a `CheckNodeForErrorMessagesOperation` in a `NodeOperationsContainer` on the snippet's root (the class in the `TestNode`), keep `allowErrors` and `allowWarnings` `false` and `includeSelf` `true`. It adds one test (`test_ErrorMessagesCheck<id>`) that fails with the first unexpected message (`AssertionError: Warning: Variable 'q' initializer is redundant. Node '…'`), while the problems that `has error` / `has warning` annotations inside the subtree expect still pass. `mps_mcp_check_root_node_problems` reports the annotated problems too: an annotation does not hide what it expects.
 
 **Every check operation sits in a `NodeOperationsContainer`.** The operations are children in its `nodeOperations` role (0..n), and the container goes into the annotated node's `smodelAttribute` role. A bare operation in `smodelAttribute` is rejected. One container per node holds several operations:
 
@@ -52,6 +54,8 @@ Each is a separate concept; there is no `kind` or `expected` property to switch 
 ```
 
 The visual cue in the editor is `<check ... has error IsNotSubtypeOf>` or `<check expression has type int>` wrapping the asserted node.
+
+The `type` child of `has type` is a type node of the language under test, written out in full: for `Map<Text, Number>` a `MapType` whose `key` child is a `TextType` and whose `value` child is a `NumberType`. The test compares it with the inferred type structurally. Annotate the expression whose type you mean (an argument's value, not the argument, when both are typed).
 
 Before writing a `has type` assertion, build the construct in a scratch sandbox model (recipe: `mps-aspect-typesystem` Common-Path step 9) and run `mps_mcp_query_nodes` `GET_TYPE` on that node to learn the actual inferred type and its `presentation`; it answers the node's own type, not the context's *expected* type that `has expected type` checks — `GET_EXPECTED_TYPE` with `maxRootNodes:1` answers that one (the check bounds the node from its parent's slice, not the whole root), so run it before writing a `has expected type` assertion.
 
@@ -73,49 +77,9 @@ Source: `testbench/testsolutions/jetbrains.mps.baseLanguage.methodReferences.tes
 
 ### Asserting a constraints violation
 
-A failing property validator, `canBeChild`, `canBeParent`, `canBeAncestor` or `canBeRoot` is an error report. Assert it with `has error`:
+Where a `has error` goes for each constraint kind (the ancestor and root cases are not what they seem), the vacuity trap, `expectedMessage` and `errorRef`, with a validator blueprint: `references/constraint-violations.md`.
 
-1. **Default: `NodeErrorCheckOperation` with no `errorRef`.** It passes when any error is reported on the annotated node. Annotate the node the checker reports on:
-   - a property violation goes on the node that owns the property;
-   - can-be-child goes on the child;
-   - can-be-parent goes on **the parent**;
-   - can-be-ancestor goes on **the ancestor**;
-   - can-be-root goes on the root.
-2. **Vacuity trap.** "Any error" also matches an unrelated one, such as a missing obligatory child or an unresolved reference. Make the snippet otherwise valid, then run `mps_mcp_check_root_node_problems` on the test root before you run the test. The only error on the annotated node must be the intended one.
-3. **To be precise, add `expectedMessage`.** This is an `ExpectedMessageContainer` whose `text` property holds the exact message the check printed, e.g. `Property constraint violation for the property "servings"`. An empty `text` matches any message. If the language has a feedback aspect, the text the test run sees can differ from what the IDE check prints: confirm it with a test run, or leave `expectedMessage` out.
-4. **Strict and rarely needed: `errorRef`.** Any `has error` with an `errorRef` passes only for an error reported by that rule, and `has constraints error` requires one. The `errorRef` is an `UnknownRuleReference`. Its `declaration` is the constraint **function** node (`propertyValidator`, `canBeChild`, …), not the `NodePropertyConstraint` or `ConceptConstraints` that holds it. Pointing at the container fails with `does not have the expected 'error' message ''`. The function's node id is the `SNodePointer` that the generated `source_gen/…/constraints/<Concept>_Constraints.java` passes to `setBreakingNode`, either directly or through a `…BreakingPoint` field. Use `errorRef` only to tell two rules on one node apart.
-
-A `TestNode` snippet whose `Recipe` breaks a `servings` property validator. It has a valid step, so the validator's error is the only one:
-
-```json
-{
-  "concept": "jetbrains.mps.lang.test.structure.TestNode",
-  "children": [{ "role": "nodeToCheck", "nodes": [{
-    "concept": "mcp.study.recipes.structure.Recipe",
-    "properties": [{ "name": "name", "value": "ZeroServings" }, { "name": "servings", "value": "0" }],
-    "children": [
-      { "role": "steps", "nodes": [{ "concept": "mcp.study.recipes.structure.Step",
-          "properties": [{ "name": "text", "value": "Mix" }, { "name": "minutes", "value": "5" }] }] },
-      { "role": "smodelAttribute", "nodes": [{
-          "concept": "jetbrains.mps.lang.test.structure.NodeOperationsContainer",
-          "children": [{ "role": "nodeOperations", "nodes": [{
-            "concept": "jetbrains.mps.lang.test.structure.NodeErrorCheckOperation",
-            "children": [{ "role": "expectedMessage", "nodes": [{
-              "concept": "jetbrains.mps.lang.test.structure.ExpectedMessageContainer",
-              "properties": [{ "name": "text", "value": "Property constraint violation for the property \"servings\"" }] }] }]
-          }] }] }] }
-    ]
-  }] }]
-}
-```
-
-The strict variant adds an `errorRef` child to the same operation:
-
-```json
-{ "role": "errorRef", "nodes": [{
-    "concept": "jetbrains.mps.lang.test.structure.UnknownRuleReference",
-    "references": [{ "role": "declaration", "target": "<constraint-function-node-ref>" }] }] }
-```
+A test method calls a `NodesTestCase` utility method as `this.m()`, and a `SimpleNodeTest` has no `visibility`: see `references/utility-methods.md`.
 
 ## Labelled-node assertions in test methods
 

@@ -22,6 +22,8 @@ The `mps_mcp_*` tools are how this project's code is read and edited, not an opt
 
 Use MPS MCP tools for everything model-related: modules, models, nodes, every language aspect, navigation, editing, validation, generation, and build. File-based tools (Read, Grep, Glob, or `cat` and `grep` when your runtime has no such tools) are fine for reading generated output, configuration that is not driven by MPS models, and plain-text documentation.
 
+In zsh (the macOS default) an unquoted glob that matches no file is an error. That command does not run and prints only `no matches found: …` (a `for` over such a glob skips the rest of its block), while the rest of a combined command still prints, so the miss is easy to overlook. Quote patterns meant for the command (`grep -rn PATTERN --include='*.md' DIR`, `find DIR -name '*.jar'`), and list files that may not exist with `find`, not with a bare `DIR/*.jar`.
+
 If the MPS MCP server is not connected (not merely filtered or deferred — restore that first) and the task needs model-aware editing, do not hand-edit `.mps` files as plain XML unless the user explicitly asks for that; explain the limitation and ask whether to proceed with a workaround or wait for MPS-aware tooling.
 
 If MCP calls fail session-wide with `java.net.URISyntaxException: Illegal character in path`, an open project's absolute path contains a space — a platform bug in every JetBrains MCP server. Do not retry with an encoded or escaped path; it cannot help. Ask the user to move that project to a space-free path and reopen it; until then, read sources with file tools and ask the user to build and test in the IDE. `.claude/skills/mps-mcp-workflow/references/mcp-server-troubleshooting.md` has the details.
@@ -41,14 +43,14 @@ If MCP calls fail session-wide with `java.net.URISyntaxException: Illegal charac
 
 Skills live in `.claude/skills/<skill-name>/SKILL.md`; start with `mps-mcp-workflow` for the overview and a directory of every other skill. The `mps-*` skills and the MPS part of this guide were installed by the `mps_mcp_initialize_project_for_agents` MCP tool. This repository keeps only the `.claude/skills/` copy: the tool also writes `.agents/skills/` and `AGENTS.md`, which are deleted after a refresh. For details on re-installing and refreshing — the install arguments (`targetDirectory` vs `projectPath`), the version stamp, and the refresh procedure — see `.claude/skills/mps-mcp-workflow/references/catalog-install-and-refresh.md`.
 
-Before substantial MPS work, compare the `build` and `pluginVersion` lines in `.claude/skills/MPS_MCP_SKILL_VERSION.txt` with top-level `mpsBuild` and `mcpToolsVersion` from `mps_mcp_list_open_projects`. The skills ship with the MCP tools plugin, which can be updated separately from MPS, so either value can change on its own — a matching `build` with a different or missing `pluginVersion` is still a real mismatch. Use exact string equality to decide whether they match. Do not call the initializer to learn the version — it writes files.
+Before substantial MPS work, compare the `build` and `pluginVersion` lines in `.claude/skills/MPS_MCP_SKILL_VERSION.txt` with top-level `mpsBuild` and `mcpToolsVersion` from `mps_mcp_list_open_projects`. The skills ship with the MCP tools plugin, which can be updated separately from MPS, so either value can change on its own — a matching `build` with a different or missing `pluginVersion` is still a real mismatch and must not be ignored or postponed. Use exact string equality to decide whether they match (any difference matters, and plain text sorting misorders unpadded counters such as `261.27258.999` vs `261.27258.1000`). A key absent on one side and present on the other counts as different. Do not call the initializer to learn the version — it writes files.
 
-- Equal `build` and equal `pluginVersion` → continue.
-- Different `build` or different `pluginVersion` → pause before substantial MPS work, report the installed vs. running version/build/plugin, recommend refreshing now so the skills match the loaded plugin, and ask to proceed with the refresh. Proceed with the existing skills only if the user declines, and never refresh silently.
+- Equal `build` and equal `pluginVersion` → continue. Mention `version` only when talking to the user.
+- Different `build` or different `pluginVersion` (including when `build` matches and only `pluginVersion` differs or is missing) → pause before substantial MPS work, report the installed vs. running version/build/plugin (avoiding a newer/older claim only when formats are not directly comparable, such as `SNAPSHOT` or a missing `pluginVersion`), recommend refreshing now so the skills match the loaded plugin, and ask to proceed with the refresh. Proceed with the existing skills only if the user declines, and never refresh silently.
 - Missing file → legacy install. Say so once. Absence is not proven staleness.
 - `mpsBuild` absent → the running IDE is too old to report its identity. Do not judge staleness.
 
-A refresh needs the user's approval, deletes only `mps-*` skill folders (project-local `*-dsl` and other skills stay), and preserves the Project-Specific Notes below when the new guide text is merged into this file.
+A refresh is the recommended default on a mismatch, needs the user's approval, deletes only `mps-*` skill folders (project-local `*-dsl` and other skills stay), and preserves the Project-Specific Notes below when the new guide text is merged into this file.
 
 ---
 
