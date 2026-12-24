@@ -324,7 +324,7 @@
   <node concept="2h0jOr" id="QOfrm7MG7">
     <property role="TrG5h" value="_040_view" />
     <node concept="3Z9vzX" id="QOfrm7MG8" role="2h0jOs">
-      <property role="TrG5h" value="Views" />
+      <property role="TrG5h" value="DroneViews" />
       <node concept="3Z0THl" id="QOfrm7MG9" role="3Z9vGx">
         <property role="3815tZ" value="6jJ9KHVIUlW/private" />
         <node concept="AsIwX" id="QOfrm7MGa" role="AsIwy">
