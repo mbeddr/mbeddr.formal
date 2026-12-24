@@ -10,6 +10,23 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Replaying a printed JSON blueprint leaves its internal references dangling (2026-12-24)
+
+`mps_mcp_print_node` JSON gives every reference target as an `r:<model>/<id>` of the *original*
+nodes. If you feed that JSON back into `update_node` SET/ADD CHILD to rebuild a subtree (say, a
+BaseLanguage method body), the new nodes get new ids. Every reference that pointed *inside* the
+replaced subtree (local variables, parameters, `foreach` variables) still names the deleted
+original, so it no longer resolves. The checker only reports "Unused variable" on the new
+declaration, not a broken reference, so it is easy to miss. Fixes:
+
+- Edit surgically (`update_node` on the one child that changes), or `COPY_NODE`, instead of replaying.
+- When a whole subtree must be rebuilt, refer to nodes created in the same blueprint **by name**
+  (`"target":"x"`), not by the printed `r:` id. Then re-point any leftovers with `SET REFERENCE`.
+
+Two deprecated BaseLanguage shapes that hand-written blueprints tend to produce, and the checker
+flags: `SingleLineComment.commentPart` (use the `line` role with a `Line` of `Word`s, one word per
+`Word`), and `LocalStaticMethodCall` (use `LocalMethodCall`).
+
 ## Replacing a bundled lib jar with `MPS.IDEA.Modules` (2026-10-30)
 
 `MPS.IDEA.Modules` (uuid `b00f36f0-49b7-456c-8405-740447ebb192`) exposes `@java_stub` models for
