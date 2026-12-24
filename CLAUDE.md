@@ -39,32 +39,6 @@ If MCP calls fail session-wide with `java.net.URISyntaxException: Illegal charac
 - Pass `projectPath` on **every** `mps_mcp_*` call, starting with the first one: the open MPS project's base directory — a path at or inside it, never an ancestor such as the repository root, which matters when the MPS project lives in a subdirectory (e.g. `tools/BigProject`). If you do not know it yet, pass the session's current working directory on the first call; if that is rejected, take the path from the rejection message, which lists the open projects, and reuse it for the session.
 - When several MPS projects are open and it is not obvious from the request or the current editor focus which one a query or change targets, ask the user rather than guessing — all open projects share one module repository, so the wrong choice silently returns the wrong nodes or gets a cross-project write refused.
 
-## Project-Local DSL Skills
-
-When the user asks to initialize this MPS DSL project for agents, first complete
-the bundled MPS skills setup and create or update the root agent guide files.
-After that initialization work is done, check whether generated DSL skills
-already exist under `.agents/skills/<dsl-name>-dsl/` or `.claude/skills/<dsl-name>-dsl/`.
-
-If one or more generated DSL skills are missing or stale, ask for explicit
-permission before ending the initialization turn. Use wording like:
-
-> I can also create project-local DSL skill(s) for `<language-name-or-scope>`
-> under `.agents/skills/<dsl-name>-dsl/` so future agents can use the language(s)
-> without re-exploring them. This will add generated skill/reference files.
-> Should I create them?
-
-Only after the user agrees, use the `mps-dsl-memory` skill to create or refresh
-the DSL skill(s). If the user declines, finish initialization by noting that the
-bundled MPS skills are installed and no project-local DSL skills were created.
-
-Before creating or editing models in a language, use the relevant generated DSL
-skill. It contains the language reference, sandbox refs, JSON blueprint locations,
-and known gotchas for this project.
-
-Refresh generated DSL skills with `mps-dsl-memory` after discovering new concept
-details, sandbox examples, JSON blueprints, or non-obvious constraints.
-
 ## Skills
 
 Skills live in `.agents/skills/<skill-name>/SKILL.md` or `.claude/skills/<skill-name>/SKILL.md`; start with `mps-mcp-workflow` for the overview and a directory of every other skill. The `mps-*` skills and this guide were installed by the `mps_mcp_initialize_project_for_agents` MCP tool; for details on re-installing and refreshing them — the install arguments (`targetDirectory` vs `projectPath`), the version stamps, and the refresh procedure — see `.agents/skills/mps-mcp-workflow/references/catalog-install-and-refresh.md`.
@@ -111,6 +85,17 @@ project-specific decisions, `<project>/docs/agents/TODO.md` for that project's o
 investigations (root `docs/agents/TODO.md` is only for cross-project investigations). Check for a
 project-local `docs/agents/TODO.md` and `docs/adr/` when working inside a specific project
 directory. DSL-specific skills (via `mps-dsl-memory`) are the one documented exception and stay at
-the root (`.claude/skills/<dsl-name>-dsl/` / `.agents/skills/<dsl-name>-dsl/`) per the existing
-"Project-Local DSL Skills" section above — JetBrains' own tooling discovers them there by name, not
+the root (`.claude/skills/<dsl-name>-dsl/` / `.agents/skills/<dsl-name>-dsl/`) per "Rules for MPS Work"
+above — JetBrains' own tooling discovers them there by name, not
 by directory nesting.
+
+**Project-specific agents.** Per ADR 0005, an agent specific to one project's domain keeps its
+full definition (role, references, method, output format) in that project's own
+`docs/agents/<agent-name>.md`. Claude Code only discovers agents in the root `.claude/agents/`, so
+each one also has a thin registered stub there (frontmatter with the `tools:` allowlist, body = "read
+the project file and follow it"). Edit behavior in the project file, never in the stub. Current:
+`sysmlv2-fidelity-auditor` (definition in `code/languages/com.fasten.symo/docs/agents/`) — audits
+the SysML v2 base language `com.symo.sysmlv2.baselan` against the OMG standard (meta-model,
+scoping/constraints, editors). Invoke explicitly. Generic cross-project agents (e.g. `repo-hygienist`,
+`mps-smodel-idiom-reviewer` — reviews model code for low-level Java API / magic constants where
+smodel and collections constructs exist) stay fully in the root file.
