@@ -10,6 +10,21 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## `check_root_node_problems` drops problems reported on nodes outside the checked scope (2026-12-25)
+
+A checking rule may report on any node, not only on the node it is applicable to. Suppose a rule
+applied to a node in model A reports on a node in model B, for example a library or stdlib node
+reached through an implicit import. Then `mps_mcp_check_root_node_problems` on A (root, model or
+whole module) does not list the problem: it lists only problems that sit on nodes inside the
+checked scope. The IDE's Model Checker run on the same module *does* show it, and double-clicking
+the message opens the foreign node. So a clean MCP verdict is not a guarantee that the IDE check is
+green.
+
+- Treat an error that the IDE shows and MCP does not as a sign that the rule reports on the wrong
+  node. Fix the rule so it reports on a node of the checked model.
+- After a fix like that, ask the user to re-run the IDE Model Checker. Do not take the MCP verdict
+  as final.
+
 ## Replaying a printed JSON blueprint leaves its internal references dangling (2026-12-24)
 
 `mps_mcp_print_node` JSON gives every reference target as an `r:<model>/<id>` of the *original*
