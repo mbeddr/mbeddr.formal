@@ -36148,6 +36148,25 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="349bCP58k1A" role="3cqZAp">
+          <node concept="2YIFZM" id="349bCP58k40" role="3clFbw">
+            <ref role="1Pybhc" node="4WRUqFfWQM5" resolve="MetadataApplicability" />
+            <ref role="37wK5l" node="4WRUqFfXqFq" resolve="matches" />
+            <node concept="37vLTw" id="349bCP58k41" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtd9_xAj" resolve="candidate" />
+            </node>
+            <node concept="37vLTw" id="349bCP58k42" role="37wK5m">
+              <ref role="3cqZAo" node="5GrCtd9_xAl" resolve="required" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="349bCP58k1F" role="3clFbx">
+            <node concept="3cpWs6" id="349bCP58k1G" role="3cqZAp">
+              <node concept="3clFbT" id="349bCP58k1H" role="3cqZAk">
+                <property role="3clFbU" value="true" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="2Gpval" id="5ZAYj$WY6ed" role="3cqZAp">
           <node concept="2GrKxI" id="5ZAYj$WY6ee" role="2Gsz3X">
             <property role="TrG5h" value="annotation" />
@@ -36183,16 +36202,7 @@
           </node>
         </node>
         <node concept="3cpWs6" id="5ZAYj$WY6eq" role="3cqZAp">
-          <node concept="2YIFZM" id="5ZAYj$WY6er" role="3cqZAk">
-            <ref role="1Pybhc" node="4WRUqFfWQM5" resolve="MetadataApplicability" />
-            <ref role="37wK5l" node="4WRUqFfXqFq" resolve="matches" />
-            <node concept="37vLTw" id="5ZAYj$WY6es" role="37wK5m">
-              <ref role="3cqZAo" node="5GrCtd9_xAj" resolve="candidate" />
-            </node>
-            <node concept="37vLTw" id="5ZAYj$WY6et" role="37wK5m">
-              <ref role="3cqZAo" node="5GrCtd9_xAl" resolve="required" />
-            </node>
-          </node>
+          <node concept="3clFbT" id="349bCP58Tin" role="3cqZAk" />
         </node>
       </node>
       <node concept="3Tm6S6" id="5GrCtd9_xAM" role="1B3o_S" />
