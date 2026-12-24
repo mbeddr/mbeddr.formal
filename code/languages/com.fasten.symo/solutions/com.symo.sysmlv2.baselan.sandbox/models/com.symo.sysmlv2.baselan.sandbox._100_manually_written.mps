@@ -421,6 +421,11 @@
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
+      <concept id="3980823506467456921" name="com.symo.sysmlv2.baselan.structure.SysMLv2TypeOperationExpression" flags="ng" index="1ZIzTU">
+        <property id="3980823506467456922" name="operator" index="1ZIzTT" />
+        <child id="3980823506467456923" name="operand" index="1ZIzTS" />
+        <child id="3980823506467456924" name="targetType" index="1ZIzTZ" />
+      </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -13163,6 +13168,197 @@
                     <ref role="AsIwW" node="3sYIud77oyd" resolve="status" />
                   </node>
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="3sYIud9_gCi">
+    <property role="TrG5h" value="_710_type_tests_and_casts" />
+    <node concept="3Z9vzX" id="3sYIud9_gCj" role="2h0jOs">
+      <property role="TrG5h" value="TypeExpressionExamples" />
+      <node concept="3Z0THl" id="3sYIud9AHqx" role="3Z9vGx">
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="3sYIud9AHqy" role="AsIwy">
+          <node concept="AsIwU" id="3sYIud9AHqz" role="AsIwY">
+            <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+          </node>
+          <node concept="tU3TA" id="3sYIud9AHq$" role="AsIwY" />
+        </node>
+      </node>
+      <node concept="3HG_t4" id="3sYIud9_gCk" role="3Z9vGx">
+        <property role="1_pRss" value="The select body uses istype to keep candidates whose exact type is Sensor. The as expression casts the estimate result to its specified type. Both operators have a navigable target definition." />
+      </node>
+      <node concept="3ZUotO" id="3sYIud9_gCl" role="3Z9vGx">
+        <property role="TrG5h" value="Device" />
+      </node>
+      <node concept="3ZUotO" id="3sYIud9_gCm" role="3Z9vGx">
+        <property role="TrG5h" value="Sensor" />
+        <node concept="35c6Ng" id="3sYIud9_gCn" role="66U85">
+          <node concept="AsIwX" id="3sYIud9_gCp" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gCq" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gCl" resolve="Device" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gCr" role="3Z9vGx">
+        <property role="TrG5h" value="devices" />
+        <node concept="8EhVq" id="3sYIud9_gCs" role="SPUDo">
+          <node concept="2SUQDZ" id="3sYIud9_gCt" role="2MuO0c">
+            <property role="2SUQDL" value="0" />
+          </node>
+          <node concept="2SUQDW" id="3sYIud9_gCv" role="2MuO00" />
+        </node>
+        <node concept="35c6Ng" id="3sYIud9_gCw" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gCy" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gCz" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gCl" resolve="Device" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gC$" role="3Z9vGx">
+        <property role="TrG5h" value="selected" />
+        <node concept="8EhVq" id="3sYIud9_gC_" role="SPUDo">
+          <node concept="2SUQDZ" id="3sYIud9_gCA" role="2MuO0c">
+            <property role="2SUQDL" value="0" />
+          </node>
+          <node concept="2SUQDW" id="3sYIud9_gCC" role="2MuO00" />
+        </node>
+        <node concept="35c6Ng" id="3sYIud9_gCD" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gCF" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gCG" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gCl" resolve="Device" />
+            </node>
+          </node>
+        </node>
+        <node concept="3koz$G" id="3sYIud9_gCH" role="7Qp9p">
+          <node concept="AsIwX" id="3sYIud9_gCK" role="3koz$E">
+            <node concept="AsIwU" id="3sYIud9_gCL" role="AsIwY">
+              <ref role="AsIwW" to="l681:1xZ6N05ODgS" resolve="select" />
+            </node>
+          </node>
+          <node concept="8d1xg" id="3sYIud9_gCM" role="3XEwz$">
+            <node concept="fooMJ" id="3sYIud9_gCN" role="OOehQ">
+              <node concept="AsIwX" id="3sYIud9_gCR" role="fooMH">
+                <node concept="AsIwU" id="3sYIud9_gCS" role="AsIwY">
+                  <ref role="AsIwW" node="3sYIud9_gCr" resolve="devices" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="sx05w" id="3sYIud9_gCT" role="3koz$F">
+            <node concept="sx05x" id="3sYIud9_gCV" role="sx0lX">
+              <node concept="35c6Nh" id="3sYIud9_gCW" role="sx0hJ">
+                <property role="TrG5h" value="candidate" />
+                <property role="1Bdp3X" value="true" />
+                <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+                <node concept="35c6Ng" id="3sYIud9_gCX" role="SPUDp">
+                  <node concept="AsIwX" id="3sYIud9_gCZ" role="2_tBl3">
+                    <node concept="AsIwU" id="3sYIud9_gD0" role="AsIwY">
+                      <ref role="AsIwW" node="3sYIud9_gCl" resolve="Device" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1ZIzTU" id="3sYIud9_gD1" role="SPUDi">
+                <node concept="8d1xg" id="3sYIud9_gD2" role="1ZIzTS">
+                  <node concept="fooMJ" id="3sYIud9_gD3" role="OOehQ">
+                    <node concept="AsIwX" id="3sYIud9_gD7" role="fooMH">
+                      <node concept="AsIwU" id="3sYIud9_gD8" role="AsIwY">
+                        <ref role="AsIwW" node="3sYIud9_gCW" resolve="candidate" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="35c6Ng" id="3sYIud9_gD9" role="1ZIzTZ">
+                  <node concept="AsIwX" id="3sYIud9_gDb" role="2_tBl3">
+                    <node concept="AsIwU" id="3sYIud9_gDc" role="AsIwY">
+                      <ref role="AsIwW" node="3sYIud9_gCm" resolve="Sensor" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Zb4U" id="3sYIud9_gDd" role="3Z9vGx">
+        <property role="TrG5h" value="estimate" />
+        <node concept="35c6Nh" id="3sYIud9_gDe" role="66U86">
+          <property role="TrG5h" value="input" />
+          <property role="1Bdp3X" value="true" />
+          <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+          <node concept="35c6Ng" id="3sYIud9_gDf" role="SPUDp">
+            <node concept="AsIwX" id="3sYIud9_gDh" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud9_gDi" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="3sYIud9_gDj" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1B_F36" id="3sYIud9_gDk" role="66U86">
+          <node concept="35c6Nh" id="3sYIud9_gDl" role="1B_F37">
+            <property role="1Bdp3X" value="true" />
+            <node concept="35c6Ng" id="3sYIud9_gDm" role="SPUDp">
+              <node concept="AsIwX" id="3sYIud9_gDo" role="2_tBl3">
+                <node concept="AsIwU" id="3sYIud9_gDp" role="AsIwY">
+                  <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+                </node>
+                <node concept="AsIwU" id="3sYIud9_gDq" role="AsIwY">
+                  <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="3sYIud9_gDr" role="7Qp9p">
+              <node concept="fooMJ" id="3sYIud9_gDs" role="OOehQ">
+                <node concept="AsIwX" id="3sYIud9_gDw" role="fooMH">
+                  <node concept="AsIwU" id="3sYIud9_gDx" role="AsIwY">
+                    <ref role="AsIwW" node="3sYIud9_gDe" resolve="input" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8EhU9" id="3sYIud9_gDy" role="3Z9vGx">
+        <property role="TrG5h" value="estimateValue" />
+        <node concept="35c6Ng" id="3sYIud9_gDz" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gD_" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gDA" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="AsIwU" id="3sYIud9_gDB" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
+            </node>
+          </node>
+        </node>
+        <node concept="1ZIzTU" id="3sYIud9_gDC" role="7Qp9p">
+          <property role="1ZIzTT" value="1c5ZdNK34Q8/cast" />
+          <node concept="3koz$G" id="3sYIud9_gDD" role="1ZIzTS">
+            <node concept="AsIwX" id="3sYIud9_gDG" role="3koz$E">
+              <node concept="AsIwU" id="3sYIud9_gDH" role="AsIwY">
+                <ref role="AsIwW" node="3sYIud9_gDd" resolve="estimate" />
+              </node>
+            </node>
+            <node concept="2SUQDY" id="3sYIud9_gDI" role="3koz$F">
+              <property role="2SUQDK" value="2.5" />
+            </node>
+          </node>
+          <node concept="35c6Ng" id="3sYIud9_gDJ" role="1ZIzTZ">
+            <node concept="AsIwX" id="3sYIud9_gDL" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud9_gDM" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+              </node>
+              <node concept="AsIwU" id="3sYIud9_gDN" role="AsIwY">
+                <ref role="AsIwW" to="l681:44cY$cuHoAy" resolve="Real" />
               </node>
             </node>
           </node>

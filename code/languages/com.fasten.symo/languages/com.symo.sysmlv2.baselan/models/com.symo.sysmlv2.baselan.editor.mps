@@ -21033,5 +21033,23 @@
       <node concept="l2Vlx" id="3sYIud6AwYO" role="2iSdaV" />
     </node>
   </node>
+  <node concept="24kQdi" id="3sYIud8xglX">
+    <property role="3GE5qa" value="expressions" />
+    <property role="TrG5h" value="SysMLv2TypeOperationExpression_Editor" />
+    <ref role="1XX52x" to="5rf1:3sYIud8x8up" resolve="SysMLv2TypeOperationExpression" />
+    <node concept="3EZMnI" id="3sYIud8xglY" role="2wV5jI">
+      <node concept="3F1sOY" id="3sYIud8xglZ" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:3sYIud8x8ur" resolve="operand" />
+      </node>
+      <node concept="3F0A7n" id="3sYIud8xgm0" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:3sYIud8x8uq" resolve="operator" />
+        <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
+      </node>
+      <node concept="3F1sOY" id="3sYIud8xgm1" role="3EZMnx">
+        <ref role="1NtTu8" to="5rf1:3sYIud8x8us" resolve="targetType" />
+      </node>
+      <node concept="l2Vlx" id="3sYIud8xgm2" role="2iSdaV" />
+    </node>
+  </node>
 </model>
 

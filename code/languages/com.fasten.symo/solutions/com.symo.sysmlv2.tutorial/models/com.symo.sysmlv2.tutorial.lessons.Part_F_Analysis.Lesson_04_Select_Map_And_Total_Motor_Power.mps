@@ -35,6 +35,9 @@
         <child id="6565018810658700187" name="left" index="i2xD8" />
         <child id="6565018810658700188" name="right" index="i2xDf" />
       </concept>
+      <concept id="4376090928978346257" name="com.symo.sysmlv2.baselan.structure.SysMLv2Definition" flags="ng" index="2iaFUi">
+        <child id="6353433212885159901" name="specializes" index="66U85" />
+      </concept>
       <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
       </concept>
@@ -64,6 +67,7 @@
       <concept id="3548282586734449994" name="com.symo.sysmlv2.baselan.structure.ISysMLv2Usage" flags="ngI" index="2SfdPW">
         <property id="9028721269187661116" name="isNonUnique" index="4JrGk" />
         <property id="9028721269187661110" name="isOrdered" index="4JrGu" />
+        <property id="284754763101489729" name="isReference" index="35c6MN" />
         <property id="1849796887714507073" name="direction" index="3BsQkQ" />
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
@@ -106,6 +110,11 @@
       <concept id="4430087627523173828" name="com.symo.sysmlv2.baselan.structure.SysMLv2Package" flags="ng" index="3Z9vzX">
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
+      <concept id="3980823506467456921" name="com.symo.sysmlv2.baselan.structure.SysMLv2TypeOperationExpression" flags="ng" index="1ZIzTU">
+        <property id="3980823506467456922" name="operator" index="1ZIzTT" />
+        <child id="3980823506467456923" name="operand" index="1ZIzTS" />
+        <child id="3980823506467456924" name="targetType" index="1ZIzTZ" />
+      </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -118,7 +127,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="1xZ6N07MJtM" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson F4 - Select, map and total motor power (about 30 minutes)&#10;&#10;Goal: select an operating set of drone motors, check collection-wide conditions, and derive its power total, including when no motor qualifies.&#10;&#10;Before you start: A2 multiplicity, C1 reference usages, C7 collection subsets, and F1 calculation inputs and results. The supplied motor catalog makes this lesson self-contained.&#10;&#10;You will learn:&#10;- select existing motor references using a Boolean expression body&#10;- reuse the same predicate with forAll and exists to obtain single Boolean results&#10;- use an inferred body input and its local scope&#10;- map motors to numeric power samples with collect and total them with RealFunctions::sum&#10;- retain repeated telemetry readings through select and collect using ordered nonunique declarations, and count entries with size&#10;- distinguish the empty-input results: no selected motors, no mapped samples, zero sum, forAll true and exists false&#10;&#10;Time box: 3 minutes for the catalog, 12 minutes for the worked selection, conditions, total and supplied telemetry trace, 10 minutes for the exercise, and 5 minutes to compare and explain the solution. All exercise steps are required. The telemetry branch is supplied for tracing and explanation; it adds no second construction exercise. The predicate and mapper bodies are supplied so that editing concentrates on conditions and receivers.&#10;&#10;Roots: _020_motor_catalog, _030_select_available_motors, _040_map_and_total_power, _050_exercise and _060_exercise_solution.&#10;&#10;Read and trace the values by hand; the tutorial does not execute the expressions. Next: Part G links model claims to verification and stakeholder communication. General reduction and named callbacks remain beyond this lesson's time box." />
+      <property role="1_pRss" value="Lesson F4 - Select, map and total motor power (about 30 minutes)&#10;&#10;Goal: select an operating set of drone motors, check collection-wide conditions, and derive its power total, including when no motor qualifies.&#10;&#10;Before you start: A2 multiplicity, C1 reference usages, C7 collection subsets, and F1 calculation inputs and results. The supplied motor catalog makes this lesson self-contained.&#10;&#10;You will learn:&#10;- select existing motor references using a Boolean expression body&#10;- reuse the same predicate with forAll and exists to obtain single Boolean results&#10;- use an inferred body input and its local scope&#10;- map motors to numeric power samples with collect and total them with RealFunctions::sum&#10;- retain repeated telemetry readings through select and collect using ordered nonunique declarations, and count entries with size&#10;- distinguish the empty-input results: no selected motors, no mapped samples, zero sum, forAll true and exists false&#10;&#10;Time box: 3 minutes for the catalog, 12 minutes for the worked selection, conditions, total and supplied telemetry trace, 10 minutes for the exercise, and 5 minutes to compare and explain the solution. All exercise steps are required. The telemetry branch is supplied for tracing and explanation; it adds no second construction exercise. The predicate and mapper bodies are supplied so that editing concentrates on conditions and receivers.&#10;&#10;Roots: _020_motor_catalog, _030_select_available_motors, _040_map_and_total_power, _050_exercise and _060_exercise_solution. Read _070_filter_and_cast_by_type for an additional example of istype in a selection predicate and as in a cast.&#10;&#10;Read and trace the values by hand; the tutorial does not execute the expressions. Next: Part G links model claims to verification and stakeholder communication. General reduction and named callbacks remain beyond this lesson's time box." />
     </node>
   </node>
   <node concept="2h0jOr" id="1xZ6N07MJtO">
@@ -1731,6 +1740,233 @@
                 <node concept="AsIwU" id="VFfRM1OW7l" role="AsIwY">
                   <ref role="AsIwW" node="1xZ6N07MJ_L" resolve="selectedMotors" />
                 </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="3sYIud9_gDO">
+    <property role="TrG5h" value="_070_filter_and_cast_by_type" />
+    <node concept="3Z9vzX" id="3sYIud9_gDP" role="2h0jOs">
+      <property role="TrG5h" value="MotorTypeSelection" />
+      <node concept="3Z0THl" id="3sYIud9AHq_" role="3Z9vGx">
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="3sYIud9AHqA" role="AsIwy">
+          <node concept="AsIwU" id="3sYIud9AHqB" role="AsIwY">
+            <ref role="AsIwW" to="l681:1xZ6N05ODgQ" resolve="ControlFunctions" />
+          </node>
+          <node concept="tU3TA" id="3sYIud9AHqC" role="AsIwY" />
+        </node>
+      </node>
+      <node concept="3HG_t4" id="3sYIud9_gDQ" role="3Z9vGx">
+        <property role="1_pRss" value="Read this worked example after the selection in _030. The collection holds a Motor and a BrushlessMotor. The istype predicate asks for the exact Motor type, so the exactMotors selection contains regularMotor. The cast of the Component-typed candidate exposes brushlessMotor through its Motor type." />
+      </node>
+      <node concept="3ZUotO" id="3sYIud9_gDR" role="3Z9vGx">
+        <property role="TrG5h" value="Component" />
+      </node>
+      <node concept="3ZUotO" id="3sYIud9_gDS" role="3Z9vGx">
+        <property role="TrG5h" value="Motor" />
+        <node concept="35c6Ng" id="3sYIud9_gDT" role="66U85">
+          <node concept="AsIwX" id="3sYIud9_gDV" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gDW" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDR" resolve="Component" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="3sYIud9_gDX" role="3Z9vGx">
+        <property role="TrG5h" value="BrushlessMotor" />
+        <node concept="35c6Ng" id="3sYIud9_gDY" role="66U85">
+          <node concept="AsIwX" id="3sYIud9_gE0" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gE1" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDS" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gE2" role="3Z9vGx">
+        <property role="TrG5h" value="regularMotor" />
+        <node concept="35c6Ng" id="3sYIud9_gE3" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gE5" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gE6" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDS" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gE7" role="3Z9vGx">
+        <property role="TrG5h" value="brushlessMotor" />
+        <node concept="35c6Ng" id="3sYIud9_gE8" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gEa" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gEb" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDX" resolve="BrushlessMotor" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gEc" role="3Z9vGx">
+        <property role="TrG5h" value="components" />
+        <property role="35c6MN" value="true" />
+        <node concept="8EhVq" id="3sYIud9_gEd" role="SPUDo">
+          <node concept="2SUQDZ" id="3sYIud9_gEe" role="2MuO0c">
+            <property role="2SUQDL" value="0" />
+          </node>
+          <node concept="2SUQDZ" id="3sYIud9_gEg" role="2MuO00">
+            <property role="2SUQDL" value="2" />
+          </node>
+        </node>
+        <node concept="35c6Ng" id="3sYIud9_gEh" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gEj" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gEk" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDR" resolve="Component" />
+            </node>
+          </node>
+        </node>
+        <node concept="2KBPFl" id="3sYIud9_gEl" role="7Qp9p">
+          <node concept="8d1xg" id="3sYIud9_gEm" role="2KBPFg">
+            <node concept="fooMJ" id="3sYIud9_gEn" role="OOehQ">
+              <node concept="AsIwX" id="3sYIud9_gEr" role="fooMH">
+                <node concept="AsIwU" id="3sYIud9_gEs" role="AsIwY">
+                  <ref role="AsIwW" node="3sYIud9_gE2" resolve="regularMotor" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="8d1xg" id="3sYIud9_gEt" role="2KBPFg">
+            <node concept="fooMJ" id="3sYIud9_gEu" role="OOehQ">
+              <node concept="AsIwX" id="3sYIud9_gEy" role="fooMH">
+                <node concept="AsIwU" id="3sYIud9_gEz" role="AsIwY">
+                  <ref role="AsIwW" node="3sYIud9_gE7" resolve="brushlessMotor" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gE$" role="3Z9vGx">
+        <property role="TrG5h" value="exactMotors" />
+        <property role="35c6MN" value="true" />
+        <node concept="8EhVq" id="3sYIud9_gE_" role="SPUDo">
+          <node concept="2SUQDZ" id="3sYIud9_gEC" role="2MuO0c">
+            <property role="2SUQDL" value="0" />
+          </node>
+          <node concept="2SUQDZ" id="3sYIud9_gED" role="2MuO00">
+            <property role="2SUQDL" value="2" />
+          </node>
+        </node>
+        <node concept="35c6Ng" id="3sYIud9_gEE" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gEG" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gEH" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDR" resolve="Component" />
+            </node>
+          </node>
+        </node>
+        <node concept="3koz$G" id="3sYIud9_gEI" role="7Qp9p">
+          <node concept="AsIwX" id="3sYIud9_gEL" role="3koz$E">
+            <node concept="AsIwU" id="3sYIud9_gEM" role="AsIwY">
+              <ref role="AsIwW" to="l681:1xZ6N05ODgS" resolve="select" />
+            </node>
+          </node>
+          <node concept="8d1xg" id="3sYIud9_gEN" role="3XEwz$">
+            <node concept="fooMJ" id="3sYIud9_gEO" role="OOehQ">
+              <node concept="AsIwX" id="3sYIud9_gES" role="fooMH">
+                <node concept="AsIwU" id="3sYIud9_gET" role="AsIwY">
+                  <ref role="AsIwW" node="3sYIud9_gEc" resolve="components" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="sx05w" id="3sYIud9_gEU" role="3koz$F">
+            <node concept="sx05x" id="3sYIud9_gEW" role="sx0lX">
+              <node concept="35c6Nh" id="3sYIud9_gEX" role="sx0hJ">
+                <property role="TrG5h" value="candidate" />
+                <property role="1Bdp3X" value="true" />
+                <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+                <node concept="35c6Ng" id="3sYIud9_gEY" role="SPUDp">
+                  <node concept="AsIwX" id="3sYIud9_gF0" role="2_tBl3">
+                    <node concept="AsIwU" id="3sYIud9_gF1" role="AsIwY">
+                      <ref role="AsIwW" node="3sYIud9_gDR" resolve="Component" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1ZIzTU" id="3sYIud9_gF2" role="SPUDi">
+                <node concept="8d1xg" id="3sYIud9_gF3" role="1ZIzTS">
+                  <node concept="fooMJ" id="3sYIud9_gF4" role="OOehQ">
+                    <node concept="AsIwX" id="3sYIud9_gF8" role="fooMH">
+                      <node concept="AsIwU" id="3sYIud9_gF9" role="AsIwY">
+                        <ref role="AsIwW" node="3sYIud9_gEX" resolve="candidate" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="35c6Ng" id="3sYIud9_gFa" role="1ZIzTZ">
+                  <node concept="AsIwX" id="3sYIud9_gFc" role="2_tBl3">
+                    <node concept="AsIwU" id="3sYIud9_gFd" role="AsIwY">
+                      <ref role="AsIwW" node="3sYIud9_gDS" resolve="Motor" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gFe" role="3Z9vGx">
+        <property role="TrG5h" value="candidate" />
+        <property role="35c6MN" value="true" />
+        <node concept="35c6Ng" id="3sYIud9_gFf" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gFh" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gFi" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDR" resolve="Component" />
+            </node>
+          </node>
+        </node>
+        <node concept="8d1xg" id="3sYIud9_gFj" role="7Qp9p">
+          <node concept="fooMJ" id="3sYIud9_gFk" role="OOehQ">
+            <node concept="AsIwX" id="3sYIud9_gFo" role="fooMH">
+              <node concept="AsIwU" id="3sYIud9_gFp" role="AsIwY">
+                <ref role="AsIwW" node="3sYIud9_gE7" resolve="brushlessMotor" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="3sYIud9_gFq" role="3Z9vGx">
+        <property role="TrG5h" value="motorView" />
+        <property role="35c6MN" value="true" />
+        <node concept="8EhVq" id="3sYIud9_gFr" role="SPUDo">
+          <node concept="2SUQDZ" id="3sYIud9_gFu" role="2MuO0c">
+            <property role="2SUQDL" value="0" />
+          </node>
+          <node concept="2SUQDZ" id="3sYIud9_gFv" role="2MuO00">
+            <property role="2SUQDL" value="1" />
+          </node>
+        </node>
+        <node concept="35c6Ng" id="3sYIud9_gFw" role="SPUDp">
+          <node concept="AsIwX" id="3sYIud9_gFy" role="2_tBl3">
+            <node concept="AsIwU" id="3sYIud9_gFz" role="AsIwY">
+              <ref role="AsIwW" node="3sYIud9_gDS" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+        <node concept="1ZIzTU" id="3sYIud9_gF$" role="7Qp9p">
+          <property role="1ZIzTT" value="1c5ZdNK34Q8/cast" />
+          <node concept="8d1xg" id="3sYIud9_gF_" role="1ZIzTS">
+            <node concept="fooMJ" id="3sYIud9_gFA" role="OOehQ">
+              <node concept="AsIwX" id="3sYIud9_gFE" role="fooMH">
+                <node concept="AsIwU" id="3sYIud9_gFF" role="AsIwY">
+                  <ref role="AsIwW" node="3sYIud9_gFe" resolve="candidate" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="35c6Ng" id="3sYIud9_gFG" role="1ZIzTZ">
+            <node concept="AsIwX" id="3sYIud9_gFI" role="2_tBl3">
+              <node concept="AsIwU" id="3sYIud9_gFJ" role="AsIwY">
+                <ref role="AsIwW" node="3sYIud9_gDS" resolve="Motor" />
               </node>
             </node>
           </node>

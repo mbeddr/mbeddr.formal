@@ -35514,5 +35514,55 @@
       </node>
     </node>
   </node>
+  <node concept="WtQ9Q" id="3sYIud8xgmK">
+    <property role="3GE5qa" value="expressions" />
+    <property role="TrG5h" value="SysMLv2TypeOperationExpression_TextGen" />
+    <ref role="WuzLi" to="5rf1:3sYIud8x8up" resolve="SysMLv2TypeOperationExpression" />
+    <node concept="11bSqf" id="3sYIud8xgmL" role="11c4hB">
+      <node concept="3clFbS" id="3sYIud8xgmM" role="2VODD2">
+        <node concept="lc7rE" id="3sYIud8xgmN" role="3cqZAp">
+          <node concept="la8eA" id="3sYIud8xgmO" role="lcghm">
+            <property role="lacIc" value="(" />
+          </node>
+          <node concept="l9hG8" id="3sYIud8xgmP" role="lcghm">
+            <node concept="2OqwBi" id="3sYIud8xgmQ" role="lb14g">
+              <node concept="117lpO" id="3sYIud8xgmR" role="2Oq$k0" />
+              <node concept="3TrEf2" id="3sYIud8xgmS" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:3sYIud8x8ur" resolve="operand" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="3sYIud8xgmT" role="lcghm">
+            <property role="lacIc" value=" " />
+          </node>
+          <node concept="l9hG8" id="3sYIud8xgmU" role="lcghm">
+            <node concept="2OqwBi" id="3sYIud8xgmV" role="lb14g">
+              <node concept="2OqwBi" id="3sYIud8xgmW" role="2Oq$k0">
+                <node concept="117lpO" id="3sYIud8xgmX" role="2Oq$k0" />
+                <node concept="3TrcHB" id="3sYIud8xgmY" role="2OqNvi">
+                  <ref role="3TsBF5" to="5rf1:3sYIud8x8uq" resolve="operator" />
+                </node>
+              </node>
+              <node concept="1XCIdh" id="3sYIud8xgmZ" role="2OqNvi" />
+            </node>
+          </node>
+          <node concept="la8eA" id="3sYIud8xgn0" role="lcghm">
+            <property role="lacIc" value=" " />
+          </node>
+          <node concept="l9hG8" id="3sYIud8xgn1" role="lcghm">
+            <node concept="2OqwBi" id="3sYIud8xgn2" role="lb14g">
+              <node concept="117lpO" id="3sYIud8xgn3" role="2Oq$k0" />
+              <node concept="3TrEf2" id="3sYIud8xgn4" role="2OqNvi">
+                <ref role="3Tt5mk" to="5rf1:3sYIud8x8us" resolve="targetType" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="3sYIud8xgn5" role="lcghm">
+            <property role="lacIc" value=")" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
