@@ -20121,14 +20121,6 @@
       </node>
     </node>
   </node>
-  <node concept="24kQdi" id="6HQ1eJc5Puw">
-    <property role="3GE5qa" value="succession" />
-    <ref role="1XX52x" to="5rf1:6HQ1eJc5Pnr" resolve="SysMLv2SourceSuccession" />
-    <node concept="3F0ifn" id="6HQ1eJc5Pux" role="2wV5jI">
-      <property role="3F0ifm" value="then" />
-      <ref role="1k5W1q" to="1ks0:6NmtaR1SVrw" resolve="KeywordStyle" />
-    </node>
-  </node>
   <node concept="24kQdi" id="6HQ1eJjLEar">
     <property role="3GE5qa" value="expressions.literals" />
     <property role="TrG5h" value="SysMLv2LiteralExpression_Editor" />

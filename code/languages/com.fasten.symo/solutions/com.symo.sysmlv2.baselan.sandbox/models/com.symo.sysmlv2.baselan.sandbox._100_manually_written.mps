@@ -2,7 +2,7 @@
 <model ref="r:a1f9689b-c876-4199-b55d-ec3e97a5383c(com.symo.sysmlv2.baselan.sandbox._100_manually_written)">
   <persistence version="9" />
   <languages>
-    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="41" />
+    <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
@@ -11413,7 +11413,7 @@
       <node concept="3ZUotO" id="82rUnEdDoR" role="3Z9vGx">
         <property role="TrG5h" value="Unit" />
         <node concept="SPUEF" id="82rUnEdDoS" role="3w00ZY">
-          <property role="TrG5h" value="start" />
+          <property role="TrG5h" value="launch" />
           <node concept="35c6Ng" id="82rUnEdDoT" role="SPUDp">
             <node concept="AsIwX" id="82rUnEdDoU" role="2_tBl3">
               <property role="AsIwZ" value="Start" />

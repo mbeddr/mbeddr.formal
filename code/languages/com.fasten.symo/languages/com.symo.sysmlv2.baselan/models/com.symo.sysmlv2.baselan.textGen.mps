@@ -164,7 +164,6 @@
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
-      <concept id="1143511969223" name="jetbrains.mps.lang.smodel.structure.Node_GetPrevSiblingOperation" flags="nn" index="YBYNd" />
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
@@ -34235,28 +34234,7 @@
             <ref role="3cqZAo" node="6HQ1eJc5Pw4" resolve="items" />
           </node>
           <node concept="3clFbS" id="6HQ1eJc5Pwc" role="2LFqv$">
-            <node concept="3clFbJ" id="6HQ1eJc5Pwd" role="3cqZAp">
-              <node concept="3fqX7Q" id="6HQ1eJc5Pwe" role="3clFbw">
-                <node concept="1eOMI4" id="6HQ1eJc5Pwf" role="3fr31v">
-                  <node concept="2OqwBi" id="6HQ1eJc5Pwg" role="1eOMHV">
-                    <node concept="2OqwBi" id="6HQ1eJc5Pwh" role="2Oq$k0">
-                      <node concept="2GrUjf" id="6HQ1eJc5Pwi" role="2Oq$k0">
-                        <ref role="2Gs0qQ" node="6HQ1eJc5Pwa" resolve="item" />
-                      </node>
-                      <node concept="YBYNd" id="6HQ1eJc5Pwj" role="2OqNvi" />
-                    </node>
-                    <node concept="1mIQ4w" id="6HQ1eJc5Pwk" role="2OqNvi">
-                      <node concept="chp4Y" id="6HQ1eJc5Pwl" role="cj9EA">
-                        <ref role="cht4Q" to="5rf1:6HQ1eJc5Pnr" resolve="SysMLv2SourceSuccession" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3clFbS" id="6HQ1eJc5Pwm" role="3clFbx">
-                <node concept="1bpajm" id="6HQ1eJc5Pwn" role="3cqZAp" />
-              </node>
-            </node>
+            <node concept="1bpajm" id="7Sln6Ha9ydy" role="3cqZAp" />
             <node concept="3clFbJ" id="5CIG3cyvetZ" role="3cqZAp">
               <node concept="1Wc70l" id="5CIG3cyveu0" role="3clFbw">
                 <node concept="2OqwBi" id="5CIG3cyveu1" role="3uHU7B">
@@ -34298,45 +34276,9 @@
                 </node>
               </node>
             </node>
-            <node concept="3clFbJ" id="6HQ1eJc5Pwr" role="3cqZAp">
-              <node concept="2OqwBi" id="6HQ1eJc5Pws" role="3clFbw">
-                <node concept="2GrUjf" id="6HQ1eJc5Pwt" role="2Oq$k0">
-                  <ref role="2Gs0qQ" node="6HQ1eJc5Pwa" resolve="item" />
-                </node>
-                <node concept="1mIQ4w" id="6HQ1eJc5Pwu" role="2OqNvi">
-                  <node concept="chp4Y" id="6HQ1eJc5Pwv" role="cj9EA">
-                    <ref role="cht4Q" to="5rf1:6HQ1eJc5Pnr" resolve="SysMLv2SourceSuccession" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3clFbS" id="6HQ1eJc5Pww" role="3clFbx">
-                <node concept="lc7rE" id="6HQ1eJc5Pwx" role="3cqZAp">
-                  <node concept="la8eA" id="6HQ1eJc5Pwy" role="lcghm">
-                    <property role="lacIc" value=" " />
-                  </node>
-                </node>
-              </node>
-              <node concept="9aQIb" id="6HQ1eJc5Pwz" role="9aQIa">
-                <node concept="3clFbS" id="6HQ1eJc5Pw$" role="9aQI4">
-                  <node concept="lc7rE" id="6HQ1eJc5Pw_" role="3cqZAp">
-                    <node concept="l8MVK" id="6HQ1eJc5PwA" role="lcghm" />
-                  </node>
-                </node>
-              </node>
+            <node concept="lc7rE" id="7Sln6Ha9ydA" role="3cqZAp">
+              <node concept="l8MVK" id="7Sln6Ha9ydB" role="lcghm" />
             </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="WtQ9Q" id="6HQ1eJc7Wsa">
-    <property role="3GE5qa" value="succession" />
-    <ref role="WuzLi" to="5rf1:6HQ1eJc5Pnr" resolve="SysMLv2SourceSuccession" />
-    <node concept="11bSqf" id="6HQ1eJc7Wsb" role="11c4hB">
-      <node concept="3clFbS" id="6HQ1eJc7Wsc" role="2VODD2">
-        <node concept="lc7rE" id="6HQ1eJc7Wsd" role="3cqZAp">
-          <node concept="la8eA" id="6HQ1eJc7Wse" role="lcghm">
-            <property role="lacIc" value="then" />
           </node>
         </node>
       </node>

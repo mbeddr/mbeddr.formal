@@ -60892,24 +60892,6 @@
       </node>
       <node concept="3Tm1VV" id="36pb41zI_tT" role="1B3o_S" />
     </node>
-    <node concept="2YIFZL" id="39xV3dUKWcz" role="jymVt">
-      <property role="TrG5h" value="newSourceSuccession" />
-      <node concept="3clFbS" id="39xV3dUKWc$" role="3clF47">
-        <node concept="3cpWs6" id="39xV3dUKWc_" role="3cqZAp">
-          <node concept="2ShNRf" id="4tg7MHIWpR2" role="3cqZAk">
-            <node concept="3zrR0B" id="4tg7MHIWpR3" role="2ShVmc">
-              <node concept="3Tqbb2" id="4tg7MHIWpR4" role="3zrR0E">
-                <ref role="ehGHo" to="5rf1:6HQ1eJc5Pnr" resolve="SysMLv2SourceSuccession" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="39xV3dUKWcD" role="1B3o_S" />
-      <node concept="3uibUv" id="39xV3dUKWcE" role="3clF45">
-        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-      </node>
-    </node>
     <node concept="3clFb_" id="6Ew2z8gX86l" role="jymVt">
       <property role="TrG5h" value="completeTransition" />
       <node concept="37vLTG" id="6Ew2z8gX86m" role="3clF46">
@@ -61337,15 +61319,28 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="5CIG3cyq_34" role="3cqZAp">
-          <node concept="2YIFZM" id="5CIG3cyqB9i" role="3cqZAk">
-            <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
-            <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
-            <node concept="1rXfSq" id="5CIG3cyqB9j" role="37wK5m">
-              <ref role="37wK5l" node="39xV3dUKWcz" resolve="newSourceSuccession" />
-            </node>
-            <node concept="37vLTw" id="5CIG3cyqB9k" role="37wK5m">
-              <ref role="3cqZAo" node="5CIG3cyq_2r" resolve="member" />
+        <node concept="YS8fn" id="7Sln6Ha8_9M" role="3cqZAp">
+          <node concept="2ShNRf" id="7Sln6Ha8_9V" role="YScLw">
+            <node concept="1pGfFk" id="7Sln6Ha8_m2" role="2ShVmc">
+              <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+              <node concept="3cpWs3" id="7Sln6Ha8_m3" role="37wK5m">
+                <node concept="Xl_RD" id="7Sln6Ha8_m4" role="3uHU7B">
+                  <property role="Xl_RC" value="Unsupported SysML v2 construct: 'then' before " />
+                </node>
+                <node concept="2OqwBi" id="7Sln6Ha8_mP" role="3uHU7w">
+                  <node concept="2OqwBi" id="7Sln6Ha8_m$" role="2Oq$k0">
+                    <node concept="37vLTw" id="7Sln6Ha8_mh" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5CIG3cyq_2r" resolve="member" />
+                    </node>
+                    <node concept="liA8E" id="7Sln6Ha8_m_" role="2OqNvi">
+                      <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="7Sln6Ha8_mQ" role="2OqNvi">
+                    <ref role="37wK5l" to="c17a:~SAbstractConcept.getName()" resolve="getName" />
+                  </node>
+                </node>
+              </node>
             </node>
           </node>
         </node>

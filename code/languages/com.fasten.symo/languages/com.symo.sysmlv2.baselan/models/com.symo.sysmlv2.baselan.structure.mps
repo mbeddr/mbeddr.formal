@@ -18,10 +18,6 @@
         <reference id="1075010451642646892" name="defaultMember" index="1H5jkz" />
         <child id="3348158742936976577" name="members" index="25R1y" />
       </concept>
-      <concept id="1224240836180" name="jetbrains.mps.lang.structure.structure.DeprecatedNodeAnnotation" flags="ig" index="asaX9">
-        <property id="1225118929411" name="build" index="YLPcu" />
-        <property id="1225118933224" name="comment" index="YLQ7P" />
-      </concept>
       <concept id="7862711839422615209" name="jetbrains.mps.lang.structure.structure.DocumentedNodeAnnotation" flags="ng" index="t5JxF">
         <property id="7862711839422615217" name="text" index="t5JxN" />
       </concept>
@@ -180,24 +176,6 @@
       <property role="IQ2nx" value="7267068243728800121" />
       <property role="TrG5h" value="isImportAll" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
-    <node concept="1TJgyi" id="6jpO12DYx_W" role="1TKVEl">
-      <property role="IQ2nx" value="7267068243728800124" />
-      <property role="TrG5h" value="isRecursive" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-      <node concept="asaX9" id="36QEctTrGg0" role="lGtFl">
-        <property role="YLPcu" value="language version 41" />
-        <property role="YLQ7P" value="Use SysMLv2RecursiveImportSuffix in importedName.segments" />
-      </node>
-    </node>
-    <node concept="1TJgyi" id="6jpO12DYx_Z" role="1TKVEl">
-      <property role="IQ2nx" value="7267068243728800127" />
-      <property role="TrG5h" value="isNamespace" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-      <node concept="asaX9" id="36QEctTrGfW" role="lGtFl">
-        <property role="YLPcu" value="language version 41" />
-        <property role="YLQ7P" value="Use SysMLv2NamespaceImportSuffix in importedName.segments" />
-      </node>
     </node>
     <node concept="PrWs8" id="fNDJb3A_y6" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
@@ -3909,18 +3887,6 @@
     </node>
     <node concept="PrWs8" id="6HQ1eJ8e4IH" role="PzmwI">
       <ref role="PrY4T" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="6HQ1eJc5Pnr">
-    <property role="EcuMT" value="7743382020098053595" />
-    <property role="TrG5h" value="SysMLv2SourceSuccession" />
-    <property role="34LRSv" value="then" />
-    <property role="R4oN_" value="'then' before an action: a succession from the preceding member to the next one (SysML 2.0 8.2.2.17.8 SourceSuccessionMember)." />
-    <property role="3GE5qa" value="deprecated" />
-    <ref role="1TJDcQ" node="7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
-    <node concept="asaX9" id="6L2zd1sLLx1" role="lGtFl">
-      <property role="YLPcu" value="2026-12-13" />
-      <property role="YLQ7P" value="Use ISysMLv2SupportSourceSuccession.withThen for a bare then prefix. Kept for compatibility with existing models." />
     </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJc5Pns">
