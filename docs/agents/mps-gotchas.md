@@ -11,6 +11,47 @@ for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md
 project's own) for open investigations.
 For MCP calls and repository workflows, see [MPS MCP recipes](mps-mcp-recipes.md). The dated observations below include failures seen on earlier builds.
 
+## Moving a reference *target* into another model in test code breaks the references to it (2026-12-24)
+
+A test fixture that parsed one model and then spread its nodes over three models with
+`parent.removeChild(node)` + `owner.addChild(link, node)` silently lost every reference that pointed
+*at* a moved node. The check then saw nothing (an empty result, no exception). A static reference
+records the target's model reference and node id, so it cannot find the node in its new model.
+References *from* a moved node keep working, because their targets did not move. Moving only
+reference sources (as `verifyExternalAbout` does) is safe. To move targets, record
+`(source, link, getTargetNode())` for every reference before the moves, and call
+`source.setReferenceTarget(link, target)` for each one afterwards (`MetadataFilterAssertions.referenceTargets` /
+`restoreReferences` in the importer smoke tests). `alter_nodes MOVE_NODE_TO_PARENT` has the same limit for
+incoming references and warns about it.
+
+## A repository-wide `FindUsagesFacade.findUsages` per node makes model checking crawl (2026-12-24)
+
+A behavior helper that called `FindUsagesFacade.findUsages(new ModulesScope(repository.getModules()), {node}, …)`
+once per candidate node (looking for metadata `about` references) took most of a 30 s+ model check:
+each call scans the usages index of the whole repository. Query once per *model* instead —
+`findModelUsages(scope, {model.getReference()}, consumer, monitor)` gives the models that import it —
+and index those models' contents yourself, caching which models have already been searched.
+The Set-returning `findUsages` / `findModelUsages` / `findInstances` overloads are deprecated; use the
+`Consumer` overloads. Related trap: on collections `map<K,V>` variables, Java `Map` calls
+(`containsKey`, `get`, `put`) give "not a strong subtype of java.util.Map"; use `m[k]` and null tests.
+
+## An ApplicationPlugin in a language's plugin aspect is silently never started without a StandalonePluginDescriptor (2026-12-24)
+
+An `ApplicationPluginDeclaration` (from `jetbrains.mps.lang.plugin.standalone`) placed in a
+*language's* `<lang>.plugin` aspect model generates only `<Name>_AppPluginPart`. Nothing registers
+that part. MPS loads a module's plugins by class name convention
+(`<module>.plugin.<ShortName>_ApplicationPlugin` / `_ProjectPlugin`, see
+`jetbrains.mps.plugins.ModulePluginContributor2`), and the aggregator class that lists the parts is
+generated only when the model also holds a `StandalonePluginDescriptor` root. Without that root the
+MAKE succeeds, no check complains, and `init`/`dispose` never run.
+
+* **Recipe.** Add one `StandalonePluginDescriptor` root (`needInitConfig` left false) to the plugin
+  aspect, MAKE, and confirm that `source_gen/.../plugin/<ShortName>_ApplicationPlugin.java` exists
+  and its `fillCustomParts` lists your part. `jmap -histo:live <mps pid> | grep <ShortName>_ApplicationPlugin`
+  then shows one live instance.
+* **Non-deprecated global repository** for such plugin code: `MPSCoreComponents.getInstance().getPlatform().findComponent(MPSModuleRepository.class)`.
+  `MPSModuleRepository.getInstance()` and `MPSCoreComponents.getModuleRepository()` are both deprecated.
+
 ## In-process test runs deadlock with concurrent MCP work and can freeze MPS (2026-12-23)
 
 `NodesTestCase` / `BTestCase` run configurations start through `JUnitInProcessRunStarter`, so the
@@ -219,6 +260,11 @@ from an absolute directory or a path macro, never from the process working direc
 (`withAdditionalDependencies`), so an `instanceof` check for your own scope class fails on the
 result. To keep a custom scope type, such as a name-indexed scope that later layers can query
 cheaply, walk the ancestors yourself and call `(node:ScopeProvider).getScope(kind, child)`.
+`ModelConstraints.getScope(reference)` adds one more layer, a `FilteringScope` for the reference's
+target concept. Do not iterate it to find nodes by name, because that lists the whole scope. A
+checking rule that ran once per reference took minutes on the SysML standard library this way
+(2026-12-24). Ask the unwrapped index for the named candidates, then filter them with the wrapped
+scope's `contains(node)`. `contains` keeps the concept filter and stays cheap.
 `parse_java` also has two related traps. On a parsed `SNode`, `obj.getParent()` becomes an
 `UnknownInstanceMethodCall`; fix it with `ResolvedUnknownNode_QuickFix`. A `SNodeTypeCastExpression`
 needs a `conceptArgument` child, because its `concept` reference is deprecated. The first timed

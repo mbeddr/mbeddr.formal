@@ -1145,7 +1145,7 @@
             </node>
             <node concept="3clFbF" id="27xsFsUKX0l" role="3cqZAp">
               <node concept="2YIFZM" id="27xsFsUKX0I" role="3clFbG">
-                <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+                <ref role="1Pybhc" to="5wt7:6i6xKqJp1U0" resolve="SysMLv2MemberLookupCache" />
                 <ref role="37wK5l" to="5wt7:27xsFsUI8LV" resolve="shareLookups" />
                 <node concept="3clFbT" id="27xsFsUKX0J" role="37wK5m">
                   <property role="3clFbU" value="true" />
@@ -1157,7 +1157,7 @@
                 <node concept="3clFbS" id="27xsFsUKX0v" role="1wplMD">
                   <node concept="3clFbF" id="27xsFsUKX0w" role="3cqZAp">
                     <node concept="2YIFZM" id="27xsFsUKX0T" role="3clFbG">
-                      <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+                      <ref role="1Pybhc" to="5wt7:6i6xKqJp1U0" resolve="SysMLv2MemberLookupCache" />
                       <ref role="37wK5l" to="5wt7:27xsFsUI8LV" resolve="shareLookups" />
                       <node concept="3clFbT" id="27xsFsUKX0U" role="37wK5m" />
                     </node>
@@ -1350,7 +1350,7 @@
                       <node concept="3clFbS" id="27xsFsUXmC$" role="3clFbx">
                         <node concept="3clFbF" id="27xsFsUXmC_" role="3cqZAp">
                           <node concept="2YIFZM" id="27xsFsUXmF7" role="3clFbG">
-                            <ref role="1Pybhc" to="5wt7:6i6xKqGIKUC" resolve="SysMLv2NamespaceMembers" />
+                            <ref role="1Pybhc" to="5wt7:6i6xKqJp1U0" resolve="SysMLv2MemberLookupCache" />
                             <ref role="37wK5l" to="5wt7:27xsFsUI8LV" resolve="shareLookups" />
                             <node concept="3clFbT" id="27xsFsUXmF8" role="37wK5m">
                               <property role="3clFbU" value="true" />
