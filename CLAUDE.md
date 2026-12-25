@@ -98,4 +98,6 @@ the project file and follow it"). Edit behavior in the project file, never in th
 the SysML v2 base language `com.symo.sysmlv2.baselan` against the OMG standard (meta-model,
 scoping/constraints, editors). Invoke explicitly. Generic cross-project agents (e.g. `repo-hygienist`,
 `mps-smodel-idiom-reviewer` — reviews model code for low-level Java API / magic constants where
-smodel and collections constructs exist) stay fully in the root file.
+smodel and collections constructs exist; `mps-editor-qa-reviewer` — reviews editor aspects for
+consistency across related concepts, explicitness of every feature, consistent completion /
+deletion / transforms, and punctuation/parenthesis layout) stay fully in the root file.
