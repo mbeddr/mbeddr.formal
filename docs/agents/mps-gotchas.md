@@ -10,6 +10,47 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Narrowing bare `node<>` signatures: untyped collection types are the hidden blocker (2026-12-25)
+
+When you infer a concrete `node<C>` for a bare `node<>` parameter or return from its callers'
+argument types, most entries stay blocked. The cause is usually not the parameter itself: the
+argument comes from a `foreach` variable over an untyped `nlist<>` / `sequence<node<>>` /
+`set<node<>>`, from `.parent`, or from a chain of other bare helpers. An inventory that counts
+only `SNodeType` directly under a parameter, local or method misses these collection element
+types completely. In `com.symo.sysmlv2.baselan` there were 209 bare collection types in
+parameter or return position next to the 402 bare `node<>` ones.
+
+- Type the collection at its source first, from the child link's target concept. Example:
+  `nlist<> filters = imp:SysMLv2Import.filters` becomes `nlist<ISysMLv2Expression>`. The
+  `foreach` variables, the helpers they feed and those helpers' callees can then be narrowed in
+  waves.
+- A dependency cluster whose concrete argument types have only `BaseConcept` in common has no
+  answer without a common element interface. Do not force `node<BaseConcept>` there.
+- No superfluous-cast hint appears for `x:C` after `x` became `node<C>`. Find these casts with a
+  console scan (operand type == cast concept) and remove them by hand.
+
+## Console Java through `parse_java_and_insert`: names, overloads, `#project` (2026-12-25)
+
+Analysis or bulk-edit code written as Java and inserted with `mps_mcp_parse_java_and_insert`
+(`insert.mode:"console"`, `featureKind:"STATEMENTS"`) needs these workarounds:
+
+- Short names that more than one imported model declares (`SNode`, `SModel`, `SReference`)
+  stay unresolved. Write them fully qualified (`org.jetbrains.mps.openapi.model.SNode`).
+- `java.nio.file.Paths.get("...")` binds to the wrong overload. Use
+  `new java.io.File("...").toPath()`.
+- The parser has no syntax for console `#project`. Write a placeholder variable (`PROJX`) and replace
+  it with one `update_node SET CHILD`: a `DotExpression` with operand
+  `jetbrains.mps.console.base.structure.ProjectExpression` and an `InstanceMethodCallOperation` on
+  `~Project.getRepository()`.
+- `parameters` must be inline JSON; a file path is rejected. For large inputs, let the Java
+  read a scratch file. Write results to a scratch file too: a bare expression statement is a syntax
+  error, and printing is limited.
+- `jetbrains.mps.typesystem.inference.TypeChecker.getInstance().getTypeOf(node)` works in the console
+  (deprecation warning only). It gives each call argument's inferred type (`node<X>`, `node<>`,
+  `SNode`, `nulltype`), which is enough to infer parameter types across the whole project in one run.
+- After the first run, re-run the command with `recall_console_command` on its history entry.
+  The `CommandHolder` reference stays valid across later commands.
+
 ## Retyping `SNode` to `node<C>`: Java `SNode` methods on the receiver stop resolving (2026-12-25)
 
 After a parameter, local or return type changes from `SNode` to `node<C>` (also `node<BaseConcept>`),
