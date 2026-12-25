@@ -866,10 +866,9 @@
             <node concept="3fqX7Q" id="3Igz0sRZJcN" role="3uHU7w">
               <node concept="2OqwBi" id="3Igz0sRZJcO" role="3fr31v">
                 <node concept="2DD5aU" id="3Igz0sRZJcP" role="2Oq$k0" />
-                <node concept="liA8E" id="3Igz0sRZJcQ" role="2OqNvi">
-                  <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-                  <node concept="35c_gC" id="3Igz0sRZJcR" role="37wK5m">
-                    <ref role="35c_gD" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
+                <node concept="2Zo12i" id="7Sln6HfYnRj" role="2OqNvi">
+                  <node concept="chp4Y" id="7Sln6HfYnRk" role="2Zo12j">
+                    <ref role="cht4Q" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
                   </node>
                 </node>
               </node>
@@ -944,10 +943,9 @@
             <node concept="3fqX7Q" id="3Igz0sRZJdK" role="3uHU7w">
               <node concept="2OqwBi" id="3Igz0sRZJdL" role="3fr31v">
                 <node concept="2DD5aU" id="3Igz0sRZJdM" role="2Oq$k0" />
-                <node concept="liA8E" id="3Igz0sRZJdN" role="2OqNvi">
-                  <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-                  <node concept="35c_gC" id="3Igz0sRZJdO" role="37wK5m">
-                    <ref role="35c_gD" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
+                <node concept="2Zo12i" id="7Sln6HfYnS4" role="2OqNvi">
+                  <node concept="chp4Y" id="7Sln6HfYnS5" role="2Zo12j">
+                    <ref role="cht4Q" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
                   </node>
                 </node>
               </node>
@@ -2336,29 +2334,26 @@
             <node concept="22lmx$" id="ghNkf8886J" role="3uHU7B">
               <node concept="2OqwBi" id="ghNkf8886K" role="3uHU7B">
                 <node concept="2DD5aU" id="ghNkf8886L" role="2Oq$k0" />
-                <node concept="liA8E" id="ghNkf8886M" role="2OqNvi">
-                  <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-                  <node concept="35c_gC" id="ghNkf8886N" role="37wK5m">
-                    <ref role="35c_gD" to="5rf1:7PctyxXA185" resolve="ISysMLv2AnnotationContent" />
+                <node concept="2Zo12i" id="7Sln6HfYnS9" role="2OqNvi">
+                  <node concept="chp4Y" id="7Sln6HfYnSa" role="2Zo12j">
+                    <ref role="cht4Q" to="5rf1:7PctyxXA185" resolve="ISysMLv2AnnotationContent" />
                   </node>
                 </node>
               </node>
               <node concept="2OqwBi" id="ghNkf8886O" role="3uHU7w">
                 <node concept="2DD5aU" id="ghNkf8886P" role="2Oq$k0" />
-                <node concept="liA8E" id="ghNkf8886Q" role="2OqNvi">
-                  <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-                  <node concept="35c_gC" id="ghNkf8886R" role="37wK5m">
-                    <ref role="35c_gD" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumerationUsage" />
+                <node concept="2Zo12i" id="7Sln6HfYnSU" role="2OqNvi">
+                  <node concept="chp4Y" id="7Sln6HfYnSV" role="2Zo12j">
+                    <ref role="cht4Q" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumerationUsage" />
                   </node>
                 </node>
               </node>
             </node>
             <node concept="2OqwBi" id="ghNkf8886S" role="3uHU7w">
               <node concept="2DD5aU" id="ghNkf8886T" role="2Oq$k0" />
-              <node concept="liA8E" id="ghNkf8886U" role="2OqNvi">
-                <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-                <node concept="35c_gC" id="ghNkf8886V" role="37wK5m">
-                  <ref role="35c_gD" to="5rf1:3DMRBeFsYdF" resolve="SysMLv2EmptyLine" />
+              <node concept="2Zo12i" id="7Sln6HfYnSZ" role="2OqNvi">
+                <node concept="chp4Y" id="7Sln6HfYnT0" role="2Zo12j">
+                  <ref role="cht4Q" to="5rf1:3DMRBeFsYdF" resolve="SysMLv2EmptyLine" />
                 </node>
               </node>
             </node>

@@ -13237,16 +13237,11 @@
         <node concept="3vwNmj" id="5yvYm08IED0" role="3cqZAp">
           <node concept="2OqwBi" id="2XaKQ3Tgbxi" role="3vwVQn">
             <node concept="2OqwBi" id="2XaKQ3Tgbxj" role="2Oq$k0">
-              <node concept="1PxgMI" id="2XaKQ3Tgbxk" role="2Oq$k0">
-                <node concept="2YIFZM" id="2XaKQ3Tgbxl" role="1m5AlR">
-                  <ref role="1Pybhc" to="5wt7:6i6xKqA3ZtY" resolve="TransitionEndpoints" />
-                  <ref role="37wK5l" to="5wt7:6i6xKqA3ZuU" resolve="sourceReference" />
-                  <node concept="37vLTw" id="2XaKQ3Tgbxm" role="37wK5m">
-                    <ref role="3cqZAo" node="6i6xKqAHzex" resolve="transition" />
-                  </node>
-                </node>
-                <node concept="chp4Y" id="2XaKQ3Tgbxn" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:7ij$Nezl5Dh" resolve="SysMLv2ChainEnd" />
+              <node concept="2YIFZM" id="2XaKQ3Tgbxl" role="2Oq$k0">
+                <ref role="1Pybhc" to="5wt7:6i6xKqA3ZtY" resolve="TransitionEndpoints" />
+                <ref role="37wK5l" to="5wt7:6i6xKqA3ZuU" resolve="sourceReference" />
+                <node concept="37vLTw" id="2XaKQ3Tgbxm" role="37wK5m">
+                  <ref role="3cqZAo" node="6i6xKqAHzex" resolve="transition" />
                 </node>
               </node>
               <node concept="3TrEf2" id="2XaKQ3Tgbxo" role="2OqNvi">
@@ -13268,16 +13263,11 @@
         <node concept="3vwNmj" id="5yvYm08IED3" role="3cqZAp">
           <node concept="2OqwBi" id="2XaKQ3Tgbyd" role="3vwVQn">
             <node concept="2OqwBi" id="2XaKQ3Tgbye" role="2Oq$k0">
-              <node concept="1PxgMI" id="2XaKQ3Tgbyf" role="2Oq$k0">
-                <node concept="2YIFZM" id="2XaKQ3Tgbyg" role="1m5AlR">
-                  <ref role="1Pybhc" to="5wt7:6i6xKqA3ZtY" resolve="TransitionEndpoints" />
-                  <ref role="37wK5l" to="5wt7:6i6xKqA3Zv2" resolve="targetReference" />
-                  <node concept="37vLTw" id="2XaKQ3Tgbyh" role="37wK5m">
-                    <ref role="3cqZAo" node="6i6xKqAHzex" resolve="transition" />
-                  </node>
-                </node>
-                <node concept="chp4Y" id="2XaKQ3Tgbyi" role="3oSUPX">
-                  <ref role="cht4Q" to="5rf1:BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
+              <node concept="2YIFZM" id="2XaKQ3Tgbyg" role="2Oq$k0">
+                <ref role="1Pybhc" to="5wt7:6i6xKqA3ZtY" resolve="TransitionEndpoints" />
+                <ref role="37wK5l" to="5wt7:6i6xKqA3Zv2" resolve="targetReference" />
+                <node concept="37vLTw" id="2XaKQ3Tgbyh" role="37wK5m">
+                  <ref role="3cqZAo" node="6i6xKqAHzex" resolve="transition" />
                 </node>
               </node>
               <node concept="3TrEf2" id="2XaKQ3Tgbyj" role="2OqNvi">

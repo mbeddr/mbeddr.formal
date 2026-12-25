@@ -43,6 +43,9 @@
       <concept id="1081236700937" name="jetbrains.mps.baseLanguage.structure.StaticMethodCall" flags="nn" index="2YIFZM">
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
       </concept>
+      <concept id="1070533707846" name="jetbrains.mps.baseLanguage.structure.StaticFieldReference" flags="nn" index="10M0yZ">
+        <reference id="1144433057691" name="classifier" index="1PxDUh" />
+      </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
         <child id="1068431790190" name="initializer" index="33vP2m" />
@@ -221,8 +224,9 @@
     <node concept="9MYSb" id="5PDtixSTNj9" role="33IsuW">
       <node concept="3clFbS" id="5PDtixSTNjb" role="2VODD2">
         <node concept="3cpWs6" id="5PDtixSTNjc" role="3cqZAp">
-          <node concept="Xl_RD" id="5PDtixSTNjd" role="3cqZAk">
-            <property role="Xl_RC" value="sysml" />
+          <node concept="10M0yZ" id="7Sln6HfYonu" role="3cqZAk">
+            <ref role="1PxDUh" to="5wt7:7Sln6HfYnTK" resolve="SysMLv2FileFormat" />
+            <ref role="3cqZAo" to="5wt7:7Sln6HfYnTM" resolve="FILE_EXTENSION" />
           </node>
         </node>
       </node>

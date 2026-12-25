@@ -35,6 +35,8 @@
     <import index="3fr7" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:org.jetbrains.mps.openapi.ui.persistence(MPS.Platform/)" />
     <import index="alof" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.ide.project(MPS.Platform/)" />
     <import index="4nm9" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.project(MPS.IDEA/)" />
+    <import index="5wt7" ref="r:340302a6-5c40-4ce4-b492-437d8a67da64(com.symo.sysmlv2.baselan.behavior)" />
+    <import index="5rf1" ref="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -233,6 +235,11 @@
         <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
       </concept>
     </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
+        <reference id="1138405853777" name="concept" index="ehGHo" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
@@ -320,8 +327,9 @@
       <node concept="3uibUv" id="5GrCtd8nUvb" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5GrCtd8nUvc" role="33vP2m">
-        <property role="Xl_RC" value=".sysml" />
+      <node concept="10M0yZ" id="7Sln6HfYooh" role="33vP2m">
+        <ref role="1PxDUh" to="5wt7:7Sln6HfYnTK" resolve="SysMLv2FileFormat" />
+        <ref role="3cqZAo" to="5wt7:7Sln6HfYnTT" resolve="FILE_SUFFIX" />
       </node>
       <node concept="3Tm1VV" id="5GrCtd8nUvd" role="1B3o_S" />
     </node>
@@ -1664,8 +1672,8 @@
             <node concept="3cpWs8" id="5GrCtd8o8Bo" role="3cqZAp">
               <node concept="3cpWsn" id="5GrCtd8o8Bn" role="3cpWs9">
                 <property role="TrG5h" value="root" />
-                <node concept="3uibUv" id="5GrCtd8o8Bp" role="1tU5fm">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                <node concept="3Tqbb2" id="7Sln6HhtPQm" role="1tU5fm">
+                  <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
                 </node>
                 <node concept="2YIFZM" id="5GrCtd8o8Em" role="33vP2m">
                   <ref role="1Pybhc" to="uj5z:5PDtixSTyh2" resolve="SysMLv2Importer" />

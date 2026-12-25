@@ -2013,7 +2013,9 @@
         </node>
         <node concept="37vLTG" id="6L2zd1tpQ7G" role="3clF46">
           <property role="TrG5h" value="member" />
-          <node concept="3Tqbb2" id="6L2zd1tpQ7H" role="1tU5fm" />
+          <node concept="3Tqbb2" id="7Sln6HhtPQn" role="1tU5fm">
+            <ref role="ehGHo" to="5rf1:3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+          </node>
         </node>
         <node concept="3clFbS" id="6L2zd1tpQ7I" role="3clF47">
           <node concept="3clFbF" id="6L2zd1tpQ7J" role="3cqZAp">
@@ -6933,8 +6935,8 @@
       <property role="TrG5h" value="phantom" />
       <node concept="37vLTG" id="2WI4P5itkDD" role="3clF46">
         <property role="TrG5h" value="element" />
-        <node concept="3uibUv" id="2WI4P5itkDE" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        <node concept="3Tqbb2" id="7Sln6HhtPQo" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
         </node>
       </node>
       <node concept="3clFbS" id="2WI4P5itkDF" role="3clF47">
@@ -9132,7 +9134,9 @@
       <property role="TrG5h" value="inExpression" />
       <node concept="37vLTG" id="2WI4P5i_JTv" role="3clF46">
         <property role="TrG5h" value="name" />
-        <node concept="3Tqbb2" id="55GK_rctvbX" role="1tU5fm" />
+        <node concept="3Tqbb2" id="7Sln6HhtPQp" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+        </node>
       </node>
       <node concept="37vLTG" id="2WI4P5i_JTx" role="3clF46">
         <property role="TrG5h" value="namespace" />
@@ -9306,8 +9310,8 @@
       <property role="TrG5h" value="release" />
       <node concept="37vLTG" id="2WI4P5i_JUa" role="3clF46">
         <property role="TrG5h" value="name" />
-        <node concept="3uibUv" id="2WI4P5i_JUb" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        <node concept="3Tqbb2" id="7Sln6HhtPQq" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
         </node>
       </node>
       <node concept="3clFbS" id="55GK_rcs3nV" role="3clF47">
@@ -9652,8 +9656,8 @@
       <property role="TrG5h" value="nearest" />
       <node concept="37vLTG" id="27_WM9Jy1HK" role="3clF46">
         <property role="TrG5h" value="name" />
-        <node concept="3uibUv" id="27_WM9Jy1HL" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        <node concept="3Tqbb2" id="7Sln6HhtPQr" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
         </node>
       </node>
       <node concept="37vLTG" id="27_WM9Jy1HM" role="3clF46">
@@ -10284,7 +10288,9 @@
       <property role="TrG5h" value="inImport" />
       <node concept="37vLTG" id="27_WM9JyVAo" role="3clF46">
         <property role="TrG5h" value="name" />
-        <node concept="3Tqbb2" id="55GK_rctvbY" role="1tU5fm" />
+        <node concept="3Tqbb2" id="7Sln6HhtPQs" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
+        </node>
       </node>
       <node concept="37vLTG" id="27_WM9JyVAq" role="3clF46">
         <property role="TrG5h" value="namespace" />
