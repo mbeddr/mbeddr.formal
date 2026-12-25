@@ -6761,8 +6761,8 @@
         <node concept="3cpWs8" id="61dxE2knBMl" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2knBMk" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2knBMm" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx$Y" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2knCbe" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2knBLJ" resolve="PerformActionRef" />
@@ -6895,8 +6895,8 @@
         <node concept="3cpWs8" id="61dxE2knCbP" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2knCbO" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2knCbQ" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx$Z" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2knCU5" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2knBLM" resolve="ExhibitStateRef" />
@@ -7029,8 +7029,8 @@
         <node concept="3cpWs8" id="61dxE2knCUG" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2knCUF" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2knCUH" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_1" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2knDXp" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2knBLP" resolve="IncludeUseCaseRef" />
@@ -7163,8 +7163,8 @@
         <node concept="3cpWs8" id="61dxE2knDY0" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2knDXZ" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2knDY1" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_2" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2knFk$" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2knBLS" resolve="SatisfyRequirementRef" />
@@ -7297,8 +7297,8 @@
         <node concept="3cpWs8" id="61dxE2knFlb" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2knFla" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2knFlc" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_0" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2knGZO" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2knBLW" resolve="RequirementConstraintRef" />
@@ -7431,8 +7431,8 @@
         <node concept="3cpWs8" id="61dxE2knH0r" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2knH0q" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2knH0s" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_3" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2knIZr" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2knBLZ" resolve="FramedConcernRef" />
@@ -7565,8 +7565,8 @@
         <node concept="3cpWs8" id="61dxE2knJ02" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2knJ01" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2knJ03" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_4" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2knLib" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2knBM4" resolve="RequirementVerificationRef" />
@@ -8895,8 +8895,8 @@
         <node concept="3cpWs8" id="61dxE2nWI4A" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2nWI4_" role="3cpWs9">
             <property role="TrG5h" value="transition" />
-            <node concept="3uibUv" id="61dxE2nWI4B" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_5" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
             </node>
             <node concept="3xONca" id="61dxE2nWJ5m" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2nWI47" resolve="transition" />
@@ -9087,8 +9087,8 @@
         <node concept="3cpWs8" id="61dxE2nWJ8U" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2nWJ8T" role="3cpWs9">
             <property role="TrG5h" value="ref" />
-            <node concept="3uibUv" id="61dxE2nWJ8V" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_6" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1GUTkSkmQBx" resolve="SysMLv2QualifiedUsageRef" />
             </node>
             <node concept="3xONca" id="61dxE2nWK7i" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2nWI44" resolve="performed" />
@@ -9109,8 +9109,8 @@
         <node concept="3cpWs8" id="61dxE2nWJ92" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2nWJ91" role="3cpWs9">
             <property role="TrG5h" value="action" />
-            <node concept="3uibUv" id="61dxE2nWJ93" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_8" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:7ij$NeFzM09" resolve="SysMLv2PerformActionUsage" />
             </node>
             <node concept="3xONca" id="61dxE2nWK7k" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2nWI45" resolve="effectAction" />
@@ -9252,8 +9252,8 @@
         <node concept="3cpWs8" id="61dxE2nWK88" role="3cqZAp">
           <node concept="3cpWsn" id="61dxE2nWK87" role="3cpWs9">
             <property role="TrG5h" value="member" />
-            <node concept="3uibUv" id="61dxE2nWK89" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+            <node concept="3Tqbb2" id="7Sln6Hpbx_7" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:61dxE2mSMWw" resolve="SysMLv2TransitionEffectMembership" />
             </node>
             <node concept="3xONca" id="61dxE2nWLcb" role="33vP2m">
               <ref role="3xOPvv" node="61dxE2nWI4k" resolve="inlineMember" />
@@ -32875,8 +32875,8 @@
               <node concept="1pGfFk" id="1xZ6N0bpR_T" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashSet.&lt;init&gt;()" resolve="HashSet" />
-                <node concept="3uibUv" id="1xZ6N0bpR_U" role="1pMfVU">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                <node concept="3Tqbb2" id="7Sln6HpdykA" role="1pMfVU">
+                  <ref role="ehGHo" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
                 </node>
               </node>
             </node>
@@ -32902,8 +32902,8 @@
               <node concept="1pGfFk" id="1xZ6N0bpUF0" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashSet.&lt;init&gt;()" resolve="HashSet" />
-                <node concept="3uibUv" id="1xZ6N0bpUF1" role="1pMfVU">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                <node concept="3Tqbb2" id="7Sln6HpdykB" role="1pMfVU">
+                  <ref role="ehGHo" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
                 </node>
               </node>
             </node>
@@ -36734,8 +36734,8 @@
               <node concept="1pGfFk" id="VFfRM2T0TJ" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashSet.&lt;init&gt;()" resolve="HashSet" />
-                <node concept="3uibUv" id="VFfRM2T0TK" role="1pMfVU">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                <node concept="3Tqbb2" id="7Sln6HpdykC" role="1pMfVU">
+                  <ref role="ehGHo" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
                 </node>
               </node>
             </node>
@@ -36761,8 +36761,8 @@
               <node concept="1pGfFk" id="VFfRM2T3tF" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashSet.&lt;init&gt;()" resolve="HashSet" />
-                <node concept="3uibUv" id="VFfRM2T3tG" role="1pMfVU">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                <node concept="3Tqbb2" id="7Sln6HpdykD" role="1pMfVU">
+                  <ref role="ehGHo" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
                 </node>
               </node>
             </node>
@@ -36788,8 +36788,8 @@
               <node concept="1pGfFk" id="VFfRM2T69B" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashSet.&lt;init&gt;()" resolve="HashSet" />
-                <node concept="3uibUv" id="VFfRM2T69C" role="1pMfVU">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                <node concept="3Tqbb2" id="7Sln6HpdykE" role="1pMfVU">
+                  <ref role="ehGHo" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
                 </node>
               </node>
             </node>
@@ -36815,8 +36815,8 @@
               <node concept="1pGfFk" id="VFfRM2T8Xz" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashSet.&lt;init&gt;()" resolve="HashSet" />
-                <node concept="3uibUv" id="VFfRM2T8X$" role="1pMfVU">
-                  <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+                <node concept="3Tqbb2" id="7Sln6HpdykF" role="1pMfVU">
+                  <ref role="ehGHo" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
                 </node>
               </node>
             </node>

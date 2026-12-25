@@ -329,6 +329,9 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="PrWs8" id="7Sln6Ho3Cgs" role="PzmwI">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="25R3W" id="6coPuU2TfQO">
     <property role="3F6X1D" value="7140692429570899380" />
@@ -494,6 +497,9 @@
     <property role="TrG5h" value="ISysMLv2StructuralUsage" />
     <property role="R4oN_" value="structural body element (part, port, binding, connection, flow, interface usage): may be owned by part, port and item definitions, part and port usages, packages and files" />
     <property role="3GE5qa" value="part.base" />
+    <node concept="PrWs8" id="7Sln6Ho3Ccw" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6coPuU3buuw">
     <property role="EcuMT" value="7140692429575677856" />
@@ -530,6 +536,9 @@
     <property role="TrG5h" value="ISysMLv2Namespace" />
     <node concept="PrWs8" id="4N4m7hrYNgO" role="PrDN$">
       <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3Ca0" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="PlHQZ" id="4N4m7hrYNgR">
@@ -740,6 +749,9 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3Ca4" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="1TIwiD" id="BOR0Mn7r_z">
@@ -965,6 +977,9 @@
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
     </node>
+    <node concept="PrWs8" id="7Sln6Ho3C8k" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeI$44h">
     <property role="EcuMT" value="4376090928978346257" />
@@ -1063,6 +1078,9 @@
       <property role="TrG5h" value="isIndividual" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="PrWs8" id="7Sln6Ho3CeS" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6ohPCO08Ffu">
     <property role="EcuMT" value="7354895567553737694" />
@@ -1118,6 +1136,9 @@
       <property role="IQ2nx" value="4527860999823451881" />
       <property role="TrG5h" value="visibility" />
       <ref role="AX2Wp" node="6jpO12DyoSb" resolve="SysMLv2VisibilityKind" />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3C9g" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="1TIwiD" id="fNDJb6KWCy">
@@ -2022,18 +2043,27 @@
     <property role="TrG5h" value="ISysMLv2StructuralUsageOwner" />
     <property role="R4oN_" value="element that may own structural usages (part, port, binding, connection, flow, interface usages)" />
     <property role="3GE5qa" value="part.base" />
+    <node concept="PrWs8" id="7Sln6Ho3Cdg" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="PlHQZ" id="4QEfSMD6mkv">
     <property role="EcuMT" value="5596355360326247711" />
     <property role="TrG5h" value="ISysMLv2SubjectOwner" />
     <property role="R4oN_" value="element that may own a subject or actor usage (case and requirement definitions and usages)" />
     <property role="3GE5qa" value="behavior" />
+    <node concept="PrWs8" id="7Sln6Ho3Ce0" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="PlHQZ" id="4QEfSMD6mkw">
     <property role="EcuMT" value="5596355360326247712" />
     <property role="TrG5h" value="ISysMLv2ReturnOwner" />
     <property role="R4oN_" value="element that may own a return parameter or return attribute usage (calculation and case definitions, case usages)" />
     <property role="3GE5qa" value="behavior" />
+    <node concept="PrWs8" id="7Sln6Ho3CaS" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7vLXn5hwLPb">
     <property role="EcuMT" value="8642959026948349259" />
@@ -2187,6 +2217,9 @@
     <property role="TrG5h" value="ISysMLv2SemanticExpression" />
     <property role="R4oN_" value="Semantic expression category; independent of eligibility in textual expression slots." />
     <property role="3GE5qa" value="base" />
+    <node concept="PrWs8" id="7Sln6Ho3CbC" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="PlHQZ" id="34Y23q90Hla">
     <property role="EcuMT" value="3548282586734449994" />
@@ -2310,6 +2343,9 @@
     <property role="TrG5h" value="ISysMLv2SemanticPredicate" />
     <property role="R4oN_" value="Semantic predicate classification; independent of concrete textual syntax." />
     <property role="3GE5qa" value="base" />
+    <node concept="PrWs8" id="7Sln6Ho3CbG" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="PlHQZ" id="3Igz0sRBrH9">
     <property role="EcuMT" value="4292084407509826377" />
@@ -2348,6 +2384,9 @@
     <property role="TrG5h" value="ISysMLv2FeatureMembership" />
     <property role="R4oN_" value="Semantic projection of a feature membership carried by a usage syntax node." />
     <property role="3GE5qa" value="membership" />
+    <node concept="PrWs8" id="7Sln6Ho3C98" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="PlHQZ" id="1AVz0_cCfqk">
     <property role="EcuMT" value="1854229643161302676" />
@@ -2542,6 +2581,9 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="7O9Ql6Cf9IB" resolve="SysMLv2FeatureChainEnd" />
     </node>
+    <node concept="PrWs8" id="7Sln6Ho3Cgw" role="PzmwI">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6i6xKq_EIhj">
     <property role="EcuMT" value="7243625513291015251" />
@@ -2565,6 +2607,9 @@
     <property role="TrG5h" value="ISysMLv2SemanticSuccession" />
     <property role="R4oN_" value="Semantic succession classification, shared by a succession usage and an owned transition succession." />
     <property role="3GE5qa" value="connection" />
+    <node concept="PrWs8" id="7Sln6Ho3Ccs" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="1GUTkSj3JOu">
     <property role="EcuMT" value="1962132711163231518" />
@@ -3044,6 +3089,9 @@
     <property role="TrG5h" value="ISysMLv2InvocableCalculation" />
     <property role="R4oN_" value="A calculation definition or usage that an invocation expression may name (KerML InvocationExpression instantiates a Function; SysML adds calculation usages)." />
     <property role="3GE5qa" value="expressions" />
+    <node concept="PrWs8" id="7Sln6Ho3C9c" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5GrCtd94rIn">
     <property role="EcuMT" value="6565018810658700183" />
@@ -3217,6 +3265,9 @@
     </node>
     <node concept="PrWs8" id="7Ay_afo3Vj4" role="PzmwI">
       <ref role="PrY4T" node="1GUTkSkmQBy" resolve="ISysMLv2FeatureRef" />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3CfC" role="PzmwI">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="1TIwiD" id="53JXwH$fL9k">
@@ -3581,6 +3632,9 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="PrWs8" id="7Sln6Ho3CfG" role="PzmwI">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="PlHQZ" id="3aEYHD7zB6r">
     <property role="EcuMT" value="3651006263347540379" />
@@ -3589,6 +3643,9 @@
     <property role="3GE5qa" value="membership" />
     <node concept="t5JxF" id="3aEYHD7zB6s" role="lGtFl">
       <property role="t5JxN" value="A syntax wrapper that carries a membership role (then, entry/do/exit, transition trigger/guard/effect, return) around exactly one owned member. Member access looks through it downward (member()) and upward (owningNamespace); see ADR 0047." />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3CeO" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="1TIwiD" id="3aEYHDlf4Cs">
@@ -3650,6 +3707,9 @@
       <property role="20kJfa" value="result" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3CaO" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="1TIwiD" id="36pb41zIyZf">
@@ -3732,6 +3792,9 @@
     <property role="3GE5qa" value="connection" />
     <node concept="PrWs8" id="swsL8wzPqc" role="PrDN$">
       <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3C7$" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="PlHQZ" id="swsL8wzPq9">
@@ -3845,6 +3908,9 @@
     <property role="TrG5h" value="ISysMLv2CrossFeature" />
     <property role="R4oN_" value="the owned cross feature of an end feature (KerML Feature::crossFeature): an OwnedCrossFeature on an end usage or an OwnedCrossMultiplicity on a connector end" />
     <property role="3GE5qa" value="base" />
+    <node concept="PrWs8" id="7Sln6Ho3C8o" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJ6sVyz">
     <property role="EcuMT" value="7743382020003444899" />
@@ -4007,6 +4073,9 @@
       <property role="IQ2nx" value="7683152174536561380" />
       <property role="TrG5h" value="withThen" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="7Sln6Ho3Ce4" role="PrDN$">
+      <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
   </node>
   <node concept="25R3W" id="2WI4P5iYxyl">
@@ -4214,6 +4283,12 @@
     <node concept="PrWs8" id="3sYIud8x8ut" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+  </node>
+  <node concept="PlHQZ" id="7Sln6Ho3C6O">
+    <property role="EcuMT" value="9085269439398445492" />
+    <property role="TrG5h" value="ISysMLv2Element" />
+    <property role="R4oN_" value="SysML v2 Element (KerML 7.2.2 / 8.3.2.1 Element): root metaclass of every model element; marker only, adds no features" />
+    <property role="3GE5qa" value="base" />
   </node>
 </model>
 
