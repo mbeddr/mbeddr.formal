@@ -58,7 +58,7 @@ This increment does not implement receiver calls, predicate/mapper bodies,
 The expression concepts model surface notation; they do not add the complete
 KerML operator-invocation metamodel. Standard-function exposure and signatures
 remain a separate decision, as described in the
-[collection assessment](../agents/collection-expression-support-assessment.md).
+collection assessment.
 
 ## Validation
 

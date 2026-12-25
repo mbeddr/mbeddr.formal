@@ -3,7 +3,7 @@
 * Status: accepted and implemented
 * Date: 2026-11-09
 
-Finding 4 in the [structure audit](../agents/metamodel-audit-sysmlv2.md) identified
+Finding 4 in the structure audit identified
 occurrence-only ancestry where SysML requires parts and connections. The semantic
 parents are now:
 

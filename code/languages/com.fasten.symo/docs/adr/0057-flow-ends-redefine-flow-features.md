@@ -2,7 +2,7 @@
 
 * Status: accepted
 * Date: 2026-12-06
-* Closes: audit item "Flow-end FlowFeature redefinitions" ([metamodel audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md))
+* Closes: audit item "Flow-end FlowFeature redefinitions" (metamodel audit)
 
 ## Context and Problem Statement
 

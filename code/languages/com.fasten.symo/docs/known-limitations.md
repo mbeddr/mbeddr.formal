@@ -1,0 +1,61 @@
+# Known limitations of the SysML v2 base language 1.0
+
+`com.symo.sysmlv2.baselan` follows the textual notation of SysML v2 (2.1 Beta 2). This page lists what
+1.0 does not support yet, or supports with a known gap. The import of the SysML v2 release corpus
+is covered separately in [sysmlv2-release-import-limitations.md](sysmlv2-release-import-limitations.md).
+
+## Scope
+
+- **Text-only conformance.** The target is the textual notation. Memberships and other relationships
+  are not reified as model elements, so API/XMI interchange is out of scope
+  ([ADR 0046](adr/0046-textual-notation-scope-memberships-not-reified.md)).
+- **No KerML.** KerML is not part of 1.0. The Systems Model Library check shows about 1,000 warnings
+  for names that live in KerML kernel elements; these names stay plain text.
+
+## Expressions
+
+- Expressions outside the supported subset are kept as uninterpreted text
+  (`SysMLv2PlainTextExpression`). This affects requirement constraints, guards, triggers and
+  calculations.
+- Because of that, every transition guard gets the warning "The guard result type or multiplicity
+  cannot yet be verified", even for a reference to a Boolean attribute.
+- Not supported yet: `()` as the null expression, `new` (constructor expressions), the operators
+  `xor`, `implies`, `===`, `!==`, `??`, `istype`, `hastype`, `as`, `meta`, `@@`, `all`, the
+  `X.metadata` access expression, and self reference.
+
+## Syntax not supported yet
+
+- Definitions and usages: `isSufficient`, a conjugated port definition as an element of its own,
+  `featured by`, disjoining, unioning, intersecting and differencing, standalone `specialization` /
+  `subclassification` declarations, `conjugates`, feature inverting, relationship bodies.
+- Actions and states: bodies on control nodes and on `first`/`then` items, member prefixes on
+  successions, transition parameter semantics, implicit library specializations beyond
+  [ADR 0020](adr/0020-implicit-library-specialization-for-actions.md), and the `abstract`/`variation`
+  prefixes on action nodes (accept, send, assign, if, loop, ...) and control nodes (fork, join,
+  merge, decide).
+- Views: view rendering membership is a flag on the rendering usage; view conditions and the
+  semantics of `exposedElement` are not modelled.
+- Metadata: SemanticMetadata (`baseType`). In metadata bodies, specializations on body entries,
+  `:=` and `default` values, and non-feature members (definitions, aliases, imports) are rejected.
+
+## Missing checks
+
+- States: no check that a parallel state has no transitions between its substates, and none for more
+  than one entry, do or exit action per state. Transitions are accepted only inside states, while the
+  standard also allows them in action definitions and usages.
+- Connections: connector-end multiplicity is not checked (`connect motors to singlePort`), and the
+  ends of a connection usage are not checked against its connection definition.
+- Calculation invocations: no check that the callee is an invocable calculation or that the number of
+  arguments matches its parameters.
+- Metadata bodies: no check for inherited features that the body cannot express.
+
+## Name resolution and editing
+
+- A self-referential qualified redefinition, such as `revolvedCurve::isClosed` inside
+  `revolvedCurve`, does not resolve.
+- The importer leaves resolvable qualified redefinition targets as text and imports `that` as plain
+  text. The shipped library is corrected; re-importing it brings both back.
+- Picking a short name from code completion does not set `useShortName`. Typed and imported short
+  names work.
+- The short form `render x;` is displayed as `render rendering ;` in the editor. The model, importer
+  and text generation are correct.

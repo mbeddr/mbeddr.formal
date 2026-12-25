@@ -1,7 +1,7 @@
 # 48. Plain keyword-form twins stay under abstract metaclass concepts
 
 * Status: accepted. Closes D7 of the
-  [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md) by decision; the action
+  2026-12-01 meta-model audit by decision; the action
   re-parent part of D7 is done.
 * Date: 2026-12-04
 
@@ -32,7 +32,7 @@ interfaces onto the base and onto every subconcept below it. The 2026-12-04 surv
   part, port and item body-content interfaces. Merging would give every action node a value slot. Accept,
   transition, send, assign, if, loop, the control nodes and terminate would get one, although their grammar has
   no value part. They would also become part and port body content. This contradicts
-  [repo ADR 0008](../../../../../docs/adr/0008-declare-shared-features-only-where-most-implementors-need-them.md)
+  the rule to declare shared features only where most implementors need them,
   and undoes the `ISysMLv2ValuedUsage` placement of audit D3.
 
 ## Decision Drivers

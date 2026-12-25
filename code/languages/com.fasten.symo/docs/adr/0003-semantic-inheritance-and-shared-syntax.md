@@ -5,7 +5,7 @@
 
 The action hierarchy must express SysML classification. Shared declaration and
 body syntax must not determine whether a construct is an action, constraint or
-part. See finding 1 in the [structure audit](../agents/metamodel-audit-sysmlv2.md).
+part. See finding 1 in the structure audit.
 
 `PlainActionDefinition` and `StateDefinition` now extend `ActionDefinition`.
 `PlainActionUsage`, `StateUsage` and `CalculationUsage` now extend `ActionUsage`.

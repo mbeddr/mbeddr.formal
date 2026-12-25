@@ -3,7 +3,7 @@
 * Status: accepted
 * Date: 2026-12-06
 * Closes: step A of audit item "D10 — Literals and multiplicity bounds are strings"
-  ([metamodel audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md)). Step B (multiplicity bounds
+  (metamodel audit). Step B (multiplicity bounds
   as expressions) follows separately.
 
 ## Context and Problem Statement

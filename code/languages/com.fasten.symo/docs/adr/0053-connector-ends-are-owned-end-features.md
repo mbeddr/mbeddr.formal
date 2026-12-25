@@ -1,7 +1,7 @@
 # 53. Connector ends are owned end features in one ordered list
 
 * Status: accepted, step 1 implemented (D4 of the
-  [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md)). The section "Editor and
+  2026-12-01 meta-model audit). The section "Editor and
   textgen" is amended by [ADR 0054](0054-binary-and-nary-connector-notation-are-separate-concepts.md).
 * Date: 2026-12-05
 

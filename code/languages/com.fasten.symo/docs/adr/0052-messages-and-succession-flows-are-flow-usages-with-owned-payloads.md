@@ -1,7 +1,7 @@
 # 52. Messages and succession flows are flow usages with owned payloads
 
 * Status: accepted. Closes D6 of the
-  [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md).
+  2026-12-01 meta-model audit.
 * Date: 2026-12-05
 
 ## Context and Problem Statement

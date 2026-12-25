@@ -31,9 +31,8 @@ its vocabulary, aggregates, invariants, or relationships.
 ## Ground rules (repo conventions — follow them)
 
 - Read `CLAUDE.md`, `code/languages/com.fasten.symo/docs/adr/` (esp. 0001 base-languages-mirror-
-  the-source-spec, 0003, 0007-0015), `docs/agents/metamodel-audit-sysmlv2.md`,
-  `docs/agents/editor-audit-sysmlv2.md`, `docs/agents/TODO.md`, and `docs/agents/mps-gotchas.md`
-  first. Prior audits and ADRs record *deliberate* deviations; don't re-report a documented,
+  the-source-spec, 0003, 0007-0015), `docs/known-limitations.md`, `docs/agents/TODO.md`, and
+  `docs/agents/mps-gotchas.md` first. The ADRs, the known limitations and the TODO record *deliberate* deviations; don't re-report a documented,
   justified deviation as a defect (but do flag one whose justification no longer holds).
 - **Conformance target is the textual notation** (ADR 0046). Rate deviations by their consequences
   for SysML v2 text and its semantics: representability, import, checking, regeneration and name
@@ -44,7 +43,8 @@ its vocabulary, aggregates, invariants, or relationships.
     doesn't cover.
   - Do flag a flattening whose consequences are visible in text.
   - If a finding only matters for interchange, mark it as such and score it low.
-  - Prior audit for comparison: `docs/agents/metamodel-audit-sysmlv2-2026-12-01-todo.md`.
+  - The open findings of the last audit (2026-12-01) are the "deviations from the spec metamodel"
+    section of `docs/agents/TODO.md`.
 - `*.baselan` languages mirror the spec; MPS-style conveniences belong in separate extension
   languages. A baselan feature that does not exist in the spec is a finding.
 - **Audit only `com.symo.sysmlv2.baselan`** (with its importer and Systems Model Library). There
@@ -112,5 +112,5 @@ location** (language, concept, aspect, root node), **severity** (wrong / missing
 undocumented deviation), a one-sentence defect statement, and a concrete recommended resolution
 (and whether it belongs in baselan or an extension). Separate a short "verified faithful"
 section so coverage is visible, and a "could not verify" section for anything you couldn't
-confirm. End with a one-line summary: scope audited, counts per aspect, compared with the last
-audit in `metamodel-audit-sysmlv2.md`/`editor-audit-sysmlv2.md` if applicable.
+confirm. End with a one-line summary: scope audited, counts per aspect, compared with the open
+findings in `docs/agents/TODO.md` if applicable.

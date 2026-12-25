@@ -3,7 +3,7 @@
 * Status: accepted, implemented. The interface, both projections, wrapper visibility, header
   members, the coverage guard, the `return` wrapper and the placement of wrapped usages are done.
   Tracked as D2 in the
-  [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md).
+  2026-12-01 meta-model audit.
 * Date: 2026-12-02
 
 ## Context and Problem Statement

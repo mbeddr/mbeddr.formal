@@ -3,7 +3,7 @@
 * Status: accepted and implemented
 * Date: 2026-11-10
 
-Finding 5 in the [structure audit](../agents/metamodel-audit-sysmlv2.md) concerns
+Finding 5 in the structure audit concerns
 references that resolve successfully but denote an incompatible classifier, and
 many-valued syntax roles whose semantic upper bound is one.
 

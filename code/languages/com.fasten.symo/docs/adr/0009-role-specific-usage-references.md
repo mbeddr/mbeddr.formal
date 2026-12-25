@@ -3,7 +3,7 @@
 * Status: implemented
 * Date: 2026-11-13
 
-Finding 7 in the [structure audit](../agents/metamodel-audit-sysmlv2.md) concerns
+Finding 7 in the structure audit concerns
 resolved UsageRefs whose targets have the wrong semantic kind, local references
 being scoped as inherited-feature references, and missing secondary ancestry.
 

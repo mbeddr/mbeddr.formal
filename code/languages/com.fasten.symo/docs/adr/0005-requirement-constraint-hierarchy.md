@@ -5,7 +5,7 @@
 
 Requirements must classify as constraints. Concerns and viewpoints must classify
 as requirements, and requirement satisfaction must expose assertion semantics.
-This addresses finding 3 in the [structure audit](../agents/metamodel-audit-sysmlv2.md),
+This addresses finding 3 in the structure audit,
 following [ADR 0003](0003-semantic-inheritance-and-shared-syntax.md).
 
 The superclass chains are now:

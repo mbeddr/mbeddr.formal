@@ -58,8 +58,9 @@ Chosen option: **faithful base language**.
   shortcut specialisations, project-specific checks) belong to separate extension languages that depend on the
   base language; they are not folded into it.
 * **Deviations are recorded.** If a deviation from the spec is unavoidable (missing prerequisite concepts,
-  tooling limits) it is recorded in `docs/agents/TODO.md` under the iteration that introduced it and in the list
-  below, with the intended resolution.
+  tooling limits) it is recorded in the list
+  below, with the intended resolution, and in `docs/known-limitations.md` (what users can run into) or
+  `docs/agents/TODO.md` (maintainer work).
 * **Checks** that the spec states as constraints (e.g. interface ends are ports, flow payload conformance) are
   implemented as scopes or checking rules in the base language, with tests.
 

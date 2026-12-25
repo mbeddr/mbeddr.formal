@@ -7,7 +7,7 @@ Status: accepted and implemented.
 The lifecycle tutorial needs to distinguish an individual aircraft from portions
 of its lifetime. Existing properties already represent the required modifiers,
 but generic occurrence import, editing, generation and portion-member lookup
-are incomplete. See the [assessment](../agents/individuals-and-temporal-portions-assessment.md).
+are incomplete.
 
 ## Decision
 

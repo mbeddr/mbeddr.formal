@@ -3,7 +3,7 @@
 * Status: accepted
 * Date: 2026-12-06
 * Closes: audit item "D5 — Shorthand successions and transitions are not Usages"
-  ([metamodel audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md))
+  (metamodel audit)
 * Supersedes: [ADR 0022](0022-guarded-successions-in-action-bodies.md),
   [ADR 0023](0023-nodes-declared-after-then-are-owned-members.md) and the target-succession half of
   [ADR 0021](0021-succession-shorthands-in-action-bodies.md). The initial-node part of ADR 0021 stays.

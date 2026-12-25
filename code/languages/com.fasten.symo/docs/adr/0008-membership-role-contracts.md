@@ -3,7 +3,7 @@
 * Status: accepted and implemented
 * Date: 2026-11-13
 
-Finding 6 in the [structure audit](../agents/metamodel-audit-sysmlv2.md) concerns
+Finding 6 in the structure audit concerns
 membership semantics being implicit in concrete usage syntax, and actors and
 stakeholders inheriting ReferenceUsage rather than PartUsage.
 

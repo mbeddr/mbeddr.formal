@@ -107,4 +107,3 @@ optional-enumeration diagnostics.
 * [KerML 1.0](https://www.omg.org/spec/KerML/1.0/PDF), 8.2.5.8.2 and
   8.3.4.8.2 / 8.3.4.8.18.
 * [Standard ControlFunctions source](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/ControlFunctions.kerml).
-* [Collection-expression assessment](../agents/collection-expression-support-assessment.md).

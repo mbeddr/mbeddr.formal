@@ -87,7 +87,7 @@ environment is introduced.
 
 The next control-function increment can reuse these bodies and provide the
 operation-specific signatures and collection-element input inference described
-in the [collection assessment](../agents/collection-expression-support-assessment.md).
+in the collection assessment.
 
 ## Validation
 

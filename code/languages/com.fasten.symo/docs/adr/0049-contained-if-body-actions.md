@@ -1,7 +1,7 @@
 # 49. Contained if body actions
 
 * Status: accepted. Closes D12 of the
-  [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md).
+  2026-12-01 meta-model audit.
 * Date: 2026-12-05
 
 ## Context and Problem Statement

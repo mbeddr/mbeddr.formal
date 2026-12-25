@@ -3,7 +3,7 @@
 * Status: accepted
 * Date: 2026-12-06
 * Closes: step B of audit item "D10 — Literals and multiplicity bounds are strings"
-  ([metamodel audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md)). Step A is
+  (metamodel audit). Step A is
   [ADR 0059](0059-literal-expressions-are-typed-subconcepts.md).
 
 ## Context and Problem Statement

@@ -6,7 +6,7 @@
 Case definitions and usages must classify as calculations. Specialized case usages
 must classify as cases so that subject, actor, objective and return members are
 accepted consistently. This addresses finding 2 in the
-[structure audit](../agents/metamodel-audit-sysmlv2.md) and follows
+structure audit and follows
 [ADR 0003](0003-semantic-inheritance-and-shared-syntax.md).
 
 The semantic superclass chains are now:

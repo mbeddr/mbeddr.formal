@@ -58,7 +58,7 @@ This increment does not provide an expression evaluator, a complete invocation
 type checker, inherited result-signature analysis, named argument bindings,
 predicate/mapper bodies, `select`, `collect` or reductions. The planned F4 lesson
 still needs the body-expression and control-function increment described in the
-[collection assessment](../agents/collection-expression-support-assessment.md).
+collection assessment.
 
 The standard signatures are based on the official
 [SequenceFunctions library](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/SequenceFunctions.kerml).

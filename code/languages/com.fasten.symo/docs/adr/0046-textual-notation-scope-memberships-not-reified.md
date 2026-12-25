@@ -1,7 +1,7 @@
 # 46. Textual notation is the conformance target; memberships and relationships are not reified
 
 * Status: accepted (the coverage guard below is not implemented yet; tracked as D1 in the
-  [2026-12-01 meta-model audit](../agents/metamodel-audit-sysmlv2-2026-12-01-todo.md))
+  2026-12-01 meta-model audit)
 * Date: 2026-12-01
 
 ## Context and Problem Statement
