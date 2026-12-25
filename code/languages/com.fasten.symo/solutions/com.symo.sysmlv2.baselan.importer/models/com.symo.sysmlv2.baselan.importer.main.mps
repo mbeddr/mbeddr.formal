@@ -24416,99 +24416,6 @@
       </node>
       <node concept="3Tm1VV" id="2JnY6EHHHl5" role="1B3o_S" />
     </node>
-    <node concept="2YIFZL" id="6jBzJlCqHKj" role="jymVt">
-      <property role="TrG5h" value="newReferenceMember" />
-      <node concept="37vLTG" id="6jBzJlCqHKk" role="3clF46">
-        <property role="TrG5h" value="kind" />
-        <node concept="17QB3L" id="7Sln6Hq0XFP" role="1tU5fm" />
-      </node>
-      <node concept="3clFbS" id="6jBzJlCqHKm" role="3clF47">
-        <node concept="3clFbJ" id="6jBzJlCqHKn" role="3cqZAp">
-          <node concept="2OqwBi" id="6jBzJlCqJ7u" role="3clFbw">
-            <node concept="Xl_RD" id="6jBzJlCqHKp" role="2Oq$k0">
-              <property role="Xl_RC" value="subject" />
-            </node>
-            <node concept="liA8E" id="6jBzJlCqJ7v" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-              <node concept="37vLTw" id="6jBzJlCqJ7w" role="37wK5m">
-                <ref role="3cqZAo" node="6jBzJlCqHKk" resolve="kind" />
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="6jBzJlCqHKs" role="3clFbx">
-            <node concept="3cpWs6" id="6jBzJlCqHKt" role="3cqZAp">
-              <node concept="2YIFZM" id="6jBzJlCqHKu" role="3cqZAk">
-                <ref role="37wK5l" node="6jBzJlCqHII" resolve="newSubjectUsage" />
-                <ref role="1Pybhc" node="2JnY6EHHHNP" resolve="SysMLv2ImportCases" />
-                <node concept="10Nm6u" id="6jBzJlCqHKv" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbJ" id="6jBzJlCqHKw" role="3cqZAp">
-          <node concept="2OqwBi" id="6jBzJlCqJ7J" role="3clFbw">
-            <node concept="Xl_RD" id="6jBzJlCqHKy" role="2Oq$k0">
-              <property role="Xl_RC" value="actor" />
-            </node>
-            <node concept="liA8E" id="6jBzJlCqJ7K" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-              <node concept="37vLTw" id="6jBzJlCqJ7L" role="37wK5m">
-                <ref role="3cqZAo" node="6jBzJlCqHKk" resolve="kind" />
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="6jBzJlCqHK_" role="3clFbx">
-            <node concept="3cpWs6" id="6jBzJlCqHKA" role="3cqZAp">
-              <node concept="2YIFZM" id="6jBzJlCqHKB" role="3cqZAk">
-                <ref role="37wK5l" node="6jBzJlCqHJg" resolve="newActorUsage" />
-                <ref role="1Pybhc" node="2JnY6EHHHNP" resolve="SysMLv2ImportCases" />
-                <node concept="10Nm6u" id="6jBzJlCqHKC" role="37wK5m" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbJ" id="3aEYHDlNjTy" role="3cqZAp">
-          <node concept="2OqwBi" id="3aEYHDlNjU5" role="3clFbw">
-            <node concept="Xl_RD" id="3aEYHDlNjT$" role="2Oq$k0">
-              <property role="Xl_RC" value="stakeholder" />
-            </node>
-            <node concept="liA8E" id="3aEYHDlNjU6" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-              <node concept="37vLTw" id="3aEYHDlNjU7" role="37wK5m">
-                <ref role="3cqZAo" node="6jBzJlCqHKk" resolve="kind" />
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="3aEYHDlNjTB" role="3clFbx">
-            <node concept="3cpWs6" id="3aEYHDlNjTC" role="3cqZAp">
-              <node concept="2YIFZM" id="3aEYHDlNjUa" role="3cqZAk">
-                <ref role="1Pybhc" node="2JnY6EHHHNP" resolve="SysMLv2ImportCases" />
-                <ref role="37wK5l" node="6_caVgn$Nvs" resolve="newStakeholderUsage" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="YS8fn" id="3aEYHDlNjTI" role="3cqZAp">
-          <node concept="2ShNRf" id="3aEYHDlNjUb" role="YScLw">
-            <node concept="1pGfFk" id="3aEYHDlNk6e" role="2ShVmc">
-              <ref role="37wK5l" to="wyt6:~IllegalArgumentException.&lt;init&gt;(java.lang.String)" resolve="IllegalArgumentException" />
-              <node concept="3cpWs3" id="3aEYHDlNk6f" role="37wK5m">
-                <node concept="Xl_RD" id="3aEYHDlNk6g" role="3uHU7B">
-                  <property role="Xl_RC" value="Unknown reference member kind: " />
-                </node>
-                <node concept="37vLTw" id="3aEYHDlNk6h" role="3uHU7w">
-                  <ref role="3cqZAo" node="6jBzJlCqHKk" resolve="kind" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tqbb2" id="7Sln6Hkfex2" role="3clF45">
-        <ref role="ehGHo" to="5rf1:6coPuU3buuw" resolve="SysMLv2Usage" />
-      </node>
-      <node concept="3Tm1VV" id="2JnY6EIaLkj" role="1B3o_S" />
-    </node>
     <node concept="2YIFZL" id="6jBzJlxBVUf" role="jymVt">
       <property role="TrG5h" value="newPlainOccurrenceUsage" />
       <property role="2Lvdk3" value="newPlainOccurrenceUsage" />
@@ -31363,15 +31270,10 @@
       <node concept="3Tm1VV" id="2JnY6EJ1TO7" role="1B3o_S" />
     </node>
     <node concept="3clFb_" id="5wFVtxtcgVk" role="jymVt">
-      <property role="TrG5h" value="buildReferenceMember" />
+      <property role="TrG5h" value="buildSubjectMember" />
       <property role="2Lvdk3" value="buildReturnParameter" />
       <node concept="3Tqbb2" id="7Sln6HgSiPh" role="3clF45">
-        <ref role="ehGHo" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-      </node>
-      <node concept="37vLTG" id="6jBzJlCHZ82" role="3clF46">
-        <property role="TrG5h" value="kind" />
-        <property role="2Lvdk3" value="name" />
-        <node concept="17QB3L" id="7Sln6Hq0XG2" role="1tU5fm" />
+        <ref role="ehGHo" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
       </node>
       <node concept="37vLTG" id="5wFVtxtcgVp" role="3clF46">
         <property role="TrG5h" value="refPrefix" />
@@ -31650,19 +31552,12 @@
             <property role="TrG5h" value="au" />
             <property role="2Lvdk3" value="au" />
             <node concept="3Tqbb2" id="6jBzJlDCIhE" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+              <ref role="ehGHo" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
             </node>
-            <node concept="1PxgMI" id="7Sln6HlarT9" role="33vP2m">
-              <node concept="2YIFZM" id="7Sln6HlarTa" role="1m5AlR">
-                <ref role="37wK5l" node="6jBzJlCqHKj" resolve="newReferenceMember" />
-                <ref role="1Pybhc" node="2JnY6EHHHkO" resolve="SysMLv2ImportStructure" />
-                <node concept="37vLTw" id="7Sln6HlarTb" role="37wK5m">
-                  <ref role="3cqZAo" node="6jBzJlCHZ82" resolve="kind" />
-                </node>
-              </node>
-              <node concept="chp4Y" id="7Sln6HlarTc" role="3oSUPX">
-                <ref role="cht4Q" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-              </node>
+            <node concept="2YIFZM" id="7Sln6HrFDH1" role="33vP2m">
+              <ref role="37wK5l" node="6jBzJlCqHII" resolve="newSubjectUsage" />
+              <ref role="1Pybhc" node="2JnY6EHHHNP" resolve="SysMLv2ImportCases" />
+              <node concept="10Nm6u" id="7Sln6HrFDH2" role="37wK5m" />
             </node>
           </node>
         </node>
@@ -66377,7 +66272,7 @@
           <node concept="3cpWsn" id="3$z5ynLo3qb" role="3cpWs9">
             <property role="TrG5h" value="subject" />
             <node concept="3Tqbb2" id="7Sln6HgSiTs" role="1tU5fm">
-              <ref role="ehGHo" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+              <ref role="ehGHo" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
             </node>
             <node concept="2OqwBi" id="3$z5ynLoGqa" role="33vP2m">
               <node concept="2OqwBi" id="3$z5ynLoGpn" role="2Oq$k0">
@@ -66392,10 +66287,7 @@
                 </node>
               </node>
               <node concept="liA8E" id="3$z5ynLoGqb" role="2OqNvi">
-                <ref role="37wK5l" node="5wFVtxtcgVk" resolve="buildReferenceMember" />
-                <node concept="Xl_RD" id="3$z5ynLoGqc" role="37wK5m">
-                  <property role="Xl_RC" value="subject" />
-                </node>
+                <ref role="37wK5l" node="5wFVtxtcgVk" resolve="buildSubjectMember" />
                 <node concept="10Nm6u" id="3$z5ynLoGqd" role="37wK5m" />
                 <node concept="2OqwBi" id="3$z5ynLoGrD" role="37wK5m">
                   <node concept="2OqwBi" id="3$z5ynLoGqN" role="2Oq$k0">

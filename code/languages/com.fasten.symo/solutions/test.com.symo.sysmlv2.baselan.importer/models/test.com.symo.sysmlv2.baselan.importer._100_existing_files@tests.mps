@@ -16094,7 +16094,7 @@
               <ref role="3cqZAo" node="4K3gUKN810m" resolve="content" />
             </node>
             <node concept="Xl_RD" id="4K3gUKN810B" role="37vLTx">
-              <property role="Xl_RC" value="    filter as SysML::RequirementDefinition istype SysML::RequirementDefinition;\n" />
+              <property role="Xl_RC" value="    filter (as SysML::RequirementDefinition istype SysML::RequirementDefinition);\n" />
             </node>
           </node>
         </node>
@@ -22884,8 +22884,14 @@
                   </node>
                   <node concept="35c6Nh" id="cHHaqM5dnC" role="34u_n1">
                     <property role="3BsQkQ" value="14BVFjUMGE9/in" />
-                    <node concept="3bnkR8" id="cHHaqMzYoq" role="7Qp9p">
-                      <property role="3bnkR9" value="radio" />
+                    <node concept="8d1xg" id="7Sln6HrO4G_" role="7Qp9p">
+                      <node concept="fooMJ" id="7Sln6HrO4GA" role="OOehQ">
+                        <node concept="AsIwX" id="7Sln6HrO4GE" role="fooMH">
+                          <node concept="AsIwU" id="7Sln6HrO4GF" role="AsIwY">
+                            <ref role="AsIwW" node="cHHaqM5dmc" resolve="radio" />
+                          </node>
+                        </node>
+                      </node>
                     </node>
                   </node>
                 </node>
