@@ -10,6 +10,42 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Retyping `SNode` to `node<C>`: Java `SNode` methods on the receiver stop resolving (2026-12-25)
+
+After a parameter, local or return type changes from `SNode` to `node<C>` (also `node<BaseConcept>`),
+every Java `SNode` API call on that value breaks: `x.getChildren()`, `x.getConcept()`,
+`x.getModel()`, `x.getParent()`, `x.getContainmentLink()`, `x.addChild(link, n)`. The check reports
+"reference ... is out of search scope" plus "type node<C> is not a strong subtype of
+org.jetbrains.mps.openapi.model.SNode". The same applies to a call whose result became `node<C>`,
+such as `named(model, "X").addChild(...)`. MAKE still succeeds (see the MAKE entry below).
+
+- Replace each call with the smodel operation: `x.children`, `x.concept`, `x.model`, `x.parent`,
+  `x.containingLink`, `x.detach`, `(x as INamedConcept).name` for `getName()`.
+- Where smodel has no operation (`addChild`/`removeChild` with a link only known at run time), wrap
+  the receiver in a semantic downcast `x/` (`SemanticDowncastExpression`). Do not change the type back.
+- The concept for `.containingLink` is `Node_ContainingLinkOperation`, not
+  `Node_GetContainingLinkOperation`.
+
+## `SNode` and `node<>` are not assignable to `node<X>`; `node<BaseConcept>` is (2026-12-25)
+
+`SNode` and `node<BaseConcept>` are mutually assignable. `node<>` is assignable to
+`node<BaseConcept>`. Neither `SNode` nor `node<>` is assignable to `node<X>` for any other concept
+`X`: a caller passing such a value, or a method returning one, needs an explicit `value:X` cast (or a
+retyped local). So retype bottom-up: narrow a helper to `node<X>` only after its callers' values are
+`node<X>` too, and use `node<BaseConcept>` where the values are really heterogeneous (maps or sets
+keyed by any element, generic tree walks). `SNode` locals in callers then need no change.
+
+## Bulk-retype many types by node id with one console command (2026-12-25)
+
+Retyping dozens of `ClassifierType SNode` nodes with one `update_node SET CHILD` each costs one
+response envelope per node. A single console command does it in one run:
+`#instances(ClassifierType)`, filtered with `.where` to the target node ids (one string literal
+holding the id list), then `.forEach` replacing each node with a `.copy` of an existing `node<C>`
+type node (the template). Generate the blueprint with a script that
+substitutes the id list and the template id, insert it with `mps_mcp_insert_console_command_from_json`
+and run it with `mps_mcp_run_console_command`. For `SNodeType` targets query `#instances(SNodeType)`
+instead. Check the affected roots afterwards: callers can break (see the assignability entry above).
+
 ## Retyping a parameter to `node<I>`: callers typed with an abstract concept break (2026-12-25)
 
 Narrowing a behavior or importer parameter from `node<C>` to `node<I>` (to drop a `param:I` cast in
