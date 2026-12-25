@@ -586,90 +586,102 @@
         <property role="TrG5h" value="importDirectory" />
         <node concept="3cqZAl" id="j1yGxNN2Ud" role="3clF45" />
         <node concept="3clFbS" id="j1yGxNN2Uh" role="3clF47">
-          <node concept="3SKdUt" id="7Sln6HeOFti" role="3cqZAp">
-            <node concept="1PaTwC" id="7Sln6HeOFtm" role="1aUNEU">
-              <node concept="3oM_SD" id="7Sln6HeOFto" role="1PaTwD">
+          <node concept="3SKdUt" id="7Sln6HfL7QC" role="3cqZAp">
+            <node concept="1PaTwC" id="7Sln6HfL7QG" role="1aUNEU">
+              <node concept="3oM_SD" id="7Sln6HfL7QI" role="1PaTwD">
                 <property role="3oM_SC" value="Manual" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtp" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QJ" role="1PaTwD">
                 <property role="3oM_SC" value="cross-check" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtq" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QK" role="1PaTwD">
                 <property role="3oM_SC" value="harness" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtr" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QL" role="1PaTwD">
                 <property role="3oM_SC" value="and" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFts" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QM" role="1PaTwD">
                 <property role="3oM_SC" value="importer" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtt" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QN" role="1PaTwD">
                 <property role="3oM_SC" value="benchmark:" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtu" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QO" role="1PaTwD">
                 <property role="3oM_SC" value="imports" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtv" role="1PaTwD">
-                <property role="3oM_SC" value="a" />
+              <node concept="3oM_SD" id="7Sln6HfL7QP" role="1PaTwD">
+                <property role="3oM_SC" value="the" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtw" role="1PaTwD">
-                <property role="3oM_SC" value="directory" />
-              </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtx" role="1PaTwD">
-                <property role="3oM_SC" value="of" />
-              </node>
-              <node concept="3oM_SD" id="7Sln6HeOFty" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QQ" role="1PaTwD">
                 <property role="3oM_SC" value="SysML" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtz" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QR" role="1PaTwD">
                 <property role="3oM_SC" value="files" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFt$" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QS" role="1PaTwD">
+                <property role="3oM_SC" value="of" />
+              </node>
+              <node concept="3oM_SD" id="7Sln6HfL7QT" role="1PaTwD">
+                <property role="3oM_SC" value="the" />
+              </node>
+              <node concept="3oM_SD" id="7Sln6HfL7QU" role="1PaTwD">
+                <property role="3oM_SC" value="directory" />
+              </node>
+              <node concept="3oM_SD" id="7Sln6HfL7QV" role="1PaTwD">
+                <property role="3oM_SC" value="given" />
+              </node>
+              <node concept="3oM_SD" id="7Sln6HfL7QW" role="1PaTwD">
+                <property role="3oM_SC" value="by" />
+              </node>
+              <node concept="3oM_SD" id="7Sln6HfL7QX" role="1PaTwD">
+                <property role="3oM_SC" value="-Dsysml.corpus.path" />
+              </node>
+              <node concept="3oM_SD" id="7Sln6HfL7QY" role="1PaTwD">
                 <property role="3oM_SC" value="into" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFt_" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7QZ" role="1PaTwD">
                 <property role="3oM_SC" value="_990_Witness." />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtA" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R0" role="1PaTwD">
                 <property role="3oM_SC" value="Commented" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtB" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R1" role="1PaTwD">
                 <property role="3oM_SC" value="out" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtC" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R2" role="1PaTwD">
                 <property role="3oM_SC" value="so" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtD" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R3" role="1PaTwD">
                 <property role="3oM_SC" value="test" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtE" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R4" role="1PaTwD">
                 <property role="3oM_SC" value="runs" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtF" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R5" role="1PaTwD">
                 <property role="3oM_SC" value="leave" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtG" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R6" role="1PaTwD">
                 <property role="3oM_SC" value="no" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtH" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R7" role="1PaTwD">
                 <property role="3oM_SC" value="roots" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtI" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R8" role="1PaTwD">
                 <property role="3oM_SC" value="there;" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtJ" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7R9" role="1PaTwD">
                 <property role="3oM_SC" value="uncomment" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtK" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7Ra" role="1PaTwD">
                 <property role="3oM_SC" value="to" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtL" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7Rb" role="1PaTwD">
                 <property role="3oM_SC" value="use" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtM" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7Rc" role="1PaTwD">
                 <property role="3oM_SC" value="it" />
               </node>
-              <node concept="3oM_SD" id="7Sln6HeOFtN" role="1PaTwD">
+              <node concept="3oM_SD" id="7Sln6HfL7Rd" role="1PaTwD">
                 <property role="3oM_SC" value="locally." />
               </node>
             </node>
@@ -736,8 +748,12 @@
                 <node concept="1pGfFk" id="j1yGxNNb44" role="2ShVmc">
                   <property role="373rjd" value="true" />
                   <ref role="37wK5l" to="guwi:~File.&lt;init&gt;(java.lang.String)" resolve="File" />
-                  <node concept="Xl_RD" id="j1yGxNNbhZ" role="37wK5m">
-                    <property role="Xl_RC" value="/home/dan/work/projects/sysmlv2/apollo-11-sysml-v2" />
+                  <node concept="2YIFZM" id="7Sln6HfL7AF" role="37wK5m">
+                    <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
+                    <ref role="37wK5l" to="wyt6:~System.getProperty(java.lang.String)" resolve="getProperty" />
+                    <node concept="Xl_RD" id="7Sln6HfL7AG" role="37wK5m">
+                      <property role="Xl_RC" value="sysml.corpus.path" />
+                    </node>
                   </node>
                 </node>
               </node>
