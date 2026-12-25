@@ -21550,8 +21550,8 @@
       <node concept="3cqZAl" id="3aEYHDjnK3$" role="3clF45" />
       <node concept="37vLTG" id="3aEYHDjnK3_" role="3clF46">
         <property role="TrG5h" value="parent" />
-        <node concept="3uibUv" id="3aEYHDjnK3A" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        <node concept="3Tqbb2" id="7Sln6HltafD" role="1tU5fm">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
       <node concept="37vLTG" id="3aEYHDjnK3B" role="3clF46">
@@ -21562,7 +21562,9 @@
       </node>
       <node concept="37vLTG" id="3aEYHDjnK3D" role="3clF46">
         <property role="TrG5h" value="child" />
-        <node concept="3Tqbb2" id="3aEYHDjnK3E" role="1tU5fm" />
+        <node concept="3Tqbb2" id="7Sln6Hltagm" role="1tU5fm">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
+        </node>
       </node>
       <node concept="3clFbS" id="3aEYHDjnK3F" role="3clF47">
         <node concept="3SKdUt" id="3aEYHDjnK3G" role="3cqZAp">
@@ -21640,8 +21642,10 @@
               <node concept="3clFbS" id="3aEYHDjnK4c" role="2LFqv$">
                 <node concept="3clFbF" id="3aEYHDjnK4d" role="3cqZAp">
                   <node concept="2OqwBi" id="3aEYHDjnK4e" role="3clFbG">
-                    <node concept="37vLTw" id="3aEYHDjnK4f" role="2Oq$k0">
-                      <ref role="3cqZAo" node="3aEYHDjnK3_" resolve="parent" />
+                    <node concept="2JrnkZ" id="7Sln6Hltagn" role="2Oq$k0">
+                      <node concept="37vLTw" id="7Sln6Hltago" role="2JrQYb">
+                        <ref role="3cqZAo" node="3aEYHDjnK3_" resolve="parent" />
+                      </node>
                     </node>
                     <node concept="liA8E" id="3aEYHDjnK4g" role="2OqNvi">
                       <ref role="37wK5l" to="mhbf:~SNode.removeChild(org.jetbrains.mps.openapi.model.SNode)" resolve="removeChild" />
@@ -21657,8 +21661,10 @@
         </node>
         <node concept="3clFbF" id="3aEYHDjnK4i" role="3cqZAp">
           <node concept="2OqwBi" id="3aEYHDjnK4j" role="3clFbG">
-            <node concept="37vLTw" id="3aEYHDjnK4k" role="2Oq$k0">
-              <ref role="3cqZAo" node="3aEYHDjnK3_" resolve="parent" />
+            <node concept="2JrnkZ" id="7Sln6Hltah5" role="2Oq$k0">
+              <node concept="37vLTw" id="7Sln6Hltah6" role="2JrQYb">
+                <ref role="3cqZAo" node="3aEYHDjnK3_" resolve="parent" />
+              </node>
             </node>
             <node concept="liA8E" id="3aEYHDjnK4l" role="2OqNvi">
               <ref role="37wK5l" to="mhbf:~SNode.addChild(org.jetbrains.mps.openapi.language.SContainmentLink,org.jetbrains.mps.openapi.model.SNode)" resolve="addChild" />

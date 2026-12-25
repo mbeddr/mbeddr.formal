@@ -13768,8 +13768,8 @@
       <property role="2Lvdk3" value="addFeatureRef" />
       <node concept="37vLTG" id="7TWXuyiy12u" role="3clF46">
         <property role="TrG5h" value="owner" />
-        <node concept="3uibUv" id="7TWXuyiy12v" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        <node concept="3Tqbb2" id="7Sln6HldT1r" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:34Y23q90Hla" resolve="ISysMLv2Usage" />
         </node>
       </node>
       <node concept="37vLTG" id="7TWXuyiy12w" role="3clF46">
@@ -13787,8 +13787,10 @@
       <node concept="3clFbS" id="5LhAU6DeBUM" role="3clF47">
         <node concept="3clFbF" id="5LhAU6DeBUH" role="3cqZAp">
           <node concept="2OqwBi" id="5LhAU6DeBVk" role="3clFbG">
-            <node concept="37vLTw" id="5LhAU6DeBV6" role="2Oq$k0">
-              <ref role="3cqZAo" node="7TWXuyiy12u" resolve="owner" />
+            <node concept="2JrnkZ" id="7Sln6HldZcQ" role="2Oq$k0">
+              <node concept="37vLTw" id="7Sln6HldZcR" role="2JrQYb">
+                <ref role="3cqZAo" node="7TWXuyiy12u" resolve="owner" />
+              </node>
             </node>
             <node concept="liA8E" id="5LhAU6DeBVl" role="2OqNvi">
               <ref role="37wK5l" to="mhbf:~SNode.addChild(org.jetbrains.mps.openapi.language.SContainmentLink,org.jetbrains.mps.openapi.model.SNode)" resolve="addChild" />
@@ -79099,8 +79101,8 @@
       <property role="TrG5h" value="lookupBetweenWrites" />
       <node concept="37vLTG" id="349bCP5P0aJ" role="3clF46">
         <property role="TrG5h" value="owner" />
-        <node concept="3uibUv" id="349bCP5P0aK" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        <node concept="3Tqbb2" id="7Sln6HldZdB" role="1tU5fm">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
       <node concept="3clFbS" id="349bCP5P0aL" role="3clF47">
@@ -79170,9 +79172,7 @@
               <node concept="37vLTw" id="349bCP5P4As" role="2Oq$k0">
                 <ref role="3cqZAo" node="349bCP5P0aJ" resolve="owner" />
               </node>
-              <node concept="liA8E" id="349bCP5P5nN" role="2OqNvi">
-                <ref role="37wK5l" to="mhbf:~SNode.getModel()" resolve="getModel" />
-              </node>
+              <node concept="I4A8Y" id="7Sln6HldZdF" role="2OqNvi" />
             </node>
           </node>
         </node>
