@@ -649,6 +649,41 @@
             </node>
           </node>
         </node>
+        <node concept="398223" id="7Sln6HfL8Dw" role="39821P">
+          <node concept="3_J27D" id="7Sln6HfL8Dx" role="Nbhlr">
+            <node concept="3Mxwew" id="7Sln6HfL8Dy" role="3MwsjC">
+              <property role="3MwjfP" value="licenses" />
+            </node>
+          </node>
+          <node concept="28jJK3" id="7Sln6HfL8Dz" role="39821P">
+            <node concept="398BVA" id="7Sln6HfL8D$" role="28jJRO">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6HfL8D_" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="7Sln6HfL8DA" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+                  <node concept="2Ry0Ak" id="7Sln6HfL8DB" role="2Ry0An">
+                    <property role="2Ry0Am" value="LICENSE-EPL-2.0.txt" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="28jJK3" id="7Sln6HfL8DC" role="39821P">
+            <node concept="398BVA" id="7Sln6HfL8DD" role="28jJRO">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6HfL8DE" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="7Sln6HfL8DF" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+                  <node concept="2Ry0Ak" id="7Sln6HfL8DG" role="2Ry0An">
+                    <property role="2Ry0Am" value="NOTICE-system-model-library.md" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="m$_wl" id="7he_lUumQum" role="39821P">
         <ref role="m_rDy" node="7he_lUumO49" resolve="com.mbeddr.formal.req" />
