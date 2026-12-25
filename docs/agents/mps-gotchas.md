@@ -10,15 +10,49 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Empty list cells widen the gap between their neighbours; punctuation-left plus first-position-allowed removes it (2026-12-25)
+
+An empty `CellModel_RefNodeList` (or its `emptyCellModel` constant) with no text still takes part
+in the horizontal layout: it is at least 2 px wide (selectable) and the layout gives it a left and
+a right gap like any other cell. Two empty lists in a row (`via # radio #    then` in
+`SysMLv2TransitionUsage_Editor`) add four half-gaps. Padding is not the cause: `padding-left/right`
+default to 0, so setting them to 0 changes nothing. The gaps come from
+`PunctuationUtil.hasLeftGap/hasRightGap`: a cell loses its right gap when the next leaf has
+punctuation-left, and its left gap when it has punctuation-left itself.
+
+Fix: on the empty cell set `punctuation-left: true` **and** `first-position-allowed: true`.
+Punctuation-left drops both gaps on that side; `first-position-allowed` overrides the
+"punctuation-left forbids caret position 0" rule in `StyleAttributesUtil.isFirstPositionAllowed`,
+so the caret can still enter the empty cell (compare the entry below, which used punctuation alone).
+Do not add `punctuation-right` too, or the following keyword sticks to the preceding text.
+
+The `PLAIN TEXT` printer is not reliable for such spacing (it moved the gap to another place);
+check with `IMAGE`.
+
 ## Grammar cells: an `optional` decides its visibility from the first feature in it only (2026-12-25)
 
 A grammar-cells `OptionalCell` is shown only when the **first** feature cell in its option
-(property, child or reference) has a value. Later features in the same option are ignored. An
-optional `{ [doc…] [result] }` body whose node has only `result` set is therefore hidden, together
-with the result. In `com.symo.sysmlv2.baselan` this hides the result expression of a body-only
-`require constraint { … }` (ConstraintUsage_Body, CalculationUsage_Body). A `renderingCondition`
-on the `OptionalCell` itself (not on its inner cell) is honoured and replaces the first-feature
-test. Write it explicitly whenever the option holds more than one feature.
+(property, child or reference; constants and collections are skipped) has a value. Later features
+in the same option are ignored. An optional `{ [content…] [result] }` body whose node has only
+`result` set is therefore hidden, together with the result. In `com.symo.sysmlv2.baselan` this hid
+the result expression of a body-only `require constraint { … }` (ConstraintUsage_Body,
+CalculationUsage_Body).
+
+Where the condition goes matters (verified in the grammarcells generator,
+`QueriesGenerated` rules for `OptionalCell`):
+
+- A `renderingCondition` on the `OptionalCell` itself is only ANDed in front of the first-feature
+  test (`if (!rc) return false;` then the test). It can hide more, never show more. It does
+  **not** fix the case above.
+- A `renderingCondition` on the option (the inner cell, e.g. the option collection) switches the
+  first-feature test off and becomes the whole visibility test.
+
+So the condition on the `OptionalCell` does not help, and a condition on its inner cell bypasses
+grammar cells' own logic. Prefer to restructure instead: keep each `optional` single-feature. For
+`';' | '{' content* result? '}'` use a plain collection `{ optional(content) result }` with a
+`renderingCondition` that covers every feature, plus a `;` constant with the opposite condition
+(`SysMLv2ConstraintUsage_Body`, `SysMLv2CalculationUsage_Body`). Wrapping the content list in its
+own `optional` also hides the `<< ... >>` placeholder when only the result is set.
 
 ## A conditional punctuation-left on an empty name cell breaks caret placement (2026-12-25)
 
@@ -28,8 +62,9 @@ punctuation-left makes caret position 0 illegal. With assertions on (editor test
 `EditorCell_Label.setCaretPosition` then fails with
 `AssertionError: Position 0 is not allowed for EditorCell_Label: ""`, for example while a
 `NodeSubstitutePatternEditor` is disposed. Interactively, the caret can no longer enter the empty
-name cell. Do not use punctuation on an empty editable cell to fix spacing. Hide the cell instead
-(an `optional`, or `emptyNoTargetText` for the `<no name>` text) or accept the extra space.
+name cell. Do not use punctuation alone on an empty editable cell to fix spacing. Either add
+`first-position-allowed: true` next to it (see the entry above; not yet tried on name cells), hide
+the cell (an `optional`, or `emptyNoTargetText` for the `<no name>` text), or accept the extra space.
 
 ## Grammar cells: a component made only of hidden optionals/flags leaves an empty collection that swallows side transforms (2026-12-25)
 
