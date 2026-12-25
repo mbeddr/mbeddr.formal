@@ -113,6 +113,9 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
 3. **Stringly-typed values**
    - `"true".equals(node.getProperty(…))`, `setProperty(p, b ? "true" : null)`;
    - enum properties read or written in their persisted form (`"<id>/<NAME>"`);
+   - enum values looked up by a literal name, e.g. `enum/E/.from name(flag ? "assume" : "require")`:
+     use the enum members themselves (`flag ? enum/E/.assume : enum/E/.require`), so a renamed
+     member is a compile error, not a run-time `null`;
    - numbers parsed from property strings.
 
    Replace with typed `node.prop` reads and writes, or enum-member operations.
@@ -130,6 +133,19 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
 5. **Untyped node signatures**
    - parameters, return types, locals or fields typed `SNode` (or `node<>`) where the concept is known;
    - `(SNode)` casts.
+
+   The strongest evidence is a **cast inside the body**: an `SNode` (or `node<>`) parameter that the
+   body casts (`p:C`, `p as C`, `(node<C>) p`) before it reads or writes a feature, e.g.
+   `applyRequirementKind(SNode usage, …) { usage:SysMLv2RequirementConstraintUsage.kind = … }`. Type the
+   parameter `node<C>` (checked against the callers, see below) and drop the cast, so the typesystem
+   checks every call. Do the same for **return types**: a method returning `SNode` / `node<>` whose
+   return paths all produce one known concept (a `new node<C>()`, a typed child access, a typed helper
+   call) returns `node<C>`. Search for these systematically: list every method of the roots in scope
+   whose parameter or return type is `SNode` or bare `node<>` (`FIND_INSTANCES` of
+   `jetbrains.mps.lang.smodel.structure.SNodeType` without a concept and of `ClassifierType` →
+   `SNode` in the parameters and return types), not only the ones a PLAIN TEXT scan happens to show.
+   A signature change is part of the fix, not an API change to avoid: the callers are converted in
+   the same step (bottom-up, see below).
 
    Replace with `node<C>`, `nlist<C>`, `sequence<node<C>>` or `concept<C>`, so that smodel access
    and Find Usages work through them.
@@ -277,8 +293,10 @@ Group findings by root. For each finding give:
 - **Severity:**
   - `important`: magic ids or strings that bind to the meta-model, design-time identities, stringly
     values (except in migration code, see "Not a finding");
-  - `minor`: untyped signatures and Java collections that still work after a rename, and duplicated
-    helpers (category 11);
+  - `important` as well: untyped signatures whose body casts the parameter or whose callers cast the
+    result (category 5): the type is known, and the cast moves a typesystem check to run time;
+  - `minor`: other untyped signatures and Java collections that still work after a rename, and
+    duplicated helpers (category 11);
   - `nit`: style, deprecated forms, null guards (category 9) and `String` types (category 10).
 
 End with:
