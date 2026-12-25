@@ -10,6 +10,30 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Retyping a parameter to `node<I>`: callers typed with an abstract concept break (2026-12-25)
+
+Narrowing a behavior or importer parameter from `node<C>` to `node<I>` (to drop a `param:I` cast in
+the body) fails at every caller whose argument is statically typed with a concept that does not
+itself implement `I`, even if every concrete subconcept does. Example: `SysMLv2ActionUsage` callers
+cannot pass to `node<ISysMLv2BodiedUsage>`. Callers that pass a plain `SNode` (ANTLR visitor
+results, `this.context.visit(...)`) fail too.
+
+- Decide by the caller's static type: run the model check on the caller models after the retype. The
+  concrete concepts that appear at run time are not evidence.
+- If the callers are wider, the body cast is a real downcast: keep it, or cast at an SNode caller.
+
+## MAKE succeeds while smodel type errors remain; no excess-cast hint after a retype (2026-12-25)
+
+`mps_mcp_alter_nodes MAKE` generates and compiles a model even when `node<C>` argument or return
+types do not match. The smodel types are erased to `SNode` in the generated Java. Only
+`mps_mcp_check_root_node_problems` on the callers' models shows the errors, so check them after
+every signature change.
+
+After a parameter retype makes a `param:C` cast redundant, the check reports no "superfluous
+typecast" for it. Do not count on the `RemoveExcessTypeCast` quick fix to find these casts: remove
+them by hand. `autoApplyQuickFixes=true` is not a shortcut either, because it also applies every
+info-level fix in the root, for example the string-type conversions.
+
 ## smodel `EnumMemberReference` resolves only in a property-set context; use `enum/E/.member` elsewhere (2026-12-25)
 
 The smodel enum-member literal `EnumMemberReference` (reference role `decl`) gets its scope from
