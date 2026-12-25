@@ -10,6 +10,39 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Whole-repository type-flow analysis from the console: compile outside MPS, load with a URLClassLoader (2026-12-25)
+
+A large console analysis (every slot, every call, every return across all models) is too big and
+too slow to write and edit as a BaseLanguage console command.
+
+- **No compiler inside MPS.** `javax.tools.ToolProvider.getSystemJavaCompiler()` returns `null`
+  in the MPS process.
+- **Compile outside MPS instead.** Use the bundled JBR: `$MPS/jbr/bin/javac -cp
+  "$MPS/lib/mps-openapi.jar:$MPS/lib/mps-core.jar" -d cls X.java`.
+- **Keep one generic runner** in the console history. Call it again with
+  `recall_console_command` + `run_console_command`. On each run it:
+  - creates a fresh `URLClassLoader` over `cls/`, with parent `SNode.class.getClassLoader()`, so
+    recompiled classes are picked up;
+  - reads the class name to run from a file;
+  - calls `static run(Object repo)`, passing
+    `ProjectManager.getInstance().getOpenedProjects().get(0).getRepository()`.
+- **Writes work too.** Console commands run inside a command, so
+  `setReferenceTarget`/`insertChildBefore` from the loaded class are undoable model edits.
+  Create new nodes with `model.createNode(MetaAdapterFactory.getConcept(...))`.
+
+Traps in such an analysis:
+
+- **Test-model flows.** `@tests` models also contain "@". A filter like "skip models whose name
+  contains @" (meant for `@descriptor`/stubs) silently drops every test-model flow. Narrowed
+  helper parameters then break the tests' `SNode` locals.
+- **Java methods on smodel collections.** `nlist<>.add(x)` / `.addAll(..)` written as Java method
+  calls are `InstanceMethodCallOperation`s whose `baseMethodDeclaration` points into the JDK. They
+  are not collections-language `AddElementOperation`s, so the analysis must handle them
+  separately, as element and alias flows.
+- **`SNodeOperations.cast` throws `NodeCastException`** when casts are enabled. A blanket
+  `(x.parent as/: ISysMLv2Element)` to unblock a flow is not safe where a parent can be a
+  notation node (qualified-name segment, `SysMLv2File` before the Element marker, ...).
+
 ## Narrowing bare `node<>` signatures: untyped collection types are the hidden blocker (2026-12-25)
 
 When you infer a concrete `node<C>` for a bare `node<>` parameter or return from its callers'
