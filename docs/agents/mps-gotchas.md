@@ -10,6 +10,33 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## `SModel` → `model` bulk pass: only Java calls on the operand break (2026-12-25)
+
+`model` and `SModel` are weak subtypes of each other in both directions (`IS_SUBTYPE`
+`isStrongSubtype:false`). After retyping 304 `SModel` type nodes to `model`, the only errors were
+Java method calls with a `model`-typed operand (`m.getRepository()`, `m.getModule()`,
+`m.createNode(c)`, `m.getReference()`, `m.getRootNodes()`, `m.isReadOnly()`): "type model is not a
+strong subtype of org.jetbrains.mps.openapi.model.SModel" plus "reference ... out of search scope".
+These still compiled without errors: `model` values passed as arguments to Java methods and
+constructors taking `SModel` (`new ModelImports(m)`), Java generics with a `model` type argument
+(`Collection<model>` parameters called with `Arrays.asList(m)`), `model[]` arrays, `==`, and
+`instanceof` on the result of `m/.getModule()`.
+
+- Find the broken calls with console Java: `TypeChecker.getInstance().getTypeOf(operand)` whose
+  concept is `SModelType`, for every `DotExpression` with an `InstanceMethodCallOperation`. Then wrap
+  the operand in `SemanticDowncastExpression` (`m/`, child `leftExpression`). Where there is a 1:1
+  smodel operation, use it instead. `for (SNode r : m.getRootNodes())` becomes `m.roots(<all>)`, which
+  is a `Model_RootsOperation` with no `conceptArgument` and generates `SModelOperations.roots(m,
+  null)`. A statement `m.addRootNode(n)` becomes `Model_AddRootOperation` (child `nodeArgument`).
+- `concept<X>` behaves differently: Java `SAbstractConcept` calls such as `kind.isSubConceptOf(..)`
+  on a `concept<X>`-typed operand still type-check, and `concept<X>` values are accepted where a
+  method returns `SConcept`. A `node-ptr<C>` operand breaks like `model` (`ptr.resolve(repo)` needs
+  `ptr/`).
+- When retyping a `SNodeReference` field initialized by `node-ptr/…/` (`NodePointerExpression`), take
+  `C` from the initializer's type (`GET_TYPE`). The first reference under its `NamedNodeReference`
+  child can name a different node (here the containing `SysMLv2File`), which gives a wrong `C` and
+  "node-ptr<A> is not a subtype of node-ptr<B>".
+
 ## Java collections → MPS collections bulk pass: what breaks after the retype (2026-12-25)
 
 Retyping `List<T>`/`Set<T>`/`Map<K,V>` declarations to `list<T>`/`set<T>`/`map<K,V>` (and
