@@ -37,7 +37,7 @@ rather than enumerating concrete syntax concepts.
 ## Validation
 
 The normative baseline is [SysML 2.0 Part 1](https://www.omg.org/spec/SysML/2.0/Language/PDF),
-cross-checked against the bundled 2.1 Beta 2 specification.
+cross-checked against the 2.1 Beta 2 specification.
 
 | Membership | Owned usage | Owner | Reference |
 |---|---|---|---|

@@ -5,8 +5,8 @@
 
 ## Context and Problem Statement
 
-`com.symo.sysmlv2.baselan` implements the textual notation of OMG SysML v2 (spec 2.1 Beta 2, Part 1, kept in
-`languages/com.symo.sysmlv2.baselan/spec/`) iteratively. More base languages for other specifications are
+`com.symo.sysmlv2.baselan` implements the textual notation of OMG SysML v2 (spec 2.1 Beta 2, Part 1,
+[pinned at SysML-v2-Release tag 2026-08](https://github.com/Systems-Modeling/SysML-v2-Release/blob/2026-08/doc/2a-OMG_Systems_Modeling_Language.pdf)) iteratively. More base languages for other specifications are
 expected to follow the same pattern. While building the first iterations several concepts were modelled by
 what offered the most reusable editor/behavior/importer code instead of by what the specification says. The
 clearest case was iteration 22: `flow` was modelled as a subconcept of the connection concepts because that

@@ -14,8 +14,8 @@ AllocationDefinition -> ConnectionDefinition -> PartDefinition
 AllocationUsage -> ConnectionUsage -> PartUsage
 ```
 
-References: SysML 2.0 Part 1, §§8.3.26.5–7, 8.3.26.11 and 8.3.15.2–3. The bundled
-SysML 2.1 Beta 2 specifies the same relevant parents. Positive test contracts have
+References: SysML 2.0 Part 1, §§8.3.26.5–7, 8.3.26.11 and 8.3.15.2–3. SysML
+2.1 Beta 2 specifies the same relevant parents. Positive test contracts have
 short specification references. Viewpoints remain requirements, as established by
 [ADR 0005](0005-requirement-constraint-hierarchy.md).
 

@@ -7,6 +7,7 @@ to read this file (see CLAUDE.md, "Project-specific agents"). Edit the behavior 
 ## Authoritative standard (use these, in this order)
 
 - SysML v2 Language spec (PDF): https://www.omg.org/spec/SysML/2.0/Language/PDF
+- SysML v2.1 Beta 2 spec (PDF), the version the implementation follows: https://github.com/Systems-Modeling/SysML-v2-Release/blob/2026-08/doc/2a-OMG_Systems_Modeling_Language.pdf
 - KerML spec (PDF): https://www.omg.org/spec/KerML/1.0/PDF
 - Normative abstract-syntax model (XMI): https://www.omg.org/spec/SysML/20250201/SysML.xmi
 - Spec landing page: https://www.omg.org/spec/SysML/2.0

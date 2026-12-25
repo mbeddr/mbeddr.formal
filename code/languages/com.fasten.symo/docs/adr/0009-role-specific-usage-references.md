@@ -25,7 +25,7 @@ and link identities and applies the corresponding target-kind contract.
 | RequirementVerificationUsage.referenced | RequirementUsage | 8.3.24.2 |
 
 The normative baseline is [SysML 2.0 Part 1](https://www.omg.org/spec/SysML/2.0/Language/PDF),
-cross-checked against the bundled 2.1 Beta 2 specification. Subclasses satisfy the
+cross-checked against the 2.1 Beta 2 specification. Subclasses satisfy the
 same semantic contracts, including ordinary actions, states, calculations and
 case usages in perform roles. Generic subsetting/redefinition references remain
 outside this role-specific policy.

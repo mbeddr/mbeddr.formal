@@ -1,8 +1,8 @@
 # Known limitations of the SysML v2 base language 1.0
 
 `com.symo.sysmlv2.baselan` follows the textual notation of SysML v2 (2.1 Beta 2). This page lists what
-1.0 does not support yet, or supports with a known gap. The import of the SysML v2 release corpus
-is covered separately in [sysmlv2-release-import-limitations.md](sysmlv2-release-import-limitations.md).
+1.0 does not support yet, or supports with a known gap, in five groups: scope, parsing and syntax,
+name resolution, round-trip fidelity, and missing checks.
 
 ## Scope
 
@@ -12,7 +12,13 @@ is covered separately in [sysmlv2-release-import-limitations.md](sysmlv2-release
 - **No KerML.** KerML is not part of 1.0. The Systems Model Library check shows about 1,000 warnings
   for names that live in KerML kernel elements; these names stay plain text.
 
-## Expressions
+## Parsing and syntax
+
+The importer accepts all 252 `.sysml` files under `sysml/src` of SysML-v2-Release (commit `15e8a46`,
+rescan of 2026-12-16), one file at a time. The constructs below are either not parsed or are kept
+only as text.
+
+### Expressions
 
 - Expressions outside the supported subset are kept as uninterpreted text
   (`SysMLv2PlainTextExpression`). This affects requirement constraints, guards, triggers and
@@ -23,7 +29,7 @@ is covered separately in [sysmlv2-release-import-limitations.md](sysmlv2-release
   `xor`, `implies`, `===`, `!==`, `??`, `istype`, `hastype`, `as`, `meta`, `@@`, `all`, the
   `X.metadata` access expression, and self reference.
 
-## Syntax not supported yet
+### Syntax not supported yet
 
 - Definitions and usages: `isSufficient`, a conjugated port definition as an element of its own,
   `featured by`, disjoining, unioning, intersecting and differencing, standalone `specialization` /
@@ -38,6 +44,22 @@ is covered separately in [sysmlv2-release-import-limitations.md](sysmlv2-release
 - Metadata: SemanticMetadata (`baseType`). In metadata bodies, specializations on body entries,
   `:=` and `default` values, and non-feature members (definitions, aliases, imports) are rejected.
 
+## Name resolution and editing
+
+- A self-referential qualified redefinition, such as `revolvedCurve::isClosed` inside
+  `revolvedCurve`, does not resolve.
+- Picking a short name from code completion does not set `useShortName`. Typed and imported short
+  names work.
+
+## Round-trip fidelity
+
+- The editor and text generation print a model in one canonical form. Equivalent textual variants
+  (such as layout) are not preserved.
+- The importer leaves resolvable qualified redefinition targets as text and imports `that` as plain
+  text. The shipped library is corrected; re-importing it brings both back.
+- The short form `render x;` is displayed as `render rendering ;` in the editor. The model, importer
+  and text generation are correct.
+
 ## Missing checks
 
 - States: no check that a parallel state has no transitions between its substates, and none for more
@@ -48,14 +70,3 @@ is covered separately in [sysmlv2-release-import-limitations.md](sysmlv2-release
 - Calculation invocations: no check that the callee is an invocable calculation or that the number of
   arguments matches its parameters.
 - Metadata bodies: no check for inherited features that the body cannot express.
-
-## Name resolution and editing
-
-- A self-referential qualified redefinition, such as `revolvedCurve::isClosed` inside
-  `revolvedCurve`, does not resolve.
-- The importer leaves resolvable qualified redefinition targets as text and imports `that` as plain
-  text. The shipped library is corrected; re-importing it brings both back.
-- Picking a short name from code completion does not set `useShortName`. Typed and imported short
-  names work.
-- The short form `render x;` is displayed as `render rendering ;` in the editor. The model, importer
-  and text generation are correct.

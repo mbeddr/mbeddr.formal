@@ -1,0 +1,79 @@
+# SysML v2 in MPS — `com.symo.sysmlv2.baselan` 1.0
+
+This MPS project (`com.fasten.symo`) contains the SysML v2 base language and its tooling. It also holds
+other systems-modeling languages (PlantUML, Mermaid, hardware, IBD, KerML). Those languages are not part
+of the SysML v2 1.0 release.
+
+The base language follows the textual notation of OMG SysML v2. Each SysML v2 element is a concept, and
+the editors show the standard's textual syntax. Extensions in the MPS style are meant to come later in
+separate languages; see [ADR 0001](docs/adr/0001-base-languages-mirror-the-source-spec.md).
+
+## What is included
+
+| Module | Kind | Purpose |
+|---|---|---|
+| `com.symo.sysmlv2.baselan` | language | The SysML v2 language: structure, textual editors, scoping and name resolution, checking rules, and text generation back to `.sysml` |
+| `com.symo.sysmlv2.baselan.importer` | solution | Imports `.sysml` text into models. It is built on an ANTLR grammar for SysML v2 |
+| `com.symo.sysmlv2.baselan.persistence` | solution | Model root type `sysmlv2_files`: each folder below a source root that directly contains `.sysml` files becomes one read-only model, with one `SysMLv2File` root per file |
+| `com.symo.sysmlv2.baselan.persistence.ideaPlugin` | solution | Registers the `sysmlv2_files` persistence in the IDE |
+| `com.symo.sysmlv2.baselan.system_model_library` | accessory model of the language | The SysML v2 Systems Model Library (the 58 files of `sysml.library`), already imported and resolved. It is visible in every model that uses the language, without an import |
+| `com.symo.sysmlv2.tutorial` | solution in the `tutorial-safety` project | A hands-on tutorial for systems engineers, built around a drone example |
+
+## Versions
+
+| Component | Version |
+|---|---|
+| JetBrains MPS | 2026.1 (built and tested with 2026.1.3) |
+| mbeddr platform | 2026.1 (`com.mbeddr:platform:2026.1.27028.5b73fea`); it includes MPS-extensions |
+| SysML v2 specification | 2.1 Beta 2, Part 1 (release 2026-07): [`2a-OMG_Systems_Modeling_Language.pdf` at SysML-v2-Release tag `2026-08`](https://github.com/Systems-Modeling/SysML-v2-Release/blob/2026-08/doc/2a-OMG_Systems_Modeling_Language.pdf) |
+| Systems Model Library | `sysml.library` of [SysML-v2-Release tag `2026-08`](https://github.com/Systems-Modeling/SysML-v2-Release/tree/2026-08/sysml.library) |
+| Importer grammar | [daltskin/sysml-v2-grammar](https://github.com/daltskin/sysml-v2-grammar), generated from SysML-v2-Release tag `2026-05`; ANTLR runtime 4.13.2 |
+
+## Installation
+
+1. Install [MPS 2026.1](https://www.jetbrains.com/mps/download/).
+2. Download `com.mbeddr.formal-<version>.zip` from the [FASTEN releases](https://github.com/mbeddr/mbeddr.formal/releases).
+   The SysML v2 modules are in its plugin `fasten.symo`. That plugin needs the plugins `com.mpsbasics` and
+   `com.mbeddr.formal.base` from the same archive, and the mbeddr platform.
+3. Copy these plugin folders into the plugins directory of MPS, together with the mbeddr platform, and
+   restart MPS.
+
+The standalone FASTEN distribution (`fasten-<version>-Win.zip`, `-Linux.tar.gz`, `-Macos.zip`) already
+contains `fasten.symo`.
+
+To build from source, see "Building" in the [repository README](../../../README.md).
+
+## Getting started
+
+Start with the tutorial. It is in the `tutorial-safety` project: the folder `tutorial-safety` of the
+FASTEN standalone distribution, or `code/tutorial-safety` in this repository. Open that project in MPS,
+and in the solution `com.symo.sysmlv2.tutorial` open the
+model `lessons.Part_0_Overview._010_Table_of_Contents`. Its root `_020_curriculum` lists the lessons
+(Parts A–J and X). Each lesson is one model and takes about 30 minutes.
+
+To work with existing `.sysml` files, either import them (the importer creates `SysMLv2File` roots), or
+add a model root of type `sysmlv2_files` to a solution. With the second option the files stay text on
+disk and appear in MPS as read-only models.
+
+## Limitations
+
+- [docs/known-limitations.md](docs/known-limitations.md) lists what 1.0 does not support yet, and the
+  results of importing the SysML v2 release corpus.
+- The design decisions are recorded in [docs/adr/](docs/adr/).
+- Maintenance tasks (refilling the library, regenerating the grammar) are in
+  [docs/maintainer.md](docs/maintainer.md).
+
+## Licenses
+
+- The code of this project is under the Apache License 2.0 (see the [repository LICENSE](../../../LICENSE)).
+- The Systems Model Library content in the accessory model is derived from SysML-v2-Release and is licensed
+  under the Eclipse Public License 2.0. See
+  [NOTICE-system-model-library.md](languages/com.symo.sysmlv2.baselan/NOTICE-system-model-library.md) and
+  [LICENSE-EPL-2.0.txt](languages/com.symo.sysmlv2.baselan/LICENSE-EPL-2.0.txt).
+- Third-party parts of the importer: the grammar (`lib/sysmlv2-grammar.jar`, generated from
+  daltskin/sysml-v2-grammar) is under the MIT License, and the ANTLR 4 runtime (`lib/antlr4-runtime-4.13.2.jar`)
+  is under the BSD 3-Clause License. Both license texts are in
+  [THIRD-PARTY-NOTICES.md](solutions/com.symo.sysmlv2.baselan.importer/lib/THIRD-PARTY-NOTICES.md).
+
+In the installed `fasten.symo` plugin, the EPL files are in `licenses/` and the third-party notice is in
+`lib/`.

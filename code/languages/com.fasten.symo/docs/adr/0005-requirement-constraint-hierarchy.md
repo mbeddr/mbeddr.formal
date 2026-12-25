@@ -37,7 +37,7 @@ property remains a syntax flag for the explicit `assert` keyword: omission of th
 keyword does not remove satisfaction's semantic assertion classification.
 
 Normative references: SysML 2.0 Part 1, §§8.3.20.2–4, 8.3.21.3–4,
-8.3.21.8–10 and 8.3.26.8–9. The bundled SysML 2.1 Beta 2 has the same relevant
+8.3.21.8–10 and 8.3.26.8–9. SysML 2.1 Beta 2 has the same relevant
 ancestry. Positive regression contracts include short specification references.
 
 ## Preserve requirement textual syntax

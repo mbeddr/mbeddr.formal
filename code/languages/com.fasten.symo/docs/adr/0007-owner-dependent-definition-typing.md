@@ -18,7 +18,7 @@ Connection declarations.
 
 ## Semantic categories
 
-The normative references below are [SysML 2.0 Part 1](https://www.omg.org/spec/SysML/2.0/Language/PDF); the bundled SysML 2.1 Beta 2
+The normative references below are [SysML 2.0 Part 1](https://www.omg.org/spec/SysML/2.0/Language/PDF); SysML 2.1 Beta 2
 has the same relevant category distinctions.
 
 | Usage family | Permitted category | Reference |

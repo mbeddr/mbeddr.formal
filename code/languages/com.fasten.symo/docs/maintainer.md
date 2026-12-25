@@ -58,5 +58,5 @@ empty.
 3. Look at the imported files in `_990_Witness`. Before committing, delete the roots again and
    comment the method out.
 
-The current results for the release corpus are in
-[sysmlv2-release-import-limitations.md](sysmlv2-release-import-limitations.md).
+The current result for the release corpus is in "Parsing and syntax" of
+[known-limitations.md](known-limitations.md).

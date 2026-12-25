@@ -35,8 +35,8 @@ neither of which covers the standard's slots.
 
 Checked against the normative textual BNF (`bnf/KerML-textual-bnf.kebnf` and `bnf/SysML-textual-bnf.kebnf`,
 SysML-v2-Release tag 2026-08, the source of the specification's textual-notation sections) and against
-the two ANTLR grammars vendored in this repo (`SysMLv2Parser.g4`, `KerML.g4`). The repo's own copy of
-the specification was also read: `languages/com.symo.sysmlv2.baselan/spec/2a-OMG_Systems_Modeling_Language.pdf`
+the two ANTLR grammars vendored in this repo (`SysMLv2Parser.g4`, `KerML.g4`). The specification was
+also read: [`2a-OMG_Systems_Modeling_Language.pdf`](https://github.com/Systems-Modeling/SysML-v2-Release/blob/2026-08/doc/2a-OMG_Systems_Modeling_Language.pdf)
 (SysML v2.1 Beta 2, Part 1; textual-notation rules in 8.2.2.x match the KEBNF), clause **7.6.6 Feature
 Chains**:
 

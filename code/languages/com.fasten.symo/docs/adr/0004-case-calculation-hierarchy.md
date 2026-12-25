@@ -24,7 +24,7 @@ which their descendants now inherit. Calculation semantic-expression ancestry do
 not broaden the expression-syntax interface used in value and guard slots.
 
 The normative references are SysML 2.0 Part 1, §§8.3.19.2–3, 8.3.22.2–3,
-8.3.23.2–3, 8.3.24.3–4 and 8.3.25.3–4. The bundled SysML 2.1 Beta 2 has the same
+8.3.23.2–3, 8.3.24.3–4 and 8.3.25.3–4. SysML 2.1 Beta 2 has the same
 relevant ancestry. Positive semantic assertions include short specification
 references in the test model.
 
