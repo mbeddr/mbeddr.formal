@@ -151,6 +151,7 @@
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
       <concept id="1068498886294" name="jetbrains.mps.baseLanguage.structure.AssignmentExpression" flags="nn" index="37vLTI" />
+      <concept id="1225271177708" name="jetbrains.mps.baseLanguage.structure.StringType" flags="in" index="17QB3L" />
       <concept id="1225271283259" name="jetbrains.mps.baseLanguage.structure.NPEEqualsExpression" flags="nn" index="17R0WA" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
@@ -13321,9 +13322,7 @@
           <property role="3TUv4t" value="true" />
           <property role="TrG5h" value="shown" />
           <node concept="10Q1$e" id="2pIkmJ3VCsH" role="1tU5fm">
-            <node concept="3uibUv" id="2pIkmJ3VCsG" role="10Q1$1">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-            </node>
+            <node concept="17QB3L" id="7Sln6HqNruz" role="10Q1$1" />
           </node>
           <node concept="2ShNRf" id="2pIkmJ3VCsM" role="33vP2m">
             <node concept="3$_iS1" id="2pIkmJ3VCsK" role="2ShVmc">
@@ -13332,9 +13331,7 @@
                   <property role="3cmrfH" value="1" />
                 </node>
               </node>
-              <node concept="3uibUv" id="2pIkmJ3VCsI" role="3$_nBY">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7Sln6HqNru$" role="3$_nBY" />
             </node>
           </node>
         </node>

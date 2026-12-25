@@ -1401,9 +1401,7 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="2Zh0FIqDHsv" role="1B3o_S" />
-      <node concept="3uibUv" id="2Zh0FIqDHsw" role="3clF45">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7Sln6Hq9GWs" role="3clF45" />
     </node>
     <node concept="2YIFZL" id="2Zh0FIqDHsx" role="jymVt">
       <property role="TrG5h" value="switchNotation" />

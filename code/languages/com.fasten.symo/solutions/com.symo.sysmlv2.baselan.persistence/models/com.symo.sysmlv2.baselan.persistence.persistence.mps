@@ -124,6 +124,7 @@
       </concept>
       <concept id="1068498886292" name="jetbrains.mps.baseLanguage.structure.ParameterDeclaration" flags="ir" index="37vLTG" />
       <concept id="1068498886294" name="jetbrains.mps.baseLanguage.structure.AssignmentExpression" flags="nn" index="37vLTI" />
+      <concept id="1225271177708" name="jetbrains.mps.baseLanguage.structure.StringType" flags="in" index="17QB3L" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
@@ -341,9 +342,7 @@
     <node concept="Wx3nA" id="5GrCtd8nUva" role="jymVt">
       <property role="TrG5h" value="FILE_EXTENSION" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="5GrCtd8nUvb" role="1tU5fm">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7Sln6HqNcRD" role="1tU5fm" />
       <node concept="10M0yZ" id="7Sln6HfYooh" role="33vP2m">
         <ref role="1PxDUh" to="5wt7:7Sln6HfYnTK" resolve="SysMLv2FileFormat" />
         <ref role="3cqZAo" to="5wt7:7Sln6HfYnTT" resolve="FILE_SUFFIX" />
@@ -677,9 +676,7 @@
     <node concept="Wx3nA" id="5GrCtd8nVrT" role="jymVt">
       <property role="TrG5h" value="FILE_SEPARATOR" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="5GrCtd8nVrU" role="1tU5fm">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7Sln6HqNcRE" role="1tU5fm" />
       <node concept="Xl_RD" id="5GrCtd8nVrV" role="33vP2m">
         <property role="Xl_RC" value="#" />
       </node>
@@ -688,9 +685,7 @@
     <node concept="Wx3nA" id="5GrCtd8nVrX" role="jymVt">
       <property role="TrG5h" value="SEGMENT_SEPARATOR" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="5GrCtd8nVrY" role="1tU5fm">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7Sln6HqNcRF" role="1tU5fm" />
       <node concept="Xl_RD" id="5GrCtd8nVrZ" role="33vP2m">
         <property role="Xl_RC" value="::" />
       </node>
@@ -705,9 +700,7 @@
       <property role="TrG5h" value="fileRootId" />
       <node concept="37vLTG" id="5GrCtd8nVs6" role="3clF46">
         <property role="TrG5h" value="fileName" />
-        <node concept="3uibUv" id="5GrCtd8nVs7" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRG" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="5GrCtd8nVs8" role="3clF47">
         <node concept="3cpWs6" id="5GrCtd8nVs9" role="3cqZAp">
@@ -723,23 +716,17 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="5GrCtd8nVsd" role="1B3o_S" />
-      <node concept="3uibUv" id="5GrCtd8nVse" role="3clF45">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7Sln6HqNcRH" role="3clF45" />
     </node>
     <node concept="2YIFZL" id="5GrCtd8nVsf" role="jymVt">
       <property role="TrG5h" value="elementId" />
       <node concept="37vLTG" id="5GrCtd8nVsg" role="3clF46">
         <property role="TrG5h" value="fileName" />
-        <node concept="3uibUv" id="5GrCtd8nVsh" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRI" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="5GrCtd8nVsi" role="3clF46">
         <property role="TrG5h" value="qualifiedName" />
-        <node concept="3uibUv" id="5GrCtd8nVsj" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRJ" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="5GrCtd8nVsk" role="3clF47">
         <node concept="3cpWs6" id="5GrCtd8nVsl" role="3cqZAp">
@@ -762,9 +749,7 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="5GrCtd8nVss" role="1B3o_S" />
-      <node concept="3uibUv" id="5GrCtd8nVst" role="3clF45">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7Sln6HqNcRK" role="3clF45" />
     </node>
     <node concept="2YIFZL" id="5GrCtd8nVsu" role="jymVt">
       <property role="TrG5h" value="assign" />
@@ -776,9 +761,7 @@
       </node>
       <node concept="37vLTG" id="5GrCtd8nVsx" role="3clF46">
         <property role="TrG5h" value="fileName" />
-        <node concept="3uibUv" id="5GrCtd8nVsy" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRL" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="5GrCtd8nVsz" role="3clF47">
         <node concept="3cpWs8" id="5GrCtd8nVs_" role="3cqZAp">
@@ -786,17 +769,13 @@
             <property role="TrG5h" value="usedIds" />
             <node concept="3uibUv" id="5GrCtd8nVsA" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Set" resolve="Set" />
-              <node concept="3uibUv" id="5GrCtd8nVsB" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7Sln6HqNcRM" role="11_B2D" />
             </node>
             <node concept="2ShNRf" id="5GrCtd8nVEr" role="33vP2m">
               <node concept="1pGfFk" id="5GrCtd8nVEv" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashSet.&lt;init&gt;()" resolve="HashSet" />
-                <node concept="3uibUv" id="5GrCtd8nVEw" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7Sln6HqNcRN" role="1pMfVU" />
               </node>
             </node>
           </node>
@@ -863,32 +842,24 @@
       </node>
       <node concept="37vLTG" id="5GrCtd8nVt2" role="3clF46">
         <property role="TrG5h" value="fileName" />
-        <node concept="3uibUv" id="5GrCtd8nVt3" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRO" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="5GrCtd8nVt4" role="3clF46">
         <property role="TrG5h" value="parentQualifiedName" />
-        <node concept="3uibUv" id="5GrCtd8nVt5" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRP" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="5GrCtd8nVt6" role="3clF46">
         <property role="TrG5h" value="usedIds" />
         <node concept="3uibUv" id="5GrCtd8nVt7" role="1tU5fm">
           <ref role="3uigEE" to="33ny:~Set" resolve="Set" />
-          <node concept="3uibUv" id="5GrCtd8nVt8" role="11_B2D">
-            <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-          </node>
+          <node concept="17QB3L" id="7Sln6HqNcRQ" role="11_B2D" />
         </node>
       </node>
       <node concept="3clFbS" id="5GrCtd8nVt9" role="3clF47">
         <node concept="3cpWs8" id="5GrCtd8nVtb" role="3cqZAp">
           <node concept="3cpWsn" id="5GrCtd8nVta" role="3cpWs9">
             <property role="TrG5h" value="qualifiedName" />
-            <node concept="3uibUv" id="5GrCtd8nVtc" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-            </node>
+            <node concept="17QB3L" id="7Sln6HqNcRR" role="1tU5fm" />
             <node concept="37vLTw" id="5GrCtd8nVtd" role="33vP2m">
               <ref role="3cqZAo" node="5GrCtd8nVt4" resolve="parentQualifiedName" />
             </node>
@@ -897,9 +868,7 @@
         <node concept="3cpWs8" id="5GrCtd8nVtf" role="3cqZAp">
           <node concept="3cpWsn" id="5GrCtd8nVte" role="3cpWs9">
             <property role="TrG5h" value="name" />
-            <node concept="3uibUv" id="5GrCtd8nVtg" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-            </node>
+            <node concept="17QB3L" id="7Sln6HqNcRS" role="1tU5fm" />
             <node concept="2OqwBi" id="7Sln6HldED6" role="33vP2m">
               <node concept="1eOMI4" id="7Sln6HldED7" role="2Oq$k0">
                 <node concept="1PxgMI" id="7Sln6HldED8" role="1eOMHV">
@@ -1043,17 +1012,13 @@
       </node>
       <node concept="37vLTG" id="5GrCtd8nVu3" role="3clF46">
         <property role="TrG5h" value="id" />
-        <node concept="3uibUv" id="5GrCtd8nVu4" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRT" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="5GrCtd8nVu5" role="3clF46">
         <property role="TrG5h" value="usedIds" />
         <node concept="3uibUv" id="5GrCtd8nVu6" role="1tU5fm">
           <ref role="3uigEE" to="33ny:~Set" resolve="Set" />
-          <node concept="3uibUv" id="5GrCtd8nVu7" role="11_B2D">
-            <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-          </node>
+          <node concept="17QB3L" id="7Sln6HqNcRU" role="11_B2D" />
         </node>
       </node>
       <node concept="3clFbS" id="5GrCtd8nVu8" role="3clF47">
@@ -1487,9 +1452,7 @@
         <node concept="3cpWs8" id="5GrCtd8o8AV" role="3cqZAp">
           <node concept="3cpWsn" id="5GrCtd8o8AU" role="3cpWs9">
             <property role="TrG5h" value="fileName" />
-            <node concept="3uibUv" id="5GrCtd8o8AW" role="1tU5fm">
-              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-            </node>
+            <node concept="17QB3L" id="7Sln6HqNcRV" role="1tU5fm" />
             <node concept="2OqwBi" id="5GrCtd8o8EX" role="33vP2m">
               <node concept="37vLTw" id="5GrCtd8o8Dv" role="2Oq$k0">
                 <ref role="3cqZAo" node="5GrCtd8o8AR" resolve="stream" />
@@ -1629,9 +1592,7 @@
             <node concept="3cpWs8" id="5GrCtd8o8B5" role="3cqZAp">
               <node concept="3cpWsn" id="5GrCtd8o8B4" role="3cpWs9">
                 <property role="TrG5h" value="line" />
-                <node concept="3uibUv" id="5GrCtd8o8B6" role="1tU5fm">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7Sln6HqNcRW" role="1tU5fm" />
                 <node concept="2OqwBi" id="5GrCtd8o8FS" role="33vP2m">
                   <node concept="37vLTw" id="5GrCtd8o8E4" role="2Oq$k0">
                     <ref role="3cqZAo" node="5GrCtd8o8Bz" resolve="reader" />
@@ -2029,9 +1990,7 @@
     <node concept="Wx3nA" id="5GrCtd8on3m" role="jymVt">
       <property role="TrG5h" value="TYPE" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="5GrCtd8on3n" role="1tU5fm">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7Sln6HqNcRX" role="1tU5fm" />
       <node concept="Xl_RD" id="5GrCtd8on3o" role="33vP2m">
         <property role="Xl_RC" value="sysmlv2_files" />
       </node>
@@ -2452,9 +2411,7 @@
       </node>
       <node concept="37vLTG" id="5GrCtd8on4H" role="3clF46">
         <property role="TrG5h" value="modelName" />
-        <node concept="3uibUv" id="5GrCtd8on4I" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7Sln6HqNcRY" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="5GrCtd8on4J" role="3clF46">
         <property role="TrG5h" value="result" />
