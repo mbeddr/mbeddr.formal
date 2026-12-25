@@ -10,6 +10,43 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## smodel `EnumMemberReference` resolves only in a property-set context; use `enum/E/.member` elsewhere (2026-12-25)
+
+The smodel enum-member literal `EnumMemberReference` (reference role `decl`) gets its scope from
+an expected enum type, as on the right-hand side of a property assignment (`node.kind = ...`).
+In other positions, for example a branch of a ternary (`flag ? A : B`), the reference is reported
+as "out of search scope". MAKE then fails with "No textgen for EnumMemberReference".
+
+- Outside a property-set context, write the member as `enum/E/.member`. In a blueprint this is a
+  `DotExpression` with operand `EnumerationIdRefExpression` (`enumDeclaration` = the enum) and
+  operation `Enum_MemberLiteral` (`memberDeclaration` = the member).
+- This also replaces `enum/E/.from name("member")`: the typed literal shows up in Find Usages and
+  survives a rename.
+
+## `RemoveExcessTypeCast` can break negative `isInstanceOf` tests (2026-12-25)
+
+A cast to `node<>` around a typed node, for example `((node<>) partControl).isInstanceOf(C)`, is
+flagged "Superfluous typecast expression". In a test that asserts the node is *not* a `C`, the
+cast is needed: without it the checker reports "type node<X> is not comparable with node<C>".
+Typing such a test variable as `node<X>`, instead of a bare `node<>`, breaks the test the same way.
+
+- Keep these casts, and keep the bare `node<>` type. Ignore that info in test models with
+  negative instance-of assertions.
+
+## `print_node` PLAIN TEXT hides class members in the deprecated `method`/`staticMethod` roles (2026-12-25)
+
+Older BaseLanguage classes can still hold methods in the deprecated `ClassConcept` roles `method`
+and `staticMethod` (the current role is `member`). `mps_mcp_print_node` with `format="PLAIN TEXT"`
+uses the editor projection, which does not show these roles. So the methods are missing from the
+printout, and a scan of PLAIN TEXT dumps for code smells misses them completely. `AGENTIC VIEW`
+prints them, marked `!deprecated`. `mps_mcp_check_root_node_problems` warns about a node that holds
+children in a deprecated role.
+
+- When you audit code through PLAIN TEXT, also count the members with `FIND_INSTANCES`
+  (`StaticMethodDeclaration`, `InstanceMethodDeclaration`) or read the class with `AGENTIC VIEW`.
+- Move such a member to `member` with `mps_mcp_alter_nodes` `MOVE_NODE_TO_PARENT`
+  (`role: "member"`). The move keeps the node ids, so callers stay resolved.
+
 ## `check_root_node_problems` drops problems reported on nodes outside the checked scope (2026-12-25)
 
 A checking rule may report on any node, not only on the node it is applicable to. Suppose a rule
