@@ -475,6 +475,7 @@
       <concept id="6939350625132162848" name="com.symo.sysmlv2.baselan.structure.SysMLv2TransitionEffectMembership" flags="ng" index="3QFEA0">
         <child id="6939350625132162850" name="action" index="3QFEA2" />
       </concept>
+      <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
         <property id="7683152174536561380" name="withThen" index="1W9pzm" />
       </concept>
@@ -14129,6 +14130,48 @@
           </node>
         </node>
         <node concept="2h0jOo" id="5$h5kmA_ZoO" role="2h0jOs" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="6ZoYoxqrhUn">
+    <property role="TrG5h" value="_730_ConstraintBody_EditResultWithoutContent" />
+    <property role="3YCmrE" value="a constraint body whose content is empty but whose result is set stays visible: the caret can be placed in the result expression and typing edits it" />
+    <node concept="1qefOq" id="6ZoYoxqrhUo" role="25YQCW">
+      <node concept="2h0jOr" id="6ZoYoxqrhUp" role="1qenE9">
+        <property role="TrG5h" value="ConstraintBodyEditor" />
+        <node concept="66VRr" id="6ZoYoxqrhUq" role="2h0jOs">
+          <property role="TrG5h" value="MassLimit" />
+          <node concept="3TIFEV" id="6ZoYoxqrhUr" role="66U86">
+            <node concept="3bnkR8" id="6ZoYoxqrhUs" role="SPUDi">
+              <property role="3bnkR9" value="a &lt;= b" />
+              <node concept="LIFWc" id="6ZoYoxqrhUt" role="lGtFl">
+                <property role="LIFWd" value="property_expressionText" />
+                <property role="ZRATv" value="true" />
+                <property role="LIFWa" value="6" />
+                <property role="p6zMq" value="0" />
+                <property role="p6zMs" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="6ZoYoxqrhUu" role="25YQFr">
+      <node concept="2h0jOr" id="6ZoYoxqrhUv" role="1qenE9">
+        <property role="TrG5h" value="ConstraintBodyEditor" />
+        <node concept="66VRr" id="6ZoYoxqrhUw" role="2h0jOs">
+          <property role="TrG5h" value="MassLimit" />
+          <node concept="3TIFEV" id="6ZoYoxqrhUx" role="66U86">
+            <node concept="3bnkR8" id="6ZoYoxqrhUy" role="SPUDi">
+              <property role="3bnkR9" value="a &lt;= bc" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="6ZoYoxqrhUz" role="LjaKd">
+      <node concept="2TK7Tu" id="6ZoYoxqrhU$" role="3cqZAp">
+        <property role="2TTd_B" value="c" />
       </node>
     </node>
   </node>
