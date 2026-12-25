@@ -10,6 +10,47 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Grammar cells: a component made only of hidden optionals/flags leaves an empty collection that swallows side transforms (2026-12-25)
+
+When an editor component, inlined by grammar cells or not, holds only grammar `optional`/`flag`
+cells and they are all hidden, it renders as an **empty `EditorCell_Collection`**. Grammar cells
+treats that collection as a syntax cell (`GrammarCellsUtil.isSyntaxCell` is false only for
+`SideTransformationHolderCell`, `EditorCell_STHint` and non-selectable labels), so it breaks things
+in two ways:
+
+- `SideTransformationHolderCell.processParentCollection` runs once per collection. It attaches each
+  hidden holder to the previous syntax sibling in **that** collection, or else to the collection
+  itself. Holders inside the component therefore land on the empty collection. Holders after the
+  component in the outer collection land on it too, as their previous syntax sibling. Typing the
+  optional's keyword next to the visible text then does nothing.
+- `RedirectToBeforeAndAfter.getAlignedCells` uses a cell as an anchor only when the typed leaf is
+  its first (or last) syntax leaf. An empty collection in front of the keyword is itself a leaf, so
+  the node's big cell never lines up with the keyword. The `before` items of the node's **default**
+  transformation menu, including `section(before)` contributions, are never offered at the keyword.
+  In this repo the visible effect was that typing `#` in front of a usage keyword stopped adding
+  prefix metadata once the prefix cells moved into a shared component.
+
+What still works: lookups on a *non-empty* collection, and the lookups of an empty collection that is
+the previous syntax sibling of an aligned cell, which `getBeforeAfterActions` includes explicitly.
+
+- Keep holders in the same collection as a visible anchor (the `{name}` cell, the keyword). Such
+  holders can only be shared in a component that also contains that anchor, e.g. one
+  `[#ShortName {name} typing… value…]` declaration component, not a typing-only component.
+- For default-menu `before` items that should fire after a holder-only component, attach a named
+  transformation menu with a grammar-cells `after` section to the component's root collection
+  (`transformationMenu` child). It is then reached through `previousNextLeaf`.
+- Give each grammar-cells location its own `TransformationMenuSection`. A section listing both
+  `before` and `after` generates a class with a repeated interface and fails to compile.
+
+## Console bulk edits: an exception does not roll back what already ran; `LinkDeclaration.getName()` can be null (2026-12-25)
+
+A console command that edits models through `ModelAccess`/`executeCommand` keeps every change made
+before an exception. One NPE in the middle of a bulk editor restructure can leave orphan roots
+behind, which surface later as "duplicate unit name" at MAKE. Write bulk phases so that each one
+first plans everything and then mutates, and re-check the model after a failed run. Separately, when
+matching structure links by name from console code, `LinkDeclaration.getName()` returns null for some
+links: match on `getName()` **or** the `role` property.
+
 ## `SModel` → `model` bulk pass: only Java calls on the operand break (2026-12-25)
 
 `model` and `SModel` are weak subtypes of each other in both directions (`IS_SUBTYPE`
