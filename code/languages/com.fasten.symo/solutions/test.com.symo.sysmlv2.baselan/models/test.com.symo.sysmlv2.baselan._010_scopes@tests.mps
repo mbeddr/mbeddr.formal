@@ -510,6 +510,7 @@
         <property id="2565258849284158059" name="bootstrap" index="B6XcY" />
       </concept>
       <concept id="383263754642626088" name="jetbrains.mps.lang.smodel.structure.Node_GetUID" flags="ng" index="2F$3pM" />
+      <concept id="1143226024141" name="jetbrains.mps.lang.smodel.structure.SModelType" flags="in" index="H_c77" />
       <concept id="1143234257716" name="jetbrains.mps.lang.smodel.structure.Node_GetModelOperation" flags="nn" index="I4A8Y" />
       <concept id="1145404486709" name="jetbrains.mps.lang.smodel.structure.SemanticDowncastExpression" flags="nn" index="2JrnkZ">
         <child id="1145404616321" name="leftExpression" index="2JrQYb" />
@@ -546,6 +547,9 @@
       </concept>
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
+      </concept>
+      <concept id="1206482823744" name="jetbrains.mps.lang.smodel.structure.Model_AddRootOperation" flags="nn" index="3BYIHo">
+        <child id="1206482823746" name="nodeArgument" index="3BYIHq" />
       </concept>
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
@@ -8374,9 +8378,7 @@
         <node concept="3cpWs8" id="3zOS9tLZPKc" role="3cqZAp">
           <node concept="3cpWsn" id="3zOS9tLZPKb" role="3cpWs9">
             <property role="TrG5h" value="model" />
-            <node concept="3uibUv" id="3zOS9tLZPKd" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-            </node>
+            <node concept="H_c77" id="7Sln6HvpnnK" role="1tU5fm" />
             <node concept="2OqwBi" id="3zOS9tLZPMw" role="33vP2m">
               <node concept="37vLTw" id="3zOS9tLZPLA" role="2Oq$k0">
                 <ref role="3cqZAo" node="3zOS9tLZPJV" resolve="sharedFile" />
@@ -8456,8 +8458,10 @@
             <node concept="3clFbS" id="3zOS9tLZPLc" role="1wplMD">
               <node concept="3clFbF" id="3zOS9tLZPLd" role="3cqZAp">
                 <node concept="2OqwBi" id="3zOS9tLZPNs" role="3clFbG">
-                  <node concept="37vLTw" id="3zOS9tLZPLK" role="2Oq$k0">
-                    <ref role="3cqZAo" node="3zOS9tLZPKb" resolve="model" />
+                  <node concept="2JrnkZ" id="7Sln6Hvwahe" role="2Oq$k0">
+                    <node concept="37vLTw" id="3zOS9tLZPLK" role="2JrQYb">
+                      <ref role="3cqZAo" node="3zOS9tLZPKb" resolve="model" />
+                    </node>
                   </node>
                   <node concept="liA8E" id="3zOS9tLZPNt" role="2OqNvi">
                     <ref role="37wK5l" to="mhbf:~SModel.removeRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="removeRootNode" />
@@ -8469,8 +8473,10 @@
               </node>
               <node concept="3clFbF" id="3zOS9tLZPLg" role="3cqZAp">
                 <node concept="2OqwBi" id="3zOS9tLZPND" role="3clFbG">
-                  <node concept="37vLTw" id="3zOS9tLZPLN" role="2Oq$k0">
-                    <ref role="3cqZAo" node="3zOS9tLZPKb" resolve="model" />
+                  <node concept="2JrnkZ" id="7Sln6Hvwahf" role="2Oq$k0">
+                    <node concept="37vLTw" id="3zOS9tLZPLN" role="2JrQYb">
+                      <ref role="3cqZAo" node="3zOS9tLZPKb" resolve="model" />
+                    </node>
                   </node>
                   <node concept="liA8E" id="3zOS9tLZPNE" role="2OqNvi">
                     <ref role="37wK5l" to="mhbf:~SModel.removeRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="removeRootNode" />
@@ -8546,9 +8552,8 @@
                 <node concept="37vLTw" id="3zOS9tLZPM4" role="2Oq$k0">
                   <ref role="3cqZAo" node="3zOS9tLZPKb" resolve="model" />
                 </node>
-                <node concept="liA8E" id="3zOS9tLZPOH" role="2OqNvi">
-                  <ref role="37wK5l" to="mhbf:~SModel.addRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="addRootNode" />
-                  <node concept="37vLTw" id="3zOS9tLZPOI" role="37wK5m">
+                <node concept="3BYIHo" id="7Sln6Hvwahg" role="2OqNvi">
+                  <node concept="37vLTw" id="3zOS9tLZPOI" role="3BYIHq">
                     <ref role="3cqZAo" node="3zOS9tLZPJV" resolve="sharedFile" />
                   </node>
                 </node>
@@ -8559,9 +8564,8 @@
                 <node concept="37vLTw" id="3zOS9tLZPM7" role="2Oq$k0">
                   <ref role="3cqZAo" node="3zOS9tLZPKb" resolve="model" />
                 </node>
-                <node concept="liA8E" id="3zOS9tLZPOU" role="2OqNvi">
-                  <ref role="37wK5l" to="mhbf:~SModel.addRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="addRootNode" />
-                  <node concept="37vLTw" id="3zOS9tLZPOV" role="37wK5m">
+                <node concept="3BYIHo" id="7Sln6Hvwahh" role="2OqNvi">
+                  <node concept="37vLTw" id="3zOS9tLZPOV" role="3BYIHq">
                     <ref role="3cqZAo" node="3zOS9tLZPJZ" resolve="consumerFile" />
                   </node>
                 </node>

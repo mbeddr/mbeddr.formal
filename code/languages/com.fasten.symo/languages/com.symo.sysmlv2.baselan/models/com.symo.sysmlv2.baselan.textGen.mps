@@ -156,7 +156,6 @@
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="4693937538533521280" name="jetbrains.mps.lang.smodel.structure.OfConceptOperation" flags="ng" index="v3k3i">
         <child id="4693937538533538124" name="requestedConcept" index="v3oSu" />
       </concept>
@@ -8064,7 +8063,7 @@
           <node concept="l9hG8" id="fNDJb6O7HV" role="lcghm">
             <node concept="2OqwBi" id="fNDJb6O7HX" role="lb14g">
               <node concept="117lpO" id="fNDJb6O7I0" role="2Oq$k0" />
-              <node concept="2qgKlT" id="fNDJb6O7I1" role="2OqNvi">
+              <node concept="3zqWPK" id="7Sln6Hwg74L" role="2OqNvi">
                 <ref role="37wK5l" to="5wt7:3Igz0sZP7pD" resolve="getEffectiveName" />
               </node>
             </node>
@@ -28385,7 +28384,7 @@
           <node concept="l9hG8" id="1GUTkSkJCOn" role="lcghm">
             <node concept="2OqwBi" id="1GUTkSkJCOo" role="lb14g">
               <node concept="117lpO" id="1GUTkSkJCOp" role="2Oq$k0" />
-              <node concept="2qgKlT" id="1GUTkSkJCOq" role="2OqNvi">
+              <node concept="3zqWPK" id="7Sln6Hwg7jy" role="2OqNvi">
                 <ref role="37wK5l" to="5wt7:3Igz0sZP7pD" resolve="getEffectiveName" />
               </node>
             </node>

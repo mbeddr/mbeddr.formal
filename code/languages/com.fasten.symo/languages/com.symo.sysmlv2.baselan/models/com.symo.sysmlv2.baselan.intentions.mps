@@ -184,6 +184,7 @@
       <concept id="1143224127713" name="jetbrains.mps.lang.smodel.structure.Node_InsertPrevSiblingOperation" flags="nn" index="HtX7F">
         <child id="1143224127716" name="insertedNode" index="HtX7I" />
       </concept>
+      <concept id="1143226024141" name="jetbrains.mps.lang.smodel.structure.SModelType" flags="in" index="H_c77" />
       <concept id="1143234257716" name="jetbrains.mps.lang.smodel.structure.Node_GetModelOperation" flags="nn" index="I4A8Y" />
       <concept id="1145404486709" name="jetbrains.mps.lang.smodel.structure.SemanticDowncastExpression" flags="nn" index="2JrnkZ">
         <child id="1145404616321" name="leftExpression" index="2JrQYb" />
@@ -193,6 +194,9 @@
       </concept>
       <concept id="2644386474300074836" name="jetbrains.mps.lang.smodel.structure.ConceptIdRefExpression" flags="nn" index="35c_gC">
         <reference id="2644386474300074837" name="conceptDeclaration" index="35c_gD" />
+      </concept>
+      <concept id="6677504323281689838" name="jetbrains.mps.lang.smodel.structure.SConceptType" flags="in" index="3bZ5Sz">
+        <reference id="6677504323281689839" name="conceptDeclaraton" index="3bZ5Sy" />
       </concept>
       <concept id="1139613262185" name="jetbrains.mps.lang.smodel.structure.Node_GetParentOperation" flags="nn" index="1mfA1w" />
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
@@ -1050,8 +1054,8 @@
     <node concept="Wx3nA" id="2Zh0FIqDHpY" role="jymVt">
       <property role="TrG5h" value="BINARY_CONNECTION" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="2Zh0FIqDHpZ" role="1tU5fm">
-        <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
+      <node concept="3bZ5Sz" id="7Sln6HvH4M8" role="1tU5fm">
+        <ref role="3bZ5Sy" to="5rf1:2Zh0FIpxQBY" resolve="SysMLv2BinaryConnectionUsage" />
       </node>
       <node concept="3Tm6S6" id="2Zh0FIqDHq5" role="1B3o_S" />
       <node concept="35c_gC" id="Kx9n47Lbw1" role="33vP2m">
@@ -1061,8 +1065,8 @@
     <node concept="Wx3nA" id="2Zh0FIqDHq6" role="jymVt">
       <property role="TrG5h" value="NARY_CONNECTION" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="2Zh0FIqDHq7" role="1tU5fm">
-        <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
+      <node concept="3bZ5Sz" id="7Sln6HvH4M9" role="1tU5fm">
+        <ref role="3bZ5Sy" to="5rf1:2Zh0FIpxQBZ" resolve="SysMLv2NaryConnectionUsage" />
       </node>
       <node concept="3Tm6S6" id="2Zh0FIqDHqd" role="1B3o_S" />
       <node concept="35c_gC" id="Kx9n47Lbw2" role="33vP2m">
@@ -1072,8 +1076,8 @@
     <node concept="Wx3nA" id="2Zh0FIqDHqe" role="jymVt">
       <property role="TrG5h" value="BINARY_INTERFACE" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="2Zh0FIqDHqf" role="1tU5fm">
-        <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
+      <node concept="3bZ5Sz" id="7Sln6HvH4Ma" role="1tU5fm">
+        <ref role="3bZ5Sy" to="5rf1:2Zh0FIpxQC0" resolve="SysMLv2BinaryInterfaceUsage" />
       </node>
       <node concept="3Tm6S6" id="2Zh0FIqDHql" role="1B3o_S" />
       <node concept="35c_gC" id="Kx9n47Lbw3" role="33vP2m">
@@ -1083,8 +1087,8 @@
     <node concept="Wx3nA" id="2Zh0FIqDHqm" role="jymVt">
       <property role="TrG5h" value="NARY_INTERFACE" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="2Zh0FIqDHqn" role="1tU5fm">
-        <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
+      <node concept="3bZ5Sz" id="7Sln6HvH4Mb" role="1tU5fm">
+        <ref role="3bZ5Sy" to="5rf1:2Zh0FIpxQC1" resolve="SysMLv2NaryInterfaceUsage" />
       </node>
       <node concept="3Tm6S6" id="2Zh0FIqDHqt" role="1B3o_S" />
       <node concept="35c_gC" id="Kx9n47Lbw4" role="33vP2m">
@@ -1094,8 +1098,8 @@
     <node concept="Wx3nA" id="2Zh0FIqDHqu" role="jymVt">
       <property role="TrG5h" value="BINARY_ALLOCATION" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="2Zh0FIqDHqv" role="1tU5fm">
-        <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
+      <node concept="3bZ5Sz" id="7Sln6HvH4Mc" role="1tU5fm">
+        <ref role="3bZ5Sy" to="5rf1:2Zh0FIpxQC2" resolve="SysMLv2BinaryAllocationUsage" />
       </node>
       <node concept="3Tm6S6" id="2Zh0FIqDHq_" role="1B3o_S" />
       <node concept="35c_gC" id="Kx9n47Lbw5" role="33vP2m">
@@ -1105,8 +1109,8 @@
     <node concept="Wx3nA" id="2Zh0FIqDHqA" role="jymVt">
       <property role="TrG5h" value="NARY_ALLOCATION" />
       <property role="3TUv4t" value="true" />
-      <node concept="3uibUv" id="2Zh0FIqDHqB" role="1tU5fm">
-        <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
+      <node concept="3bZ5Sz" id="7Sln6HvH4Md" role="1tU5fm">
+        <ref role="3bZ5Sy" to="5rf1:2Zh0FIpxQC3" resolve="SysMLv2NaryAllocationUsage" />
       </node>
       <node concept="3Tm6S6" id="2Zh0FIqDHqH" role="1B3o_S" />
       <node concept="35c_gC" id="Kx9n47Lbw6" role="33vP2m">
@@ -1437,9 +1441,7 @@
         <node concept="3cpWs8" id="2Zh0FIqDHsF" role="3cqZAp">
           <node concept="3cpWsn" id="2Zh0FIqDHsE" role="3cpWs9">
             <property role="TrG5h" value="model" />
-            <node concept="3uibUv" id="2Zh0FIqDHsG" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-            </node>
+            <node concept="H_c77" id="7Sln6HvpnnL" role="1tU5fm" />
             <node concept="2OqwBi" id="Kx9n47Lb$5" role="33vP2m">
               <node concept="37vLTw" id="Kx9n47Lb$6" role="2Oq$k0">
                 <ref role="3cqZAo" node="2Zh0FIqDHsy" resolve="node" />
@@ -1514,8 +1516,10 @@
             <property role="TrG5h" value="placeholder" />
             <node concept="3Tqbb2" id="Kx9n47Lb$p" role="1tU5fm" />
             <node concept="2OqwBi" id="Kx9n47Lb$q" role="33vP2m">
-              <node concept="37vLTw" id="Kx9n47Lb$r" role="2Oq$k0">
-                <ref role="3cqZAo" node="2Zh0FIqDHsE" resolve="model" />
+              <node concept="2JrnkZ" id="7Sln6Hvwagu" role="2Oq$k0">
+                <node concept="37vLTw" id="Kx9n47Lb$r" role="2JrQYb">
+                  <ref role="3cqZAo" node="2Zh0FIqDHsE" resolve="model" />
+                </node>
               </node>
               <node concept="liA8E" id="Kx9n47Lb$s" role="2OqNvi">
                 <ref role="37wK5l" to="mhbf:~SModel.createNode(org.jetbrains.mps.openapi.language.SConcept)" resolve="createNode" />
@@ -1553,8 +1557,10 @@
               <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
             </node>
             <node concept="2OqwBi" id="2Zh0FIqDHD3" role="33vP2m">
-              <node concept="37vLTw" id="2Zh0FIqDHzt" role="2Oq$k0">
-                <ref role="3cqZAo" node="2Zh0FIqDHsE" resolve="model" />
+              <node concept="2JrnkZ" id="7Sln6Hvwagv" role="2Oq$k0">
+                <node concept="37vLTw" id="2Zh0FIqDHzt" role="2JrQYb">
+                  <ref role="3cqZAo" node="2Zh0FIqDHsE" resolve="model" />
+                </node>
               </node>
               <node concept="liA8E" id="2Zh0FIqDHD4" role="2OqNvi">
                 <ref role="37wK5l" to="mhbf:~SModel.createNode(org.jetbrains.mps.openapi.language.SConcept,org.jetbrains.mps.openapi.model.SNodeId)" resolve="createNode" />
