@@ -8,8 +8,8 @@ description: >
   ifInstanceOf fits), PersistenceFacade/SNodePointer identities, plain Java collections instead
   of smodel and collections-language constructs, and list<node<C>> where nlist<C> fits. Such code
   breaks silently on rename and does not show up in Find Usages. Also flags hand-written null guards
-  where a checked dot (?.) or a null-safe smodel operation fits, and java.lang.String where the
-  BaseLanguage string type fits, and duplicated helper code that belongs in one shared helper.
+  where a checked dot (?.) or a null-safe smodel operation fits, requires the BaseLanguage string
+  type instead of java.lang.String in every type position, and flags duplicated helper code that belongs in one shared helper.
   Read-only: reports findings with the smodel replacement, never edits the model. Not triggered automatically.
 tools: Read, Grep, Glob, Bash(git diff:*), Bash(git log:*), Bash(git status:*), mcp__mps__mps_mcp_list_open_projects, mcp__mps__mps_mcp_get_current_editor_root_node, mcp__mps__mps_mcp_get_project_structure, mcp__mps__mps_mcp_get_compact_project_structure, mcp__mps__mps_mcp_search_root_node_by_name, mcp__mps__mps_mcp_print_node, mcp__mps__mps_mcp_query_nodes, mcp__mps__mps_mcp_query_structure, mcp__mps__mps_mcp_get_concept_details, mcp__mps__mps_mcp_search_concepts, mcp__mps__mps_mcp_query_types
 model: inherit
@@ -107,6 +107,17 @@ the whole answer.
 - Bare `node<>` overall, and as a parameter, local or return type:
   `#instances(SNodeType).where({it => it.concept.isNull && it.parent.isInstanceOf(ParameterDeclaration)}).size`
   (`LocalVariableDeclaration`, `BaseMethodDeclaration` for the other two).
+- Every method with `SNode` or bare `node<>` in a parameter or return type, listed as
+  `model|Root.method`:
+  `#instances(ClassifierType).where({it => "SNode".equals(it.classifier.name) && (it.parent.isInstanceOf(ParameterDeclaration) || it.parent.isInstanceOf(BaseMethodDeclaration))}).select({it => it.model + "|" + it.containingRoot.name + "." + it.ancestor<BaseMethodDeclaration>.name}).distinct`,
+  and the same over `#instances(SNodeType).where({it => it.concept.isNull && (…)})`. Two traps,
+  both met in practice: without the brackets, `a && b || c` matches every return type of every
+  method; and `it.classifier.name.equals("SNode")` throws an NPE on an unresolved classifier, so
+  put the literal first. The output is large, so print the response to a file and group it by model
+  with a script. Visitor overrides of a generated ANTLR `…BaseVisitor<SNode>` are the boundary;
+  every other hit is a finding.
+- `java.lang.String` in a type position: `FIND_USAGES` of `~String` (category 10) is enough; no
+  console query needed.
 - `list<node<…>>` that should be `nlist<…>`:
   `#instances(ListType).where({it => it.elementType.isInstanceOf(SNodeType)}).size`
 - Casts on a parameter, the evidence for a too-weak parameter type (category 5), listed as
@@ -274,12 +285,23 @@ branches on them (then `ifInstanceOf` is the fix, category 4).
    - Flag it only where the null branch yields exactly what the null-safe form gives (`null`,
      `false`, empty, nothing). A guard whose null branch reports an error, returns a different
      default, or protects several statements is not a finding.
-10. **`java.lang.String` where the BaseLanguage `string` type fits**
-    - parameters, return types, locals, fields and type arguments typed `String` (a `ClassifierType`
-      pointing at `java.lang.String`), e.g. `String name`, `List<String>`, `map<String, node<>>`.
+10. **`java.lang.String` instead of the BaseLanguage `string` type (required)**
+    - This repo requires `string`. Every `java.lang.String` in a type position is a finding, not a
+      style preference: parameters, return types, locals, fields, `foreach` variables, closure
+      parameters and type arguments typed `String` (a `ClassifierType` pointing at
+      `java.lang.String`), e.g. `String name`, `List<String>`, `map<String, node<>>`,
+      `sequence<String>`.
     - The replacement: `string` (`jetbrains.mps.baseLanguage.structure.StringType`), also as a type
-      argument (`list<string>`, `map<string, node<>>`). MPS's own checker offers this as the
-      "use string type" info with a quick fix; report all sites of a root as one finding.
+      argument (`list<string>`, `map<string, node<>>`, `sequence<string>`). MPS's own checker offers
+      it as the "use string type" info with a quick fix; the info counts per model are a quick
+      cross-check that nothing is left. Report all sites of a root as one finding, with the count.
+    - Find the sites with `FIND_USAGES` of
+      `6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)/~String`, scoped to the modules under
+      review. Leave out hits in `java:` stub models of library jars (for example the ANTLR parser
+      under `<module>/`): those are generated from Java classes, not code we write.
+    - A Java or platform API that declares `String` in its signature (an override of a Java method,
+      such as an ANTLR visitor or `toString()`) keeps `String` in that overriding signature only. Its
+      locals and the helpers it calls still use `string`.
     - Not a finding: `String` as the receiver of a static call (`String.valueOf`, `String.format`,
       `String.join`) and code that must name the class itself (`String.class`).
 11. **Duplicated helper code across roots**
@@ -343,7 +365,8 @@ Group findings by root. For each finding give:
     result (category 5): the type is known, and the cast moves a typesystem check to run time;
   - `minor`: other untyped signatures and Java collections that still work after a rename, and
     duplicated helpers (category 11);
-  - `nit`: style, deprecated forms, null guards (category 9) and `String` types (category 10).
+  - `important` as well: `java.lang.String` types (category 10), because the repo requires `string`;
+  - `nit`: style, deprecated forms and null guards (category 9).
 
 End with:
 
