@@ -4,7 +4,8 @@ description: >
   Invoke explicitly to review MPS model code (behavior, constraints, typesystem, editor queries,
   intentions, actions, generator queries, plugins, tests) for low-level Java API use where a core
   MPS language construct exists: MetaAdapterFactory ids and other magic constants, string-keyed
-  SNode API calls, SNode-typed signatures, isInstanceOf tests followed by repeated casts (where
+  SNode API calls, SNode-typed signatures (and SModel/SConcept-typed values where model and
+  concept<C> fit), isInstanceOf tests followed by repeated casts (where
   ifInstanceOf fits), PersistenceFacade/SNodePointer identities, plain Java collections instead
   of smodel and collections-language constructs, and list<node<C>> where nlist<C> fits. Such code
   breaks silently on rename and does not show up in Find Usages. Also flags hand-written null guards
@@ -125,6 +126,10 @@ the whole answer.
   `#instances(SNodeTypeCastExpression).where({it => it.leftExpression.isInstanceOf(VariableReference) && it.leftExpression:VariableReference.variableDeclaration.isInstanceOf(ParameterDeclaration)}).select({it => it.containingRoot.name + "." + it.ancestor<BaseMethodDeclaration>.name}).distinct`
   Parameter references are plain `VariableReference`s. There is no `ParameterReference` concept in
   `baseLanguage`, and a blueprint that names one leaves the reference unresolved.
+- Null guard in front of `isInstanceOf` (category 9), listed as `Root.method`:
+  `#instances(AndExpression).where({it => it.rightExpression.isInstanceOf(DotExpression) && it.rightExpression:DotExpression.operation.isInstanceOf(Node_IsInstanceOfOperation) && (it.leftExpression.isInstanceOf(NPENotEqualsExpression) || it.leftExpression.isInstanceOf(NotEqualsExpression) || (it.leftExpression.isInstanceOf(DotExpression) && it.leftExpression:DotExpression.operation.isInstanceOf(Node_IsNotNullOperation)))}).select({it => it.containingRoot.name + "." + it.ancestor<BaseMethodDeclaration>.name}).distinct`
+  `NPENotEqualsExpression` is `:ne:`. The query does not compare the two operands, so check
+  each hit for the same variable on both sides.
 - Enum lookup by a literal name (category 3):
   `#instances(Enum_FromNameOperation).where({it => it.nameExpression.isInstanceOf(StringLiteral)}).size`
 
@@ -244,6 +249,24 @@ branches on them (then `ifInstanceOf` is the fix, category 4).
    `node<ISysMLv2Expression> lhs = binary.left`, where `binary` is a typed parameter or a bound
    `SysMLv2BinaryExpression`. Flag `:BaseConcept` casts used only to make smodel operations available.
 
+   **The same holds for models and other meta-level values.** Code that keeps models, concepts or
+   pointers in OpenAPI Java types uses the smodel types instead:
+
+   | Java (OpenAPI) | smodel type |
+   |---|---|
+   | `SModel` (e.g. `set<SModel>`, `map<SModel, …>`, a parameter `SModel m`) | `model` (`jetbrains.mps.lang.smodel.structure.SModelType`), e.g. `set<model>` |
+   | `SAbstractConcept` / `SConcept` | `concept<C>` (`SConceptType`) |
+   | `SNodeReference` / `SModelReference` kept as values | `node-ptr<C>` / `model-ptr` (`SNodePointerType` / `SModelPointerType`) |
+
+   On a value typed `model`, smodel operations (`.roots(C)`, `.nodes(C)`, `.name`) work directly.
+   Where a Java API really needs the OpenAPI object (`SModel.getModule()`, `getReference()`), the
+   `/` downcast (`m/.getModule()`, `SemanticDowncastExpression`) crosses the boundary at that one
+   call, without typing the whole variable as `SModel`. Example: in `MetadataFilterContext` a
+   `set<SModel>` of visited models becomes `set<model>`. Find candidates with `FIND_USAGES` of
+   `8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)/~SModel`.
+   Leave `SModel` where it implements or overrides a Java/platform signature (a model root, a
+   persistence or `ModelRoot` API). Severity: `minor`.
+
    Report the signature, lookup, and affected callers as one finding. Use `FIND_USAGES` before
    proposing a signature change. Scan the rest of the affected method for the same pattern,
    including sibling roles and Java node collections, and include those sites in the replacement.
@@ -282,6 +305,14 @@ branches on them (then `ifInstanceOf` is the fix, category 4).
        `.children`), drop the guard. These operations are already null-safe: null in gives
        null, false or an empty sequence out. So `x != null && x.isInstanceOf(C)` becomes
        `x.isInstanceOf(C)`.
+     - The same holds for every spelling of that guard: `x :ne: null && x.isInstanceOf(C)`,
+       `x.isNotNull && x.isInstanceOf(C)`, and `x != null && x.isInstanceOf(C)`. `isInstanceOf`
+       generates `SNodeOperations.isInstanceOf(node, concept)`, which returns `false` for a null
+       node (checked in MPS 2026.1 `mps-core.jar`). Flag it only where the null check is the
+       direct left operand of the `&&` and the right operand is `isInstanceOf` on the same variable.
+       `x == null || !x.isInstanceOf(C)` is the negation and may be simplified to
+       `!x.isInstanceOf(C)` only if the null case should yield `true`; check the branch before you
+       suggest it.
    - Flag it only where the null branch yields exactly what the null-safe form gives (`null`,
      `false`, empty, nothing). A guard whose null branch reports an error, returns a different
      default, or protects several statements is not a finding.
