@@ -10,6 +10,27 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Grammar cells: an `optional` decides its visibility from the first feature in it only (2026-12-25)
+
+A grammar-cells `OptionalCell` is shown only when the **first** feature cell in its option
+(property, child or reference) has a value. Later features in the same option are ignored. An
+optional `{ [doc…] [result] }` body whose node has only `result` set is therefore hidden, together
+with the result. In `com.symo.sysmlv2.baselan` this hides the result expression of a body-only
+`require constraint { … }` (ConstraintUsage_Body, CalculationUsage_Body). A `renderingCondition`
+on the `OptionalCell` itself (not on its inner cell) is honoured and replaces the first-feature
+test. Write it explicitly whenever the option holds more than one feature.
+
+## A conditional punctuation-left on an empty name cell breaks caret placement (2026-12-25)
+
+`PunctuationLeftStyleClassItem` with a query such as `node.name == null` on a property cell does
+remove the double space that an empty name cell leaves (`doc  /* … */`). But on an empty label,
+punctuation-left makes caret position 0 illegal. With assertions on (editor tests),
+`EditorCell_Label.setCaretPosition` then fails with
+`AssertionError: Position 0 is not allowed for EditorCell_Label: ""`, for example while a
+`NodeSubstitutePatternEditor` is disposed. Interactively, the caret can no longer enter the empty
+name cell. Do not use punctuation on an empty editable cell to fix spacing. Hide the cell instead
+(an `optional`, or `emptyNoTargetText` for the `<no name>` text) or accept the extra space.
+
 ## Grammar cells: a component made only of hidden optionals/flags leaves an empty collection that swallows side transforms (2026-12-25)
 
 When an editor component, inlined by grammar cells or not, holds only grammar `optional`/`flag`
