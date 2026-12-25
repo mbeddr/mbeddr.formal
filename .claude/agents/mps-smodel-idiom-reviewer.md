@@ -75,6 +75,52 @@ Pass `projectPath` (the MPS project directory, not the repository root) on every
   confirm the concept, link or property and its exact name. If the concept's language is not
   imported by the model, say so; the fix then includes a model import or used language.
 
+## Search recipes: query first, read second
+
+Printing roots is slow: a large model costs tens of seconds per `get_project_structure` call and
+hundreds of `print_node` calls. Find the candidates with index queries first, then print only the
+roots that have hits. All the queries below were tested on `com.fasten.symo`. Scope them to the
+modules under review (`"scope":"modules","modules":[...]`) or use `"scope":"editable"` for the
+whole project.
+
+**Read-only `mps_mcp_query_nodes` queries** (you can run these yourself):
+
+| Smell | Query |
+|---|---|
+| `SNode` in any type position (parameter, return, local, generic argument) | `FIND_USAGES`, `nodeReference` = `8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)/~SNode` |
+| `java.util.List` (also `~ArrayList`, `~Map`, `~HashMap`, `~Set`, `~HashSet`, `~Collections`, `~Arrays`) | `FIND_USAGES`, `nodeReference` = `6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)/~List` |
+| `MetaAdapterFactory` | `FIND_USAGES`, `nodeReference` = `6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.adapter.structure(MPS.Core/)/~MetaAdapterFactory`. A wrong `java:` reference answers `NOT_FOUND`, so an empty list means no usages. For another class, copy the reference from a `ClassifierType` that uses it (AGENTIC VIEW prints `classifier=...@m1#~...` and the `m1` model line). |
+| how much there is | `FIND_INSTANCES` with `"detail":"count"` and `conceptRefs`: `jetbrains.mps.lang.smodel.structure.Enum_FromNameOperation`, `...smodel.structure.SNodeTypeCastExpression`, `jetbrains.mps.baseLanguage.structure.CastExpression`, `jetbrains.mps.baseLanguage.collections.structure.ListType` |
+
+Results above `maxInlineBytes` arrive as a temp JSON file. Group it by `modelReference`, `rootName`
+and `concept` (for example with a short Python snippet over the file) instead of reading it. Then
+print the parent of a hit (`GET_PARENT`, or AGENTIC VIEW of the method) to see whether the type is a
+parameter, return type, local, or generic argument of an ANTLR or platform boundary.
+
+**Console queries** (`mps_mcp_*_console_*` tools; load the `mps-console` skill). You are read-only
+and do not have these tools, so put the query in your report for the caller to run. A caller that
+fixes findings runs them before and after each pass. Write them as JSON blueprints generated with a
+script, as the skill's `references/mcp-insertion.md` shows; the `it` targets resolve on insert.
+Return values as one string (`"a=" + q1.size + " b=" + q2.size`) so that the response preview holds
+the whole answer.
+
+- Bare `node<>` overall, and as a parameter, local or return type:
+  `#instances(SNodeType).where({it => it.concept.isNull && it.parent.isInstanceOf(ParameterDeclaration)}).size`
+  (`LocalVariableDeclaration`, `BaseMethodDeclaration` for the other two).
+- `list<node<…>>` that should be `nlist<…>`:
+  `#instances(ListType).where({it => it.elementType.isInstanceOf(SNodeType)}).size`
+- Casts on a parameter, the evidence for a too-weak parameter type (category 5), listed as
+  `Root.method`:
+  `#instances(SNodeTypeCastExpression).where({it => it.leftExpression.isInstanceOf(VariableReference) && it.leftExpression:VariableReference.variableDeclaration.isInstanceOf(ParameterDeclaration)}).select({it => it.containingRoot.name + "." + it.ancestor<BaseMethodDeclaration>.name}).distinct`
+  Parameter references are plain `VariableReference`s. There is no `ParameterReference` concept in
+  `baseLanguage`, and a blueprint that names one leaves the reference unresolved.
+- Enum lookup by a literal name (category 3):
+  `#instances(Enum_FromNameOperation).where({it => it.nameExpression.isInstanceOf(StringLiteral)}).size`
+
+A cast on a parameter of type `node<C>` to a subconcept of `C` is still evidence when every caller
+passes that subconcept. It is not evidence when callers pass several subconcepts and the method
+branches on them (then `ifInstanceOf` is the fix, category 4).
+
 ## What you hunt for
 
 1. **Meta-model ids and names as constants**
