@@ -10,6 +10,24 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## `java.lang.String` → `string` bulk pass: generic type arguments are fine, find sites via the info check (2026-12-25)
+
+BaseLanguage `string` (`StringType`) is accepted everywhere `java.lang.String` was a type in our code,
+also as a type argument of Java generics (`Map<string, X>`, `new HashMap<string, X>()`,
+`List<string>`, a `StaticMethodCall` type argument) and as an array component type. Callers that still
+pass or receive `String` values (Java APIs returning `Map<String, X>`, ANTLR `getText()`) type-check
+unchanged, and the generated Java is identical. Keep `String` only on `@Override` signatures.
+
+- `mps_mcp_check_root_node_problems` lists every remaining site as info "It's recommended to use string
+  type" (`ConvertString_QuickFix`); the count is a cheap per-model before/after measure.
+- Every role that held such a `ClassifierType` accepted `StringType`; no `instanceof String` existed.
+  Check `link.getTargetConcept()` before replacing anyway, because `InstanceOfExpression.classType` and
+  `superclass`/`implementedInterface` only take a `ClassifierType`.
+- Do the replacement with console Java over the openapi (`PersistenceFacade...createNodeReference(id)
+  .resolve(repo)`, `model.createNode(StringType concept)`, `parent.insertChildBefore(link, new, old)`,
+  `parent.removeChild(old)`) that reads the node ids from a scratch file. Recall the same history entry
+  for each model, so one command does about 1000 sites per run.
+
 ## Whole-repository type-flow analysis from the console: compile outside MPS, load with a URLClassLoader (2026-12-25)
 
 A large console analysis (every slot, every call, every return across all models) is too big and
