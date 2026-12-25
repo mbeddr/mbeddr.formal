@@ -72,9 +72,6 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
-        <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
-      </concept>
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
@@ -120,9 +117,6 @@
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
-      </concept>
-      <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk">
-        <child id="1212687122400" name="typeParameter" index="1pMfVU" />
       </concept>
       <concept id="1107461130800" name="jetbrains.mps.baseLanguage.structure.Classifier" flags="ng" index="3pOWGL">
         <property id="2791683072064593257" name="packageName" index="2HnT6v" />
@@ -246,6 +240,12 @@
       </concept>
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
+      <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
+        <child id="540871147943773366" name="argument" index="25WWJ7" />
+      </concept>
+      <concept id="1151688443754" name="jetbrains.mps.baseLanguage.collections.structure.ListType" flags="in" index="_YKpA">
+        <child id="1151688676805" name="elementType" index="_ZDj9" />
+      </concept>
       <concept id="1153943597977" name="jetbrains.mps.baseLanguage.collections.structure.ForEachStatement" flags="nn" index="2Gpval">
         <child id="1153944400369" name="variable" index="2Gsz3X" />
         <child id="1153944424730" name="inputSequence" index="2GsD0m" />
@@ -254,7 +254,15 @@
       <concept id="1153944233411" name="jetbrains.mps.baseLanguage.collections.structure.ForEachVariableReference" flags="nn" index="2GrUjf">
         <reference id="1153944258490" name="variable" index="2Gs0qQ" />
       </concept>
+      <concept id="1237721394592" name="jetbrains.mps.baseLanguage.collections.structure.AbstractContainerCreator" flags="nn" index="HWqM0">
+        <child id="1237721435807" name="elementType" index="HW$YZ" />
+      </concept>
+      <concept id="1160600644654" name="jetbrains.mps.baseLanguage.collections.structure.ListCreatorWithInit" flags="nn" index="Tc6Ow" />
+      <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
       <concept id="1162935959151" name="jetbrains.mps.baseLanguage.collections.structure.GetSizeOperation" flags="nn" index="34oBXx" />
+      <concept id="1228228912534" name="jetbrains.mps.baseLanguage.collections.structure.DowncastExpression" flags="nn" index="3S9uib">
+        <child id="1228228959951" name="expression" index="3S9DZi" />
+      </concept>
     </language>
   </registry>
   <node concept="2S6QgY" id="fNDJbaT09P">
@@ -1803,17 +1811,14 @@
         <node concept="3cpWs8" id="2Zh0FIqDHvF" role="3cqZAp">
           <node concept="3cpWsn" id="2Zh0FIqDHvE" role="3cpWs9">
             <property role="TrG5h" value="list" />
-            <node concept="3uibUv" id="2Zh0FIqDHvG" role="1tU5fm">
-              <ref role="3uigEE" to="33ny:~List" resolve="List" />
-              <node concept="3uibUv" id="2Zh0FIqDHvH" role="11_B2D">
+            <node concept="_YKpA" id="7Sln6HsklPu" role="1tU5fm">
+              <node concept="3uibUv" id="2Zh0FIqDHvH" role="_ZDj9">
                 <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
               </node>
             </node>
             <node concept="2ShNRf" id="2Zh0FIqDH$J" role="33vP2m">
-              <node concept="1pGfFk" id="2Zh0FIqDH$O" role="2ShVmc">
-                <property role="373rjd" value="true" />
-                <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
-                <node concept="3uibUv" id="2Zh0FIqDH$P" role="1pMfVU">
+              <node concept="Tc6Ow" id="7Sln6HsklPt" role="2ShVmc">
+                <node concept="3uibUv" id="2Zh0FIqDH$P" role="HW$YZ">
                   <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
                 </node>
               </node>
@@ -1836,9 +1841,8 @@
                 <node concept="37vLTw" id="2Zh0FIqDH$S" role="2Oq$k0">
                   <ref role="3cqZAo" node="2Zh0FIqDHvE" resolve="list" />
                 </node>
-                <node concept="liA8E" id="2Zh0FIqDHHO" role="2OqNvi">
-                  <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                  <node concept="37vLTw" id="2Zh0FIqDHHP" role="37wK5m">
+                <node concept="TSZUe" id="7Sln6Ht46lS" role="2OqNvi">
+                  <node concept="37vLTw" id="2Zh0FIqDHHP" role="25WWJ7">
                     <ref role="3cqZAo" node="2Zh0FIqDHvQ" resolve="n" />
                   </node>
                 </node>
@@ -1848,8 +1852,10 @@
         </node>
         <node concept="3cpWs6" id="2Zh0FIqDHvU" role="3cqZAp">
           <node concept="2OqwBi" id="2Zh0FIqDHK8" role="3cqZAk">
-            <node concept="37vLTw" id="2Zh0FIqDH$X" role="2Oq$k0">
-              <ref role="3cqZAo" node="2Zh0FIqDHvE" resolve="list" />
+            <node concept="3S9uib" id="7Sln6HuomzN" role="2Oq$k0">
+              <node concept="37vLTw" id="2Zh0FIqDH$X" role="3S9DZi">
+                <ref role="3cqZAo" node="2Zh0FIqDHvE" resolve="list" />
+              </node>
             </node>
             <node concept="liA8E" id="2Zh0FIqDHK9" role="2OqNvi">
               <ref role="37wK5l" to="33ny:~List.toArray(java.lang.Object[])" resolve="toArray" />
