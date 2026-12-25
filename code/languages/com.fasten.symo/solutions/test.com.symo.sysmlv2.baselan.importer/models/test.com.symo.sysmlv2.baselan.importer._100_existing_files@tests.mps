@@ -27729,7 +27729,9 @@
       <property role="TrG5h" value="namedChild" />
       <node concept="37vLTG" id="6L2zd1tsV74" role="3clF46">
         <property role="TrG5h" value="parent" />
-        <node concept="3Tqbb2" id="6L2zd1tsV75" role="1tU5fm" />
+        <node concept="3Tqbb2" id="6L2zd1tsV75" role="1tU5fm">
+          <ref role="ehGHo" to="tpck:h0TrEE$" resolve="INamedConcept" />
+        </node>
       </node>
       <node concept="37vLTG" id="6L2zd1tsV76" role="3clF46">
         <property role="TrG5h" value="name" />

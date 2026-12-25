@@ -3392,7 +3392,9 @@
       </node>
       <node concept="37vLTG" id="6p3MfvoMeeE" role="3clF46">
         <property role="TrG5h" value="target" />
-        <node concept="3Tqbb2" id="6p3MfvoMeeF" role="1tU5fm" />
+        <node concept="3Tqbb2" id="6p3MfvoMeeF" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:3MUZSeI$44h" resolve="SysMLv2Definition" />
+        </node>
       </node>
       <node concept="37vLTG" id="6p3MfvoMeeG" role="3clF46">
         <property role="TrG5h" value="visited" />
@@ -5982,7 +5984,9 @@
       <property role="TrG5h" value="inheritedNameClashes" />
       <node concept="37vLTG" id="4efYLuX8e0H" role="3clF46">
         <property role="TrG5h" value="ns" />
-        <node concept="3Tqbb2" id="4efYLuX8juM" role="1tU5fm" />
+        <node concept="3Tqbb2" id="4efYLuX8juM" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:4N4m7hrYNgN" resolve="ISysMLv2Namespace" />
+        </node>
       </node>
       <node concept="3clFbS" id="4efYLuX8e0J" role="3clF47">
         <node concept="3cpWs8" id="4efYLuX8e0L" role="3cqZAp">
@@ -6386,7 +6390,9 @@
       <node concept="2I9FWS" id="7Sln6HeOXeE" role="3clF45" />
       <node concept="37vLTG" id="7Sln6HeOXeF" role="3clF46">
         <property role="TrG5h" value="ns" />
-        <node concept="3Tqbb2" id="7Sln6HeOXeG" role="1tU5fm" />
+        <node concept="3Tqbb2" id="7Sln6HeOXeG" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:4N4m7hrYNgN" resolve="ISysMLv2Namespace" />
+        </node>
       </node>
       <node concept="37vLTG" id="7Sln6HeOXeH" role="3clF46">
         <property role="TrG5h" value="members" />

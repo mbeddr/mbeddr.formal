@@ -19764,7 +19764,9 @@
       </node>
       <node concept="37vLTG" id="2pIkmJ4TZyo" role="3clF46">
         <property role="TrG5h" value="target" />
-        <node concept="3Tqbb2" id="2pIkmJ6mAUk" role="1tU5fm" />
+        <node concept="3Tqbb2" id="2pIkmJ6mAUk" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+        </node>
       </node>
       <node concept="3clFbS" id="2pIkmJ4TZyq" role="3clF47">
         <node concept="3clFbJ" id="2pIkmJ4TZyr" role="3cqZAp">

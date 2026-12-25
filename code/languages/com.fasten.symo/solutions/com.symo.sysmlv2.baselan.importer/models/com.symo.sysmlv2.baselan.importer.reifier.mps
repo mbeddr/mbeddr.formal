@@ -11118,7 +11118,9 @@
                 <ref role="37wK5l" to="5wt7:7vLXn5kZyXs" resolve="targetElement" />
               </node>
             </node>
-            <node concept="3Tqbb2" id="55GK_rcs3vW" role="1tU5fm" />
+            <node concept="3Tqbb2" id="55GK_rcs3vW" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
+            </node>
           </node>
         </node>
         <node concept="3clFbJ" id="55GK_rcs3vX" role="3cqZAp">

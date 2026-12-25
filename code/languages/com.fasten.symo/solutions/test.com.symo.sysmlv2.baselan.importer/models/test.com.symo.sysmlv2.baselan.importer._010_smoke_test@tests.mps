@@ -3131,7 +3131,9 @@
       </node>
       <node concept="37vLTG" id="3PUPjB2rI8P" role="3clF46">
         <property role="TrG5h" value="aNode" />
-        <node concept="3Tqbb2" id="3PUPjB2rIh2" role="1tU5fm" />
+        <node concept="3Tqbb2" id="3PUPjB2rIh2" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+        </node>
       </node>
       <node concept="37vLTG" id="3PUPjB2ruIv" role="3clF46">
         <property role="TrG5h" value="p" />
@@ -3456,7 +3458,9 @@
       <node concept="37vLTG" id="6coPuU3$F4Z" role="3clF46">
         <property role="TrG5h" value="aNode" />
         <property role="2Lvdk3" value="aNode" />
-        <node concept="3Tqbb2" id="6coPuU3$F51" role="1tU5fm" />
+        <node concept="3Tqbb2" id="6coPuU3$F51" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+        </node>
       </node>
       <node concept="37vLTG" id="6coPuU3$F52" role="3clF46">
         <property role="TrG5h" value="p" />
