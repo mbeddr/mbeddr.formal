@@ -10,6 +10,33 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Java collections → MPS collections bulk pass: what breaks after the retype (2026-12-25)
+
+Retyping `List<T>`/`Set<T>`/`Map<K,V>` declarations to `list<T>`/`set<T>`/`map<K,V>` (and
+`new ArrayList<>()` to `new arraylist<T>`) leaves call sites that MAKE may still compile but the
+model check rejects. `IS_SUBTYPE` says `list<T>` and `java.util.List<T>` are strong subtypes of each
+other, but a Java method call on an MPS-collection-typed operand still fails with "type list<string>
+is not a strong subtype of java.util.List" plus "reference ... out of search scope".
+
+- Rewrite each call to the collections operation (`.add`, `.addAll`, `.contains`, `.size`,
+  `.isEmpty`, `map[k]`, `map[k] = v`, `.containsKey`, `.removeAt`, `.indexOf`, ...). Where none
+  exists (`subList`, `toArray`, `iterator`, `entrySet`, `computeIfAbsent`, `getOrDefault`,
+  `putIfAbsent`, `retainAll`, a value-used `set.add`/`list.remove`), wrap the operand in
+  `downcast` (`DowncastExpression`).
+- `java.lang.Object` methods break too: `names.toString()` on a `set<string>` needs `downcast`.
+  A scan for `java.util` targets alone misses them.
+- A collections creator as an argument of a Java method call (`CopyUtil.copy(list, new
+  hashmap<..>)`, `Collections.synchronizedMap(new hashmap<..>)`) reports "Error: not available
+  here". Keep the Java `new HashMap<..>()` there.
+- An untyped `nlist<>` (for example a behavior method's bare return type) is not assignable to
+  `nlist<C>`. Retyping `List<node<C>>` to `nlist<C>` then breaks the assignment. Use
+  `list<node<C>>` there, which accepts both.
+- When a script creates operation nodes by short concept name, `IsEmptyOperation` exists in both
+  `collections` and `baseLanguage` (the string one). Picking the wrong one compiles to
+  `list.length() == 0`. Resolve concepts by fully qualified name.
+- In console scripts, `SModelName.getValue()` includes the stereotype (`java.util@java_stub`).
+  To compare a reference's target model with `java.util`, use `getLongName()`.
+
 ## `java.lang.String` → `string` bulk pass: generic type arguments are fine, find sites via the info check (2026-12-25)
 
 BaseLanguage `string` (`StringType`) is accepted everywhere `java.lang.String` was a type in our code,
