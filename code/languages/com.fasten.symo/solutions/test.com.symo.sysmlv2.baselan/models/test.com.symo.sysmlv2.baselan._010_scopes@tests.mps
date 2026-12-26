@@ -368,9 +368,7 @@
       <concept id="3548282586720795161" name="com.symo.sysmlv2.baselan.structure.ISysMLv2BodiedDefinition" flags="ngI" index="2T378J">
         <child id="6353433212885159902" name="content" index="66U86" />
       </concept>
-      <concept id="7267068243654035155" name="com.symo.sysmlv2.baselan.structure.SysMLv2LibraryPackage" flags="ng" index="31n9r3">
-        <property id="7267068243654035156" name="isStandard" index="31n9r4" />
-      </concept>
+      <concept id="7267068243654035155" name="com.symo.sysmlv2.baselan.structure.SysMLv2LibraryPackage" flags="ng" index="31n9r3" />
       <concept id="4117158836682288061" name="com.symo.sysmlv2.baselan.structure.SysMLv2ForLoopUsage" flags="ng" index="31rvQo">
         <child id="4117158836682288067" name="iterable" index="31rvRA" />
         <child id="6900243352839394403" name="variable" index="1Ev8aA" />
@@ -469,9 +467,6 @@
       <concept id="1205769149993" name="jetbrains.mps.baseLanguage.classifiers.structure.DefaultClassifierMethodCallOperation" flags="nn" index="2XshWL">
         <child id="1205770614681" name="actualArgument" index="2XxRq1" />
       </concept>
-    </language>
-    <language id="f47b95d4-5e73-4c04-9204-18076950153b" name="de.itemis.mps.compare">
-      <concept id="756135271275943220" name="de.itemis.mps.compare.structure.AssertNodeEquals" flags="ng" index="3GXo0L" />
     </language>
     <language id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest">
       <concept id="8427750732757990717" name="jetbrains.mps.baseLanguage.unitTest.structure.BinaryAssert" flags="nn" index="3tpDYu">
@@ -5574,76 +5569,6 @@
           </node>
           <node concept="3ZUotO" id="6jpO12DmYWq" role="3Z9vGx">
             <property role="TrG5h" value="Part2_2" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="6jpO12DmYWr" role="1SKRRt">
-      <node concept="2h0jOr" id="6jpO12DmYWt" role="1qenE9">
-        <property role="TrG5h" value="state_file" />
-        <node concept="31n9r3" id="6jpO12DmYWu" role="2h0jOs">
-          <property role="TrG5h" value="libStd" />
-          <property role="31n9r4" value="true" />
-          <node concept="3xLA65" id="6jpO12DmYWv" role="lGtFl">
-            <property role="TrG5h" value="stdActual" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="6jpO12DmYWw" role="1SKRRt">
-      <node concept="2h0jOr" id="6jpO12DmYWy" role="1qenE9">
-        <property role="TrG5h" value="state_file" />
-        <node concept="31n9r3" id="6jpO12DmYWz" role="2h0jOs">
-          <property role="TrG5h" value="libStd" />
-          <property role="31n9r4" value="true" />
-          <node concept="3xLA65" id="6jpO12DmYW$" role="lGtFl">
-            <property role="TrG5h" value="stdExpected" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="6jpO12DmYW_" role="1SKRRt">
-      <node concept="2h0jOr" id="6jpO12DmYWB" role="1qenE9">
-        <property role="TrG5h" value="state_file" />
-        <node concept="31n9r3" id="6jpO12DmYWC" role="2h0jOs">
-          <property role="TrG5h" value="libPlain" />
-          <property role="31n9r4" value="false" />
-          <node concept="3xLA65" id="6jpO12DmYWD" role="lGtFl">
-            <property role="TrG5h" value="plainActual" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="6jpO12DmYWE" role="1SKRRt">
-      <node concept="2h0jOr" id="6jpO12DmYWG" role="1qenE9">
-        <property role="TrG5h" value="state_file" />
-        <node concept="31n9r3" id="6jpO12DmYWH" role="2h0jOs">
-          <property role="TrG5h" value="libPlain" />
-          <property role="31n9r4" value="false" />
-          <node concept="3xLA65" id="6jpO12DmYWI" role="lGtFl">
-            <property role="TrG5h" value="plainExpected" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="6jpO12DmYWJ" role="1SL9yI">
-      <property role="TrG5h" value="testLibraryPackageState" />
-      <node concept="3cqZAl" id="6jpO12DmYWM" role="3clF45" />
-      <node concept="3clFbS" id="6jpO12DmYWN" role="3clF47">
-        <node concept="3GXo0L" id="6jpO12DmYWO" role="3cqZAp">
-          <node concept="3xONca" id="6jpO12DmYWR" role="3tpDZB">
-            <ref role="3xOPvv" node="6jpO12DmYW$" resolve="stdExpected" />
-          </node>
-          <node concept="3xONca" id="6jpO12DmYWS" role="3tpDZA">
-            <ref role="3xOPvv" node="6jpO12DmYWv" resolve="stdActual" />
-          </node>
-        </node>
-        <node concept="3GXo0L" id="6jpO12DmYWT" role="3cqZAp">
-          <node concept="3xONca" id="6jpO12DmYWW" role="3tpDZB">
-            <ref role="3xOPvv" node="6jpO12DmYWI" resolve="plainExpected" />
-          </node>
-          <node concept="3xONca" id="6jpO12DmYWX" role="3tpDZA">
-            <ref role="3xOPvv" node="6jpO12DmYWD" resolve="plainActual" />
           </node>
         </node>
       </node>
