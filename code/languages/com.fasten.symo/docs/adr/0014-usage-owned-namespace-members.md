@@ -21,7 +21,7 @@ and [KerML specification](https://www.omg.org/spec/KerML/1.0/PDF),
 
 `ISysMLv2Usage` extends `ISysMLv2Namespace`. The existing concrete Usage hierarchy
 and semantic usage interfaces inherit the capability uniformly. Namespace
-capability does not require inheriting the deprecated BodiedUsage concept.
+capability does not require inheriting the former BodiedUsage concept (since removed, see ADR 0005).
 
 `ISysMLv2Namespace.ownedMembers()` distinguishes owned declarations from the
 existing `localMembers()` lookup projection. The default adapts namespaces with

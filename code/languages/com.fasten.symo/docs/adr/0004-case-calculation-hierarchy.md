@@ -23,10 +23,9 @@ retained. `IncludeUseCaseUsage` inherits the repaired chain through `UseCaseUsag
 which their descendants now inherit. Calculation semantic-expression ancestry does
 not broaden the expression-syntax interface used in value and guard slots.
 
-The normative references are SysML 2.0 Part 1, §§8.3.19.2–3, 8.3.22.2–3,
-8.3.23.2–3, 8.3.24.3–4 and 8.3.25.3–4. SysML 2.1 Beta 2 has the same
-relevant ancestry. Positive semantic assertions include short specification
-references in the test model.
+The normative references are SysML 2.1 Beta 2, Part 1 (the [specification baseline](../../README.md#specification-baseline)), §§8.3.19.2–3, 8.3.22.2–3,
+8.3.23.2–3, 8.3.24.3–4 and 8.3.25.3–4. The clause references live in the concepts' `@doc`
+annotations (see *Spec traceability* below).
 
 `CalculationDefinition` now implements `ISysMLv2BodiedDefinition` and uses its
 `content` and `specializes` roles. Otherwise changing a case's superclass would
@@ -66,6 +65,26 @@ Validation in the running IDE:
   models check without errors. Grammar Cells reports its expected component
   inlining warning for the two extracted components; these use explicit composition,
   not overriding. Existing behavior/importer warnings remain outside this fix.
+
+`_210_CaseSemanticContracts` was later removed: its ancestry assertions only
+restated the structure aspect, and its clause references moved to `@doc`.
+
+## Spec traceability
+
+Clause numbers refer to the [specification baseline](../../README.md#specification-baseline) (SysML 2.1 Beta 2, Part 1).
+
+| Clause | Concept | Interface |
+|---|---|---|
+| 8.3.19.2 / 8.3.19.3 | `CalculationDefinition` / `CalculationUsage` | `ISysMLv2ReturnOwner` (definition), `ISysMLv2SemanticExpression` (usage) |
+| 8.3.22.2 / 8.3.22.3 | `CaseDefinition` / `CaseUsage` | `ISysMLv2SubjectOwner`, `ISysMLv2ReturnOwner` |
+| 8.3.23.2 / 8.3.23.3 | `AnalysisCaseDefinition` / `AnalysisCaseUsage` | inherited from Case |
+| 8.3.24.3 / 8.3.24.4 | `VerificationCaseDefinition` / `VerificationCaseUsage` | inherited from Case |
+| 8.3.25.3 / 8.3.25.4 | `UseCaseDefinition` / `UseCaseUsage` | inherited from Case |
+| 8.3.25.2 | `IncludeUseCaseUsage` | inherited from UseCase |
+
+`ISysMLv2SubjectOwner` (SubjectMembership 8.3.21.11, ActorMembership 8.3.21.2) and
+`ISysMLv2ReturnOwner` (KerML ReturnParameterMembership) are not spec metaclasses;
+their `@doc` names this ADR.
 
 This repairs inheritance and existing supported body forms. It does not implement
 all case semantic constraints: subject uniqueness, actor classification, objective

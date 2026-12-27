@@ -36,8 +36,7 @@ rather than enumerating concrete syntax concepts.
 
 ## Validation
 
-The normative baseline is [SysML 2.0 Part 1](https://www.omg.org/spec/SysML/2.0/Language/PDF),
-cross-checked against the 2.1 Beta 2 specification.
+The clause numbers refer to the [specification baseline](../../README.md#specification-baseline) (SysML 2.1 Beta 2, Part 1).
 
 | Membership | Owned usage | Owner | Reference |
 |---|---|---|---|
@@ -48,6 +47,9 @@ cross-checked against the 2.1 Beta 2 specification.
 | Assume / require | ConstraintUsage | Requirement definition/usage | 8.3.21.7 |
 | Frame | ConcernUsage | Requirement definition/usage | 8.3.21.5 |
 | Verify | RequirementUsage | Objective RequirementUsage | 8.3.24.2 |
+
+The concepts' `@doc` annotations carry these references (`ActorUsage`, `StakeholderUsage`,
+`ISysMLv2SubjectMembership`); the former `_140` part-ancestry assertions were removed.
 
 A shared membership constraint checks placement, including specialized owner
 families. The previous subject/actor/objective constraint roots delegate to the

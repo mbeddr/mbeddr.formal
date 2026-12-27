@@ -12,6 +12,9 @@ part. See finding 1 in the structure audit.
 The existing flow and calculation-definition ancestry is retained. The legacy
 `BodiedDefinition` and `BodiedUsage` abstractions remain under occurrence for
 their other consumers; their remaining semantic hierarchies need separate work.
+Update 2026-12-27: those abstractions have since been removed; constraints
+extend occurrence directly (see [ADR 0005](0005-requirement-constraint-hierarchy.md)),
+and only the shared syntax interfaces below remain.
 
 Shared features live on `ISysMLv2BodiedDefinition`, `ISysMLv2BodiedUsage` and
 `ISysMLv2Usage`. Their behavior implementations, editor components and importer
@@ -49,6 +52,20 @@ in the IDE. The latter include four new regression methods with 17 assertions.
 Semantic snapshots of 56,194 existing nodes in ten consumer models matched after
 migration and reload. The implementation aspects check without errors, and no
 migrations remain pending.
+
+## Spec traceability
+
+Clause references live in the concepts' `@doc` annotations, not in tests.
+Clause numbers refer to the [specification baseline](../../README.md#specification-baseline) (SysML 2.1 Beta 2, Part 1):
+
+| Clause | Concept | Interface |
+|---|---|---|
+| 8.3.17.3 / 8.3.17.4 | `ActionDefinition` / `ActionUsage` | — |
+| 8.3.18.5 / 8.3.18.6 | `StateDefinition` / `StateUsage` | `ISysMLv2BodiedUsage` (syntax only) |
+| 8.3.19.2 / 8.3.19.3 | `CalculationDefinition` / `CalculationUsage` | `ISysMLv2SemanticExpression` |
+
+`ISysMLv2SemanticExpression` and `ISysMLv2BodiedUsage` are not spec metaclasses;
+their `@doc` names this ADR.
 
 Broader MCP checks also report omitted `visibility` enum values in existing
 consumer data, plus unresolved external-library references and intentional

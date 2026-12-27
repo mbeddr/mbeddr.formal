@@ -14,9 +14,8 @@ AllocationDefinition -> ConnectionDefinition -> PartDefinition
 AllocationUsage -> ConnectionUsage -> PartUsage
 ```
 
-References: SysML 2.0 Part 1, §§8.3.26.5–7, 8.3.26.11 and 8.3.15.2–3. SysML
-2.1 Beta 2 specifies the same relevant parents. Positive test contracts have
-short specification references. Viewpoints remain requirements, as established by
+References: SysML 2.1 Beta 2, Part 1 (the [specification baseline](../../README.md#specification-baseline)), §§8.3.26.5–7, 8.3.26.11 and 8.3.15.2–3. The clause references live in
+the concepts' `@doc` annotations (see *Spec traceability* below). Viewpoints remain requirements, as established by
 [ADR 0005](0005-requirement-constraint-hierarchy.md).
 
 ## Share structural presentation without duplicate storage
@@ -63,7 +62,8 @@ which preserves IDs. The helper does not assign node IDs manually. Six detached-
 regressions verified wrapper IDs, qualified-name and body node identity, correct
 wrapper classification, and safe reruns before application to project models.
 Those six one-time migration tests were removed after successful application.
-Retained structural contracts live in `_230_StructuralSemanticContracts`.
+Retained structural contracts live in `_230_StructuralSemanticContracts`; its
+pure ancestry checks were later removed in favour of the `@doc` references.
 
 The normal migration pre-check requires legacy stored roles to remain applicable.
 Temporary compatibility interfaces were retained while applying the migration with
@@ -98,3 +98,13 @@ tests cover structural ancestry and feature ownership,
 allocation syntax boundaries, typed specialization, editor reference creation, bodies,
 direction, multiplicity and ordering. Changed aspects and importer are checked separately from generation
 because genuine-link normalization can hide source reference-scope errors.
+
+## Spec traceability
+
+Clause numbers refer to the [specification baseline](../../README.md#specification-baseline) (SysML 2.1 Beta 2, Part 1).
+
+| Clause | Concept | Interface |
+|---|---|---|
+| 8.3.26.7 / 8.3.26.11 | `ViewDefinition` / `ViewUsage` | — |
+| 8.3.26.5 / 8.3.26.6 | `RenderingDefinition` / `RenderingUsage` | — |
+| 8.3.15.2 / 8.3.15.3 | `AllocationDefinition` / `AllocationUsage` | `ISysMLv2ConnectorAsUsage` (8.3.13.5, inherited) |

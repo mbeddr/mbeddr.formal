@@ -11,10 +11,14 @@ following [ADR 0003](0003-semantic-inheritance-and-shared-syntax.md).
 The superclass chains are now:
 
 ```
-RequirementDefinition -> ConstraintDefinition -> BodiedDefinition
-RequirementUsage -> ConstraintUsage -> BodiedUsage
+RequirementDefinition -> ConstraintDefinition -> OccurrenceDefinition
+RequirementUsage -> ConstraintUsage -> OccurrenceUsage
 ConcernUsage / ViewpointUsage -> RequirementUsage
 ```
+
+Constraints get their shared declaration and body syntax from the
+`ISysMLv2BodiedDefinition` and `ISysMLv2BodiedUsage` interfaces, not from a
+superclass.
 
 Concern and viewpoint definitions already extend `RequirementDefinition` and retain
 that ancestry. Objective, framed-concern and requirement-verification usages inherit
@@ -36,9 +40,9 @@ the concrete `AssertConstraintUsage` concept. The satisfy-specific `isAsserted`
 property remains a syntax flag for the explicit `assert` keyword: omission of that
 keyword does not remove satisfaction's semantic assertion classification.
 
-Normative references: SysML 2.0 Part 1, §§8.3.20.2–4, 8.3.21.3–4,
-8.3.21.8–10 and 8.3.26.8–9. SysML 2.1 Beta 2 has the same relevant
-ancestry. Positive regression contracts include short specification references.
+Normative references: SysML 2.1 Beta 2, Part 1 (the [specification baseline](../../README.md#specification-baseline)), §§8.3.20.2–4, 8.3.21.3–4,
+8.3.21.8–10 and 8.3.26.8–9. The clause references live in the concepts' `@doc` annotations
+(see *Spec traceability* below).
 
 ## Preserve requirement textual syntax
 
@@ -81,13 +85,38 @@ scope/semantic tests pass**, including 14 new test methods. The changed language
 aspects and importer check without errors. The migration is applied with no pending
 steps; existing unrelated warnings remain.
 
+The pure ancestry and classification methods of `_220` were later removed (they
+only restated the structure aspect); the placement-rule, negation and textual-syntax
+contracts remain.
+
 Further semantic work remains separate: requirement subject uniqueness, actor and
 stakeholder classification, assumption/requirement implication evaluation,
 satisfaction bindings, and reference-target typing policies are not implemented
 by this inheritance repair.
 
-The intermediate `BodiedDefinition` and `BodiedUsage` superclasses remain in this
-commit. A follow-up should make constraints extend `OccurrenceDefinition` and
-`OccurrenceUsage` directly, explicitly retain the shared syntax interfaces and
-required behavior, and verify their descendants. Removing those intermediate
-parents is not part of the implementation recorded here.
+When this ADR was first implemented, constraints still extended the intermediate
+`BodiedDefinition` and `BodiedUsage` superclasses; removing them was left to a
+follow-up.
+
+Update 2026-12-27: that follow-up is done. `ConstraintDefinition` and
+`ConstraintUsage` now extend `OccurrenceDefinition` and `OccurrenceUsage`
+directly and keep the shared syntax through the `ISysMLv2BodiedDefinition` and
+`ISysMLv2BodiedUsage` interfaces. The `BodiedDefinition` and `BodiedUsage`
+concepts no longer exist. The requirement, concern, viewpoint, satisfy and assert
+chains above are unchanged.
+
+## Spec traceability
+
+Clause numbers refer to the [specification baseline](../../README.md#specification-baseline) (SysML 2.1 Beta 2, Part 1).
+
+| Clause | Concept | Interface |
+|---|---|---|
+| 8.3.20.3 / 8.3.20.4 | `ConstraintDefinition` / `ConstraintUsage` | `ISysMLv2SemanticPredicate` / `ISysMLv2SemanticBooleanExpression` |
+| 8.3.20.2 | `AssertConstraintUsage` | `ISysMLv2AssertConstraintUsage` |
+| 8.3.21.8 / 8.3.21.9 | `RequirementDefinition` / `RequirementUsage` | `ISysMLv2SubjectOwner` |
+| 8.3.21.3 / 8.3.21.4 | `ConcernDefinition` / `ConcernUsage` | inherited from Requirement |
+| 8.3.26.8 / 8.3.26.9 | `ViewpointDefinition` / `ViewpointUsage` | inherited from Requirement |
+| 8.3.21.10 | `SatisfyRequirementUsage` | `ISysMLv2AssertConstraintUsage` |
+| 8.3.21.7 | `RequirementConstraintUsage` (assume / require) | — |
+
+The four interfaces are not spec metaclasses; their `@doc` names this ADR.
