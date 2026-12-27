@@ -357,7 +357,7 @@
     <property role="EcuMT" value="7140692429570900087" />
     <property role="TrG5h" value="SysMLv2PortDefinition" />
     <property role="34LRSv" value="port def" />
-    <property role="R4oN_" value="SysML v2 port definition" />
+    <property role="R4oN_" value="port definition" />
     <property role="3GE5qa" value="part.port" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
     <node concept="1TJgyj" id="6coPuU2Tg1X" role="1TKVEi">
@@ -373,12 +373,15 @@
     <node concept="PrWs8" id="4QEfSMBnOHk" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PxQ" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.12.5 PortDefinition. General classes: OccurrenceDefinition (8.3.9.3), Structure (KerML)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6coPuU2Tg1T">
     <property role="EcuMT" value="7140692429570900089" />
     <property role="TrG5h" value="SysMLv2PortUsage" />
     <property role="34LRSv" value="port" />
-    <property role="R4oN_" value="SysML v2 port usage" />
+    <property role="R4oN_" value="port usage" />
     <property role="3GE5qa" value="part.port" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="6coPuU2Tg26" role="PzmwI">
@@ -418,6 +421,9 @@
     <node concept="PrWs8" id="1AFN7wdnzgZ" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PxU" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.12.6 PortUsage. General classes: OccurrenceUsage (8.3.9.4)." />
+    </node>
   </node>
   <node concept="PlHQZ" id="6coPuU2Tg1V">
     <property role="EcuMT" value="7140692429570900091" />
@@ -429,7 +435,7 @@
     <property role="EcuMT" value="7140692429574298123" />
     <property role="TrG5h" value="SysMLv2ItemDefinition" />
     <property role="34LRSv" value="item def" />
-    <property role="R4oN_" value="SysML v2 item definition" />
+    <property role="R4oN_" value="item definition" />
     <property role="3GE5qa" value="part.item" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
     <node concept="1TJgyj" id="6coPuU36dCg" role="1TKVEi">
@@ -445,12 +451,15 @@
     <node concept="PrWs8" id="4QEfSMBnOHe" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PxY" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.10.2 ItemDefinition. General classes: OccurrenceDefinition (8.3.9.3), Structure (KerML)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6coPuU36dCd">
     <property role="EcuMT" value="7140692429574298125" />
     <property role="TrG5h" value="SysMLv2ItemUsage" />
     <property role="34LRSv" value="item" />
-    <property role="R4oN_" value="SysML v2 item usage" />
+    <property role="R4oN_" value="item usage" />
     <property role="3GE5qa" value="part.item" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="6coPuU36dCo" role="PzmwI">
@@ -485,6 +494,9 @@
     <node concept="PrWs8" id="1AFN7wdnzbI" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Py2" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.10.3 ItemUsage. General classes: OccurrenceUsage (8.3.9.4)." />
+    </node>
   </node>
   <node concept="PlHQZ" id="6coPuU36dCe">
     <property role="EcuMT" value="7140692429574298126" />
@@ -504,7 +516,7 @@
   <node concept="1TIwiD" id="6coPuU3buuw">
     <property role="EcuMT" value="7140692429575677856" />
     <property role="TrG5h" value="SysMLv2Usage" />
-    <property role="R4oN_" value="SysML v2 Usage (Feature): common supertype of all usages; owns subsetting and redefinition" />
+    <property role="R4oN_" value="usage" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
@@ -528,6 +540,9 @@
     </node>
     <node concept="PrWs8" id="34Y23q90Hlk" role="PzmwI">
       <ref role="PrY4T" node="34Y23q90Hla" resolve="ISysMLv2Usage" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3Py6" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.6.4 Usage. General classes: Feature (KerML). Abstract base of all usages; owns the typing, subsetting, redefinition, reference subsetting, cross subsetting and multiplicity parts of the declaration." />
     </node>
   </node>
   <node concept="PlHQZ" id="4N4m7hrYNgN">
@@ -569,16 +584,19 @@
     <property role="EcuMT" value="3828348643708195210" />
     <property role="TrG5h" value="SysMLv2Documentation" />
     <property role="34LRSv" value="doc" />
-    <property role="R4oN_" value="documentation comment: doc [name] [locale &quot;..&quot;] /* ... */ (spec: Documentation, a Comment whose documented element is its owner). Inherited comment parts 'about' and 'bare' are deliberately hidden in editor and text: the spec's doc grammar has no about list and always uses the doc keyword." />
+    <property role="R4oN_" value="documentation" />
     <property role="3GE5qa" value="annotation" />
     <property role="OYnhT" value="documentation comment: [visibility] doc [name] [locale &quot;..&quot;] /* ... */ (spec: Documentation, a Comment whose documented element is its owner). Inherited comment parts 'about' and 'bare' are deliberately hidden in editor and text: the spec's doc grammar has no about list and always uses the doc keyword." />
     <ref role="1TJDcQ" node="5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
+    <node concept="t5JxF" id="6ZoYoxuOC5w" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.2.3.5 Documentation. General classes: Comment (8.3.2.3.4). Textual notation: SysML 2.1 Beta 2, Part 1, 8.2.2.4.2: doc [name] [locale &quot;..&quot;] /* ... */. The inherited comment parts 'about' and 'bare' are hidden in editor and text: the doc grammar has no about list and always uses the doc keyword." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$Nm2Kh">
     <property role="EcuMT" value="6214786105868823569" />
     <property role="TrG5h" value="SysMLv2Comment" />
     <property role="34LRSv" value="comment /*" />
-    <property role="R4oN_" value="SysML v2 comment: [comment [name] [about A, B] [locale &quot;..&quot;]] /* ... */" />
+    <property role="R4oN_" value="comment" />
     <property role="3GE5qa" value="annotation" />
     <property role="OYnhT" value="SysML v2 comment: [visibility] [comment [name] [about A, B] [locale &quot;..&quot;]] /* ... */" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
@@ -631,12 +649,15 @@
     <node concept="PrWs8" id="6DJ7CKnQzYh" role="PzmwI">
       <ref role="PrY4T" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pya" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.2.3.4 Comment. General classes: AnnotatingElement (8.3.2.3.2). Textual notation: SysML 2.1 Beta 2, Part 1, 8.2.2.4.2: [comment [name] [about A, B]] [locale &quot;..&quot;] /* ... */." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NGOn8">
     <property role="EcuMT" value="6214786105874793928" />
     <property role="TrG5h" value="SysMLv2TextualRepresentation" />
     <property role="34LRSv" value="rep" />
-    <property role="R4oN_" value="SysML v2 textual representation: [visibility] [rep [name]] language &quot;..&quot; /* ... */" />
+    <property role="R4oN_" value="textual representation" />
     <property role="3GE5qa" value="annotation" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="5oZmK$NGOn9" role="1TKVEl">
@@ -681,20 +702,26 @@
     <node concept="PrWs8" id="6DJ7CKnQzYd" role="PzmwI">
       <ref role="PrY4T" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pye" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.2.3.6 TextualRepresentation. General classes: AnnotatingElement (8.3.2.3.2). Textual notation: SysML 2.1 Beta 2, Part 1, 8.2.2.4.3: [visibility] [rep [name]] language &quot;..&quot; /* ... */." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NNehb">
     <property role="EcuMT" value="6214786105876472907" />
     <property role="TrG5h" value="SysMLv2MetadataDefinition" />
     <property role="34LRSv" value="metadata def" />
-    <property role="R4oN_" value="SysML v2 metadata definition" />
+    <property role="R4oN_" value="metadata definition" />
     <property role="3GE5qa" value="metadata" />
     <ref role="1TJDcQ" node="6coPuU36dCb" resolve="SysMLv2ItemDefinition" />
+    <node concept="t5JxF" id="6ZoYoxv3Pyi" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.27.2 MetadataDefinition. General classes: ItemDefinition (8.3.10.2), Metaclass (KerML)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NNehd">
     <property role="EcuMT" value="6214786105876472909" />
     <property role="TrG5h" value="SysMLv2MetadataUsage" />
     <property role="34LRSv" value="metadata" />
-    <property role="R4oN_" value="SysML v2 metadata: (@ | metadata) [name :] Type [about A, B] (; | { values })" />
+    <property role="R4oN_" value="metadata usage" />
     <property role="3GE5qa" value="metadata" />
     <ref role="1TJDcQ" node="6coPuU36dCd" resolve="SysMLv2ItemUsage" />
     <node concept="1TJgyi" id="5oZmK$NNeho" role="1TKVEl">
@@ -725,11 +752,14 @@
       <ref role="20lvS9" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
       <ref role="20ksaX" node="7JKstLNgG9a" resolve="content" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pym" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.27.3 MetadataUsage. General classes: ItemUsage (8.3.10.3), MetadataFeature (KerML). Textual notation 8.2.2.27: (@ | metadata) [name :] Type [about A, B] (; | { values })." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5oZmK$NNehf">
     <property role="EcuMT" value="6214786105876472911" />
     <property role="TrG5h" value="SysMLv2LiteralExpression" />
-    <property role="R4oN_" value="literal (string, integer, real, boolean) kept as source text" />
+    <property role="R4oN_" value="literal" />
     <property role="3GE5qa" value="expressions.literals" />
     <property role="R5$K7" value="true" />
     <property role="OYnhT" value="abstract literal (KerML 8.3.4.8); one sub-concept per kind" />
@@ -758,14 +788,17 @@
     <property role="EcuMT" value="717440187291777379" />
     <property role="TrG5h" value="SysMLv2ConnectionDefinition" />
     <property role="34LRSv" value="connection def" />
-    <property role="R4oN_" value="SysML v2 connection definition" />
+    <property role="R4oN_" value="connection definition" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+    <node concept="t5JxF" id="6ZoYoxv3Pyq" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.13.3 ConnectionDefinition. General classes: PartDefinition (8.3.11.2), AssociationStructure (KerML)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="BOR0Mn7r__">
     <property role="EcuMT" value="717440187291777381" />
     <property role="TrG5h" value="SysMLv2ConnectorEnd" />
-    <property role="R4oN_" value="SysML v2 ConnectorEnd: a reference usage end of a connector: [[n]] [name references] a.b.c" />
+    <property role="R4oN_" value="connector end" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="fNDJbaAFwY" role="PzmwI">
@@ -774,12 +807,15 @@
     <node concept="PrWs8" id="swsL8wzPse" role="PzmwI">
       <ref role="PrY4T" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pyu" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.13.1 ConnectorEnd (a ReferenceUsage, 8.3.6.3), owned through EndFeatureMembership (KerML 1.1 Beta 2, 8.3.3.3.3): [[n]] [name references] a.b.c. See ADR 0053." />
+    </node>
   </node>
   <node concept="1TIwiD" id="BOR0Mn7r_A">
     <property role="EcuMT" value="717440187291777382" />
     <property role="TrG5h" value="SysMLv2ConnectionUsage" />
     <property role="34LRSv" value="connect" />
-    <property role="R4oN_" value="SysML v2 connection usage: [connection [name] [: Type]] connect a.b to c.d;" />
+    <property role="R4oN_" value="connection usage" />
     <property role="3GE5qa" value="connection" />
     <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
@@ -791,38 +827,50 @@
     <node concept="PrWs8" id="3MUZSeHMA4G" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pyy" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.13.4 ConnectionUsage. General classes: PartUsage (8.3.11.3), ConnectorAsUsage (8.3.13.5). Abstract: the binary and n-ary notations (BinaryConnectorPart, NaryConnectorPart, 8.2.2.13.1) are separate concepts (ADR 0054)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeG2mDd">
     <property role="EcuMT" value="4376090928935955021" />
     <property role="TrG5h" value="SysMLv2InterfaceDefinition" />
     <property role="34LRSv" value="interface def" />
-    <property role="R4oN_" value="SysML v2 interface definition: interface def Name { end port ...; }" />
+    <property role="R4oN_" value="interface definition" />
     <property role="3GE5qa" value="interface" />
     <ref role="1TJDcQ" node="BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
+    <node concept="t5JxF" id="6ZoYoxv3PyA" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.14.2 InterfaceDefinition. General classes: ConnectionDefinition (8.3.13.3). Textual notation 8.2.2.14.1: interface def Name { end port ...; }." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeG2mDe">
     <property role="EcuMT" value="4376090928935955022" />
     <property role="TrG5h" value="SysMLv2InterfaceUsage" />
     <property role="34LRSv" value="interface" />
-    <property role="R4oN_" value="SysML v2 interface usage: interface [name] [: Type] connect a.p to b.q;" />
+    <property role="R4oN_" value="interface usage" />
     <property role="3GE5qa" value="interface" />
     <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
+    <node concept="t5JxF" id="6ZoYoxv3PyE" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.14.3 InterfaceUsage. General classes: ConnectionUsage (8.3.13.4). Abstract: the binary and n-ary notations (BinaryInterfacePart, NaryInterfacePart, 8.2.2.14.2) are separate concepts (ADR 0054)." />
+    </node>
   </node>
   <node concept="PlHQZ" id="3MUZSeG_f$B">
     <property role="EcuMT" value="4376090928945101095" />
     <property role="TrG5h" value="ISysMLv2Expression" />
-    <property role="R4oN_" value="SysML v2 expression" />
+    <property role="R4oN_" value="expression" />
     <property role="3GE5qa" value="expressions" />
     <node concept="PrWs8" id="34Y23q9TWAD" role="PrDN$">
       <ref role="PrY4T" node="34Y23q8cBCr" resolve="ISysMLv2SemanticExpression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3PyI" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: syntax contract for what may stand in an expression slot (Expression, KerML 1.1 Beta 2, 8.3.4.7.3). The semantic classification is ISysMLv2SemanticExpression. See ADR 0003." />
     </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeGZXvw">
     <property role="EcuMT" value="4376090928952104928" />
     <property role="TrG5h" value="SysMLv2BindingUsage" />
     <property role="34LRSv" value="bind" />
-    <property role="R4oN_" value="SysML v2 binding connector usage: [binding [name]] bind a.b = c.d;" />
+    <property role="R4oN_" value="binding connector" />
     <property role="3GE5qa" value="binding" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="1TJgyi" id="3MUZSeGZXvx" role="1TKVEl">
@@ -858,12 +906,15 @@
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PyM" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.13.2 BindingConnectorAsUsage. General classes: ConnectorAsUsage (8.3.13.5), BindingConnector (KerML). Textual notation 8.2.2.13.2: [binding [name]] bind a.b = c.d;" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHmu9H">
     <property role="EcuMT" value="4376090928958005869" />
     <property role="TrG5h" value="SysMLv2FlowDefinition" />
     <property role="34LRSv" value="flow def" />
-    <property role="R4oN_" value="SysML v2 flow definition: flow def Name { ... }" />
+    <property role="R4oN_" value="flow definition" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
     <node concept="PrWs8" id="3MUZSeHMA4n" role="PzmwI">
@@ -879,12 +930,15 @@
     <node concept="PrWs8" id="4QEfSMBnOHq" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PyQ" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.16.2 FlowDefinition. General classes: ActionDefinition (8.3.17.3), Interaction (KerML)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHmu9I">
     <property role="EcuMT" value="4376090928958005870" />
     <property role="TrG5h" value="SysMLv2FlowUsage" />
     <property role="34LRSv" value="flow" />
-    <property role="R4oN_" value="SysML v2 flow usage: flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    <property role="R4oN_" value="flow usage" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3MUZSeHmu9J" role="1TKVEi">
@@ -926,49 +980,64 @@
     <node concept="PrWs8" id="1AFN7wdnzJk" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PyU" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.16.3 FlowUsage. General classes: ActionUsage (8.3.17.4), ConnectorAsUsage (8.3.13.5), Flow (KerML). Textual notation 8.2.2.16: flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aH">
     <property role="EcuMT" value="4376090928965370541" />
     <property role="TrG5h" value="SysMLv2OccurrenceDefinition" />
-    <property role="R4oN_" value="SysML v2 OccurrenceDefinition (8.3.9.2): abstract base of item and action definitions" />
+    <property role="R4oN_" value="occurrence definition" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="3MUZSeI$44h" resolve="SysMLv2Definition" />
+    <node concept="t5JxF" id="6ZoYoxuLbKH" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.9.3 OccurrenceDefinition. General classes: Definition (8.3.6.2), Class (KerML). Abstract base of item and action definitions." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aI">
     <property role="EcuMT" value="4376090928965370542" />
     <property role="TrG5h" value="SysMLv2OccurrenceUsage" />
-    <property role="R4oN_" value="SysML v2 OccurrenceUsage (8.3.9.3): abstract base of item, port and action usages" />
+    <property role="R4oN_" value="occurrence usage" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="5CIG3cxONK3" role="PzmwI">
       <ref role="PrY4T" node="5CIG3cxOLZN" resolve="ISysMLv2SupportSourceSuccession" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLkNU" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.9.4 OccurrenceUsage. General classes: Usage (8.3.6.4). Abstract base of item, port and action usages." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aJ">
     <property role="EcuMT" value="4376090928965370543" />
     <property role="TrG5h" value="SysMLv2ActionDefinition" />
-    <property role="R4oN_" value="SysML v2 ActionDefinition (8.3.17.2): abstract placeholder, actions are not modelled yet" />
+    <property role="R4oN_" value="action definition" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuLtR7" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.3 ActionDefinition. General classes: OccurrenceDefinition (8.3.9.3), Behavior (KerML). Abstract base: the ordinary action def (8.2.2.17.1), StateDefinition (8.3.18.5) and CalculationDefinition (8.3.19.2) specialize it." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aK">
     <property role="EcuMT" value="4376090928965370544" />
     <property role="TrG5h" value="SysMLv2ActionUsage" />
-    <property role="R4oN_" value="SysML v2 ActionUsage (8.3.17.3): abstract placeholder, actions are not modelled yet" />
+    <property role="R4oN_" value="action usage" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="fNDJb5ewy5" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLuHi" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.4 ActionUsage. General classes: OccurrenceUsage (8.3.9.4), Step (KerML). Abstract base: the ordinary action declaration (8.2.2.17.2), StateUsage (8.3.18.6), CalculationUsage (8.3.19.3) and the action nodes of 8.3.17 specialize it." />
+    </node>
   </node>
   <node concept="PlHQZ" id="3MUZSeHM$aL">
     <property role="EcuMT" value="4376090928965370545" />
     <property role="TrG5h" value="ISysMLv2ConnectorAsUsage" />
-    <property role="R4oN_" value="SysML v2 ConnectorAsUsage (8.3.13.x): usages that are also connectors; connectorEnds are the ordered end features" />
+    <property role="R4oN_" value="connector as usage" />
     <property role="3GE5qa" value="base" />
     <node concept="1TJgyj" id="BOR0Mn7r_I" role="1TKVEi">
       <property role="IQ2ns" value="717440187291777390" />
@@ -980,11 +1049,14 @@
     <node concept="PrWs8" id="7Sln6Ho3C8k" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLvzt" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.13.5 ConnectorAsUsage. General classes: Usage (8.3.6.4), Connector (KerML). Mixed into usages that are also connectors (e.g. SuccessionAsUsage 8.3.13.6, AllocationUsage 8.3.15.3 through ConnectionUsage); connectorEnds are the ordered end features." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeI$44h">
     <property role="EcuMT" value="4376090928978346257" />
     <property role="TrG5h" value="SysMLv2Definition" />
-    <property role="R4oN_" value="SysML v2 Definition (8.3.6.2): abstract base of all definitions" />
+    <property role="R4oN_" value="definition" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
@@ -1023,6 +1095,9 @@
       <property role="TrG5h" value="specializes" />
       <ref role="20lvS9" node="fNDJb6KWCy" resolve="SysMLv2DefinitionRef" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLCAE" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.6.2 Definition. General classes: Classifier (KerML). Abstract base of all definitions." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6jpO12_xkrj">
     <property role="EcuMT" value="7267068243654035155" />
@@ -1058,10 +1133,10 @@
   <node concept="PlHQZ" id="6jpO12Ek_66">
     <property role="EcuMT" value="7267068243734581638" />
     <property role="TrG5h" value="ISysMLv2Type" />
-    <property role="R4oN_" value="SysML v2 Type (KerML 7.3): common supertype of definitions and usages, carries isAbstract" />
+    <property role="R4oN_" value="type" />
     <property role="3GE5qa" value="base" />
     <node concept="t5JxF" id="6jpO12Ek_67" role="lGtFl">
-      <property role="t5JxN" value="Common interface implemented by SysMLv2Definition and SysMLv2Usage. Carries the spec's Type.isAbstract flag (default false)." />
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.3.1.10 Type (textual notation 7.3.2). Common interface implemented by SysMLv2Definition and SysMLv2Usage. Carries the spec's Type.isAbstract flag (default false)." />
     </node>
     <node concept="1TJgyi" id="6jpO12Ek_68" role="1TKVEl">
       <property role="IQ2nx" value="7267068243734581640" />
@@ -1086,7 +1161,7 @@
     <property role="EcuMT" value="7354895567553737694" />
     <property role="TrG5h" value="SysMLv2Alias" />
     <property role="34LRSv" value="alias" />
-    <property role="R4oN_" value="SysML v2 alias member: alias &lt;short&gt; Name for Qualified::Target;" />
+    <property role="R4oN_" value="alias" />
     <property role="3GE5qa" value="package" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="6ohPCO08Ffw" role="PzmwI">
@@ -1126,11 +1201,14 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="7vLXn5hwLPc" resolve="SysMLv2QualifiedName" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PyY" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.5.1 AliasMember (a Membership, KerML 1.1 Beta 2, 8.3.2.4.3): alias &lt;short&gt; Name for Qualified::Target;" />
+    </node>
   </node>
   <node concept="PlHQZ" id="3VmcprQOArC">
     <property role="EcuMT" value="4527860999823451880" />
     <property role="TrG5h" value="ISysMLv2Member" />
-    <property role="R4oN_" value="SysML v2 member (KerML 8.2.2.3): a namespace member that carries a visibility prefix; definitions, usages and packages reuse it" />
+    <property role="R4oN_" value="namespace member" />
     <property role="3GE5qa" value="base" />
     <node concept="1TJgyi" id="3VmcprQOArD" role="1TKVEl">
       <property role="IQ2nx" value="4527860999823451881" />
@@ -1139,6 +1217,9 @@
     </node>
     <node concept="PrWs8" id="7Sln6Ho3C9g" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuLDsP" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.2.4.3 Membership (visibility). Not a metaclass of its own: a namespace member that carries the visibility of its membership; definitions, usages and packages reuse it." />
     </node>
   </node>
   <node concept="1TIwiD" id="fNDJb6KWCy">
@@ -1152,7 +1233,7 @@
     <property role="EcuMT" value="284754763101489699" />
     <property role="TrG5h" value="SysMLv2ReferenceUsage" />
     <property role="34LRSv" value="ref" />
-    <property role="R4oN_" value="SysML v2 ReferenceUsage (8.3.8.x): [direction] ref name [: Type] [:&gt; subsets] [:&gt;&gt; redefines]; also the keyword-less 'in x :&gt; T'" />
+    <property role="R4oN_" value="reference usage" />
     <property role="3GE5qa" value="reference" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="fNDJb6KWCE" role="PzmwI">
@@ -1189,11 +1270,14 @@
     <node concept="PrWs8" id="1AFN7wdnz8O" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLEj0" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.6.3 ReferenceUsage. General classes: Usage (8.3.6.4). Textual notation 8.2.2.6.3: [direction] ref name [: Type] [:&gt; subsets] [:&gt;&gt; redefines]; also the keyword-less 'in x :&gt; T'." />
+    </node>
   </node>
   <node concept="1TIwiD" id="fNDJb8FIGU">
     <property role="EcuMT" value="284754763133676346" />
     <property role="TrG5h" value="SysMLv2PlainTextExpression" />
-    <property role="R4oN_" value="arbitrary SysML v2 expression kept as uninterpreted source text (e.g. 10.0 [N * m])" />
+    <property role="R4oN_" value="expression as text" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="fNDJb8FIGV" role="1TKVEl">
@@ -1204,6 +1288,9 @@
     <node concept="PrWs8" id="fNDJb8FIGW" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pz2" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: an expression outside the supported expression subset, kept as uninterpreted source text (e.g. 10.0 [N * m]). See docs/known-limitations.md." />
+    </node>
   </node>
   <node concept="PlHQZ" id="7PctyxXA185">
     <property role="EcuMT" value="9028721269248889349" />
@@ -1213,15 +1300,18 @@
   <node concept="1TIwiD" id="7PctyxXPFZp">
     <property role="EcuMT" value="9028721269252997081" />
     <property role="TrG5h" value="SysMLv2EnumerationDefinition" />
-    <property role="R4oN_" value="SysML v2 enumeration definition (8.3.8.2): an attribute definition whose body lists enumerated values" />
+    <property role="R4oN_" value="enumeration definition" />
     <property role="3GE5qa" value="part.attribute" />
     <property role="34LRSv" value="enum def" />
     <ref role="1TJDcQ" node="7JKstLNmmWw" resolve="SysMLv2AttributeDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuLF9b" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.8.2 EnumerationDefinition. General classes: AttributeDefinition (8.3.7.2). The body lists the enumerated values." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7PctyxXPFZq">
     <property role="EcuMT" value="9028721269252997082" />
     <property role="TrG5h" value="SysMLv2EnumerationUsage" />
-    <property role="R4oN_" value="SysML v2 enumeration usage (8.3.8.3): an attribute usage typed by an enumeration; written 'enum x' anywhere attributes may appear, and as a bare enumerated value (omitKeyword) inside an enum def" />
+    <property role="R4oN_" value="enumeration usage" />
     <property role="3GE5qa" value="part.attribute" />
     <property role="34LRSv" value="enum" />
     <ref role="1TJDcQ" node="7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
@@ -1230,12 +1320,15 @@
       <property role="TrG5h" value="omitKeyword" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLOco" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.8.3 EnumerationUsage. General classes: AttributeUsage (8.3.7.3). An attribute usage typed by an enumeration; written 'enum x' wherever attributes may appear, and as a bare enumerated value (omitKeyword) inside an enum def." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxsPPNy">
     <property role="EcuMT" value="6353433212862553314" />
     <property role="TrG5h" value="SysMLv2CalculationDefinition" />
     <property role="34LRSv" value="calc def" />
-    <property role="R4oN_" value="SysML v2 CalculationDefinition (8.3.17.4): parameters, return parameter and optional result expression" />
+    <property role="R4oN_" value="calculation definition" />
     <property role="3GE5qa" value="calc" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
     <node concept="PrWs8" id="5wFVtxsPPNF" role="PzmwI">
@@ -1253,22 +1346,28 @@
     <node concept="PrWs8" id="1AFN7wgNiuF" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLP2z" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.19.2 CalculationDefinition. General classes: ActionDefinition (8.3.17.3), Function (KerML). Parameters, return parameter (ISysMLv2ReturnOwner) and optional result expression." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc4ZL">
     <property role="EcuMT" value="6353433212885159921" />
     <property role="34LRSv" value="action def" />
-    <property role="R4oN_" value="action def: an action definition with a plain body (no steps yet)" />
+    <property role="R4oN_" value="action definition" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2PlainActionDefinition" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
     <node concept="PrWs8" id="34Y23q9TWA6" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P_m" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.3 ActionDefinition, written with the action def keywords (8.2.2.17.1); concrete twin of the abstract SysMLv2ActionDefinition (ADR 0048)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc4ZR">
     <property role="EcuMT" value="6353433212885159927" />
     <property role="34LRSv" value="state def" />
-    <property role="R4oN_" value="state def with a plain body (no states or transitions yet)" />
+    <property role="R4oN_" value="state definition" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2StateDefinition" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
@@ -1280,11 +1379,14 @@
       <property role="TrG5h" value="isParallel" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuOCVF" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.5 StateDefinition. General classes: ActionDefinition (8.3.17.3)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc4ZX">
     <property role="EcuMT" value="6353433212885159933" />
     <property role="34LRSv" value="constraint def" />
-    <property role="R4oN_" value="constraint def with a plain body (no expression yet)" />
+    <property role="R4oN_" value="constraint definition" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ConstraintDefinition" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
@@ -1303,16 +1405,22 @@
     <node concept="PrWs8" id="1AFN7wgNiD9" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuODLQ" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.20.3 ConstraintDefinition. General classes: OccurrenceDefinition (8.3.9.3), Predicate (KerML; mapped to ISysMLv2SemanticPredicate)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc503">
     <property role="EcuMT" value="6353433212885159939" />
     <property role="34LRSv" value="requirement def" />
-    <property role="R4oN_" value="requirement def with a plain body (no subject or constraints yet)" />
+    <property role="R4oN_" value="requirement definition" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2RequirementDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
     <node concept="PrWs8" id="4QEfSMD6ml7" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMD6mkv" resolve="ISysMLv2SubjectOwner" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuOhsv" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.8 RequirementDefinition. General classes: ConstraintDefinition (8.3.20.3), and through it Predicate (ISysMLv2SemanticPredicate). Owns a subject parameter (SubjectMembership 8.3.21.11): ISysMLv2SubjectOwner." />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc509">
@@ -1322,11 +1430,14 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ConcernDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc503" resolve="SysMLv2RequirementDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuOiiE" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.3 ConcernDefinition. General classes: RequirementDefinition (8.3.21.8), and through it ConstraintDefinition (8.3.20.3)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc50s">
     <property role="EcuMT" value="6353433212885159964" />
     <property role="34LRSv" value="case def" />
-    <property role="R4oN_" value="SysML v2 CaseDefinition (8.3.22.2)" />
+    <property role="R4oN_" value="case definition" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2CaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxsPPNy" resolve="SysMLv2CalculationDefinition" />
@@ -1336,6 +1447,9 @@
     <node concept="PrWs8" id="4QEfSMD6mlf" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMD6mkw" resolve="ISysMLv2ReturnOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuKKFr" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.22.2 CaseDefinition. General classes: CalculationDefinition (8.3.19.2), and through it ActionDefinition (8.3.17.3). Owns a subject parameter and a result parameter: ISysMLv2SubjectOwner, ISysMLv2ReturnOwner." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc50y">
     <property role="EcuMT" value="6353433212885159970" />
@@ -1344,6 +1458,9 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2AnalysisCaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuO6z4" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.23.2 AnalysisCaseDefinition. General classes: CaseDefinition (8.3.22.2), and through it CalculationDefinition (8.3.19.2) and ActionDefinition (8.3.17.3)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc50C">
     <property role="EcuMT" value="6353433212885159976" />
@@ -1352,6 +1469,9 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2VerificationCaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuO7pf" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.24.3 VerificationCaseDefinition. General classes: CaseDefinition (8.3.22.2), and through it CalculationDefinition (8.3.19.2) and ActionDefinition (8.3.17.3)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc50I">
     <property role="EcuMT" value="6353433212885159982" />
@@ -1360,14 +1480,20 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2UseCaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuO8fq" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.25.3 UseCaseDefinition. General classes: CaseDefinition (8.3.22.2), and through it CalculationDefinition (8.3.19.2) and ActionDefinition (8.3.17.3)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc50O">
     <property role="EcuMT" value="6353433212885159988" />
     <property role="34LRSv" value="view def" />
-    <property role="R4oN_" value="view def with a plain body (no filters or renderings yet)" />
+    <property role="R4oN_" value="view definition" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ViewDefinition" />
     <ref role="1TJDcQ" node="3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuOslU" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.7 ViewDefinition. General classes: PartDefinition (8.3.11.2), and through it ItemDefinition (8.3.10.2)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc50U">
     <property role="EcuMT" value="6353433212885159994" />
@@ -1376,6 +1502,9 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ViewpointDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc503" resolve="SysMLv2RequirementDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuOj8P" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.8 ViewpointDefinition. General classes: RequirementDefinition (8.3.21.8), and through it ConstraintDefinition (8.3.20.3)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc510">
     <property role="EcuMT" value="6353433212885160000" />
@@ -1384,6 +1513,9 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2RenderingDefinition" />
     <ref role="1TJDcQ" node="3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuOtc5" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.5 RenderingDefinition. General classes: PartDefinition (8.3.11.2), and through it ItemDefinition (8.3.10.2)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc516">
     <property role="EcuMT" value="6353433212885160006" />
@@ -1392,12 +1524,15 @@
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2AllocationDefinition" />
     <ref role="1TJDcQ" node="BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
+    <node concept="t5JxF" id="6ZoYoxuOu2g" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.15.2 AllocationDefinition. General classes: ConnectionDefinition (8.3.13.3), and through it PartDefinition (8.3.11.2) and ItemDefinition (8.3.10.2)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tN">
     <property role="EcuMT" value="6353433212932081523" />
     <property role="TrG5h" value="SysMLv2PlainActionUsage" />
     <property role="34LRSv" value="action" />
-    <property role="R4oN_" value="SysML v2 ActionUsage (8.3.17.3)" />
+    <property role="R4oN_" value="action usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="PrWs8" id="34Y23q9TWAe" role="PzmwI">
@@ -1406,12 +1541,15 @@
     <node concept="PrWs8" id="1AFN7wdnzxj" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLPSI" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.4 ActionUsage, written with the action keyword (8.2.2.17.2); concrete twin of the abstract SysMLv2ActionUsage (ADR 0048)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tO">
     <property role="EcuMT" value="6353433212932081524" />
     <property role="TrG5h" value="SysMLv2StateUsage" />
     <property role="34LRSv" value="state" />
-    <property role="R4oN_" value="SysML v2 StateUsage (8.3.18)" />
+    <property role="R4oN_" value="state usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="PrWs8" id="34Y23q9TWAi" role="PzmwI">
@@ -1425,31 +1563,40 @@
     <node concept="PrWs8" id="1AFN7wdnzB9" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuLYz6" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.6 StateUsage. General classes: ActionUsage (8.3.17.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tP">
     <property role="EcuMT" value="6353433212932081525" />
     <property role="TrG5h" value="SysMLv2RequirementUsage" />
     <property role="34LRSv" value="requirement" />
-    <property role="R4oN_" value="SysML v2 RequirementUsage (8.3.22)" />
+    <property role="R4oN_" value="requirement usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
     <node concept="PrWs8" id="4QEfSMD6mlb" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMD6mkv" resolve="ISysMLv2SubjectOwner" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuLZM6" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.9 RequirementUsage. General classes: ConstraintUsage (8.3.20.4), and through it BooleanExpression (ISysMLv2SemanticBooleanExpression). Owns a subject parameter (SubjectMembership 8.3.21.11): ISysMLv2SubjectOwner." />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tQ">
     <property role="EcuMT" value="6353433212932081526" />
     <property role="TrG5h" value="SysMLv2ConcernUsage" />
     <property role="34LRSv" value="concern" />
-    <property role="R4oN_" value="SysML v2 ConcernUsage (8.3.22)" />
+    <property role="R4oN_" value="concern usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+    <node concept="t5JxF" id="6ZoYoxuM0Ch" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.4 ConcernUsage. General classes: RequirementUsage (8.3.21.9), and through it ConstraintUsage (8.3.20.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tR">
     <property role="EcuMT" value="6353433212932081527" />
     <property role="TrG5h" value="SysMLv2CaseUsage" />
     <property role="34LRSv" value="case" />
-    <property role="R4oN_" value="SysML v2 CaseUsage (8.3.22.3)" />
+    <property role="R4oN_" value="case usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
     <node concept="PrWs8" id="4QEfSMD6ml3" role="PzmwI">
@@ -1458,44 +1605,59 @@
     <node concept="PrWs8" id="4QEfSMD6mlj" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMD6mkw" resolve="ISysMLv2ReturnOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuM1us" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.22.3 CaseUsage. General classes: CalculationUsage (8.3.19.3), and through it ActionUsage (8.3.17.4) and Expression (ISysMLv2SemanticExpression). Owns a subject parameter and a result parameter: ISysMLv2SubjectOwner, ISysMLv2ReturnOwner." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tS">
     <property role="EcuMT" value="6353433212932081528" />
     <property role="TrG5h" value="SysMLv2AnalysisCaseUsage" />
     <property role="34LRSv" value="analysis" />
-    <property role="R4oN_" value="SysML v2 AnalysisCaseUsage (8.3.24)" />
+    <property role="R4oN_" value="analysis case usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
+    <node concept="t5JxF" id="6ZoYoxuMaxD" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.23.3 AnalysisCaseUsage. General classes: CaseUsage (8.3.22.3), and through it CalculationUsage (8.3.19.3) and ActionUsage (8.3.17.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tT">
     <property role="EcuMT" value="6353433212932081529" />
     <property role="TrG5h" value="SysMLv2VerificationCaseUsage" />
     <property role="34LRSv" value="verification" />
-    <property role="R4oN_" value="SysML v2 VerificationCaseUsage (8.3.25)" />
+    <property role="R4oN_" value="verification case usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
+    <node concept="t5JxF" id="6ZoYoxuMbnO" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.24.4 VerificationCaseUsage. General classes: CaseUsage (8.3.22.3), and through it CalculationUsage (8.3.19.3) and ActionUsage (8.3.17.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tU">
     <property role="EcuMT" value="6353433212932081530" />
     <property role="TrG5h" value="SysMLv2UseCaseUsage" />
     <property role="34LRSv" value="use case" />
-    <property role="R4oN_" value="SysML v2 UseCaseUsage (8.3.26)" />
+    <property role="R4oN_" value="use case usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
+    <node concept="t5JxF" id="6ZoYoxuMcdZ" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.25.4 UseCaseUsage. General classes: CaseUsage (8.3.22.3), and through it CalculationUsage (8.3.19.3) and ActionUsage (8.3.17.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tV">
     <property role="EcuMT" value="6353433212932081531" />
     <property role="TrG5h" value="SysMLv2ViewpointUsage" />
     <property role="34LRSv" value="viewpoint" />
-    <property role="R4oN_" value="SysML v2 ViewpointUsage (8.3.27)" />
+    <property role="R4oN_" value="viewpoint usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+    <node concept="t5JxF" id="6ZoYoxuMlhc" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.9 ViewpointUsage. General classes: RequirementUsage (8.3.21.9), and through it ConstraintUsage (8.3.20.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tW">
     <property role="EcuMT" value="6353433212932081532" />
     <property role="TrG5h" value="SysMLv2CalculationUsage" />
     <property role="34LRSv" value="calc" />
-    <property role="R4oN_" value="SysML v2 CalculationUsage (8.3.17.5): body items plus optional result expression" />
+    <property role="R4oN_" value="calculation usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="PrWs8" id="34Y23q9TWAm" role="PzmwI">
@@ -1513,12 +1675,15 @@
     <node concept="PrWs8" id="1AFN7wgNix0" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMm7n" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.19.3 CalculationUsage. General classes: ActionUsage (8.3.17.4), Expression (KerML; mapped to ISysMLv2SemanticExpression, not to the ISysMLv2Expression syntax slot). Body items plus optional result expression." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tX">
     <property role="EcuMT" value="6353433212932081533" />
     <property role="TrG5h" value="SysMLv2ConstraintUsage" />
     <property role="34LRSv" value="constraint" />
-    <property role="R4oN_" value="SysML v2 ConstraintUsage (8.3.19): body items plus optional result expression" />
+    <property role="R4oN_" value="constraint usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="2yFW2a8o8_E" role="PzmwI">
@@ -1554,23 +1719,29 @@
     <node concept="PrWs8" id="1AFN7wgNizl" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMmXy" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.20.4 ConstraintUsage. General classes: OccurrenceUsage (8.3.9.4), BooleanExpression (KerML; mapped to ISysMLv2SemanticBooleanExpression). Body items plus optional result expression." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tY">
     <property role="EcuMT" value="6353433212932081534" />
     <property role="TrG5h" value="SysMLv2AssertConstraintUsage" />
     <property role="34LRSv" value="assert constraint" />
-    <property role="R4oN_" value="SysML v2 AssertConstraintUsage (8.3.19): assert [not] constraint with its own declaration" />
+    <property role="R4oN_" value="assert constraint usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
     <node concept="PrWs8" id="3Igz0sRBrVD" role="PzmwI">
       <ref role="PrY4T" node="3Igz0sRBrHa" resolve="ISysMLv2AssertConstraintUsage" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuMnNH" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.20.2 AssertConstraintUsage. General classes: ConstraintUsage (8.3.20.4), Invariant (KerML). Declared form: assert [not] constraint with its own declaration. Assertion semantics and isNegated are shared with SatisfyRequirementUsage through ISysMLv2AssertConstraintUsage." />
     </node>
   </node>
   <node concept="1TIwiD" id="6jBzJlxr2HM">
     <property role="EcuMT" value="7270937307965565810" />
     <property role="TrG5h" value="SysMLv2PlainOccurrenceUsage" />
     <property role="34LRSv" value="occurrence" />
-    <property role="R4oN_" value="SysML v2 OccurrenceUsage (8.3.9.3) written with the occurrence keyword: occurrence name : Type = value { body }" />
+    <property role="R4oN_" value="occurrence usage" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="1TJgyi" id="44nD5HqNSlX" role="1TKVEl">
@@ -1605,45 +1776,60 @@
     <node concept="PrWs8" id="1AFN7wdnzjT" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMwQU" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.9.4 OccurrenceUsage, written with the occurrence keyword (8.2.2.9.2): occurrence name : Type = value { body }." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6jBzJlBLx4b">
     <property role="EcuMT" value="7270937308072120587" />
     <property role="TrG5h" value="SysMLv2SubjectUsage" />
-    <property role="R4oN_" value="SysML v2 subject member: the subject of a case or requirement" />
+    <property role="R4oN_" value="subject" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqB" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfql" resolve="ISysMLv2SubjectMembership" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pz6" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.11 SubjectMembership. General classes: ParameterMembership (KerML). The owned subject parameter of a case or requirement, a ReferenceUsage (8.3.6.3; grammar rule SubjectUsage, 8.2.2.21.1)." />
     </node>
   </node>
   <node concept="1TIwiD" id="6jBzJlBLx4c">
     <property role="EcuMT" value="7270937308072120588" />
     <property role="TrG5h" value="SysMLv2ActorUsage" />
-    <property role="R4oN_" value="SysML v2 actor member: an actor of a case or requirement" />
+    <property role="R4oN_" value="actor" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqF" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqm" resolve="ISysMLv2ActorMembership" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuOMYV" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.2 ActorMembership: the owned actor parameter is a PartUsage (8.3.11.3), not a ReferenceUsage (ADR 0008)." />
     </node>
   </node>
   <node concept="1TIwiD" id="6jBzJlBLx4d">
     <property role="EcuMT" value="7270937308072120589" />
     <property role="TrG5h" value="SysMLv2ObjectiveUsage" />
-    <property role="R4oN_" value="SysML v2 objective member: the objective requirement of a case" />
+    <property role="R4oN_" value="objective" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqN" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqo" resolve="ISysMLv2ObjectiveMembership" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pza" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.22.4 ObjectiveMembership. General classes: FeatureMembership (KerML). The owned objective requirement of a case, a RequirementUsage (8.3.21.9; grammar rule ObjectiveRequirementUsage, 8.2.2.22)." />
     </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLRx">
     <property role="EcuMT" value="4544097993703497185" />
     <property role="TrG5h" value="SysMLv2ViewUsage" />
-    <property role="R4oN_" value="SysML v2 ViewUsage (8.3.26) with a plain body" />
+    <property role="R4oN_" value="view usage" />
     <property role="34LRSv" value="view" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+    <node concept="t5JxF" id="6ZoYoxuMxH5" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.11 ViewUsage. General classes: PartUsage (8.3.11.3), and through it ItemUsage (8.3.10.3). The body may own expose members (8.3.26.2) and element filters next to ordinary part body content; view rendering membership (8.3.26.10) is a flag on the rendering usage (see docs/known-limitations.md)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLRy">
     <property role="EcuMT" value="4544097993703497186" />
     <property role="TrG5h" value="SysMLv2RenderingUsage" />
-    <property role="R4oN_" value="SysML v2 RenderingUsage (8.3.26)" />
+    <property role="R4oN_" value="rendering usage" />
     <property role="34LRSv" value="rendering" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="1TJgyi" id="82rUnGU_BV" role="1TKVEl">
@@ -1651,19 +1837,25 @@
       <property role="TrG5h" value="isRender" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMyzg" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.6 RenderingUsage. General classes: PartUsage (8.3.11.3), and through it ItemUsage (8.3.10.3)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLRz">
     <property role="EcuMT" value="4544097993703497187" />
     <property role="TrG5h" value="SysMLv2AllocationUsage" />
-    <property role="R4oN_" value="SysML v2 AllocationUsage (8.3.17), declaration form without allocate part" />
+    <property role="R4oN_" value="allocation usage" />
     <property role="34LRSv" value="allocation" />
     <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
+    <node concept="t5JxF" id="6ZoYoxuMFAt" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.15.3 AllocationUsage. General classes: ConnectionUsage (8.3.13.4), and through it PartUsage (8.3.11.3), ItemUsage (8.3.10.3) and ConnectorAsUsage (8.3.13.5). Declaration form without the allocate part." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLR$">
     <property role="EcuMT" value="4544097993703497188" />
     <property role="TrG5h" value="SysMLv2MessageUsage" />
-    <property role="R4oN_" value="SysML v2 message: a flow usage written with the message keyword (spec: Message returns FlowUsage)" />
+    <property role="R4oN_" value="message" />
     <property role="34LRSv" value="message" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
@@ -1677,11 +1869,14 @@
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="6HQ1eJ6sVyz" resolve="SysMLv2MessageEvent" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pze" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.16 Message, which produces a FlowUsage (8.3.16.3): a flow usage written with the message keyword; its ends are message events. See ADR 0052." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3WfSgMNgLR_">
     <property role="EcuMT" value="4544097993703497189" />
     <property role="TrG5h" value="SysMLv2EventOccurrenceUsage" />
-    <property role="R4oN_" value="SysML v2 EventOccurrenceUsage (8.3.9), declaration form" />
+    <property role="R4oN_" value="event occurrence usage" />
     <property role="34LRSv" value="event occurrence" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="2yFW2a8oY5Y" role="PzmwI">
@@ -1719,12 +1914,15 @@
       <property role="TrG5h" value="omitOccurrenceKeyword" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMGsC" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.9.2 EventOccurrenceUsage. General classes: OccurrenceUsage (8.3.9.4). Declaration form." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXP">
     <property role="EcuMT" value="9009971474163998581" />
     <property role="TrG5h" value="SysMLv2StateActionMember" />
     <property role="R5$K7" value="true" />
-    <property role="R4oN_" value="entry, do or exit member of a state body: [visibility] entry|do|exit [action usage]; the action is absent in the empty form `entry;` (spec: Entry/Do/ExitActionMembership)" />
+    <property role="R4oN_" value="entry, do or exit action" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="7O9Ql6xWDXT" role="1TKVEi">
@@ -1741,6 +1939,9 @@
     </node>
     <node concept="PrWs8" id="3aEYHD7zB76" role="PzmwI">
       <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3Pzi" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.4 StateSubactionMembership (kind entry, do or exit, StateSubactionKind 8.3.18.3). General classes: FeatureMembership (KerML). Textual notation 8.2.2.18.1 (EntryActionMember, DoActionMember, ExitActionMember): [visibility] entry|do|exit [action usage]; the action is absent in the empty form entry;. See ADR 0047." />
     </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXQ">
@@ -1771,7 +1972,7 @@
     <property role="EcuMT" value="9009971474207081768" />
     <property role="TrG5h" value="SysMLv2SuccessionUsage" />
     <property role="34LRSv" value="succession" />
-    <property role="R4oN_" value="succession usage: [succession [name] ...] first a then b { body } (spec: SuccessionAsUsage)" />
+    <property role="R4oN_" value="succession" />
     <property role="3GE5qa" value="succession" />
     <property role="OYnhT" value="succession usage: [succession [name] ...] first a then b { body } (spec: SuccessionAsUsage, a ConnectorAsUsage, not an OccurrenceUsage). The name is only shown and written with the succession keyword (withKeyword). Inherited feature parts (direction, multiplicity, types, subsets, redefines, flags) are deliberately hidden in editor and text: the spec's SuccessionAsUsage takes no specialization part and its multiplicities sit on the ends; the importer rejects specialization." />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
@@ -1809,6 +2010,9 @@
     </node>
     <node concept="PrWs8" id="6i6xKq_EIi4" role="PzmwI">
       <ref role="PrY4T" node="6i6xKq_EIhk" resolve="ISysMLv2SemanticSuccession" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuOuSr" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.13.6 SuccessionAsUsage. General classes: ConnectorAsUsage (8.3.13.5), Succession (KerML). A Usage, but not an OccurrenceUsage." />
     </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6_QG4j">
@@ -1879,11 +2083,14 @@
   <node concept="1TIwiD" id="7ij$Ne$beiH">
     <property role="EcuMT" value="8400219579983127725" />
     <property role="TrG5h" value="SysMLv2EndCrossFeature" />
-    <property role="R4oN_" value="OwnedCrossFeature: the cross feature of an end usage (end x[*] item y), a ReferenceUsage with optional name, multiplicity and nonunique between 'end' and the usage keyword" />
+    <property role="R4oN_" value="end cross feature" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="7ij$Ne$beiK" role="PzmwI">
       <ref role="PrY4T" node="6HQ1eJ4GMzh" resolve="ISysMLv2CrossFeature" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$Y" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.6.2 OwnedCrossFeature (a ReferenceUsage, 8.3.6.3): the cross feature of an end usage (end x[*] item y), with optional name, multiplicity and nonunique between end and the usage keyword. See ADR 0055." />
     </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeCRWzW">
@@ -1934,37 +2141,46 @@
   <node concept="1TIwiD" id="7ij$NeFzM09">
     <property role="EcuMT" value="8400219580107005961" />
     <property role="TrG5h" value="SysMLv2PerformActionUsage" />
-    <property role="R4oN_" value="perform &lt;action&gt;: PerformActionUsage (8.3.17.5), referenced form" />
+    <property role="R4oN_" value="perform action" />
     <property role="OYnhT" value="perform usage: references an action (perform helper;) or declares one inline (perform action doIt { ... })" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
     <node concept="PrWs8" id="61dxE2jvYUU" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUK" resolve="ISysMLv2PerformActionUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMHiN" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.14 PerformActionUsage. General classes: ActionUsage (8.3.17.4), EventOccurrenceUsage (8.3.9.2). Referenced form: perform &lt;action&gt;." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeFzM0a">
     <property role="EcuMT" value="8400219580107005962" />
     <property role="TrG5h" value="SysMLv2ExhibitStateUsage" />
-    <property role="R4oN_" value="exhibit &lt;state&gt;: ExhibitStateUsage (8.3.18.3), referenced form" />
+    <property role="R4oN_" value="exhibit state" />
     <property role="OYnhT" value="exhibit usage: references a state (exhibit Machine.running;) or declares one inline (exhibit state active { ... })" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
     <node concept="PrWs8" id="61dxE2jvYUY" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUK" resolve="ISysMLv2PerformActionUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMI8Y" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.2 ExhibitStateUsage. General classes: PerformActionUsage (8.3.17.14), StateUsage (8.3.18.6). Referenced form: exhibit &lt;state&gt;." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeFzM0b">
     <property role="EcuMT" value="8400219580107005963" />
     <property role="TrG5h" value="SysMLv2IncludeUseCaseUsage" />
-    <property role="R4oN_" value="include &lt;use case&gt;: IncludeUseCaseUsage (8.3.26.3), referenced form" />
+    <property role="R4oN_" value="include use case" />
     <property role="OYnhT" value="include usage: references a use case (include driveCar;) or declares one inline (include use case drive { ... })" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tU" resolve="SysMLv2UseCaseUsage" />
     <node concept="PrWs8" id="61dxE2jvYV2" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUK" resolve="ISysMLv2PerformActionUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMRcb" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.25.2 IncludeUseCaseUsage. General classes: UseCaseUsage (8.3.25.4), PerformActionUsage (8.3.17.14). Referenced form: include &lt;use case&gt;." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7ij$NeFzM0c">
     <property role="EcuMT" value="8400219580107005964" />
     <property role="TrG5h" value="SysMLv2SatisfyRequirementUsage" />
-    <property role="R4oN_" value="[assert] [not] satisfy &lt;requirement&gt; [by &lt;subject&gt;]: SatisfyRequirementUsage (8.3.22.3), referenced form" />
+    <property role="R4oN_" value="satisfy requirement" />
     <property role="OYnhT" value="satisfy usage: references a requirement (satisfy safety by vehicle;) or declares one inline (satisfy requirement r by x { ... }), optionally asserted or negated" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="1TJgyi" id="7ij$NeFzM0g" role="1TKVEl">
@@ -1981,11 +2197,14 @@
     <node concept="PrWs8" id="3Igz0sRBrVI" role="PzmwI">
       <ref role="PrY4T" node="3Igz0sRBrHa" resolve="ISysMLv2AssertConstraintUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMS2m" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.10 SatisfyRequirementUsage. General classes: RequirementUsage (8.3.21.9), AssertConstraintUsage (8.3.20.2); the assertion semantics and isNegated come from ISysMLv2AssertConstraintUsage (MPS allows one superclass). Referenced form: [assert] [not] satisfy &lt;requirement&gt; [by &lt;subject&gt;]." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6r95PavsURD">
     <property role="EcuMT" value="7406476705817406953" />
     <property role="TrG5h" value="SysMLv2RequirementConstraintUsage" />
-    <property role="R4oN_" value="assume|require member of a requirement: RequirementConstraintMembership (8.3.22), declared or referenced form" />
+    <property role="R4oN_" value="assume or require constraint" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
     <node concept="1TJgyi" id="6_caVgmUmV1" role="1TKVEl">
       <property role="IQ2nx" value="7587487524690947777" />
@@ -1995,32 +2214,44 @@
     <node concept="PrWs8" id="1AVz0_cCfqR" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqp" resolve="ISysMLv2RequirementConstraintMembership" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuMSSx" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.7 RequirementConstraintMembership (kind assumption or requirement). The owned constraint is a ConstraintUsage (8.3.20.4). The assume|require member of a requirement, declared or referenced form." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6r95PavsURE">
     <property role="EcuMT" value="7406476705817406954" />
     <property role="TrG5h" value="SysMLv2FramedConcernUsage" />
-    <property role="R4oN_" value="frame member of a requirement: FramedConcernMembership, declared or referenced form" />
+    <property role="R4oN_" value="framed concern" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tQ" resolve="SysMLv2ConcernUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqV" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqq" resolve="ISysMLv2FramedConcernMembership" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P_6" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.5 FramedConcernMembership. General classes: RequirementConstraintMembership (8.3.21.7). The frame member of a requirement; the owned concern is a ConcernUsage (8.3.21.4; grammar rule FramedConcernUsage, 8.2.2.21.1), declared or referenced form." />
     </node>
   </node>
   <node concept="1TIwiD" id="6r95PavsURF">
     <property role="EcuMT" value="7406476705817406955" />
     <property role="TrG5h" value="SysMLv2RequirementVerificationUsage" />
-    <property role="R4oN_" value="verify member of a verification case: RequirementVerificationMembership, declared or referenced form" />
+    <property role="R4oN_" value="verified requirement" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqZ" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqr" resolve="ISysMLv2RequirementVerificationMembership" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P_a" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.24.2 RequirementVerificationMembership. General classes: RequirementConstraintMembership (8.3.21.7). The verify member of a verification case objective; the owned requirement is a RequirementUsage (8.3.21.9; grammar rule RequirementVerificationUsage, 8.2.2.24), declared or referenced form." />
     </node>
   </node>
   <node concept="1TIwiD" id="6r95PavsURG">
     <property role="EcuMT" value="7406476705817406956" />
     <property role="TrG5h" value="SysMLv2StakeholderUsage" />
-    <property role="R4oN_" value="SysML v2 stakeholder member: a stakeholder of a requirement" />
+    <property role="R4oN_" value="stakeholder" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqJ" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqn" resolve="ISysMLv2StakeholderMembership" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuONP6" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.12 StakeholderMembership: the owned stakeholder parameter is a PartUsage (8.3.11.3), not a ReferenceUsage (ADR 0008)." />
     </node>
   </node>
   <node concept="25R3W" id="6_caVgmUmNd">
@@ -2055,6 +2286,9 @@
     <node concept="PrWs8" id="7Sln6Ho3Ce0" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuOOFh" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: implementation contract for owners of subject and actor parameters (SubjectMembership 8.3.21.11, ActorMembership 8.3.21.2): case and requirement definitions and usages. See ADR 0004 and ADR 0005." />
+    </node>
   </node>
   <node concept="PlHQZ" id="4QEfSMD6mkw">
     <property role="EcuMT" value="5596355360326247712" />
@@ -2063,6 +2297,9 @@
     <property role="3GE5qa" value="behavior" />
     <node concept="PrWs8" id="7Sln6Ho3CaS" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuOPxs" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: implementation contract for owners of a return parameter (ReturnParameterMembership, KerML): calculation and case definitions and case usages. See ADR 0004." />
     </node>
   </node>
   <node concept="1TIwiD" id="7vLXn5hwLPb">
@@ -2211,6 +2448,9 @@
     <node concept="PrWs8" id="34Y23q90Hlo" role="PrDN$">
       <ref role="PrY4T" node="34Y23q90Hla" resolve="ISysMLv2Usage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuPau7" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: shared declaration and body syntax for usages; does not determine semantic inheritance. See ADR 0003." />
+    </node>
   </node>
   <node concept="PlHQZ" id="34Y23q8cBCr">
     <property role="EcuMT" value="3548282586720795163" />
@@ -2219,6 +2459,9 @@
     <property role="3GE5qa" value="base" />
     <node concept="PrWs8" id="7Sln6Ho3CbC" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuOYIx" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: semantic classification for KerML Expression (CalculationUsage 8.3.19.3, ConstraintUsage 8.3.20.4); separate from the ISysMLv2Expression syntax contract. See ADR 0003." />
     </node>
   </node>
   <node concept="PlHQZ" id="34Y23q90Hla">
@@ -2346,6 +2589,9 @@
     <node concept="PrWs8" id="7Sln6Ho3CbG" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuP0qR" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: semantic classification for KerML Predicate (ConstraintDefinition 8.3.20.3 and its requirement, concern and viewpoint descendants). See ADR 0005." />
+    </node>
   </node>
   <node concept="PlHQZ" id="3Igz0sRBrH9">
     <property role="EcuMT" value="4292084407509826377" />
@@ -2354,6 +2600,9 @@
     <property role="3GE5qa" value="base" />
     <node concept="PrWs8" id="3Igz0sRBrHb" role="PrDN$">
       <ref role="PrY4T" node="34Y23q8cBCr" resolve="ISysMLv2SemanticExpression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuOZ$G" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: semantic classification for KerML BooleanExpression (ConstraintUsage 8.3.20.4 and its requirement, concern and viewpoint descendants). See ADR 0005." />
     </node>
   </node>
   <node concept="PlHQZ" id="3Igz0sRBrHa">
@@ -2372,12 +2621,18 @@
     <node concept="PrWs8" id="3Igz0sSogPS" role="PrDN$">
       <ref role="PrY4T" node="3Igz0sRBrH9" resolve="ISysMLv2SemanticBooleanExpression" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuP9f7" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: shares AssertConstraintUsage semantics (8.3.20.2) and isNegated with SatisfyRequirementUsage (8.3.21.10), which MPS cannot give a second superclass. See ADR 0005." />
+    </node>
   </node>
   <node concept="PlHQZ" id="3Igz0sZP0mV">
     <property role="EcuMT" value="4292084407647602107" />
     <property role="TrG5h" value="ISysMLv2Ref" />
-    <property role="R4oN_" value="common contract of all SysML v2 name references: effective name as written or resolved, and the resolved target element" />
+    <property role="R4oN_" value="name reference" />
     <property role="3GE5qa" value="references" />
+    <node concept="t5JxF" id="6ZoYoxv3Pzm" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: common contract of all name-reference syntax nodes: the effective name as written or resolved, and the resolved target element." />
+    </node>
   </node>
   <node concept="PlHQZ" id="1AVz0_cCfqj">
     <property role="EcuMT" value="1854229643161302675" />
@@ -2404,6 +2659,9 @@
     <property role="3GE5qa" value="membership" />
     <node concept="PrWs8" id="1AVz0_cCfqt" role="PrDN$">
       <ref role="PrY4T" node="1AVz0_cCfqk" resolve="ISysMLv2ParameterMembership" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuPcat" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass of its own: role contract of SubjectMembership (8.3.21.11); the owned subject may be any Usage and need not be a ReferenceUsage. See ADR 0008." />
     </node>
   </node>
   <node concept="PlHQZ" id="1AVz0_cCfqm">
@@ -2511,7 +2769,7 @@
     <property role="EcuMT" value="7243625513212498628" />
     <property role="TrG5h" value="SysMLv2AcceptActionUsage" />
     <property role="34LRSv" value="accept" />
-    <property role="R4oN_" value="An action accepting a transfer, with distinct payload and receiver reference parameters (SysML 2.0 8.3.17.2)." />
+    <property role="R4oN_" value="accept action" />
     <property role="3GE5qa" value="action" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="6i6xKqwZdb6" role="1TKVEi">
@@ -2537,12 +2795,15 @@
     <node concept="PrWs8" id="6Ew2z8gmwOo" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuN1VI" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.2 AcceptActionUsage. General classes: ActionUsage (8.3.17.4). An action accepting a transfer, with distinct payload and receiver reference parameters." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6i6xKqwZdb5">
     <property role="EcuMT" value="7243625513212498629" />
     <property role="TrG5h" value="SysMLv2TransitionTriggerMembership" />
     <property role="34LRSv" value="accept" />
-    <property role="R4oN_" value="Owns the accept action that triggers a transition (SysML 2.0 8.3.18.8-.9)." />
+    <property role="R4oN_" value="transition trigger" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="61dxE2mSMWv" resolve="SysMLv2TransitionFeatureMembership" />
     <node concept="1TJgyj" id="6i6xKqwZdb8" role="1TKVEi">
@@ -2552,12 +2813,15 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuN2LT" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.8 TransitionFeatureMembership (kind trigger, 8.3.18.7) of a TransitionUsage (8.3.18.9). Owns the accept action that triggers the transition." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6i6xKqzvhqI">
     <property role="EcuMT" value="7243625513254459054" />
     <property role="TrG5h" value="SysMLv2TransitionGuardMembership" />
     <property role="34LRSv" value="if" />
-    <property role="R4oN_" value="Owns a transition guard expression whose result must be exactly one Boolean (SysML 2.0 8.3.18.8)." />
+    <property role="R4oN_" value="transition guard" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="61dxE2mSMWv" resolve="SysMLv2TransitionFeatureMembership" />
     <node concept="1TJgyj" id="6i6xKqzvhqJ" role="1TKVEi">
@@ -2566,6 +2830,9 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="34Y23q8cBCr" resolve="ISysMLv2SemanticExpression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuN3C4" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.8 TransitionFeatureMembership (kind guard, 8.3.18.7). Owns a guard expression whose result must be exactly one Boolean." />
     </node>
   </node>
   <node concept="1TIwiD" id="6i6xKq_EIhi">
@@ -2618,7 +2885,7 @@
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="t5JxF" id="1GUTkSj3JOv" role="lGtFl">
-      <property role="t5JxN" value="KerML FeatureReferenceExpression: evaluates the feature named by its referent (a qualified name). A dotted path a.b is a SysMLv2FeatureChainExpression whose operand is a feature-reference expression. Only the satisfy-requirement subject uses a FeatureChain referent, as the KerML/SysML grammar does for 'satisfy ... by a.b'." />
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.5 FeatureReferenceExpression. General classes: Expression (8.3.4.7.3). Evaluates the feature named by its referent (a qualified name). A dotted path a.b is a SysMLv2FeatureChainExpression whose operand is a feature-reference expression. Only the satisfy-requirement subject uses a FeatureChain referent, as the grammar does for 'satisfy ... by a.b'." />
     </node>
     <node concept="PrWs8" id="1GUTkSj3JOx" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
@@ -2663,7 +2930,7 @@
   <node concept="1TIwiD" id="6wXJlaqEpfm">
     <property role="EcuMT" value="7511367916003627990" />
     <property role="TrG5h" value="SysMLv2ControlNode" />
-    <property role="R4oN_" value="control node of an action body: merge, decide, join or fork; the concept alias is the keyword (spec: ControlNode, 8.3.17)" />
+    <property role="R4oN_" value="control node" />
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
@@ -2673,44 +2940,59 @@
     <node concept="PrWs8" id="ghNkf84a0W" role="PzmwI">
       <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuN4uf" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.6 ControlNode. General classes: ActionUsage (8.3.17.4). One concept for MergeNode (8.3.17.13), DecisionNode (8.3.17.7), JoinNode (8.3.17.11) and ForkNode (8.3.17.8); the concept alias is the keyword." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlaqEpfn">
     <property role="EcuMT" value="7511367916003627991" />
     <property role="TrG5h" value="SysMLv2MergeNode" />
     <property role="34LRSv" value="merge" />
-    <property role="R4oN_" value="merge [name]; or merge [name] { ... } (spec: MergeNode)" />
+    <property role="R4oN_" value="merge node" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
+    <node concept="t5JxF" id="6ZoYoxv3Pzq" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.13 MergeNode. General classes: ControlNode (8.3.17.6). Textual notation 8.2.2.17.3: merge [name]; or merge [name] { ... }" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlaqEpfo">
     <property role="EcuMT" value="7511367916003627992" />
     <property role="TrG5h" value="SysMLv2DecisionNode" />
     <property role="34LRSv" value="decide" />
-    <property role="R4oN_" value="decide [name]; or decide [name] { ... } (spec: DecisionNode)" />
+    <property role="R4oN_" value="decision node" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
+    <node concept="t5JxF" id="6ZoYoxv3Pzu" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.7 DecisionNode. General classes: ControlNode (8.3.17.6). Textual notation 8.2.2.17.3: decide [name]; or decide [name] { ... }" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlaqEpfp">
     <property role="EcuMT" value="7511367916003627993" />
     <property role="TrG5h" value="SysMLv2JoinNode" />
     <property role="34LRSv" value="join" />
-    <property role="R4oN_" value="join [name]; or join [name] { ... } (spec: JoinNode)" />
+    <property role="R4oN_" value="join node" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
+    <node concept="t5JxF" id="6ZoYoxv3Pzy" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.11 JoinNode. General classes: ControlNode (8.3.17.6). Textual notation 8.2.2.17.3: join [name]; or join [name] { ... }" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlaqEpfq">
     <property role="EcuMT" value="7511367916003627994" />
     <property role="TrG5h" value="SysMLv2ForkNode" />
     <property role="34LRSv" value="fork" />
-    <property role="R4oN_" value="fork [name]; or fork [name] { ... } (spec: ForkNode)" />
+    <property role="R4oN_" value="fork node" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
+    <node concept="t5JxF" id="6ZoYoxv3PzA" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.8 ForkNode. General classes: ControlNode (8.3.17.6). Textual notation 8.2.2.17.3: fork [name]; or fork [name] { ... }" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlaqEpfr">
     <property role="EcuMT" value="7511367916003627995" />
     <property role="TrG5h" value="SysMLv2IfActionUsage" />
     <property role="34LRSv" value="if" />
-    <property role="R4oN_" value="[action name] if condition then-body [else else-body | else if ...] (spec: IfActionUsage)" />
+    <property role="R4oN_" value="if action" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="6wXJlaqEpfu" role="1TKVEi">
@@ -2742,18 +3024,24 @@
     <node concept="PrWs8" id="ghNkf82b_w" role="PzmwI">
       <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PzE" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.10 IfActionUsage. General classes: ActionUsage (8.3.17.4). Textual notation 8.2.2.17.7 (IfNode): [action name] if condition then-body [else else-body | else if ...]. The then and else actions are contained body actions (ADR 0049)." />
+    </node>
   </node>
   <node concept="PlHQZ" id="6wXJlaqEpft">
     <property role="EcuMT" value="7511367916003627997" />
     <property role="TrG5h" value="ISysMLv2IfElseBranch" />
-    <property role="R4oN_" value="what may follow else in an if action: an if body action or a nested if action (spec: IfActionUsage.elseAction)" />
+    <property role="R4oN_" value="else branch" />
     <property role="3GE5qa" value="behavior" />
+    <node concept="t5JxF" id="6ZoYoxv3PzI" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: what may follow else in an if action (IfActionUsage.elseAction, 8.3.17.10): an if body action or a nested if action. See ADR 0049." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlasYBQD">
     <property role="EcuMT" value="7511367916042485161" />
     <property role="TrG5h" value="SysMLv2InitialNodeMember" />
     <property role="34LRSv" value="first" />
-    <property role="R4oN_" value="initial node member: first start; (spec: InitialNodeMember). The referenced feature is the source of the target successions that follow it" />
+    <property role="R4oN_" value="initial node" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6wXJlasYBQF" role="1TKVEi">
@@ -2775,46 +3063,61 @@
     <node concept="PrWs8" id="6Ew2z8kHHXv" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3PzM" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.1 InitialNodeMember (a FeatureMembership, KerML 1.1 Beta 2, 8.3.3.1.6): first start;. The referenced feature is the source of the target successions that follow it. See ADR 0021." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlasYBQE">
     <property role="EcuMT" value="7511367916042485162" />
     <property role="TrG5h" value="SysMLv2TargetSuccession" />
     <property role="34LRSv" value="then" />
-    <property role="R4oN_" value="target succession: then done; (spec: TargetSuccessionMember). Its source is the preceding action member or initial node; its target end is owned here" />
+    <property role="R4oN_" value="target succession" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+    <node concept="t5JxF" id="6ZoYoxv3PzQ" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.8 TargetSuccession, which produces a SuccessionAsUsage (8.3.13.6): then done;. Its source is the preceding action member or initial node; its target end is owned here. See ADR 0021." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlatG1OC">
     <property role="EcuMT" value="7511367916054388008" />
     <property role="TrG5h" value="SysMLv2GuardedSuccession" />
     <property role="34LRSv" value="first if then" />
-    <property role="R4oN_" value="guarded succession: first a if g then b; (spec: GuardedSuccession, a TransitionUsage). The guard is kept as an expression" />
+    <property role="R4oN_" value="guarded succession" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OJ" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3PzU" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.8 GuardedSuccession, which produces a TransitionUsage (8.3.18.9): first a if g then b;. The guard is kept as an expression. See ADR 0022." />
     </node>
   </node>
   <node concept="1TIwiD" id="6wXJlatG1OD">
     <property role="EcuMT" value="7511367916054388009" />
     <property role="TrG5h" value="SysMLv2GuardedTargetSuccession" />
     <property role="34LRSv" value="if then" />
-    <property role="R4oN_" value="guarded target succession: if g then x; (spec: GuardedTargetSuccession, a TransitionUsage). Its source is the preceding action member" />
+    <property role="R4oN_" value="guarded target succession" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OO" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3PzY" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.8 GuardedTargetSuccession, which produces a TransitionUsage (8.3.18.9): if g then x;. Its source is the preceding action member. See ADR 0022." />
     </node>
   </node>
   <node concept="1TIwiD" id="6wXJlatG1OE">
     <property role="EcuMT" value="7511367916054388010" />
     <property role="TrG5h" value="SysMLv2DefaultTargetSuccession" />
     <property role="34LRSv" value="else" />
-    <property role="R4oN_" value="default target succession: else x; (spec: DefaultTargetSuccession, a TransitionUsage). Taken when no guard of the preceding decision holds" />
+    <property role="R4oN_" value="default target succession" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OS" role="PzmwI">
       <ref role="PrY4T" node="6coPuU2Bx1J" resolve="ISysMLv2PartBodyContent" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$2" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.8 DefaultTargetSuccession, which produces a TransitionUsage (8.3.18.9): else x;. Taken when no guard of the preceding decision holds. See ADR 0022." />
     </node>
   </node>
   <node concept="1TIwiD" id="7IB8hEl3JBT">
@@ -2822,7 +3125,7 @@
     <property role="TrG5h" value="SysMLv2ElementFilter" />
     <property role="34LRSv" value="filter" />
     <property role="3GE5qa" value="package" />
-    <property role="R4oN_" value="A Boolean condition on imported package members or view elements (SysML 2.0 7.5.4, 7.26.2)." />
+    <property role="R4oN_" value="element filter" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="7IB8hEl3JBV" role="1TKVEi">
       <property role="IQ2ns" value="8910126785829468667" />
@@ -2843,19 +3146,25 @@
     <node concept="PrWs8" id="7IB8hEl3JBZ" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuNdxs" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.5.1 ElementFilterMember (ElementFilterMembership, KerML 1.1 Beta 2, 8.3.4.13.2); see 7.5.4 Import Filtering and 7.26.2 View Definitions and Usages. A Boolean condition on imported package members or view elements." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7IB8hEl3JBU">
     <property role="EcuMT" value="8910126785829468666" />
     <property role="TrG5h" value="SysMLv2Expose" />
     <property role="34LRSv" value="expose" />
     <property role="3GE5qa" value="cases" />
-    <property role="R4oN_" value="A view-usage relationship that imports exposed elements with protected visibility and may use import-style filters (SysML 2.0 7.26.2)." />
+    <property role="R4oN_" value="expose" />
     <ref role="1TJDcQ" node="3PUPjB2ukTG" resolve="SysMLv2Import" />
+    <node concept="t5JxF" id="6ZoYoxuNenB" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.2 Expose. General classes: Import (KerML); see 7.26.2 View Definitions and Usages. A view-usage relationship that imports exposed elements with protected visibility and may use import-style filters." />
+    </node>
   </node>
   <node concept="1TIwiD" id="3$z5ynSjIIW">
     <property role="EcuMT" value="4117158836682288060" />
     <property role="TrG5h" value="SysMLv2SendActionUsage" />
-    <property role="R4oN_" value="SysML v2 SendActionUsage: send &lt;payload&gt; [via &lt;sender&gt;] [to &lt;receiver&gt;]" />
+    <property role="R4oN_" value="send action" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIIZ" role="1TKVEi">
@@ -2882,11 +3191,14 @@
     <node concept="PrWs8" id="ghNkf80dHz" role="PzmwI">
       <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$6" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.15 SendActionUsage. General classes: ActionUsage (8.3.17.4). Textual notation 8.2.2.17.4: send &lt;payload&gt; [via &lt;sender&gt;] [to &lt;receiver&gt;]" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3$z5ynSjIIX">
     <property role="EcuMT" value="4117158836682288061" />
     <property role="TrG5h" value="SysMLv2ForLoopUsage" />
-    <property role="R4oN_" value="SysML v2 ForLoopActionUsage: for &lt;variable&gt; in &lt;sequence&gt; { ... }" />
+    <property role="R4oN_" value="for loop" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5Z2_GkRGVm_" resolve="SysMLv2LoopActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIJ3" role="1TKVEi">
@@ -2902,11 +3214,14 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="5Z2_GkPJxhv" resolve="SysMLv2ForLoopVariable" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$a" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.9 ForLoopActionUsage. General classes: LoopActionUsage (8.3.17.12). Textual notation 8.2.2.17.7: for &lt;variable&gt; in &lt;sequence&gt; { ... }" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3$z5ynSjIIY">
     <property role="EcuMT" value="4117158836682288062" />
     <property role="TrG5h" value="SysMLv2TerminateNode" />
-    <property role="R4oN_" value="SysML v2 TerminateActionUsage: terminate [&lt;occurrence&gt;];" />
+    <property role="R4oN_" value="terminate action" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIJ4" role="1TKVEi">
@@ -2921,12 +3236,15 @@
     <node concept="PrWs8" id="ghNkf83vU7" role="PzmwI">
       <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$e" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.16 TerminateActionUsage. General classes: ActionUsage (8.3.17.4). Textual notation 8.2.2.17.6: terminate [&lt;occurrence&gt;];" />
+    </node>
   </node>
   <node concept="1TIwiD" id="44nD5HpkMsg">
     <property role="EcuMT" value="4690398249177261840" />
     <property role="TrG5h" value="SysMLv2PlainOccurrenceDefinition" />
     <property role="34LRSv" value="occurrence def" />
-    <property role="R4oN_" value="SysML v2 OccurrenceDefinition (8.3.9.2) written with the occurrence def keywords" />
+    <property role="R4oN_" value="occurrence definition" />
     <property role="3GE5qa" value="part.item" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
     <node concept="1TJgyj" id="44nD5HpkMsi" role="1TKVEi">
@@ -2942,12 +3260,15 @@
     <node concept="PrWs8" id="44nD5HpkMsk" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuNfdM" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.9.3 OccurrenceDefinition, written with the occurrence def keywords (8.2.2.9.1)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="4K3gUKPg0t2">
     <property role="EcuMT" value="5477295978719479618" />
     <property role="TrG5h" value="SysMLv2Dependency" />
     <property role="34LRSv" value="dependency" />
-    <property role="R4oN_" value="SysML v2 dependency: dependency &lt;short&gt; Name from A, B to C, D;" />
+    <property role="R4oN_" value="dependency" />
     <property role="3GE5qa" value="package" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="4K3gUKPg0t3" role="1TKVEi">
@@ -2998,6 +3319,9 @@
     <node concept="PrWs8" id="6Ew2z8iBkMi" role="PzmwI">
       <ref role="PrY4T" node="5oZmK$O6sP8" resolve="ISysMLv2PrefixMetadataOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$i" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.2.2.2 Dependency. General classes: Relationship (8.3.2.1.3). Textual notation: SysML 2.1 Beta 2, Part 1, 8.2.2.3: dependency &lt;short&gt; Name from A, B to C, D;" />
+    </node>
   </node>
   <node concept="25R3W" id="44cY$czMfDQ">
     <property role="3F6X1D" value="4687396478455970422" />
@@ -3035,7 +3359,7 @@
   <node concept="1TIwiD" id="QOfraDMrr">
     <property role="EcuMT" value="15429407122859739" />
     <property role="TrG5h" value="SysMLv2TriggerInvocationExpression" />
-    <property role="R4oN_" value="A time or change trigger expression: at, after or when with an argument (SysML 2.0 TriggerInvocationExpression, 8.3.17.2)." />
+    <property role="R4oN_" value="trigger expression" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="QOfraDMrs" role="1TKVEl">
@@ -3052,6 +3376,9 @@
     </node>
     <node concept="PrWs8" id="QOfraDMru" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuNg3X" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.17 TriggerInvocationExpression. General classes: InvocationExpression (KerML 1.1 Beta 2, 8.3.4.8.8). A time or change trigger: at, after or when with an argument (TriggerKind 8.3.17.18)." />
     </node>
   </node>
   <node concept="1TIwiD" id="QOfrkleBq">
@@ -3087,10 +3414,13 @@
   <node concept="PlHQZ" id="QOfrkleBr">
     <property role="EcuMT" value="15429407285242331" />
     <property role="TrG5h" value="ISysMLv2InvocableCalculation" />
-    <property role="R4oN_" value="A calculation definition or usage that an invocation expression may name (KerML InvocationExpression instantiates a Function; SysML adds calculation usages)." />
+    <property role="R4oN_" value="invocable calculation" />
     <property role="3GE5qa" value="expressions" />
     <node concept="PrWs8" id="7Sln6Ho3C9c" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$m" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: calculation definitions and usages that an invocation expression may name (an InvocationExpression, KerML 1.1 Beta 2, 8.3.4.8.8, instantiates a Function; SysML adds calculation usages). See ADR 0025." />
     </node>
   </node>
   <node concept="1TIwiD" id="5GrCtd94rIn">
@@ -3253,7 +3583,7 @@
   <node concept="1TIwiD" id="7Ay_afo3Vj2">
     <property role="EcuMT" value="8764731256241894594" />
     <property role="TrG5h" value="SysMLv2FeatureChain" />
-    <property role="R4oN_" value="SysML v2 FeatureChain (7.6.6): two or more qualified names separated by '.'; the first resolves lexically, each later one in the previous feature's context" />
+    <property role="R4oN_" value="feature chain" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="7Ay_afo3Vj3" role="1TKVEi">
@@ -3269,15 +3599,18 @@
     <node concept="PrWs8" id="7Sln6Ho3CfC" role="PzmwI">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuNph2" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 7.6.6 Feature Chains (abstract syntax: FeatureChaining, KerML 1.1 Beta 2, 8.3.3.3.5). Two or more qualified names separated by '.'; the first resolves lexically, each later one in the previous feature's context." />
+    </node>
   </node>
   <node concept="1TIwiD" id="53JXwH$fL9k">
     <property role="EcuMT" value="5832150571255009876" />
     <property role="TrG5h" value="SysMLv2FeatureChainExpression" />
-    <property role="R4oN_" value="Feature chain expression operand.target (KerML 8.2.5.8.2 FeatureChainExpression)" />
+    <property role="R4oN_" value="feature chain expression" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="t5JxF" id="53JXwH$fL9l" role="lGtFl">
-      <property role="t5JxN" value="KerML FeatureChainExpression: NonFeatureChainPrimaryArgumentMember '.' FeatureChainMember. The operand is a primary expression, the target is a qualified name or a feature chain resolved in the context of the operand's result." />
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.4 FeatureChainExpression (textual notation 8.2.5.8.2 Primary Expressions). NonFeatureChainPrimaryArgumentMember '.' FeatureChainMember. The operand is a primary expression, the target is a qualified name or a feature chain resolved in the context of the operand's result." />
     </node>
     <node concept="1TJgyj" id="53JXwH$fL9m" role="1TKVEi">
       <property role="IQ2ns" value="5832150571255009878" />
@@ -3344,7 +3677,7 @@
     <property role="EcuMT" value="229037784092102325" />
     <property role="TrG5h" value="SysMLv2QuantityExpression" />
     <property role="34LRSv" value="quantity" />
-    <property role="R4oN_" value="Scalar quantity construction through the standard '[' operator: magnitude [measurementReference] (SysML library 9.8.9)." />
+    <property role="R4oN_" value="quantity" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="cHHaqKWWUQ" role="1TKVEi">
@@ -3363,6 +3696,9 @@
     </node>
     <node concept="PrWs8" id="cHHaqKWWUS" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuNq7d" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 9.8.9 Quantity Calculations (model library). Scalar quantity construction through the standard '[' operator: magnitude [measurementReference]." />
     </node>
   </node>
   <node concept="1TIwiD" id="cHHaqNGITN">
@@ -3652,7 +3988,7 @@
     <property role="EcuMT" value="3651006263577037340" />
     <property role="TrG5h" value="SysMLv2ReturnParameterMember" />
     <property role="34LRSv" value="return" />
-    <property role="R4oN_" value="return member of a calculation, case, constraint or expression body: [visibility] return &lt;usage&gt;; owns one usage of any kind (spec: ReturnParameterMembership)" />
+    <property role="R4oN_" value="return parameter" />
     <property role="3GE5qa" value="calc" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="3aEYHDlf4Ct" role="1TKVEi">
@@ -3671,11 +4007,14 @@
     <node concept="PrWs8" id="3aEYHDlf4Cw" role="PzmwI">
       <ref role="PrY4T" node="3aEYHD7zB6r" resolve="ISysMLv2TransparentMember" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$q" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.19 ReturnParameterMember (ReturnParameterMembership, KerML 1.1 Beta 2, 8.3.4.7.8): [visibility] return &lt;usage&gt;; owns one usage of any kind. Return member of a calculation, case, constraint or expression body. See ADR 0047." />
+    </node>
   </node>
   <node concept="PlHQZ" id="1AFN7wdnyKs">
     <property role="EcuMT" value="1849796887958137884" />
     <property role="TrG5h" value="ISysMLv2ValuedUsage" />
-    <property role="R4oN_" value="Usage that can carry a SysML v2 ValuePart (= expr, := expr, default ...)." />
+    <property role="R4oN_" value="usage with a value" />
     <property role="3GE5qa" value="base" />
     <node concept="PrWs8" id="1AFN7wdnyKt" role="PrDN$">
       <ref role="PrY4T" node="34Y23q90Hla" resolve="ISysMLv2Usage" />
@@ -3696,11 +4035,14 @@
       <property role="TrG5h" value="isInitialValue" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuPbki" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: usages whose grammar has a ValuePart (= expr, := expr, default ...). See ADR 0048." />
+    </node>
   </node>
   <node concept="PlHQZ" id="1AFN7wgNigK">
     <property role="EcuMT" value="1849796888015742000" />
     <property role="TrG5h" value="ISysMLv2ResultExpressionOwner" />
-    <property role="R4oN_" value="KerML Function or Expression that can own a result expression (ResultExpressionMembership)." />
+    <property role="R4oN_" value="result expression owner" />
     <property role="3GE5qa" value="base" />
     <node concept="1TJgyj" id="5wFVtxwZ4ua" role="1TKVEi">
       <property role="IQ2ns" value="6353433212932081546" />
@@ -3711,11 +4053,14 @@
     <node concept="PrWs8" id="7Sln6Ho3CaO" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$u" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: KerML Functions and Expressions that can own a result expression (ResultExpressionMembership, KerML 1.1 Beta 2, 8.3.4.7.7)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="36pb41zIyZf">
     <property role="EcuMT" value="3573936434357874639" />
     <property role="TrG5h" value="SysMLv2IfBodyActionUsage" />
-    <property role="R4oN_" value="Then or else action body of an if action; braces are mandatory, even for an empty body (spec: IfActionUsage.thenAction / elseAction)." />
+    <property role="R4oN_" value="if body" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyi" id="36pb41zIyZg" role="1TKVEl">
@@ -3729,11 +4074,14 @@
     <node concept="PrWs8" id="36pb41zIziY" role="PzmwI">
       <ref role="PrY4T" node="6wXJlaqEpft" resolve="ISysMLv2IfElseBranch" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$y" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.7 ActionBodyParameter (an ActionUsage, 8.3.17.4): the then or else action of an if action (IfActionUsage.thenAction / elseAction, 8.3.17.10); braces are mandatory, even for an empty body. See ADR 0049." />
+    </node>
   </node>
   <node concept="1TIwiD" id="swsL8oZKw2">
     <property role="EcuMT" value="513536879086209026" />
     <property role="TrG5h" value="SysMLv2MetadataBodyUsage" />
-    <property role="R4oN_" value="SysML v2 MetadataBodyUsage (8.2.2.27, a ReferenceUsage): redefined feature [= value] [{ body }] inside a metadata body" />
+    <property role="R4oN_" value="metadata body feature" />
     <property role="3GE5qa" value="metadata" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="1TJgyj" id="swsL8oZKw3" role="1TKVEi">
@@ -3745,6 +4093,9 @@
     </node>
     <node concept="PrWs8" id="6DJ7CKnQzYl" role="PzmwI">
       <ref role="PrY4T" node="6DJ7CKnQuUw" resolve="ISysMLv2MetadataBodyContent" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuNqXo" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.27 MetadataBodyUsage (a ReferenceUsage, 8.3.6.3): redefined feature [= value] [{ body }] inside a metadata body." />
     </node>
   </node>
   <node concept="1TIwiD" id="swsL8r$z8J">
@@ -3758,24 +4109,30 @@
     <property role="EcuMT" value="513536879153478585" />
     <property role="TrG5h" value="SysMLv2SuccessionFlowUsage" />
     <property role="34LRSv" value="succession flow" />
-    <property role="R4oN_" value="SysML v2 succession flow usage: succession flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    <property role="R4oN_" value="succession flow" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+    <node concept="t5JxF" id="6ZoYoxv3P$A" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.16.4 SuccessionFlowUsage. General classes: FlowUsage (8.3.16.3), SuccessionFlow (KerML). Textual notation 8.2.2.16: succession flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    </node>
   </node>
   <node concept="1TIwiD" id="swsL8t0nIU">
     <property role="EcuMT" value="513536879153478586" />
     <property role="TrG5h" value="SysMLv2PayloadFeature" />
-    <property role="R4oN_" value="SysML v2 payload feature of a flow or message (of [name] : Type [m]); owned by FlowUsage.payload" />
+    <property role="R4oN_" value="payload" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="swsL8t0nIV" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$E" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.16 FlowPayloadFeature (PayloadFeature, KerML 1.1 Beta 2, 8.3.4.9.5): of [name] : Type [m]; owned as the payload of a flow or message. See ADR 0052." />
+    </node>
   </node>
   <node concept="1TIwiD" id="swsL8wzPq7">
     <property role="EcuMT" value="513536879213106823" />
     <property role="TrG5h" value="SysMLv2InterfaceEnd" />
-    <property role="R4oN_" value="SysML v2 InterfaceEnd: a port usage end of an interface usage: [[n]] [name references] a.b.c" />
+    <property role="R4oN_" value="interface end" />
     <property role="3GE5qa" value="interface" />
     <ref role="1TJDcQ" node="6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
     <node concept="PrWs8" id="swsL8wzPqa" role="PzmwI">
@@ -3783,6 +4140,9 @@
     </node>
     <node concept="PrWs8" id="swsL8wzPqb" role="PzmwI">
       <ref role="PrY4T" node="swsL8wzPq9" resolve="ISysMLv2ConnectorEndFeature" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$I" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.14.2 InterfaceEnd (a PortUsage, 8.3.12.6): [[n]] [name references] a.b.c, an end of an interface usage. See ADR 0053." />
     </node>
   </node>
   <node concept="PlHQZ" id="swsL8wzPq8">
@@ -3878,68 +4238,83 @@
   <node concept="PlHQZ" id="2Zh0FIpxQC4">
     <property role="EcuMT" value="3445538194673068548" />
     <property role="TrG5h" value="ISysMLv2BinaryConnectorForm" />
-    <property role="R4oN_" value="binary connector notation 'a to b' (spec BinaryConnectorPart / BinaryInterfacePart): exactly two ends, first is source" />
+    <property role="R4oN_" value="binary connector notation" />
     <property role="3GE5qa" value="connection" />
     <node concept="PrWs8" id="2Zh0FIpxQCc" role="PrDN$">
       <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P_e" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: the binary connector notation a to b (BinaryConnectorPart 8.2.2.13.1, BinaryInterfacePart 8.2.2.14.2): exactly two ends, the first is the source. See ADR 0054." />
     </node>
   </node>
   <node concept="PlHQZ" id="2Zh0FIpxQC5">
     <property role="EcuMT" value="3445538194673068549" />
     <property role="TrG5h" value="ISysMLv2NaryConnectorForm" />
-    <property role="R4oN_" value="n-ary connector notation '(a, b, c)' (spec NaryConnectorPart / NaryInterfacePart): at least two ends" />
+    <property role="R4oN_" value="n-ary connector notation" />
     <property role="3GE5qa" value="connection" />
     <node concept="PrWs8" id="2Zh0FIpxQCd" role="PrDN$">
       <ref role="PrY4T" node="3MUZSeHM$aL" resolve="ISysMLv2ConnectorAsUsage" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P_i" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: the n-ary connector notation (a, b, c) (NaryConnectorPart 8.2.2.13.1, NaryInterfacePart 8.2.2.14.2): at least two ends. See ADR 0054." />
     </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJ4GMzg">
     <property role="EcuMT" value="7743382019974047952" />
     <property role="TrG5h" value="SysMLv2CrossMultiplicity" />
-    <property role="R4oN_" value="OwnedCrossMultiplicity: the cross feature of a connector end, a Feature that owns only the multiplicity written before the end ([1] p ::&gt; a)" />
+    <property role="R4oN_" value="cross multiplicity" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="6HQ1eJ4GMzi" role="PzmwI">
       <ref role="PrY4T" node="6HQ1eJ4GMzh" resolve="ISysMLv2CrossFeature" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P_2" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.13.1 OwnedCrossMultiplicity (a Feature, KerML): the cross feature of a connector end, owning only the multiplicity written before the end ([1] p ::&gt; a). See ADR 0055." />
+    </node>
   </node>
   <node concept="PlHQZ" id="6HQ1eJ4GMzh">
     <property role="EcuMT" value="7743382019974047953" />
     <property role="TrG5h" value="ISysMLv2CrossFeature" />
-    <property role="R4oN_" value="the owned cross feature of an end feature (KerML Feature::crossFeature): an OwnedCrossFeature on an end usage or an OwnedCrossMultiplicity on a connector end" />
+    <property role="R4oN_" value="cross feature" />
     <property role="3GE5qa" value="base" />
     <node concept="PrWs8" id="7Sln6Ho3C8o" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$M" role="lGtFl">
+      <property role="t5JxN" value="Not a SysML v2 metaclass: the owned cross feature of an end feature (Feature::crossFeature, KerML 1.1 Beta 2, 8.3.3.3.4): an OwnedCrossFeature on an end usage or an OwnedCrossMultiplicity on a connector end. See ADR 0055." />
     </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJ6sVyz">
     <property role="EcuMT" value="7743382020003444899" />
     <property role="TrG5h" value="SysMLv2MessageEvent" />
-    <property role="R4oN_" value="SysML v2 MessageEvent: the source or target event of a message, an EventOccurrenceUsage owned as a parameter that holds only a reference subsetting" />
+    <property role="R4oN_" value="message event" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3WfSgMNgLR_" resolve="SysMLv2EventOccurrenceUsage" />
     <node concept="PrWs8" id="6HQ1eJ6sVy$" role="PzmwI">
       <ref role="PrY4T" node="swsL8wzPq8" resolve="ISysMLv2ChainEnd" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$Q" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.16 MessageEvent (an EventOccurrenceUsage, 8.3.9.2): the source or target event of a message, owned as a parameter, holding only a reference subsetting. See ADR 0056." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJ8e4IC">
     <property role="EcuMT" value="7743382020033104808" />
     <property role="TrG5h" value="SysMLv2FlowFeature" />
-    <property role="R4oN_" value="flow feature: the end feature a flow end redefines (FlowFeature, 8.2.2.16)" />
+    <property role="R4oN_" value="flow feature" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="t5JxF" id="6HQ1eJ8e4ID" role="lGtFl">
-      <property role="t5JxN" value="SysML FlowFeature: a ReferenceUsage owned by a flow end whose only specialization is the redefinition of the feature the flow end connects (the last segment of `a.p`)." />
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.16 FlowFeature (a ReferenceUsage, 8.3.6.3). A ReferenceUsage owned by a flow end whose only specialization is the redefinition of the feature the flow end connects (the last segment of `a.p`)." />
     </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJ8e4IE">
     <property role="EcuMT" value="7743382020033104810" />
     <property role="TrG5h" value="SysMLv2FlowEnd" />
-    <property role="R4oN_" value="flow end: optional prefix chain plus a redefining flow feature (FlowEnd, 8.2.2.16)" />
+    <property role="R4oN_" value="flow end" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="t5JxF" id="6HQ1eJ8e4IF" role="lGtFl">
-      <property role="t5JxN" value="KerML FlowEnd: `(OwnedReferenceSubsetting '.')? FlowFeatureMember`. The prefix chain goes in `references`; the last segment is the redefinition of the owned flow feature." />
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.16 FlowEnd (FlowEnd, KerML 1.1 Beta 2, 8.3.4.9.3): `(OwnedReferenceSubsetting '.')? FlowFeatureMember`. The prefix chain goes in `references`; the last segment is the redefinition of the owned flow feature." />
     </node>
     <node concept="1TJgyj" id="6HQ1eJ8e4IG" role="1TKVEi">
       <property role="IQ2ns" value="7743382020033104812" />
@@ -3958,9 +4333,12 @@
   <node concept="1TIwiD" id="6HQ1eJc5Pns">
     <property role="EcuMT" value="7743382020098053596" />
     <property role="TrG5h" value="SysMLv2EmptySourceEnd" />
-    <property role="R4oN_" value="Empty source end of a shorthand succession; the source is the preceding member (SysML 2.0 SourceEnd/EmptyEnd)." />
+    <property role="R4oN_" value="empty source end" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="BOR0Mn7r__" resolve="SysMLv2ConnectorEnd" />
+    <node concept="t5JxF" id="6ZoYoxuN$at" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.9.3 SourceEnd (a ReferenceUsage with at most a multiplicity). The empty source end of a shorthand succession; the source is the preceding member." />
+    </node>
   </node>
   <node concept="Az7Fb" id="6HQ1eJjBmTD">
     <property role="3F6X1D" value="7743382020224282217" />
@@ -3977,7 +4355,7 @@
   <node concept="1TIwiD" id="6HQ1eJjBmUj">
     <property role="EcuMT" value="7743382020224282259" />
     <property role="TrG5h" value="SysMLv2LiteralBoolean" />
-    <property role="R4oN_" value="Boolean literal true or false (KerML 8.3.4.8.4)" />
+    <property role="R4oN_" value="boolean literal" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
     <node concept="1TJgyi" id="6HQ1eJjBmUp" role="1TKVEl">
@@ -3985,11 +4363,14 @@
       <property role="TrG5h" value="value" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuN_0C" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.9 LiteralBoolean. General classes: LiteralExpression (8.3.4.8.10). Textual notation 8.2.5.8.4: true or false." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJjBmUk">
     <property role="EcuMT" value="7743382020224282260" />
     <property role="TrG5h" value="SysMLv2LiteralInteger" />
-    <property role="R4oN_" value="Natural number literal (KerML 8.3.4.8.6)" />
+    <property role="R4oN_" value="integer literal" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
     <node concept="1TJgyi" id="6HQ1eJjBmUq" role="1TKVEl">
@@ -3997,11 +4378,14 @@
       <property role="TrG5h" value="value" />
       <ref role="AX2Wp" node="6HQ1eJjBmTD" resolve="SysMLv2IntegerText" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuN_QN" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.12 LiteralInteger. General classes: LiteralExpression (8.3.4.8.10). A natural number (textual notation 8.2.5.8.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJjBmUl">
     <property role="EcuMT" value="7743382020224282261" />
     <property role="TrG5h" value="SysMLv2LiteralRational" />
-    <property role="R4oN_" value="Real number literal (KerML 8.3.4.8.7)" />
+    <property role="R4oN_" value="real literal" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
     <node concept="1TJgyi" id="6HQ1eJjBmUr" role="1TKVEl">
@@ -4009,11 +4393,14 @@
       <property role="TrG5h" value="value" />
       <ref role="AX2Wp" node="6HQ1eJjBmTE" resolve="SysMLv2RationalText" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuNHG5" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.13 LiteralRational. General classes: LiteralExpression (8.3.4.8.10). A real number (textual notation 8.2.5.8.4)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJjBmUm">
     <property role="EcuMT" value="7743382020224282262" />
     <property role="TrG5h" value="SysMLv2LiteralString" />
-    <property role="R4oN_" value="String literal; value without quotes (KerML 8.3.4.8.8)" />
+    <property role="R4oN_" value="string literal" />
     <property role="3GE5qa" value="expressions.literals" />
     <property role="34LRSv" value="&quot;" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
@@ -4022,24 +4409,33 @@
       <property role="TrG5h" value="value" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuNJU3" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.14 LiteralString. General classes: LiteralExpression (8.3.4.8.10). The value is stored without quotes." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJjBmUn">
     <property role="EcuMT" value="7743382020224282263" />
     <property role="TrG5h" value="SysMLv2LiteralInfinity" />
     <property role="34LRSv" value="*" />
-    <property role="R4oN_" value="Unbounded value * (KerML 8.3.4.8.5)" />
+    <property role="R4oN_" value="unbounded value *" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
+    <node concept="t5JxF" id="6ZoYoxuNKKe" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.11 LiteralInfinity. General classes: LiteralExpression (8.3.4.8.10). Written *." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6HQ1eJjBmUo">
     <property role="EcuMT" value="7743382020224282264" />
     <property role="TrG5h" value="SysMLv2NullExpression" />
     <property role="34LRSv" value="null" />
-    <property role="R4oN_" value="Empty sequence null (KerML 8.3.4.8.9)" />
+    <property role="R4oN_" value="null" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="6HQ1eJjBmUt" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxuNLAp" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.4.8.16 NullExpression. General classes: Expression (8.3.4.7.3). The empty sequence, written null." />
     </node>
   </node>
   <node concept="PlHQZ" id="6DJ7CKnQuUw">
@@ -4054,15 +4450,21 @@
     <property role="EcuMT" value="293241141728601781" />
     <property role="TrG5h" value="SysMLv2VariantReference" />
     <property role="34LRSv" value="variant" />
-    <property role="R4oN_" value="SysML v2 VariantReference (8.2.2.6.4): variant &lt;feature ref&gt; [specializations] [body]; a nameless ReferenceUsage that reference-subsets an existing usage, isVariant always true (ADR 0061)" />
+    <property role="R4oN_" value="variant reference" />
     <property role="3GE5qa" value="reference" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="t5JxF" id="6ZoYoxuNUNu" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.6.3 VariantReference (a ReferenceUsage, 8.3.6.3), owned through VariantMembership (8.3.6.5) by the variant members of 8.2.2.6.4: variant &lt;feature ref&gt; [specializations] [body]. A nameless ReferenceUsage that reference-subsets an existing usage; isVariant always true (ADR 0061)." />
+    </node>
   </node>
   <node concept="PlHQZ" id="ghNkf7Z_bS">
     <property role="EcuMT" value="293241141757629176" />
     <property role="TrG5h" value="ISysMLv2ActionBodyItem" />
-    <property role="R4oN_" value="element that only an action body may own: action nodes (send, accept, assign, if, while, for, terminate, control nodes) and first (SysML v2 8.2.2.17 ActionBodyItem, validateControlNodeOwningType)" />
+    <property role="R4oN_" value="action body item" />
     <property role="3GE5qa" value="behavior" />
+    <node concept="t5JxF" id="6ZoYoxuNVDD" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.1 ActionBodyItem. Element that only an action body may own: action nodes (send, accept, assign, if, while, for, terminate, control nodes) and first; validateControlNodeOwningType (8.3.17.6)." />
+    </node>
   </node>
   <node concept="PlHQZ" id="5CIG3cxOLZN">
     <property role="EcuMT" value="6498325045999509491" />
@@ -4126,7 +4528,7 @@
     <property role="EcuMT" value="6386096987388759446" />
     <property role="TrG5h" value="SysMLv2PlainDefinition" />
     <property role="34LRSv" value="def" />
-    <property role="R4oN_" value="SysML v2 Definition (8.3.6.2) written with prefix metadata and the bare def keyword (ExtendedDefinition, 8.2.2.6.2)" />
+    <property role="R4oN_" value="definition" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="3MUZSeI$44h" resolve="SysMLv2Definition" />
     <node concept="1TJgyj" id="5yvYm02vWQn" role="1TKVEi">
@@ -4142,12 +4544,15 @@
     <node concept="PrWs8" id="5yvYm02vWQp" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxuNWvO" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.6.2 Definition, written with prefix metadata and the bare def keyword (grammar rule ExtendedDefinition, 8.2.2.27)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5yvYm05bI7m">
     <property role="EcuMT" value="6386096987433787862" />
     <property role="TrG5h" value="SysMLv2PlainUsage" />
     <property role="34LRSv" value="usage" />
-    <property role="R4oN_" value="SysML v2 Usage written with prefix metadata and no kind keyword (grammar rule ExtendedUsage): #Meta name : Type = value { body }" />
+    <property role="R4oN_" value="usage" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="1TJgyi" id="5yvYm05bI7n" role="1TKVEl">
@@ -4181,6 +4586,9 @@
     </node>
     <node concept="PrWs8" id="5yvYm05bI7w" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wdnyKs" resolve="ISysMLv2ValuedUsage" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxv3P$U" role="lGtFl">
+      <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.6.4 Usage, written with prefix metadata and no kind keyword (grammar rule ExtendedUsage, 8.2.2.27): #Meta name : Type = value { body }; concrete twin of the abstract SysMLv2Usage (ADR 0048)." />
     </node>
   </node>
   <node concept="1TIwiD" id="5ZAYj_23Gtu">
@@ -4287,8 +4695,11 @@
   <node concept="PlHQZ" id="7Sln6Ho3C6O">
     <property role="EcuMT" value="9085269439398445492" />
     <property role="TrG5h" value="ISysMLv2Element" />
-    <property role="R4oN_" value="SysML v2 Element (KerML 7.2.2 / 8.3.2.1 Element): root metaclass of every model element; marker only, adds no features" />
+    <property role="R4oN_" value="element" />
     <property role="3GE5qa" value="base" />
+    <node concept="t5JxF" id="6ZoYoxuO5GT" role="lGtFl">
+      <property role="t5JxN" value="KerML 1.1 Beta 2, 8.3.2.1.2 Element (textual notation 7.2.2). Root metaclass of every model element; marker only, adds no features." />
+    </node>
   </node>
 </model>
 

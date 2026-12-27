@@ -5036,224 +5036,6 @@
         </node>
       </node>
     </node>
-    <node concept="1LZb2c" id="1AVz0_dBAhl" role="1SL9yI">
-      <property role="TrG5h" value="testActorsAndStakeholdersAreParts" />
-      <node concept="3cqZAl" id="1AVz0_dBAhm" role="3clF45" />
-      <node concept="3clFbS" id="1AVz0_dBAhV" role="3clF47">
-        <node concept="3SKdUt" id="1AVz0_dBAww" role="3cqZAp">
-          <node concept="1PaTwC" id="1AVz0_dBAw$" role="1aUNEU">
-            <node concept="3oM_SD" id="1AVz0_dBAwA" role="1PaTwD">
-              <property role="3oM_SC" value="SysML" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwB" role="1PaTwD">
-              <property role="3oM_SC" value="2.0" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwC" role="1PaTwD">
-              <property role="3oM_SC" value="Part" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwD" role="1PaTwD">
-              <property role="3oM_SC" value="1" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwE" role="1PaTwD">
-              <property role="3oM_SC" value="8.3.21," />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwF" role="1PaTwD">
-              <property role="3oM_SC" value="8.3.22.4" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwG" role="1PaTwD">
-              <property role="3oM_SC" value="and" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwH" role="1PaTwD">
-              <property role="3oM_SC" value="8.3.24.2:" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwI" role="1PaTwD">
-              <property role="3oM_SC" value="membership" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwJ" role="1PaTwD">
-              <property role="3oM_SC" value="roles" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwK" role="1PaTwD">
-              <property role="3oM_SC" value="are" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwL" role="1PaTwD">
-              <property role="3oM_SC" value="independent" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwM" role="1PaTwD">
-              <property role="3oM_SC" value="semantic" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwN" role="1PaTwD">
-              <property role="3oM_SC" value="contracts;" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwO" role="1PaTwD">
-              <property role="3oM_SC" value="queries" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwP" role="1PaTwD">
-              <property role="3oM_SC" value="project" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwQ" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwR" role="1PaTwD">
-              <property role="3oM_SC" value="owned" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwS" role="1PaTwD">
-              <property role="3oM_SC" value="usage" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwT" role="1PaTwD">
-              <property role="3oM_SC" value="and" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwU" role="1PaTwD">
-              <property role="3oM_SC" value="its" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwV" role="1PaTwD">
-              <property role="3oM_SC" value="immediate" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwW" role="1PaTwD">
-              <property role="3oM_SC" value="owning" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBAwX" role="1PaTwD">
-              <property role="3oM_SC" value="type." />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1AVz0_dBAhq" role="3cqZAp">
-          <node concept="3cpWsn" id="1AVz0_dBAhp" role="3cpWs9">
-            <property role="TrG5h" value="actor" />
-            <node concept="3uibUv" id="1AVz0_dBAhr" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-            </node>
-            <node concept="3xONca" id="1AVz0_dBAws" role="33vP2m">
-              <ref role="3xOPvv" node="1AVz0_dBAh1" resolve="actor" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1AVz0_dBAhu" role="3cqZAp">
-          <node concept="3cpWsn" id="1AVz0_dBAht" role="3cpWs9">
-            <property role="TrG5h" value="stakeholder" />
-            <node concept="3uibUv" id="1AVz0_dBAhv" role="1tU5fm">
-              <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-            </node>
-            <node concept="3xONca" id="1AVz0_dBAwt" role="33vP2m">
-              <ref role="3xOPvv" node="1AVz0_dBAh3" resolve="stakeholder" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1AVz0_dBAhy" role="3cqZAp">
-          <node concept="3cpWsn" id="1AVz0_dBAhx" role="3cpWs9">
-            <property role="TrG5h" value="part" />
-            <node concept="3bZ5Sz" id="7Sln6HvH4Lr" role="1tU5fm">
-              <ref role="3bZ5Sy" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
-            </node>
-            <node concept="35c_gC" id="1AVz0_dBAwu" role="33vP2m">
-              <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1AVz0_dBAhA" role="3cqZAp">
-          <node concept="3cpWsn" id="1AVz0_dBAh_" role="3cpWs9">
-            <property role="TrG5h" value="reference" />
-            <node concept="3bZ5Sz" id="7Sln6HvH4Ls" role="1tU5fm">
-              <ref role="3bZ5Sy" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-            </node>
-            <node concept="35c_gC" id="1AVz0_dBAwv" role="33vP2m">
-              <ref role="35c_gD" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-            </node>
-          </node>
-        </node>
-        <node concept="3vwNmj" id="5yvYm08IEpK" role="3cqZAp">
-          <node concept="2OqwBi" id="1AVz0_dBAkC" role="3vwVQn">
-            <node concept="2OqwBi" id="1AVz0_dBAjm" role="2Oq$k0">
-              <node concept="37vLTw" id="1AVz0_dBAi$" role="2Oq$k0">
-                <ref role="3cqZAo" node="1AVz0_dBAhp" resolve="actor" />
-              </node>
-              <node concept="liA8E" id="1AVz0_dBAjn" role="2OqNvi">
-                <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1AVz0_dBAkD" role="2OqNvi">
-              <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-              <node concept="37vLTw" id="1AVz0_dBAkE" role="37wK5m">
-                <ref role="3cqZAo" node="1AVz0_dBAhx" resolve="part" />
-              </node>
-            </node>
-          </node>
-          <node concept="3_1$Yv" id="5yvYm08IEpL" role="3_9lra">
-            <node concept="Xl_RD" id="5yvYm08IEpM" role="3_1BAH">
-              <property role="Xl_RC" value="expected true: actor.getConcept().isSubConceptOf(part)" />
-            </node>
-          </node>
-        </node>
-        <node concept="3vwNmj" id="5yvYm08IEpN" role="3cqZAp">
-          <node concept="2OqwBi" id="1AVz0_dBAkZ" role="3vwVQn">
-            <node concept="2OqwBi" id="1AVz0_dBAjE" role="2Oq$k0">
-              <node concept="37vLTw" id="1AVz0_dBAiI" role="2Oq$k0">
-                <ref role="3cqZAo" node="1AVz0_dBAht" resolve="stakeholder" />
-              </node>
-              <node concept="liA8E" id="1AVz0_dBAjF" role="2OqNvi">
-                <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1AVz0_dBAl0" role="2OqNvi">
-              <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-              <node concept="37vLTw" id="1AVz0_dBAl1" role="37wK5m">
-                <ref role="3cqZAo" node="1AVz0_dBAhx" resolve="part" />
-              </node>
-            </node>
-          </node>
-          <node concept="3_1$Yv" id="5yvYm08IEpO" role="3_9lra">
-            <node concept="Xl_RD" id="5yvYm08IEpP" role="3_1BAH">
-              <property role="Xl_RC" value="expected true: stakeholder.getConcept().isSubConceptOf(part)" />
-            </node>
-          </node>
-        </node>
-        <node concept="3vFxKo" id="5yvYm08IEpQ" role="3cqZAp">
-          <node concept="2OqwBi" id="1AVz0_dBAlm" role="3vFALc">
-            <node concept="2OqwBi" id="1AVz0_dBAjY" role="2Oq$k0">
-              <node concept="37vLTw" id="1AVz0_dBAiS" role="2Oq$k0">
-                <ref role="3cqZAo" node="1AVz0_dBAhp" resolve="actor" />
-              </node>
-              <node concept="liA8E" id="1AVz0_dBAjZ" role="2OqNvi">
-                <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1AVz0_dBAln" role="2OqNvi">
-              <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-              <node concept="37vLTw" id="1AVz0_dBAlo" role="37wK5m">
-                <ref role="3cqZAo" node="1AVz0_dBAh_" resolve="reference" />
-              </node>
-            </node>
-          </node>
-          <node concept="3_1$Yv" id="5yvYm08IEpR" role="3_9lra">
-            <node concept="Xl_RD" id="5yvYm08IEpS" role="3_1BAH">
-              <property role="Xl_RC" value="expected false: actor.getConcept().isSubConceptOf(reference)" />
-            </node>
-          </node>
-        </node>
-        <node concept="3vFxKo" id="5yvYm08IEpT" role="3cqZAp">
-          <node concept="2OqwBi" id="1AVz0_dBAlH" role="3vFALc">
-            <node concept="2OqwBi" id="1AVz0_dBAki" role="2Oq$k0">
-              <node concept="37vLTw" id="1AVz0_dBAj2" role="2Oq$k0">
-                <ref role="3cqZAo" node="1AVz0_dBAht" resolve="stakeholder" />
-              </node>
-              <node concept="liA8E" id="1AVz0_dBAkj" role="2OqNvi">
-                <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1AVz0_dBAlI" role="2OqNvi">
-              <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-              <node concept="37vLTw" id="1AVz0_dBAlJ" role="37wK5m">
-                <ref role="3cqZAo" node="1AVz0_dBAh_" resolve="reference" />
-              </node>
-            </node>
-          </node>
-          <node concept="3_1$Yv" id="5yvYm08IEpU" role="3_9lra">
-            <node concept="Xl_RD" id="5yvYm08IEpV" role="3_1BAH">
-              <property role="Xl_RC" value="expected false: stakeholder.getConcept().isSubConceptOf(reference)" />
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
     <node concept="1LZb2c" id="1AVz0_dBAwY" role="1SL9yI">
       <property role="TrG5h" value="testMembershipProjectionAndImmediateOwner" />
       <node concept="3cqZAl" id="1AVz0_dBAwZ" role="3clF45" />
@@ -5592,82 +5374,67 @@
       </node>
     </node>
     <node concept="1LZb2c" id="1AVz0_dBE7K" role="1SL9yI">
-      <property role="TrG5h" value="testSubjectContractDoesNotRequireReferenceSyntax" />
+      <property role="TrG5h" value="testRequirementDefinitionAllowsSubjectMembership" />
       <node concept="3cqZAl" id="1AVz0_dBE7L" role="3clF45" />
       <node concept="3clFbS" id="1AVz0_dBE8c" role="3clF47">
         <node concept="3SKdUt" id="1AVz0_dBFJ$" role="3cqZAp">
-          <node concept="1PaTwC" id="1AVz0_dBFJC" role="1aUNEU">
-            <node concept="3oM_SD" id="1AVz0_dBFJE" role="1PaTwD">
+          <node concept="1PaTwC" id="6ZoYoxv3X$B" role="1aUNEU">
+            <node concept="3oM_SD" id="6ZoYoxv3X$D" role="1PaTwD">
               <property role="3oM_SC" value="SysML" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJF" role="1PaTwD">
-              <property role="3oM_SC" value="2.0" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$E" role="1PaTwD">
+              <property role="3oM_SC" value="2.1" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJG" role="1PaTwD">
+            <node concept="3oM_SD" id="6ZoYoxv3X$F" role="1PaTwD">
+              <property role="3oM_SC" value="Beta" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxv3X$G" role="1PaTwD">
+              <property role="3oM_SC" value="2," />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxv3X$H" role="1PaTwD">
               <property role="3oM_SC" value="Part" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJH" role="1PaTwD">
-              <property role="3oM_SC" value="1" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$I" role="1PaTwD">
+              <property role="3oM_SC" value="1," />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJI" role="1PaTwD">
-              <property role="3oM_SC" value="8.3.21," />
+            <node concept="3oM_SD" id="6ZoYoxv3X$J" role="1PaTwD">
+              <property role="3oM_SC" value="8.3.21.11" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJJ" role="1PaTwD">
-              <property role="3oM_SC" value="8.3.22.4" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$K" role="1PaTwD">
+              <property role="3oM_SC" value="SubjectMembership:" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJK" role="1PaTwD">
-              <property role="3oM_SC" value="and" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$L" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJL" role="1PaTwD">
-              <property role="3oM_SC" value="8.3.24.2:" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$M" role="1PaTwD">
+              <property role="3oM_SC" value="requirement" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJM" role="1PaTwD">
-              <property role="3oM_SC" value="membership" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$N" role="1PaTwD">
+              <property role="3oM_SC" value="definition" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJN" role="1PaTwD">
-              <property role="3oM_SC" value="roles" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$O" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJO" role="1PaTwD">
-              <property role="3oM_SC" value="are" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$P" role="1PaTwD">
+              <property role="3oM_SC" value="an" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJP" role="1PaTwD">
-              <property role="3oM_SC" value="independent" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$Q" role="1PaTwD">
+              <property role="3oM_SC" value="allowed" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJQ" role="1PaTwD">
-              <property role="3oM_SC" value="semantic" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$R" role="1PaTwD">
+              <property role="3oM_SC" value="owner" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJR" role="1PaTwD">
-              <property role="3oM_SC" value="contracts;" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$S" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJS" role="1PaTwD">
-              <property role="3oM_SC" value="queries" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$T" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJT" role="1PaTwD">
-              <property role="3oM_SC" value="project" />
+            <node concept="3oM_SD" id="6ZoYoxv3X$U" role="1PaTwD">
+              <property role="3oM_SC" value="subject" />
             </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJU" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJV" role="1PaTwD">
-              <property role="3oM_SC" value="owned" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJW" role="1PaTwD">
-              <property role="3oM_SC" value="usage" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJX" role="1PaTwD">
-              <property role="3oM_SC" value="and" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJY" role="1PaTwD">
-              <property role="3oM_SC" value="its" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBFJZ" role="1PaTwD">
-              <property role="3oM_SC" value="immediate" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBFK0" role="1PaTwD">
-              <property role="3oM_SC" value="owning" />
-            </node>
-            <node concept="3oM_SD" id="1AVz0_dBFK1" role="1PaTwD">
-              <property role="3oM_SC" value="type." />
+            <node concept="3oM_SD" id="6ZoYoxv3X$V" role="1PaTwD">
+              <property role="3oM_SC" value="membership." />
             </node>
           </node>
         </node>
@@ -5690,35 +5457,6 @@
             </node>
             <node concept="35c_gC" id="1AVz0_dBFJx" role="33vP2m">
               <ref role="35c_gD" to="5rf1:1AVz0_cCfql" resolve="ISysMLv2SubjectMembership" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1AVz0_dBE7X" role="3cqZAp">
-          <node concept="3cpWsn" id="1AVz0_dBE7W" role="3cpWs9">
-            <property role="TrG5h" value="reference" />
-            <node concept="3bZ5Sz" id="7Sln6HvH4Ly" role="1tU5fm">
-              <ref role="3bZ5Sy" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-            </node>
-            <node concept="35c_gC" id="1AVz0_dBFJy" role="33vP2m">
-              <ref role="35c_gD" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
-            </node>
-          </node>
-        </node>
-        <node concept="3vFxKo" id="5yvYm08IEuZ" role="3cqZAp">
-          <node concept="2OqwBi" id="1AVz0_dBE8t" role="3vFALc">
-            <node concept="37vLTw" id="1AVz0_dBE8d" role="2Oq$k0">
-              <ref role="3cqZAo" node="1AVz0_dBE7S" resolve="subjectRole" />
-            </node>
-            <node concept="liA8E" id="1AVz0_dBE8u" role="2OqNvi">
-              <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
-              <node concept="37vLTw" id="1AVz0_dBE8v" role="37wK5m">
-                <ref role="3cqZAo" node="1AVz0_dBE7W" resolve="reference" />
-              </node>
-            </node>
-          </node>
-          <node concept="3_1$Yv" id="5yvYm08IEv0" role="3_9lra">
-            <node concept="Xl_RD" id="5yvYm08IEv1" role="3_1BAH">
-              <property role="Xl_RC" value="expected false: subjectRole.isSubConceptOf(reference)" />
             </node>
           </node>
         </node>
