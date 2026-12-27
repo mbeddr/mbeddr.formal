@@ -106,4 +106,4 @@ optional-enumeration diagnostics.
 
 * [KerML 1.0](https://www.omg.org/spec/KerML/1.0/PDF), 8.2.5.8.2 and
   8.3.4.8.2 / 8.3.4.8.18.
-* [Standard ControlFunctions source](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/ControlFunctions.kerml).
+* [Standard ControlFunctions source](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/ControlFunctions.kerml).

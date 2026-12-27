@@ -7,7 +7,7 @@ Extend the SysML-side `ControlFunctions` projection with standard `forAll` and
 `exists` signatures. Both accept a collection and a predicate whose input is one
 collection element and whose result is `Boolean[1]`. Both return `Boolean[1]`,
 including for an empty source. For empty input `forAll` is true and `exists` is
-false, following the [standard ControlFunctions library](https://github.com/Systems-Modeling/SysML-v2-Release/blob/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/ControlFunctions.kerml).
+false, following the [standard ControlFunctions library](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/ControlFunctions.kerml).
 
 Reuse `SysMLv2QualifiedCalcRef`, its receiver and argument containment, and the
 existing expression-body and callable-reference concepts. No predicate-specific

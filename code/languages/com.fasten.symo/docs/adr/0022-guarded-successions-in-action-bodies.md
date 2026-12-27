@@ -20,7 +20,8 @@ defaultTargetSuccession : ELSE transitionSuccessionMember
 * `if g then x;` and `else x;` follow a decision node, as in `decide d; if ok then a; else b;`.
   Like `then x;` (ADR 0021), the source is not written down. It is the item that comes just before.
 
-In the abstract syntax all three are `TransitionUsage`s (§8.2.2.17.3). The importer rejected them
+In the abstract syntax all three are `TransitionUsage`s (§8.2.2.17.8 Action Successions: `GuardedSuccession`,
+`GuardedTargetSuccession`, `DefaultTargetSuccession`). The importer rejected them
 (Gap 19), so a decision node could not have outgoing branches.
 
 ## Decision

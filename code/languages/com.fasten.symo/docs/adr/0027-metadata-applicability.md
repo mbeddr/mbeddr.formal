@@ -68,5 +68,5 @@ compiled aspects change.
 ## Sources
 
 - [SysML 2.0 language specification, §7.27](https://www.omg.org/spec/SysML/2.0/Language/PDF)
-- [Standard Metaobjects library](https://github.com/Systems-Modeling/SysML-v2-Release/blob/master/sysml.library/Kernel%20Libraries/Kernel%20Semantic%20Library/Metaobjects.kerml)
-- [Reflective KerML library](https://github.com/Systems-Modeling/SysML-v2-Release/blob/master/sysml.library/Kernel%20Libraries/Kernel%20Semantic%20Library/KerML.kerml)
+- [Standard Metaobjects library](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Semantic%20Library/Metaobjects.kerml)
+- [Reflective KerML library](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Semantic%20Library/KerML.kerml)

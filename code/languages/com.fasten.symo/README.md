@@ -8,6 +8,27 @@ The base language follows the textual notation of OMG SysML v2. Each SysML v2 el
 the editors show the standard's textual syntax. Extensions in the MPS style are meant to come later in
 separate languages; see [ADR 0001](docs/adr/0001-base-languages-mirror-the-source-spec.md).
 
+## Specification baseline
+
+> **Every clause number in this project refers to the documents below, unless the text names another
+> version explicitly.** That covers the `@doc` annotations on the concepts, ADRs, test comments, and
+> `docs/known-limitations.md`. The standard keeps evolving, and clause numbers change between versions.
+> When the baseline moves, update this section and re-check the clause numbers.
+
+| Document | Version | Pinned copy (SysML-v2-Release tag `2026-08`, commit `fb97b754f2`) |
+|---|---|---|
+| SysML v2, Part 1: Language Specification | 2.1 Beta 2 (release 2026-07, dated August 2026) | [`doc/2a-OMG_Systems_Modeling_Language.pdf`](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/doc/2a-OMG_Systems_Modeling_Language.pdf) |
+| KerML | 1.1 Beta 2 (release 2026-07, dated August 2026) | [`doc/1-Kernel_Modeling_Language.pdf`](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/doc/1-Kernel_Modeling_Language.pdf) |
+| Systems Model Library | same tag | [`sysml.library/`](https://github.com/Systems-Modeling/SysML-v2-Release/tree/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library) |
+
+These links use the commit, not the tag or `master`, so they keep showing the same files.
+
+- **Formal OMG versions.** The formal versions, [SysML 2.0](https://www.omg.org/spec/SysML/2.0/Language/PDF) and
+  [KerML 1.0](https://www.omg.org/spec/KerML/1.0/PDF), are background references only. Some older ADRs still
+  say "SysML 2.0" or "KerML 1.0". Their clause numbers were checked on 2026-12-27 and are the same in the baseline.
+- **Format of the `@doc` annotations.** A concept that mirrors a metaclass carries a `@doc` of the form
+  `SysML 2.1 Beta 2, Part 1, <clause> <Metaclass>. …` or `KerML 1.1 Beta 2, <clause> <Metaclass>. …`.
+
 ## What is included
 
 | Module | Kind | Purpose |
@@ -25,8 +46,8 @@ separate languages; see [ADR 0001](docs/adr/0001-base-languages-mirror-the-sourc
 |---|---|
 | JetBrains MPS | 2026.1 (built and tested with 2026.1.3) |
 | mbeddr platform | 2026.1 (`com.mbeddr:platform:2026.1.27028.5b73fea`); it includes MPS-extensions |
-| SysML v2 specification | 2.1 Beta 2, Part 1 (release 2026-07): [`2a-OMG_Systems_Modeling_Language.pdf` at SysML-v2-Release tag `2026-08`](https://github.com/Systems-Modeling/SysML-v2-Release/blob/2026-08/doc/2a-OMG_Systems_Modeling_Language.pdf) |
-| Systems Model Library | `sysml.library` of [SysML-v2-Release tag `2026-08`](https://github.com/Systems-Modeling/SysML-v2-Release/tree/2026-08/sysml.library) |
+| SysML v2 / KerML specification | SysML 2.1 Beta 2 Part 1, KerML 1.1 Beta 2; see [Specification baseline](#specification-baseline) |
+| Systems Model Library | `sysml.library` of SysML-v2-Release tag `2026-08`; see [Specification baseline](#specification-baseline) |
 | Importer grammar | [daltskin/sysml-v2-grammar](https://github.com/daltskin/sysml-v2-grammar), generated from SysML-v2-Release tag `2026-05`; ANTLR runtime 4.13.2 |
 
 ## Installation

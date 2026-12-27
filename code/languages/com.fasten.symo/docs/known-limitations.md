@@ -1,6 +1,6 @@
 # Known limitations of the SysML v2 base language 1.0
 
-`com.symo.sysmlv2.baselan` follows the textual notation of SysML v2 (2.1 Beta 2). This page lists what
+`com.symo.sysmlv2.baselan` follows the textual notation of SysML v2 (2.1 Beta 2; see the [specification baseline](../README.md#specification-baseline)). This page lists what
 1.0 does not support yet, or supports with a known gap, in five groups: scope, parsing and syntax,
 name resolution, round-trip fidelity, and missing checks.
 

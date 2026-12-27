@@ -117,6 +117,6 @@ the next collection-language extension.
 
 * [KerML 1.0](https://www.omg.org/spec/KerML/1.0/PDF), function operation and
   function reference grammar in 8.2.5.8.2.
-* [ControlFunctions](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/ControlFunctions.kerml).
-* [RealFunctions](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/RealFunctions.kerml).
-* [NumericalFunctions](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/NumericalFunctions.kerml).
+* [ControlFunctions](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/ControlFunctions.kerml).
+* [RealFunctions](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/RealFunctions.kerml).
+* [NumericalFunctions](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/NumericalFunctions.kerml).

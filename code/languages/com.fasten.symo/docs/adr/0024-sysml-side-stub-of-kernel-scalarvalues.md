@@ -6,7 +6,7 @@
 ## Problem
 
 SysML models type attributes with the KerML kernel data types: `attribute calm : ScalarValues::Boolean;`.
-`ScalarValues` belongs to the KerML kernel library (KerML 1.0, §9.2.2), not to the SysML systems model
+`ScalarValues` belongs to the KerML kernel library (KerML, §9.3.2 Scalar Values), not to the SysML systems model
 library. The `system_model_library` accessory model of `sysmlv2.baselan` had no such package, so the
 importer could not bind `ScalarValues::Boolean` and the reference stayed unresolved (Gap 21, found while
 writing Part D Lesson 4).

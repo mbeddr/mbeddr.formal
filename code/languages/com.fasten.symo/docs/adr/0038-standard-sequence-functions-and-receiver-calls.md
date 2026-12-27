@@ -61,7 +61,7 @@ still needs the body-expression and control-function increment described in the
 collection assessment.
 
 The standard signatures are based on the official
-[SequenceFunctions library](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/SequenceFunctions.kerml).
+[SequenceFunctions library](https://raw.githubusercontent.com/Systems-Modeling/SysML-v2-Release/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/SequenceFunctions.kerml).
 
 ## Validation
 

@@ -16,7 +16,8 @@ actionBodyItem : … | ( initialNodeMember )? ( actionTargetSuccessionMember )*
 
 `then merge retry;`, `then fork f;` and `then action a : T;` declare `retry`, `f` and `a` as owned
 members of the enclosing action. The `then` only adds a succession from the item before
-(§8.2.2.17.3, owned membership plus a `SuccessionAsUsage`).
+(§8.2.2.17.1 `ActionBodyItem` and §8.2.2.17.8 Action Successions: owned membership plus a
+`SuccessionAsUsage`).
 
 The importer stores these as a `SysMLv2ThenMember` that wraps the node in its `member` child (0..1).
 `ownedMembers()` in `ISysMLv2FeatureOwner` and `ISysMLv2Usage` kept only `ownedFeatures()` that are

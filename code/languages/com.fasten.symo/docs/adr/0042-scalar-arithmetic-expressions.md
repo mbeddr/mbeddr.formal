@@ -36,9 +36,9 @@ zero divisors. Unknown operand types remain unknown. No expression evaluator
 is introduced.
 
 The result types follow the standard library signatures:
-[IntegerFunctions](https://github.com/Systems-Modeling/SysML-v2-Release/blob/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/IntegerFunctions.kerml),
-[RationalFunctions](https://github.com/Systems-Modeling/SysML-v2-Release/blob/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/RationalFunctions.kerml),
-and [RealFunctions](https://github.com/Systems-Modeling/SysML-v2-Release/blob/master/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/RealFunctions.kerml).
+[IntegerFunctions](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/IntegerFunctions.kerml),
+[RationalFunctions](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/RationalFunctions.kerml),
+and [RealFunctions](https://github.com/Systems-Modeling/SysML-v2-Release/blob/fb97b754f29588b8e9c7a35f370880cd15eb29e7/sysml.library/Kernel%20Libraries/Kernel%20Function%20Library/RealFunctions.kerml).
 
 ## Verification
 
