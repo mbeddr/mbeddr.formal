@@ -77,8 +77,9 @@ To import existing `.sysml` files, create a `sysml import` root (language
 *Import SysML v2 files* from Alt+Enter or from the context assistant. The target model must use
 `com.symo.sysmlv2.baselan` and must not be the model that holds the config. **The import first deletes
 every root of the target model**, then creates one `SysMLv2File` root per file, including the files in
-subfolders. Files with syntax errors are skipped and reported. The context assistant also offers
-*Empty target model*.
+subfolders. Files with syntax errors are skipped and reported. Single-line notes (`// ...`) are not
+imported, because SysML v2 defines them as notes on the text, not model elements; use `doc` or
+`comment` for text that must stay in the model. The context assistant also offers *Empty target model*.
 
 Alternatively, add a model root of type `sysmlv2_files` to a solution. The files then stay text on disk
 and appear in MPS as read-only models.

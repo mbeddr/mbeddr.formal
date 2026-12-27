@@ -55,6 +55,8 @@ only as text.
 
 - The editor and text generation print a model in one canonical form. Equivalent textual variants
   (such as layout) are not preserved.
+- Single-line notes (`// ...`) are dropped on import. SysML v2 defines notes as part of the text,
+  not of the model, so they have no model element; `doc` and `comment` elements are imported.
 - The importer leaves resolvable qualified redefinition targets as text and imports `that` as plain
   text. The shipped library is corrected; re-importing it brings both back.
 - The short form `render x;` is displayed as `render rendering ;` in the editor. The model, importer
