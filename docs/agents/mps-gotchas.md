@@ -10,6 +10,14 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Console code cannot pass a resolved `SNode` to a `node<C>` parameter (2026-12-27)
+
+`SNodeReference.resolve(repo)` returns an `SNode`; passing it to a behavior or helper method that
+takes `node<C>` fails the console's make ("The console command was not executed because its make
+failed"). Java parser input cannot express the smodel cast. Set the argument to an
+`SNodeTypeCastExpression` (`asCast=false`, `conceptArgument` = `RefConcept_Reference`) with a
+`NullLiteral` as `leftExpression`, then replace the literal with the parsed Java expression.
+
 ## Build scripts: `idea plugin` extra XML, and stale module dependencies failing MAKE (2026-12-27)
 
 The `xml` role of `BuildMps_IdeaPlugin` is emitted verbatim as children of `<idea-plugin>`, before

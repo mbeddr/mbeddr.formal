@@ -34,6 +34,7 @@ These links use the commit, not the tag or `master`, so they keep showing the sa
 | Module | Kind | Purpose |
 |---|---|---|
 | `com.symo.sysmlv2.baselan` | language | The SysML v2 language: structure, textual editors, scoping and name resolution, checking rules, and text generation back to `.sysml` |
+| `com.symo.sysmlv2.baselan.importconfig` | language | A `sysml import` root that imports a folder of `.sysml` files into a target model |
 | `com.symo.sysmlv2.baselan.importer` | solution | Imports `.sysml` text into models. It is built on an ANTLR grammar for SysML v2 |
 | `com.symo.sysmlv2.baselan.persistence` | solution | Model root type `sysmlv2_files`: each folder below a source root that directly contains `.sysml` files becomes one read-only model, with one `SysMLv2File` root per file |
 | `com.symo.sysmlv2.baselan.system_model_library` | accessory model of the language | The SysML v2 Systems Model Library (the 58 files of `sysml.library`), already imported and resolved. It is visible in every model that uses the language, without an import |
@@ -71,9 +72,16 @@ and in the solution `com.symo.sysmlv2.tutorial` open the
 model `lessons.Part_0_Overview._010_Table_of_Contents`. Its root `_020_curriculum` lists the lessons
 (Parts A–J and X). Each lesson is one model and takes about 30 minutes.
 
-To work with existing `.sysml` files, either import them (the importer creates `SysMLv2File` roots), or
-add a model root of type `sysmlv2_files` to a solution. With the second option the files stay text on
-disk and appear in MPS as read-only models.
+To import existing `.sysml` files, create a `sysml import` root (language
+`com.symo.sysmlv2.baselan.importconfig`), pick the source folder and the target model, and run
+*Import SysML v2 files* from Alt+Enter or from the context assistant. The target model must use
+`com.symo.sysmlv2.baselan` and must not be the model that holds the config. **The import first deletes
+every root of the target model**, then creates one `SysMLv2File` root per file, including the files in
+subfolders. Files with syntax errors are skipped and reported. The context assistant also offers
+*Empty target model*.
+
+Alternatively, add a model root of type `sysmlv2_files` to a solution. The files then stay text on disk
+and appear in MPS as read-only models.
 
 ## Limitations
 
