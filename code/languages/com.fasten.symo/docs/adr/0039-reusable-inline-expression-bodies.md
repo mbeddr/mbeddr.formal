@@ -38,6 +38,17 @@ The shared `ExpressionBodies` queries discover input parameters, a unique
 declared return and a final result without migrating either representation.
 Ordinary calculation-invocation result discovery delegates to the same helper.
 
+Update 2026-12-27: the final result expression is the `result` child (0..1, an `ISysMLv2Expression`)
+of the interface `ISysMLv2ResultExpressionOwner`, which is not a SysML v2 metaclass. It stands for the
+KerML Functions and Expressions that can own a result expression through a `ResultExpressionMembership`
+(KerML 1.1 Beta 2, 8.3.4.7.7; the grammar's `resultExpressionMember`). `SysMLv2ExpressionBody` implements it, and so
+do the calculation and constraint definitions and usages, and through them cases, analysis, verification
+and use cases, requirements, concerns, viewpoints and the requirement-related usages (satisfy, assume /
+require, verify, frame, objective, include). One interface instead of a `result` child per concept lets
+`ExpressionBodies` find the final result of an inline body and of a calculation the same way, and lets
+`ConditionalExpressions` and the requirement definition and usage constraints address the `result` slot
+without knowing the owner's concept.
+
 ## Callable contracts
 
 `ExpressionBodies` exposes the body's result types and multiplicity separately

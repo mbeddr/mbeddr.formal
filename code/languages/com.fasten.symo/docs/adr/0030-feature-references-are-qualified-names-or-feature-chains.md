@@ -1,6 +1,6 @@
 # 30. Feature reference slots hold a qualified name or a feature chain
 
-* Status: accepted (design approved 2026-11-27); not implemented
+* Status: accepted (design approved 2026-11-27); implemented (SysMLv2FeatureChain, ISysMLv2FeatureRef)
 * Date: 2026-11-27
 
 ## Problem
@@ -108,6 +108,16 @@ OwningMembership = MemberPrefix DefinitionElement`, `DefinitionElement` includes
 5. The importer builds a text-only chain (names split on `.`, then each on `::`); the intention
    `ResolveQualifiedNameText` resolves it, as for QURs.
 6. This lives in the baselan because it mirrors the standard (project rule: base languages follow the spec).
+
+Update 2026-12-27: all name-reference syntax nodes share the interface `ISysMLv2Ref`, which is not a
+SysML v2 metaclass. It is their common contract: `getEffectiveName()` (the name as written, as qualified
+text), `resolvedTarget()` (the resolved target element, or null), `namespaceText()` (the qualifier text
+of the name) and `qualifiedNameNode()` (the `SysMLv2QualifiedName` that holds the name). Implementers are
+`ISysMLv2FeatureRef` (`SysMLv2QualifiedUsageRef`, `SysMLv2FeatureChain`) and the abstract
+`SysMLv2QualifiedDefinitionRef` (`SysMLv2DefinitionRef`). It exists so that code that needs only the name
+or the target works on every reference form, whether usage name, feature chain or definition name: the
+resolution check `check_SysMLv2Ref_resolves`, `DefinitionTypingPolicy`, `MetadataApplicability`,
+`QuantityExpressions`, `TimingExpressions` and the for-loop type inference (`ForLoopTypeHelper`).
 
 ## Consequences
 

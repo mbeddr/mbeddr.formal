@@ -92,6 +92,23 @@ Owner-specific typing restrictions beyond the inherited part/connection categori
 remain audit finding 5. View filters, expose/render members and richer allocation
 syntax are outside this hierarchy repair.
 
+Update 2026-12-27: all four exist now, added after this ADR.
+
+* View filters: `SysMLv2ElementFilter` (`filter <condition>;`, 8.2.2.5.1 ElementFilterMember) is part,
+  item and file body content, so it can appear in view bodies.
+* Expose members: `SysMLv2Expose` (`expose <name> [<filters>];`, 8.3.26.2), a subconcept of
+  `SysMLv2Import`, in view bodies (see the `SysMLv2ViewUsage` @doc).
+* Render members: the `render` keyword is the `isRender` flag on `SysMLv2RenderingUsage`, not a separate
+  ViewRenderingMembership (8.3.26.10).
+* Richer allocation syntax: `allocate a to b` and `allocate (a, b, c)` are `SysMLv2BinaryAllocationUsage` and
+  `SysMLv2NaryAllocationUsage` ([ADR 0054](0054-binary-and-nary-connector-notation-are-separate-concepts.md),
+  ends per [ADR 0053](0053-connector-ends-are-owned-end-features.md)). `SysMLv2AllocationUsage` remains the
+  declaration-only form, so the previous section describes that form only.
+
+Still missing, and listed in [known limitations](../known-limitations.md): view rendering membership as
+its own relationship (it is a flag), view conditions and the semantics of `exposedElement`, and the
+editor display of the short form `render x;`.
+
 Validation in the running IDE: 44 editor tests, 288 importer tests, 62 scope and
 semantic tests, and 15 checking-rule tests pass (409 total). The 15 retained new
 tests cover structural ancestry and feature ownership,
