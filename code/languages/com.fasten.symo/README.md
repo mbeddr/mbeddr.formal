@@ -36,7 +36,6 @@ These links use the commit, not the tag or `master`, so they keep showing the sa
 | `com.symo.sysmlv2.baselan` | language | The SysML v2 language: structure, textual editors, scoping and name resolution, checking rules, and text generation back to `.sysml` |
 | `com.symo.sysmlv2.baselan.importer` | solution | Imports `.sysml` text into models. It is built on an ANTLR grammar for SysML v2 |
 | `com.symo.sysmlv2.baselan.persistence` | solution | Model root type `sysmlv2_files`: each folder below a source root that directly contains `.sysml` files becomes one read-only model, with one `SysMLv2File` root per file |
-| `com.symo.sysmlv2.baselan.persistence.ideaPlugin` | solution | Registers the `sysmlv2_files` persistence in the IDE |
 | `com.symo.sysmlv2.baselan.system_model_library` | accessory model of the language | The SysML v2 Systems Model Library (the 58 files of `sysml.library`), already imported and resolved. It is visible in every model that uses the language, without an import |
 | `com.symo.sysmlv2.tutorial` | solution in the `tutorial-safety` project | A hands-on tutorial for systems engineers, built around a drone example |
 

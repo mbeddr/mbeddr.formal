@@ -10,6 +10,19 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Build scripts: `idea plugin` extra XML, and stale module dependencies failing MAKE (2026-12-27)
+
+The `xml` role of `BuildMps_IdeaPlugin` is emitted verbatim as children of `<idea-plugin>`, before
+the synthesized `<extensions>` block holding `mps.LanguageLibrary`. So an extension needs its own
+`<extensions defaultExtensionNs="com.intellij">` wrapper element in `xml`; the descriptor then has
+two such blocks. A separate `jetbrains.mps.core.xml` solution that generates a `plugin.xml` is only
+packed as a source file and registers nothing in the installed plugin.
+
+A build model whose `BuildMps_Solution` lacks a dependency the module has gained since the last
+reload reports `dependencies should be extracted into build script: <module>`, and this error makes
+MAKE of the whole build model fail. The last generated `build/scripts/*.xml` then stays silently
+outdated. Add a `BuildMps_ExtractedModuleDependency` (or reload the modules from disk) and MAKE again.
+
 ## Empty list cells widen the gap between their neighbours; punctuation-left plus first-position-allowed removes it (2026-12-25)
 
 An empty `CellModel_RefNodeList` (or its `emptyCellModel` constant) with no text still takes part

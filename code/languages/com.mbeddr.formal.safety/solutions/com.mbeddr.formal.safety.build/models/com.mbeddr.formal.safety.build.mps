@@ -7,6 +7,7 @@
     <use id="798100da-4f0a-421a-b991-71f8c50ce5d2" name="jetbrains.mps.build" version="-1" />
     <use id="3600cb0a-44dd-4a5b-9968-22924406419e" name="jetbrains.mps.build.mps.tests" version="-1" />
     <use id="d5033cee-f632-44b6-b308-89d4fbde34ff" name="jetbrains.mps.build.startup" version="0" />
+    <use id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml" version="0" />
   </languages>
   <imports>
     <import index="al5i" ref="r:742f344d-4dc4-4862-992c-4bc94b094870(com.mbeddr.mpsutil.dev.build)" />
@@ -18,6 +19,21 @@
     <import index="390y" ref="r:7cf4c5c6-be6b-461a-9752-5a87d0b55129(org.mpsqa.build._080_lint_build)" implicit="true" />
   </imports>
   <registry>
+    <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
+      <concept id="6666499814681541919" name="jetbrains.mps.core.xml.structure.XmlTextValue" flags="ng" index="2pMdtt">
+        <property id="6666499814681541920" name="text" index="2pMdty" />
+      </concept>
+      <concept id="6666499814681415858" name="jetbrains.mps.core.xml.structure.XmlElement" flags="ng" index="2pNNFK">
+        <property id="6666499814681415862" name="tagName" index="2pNNFO" />
+        <property id="6999033275467544021" name="shortEmptyNotation" index="qg3DV" />
+        <child id="6666499814681415861" name="attributes" index="2pNNFR" />
+        <child id="1622293396948928802" name="content" index="3o6s8t" />
+      </concept>
+      <concept id="6666499814681447923" name="jetbrains.mps.core.xml.structure.XmlAttribute" flags="ng" index="2pNUuL">
+        <property id="6666499814681447926" name="attrName" index="2pNUuO" />
+        <child id="6666499814681541918" name="value" index="2pMdts" />
+      </concept>
+    </language>
     <language id="3600cb0a-44dd-4a5b-9968-22924406419e" name="jetbrains.mps.build.mps.tests">
       <concept id="4560297596904469357" name="jetbrains.mps.build.mps.tests.structure.BuildAspect_MpsTestModules" flags="nn" index="22LTRH">
         <child id="4560297596904469360" name="modules" index="22LTRK" />
@@ -207,6 +223,7 @@
       </concept>
       <concept id="6592112598314498932" name="jetbrains.mps.build.mps.structure.BuildMps_IdeaPlugin" flags="ng" index="m$_wf">
         <property id="6592112598314498927" name="id" index="m$_wk" />
+        <child id="1359186315025500371" name="xml" index="20twgj" />
         <child id="6592112598314498931" name="version" index="m$_w8" />
         <child id="6592112598314499050" name="content" index="m$_yh" />
         <child id="6592112598314499028" name="dependencies" index="m$_yJ" />
@@ -795,6 +812,53 @@
       </node>
       <node concept="m$_yC" id="1k6eCQnF16T" role="m$_yJ">
         <ref role="m$_y1" node="1uyUeTt3ODd" resolve="com.mbeddr.formal.base" />
+      </node>
+      <node concept="2pNNFK" id="6ZoYoxAccze" role="20twgj">
+        <property role="2pNNFO" value="extensions" />
+        <node concept="2pNUuL" id="6ZoYoxAcczf" role="2pNNFR">
+          <property role="2pNUuO" value="defaultExtensionNs" />
+          <node concept="2pMdtt" id="6ZoYoxAcczg" role="2pMdts">
+            <property role="2pMdty" value="com.intellij" />
+          </node>
+        </node>
+        <node concept="2pNNFK" id="6ZoYoxAcczh" role="3o6s8t">
+          <property role="2pNNFO" value="mps.modelRootFactory" />
+          <property role="qg3DV" value="true" />
+          <node concept="2pNUuL" id="6ZoYoxAcczi" role="2pNNFR">
+            <property role="2pNUuO" value="rootType" />
+            <node concept="2pMdtt" id="6ZoYoxAcczj" role="2pMdts">
+              <property role="2pMdty" value="sysmlv2_files" />
+            </node>
+          </node>
+          <node concept="2pNUuL" id="6ZoYoxAcczk" role="2pNNFR">
+            <property role="2pNUuO" value="className" />
+            <node concept="2pMdtt" id="6ZoYoxAcczl" role="2pMdts">
+              <property role="2pMdty" value="com.symo.sysmlv2.baselan.persistence.persistence.SysMLv2FilesModelRootFactory" />
+            </node>
+          </node>
+        </node>
+        <node concept="2pNNFK" id="6ZoYoxAcczm" role="3o6s8t">
+          <property role="2pNNFO" value="mps.modelRootEntry" />
+          <property role="qg3DV" value="true" />
+          <node concept="2pNUuL" id="6ZoYoxAcczn" role="2pNNFR">
+            <property role="2pNUuO" value="rootType" />
+            <node concept="2pMdtt" id="6ZoYoxAcczo" role="2pMdts">
+              <property role="2pMdty" value="sysmlv2_files" />
+            </node>
+          </node>
+          <node concept="2pNUuL" id="6ZoYoxAcczp" role="2pNNFR">
+            <property role="2pNUuO" value="title" />
+            <node concept="2pMdtt" id="6ZoYoxAcczq" role="2pMdts">
+              <property role="2pMdty" value="SysML v2 files" />
+            </node>
+          </node>
+          <node concept="2pNUuL" id="6ZoYoxAcczr" role="2pNNFR">
+            <property role="2pNUuO" value="className" />
+            <node concept="2pMdtt" id="6ZoYoxAcczs" role="2pMdts">
+              <property role="2pMdty" value="com.symo.sysmlv2.baselan.persistence.persistence.SysMLv2FilesModelRootEntryFactory" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="m$_wf" id="1uyUeTt3ODd" role="3989C9">
@@ -1868,43 +1932,9 @@
             </node>
           </node>
         </node>
-      </node>
-      <node concept="1E1JtA" id="7Sln6H8MO4Z" role="2G$12L">
-        <property role="BnDLt" value="true" />
-        <property role="3LESm3" value="3738c01b-4d0c-47f0-a59e-6fa89be47f21" />
-        <property role="TrG5h" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin" />
-        <node concept="1BupzO" id="7Sln6H8MO51" role="3bR31x">
-          <property role="3ZfqAx" value="models" />
-          <property role="1HemKv" value="true" />
-          <property role="1Hdu6h" value="true" />
-          <node concept="3LXTmp" id="7Sln6H8MO52" role="1HemKq">
-            <node concept="398BVA" id="7Sln6H8MO53" role="3LXTmr">
-              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
-              <node concept="2Ry0Ak" id="7Sln6H8MO54" role="iGT6I">
-                <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="7Sln6H8MO55" role="2Ry0An">
-                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin" />
-                  <node concept="2Ry0Ak" id="7Sln6H8MO56" role="2Ry0An">
-                    <property role="2Ry0Am" value="models" />
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3qWCbU" id="7Sln6H8MO57" role="3LXTna">
-              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-            </node>
-          </node>
-        </node>
-        <node concept="398BVA" id="7Sln6H8MO58" role="3LF7KH">
-          <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
-          <node concept="2Ry0Ak" id="7Sln6H8MO59" role="iGT6I">
-            <property role="2Ry0Am" value="solutions" />
-            <node concept="2Ry0Ak" id="7Sln6H8MO5a" role="2Ry0An">
-              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin" />
-              <node concept="2Ry0Ak" id="7Sln6H8MO5b" role="2Ry0An">
-                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.ideaPlugin.msd" />
-              </node>
-            </node>
+        <node concept="1SiIV0" id="6ZoYoxAclbJ" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAclbK" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
           </node>
         </node>
       </node>
