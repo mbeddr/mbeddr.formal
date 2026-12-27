@@ -1377,6 +1377,9 @@
     <node concept="t5JxF" id="6ZoYoxv3P_m" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.3 ActionDefinition, written with the action def keywords (8.2.2.17.1); concrete twin of the abstract SysMLv2ActionDefinition (ADR 0048)." />
     </node>
+    <node concept="PrWs8" id="6ZoYox$6QD5" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc4ZR">
     <property role="EcuMT" value="6353433212885159927" />
@@ -1395,6 +1398,9 @@
     </node>
     <node concept="t5JxF" id="6ZoYoxuOCVF" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.5 StateDefinition. General classes: ActionDefinition (8.3.17.3)." />
+    </node>
+    <node concept="PrWs8" id="6ZoYox$6QD9" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxuc4ZX">
@@ -1558,6 +1564,9 @@
     <node concept="t5JxF" id="6ZoYoxuLPSI" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.17.4 ActionUsage, written with the action keyword (8.2.2.17.2); concrete twin of the abstract SysMLv2ActionUsage (ADR 0048)." />
     </node>
+    <node concept="PrWs8" id="6ZoYox$6QCX" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tO">
     <property role="EcuMT" value="6353433212932081524" />
@@ -1579,6 +1588,9 @@
     </node>
     <node concept="t5JxF" id="6ZoYoxuLYz6" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.18.6 StateUsage. General classes: ActionUsage (8.3.17.4)." />
+    </node>
+    <node concept="PrWs8" id="6ZoYox$6QD1" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tP">
@@ -1691,6 +1703,9 @@
     </node>
     <node concept="t5JxF" id="6ZoYoxuMm7n" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.19.3 CalculationUsage. General classes: ActionUsage (8.3.17.4), Expression (KerML; mapped to ISysMLv2SemanticExpression, not to the ISysMLv2Expression syntax slot). Body items plus optional result expression." />
+    </node>
+    <node concept="PrWs8" id="6ZoYox$6QCT" role="PzmwI">
+      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="5wFVtxwZ4tX">
@@ -2418,9 +2433,6 @@
     <property role="TrG5h" value="ISysMLv2BodiedDefinition" />
     <property role="R4oN_" value="Shared declaration and body syntax; does not determine semantic inheritance." />
     <property role="3GE5qa" value="base.syntax" />
-    <node concept="PrWs8" id="34Y23q8cBCs" role="PrDN$">
-      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
-    </node>
     <node concept="PrWs8" id="34Y23q8cBCt" role="PrDN$">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
@@ -2467,9 +2479,6 @@
     </node>
     <node concept="PrWs8" id="34Y23q8cBC_" role="PrDN$">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
-    </node>
-    <node concept="PrWs8" id="34Y23q8cBCA" role="PrDN$">
-      <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
     </node>
     <node concept="PrWs8" id="34Y23q8cBCB" role="PrDN$">
       <ref role="PrY4T" node="6coPuU2Bx1M" resolve="ISysMLv2AttributeBodyContent" />

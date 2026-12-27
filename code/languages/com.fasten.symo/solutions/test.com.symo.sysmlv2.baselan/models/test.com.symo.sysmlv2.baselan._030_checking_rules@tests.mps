@@ -11,6 +11,7 @@
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core" version="2" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers" version="0" />
   </languages>
   <imports>
     <import index="6e71" ref="r:a0154fd8-5b98-4555-9e7b-4d71515b1ca1(com.symo.sysmlv2.baselan.typesystem)" />
@@ -27,6 +28,8 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
     <import index="xlxw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.math(JDK/)" />
+    <import index="ykok" ref="8e98f4e2-decf-4e97-bf80-9109e8b759ee/java:jetbrains.mps.smodel.constraints(jetbrains.mps.lang.constraints.rules.runtime/)" />
+    <import index="pdwk" ref="8e98f4e2-decf-4e97-bf80-9109e8b759ee/java:jetbrains.mps.core.aspects.constraints.rules.kinds(jetbrains.mps.lang.constraints.rules.runtime/)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
@@ -61,6 +64,7 @@
       </concept>
       <concept id="1216913645126" name="jetbrains.mps.lang.test.structure.NodesTestCase" flags="lg" index="1lH9Xt">
         <property id="2616911529524314943" name="accessMode" index="3DII0k" />
+        <child id="1216993439383" name="methods" index="1qtyYc" />
         <child id="1217501822150" name="nodesToCheck" index="1SKRRt" />
         <child id="1217501895093" name="testMethods" index="1SL9yI" />
       </concept>
@@ -106,6 +110,7 @@
         <reference id="1144433057691" name="classifier" index="1PxDUh" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
+      <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
       <concept id="1070534934090" name="jetbrains.mps.baseLanguage.structure.CastExpression" flags="nn" index="10QFUN">
         <child id="1070534934091" name="type" index="10QFUM" />
         <child id="1070534934092" name="expression" index="10QFUP" />
@@ -116,6 +121,7 @@
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
+      <concept id="1068498886292" name="jetbrains.mps.baseLanguage.structure.ParameterDeclaration" flags="ir" index="37vLTG" />
       <concept id="1068498886294" name="jetbrains.mps.baseLanguage.structure.AssignmentExpression" flags="nn" index="37vLTI" />
       <concept id="1225271283259" name="jetbrains.mps.baseLanguage.structure.NPEEqualsExpression" flags="nn" index="17R0WA" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
@@ -123,6 +129,7 @@
       </concept>
       <concept id="1068580123132" name="jetbrains.mps.baseLanguage.structure.BaseMethodDeclaration" flags="ng" index="3clF44">
         <child id="1068580123133" name="returnType" index="3clF45" />
+        <child id="1068580123134" name="parameter" index="3clF46" />
         <child id="1068580123135" name="body" index="3clF47" />
       </concept>
       <concept id="1068580123155" name="jetbrains.mps.baseLanguage.structure.ExpressionStatement" flags="nn" index="3clFbF">
@@ -136,6 +143,9 @@
       </concept>
       <concept id="1068580320020" name="jetbrains.mps.baseLanguage.structure.IntegerConstant" flags="nn" index="3cmrfG">
         <property id="1068580320021" name="value" index="3cmrfH" />
+      </concept>
+      <concept id="1068581242878" name="jetbrains.mps.baseLanguage.structure.ReturnStatement" flags="nn" index="3cpWs6">
+        <child id="1068581517676" name="expression" index="3cqZAk" />
       </concept>
       <concept id="1068581242864" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" flags="nn" index="3cpWs8">
         <child id="1068581242865" name="localVariableDeclaration" index="3cpWs9" />
@@ -157,6 +167,7 @@
       <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
         <child id="8356039341262087992" name="line" index="1aUNEU" />
       </concept>
+      <concept id="1080120340718" name="jetbrains.mps.baseLanguage.structure.AndExpression" flags="nn" index="1Wc70l" />
     </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="9028721269252997081" name="com.symo.sysmlv2.baselan.structure.SysMLv2EnumerationDefinition" flags="ng" index="0AGBL" />
@@ -498,6 +509,16 @@
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
+    </language>
+    <language id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers">
+      <concept id="1205752633985" name="jetbrains.mps.baseLanguage.classifiers.structure.ThisClassifierExpression" flags="nn" index="2WthIp" />
+      <concept id="1205756064662" name="jetbrains.mps.baseLanguage.classifiers.structure.IMemberOperation" flags="ngI" index="2WEnae">
+        <reference id="1205756909548" name="member" index="2WH_rO" />
+      </concept>
+      <concept id="1205769003971" name="jetbrains.mps.baseLanguage.classifiers.structure.DefaultClassifierMethodDeclaration" flags="ng" index="2XrIbr" />
+      <concept id="1205769149993" name="jetbrains.mps.baseLanguage.classifiers.structure.DefaultClassifierMethodCallOperation" flags="nn" index="2XshWL">
+        <child id="1205770614681" name="actualArgument" index="2XxRq1" />
+      </concept>
     </language>
     <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
       <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
@@ -38518,6 +38539,968 @@
         <node concept="7CXmI" id="4efYLuXbNnM" role="lGtFl">
           <node concept="7OXhh" id="4efYLuXbNnN" role="7EUXB">
             <property role="GvXf4" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="6ZoYox$dAz9">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_570_FileLevelPlacement" />
+    <node concept="2XrIbr" id="6ZoYox$dAza" role="1qtyYc">
+      <property role="TrG5h" value="offered" />
+      <node concept="10P_77" id="6ZoYox$dAzb" role="3clF45" />
+      <node concept="37vLTG" id="6ZoYox$dAzc" role="3clF46">
+        <property role="TrG5h" value="parent" />
+        <node concept="3Tqbb2" id="6ZoYox$dAzd" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="6ZoYox$dAze" role="3clF46">
+        <property role="TrG5h" value="link" />
+        <node concept="3uibUv" id="6ZoYox$dAzf" role="1tU5fm">
+          <ref role="3uigEE" to="c17a:~SContainmentLink" resolve="SContainmentLink" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="6ZoYox$dAzg" role="3clF46">
+        <property role="TrG5h" value="child" />
+        <node concept="3bZ5Sz" id="6ZoYox$dAzh" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="6ZoYox$dAzi" role="3clF47">
+        <node concept="3cpWs6" id="6ZoYox$dAzk" role="3cqZAp">
+          <node concept="1Wc70l" id="6ZoYox$dAzl" role="3cqZAk">
+            <node concept="2OqwBi" id="6ZoYox$dA$D" role="3uHU7B">
+              <node concept="37vLTw" id="6ZoYox$dA$a" role="2Oq$k0">
+                <ref role="3cqZAo" node="6ZoYox$dAzg" resolve="child" />
+              </node>
+              <node concept="liA8E" id="6ZoYox$dA$E" role="2OqNvi">
+                <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
+                <node concept="2OqwBi" id="6ZoYox$dACW" role="37wK5m">
+                  <node concept="37vLTw" id="6ZoYox$dACf" role="2Oq$k0">
+                    <ref role="3cqZAo" node="6ZoYox$dAze" resolve="link" />
+                  </node>
+                  <node concept="liA8E" id="6ZoYox$dACX" role="2OqNvi">
+                    <ref role="37wK5l" to="c17a:~SAbstractLink.getTargetConcept()" resolve="getTargetConcept" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="6ZoYox$dACd" role="3uHU7w">
+              <node concept="2YIFZM" id="6ZoYox$dA$l" role="2Oq$k0">
+                <ref role="1Pybhc" to="ykok:~ConstraintsCanBeFacade" resolve="ConstraintsCanBeFacade" />
+                <ref role="37wK5l" to="ykok:~ConstraintsCanBeFacade.checkCanBeChild(jetbrains.mps.core.aspects.constraints.rules.kinds.ContainmentContext)" resolve="checkCanBeChild" />
+                <node concept="2OqwBi" id="6ZoYox$dAG1" role="37wK5m">
+                  <node concept="2OqwBi" id="6ZoYox$dAF3" role="2Oq$k0">
+                    <node concept="2OqwBi" id="6ZoYox$dAEd" role="2Oq$k0">
+                      <node concept="2OqwBi" id="6ZoYox$dADw" role="2Oq$k0">
+                        <node concept="2ShNRf" id="6ZoYox$dACL" role="2Oq$k0">
+                          <node concept="1pGfFk" id="6ZoYox$dACM" role="2ShVmc">
+                            <ref role="37wK5l" to="pdwk:~ContainmentContext$Builder.&lt;init&gt;()" resolve="ContainmentContext.Builder" />
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="6ZoYox$dADx" role="2OqNvi">
+                          <ref role="37wK5l" to="pdwk:~ContainmentContext$Builder.parentNode(org.jetbrains.mps.openapi.model.SNode)" resolve="parentNode" />
+                          <node concept="37vLTw" id="6ZoYox$dADy" role="37wK5m">
+                            <ref role="3cqZAo" node="6ZoYox$dAzc" resolve="parent" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="6ZoYox$dAEe" role="2OqNvi">
+                        <ref role="37wK5l" to="pdwk:~ContainmentContext$Builder.link(org.jetbrains.mps.openapi.language.SContainmentLink)" resolve="link" />
+                        <node concept="37vLTw" id="6ZoYox$dAEf" role="37wK5m">
+                          <ref role="3cqZAo" node="6ZoYox$dAze" resolve="link" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="6ZoYox$dAF4" role="2OqNvi">
+                      <ref role="37wK5l" to="pdwk:~ContainmentContext$Builder.childConcept(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="childConcept" />
+                      <node concept="37vLTw" id="6ZoYox$dAF5" role="37wK5m">
+                        <ref role="3cqZAo" node="6ZoYox$dAzg" resolve="child" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="6ZoYox$dAG2" role="2OqNvi">
+                    <ref role="37wK5l" to="pdwk:~ContainmentContext$Builder.build()" resolve="build" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="6ZoYox$dACe" role="2OqNvi">
+                <ref role="37wK5l" to="33ny:~List.isEmpty()" resolve="isEmpty" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="6ZoYox$dB55" role="1SL9yI">
+      <property role="TrG5h" value="testFileAndPackageContent" />
+      <node concept="3cqZAl" id="6ZoYox$dB57" role="3clF45" />
+      <node concept="3clFbS" id="6ZoYox$dB58" role="3clF47">
+        <node concept="3cpWs8" id="6ZoYox$dB59" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox$dB5a" role="3cpWs9">
+            <property role="TrG5h" value="file" />
+            <node concept="3Tqbb2" id="6ZoYox$dB5b" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+            </node>
+            <node concept="2ShNRf" id="6ZoYox$dB5c" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox$dB5d" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox$dB5e" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox$dB5f" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox$dB5g" role="3cpWs9">
+            <property role="TrG5h" value="pkg" />
+            <node concept="3Tqbb2" id="6ZoYox$dB5h" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+            </node>
+            <node concept="2ShNRf" id="6ZoYox$dB5i" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox$dB5j" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox$dB5k" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB5l" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB5m" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB5n" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB5o" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB5p" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB5q" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB5r" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB5s" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB5t" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB5u" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB5v" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB5w" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB5x" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB5y" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB5z" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB5$" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5Z2_GkPJxhv" resolve="SysMLv2ForLoopVariable" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB5_" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB5A" role="3_1BAH">
+              <property role="Xl_RC" value="ForLoopVariable must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB5B" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB5C" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB5D" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB5E" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB5F" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB5G" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB5H" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB5I" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB5J" role="3_1BAH">
+              <property role="Xl_RC" value="VariantReference must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB5K" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB5L" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB5M" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB5N" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB5O" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB5P" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB5Q" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB5R" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB5S" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB5T" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB5U" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB5V" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB5W" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB5X" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB5Y" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB5Z" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlaqEpfq" resolve="SysMLv2ForkNode" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB60" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB61" role="3_1BAH">
+              <property role="Xl_RC" value="ForkNode must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB62" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB63" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB64" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB65" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB66" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB67" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB68" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB69" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB6a" role="3_1BAH">
+              <property role="Xl_RC" value="TransitionUsage must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB6b" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB6c" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB6d" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB6e" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB6f" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB6g" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB6h" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB6i" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB6j" role="3_1BAH">
+              <property role="Xl_RC" value="PrefixMetadataUsage must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB6k" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB6l" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB6m" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB6n" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB6o" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB6p" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB6q" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7IB8hEl3JBU" resolve="SysMLv2Expose" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB6r" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB6s" role="3_1BAH">
+              <property role="Xl_RC" value="Expose must not be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB6t" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB6u" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB6v" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB6w" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB6x" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB6y" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB6z" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB6$" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB6_" role="3_1BAH">
+              <property role="Xl_RC" value="PartDefinition must be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB6A" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB6B" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB6C" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB6D" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB6E" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB6F" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB6G" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB6H" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB6I" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB6J" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB6K" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB6L" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB6M" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB6N" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB6O" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB6P" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB6Q" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB6R" role="3_1BAH">
+              <property role="Xl_RC" value="PlainActionUsage must be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB6S" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB6T" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB6U" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB6V" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB6W" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB6X" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB6Y" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB6Z" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB70" role="3_1BAH">
+              <property role="Xl_RC" value="StateUsage must be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB71" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB72" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB73" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB74" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB75" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB76" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB77" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB78" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB79" role="3_1BAH">
+              <property role="Xl_RC" value="CalculationUsage must be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB7a" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB7b" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB7c" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB7d" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB7e" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB7f" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB7g" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB7h" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB7i" role="3_1BAH">
+              <property role="Xl_RC" value="SuccessionUsage must be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB7j" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB7k" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB7l" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB7m" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB7n" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5a" resolve="file" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB7o" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                <ref role="359W_F" to="5rf1:3DMRBeFsYdJ" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB7p" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3PUPjB2ukTG" resolve="SysMLv2Import" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB7q" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB7r" role="3_1BAH">
+              <property role="Xl_RC" value="Import must be offered in file content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB7s" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB7t" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB7u" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB7v" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB7w" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB7x" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB7y" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB7z" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB7$" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB7_" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB7A" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB7B" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB7C" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB7D" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB7E" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB7F" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5Z2_GkPJxhv" resolve="SysMLv2ForLoopVariable" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB7G" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB7H" role="3_1BAH">
+              <property role="Xl_RC" value="ForLoopVariable must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB7I" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB7J" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB7K" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB7L" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB7M" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB7N" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB7O" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB7P" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB7Q" role="3_1BAH">
+              <property role="Xl_RC" value="VariantReference must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB7R" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB7S" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB7T" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB7U" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB7V" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB7W" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB7X" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB7Y" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB7Z" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB80" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB81" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB82" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB83" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB84" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB85" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB86" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlaqEpfq" resolve="SysMLv2ForkNode" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB87" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB88" role="3_1BAH">
+              <property role="Xl_RC" value="ForkNode must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB89" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB8a" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB8b" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB8c" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB8d" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB8e" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB8f" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB8g" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB8h" role="3_1BAH">
+              <property role="Xl_RC" value="TransitionUsage must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB8i" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB8j" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB8k" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB8l" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB8m" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB8n" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB8o" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:swsL8r$z8J" resolve="SysMLv2PrefixMetadataUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB8p" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB8q" role="3_1BAH">
+              <property role="Xl_RC" value="PrefixMetadataUsage must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$dB8r" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB8s" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$dB8t" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB8u" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB8v" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB8w" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB8x" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7IB8hEl3JBU" resolve="SysMLv2Expose" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB8y" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB8z" role="3_1BAH">
+              <property role="Xl_RC" value="Expose must not be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB8$" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB8_" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB8A" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB8B" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB8C" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB8D" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB8E" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB8F" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB8G" role="3_1BAH">
+              <property role="Xl_RC" value="PartDefinition must be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB8H" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB8I" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB8J" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB8K" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB8L" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB8M" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB8N" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB8O" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB8P" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB8Q" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB8R" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB8S" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB8T" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB8U" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB8V" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB8W" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB8X" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB8Y" role="3_1BAH">
+              <property role="Xl_RC" value="PlainActionUsage must be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB8Z" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB90" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB91" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB92" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB93" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB94" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB95" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB96" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB97" role="3_1BAH">
+              <property role="Xl_RC" value="StateUsage must be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB98" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB99" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB9a" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB9b" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB9c" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB9d" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB9e" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB9f" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB9g" role="3_1BAH">
+              <property role="Xl_RC" value="CalculationUsage must be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB9h" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB9i" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB9j" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB9k" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB9l" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB9m" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB9n" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB9o" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB9p" role="3_1BAH">
+              <property role="Xl_RC" value="SuccessionUsage must be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB9q" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB9r" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB9s" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB9t" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB9u" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB5g" resolve="pkg" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB9v" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+                <ref role="359W_F" to="5rf1:3PUPjB2nMSo" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB9w" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3PUPjB2ukTG" resolve="SysMLv2Import" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB9x" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB9y" role="3_1BAH">
+              <property role="Xl_RC" value="Import must be offered in pkg content" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="6ZoYox$dB9z" role="1SL9yI">
+      <property role="TrG5h" value="testActionBodyContent" />
+      <node concept="3cqZAl" id="6ZoYox$dB9_" role="3clF45" />
+      <node concept="3clFbS" id="6ZoYox$dB9A" role="3clF47">
+        <node concept="3cpWs8" id="6ZoYox$dB9B" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox$dB9C" role="3cpWs9">
+            <property role="TrG5h" value="action" />
+            <node concept="3Tqbb2" id="6ZoYox$dB9D" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:5wFVtxuc4ZL" resolve="SysMLv2PlainActionDefinition" />
+            </node>
+            <node concept="2ShNRf" id="6ZoYox$dB9E" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox$dB9F" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox$dB9G" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:5wFVtxuc4ZL" resolve="SysMLv2PlainActionDefinition" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB9H" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB9I" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB9J" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB9K" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB9L" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB9C" resolve="action" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB9M" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB9N" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB9O" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB9P" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must be offered in action content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$dB9Q" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$dB9R" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$dB9S" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$dB9T" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$dB9U" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$dB9C" resolve="action" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$dB9V" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$dB9W" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$dB9X" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$dB9Y" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must be offered in action content" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="6ZoYox$rkhZ" role="1SL9yI">
+      <property role="TrG5h" value="testViewBodyContent" />
+      <node concept="3cqZAl" id="6ZoYox$rki0" role="3clF45" />
+      <node concept="3clFbS" id="6ZoYox$rki1" role="3clF47">
+        <node concept="3cpWs8" id="6ZoYox$rki2" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox$rki3" role="3cpWs9">
+            <property role="TrG5h" value="viewDef" />
+            <node concept="3Tqbb2" id="6ZoYox$rki4" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:5wFVtxuc50O" resolve="SysMLv2ViewDefinition" />
+            </node>
+            <node concept="2ShNRf" id="6ZoYox$rki5" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox$rki6" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox$rki7" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:5wFVtxuc50O" resolve="SysMLv2ViewDefinition" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox$rkiq" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox$rkir" role="3cpWs9">
+            <property role="TrG5h" value="view" />
+            <node concept="3Tqbb2" id="6ZoYox$rkis" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:3WfSgMNgLRx" resolve="SysMLv2ViewUsage" />
+            </node>
+            <node concept="2ShNRf" id="6ZoYox$rkit" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox$rkiu" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox$rkiv" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:3WfSgMNgLRx" resolve="SysMLv2ViewUsage" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox$rkiw" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$rkix" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox$rkiy" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$rkiz" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$rki$" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$rki3" resolve="viewDef" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$rki_" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$rkiA" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7IB8hEl3JBU" resolve="SysMLv2Expose" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$rkiB" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$rkiC" role="3_1BAH">
+              <property role="Xl_RC" value="Expose must not be offered in view definition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox$rkih" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox$rkii" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox$rkij" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox$rkik" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox$rkil" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox$rkir" resolve="view" />
+              </node>
+              <node concept="359W_D" id="6ZoYox$rkim" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                <ref role="359W_F" to="5rf1:7JKstLNgG9a" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox$rkin" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7IB8hEl3JBU" resolve="SysMLv2Expose" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox$rkio" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox$rkip" role="3_1BAH">
+              <property role="Xl_RC" value="Expose must be offered in view usage content" />
+            </node>
           </node>
         </node>
       </node>
