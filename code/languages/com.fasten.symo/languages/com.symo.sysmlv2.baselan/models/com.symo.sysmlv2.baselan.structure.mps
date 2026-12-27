@@ -244,9 +244,6 @@
     <node concept="PrWs8" id="fNDJb49kpX" role="PzmwI">
       <ref role="PrY4T" node="3VmcprQOArC" resolve="ISysMLv2Member" />
     </node>
-    <node concept="PrWs8" id="4QEfSMBnOH$" role="PzmwI">
-      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
-    </node>
   </node>
   <node concept="1TIwiD" id="7JKstLNmmWw">
     <property role="EcuMT" value="8930763252717678368" />
@@ -504,6 +501,9 @@
     </node>
     <node concept="t5JxF" id="6ZoYoxv3Py2" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.10.3 ItemUsage. General classes: OccurrenceUsage (8.3.9.4)." />
+    </node>
+    <node concept="PrWs8" id="6ZoYox_GAy$" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
   </node>
   <node concept="PlHQZ" id="6coPuU36dCe">
@@ -917,6 +917,12 @@
     <node concept="t5JxF" id="6ZoYoxv3PyM" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.13.2 BindingConnectorAsUsage. General classes: ConnectorAsUsage (8.3.13.5), BindingConnector (KerML). Textual notation 8.2.2.13.2: [binding [name]] bind a.b = c.d;" />
     </node>
+    <node concept="PrWs8" id="6ZoYox_vVhg" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="6ZoYox_vVqc" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHmu9H">
     <property role="EcuMT" value="4376090928958005869" />
@@ -990,6 +996,12 @@
     </node>
     <node concept="t5JxF" id="6ZoYoxv3PyU" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.16.3 FlowUsage. General classes: ActionUsage (8.3.17.4), ConnectorAsUsage (8.3.13.5), Flow (KerML). Textual notation 8.2.2.16: flow [name] [: Type] [of Payload] from a.p to b.q;" />
+    </node>
+    <node concept="PrWs8" id="6ZoYox_vVu_" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="PrWs8" id="6ZoYox_vVHg" role="PzmwI">
+      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
     </node>
   </node>
   <node concept="1TIwiD" id="3MUZSeHM$aH">
@@ -1821,6 +1833,9 @@
     <node concept="t5JxF" id="6ZoYoxv3Pz6" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.21.11 SubjectMembership. General classes: ParameterMembership (KerML). The owned subject parameter of a case or requirement, a ReferenceUsage (8.3.6.3; grammar rule SubjectUsage, 8.2.2.21.1)." />
     </node>
+    <node concept="PrWs8" id="6ZoYox_vVLD" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6jBzJlBLx4c">
     <property role="EcuMT" value="7270937308072120588" />
@@ -1891,9 +1906,6 @@
     <property role="34LRSv" value="message" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
-    <node concept="PrWs8" id="2yFW2a8oJEg" role="PzmwI">
-      <ref role="PrY4T" node="6coPuU2Tg1V" resolve="ISysMLv2PortBodyContent" />
-    </node>
     <node concept="1TJgyj" id="6HQ1eJ6sVzd" role="1TKVEi">
       <property role="IQ2ns" value="7743382020003444941" />
       <property role="20kJfa" value="messageEvents" />
@@ -3912,6 +3924,9 @@
     <node concept="t5JxF" id="6ZoYoxvf26r" role="lGtFl">
       <property role="t5JxN" value="Anonymous expression body with scoped declarations and a final result expression." />
     </node>
+    <node concept="PrWs8" id="6ZoYox_vVUE" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N05OD$i">
     <property role="EcuMT" value="1765159472022591762" />
@@ -4602,6 +4617,9 @@
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="t5JxF" id="6ZoYoxuNUNu" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.6.3 VariantReference (a ReferenceUsage, 8.3.6.3), owned through VariantMembership (8.3.6.5) by the variant members of 8.2.2.6.4: variant &lt;feature ref&gt; [specializations] [body]. A nameless ReferenceUsage that reference-subsets an existing usage; isVariant always true (ADR 0061)." />
+    </node>
+    <node concept="PrWs8" id="6ZoYox_vVLI" role="PzmwI">
+      <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
     </node>
   </node>
   <node concept="PlHQZ" id="ghNkf7Z_bS">

@@ -58,14 +58,10 @@ Completion offers only what each body allows, enforced by `canBeChild`/`canBePar
 kinds share one `content` link, and a specialized link does not narrow what completion offers).
 Test: `_570_BodyPlacement` in `_030_checking_rules@tests`. Still open:
 
-- **Succession predecessor check.** `then x;`, `if g then x;` and `else x;` take their source from the
-  preceding member: in an action body it must be an action, a control node, the initial `first …;` or
-  another such succession; in a state body an entry action or a behavior usage. No rule checks this yet.
-  Add a checking rule with a message that names the expected predecessor. Do not restrict it by
-  constraints or completion: ordering and sibling rules stay checking rules, so the user can enter the
-  member and learns why it is wrong (see `docs/idioms/placement-by-narrow-interfaces.md`).
-- **Not offered although the spec allows them:** action nodes in constraint and expression bodies; flow,
-  port and binding usages in item-usage-like bodies; flow and binding usages in port bodies.
+- **`require x { }` offers action nodes.** The reference form of a requirement constraint shares its
+  concept with the constraint form, so since the action-body widening its body also offers action nodes.
+  The spec allows them only in the constraint form. Per the placement idiom this needs a checking rule
+  with a message, not a constraint (see `docs/idioms/placement-by-narrow-interfaces.md`).
 
 ## SysML v2 base language: editor audit leftovers (opened 2026-11-02)
 

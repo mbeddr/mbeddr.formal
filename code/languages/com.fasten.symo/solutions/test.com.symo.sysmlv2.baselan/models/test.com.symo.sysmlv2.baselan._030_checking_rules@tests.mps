@@ -232,6 +232,7 @@
       </concept>
       <concept id="4376090928952104928" name="com.symo.sysmlv2.baselan.structure.SysMLv2BindingUsage" flags="ng" index="2ghixz" />
       <concept id="4376090928935955021" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceDefinition" flags="ng" index="2gGTne" />
+      <concept id="4211673189923939179" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptyLine" flags="ng" index="2h0jOo" />
       <concept id="4211673189923939176" name="com.symo.sysmlv2.baselan.structure.SysMLv2File" flags="ng" index="2h0jOr">
         <child id="4211673189923939183" name="content" index="2h0jOs" />
       </concept>
@@ -15796,68 +15797,6 @@
                 </node>
               </node>
             </node>
-            <node concept="3OLW3V" id="6wXJlatxX3L" role="66U86">
-              <node concept="3ldkbQ" id="6wXJlatxX3M" role="3OLW3T">
-                <node concept="fooMJ" id="2XaKQ3Q9fPh" role="3rczFo">
-                  <node concept="AsIwX" id="2XaKQ3Q9fPf" role="fooMH">
-                    <node concept="AsIwU" id="2XaKQ3Q9fPg" role="AsIwY">
-                      <ref role="AsIwW" to="l681:4QEfSMD5_nV" resolve="start" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3OLW3S" id="6wXJlatxX4k" role="66U86">
-              <node concept="2Bol4R" id="6HQ1eJeYe$e" role="2uUmly">
-                <property role="2uUgYw" value="true" />
-              </node>
-              <node concept="2uUmlD" id="6wXJlatxX4l" role="2uUmly">
-                <property role="2uUgYw" value="true" />
-                <node concept="fooMJ" id="2XaKQ3Q9fbo" role="3fR_Pr">
-                  <node concept="AsIwX" id="2XaKQ3Q9fbm" role="fooMH">
-                    <node concept="AsIwU" id="2XaKQ3Q9fbn" role="AsIwY">
-                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3OLW3V" id="6wXJlatxX4R" role="66U86">
-              <node concept="3ldkbQ" id="6wXJlatxX4S" role="3OLW3T">
-                <node concept="fooMJ" id="2XaKQ3Q9fPn" role="3rczFo">
-                  <node concept="AsIwX" id="2XaKQ3Q9fPm" role="fooMH">
-                    <property role="AsIwZ" value="nowhere" />
-                  </node>
-                  <node concept="7CXmI" id="6wXJlatxX4U" role="lGtFl">
-                    <node concept="29bkU" id="6wXJlatxX4V" role="7EUXB">
-                      <node concept="2PQEqo" id="6wXJlatxX4W" role="3lydCh">
-                        <ref role="39XzEq" to="6e71:3Igz0t2yZLL" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3OLW3S" id="6wXJlatxX4X" role="66U86">
-              <node concept="2Bol4R" id="6HQ1eJeYe$f" role="2uUmly">
-                <property role="2uUgYw" value="true" />
-              </node>
-              <node concept="2uUmlD" id="6wXJlatxX4Y" role="2uUmly">
-                <property role="2uUgYw" value="true" />
-                <node concept="fooMJ" id="2XaKQ3Q9fbu" role="3fR_Pr">
-                  <node concept="AsIwX" id="2XaKQ3Q9fbt" role="fooMH">
-                    <property role="AsIwZ" value="nowhere" />
-                  </node>
-                  <node concept="7CXmI" id="6wXJlatxX50" role="lGtFl">
-                    <node concept="29bkU" id="6wXJlatxX51" role="7EUXB">
-                      <node concept="2PQEqo" id="6wXJlatxX52" role="3lydCh">
-                        <ref role="39XzEq" to="6e71:3Igz0t2yZLL" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
             <node concept="3Pzq1U" id="6wXJlauKT5c" role="66U86">
               <node concept="31b6dk" id="6HQ1eJeYe$g" role="31b6dK">
                 <node concept="3ldkbQ" id="6wXJlauKT5d" role="31b6dj">
@@ -15917,6 +15856,68 @@
                     <node concept="AsIwX" id="2XaKQ3Q9fbE" role="fooMH">
                       <node concept="AsIwU" id="2XaKQ3Q9fbF" role="AsIwY">
                         <ref role="AsIwW" node="6wXJlasqoMb" resolve="a" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3V" id="6wXJlatxX3L" role="66U86">
+              <node concept="3ldkbQ" id="6wXJlatxX3M" role="3OLW3T">
+                <node concept="fooMJ" id="2XaKQ3Q9fPh" role="3rczFo">
+                  <node concept="AsIwX" id="2XaKQ3Q9fPf" role="fooMH">
+                    <node concept="AsIwU" id="2XaKQ3Q9fPg" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nV" resolve="start" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6wXJlatxX4k" role="66U86">
+              <node concept="2Bol4R" id="6HQ1eJeYe$e" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6wXJlatxX4l" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="2XaKQ3Q9fbo" role="3fR_Pr">
+                  <node concept="AsIwX" id="2XaKQ3Q9fbm" role="fooMH">
+                    <node concept="AsIwU" id="2XaKQ3Q9fbn" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3V" id="6wXJlatxX4R" role="66U86">
+              <node concept="3ldkbQ" id="6wXJlatxX4S" role="3OLW3T">
+                <node concept="fooMJ" id="2XaKQ3Q9fPn" role="3rczFo">
+                  <node concept="AsIwX" id="2XaKQ3Q9fPm" role="fooMH">
+                    <property role="AsIwZ" value="nowhere" />
+                  </node>
+                  <node concept="7CXmI" id="6wXJlatxX4U" role="lGtFl">
+                    <node concept="29bkU" id="6wXJlatxX4V" role="7EUXB">
+                      <node concept="2PQEqo" id="6wXJlatxX4W" role="3lydCh">
+                        <ref role="39XzEq" to="6e71:3Igz0t2yZLL" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6wXJlatxX4X" role="66U86">
+              <node concept="2Bol4R" id="6HQ1eJeYe$f" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6wXJlatxX4Y" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="2XaKQ3Q9fbu" role="3fR_Pr">
+                  <node concept="AsIwX" id="2XaKQ3Q9fbt" role="fooMH">
+                    <property role="AsIwZ" value="nowhere" />
+                  </node>
+                  <node concept="7CXmI" id="6wXJlatxX50" role="lGtFl">
+                    <node concept="29bkU" id="6wXJlatxX51" role="7EUXB">
+                      <node concept="2PQEqo" id="6wXJlatxX52" role="3lydCh">
+                        <ref role="39XzEq" to="6e71:3Igz0t2yZLL" />
                       </node>
                     </node>
                   </node>
@@ -41052,6 +41053,2338 @@
             <node concept="Xl_RD" id="6ZoYox$$qWv" role="3_1BAH">
               <property role="Xl_RC" value="IfBodyActionUsage must be offered in the then slot" />
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="6ZoYox_y3dr" role="1SL9yI">
+      <property role="TrG5h" value="testConstraintBodyContent" />
+      <node concept="3cqZAl" id="6ZoYox_y3dt" role="3clF45" />
+      <node concept="3clFbS" id="6ZoYox_y3du" role="3clF47">
+        <node concept="3cpWs8" id="6ZoYox_y3dv" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3dw" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n0" />
+            <node concept="2ShNRf" id="6ZoYox_y3dx" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3dy" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3dz" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3d$" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3d_" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3dA" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3dB" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3dC" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3dD" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3dE" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3dF" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQD" resolve="SysMLv2InitialNodeMember" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3dG" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3dH" role="3_1BAH">
+              <property role="Xl_RC" value="InitialNodeMember must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3dI" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3dJ" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3dK" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3dL" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3dM" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3dN" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3dO" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3dP" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3dQ" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3dR" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3dS" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3dT" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3dU" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3dV" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3dW" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3dX" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3dY" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3dZ" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedSuccession must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3e0" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3e1" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3e2" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3e3" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3e4" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3e5" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3e6" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OD" resolve="SysMLv2GuardedTargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3e7" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3e8" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedTargetSuccession must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3e9" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ea" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3eb" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3ec" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3ed" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3ee" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ef" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OE" resolve="SysMLv2DefaultTargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3eg" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3eh" role="3_1BAH">
+              <property role="Xl_RC" value="DefaultTargetSuccession must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3ei" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ej" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3ek" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3el" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3em" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3en" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3eo" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3ep" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3eq" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3er" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3es" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3et" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3eu" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3ev" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3ew" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ex" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlaqEpfq" resolve="SysMLv2ForkNode" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3ey" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3ez" role="3_1BAH">
+              <property role="Xl_RC" value="ForkNode must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3e$" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3e_" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3eA" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3eB" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3eC" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3eD" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3eE" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3eF" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3eG" role="3_1BAH">
+              <property role="Xl_RC" value="ReturnParameterMember must be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3eH" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3eI" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3eJ" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3eK" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3eL" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3eM" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3eN" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3eO" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3eP" role="3_1BAH">
+              <property role="Xl_RC" value="TransitionUsage must not be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3eQ" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3eR" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3eS" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3eT" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3eU" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3dw" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3eV" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCp" resolve="ISysMLv2BodiedDefinition" />
+                <ref role="359W_F" to="5rf1:5wFVtxuc4Zu" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3eW" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3eX" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3eY" role="3_1BAH">
+              <property role="Xl_RC" value="SubjectUsage must not be offered in ConstraintDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3eZ" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3f0" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n1" />
+            <node concept="2ShNRf" id="6ZoYox_y3f1" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3f2" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3f3" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3f4" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3f5" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3f6" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3f7" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3f8" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3f9" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3f0" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3fa" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3fb" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3$z5ynSjIIW" resolve="SysMLv2SendActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3fc" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3fd" role="3_1BAH">
+              <property role="Xl_RC" value="SendActionUsage must be offered in AssertConstraintUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3fe" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ff" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3fg" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3fh" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3fi" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3f0" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3fj" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3fk" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3fl" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3fm" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedSuccession must be offered in AssertConstraintUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3fn" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3fo" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3fp" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3fq" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3fr" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3f0" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3fs" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ft" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3fu" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3fv" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must be offered in AssertConstraintUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3fw" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3fx" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3fy" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3fz" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3f$" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3f0" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3f_" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3fA" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3fB" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3fC" role="3_1BAH">
+              <property role="Xl_RC" value="TransitionUsage must not be offered in AssertConstraintUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3fD" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3fE" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n2" />
+            <node concept="2ShNRf" id="6ZoYox_y3fF" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3fG" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3fH" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3fI" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3fJ" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3fK" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3fL" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3fM" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3fN" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3fE" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3fO" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3fP" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQD" resolve="SysMLv2InitialNodeMember" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3fQ" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3fR" role="3_1BAH">
+              <property role="Xl_RC" value="InitialNodeMember must not be offered in RequirementUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3fS" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3fT" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3fU" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3fV" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3fW" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3fE" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3fX" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3fY" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3fZ" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3g0" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must not be offered in RequirementUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3g1" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3g2" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3g3" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3g4" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3g5" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3fE" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3g6" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3g7" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3g8" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3g9" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedSuccession must not be offered in RequirementUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3ga" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3gb" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3gc" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3gd" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3ge" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3fE" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3gf" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3gg" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OD" resolve="SysMLv2GuardedTargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3gh" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3gi" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedTargetSuccession must not be offered in RequirementUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3gj" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3gk" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3gl" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3gm" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3gn" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3fE" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3go" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3gp" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OE" resolve="SysMLv2DefaultTargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3gq" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3gr" role="3_1BAH">
+              <property role="Xl_RC" value="DefaultTargetSuccession must not be offered in RequirementUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3gs" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3gt" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3gu" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3gv" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3gw" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3fE" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3gx" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
+                <ref role="359W_F" to="5rf1:5wFVtxwZ4u2" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3gy" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3gz" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3g$" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in RequirementUsage content" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="6ZoYox_y3g_" role="1SL9yI">
+      <property role="TrG5h" value="testStructuralUsagesInItemLikeBodies" />
+      <node concept="3cqZAl" id="6ZoYox_y3gB" role="3clF45" />
+      <node concept="3clFbS" id="6ZoYox_y3gC" role="3clF47">
+        <node concept="3cpWs8" id="6ZoYox_y3gD" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3gE" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n0" />
+            <node concept="2ShNRf" id="6ZoYox_y3gF" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3gG" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3gH" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3gI" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3gJ" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3gK" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3gL" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3gM" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3gN" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3gE" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3gO" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                <ref role="359W_F" to="5rf1:7JKstLNgG9a" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3gP" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3gQ" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3gR" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in ItemUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3gS" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3gT" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3gU" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3gV" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3gW" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3gE" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3gX" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                <ref role="359W_F" to="5rf1:7JKstLNgG9a" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3gY" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3gZ" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3h0" role="3_1BAH">
+              <property role="Xl_RC" value="PortUsage must be offered in ItemUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3h1" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3h2" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3h3" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3h4" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3h5" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3gE" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3h6" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                <ref role="359W_F" to="5rf1:7JKstLNgG9a" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3h7" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3h8" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3h9" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in ItemUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3ha" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3hb" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3hc" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3hd" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3he" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3gE" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3hf" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                <ref role="359W_F" to="5rf1:7JKstLNgG9a" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3hg" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3hh" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3hi" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in ItemUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3hj" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3hk" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3hl" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3hm" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3hn" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3gE" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3ho" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+                <ref role="359W_F" to="5rf1:7JKstLNgG9a" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3hp" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3hq" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3hr" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in ItemUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3hs" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3ht" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n1" />
+            <node concept="2ShNRf" id="6ZoYox_y3hu" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3hv" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3hw" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3hx" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3hy" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3hz" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3h$" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3h_" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3hA" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ht" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3hB" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3hC" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3hD" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3hE" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in SubjectUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3hF" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3hG" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3hH" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3hI" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3hJ" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ht" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3hK" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3hL" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3hM" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3hN" role="3_1BAH">
+              <property role="Xl_RC" value="PortUsage must be offered in SubjectUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3hO" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3hP" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3hQ" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3hR" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3hS" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ht" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3hT" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3hU" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3hV" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3hW" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in SubjectUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3hX" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3hY" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3hZ" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3i0" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3i1" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ht" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3i2" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3i3" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3i4" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3i5" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in SubjectUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3i6" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3i7" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3i8" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3i9" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3ia" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ht" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3ib" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ic" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3id" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3ie" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in SubjectUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3if" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3ig" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n2" />
+            <node concept="2ShNRf" id="6ZoYox_y3ih" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3ii" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3ij" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3ik" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3il" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3im" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3in" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3io" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3ip" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ig" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3iq" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ir" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3is" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3it" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in VariantReference content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3iu" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3iv" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3iw" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3ix" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3iy" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ig" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3iz" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3i$" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3i_" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3iA" role="3_1BAH">
+              <property role="Xl_RC" value="PortUsage must be offered in VariantReference content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3iB" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3iC" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3iD" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3iE" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3iF" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ig" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3iG" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3iH" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3iI" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3iJ" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in VariantReference content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3iK" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3iL" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3iM" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3iN" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3iO" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ig" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3iP" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3iQ" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3iR" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3iS" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in VariantReference content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3iT" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3iU" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3iV" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3iW" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3iX" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3ig" resolve="n2" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3iY" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+                <ref role="359W_F" to="5rf1:7PctyxVpiJA" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3iZ" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3j0" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3j1" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in VariantReference content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3j2" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3j3" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n3" />
+            <node concept="2ShNRf" id="6ZoYox_y3j4" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3j5" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3j6" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3j7" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3j8" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3j9" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3ja" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3jb" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3jc" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3j3" resolve="n3" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3jd" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                <ref role="359W_F" to="5rf1:7ij$NeBPTa9" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3je" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3jf" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3jg" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in BindingUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3jh" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ji" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3jj" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3jk" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3jl" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3j3" resolve="n3" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3jm" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                <ref role="359W_F" to="5rf1:7ij$NeBPTa9" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3jn" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3jo" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3jp" role="3_1BAH">
+              <property role="Xl_RC" value="PortUsage must be offered in BindingUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3jq" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3jr" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3js" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3jt" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3ju" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3j3" resolve="n3" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3jv" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                <ref role="359W_F" to="5rf1:7ij$NeBPTa9" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3jw" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3jx" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3jy" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in BindingUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3jz" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3j$" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3j_" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3jA" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3jB" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3j3" resolve="n3" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3jC" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                <ref role="359W_F" to="5rf1:7ij$NeBPTa9" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3jD" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3jE" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3jF" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in BindingUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3jG" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3jH" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3jI" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3jJ" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3jK" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3j3" resolve="n3" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3jL" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+                <ref role="359W_F" to="5rf1:7ij$NeBPTa9" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3jM" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3jN" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3jO" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in BindingUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3jP" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3jQ" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n4" />
+            <node concept="2ShNRf" id="6ZoYox_y3jR" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3jS" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3jT" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3jU" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3jV" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3jW" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3jX" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3jY" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3jZ" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3jQ" resolve="n4" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3k0" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                <ref role="359W_F" to="5rf1:6r95Pat$k3l" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3k1" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3k2" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3k3" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in FlowUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3k4" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3k5" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3k6" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3k7" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3k8" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3jQ" resolve="n4" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3k9" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                <ref role="359W_F" to="5rf1:6r95Pat$k3l" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ka" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3kb" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3kc" role="3_1BAH">
+              <property role="Xl_RC" value="PortUsage must be offered in FlowUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3kd" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ke" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3kf" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3kg" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3kh" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3jQ" resolve="n4" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3ki" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                <ref role="359W_F" to="5rf1:6r95Pat$k3l" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3kj" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3kk" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3kl" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in FlowUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3km" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3kn" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3ko" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3kp" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3kq" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3jQ" resolve="n4" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3kr" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                <ref role="359W_F" to="5rf1:6r95Pat$k3l" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ks" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3kt" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3ku" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in FlowUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3kv" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3kw" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3kx" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3ky" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3kz" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3jQ" resolve="n4" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3k$" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                <ref role="359W_F" to="5rf1:6r95Pat$k3l" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3k_" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3kA" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3kB" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in FlowUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3kC" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3kD" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3kE" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3kF" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3kG" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3jQ" resolve="n4" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3kH" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+                <ref role="359W_F" to="5rf1:6r95Pat$k3l" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3kI" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3kJ" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3kK" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must not be offered in FlowUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3kL" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3kM" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n5" />
+            <node concept="2ShNRf" id="6ZoYox_y3kN" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3kO" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3kP" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3kQ" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3kR" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3kS" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3kT" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3kU" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3kV" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3kW" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3kX" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3kY" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3kZ" role="3_1BAH">
+              <property role="Xl_RC" value="PartUsage must be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3l0" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3l1" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3l2" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3l3" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3l4" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3l5" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3l6" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3l7" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3l8" role="3_1BAH">
+              <property role="Xl_RC" value="PortUsage must be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3l9" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3la" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3lb" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3lc" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3ld" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3le" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3lf" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3lg" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3lh" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3li" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3lj" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3lk" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3ll" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3lm" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3ln" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3lo" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3lp" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3lq" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3lr" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ls" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3lt" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3lu" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3lv" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3lw" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3lx" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQD" resolve="SysMLv2InitialNodeMember" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3ly" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3lz" role="3_1BAH">
+              <property role="Xl_RC" value="InitialNodeMember must not be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3l$" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3l_" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3lA" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3lB" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3lC" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3lD" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3lE" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3lF" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3lG" role="3_1BAH">
+              <property role="Xl_RC" value="TargetSuccession must not be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3lH" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3lI" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3lJ" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3lK" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3lL" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3lM" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3lN" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3lO" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3lP" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedSuccession must not be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3lQ" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3lR" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3lS" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3lT" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3lU" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3lV" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3lW" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OD" resolve="SysMLv2GuardedTargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3lX" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3lY" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedTargetSuccession must not be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3lZ" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3m0" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3m1" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3m2" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3m3" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3m4" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3m5" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OE" resolve="SysMLv2DefaultTargetSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3m6" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3m7" role="3_1BAH">
+              <property role="Xl_RC" value="DefaultTargetSuccession must not be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3m8" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3m9" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3ma" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3mb" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3mc" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3kM" resolve="n5" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3md" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
+                <ref role="359W_F" to="5rf1:1xZ6N04YLXv" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3me" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3mf" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3mg" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in ExpressionBody content" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="6ZoYox_y3mh" role="1SL9yI">
+      <property role="TrG5h" value="testPortBodyContent" />
+      <node concept="3cqZAl" id="6ZoYox_y3mj" role="3clF45" />
+      <node concept="3clFbS" id="6ZoYox_y3mk" role="3clF47">
+        <node concept="3cpWs8" id="6ZoYox_y3ml" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3mm" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n0" />
+            <node concept="2ShNRf" id="6ZoYox_y3mn" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3mo" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3mp" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3mq" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3mr" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ms" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3mt" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3mu" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3mv" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3mm" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3mw" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                <ref role="359W_F" to="5rf1:6coPuU2Tg1X" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3mx" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3my" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3mz" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in PortDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3m$" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3m_" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3mA" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3mB" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3mC" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3mm" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3mD" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                <ref role="359W_F" to="5rf1:6coPuU2Tg1X" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3mE" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3mF" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3mG" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in PortDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3mH" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3mI" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3mJ" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3mK" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3mL" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3mm" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3mM" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                <ref role="359W_F" to="5rf1:6coPuU2Tg1X" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3mN" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:swsL8t0nIT" resolve="SysMLv2SuccessionFlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3mO" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3mP" role="3_1BAH">
+              <property role="Xl_RC" value="SuccessionFlowUsage must be offered in PortDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3mQ" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3mR" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3mS" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3mT" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3mU" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3mm" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3mV" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                <ref role="359W_F" to="5rf1:6coPuU2Tg1X" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3mW" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3mX" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3mY" role="3_1BAH">
+              <property role="Xl_RC" value="MessageUsage must be offered in PortDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3mZ" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3n0" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3n1" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3n2" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3n3" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3mm" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3n4" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                <ref role="359W_F" to="5rf1:6coPuU2Tg1X" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3n5" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3n6" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3n7" role="3_1BAH">
+              <property role="Xl_RC" value="PortUsage must be offered in PortDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3n8" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3n9" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3na" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3nb" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3nc" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3mm" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3nd" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                <ref role="359W_F" to="5rf1:6coPuU2Tg1X" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3ne" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3nf" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3ng" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in PortDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3nh" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3ni" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3nj" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3nk" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3nl" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3mm" resolve="n0" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3nm" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+                <ref role="359W_F" to="5rf1:6coPuU2Tg1X" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3nn" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3no" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3np" role="3_1BAH">
+              <property role="Xl_RC" value="GuardedSuccession must not be offered in PortDefinition content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYox_y3nq" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYox_y3nr" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="n1" />
+            <node concept="2ShNRf" id="6ZoYox_y3ns" role="33vP2m">
+              <node concept="3zrR0B" id="6ZoYox_y3nt" role="2ShVmc">
+                <node concept="3Tqbb2" id="6ZoYox_y3nu" role="3zrR0E">
+                  <ref role="ehGHo" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+                </node>
+              </node>
+            </node>
+            <node concept="3Tqbb2" id="6ZoYox_y3nv" role="1tU5fm">
+              <ref role="ehGHo" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3nw" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3nx" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3ny" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3nz" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3n$" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3nr" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3n_" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+                <ref role="359W_F" to="5rf1:3MUZSeG2oix" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3nA" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3nB" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3nC" role="3_1BAH">
+              <property role="Xl_RC" value="BindingUsage must be offered in PortUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3nD" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3nE" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3nF" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3nG" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3nH" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3nr" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3nI" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+                <ref role="359W_F" to="5rf1:3MUZSeG2oix" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3nJ" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3nK" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3nL" role="3_1BAH">
+              <property role="Xl_RC" value="FlowUsage must be offered in PortUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="6ZoYox_y3nM" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3nN" role="3vwVQn">
+            <node concept="2WthIp" id="6ZoYox_y3nO" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3nP" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3nQ" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3nr" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3nR" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+                <ref role="359W_F" to="5rf1:3MUZSeG2oix" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3nS" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:swsL8t0nIT" resolve="SysMLv2SuccessionFlowUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3nT" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3nU" role="3_1BAH">
+              <property role="Xl_RC" value="SuccessionFlowUsage must be offered in PortUsage content" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="6ZoYox_y3nV" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYox_y3nW" role="3vFALc">
+            <node concept="2WthIp" id="6ZoYox_y3nX" role="2Oq$k0" />
+            <node concept="2XshWL" id="6ZoYox_y3nY" role="2OqNvi">
+              <ref role="2WH_rO" node="6ZoYox$dAza" resolve="offered" />
+              <node concept="37vLTw" id="6ZoYox_y3nZ" role="2XxRq1">
+                <ref role="3cqZAo" node="6ZoYox_y3nr" resolve="n1" />
+              </node>
+              <node concept="359W_D" id="6ZoYox_y3o0" role="2XxRq1">
+                <ref role="359W_E" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+                <ref role="359W_F" to="5rf1:3MUZSeG2oix" resolve="content" />
+              </node>
+              <node concept="35c_gC" id="6ZoYox_y3o1" role="2XxRq1">
+                <ref role="35c_gD" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="6ZoYox_y3o2" role="3_9lra">
+            <node concept="Xl_RD" id="6ZoYox_y3o3" role="3_1BAH">
+              <property role="Xl_RC" value="AcceptActionUsage must not be offered in PortUsage content" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="6ZoYox_vVBx">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="_580_SuccessionPredecessor" />
+    <node concept="1qefOq" id="6ZoYox_vVBy" role="1SKRRt">
+      <node concept="2h0jOr" id="6ZoYox_vVBz" role="1qenE9">
+        <property role="TrG5h" value="successionPredecessor" />
+        <node concept="3Z9vzX" id="6ZoYox_vVB$" role="2h0jOs">
+          <property role="TrG5h" value="P" />
+          <node concept="3Z9vzX" id="6ZoYox_vVB_" role="3Z9vGx">
+            <property role="TrG5h" value="Other" />
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVBA" role="3Z9vGx">
+            <property role="TrG5h" value="goodAfterAction" />
+            <node concept="SPUEF" id="6ZoYox_vVBB" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVBC" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVBD" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVBE" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVBF" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P537" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P538" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVBK" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVBL" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVBM" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVBN" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P5bZ" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P5c0" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVBS" role="3Z9vGx">
+            <property role="TrG5h" value="goodAfterInitialNode" />
+            <node concept="3OLW3V" id="6ZoYox_vVBT" role="66U86">
+              <node concept="3ldkbQ" id="6ZoYox_zPiG" role="3OLW3T">
+                <node concept="fooMJ" id="6ZoYox_zPiH" role="3rczFo">
+                  <node concept="AsIwX" id="6ZoYox_zPiI" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_zPiJ" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nV" resolve="start" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVBU" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVBV" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVBW" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVBX" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P5gl" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P5gm" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVC2" role="3Z9vGx">
+            <property role="TrG5h" value="goodDecision" />
+            <node concept="3M_2Ua" id="6ZoYox_vVC3" role="66U86">
+              <property role="TrG5h" value="d" />
+            </node>
+            <node concept="3Pzq1V" id="6ZoYox_vVC4" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVCc" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVCd" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVCe" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P5pd" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P5pe" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3Pzq1V" id="6ZoYox_vVCj" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVCr" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVCs" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVCt" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P5tz" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P5t$" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3Pzq1S" id="6ZoYox_vVCy" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVCE" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVCF" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVCG" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P5Ar" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P5As" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVCL" role="3Z9vGx">
+            <property role="TrG5h" value="goodAcrossEmptyLines" />
+            <node concept="SPUEF" id="6ZoYox_vVCM" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+            <node concept="2h0jOo" id="6ZoYox_vVCN" role="66U86" />
+            <node concept="2h0jOo" id="6ZoYox_vVCO" role="66U86" />
+            <node concept="3OLW3S" id="6ZoYox_vVCP" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVCQ" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVCR" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVCS" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P5EL" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P5EM" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVCX" role="3Z9vGx">
+            <property role="TrG5h" value="goodAfterConstraint" />
+            <node concept="SPUE_" id="6ZoYox_vVCY" role="66U86">
+              <property role="TrG5h" value="c" />
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVCZ" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVD0" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVD1" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVD2" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P5ND" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P5NE" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8J" id="6ZoYox_vVD7" role="3Z9vGx">
+            <property role="TrG5h" value="goodStateEntry" />
+            <node concept="3sYOoB" id="6ZoYox_vVD8" role="66U86" />
+            <node concept="3OLW3S" id="6ZoYox_vVD9" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVDa" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVDb" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVDc" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P5RZ" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P5S0" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_GS" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3Pzq1V" id="6ZoYox_vVDh" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVDp" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVDq" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVDr" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P60R" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P60S" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_GS" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8J" id="6ZoYox_vVDw" role="3Z9vGx">
+            <property role="TrG5h" value="goodStateUsage" />
+            <node concept="SPUEG" id="6ZoYox_vVDx" role="66U86">
+              <property role="TrG5h" value="s" />
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVDy" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVDz" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVD$" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVD_" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P69J" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P69K" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_GS" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3Pzq1V" id="6ZoYox_vVDE" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVDM" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVDN" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVDO" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P6e5" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P6e6" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_GS" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVDT" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVDU" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVDV" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVDW" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P6mX" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P6mY" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_GS" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVE1" role="3Z9vGx">
+            <property role="TrG5h" value="badFirstInBody" />
+            <node concept="3OLW3S" id="6ZoYox_vVE2" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVE3" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVE4" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVE5" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P6rj" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P6rk" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVEa" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVEb" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVEc" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEF" id="6ZoYox_vVEd" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVEe" role="3Z9vGx">
+            <property role="TrG5h" value="badIfFirstInBody" />
+            <node concept="3Pzq1V" id="6ZoYox_vVEf" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVEn" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVEo" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVEp" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P6$b" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P6$c" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVEu" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVEv" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVEw" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEF" id="6ZoYox_vVEx" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVEy" role="3Z9vGx">
+            <property role="TrG5h" value="badElseFirstInBody" />
+            <node concept="3Pzq1S" id="6ZoYox_vVEz" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVEF" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVEG" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVEH" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P6H3" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P6H4" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVEM" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVEN" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVEO" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="SPUEF" id="6ZoYox_vVEP" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVEQ" role="3Z9vGx">
+            <property role="TrG5h" value="badAfterAttribute" />
+            <node concept="SPUEF" id="6ZoYox_vVER" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+            <node concept="8EhU9" id="6ZoYox_vVES" role="66U86">
+              <property role="TrG5h" value="x" />
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVET" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVEU" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVEV" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVEW" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P6Lp" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P6Lq" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVF1" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVF2" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVF3" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVF4" role="3Z9vGx">
+            <property role="TrG5h" value="badAfterImport" />
+            <node concept="3Z0THl" id="6ZoYox_vVF5" role="66U86">
+              <node concept="AsIwX" id="6ZoYox_vVF6" role="AsIwy">
+                <node concept="AsIwU" id="6ZoYox_vVF7" role="AsIwY">
+                  <ref role="AsIwW" node="6ZoYox_vVB_" resolve="Other" />
+                </node>
+                <node concept="tU3TA" id="6ZoYox_vVF8" role="AsIwY" />
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVF9" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVFa" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVFb" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVFc" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P6Uh" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P6Ui" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVFh" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVFi" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVFj" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVFk" role="3Z9vGx">
+            <property role="TrG5h" value="badAfterComment" />
+            <node concept="SPUEF" id="6ZoYox_vVFl" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+            <node concept="1_pRso" id="6ZoYox_vVFm" role="66U86">
+              <property role="1_pRss" value="" />
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVFn" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVFo" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVFp" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVFq" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P6YB" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P6YC" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVFv" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVFw" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVFx" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVFy" role="3Z9vGx">
+            <property role="TrG5h" value="badAfterPart" />
+            <node concept="8GF0z" id="6ZoYox_vVFz" role="66U86">
+              <property role="TrG5h" value="p" />
+            </node>
+            <node concept="3Pzq1V" id="6ZoYox_vVF$" role="66U86">
+              <node concept="31b6dl" id="6ZoYox_vVFG" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVFH" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVFI" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P72X" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P72Y" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVFN" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVFO" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVFP" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVFQ" role="3Z9vGx">
+            <property role="TrG5h" value="badAfterFlow" />
+            <node concept="2hSLRH" id="6ZoYox_vVFR" role="66U86">
+              <property role="TrG5h" value="f" />
+              <node concept="2zj$X1" id="6ZoYox_vVFS" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="2zj$X3" id="6ZoYox_vVFT" role="2zj$X7">
+                  <node concept="fooMJ" id="6ZoYox_vVFU" role="3wdj9d">
+                    <node concept="AsIwX" id="6ZoYox_P7bP" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P7bQ" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="2zj$X1" id="6ZoYox_vVFZ" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="2zj$X3" id="6ZoYox_vVG0" role="2zj$X7">
+                  <node concept="fooMJ" id="6ZoYox_vVG1" role="3wdj9d">
+                    <node concept="AsIwX" id="6ZoYox_P7gb" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P7gc" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVG6" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVG7" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVG8" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVG9" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P7p3" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P7p4" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVGe" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVGf" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVGg" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8D" id="6ZoYox_vVGh" role="3Z9vGx">
+            <property role="TrG5h" value="badAfterGuardedSuccession" />
+            <node concept="SPUEF" id="6ZoYox_vVGi" role="66U86">
+              <property role="TrG5h" value="a" />
+            </node>
+            <node concept="3Pzq1U" id="6ZoYox_vVGj" role="66U86">
+              <node concept="31b6dk" id="6ZoYox_vVGk" role="31b6dK">
+                <node concept="3ldkbQ" id="6ZoYox_vVGl" role="31b6dj">
+                  <node concept="fooMJ" id="6ZoYox_vVGm" role="3rczFo">
+                    <node concept="AsIwX" id="6ZoYox_P7tp" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P7tq" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="31b6dl" id="6ZoYox_vVGr" role="31b6dW">
+                <node concept="2uUmlD" id="6ZoYox_vVGs" role="31b6dg">
+                  <property role="2uUgYw" value="true" />
+                  <node concept="fooMJ" id="6ZoYox_vVGt" role="3fR_Pr">
+                    <node concept="AsIwX" id="6ZoYox_P7xJ" role="fooMH">
+                      <node concept="AsIwU" id="6ZoYox_P7xK" role="AsIwY">
+                        <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVGy" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVGz" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVG$" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVG_" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P7EB" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P7EC" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_nZ" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVGE" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVGF" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVGG" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="66U8J" id="6ZoYox_vVGH" role="3Z9vGx">
+            <property role="TrG5h" value="badStateAfterAttribute" />
+            <node concept="8EhU9" id="6ZoYox_vVGI" role="66U86">
+              <property role="TrG5h" value="x" />
+            </node>
+            <node concept="3OLW3S" id="6ZoYox_vVGJ" role="66U86">
+              <node concept="2Bol4R" id="6ZoYox_vVGK" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+              </node>
+              <node concept="2uUmlD" id="6ZoYox_vVGL" role="2uUmly">
+                <property role="2uUgYw" value="true" />
+                <node concept="fooMJ" id="6ZoYox_vVGM" role="3fR_Pr">
+                  <node concept="AsIwX" id="6ZoYox_P7IX" role="fooMH">
+                    <node concept="AsIwU" id="6ZoYox_P7IY" role="AsIwY">
+                      <ref role="AsIwW" to="l681:4QEfSMD5_GS" resolve="done" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="7CXmI" id="6ZoYox_vVGR" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_vVGS" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_vVGT" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:6ZoYox_qrHH" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="7CXmI" id="6ZoYox_vVHe" role="lGtFl">
+          <node concept="7OXhh" id="6ZoYox_vVHf" role="7EUXB">
+            <property role="GvXf4" value="true" />
           </node>
         </node>
       </node>
