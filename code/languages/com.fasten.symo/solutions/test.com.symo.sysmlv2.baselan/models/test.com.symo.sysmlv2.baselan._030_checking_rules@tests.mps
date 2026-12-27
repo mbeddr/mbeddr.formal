@@ -38230,6 +38230,30 @@
               <property role="TrG5h" value="refPart" />
               <property role="35c6MN" value="true" />
             </node>
+            <node concept="8EhU9" id="6ZoYox_9CyI" role="3xZtmj">
+              <property role="TrG5h" value="attributeInPort" />
+            </node>
+            <node concept="3w00Zz" id="6ZoYox_9CyJ" role="3xZtmj">
+              <property role="TrG5h" value="directedItem" />
+              <property role="3BsQkQ" value="14BVFjUMGE9/in" />
+            </node>
+            <node concept="2cjfND" id="6ZoYox_9CyK" role="3xZtmj">
+              <property role="TrG5h" value="eventInPort" />
+            </node>
+            <node concept="3w00Zz" id="6ZoYox_9CyL" role="3xZtmj">
+              <property role="TrG5h" value="endItem" />
+              <property role="2uUgYw" value="true" />
+            </node>
+            <node concept="3w00Zz" id="6ZoYox_9CyM" role="3xZtmj">
+              <property role="TrG5h" value="compositeItemInDef" />
+              <node concept="7CXmI" id="6ZoYox_9CyN" role="lGtFl">
+                <node concept="1TM$A" id="6ZoYox_9CyO" role="7EUXB">
+                  <node concept="2PYRI3" id="6ZoYox_9CyP" role="3lydEf">
+                    <ref role="39XzEq" to="6e71:ghNkf8bt28" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
           <node concept="3xZtmp" id="ghNkf9qswz" role="3Z9vGx">
             <property role="TrG5h" value="OuterPort" />
@@ -38388,6 +38412,14 @@
                   <ref role="39XzEq" to="6e71:5yvYm05bPO5" />
                 </node>
               </node>
+            </node>
+          </node>
+          <node concept="3xZtmp" id="6ZoYox_9CyQ" role="3Z9vGx">
+            <property role="TrG5h" value="VariationPort" />
+            <property role="3b_rGi" value="true" />
+            <node concept="3w00Zz" id="6ZoYox_9CyR" role="3xZtmj">
+              <property role="TrG5h" value="variantItem" />
+              <property role="3b_rGu" value="true" />
             </node>
           </node>
         </node>

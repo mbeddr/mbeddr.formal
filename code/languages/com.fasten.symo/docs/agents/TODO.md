@@ -58,12 +58,6 @@ Completion offers only what each body allows, enforced by `canBeChild`/`canBePar
 kinds share one `content` link, and a specialized link does not narrow what completion offers).
 Test: `_570_BodyPlacement` in `_030_checking_rules@tests`. Still open:
 
-- **Attribute features must be referential** (spec validation of attribute definitions and usages). A
-  checking rule that treated every usage without `ref` as composite flagged 14 nodes in the standard
-  library (assert constraints and constraints in attribute definitions, an item usage in `SpatialItems`, a
-  calculation usage in `Time`), so the rule's idea of "composite" is wrong. Decide the exact spec rule,
-  including which usages are implicitly referential (ask `sysmlv2-fidelity-auditor`), then add the rule in
-  the style of the port rule. The standard library stays as it is.
 - **Action successions** (`then`, guarded, default) are offered anywhere in an action body; the grammar
   ties them to a preceding member.
 - **Not offered although the spec allows them:** action nodes in constraint and expression bodies; flow,
