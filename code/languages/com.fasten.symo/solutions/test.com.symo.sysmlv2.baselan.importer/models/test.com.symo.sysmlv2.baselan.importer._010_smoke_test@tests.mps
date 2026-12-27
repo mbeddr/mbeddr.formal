@@ -25373,7 +25373,7 @@
               <property role="Xl_RC" value="package P { alias X for Y { part def Z; } }" />
             </node>
             <node concept="Xl_RD" id="5yvYm01PnVe" role="37wK5m">
-              <property role="Xl_RC" value="SysML v2 syntax errors while importing Rejected" />
+              <property role="Xl_RC" value="SysML v2 syntax errors while importing Rejected: line 1:28 no viable alternative at input '{part'" />
             </node>
           </node>
         </node>
