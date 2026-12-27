@@ -31,7 +31,7 @@
     <import index="la43" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.editor.runtime.menus(MPS.Editor/)" />
     <import index="ykok" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.constraints(MPS.Core/)" />
     <import index="o8zo" ref="r:314576fc-3aee-4386-a0a5-a38348ac317d(jetbrains.mps.scope)" />
-    <import index="tpco" ref="r:00000000-0000-4000-0000-011c89590284(jetbrains.mps.lang.core.editor)" implicit="true" />
+    <import index="tpco" ref="r:00000000-0000-4000-0000-011c89590284(jetbrains.mps.lang.core.editor)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -122,7 +122,9 @@
       </concept>
       <concept id="1136917249679" name="jetbrains.mps.lang.editor.structure.CellKeyMap_IsApplicableFunction" flags="in" index="2Pz7Y7" />
       <concept id="1136917288805" name="jetbrains.mps.lang.editor.structure.CellKeyMap_ExecuteFunction" flags="in" index="2PzhpH" />
-      <concept id="1078938745671" name="jetbrains.mps.lang.editor.structure.EditorComponentDeclaration" flags="ig" index="PKFIW" />
+      <concept id="1078938745671" name="jetbrains.mps.lang.editor.structure.EditorComponentDeclaration" flags="ig" index="PKFIW">
+        <child id="7033942394258392116" name="overridenEditorComponent" index="1PM95z" />
+      </concept>
       <concept id="1078939183254" name="jetbrains.mps.lang.editor.structure.CellModel_Component" flags="sg" stub="3162947552742194261" index="PMmxH">
         <reference id="1078939183255" name="editorComponent" index="PMmxG" />
       </concept>
@@ -227,7 +229,10 @@
         <child id="4202667662392416064" name="transformationMenu" index="3vIgyS" />
       </concept>
       <concept id="1073389446423" name="jetbrains.mps.lang.editor.structure.CellModel_Collection" flags="sn" stub="3013115976261988961" index="3EZMnI">
+        <property id="1160590353935" name="usesFolding" index="S$Qs1" />
+        <property id="6240706158490734113" name="collapseByDefault" index="3EXrWe" />
         <child id="1106270802874" name="cellLayout" index="2iSdaV" />
+        <child id="7723470090030138869" name="foldedCellModel" index="AHCbl" />
         <child id="1073389446424" name="childCellModel" index="3EZMnx" />
       </concept>
       <concept id="1073389577006" name="jetbrains.mps.lang.editor.structure.CellModel_Constant" flags="sn" stub="3610246225209162225" index="3F0ifn">
@@ -267,6 +272,9 @@
         <child id="1948540814633499358" name="editorContext" index="lBI5i" />
         <child id="1948540814635895774" name="cellSelector" index="lGT1i" />
         <child id="3604384757217586546" name="selectionStart" index="3dN3m$" />
+      </concept>
+      <concept id="7033942394256351208" name="jetbrains.mps.lang.editor.structure.EditorComponentDeclarationReference" flags="ng" index="1PE4EZ">
+        <reference id="7033942394256351817" name="editorComponent" index="1PE7su" />
       </concept>
       <concept id="1161622981231" name="jetbrains.mps.lang.editor.structure.ConceptFunctionParameter_editorContext" flags="nn" index="1Q80Hx" />
       <concept id="7980428675268276156" name="jetbrains.mps.lang.editor.structure.TransformationMenuSection" flags="ng" index="1Qtc8_">
@@ -706,6 +714,12 @@
         </node>
       </node>
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq53" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq54" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq55" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="3PUPjB2uvh2">
     <property role="3GE5qa" value="package" />
@@ -791,6 +805,12 @@
         </node>
       </node>
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq56" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq57" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq58" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="3PUPjB2$T6Y">
     <property role="TrG5h" value="SysMLv2PartDefinition_Editor" />
@@ -803,6 +823,12 @@
       </node>
       <node concept="PMmxH" id="7Sln6Hx$vYc" role="3EZMnx">
         <ref role="PMmxG" node="3Igz0sTotnV" resolve="SysMLv2ItemDefinition_Body" />
+      </node>
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxvETTu" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxvETTv" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxwe2J6" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
       </node>
     </node>
   </node>
@@ -832,6 +858,12 @@
         <ref role="PMmxG" node="3Igz0sTouOM" resolve="SysMLv2ItemUsage_Body" />
       </node>
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq59" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5a" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5b" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="PKFIW" id="7JKstLNgPin">
     <property role="TrG5h" value="DummyForGrammarCells" />
@@ -853,6 +885,12 @@
       </node>
       <node concept="l2Vlx" id="2d_6cEDEfJV" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5c" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5d" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5e" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="2d_6cEDEfL6">
     <property role="TrG5h" value="SysMLv2AttributeUsage_Editor" />
@@ -866,6 +904,12 @@
         <ref role="PMmxG" node="2JnY6EKPwbT" resolve="SysMLv2AttributeUsage_Declaration" />
       </node>
       <node concept="l2Vlx" id="2d_6cEDEfLI" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5f" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5g" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5h" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6coPuU2JHrQ">
@@ -983,6 +1027,12 @@
       </node>
       <node concept="l2Vlx" id="6coPuU2TFSB" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5i" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5j" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5k" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6coPuU2TGa2">
     <property role="TrG5h" value="SysMLv2PortUsage_Editor" />
@@ -1066,6 +1116,12 @@
       </node>
       <node concept="l2Vlx" id="6coPuU2TGaE" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5l" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5m" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5n" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6coPuU36OF4">
     <property role="3GE5qa" value="part.item" />
@@ -1079,6 +1135,12 @@
         <ref role="PMmxG" node="3Igz0sTotnV" resolve="SysMLv2ItemDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="6coPuU36OFG" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5o" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5p" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5q" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6coPuU36OFH">
@@ -1106,6 +1168,12 @@
         <ref role="PMmxG" node="3Igz0sTouOM" resolve="SysMLv2ItemUsage_Body" />
       </node>
       <node concept="l2Vlx" id="6coPuU36OG_" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5r" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5s" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5t" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="22mcaB" id="3kx1GVozAJD">
@@ -1264,6 +1332,12 @@
         <property role="3F0ifm" value="*/" />
       </node>
       <node concept="l2Vlx" id="3kx1GVo$Q9e" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5u" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5v" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5w" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5oZmK$NniM6">
@@ -1433,6 +1507,12 @@
       </node>
       <node concept="l2Vlx" id="5oZmK$NniNL" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5x" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5y" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5z" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5oZmK$NGPz0">
     <property role="3GE5qa" value="annotation" />
@@ -1585,6 +1665,12 @@
       </node>
       <node concept="l2Vlx" id="5oZmK$NGP$w" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5$" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5_" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5A" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5oZmK$NNfCK">
     <property role="3GE5qa" value="metadata" />
@@ -1598,6 +1684,12 @@
         <ref role="PMmxG" node="3Igz0sTotnV" resolve="SysMLv2ItemDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5oZmK$NNfDb" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5B" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5C" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5D" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5oZmK$NNgQi">
@@ -1784,6 +1876,12 @@
       </node>
       <node concept="l2Vlx" id="5oZmK$NPe5i" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5E" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5F" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5G" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5oZmK$O8rSn">
     <property role="3GE5qa" value="metadata" />
@@ -1969,6 +2067,12 @@
       </node>
       <node concept="l2Vlx" id="BOR0Mn7tsM" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5H" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5I" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5J" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="BOR0Mn7w_U">
     <property role="3GE5qa" value="connection" />
@@ -2113,6 +2217,12 @@
       </node>
       <node concept="l2Vlx" id="BOR0Mn7wAl" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5K" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5L" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5M" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="BOR0Mn7wAw">
     <property role="TrG5h" value="SysMLv2ConnectorEnd_Editor" />
@@ -2189,6 +2299,12 @@
         <ref role="PMmxG" node="3Igz0sTotnV" resolve="SysMLv2ItemDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="3MUZSeG2phy" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5N" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5O" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5P" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3MUZSeG2ph_">
@@ -2301,6 +2417,12 @@
         <ref role="PMmxG" node="3Igz0sTouOM" resolve="SysMLv2ItemUsage_Body" />
       </node>
       <node concept="l2Vlx" id="3MUZSeG2pio" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5Q" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5R" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5S" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3MUZSeGZZg4">
@@ -2421,6 +2543,12 @@
       </node>
       <node concept="l2Vlx" id="7ij$NeBPTb9" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5T" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5U" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5V" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="3INDKC" id="3MUZSeGZZgP">
     <property role="TrG5h" value="ISysMLv2PrefixMetadataOwner_PrefixMetadataContribution" />
@@ -2505,6 +2633,12 @@
         </node>
       </node>
       <node concept="l2Vlx" id="3MUZSeHP9YA" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5W" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq5X" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq5Y" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3MUZSeHmvWu">
@@ -2595,6 +2729,12 @@
       </node>
       <node concept="l2Vlx" id="3MUZSeHPa1l" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq5Z" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq60" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq61" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6jpO12_xmnO">
     <ref role="1XX52x" to="5rf1:6jpO12_xkrj" resolve="SysMLv2LibraryPackage" />
@@ -2661,6 +2801,12 @@
         </node>
       </node>
       <node concept="l2Vlx" id="6jpO12_$T2s" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq62" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq63" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq64" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6ohPCO08Hjd">
@@ -2736,6 +2882,12 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq65" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq66" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq67" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
       </node>
     </node>
   </node>
@@ -3026,6 +3178,12 @@
       </node>
       <node concept="l2Vlx" id="6i6xKqx2xQ5" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq68" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq69" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6a" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="fNDJb8FKYu">
     <property role="TrG5h" value="SysMLv2PlainTextExpression_Editor" />
@@ -3093,6 +3251,12 @@
       </node>
       <node concept="l2Vlx" id="7PctyxXU0wh" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6b" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6c" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6d" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7PctyxXU0yc">
     <property role="TrG5h" value="SysMLv2EnumerationUsage_Editor" />
@@ -3122,6 +3286,12 @@
       </node>
       <node concept="l2Vlx" id="7PctyxXU0yV" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6e" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6f" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6g" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxsUzvh">
     <property role="3GE5qa" value="calc" />
@@ -3134,6 +3304,12 @@
       <node concept="l2Vlx" id="5wFVtxsUzvO" role="2iSdaV" />
       <node concept="PMmxH" id="3Igz0sQDyss" role="3EZMnx">
         <ref role="PMmxG" node="3Igz0sQDysa" resolve="SysMLv2CalculationDefinition_Body" />
+      </node>
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6h" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6i" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6j" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
       </node>
     </node>
   </node>
@@ -3149,6 +3325,12 @@
         <ref role="PMmxG" node="2JnY6EKvy43" resolve="SysMLv2BodiedDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxuhh5O" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6k" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6l" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6m" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhJE">
@@ -3168,6 +3350,12 @@
         <ref role="PMmxG" node="2JnY6EKvy43" resolve="SysMLv2BodiedDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhK9" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6n" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6o" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6p" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhKf">
@@ -3226,6 +3414,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhKI" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6q" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6r" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6s" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhKO">
     <property role="3GE5qa" value="definitions" />
@@ -3239,6 +3433,12 @@
         <ref role="PMmxG" node="2JnY6EKvy43" resolve="SysMLv2BodiedDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhLj" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6t" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6u" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6v" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhLp">
@@ -3254,6 +3454,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhLS" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6w" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6x" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6y" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhLY">
     <property role="3GE5qa" value="definitions" />
@@ -3267,6 +3473,12 @@
         <ref role="PMmxG" node="3Igz0sQDysa" resolve="SysMLv2CalculationDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhMt" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6z" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6$" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6_" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhMz">
@@ -3282,6 +3494,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhN2" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6A" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6B" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6C" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhN8">
     <property role="3GE5qa" value="definitions" />
@@ -3295,6 +3513,12 @@
         <ref role="PMmxG" node="3Igz0sQDysa" resolve="SysMLv2CalculationDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhNB" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6D" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6E" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6F" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhNH">
@@ -3310,6 +3534,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhOc" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6G" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6H" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6I" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhOi">
     <property role="3GE5qa" value="definitions" />
@@ -3323,6 +3553,12 @@
         <ref role="PMmxG" node="3Igz0sTotnV" resolve="SysMLv2ItemDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhOL" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6J" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6K" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6L" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhOR">
@@ -3338,6 +3574,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhPm" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6M" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6N" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6O" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhPs">
     <property role="3GE5qa" value="definitions" />
@@ -3352,6 +3594,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhPV" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6P" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6Q" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6R" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxuhhQ1">
     <property role="3GE5qa" value="definitions" />
@@ -3365,6 +3613,12 @@
         <ref role="PMmxG" node="3Igz0sTotnV" resolve="SysMLv2ItemDefinition_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxuhhQw" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6S" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6T" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6U" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfMW">
@@ -3392,6 +3646,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxyoliW" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6V" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6W" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq6X" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfOc">
@@ -3425,6 +3685,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxyolkC" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq6Y" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq6Z" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq70" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfPs">
     <property role="TrG5h" value="SysMLv2RequirementUsage_Editor" />
@@ -3455,6 +3721,12 @@
       </node>
       <node concept="l2Vlx" id="3WfSgMMqlkq" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq71" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq72" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq73" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfQG">
     <property role="TrG5h" value="SysMLv2ConcernUsage_Editor" />
@@ -3481,6 +3753,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxyolo0" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq74" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq75" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq76" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfRW">
@@ -3509,6 +3787,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxyolpG" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq77" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq78" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq79" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfTc">
     <property role="TrG5h" value="SysMLv2AnalysisCaseUsage_Editor" />
@@ -3535,6 +3819,12 @@
         <ref role="PMmxG" node="3Igz0sQDysw" resolve="SysMLv2CalculationUsage_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxyolro" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7a" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7b" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7c" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfUs">
@@ -3563,6 +3853,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxyolt4" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7d" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7e" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7f" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfVG">
     <property role="TrG5h" value="SysMLv2UseCaseUsage_Editor" />
@@ -3589,6 +3885,12 @@
         <ref role="PMmxG" node="3Igz0sQDysw" resolve="SysMLv2CalculationUsage_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxyoluK" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7g" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7h" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7i" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfWW">
@@ -3617,6 +3919,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxyolws" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7j" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7k" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7l" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZfYc">
     <property role="TrG5h" value="SysMLv2CalculationUsage_Editor" />
@@ -3642,6 +3950,12 @@
       <node concept="l2Vlx" id="5wFVtxyomBS" role="2iSdaV" />
       <node concept="PMmxH" id="3Igz0sQDysG" role="3EZMnx">
         <ref role="PMmxG" node="3Igz0sQDysw" resolve="SysMLv2CalculationUsage_Body" />
+      </node>
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7m" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7n" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7o" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
       </node>
     </node>
   </node>
@@ -3670,6 +3984,12 @@
         <ref role="PMmxG" node="7Sln6Hx$vV0" resolve="SysMLv2ConstraintUsage_Body" />
       </node>
       <node concept="l2Vlx" id="5wFVtxyomE3" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7p" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7q" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7r" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="5wFVtxwZg1a">
@@ -3737,6 +4057,12 @@
       </node>
       <node concept="l2Vlx" id="5wFVtxyomGg" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7s" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7t" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7u" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6jBzJlxr2I8">
     <property role="3GE5qa" value="behavior" />
@@ -3764,6 +4090,12 @@
       </node>
       <node concept="l2Vlx" id="6jBzJlxr2JE" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7v" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7w" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7x" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6jBzJlBLx4U">
     <property role="TrG5h" value="SysMLv2SubjectUsage_Editor" />
@@ -3785,6 +4117,12 @@
       </node>
       <node concept="l2Vlx" id="6jBzJlBZaYw" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7y" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7z" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7$" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6jBzJlBLx6q">
     <property role="TrG5h" value="SysMLv2ActorUsage_Editor" />
@@ -3805,6 +4143,12 @@
         <ref role="PMmxG" node="1AVz0_d1wq5" resolve="SysMLv2PartUsage_DeclarationTail" />
       </node>
       <node concept="l2Vlx" id="6jBzJlBZb0b" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7_" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7A" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7B" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6jBzJlBLx7H">
@@ -3829,6 +4173,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="6jBzJlCcTXo" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7C" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7D" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7E" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3WfSgMNgLRP">
@@ -3856,6 +4206,12 @@
         <ref role="PMmxG" node="3Igz0sTouOM" resolve="SysMLv2ItemUsage_Body" />
       </node>
       <node concept="l2Vlx" id="3WfSgMNgLT0" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7F" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7G" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7H" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3WfSgMNgLTC">
@@ -3895,6 +4251,12 @@
         <ref role="PMmxG" node="3Igz0sTouOM" resolve="SysMLv2ItemUsage_Body" />
       </node>
       <node concept="l2Vlx" id="3WfSgMNgLUN" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7I" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7J" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7K" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3WfSgMNgLVe">
@@ -4018,6 +4380,12 @@
       </node>
       <node concept="l2Vlx" id="6p3MfvyWS_o" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7L" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7M" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7N" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="3WfSgMNgLYq">
     <property role="TrG5h" value="SysMLv2EventOccurrenceUsage_Editor" />
@@ -4087,6 +4455,12 @@
       </node>
       <node concept="l2Vlx" id="3WfSgMNgLZ_" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7O" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7P" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7Q" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7O9Ql6ycN5b">
     <property role="3GE5qa" value="state" />
@@ -4125,6 +4499,12 @@
         </node>
       </node>
       <node concept="l2Vlx" id="7O9Ql6ycN61" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7R" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7S" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7T" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="7O9Ql6ycNbC">
@@ -4165,6 +4545,12 @@
       </node>
       <node concept="l2Vlx" id="7O9Ql6ycNbR" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7U" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7V" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7W" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7O9Ql6ycNbU">
     <property role="3GE5qa" value="state" />
@@ -4203,6 +4589,12 @@
         </node>
       </node>
       <node concept="l2Vlx" id="7O9Ql6ycNc9" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq7X" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq7Y" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq7Z" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="7O9Ql6$LhZG">
@@ -4243,6 +4635,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="7O9Ql6$Li0S" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq80" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq81" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq82" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="7O9Ql6_QJNb">
@@ -4485,6 +4883,12 @@
       </node>
       <node concept="l2Vlx" id="7ij$Ne_Vf4H" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq83" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq84" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq85" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7O9Ql6Cwnoo">
     <property role="TrG5h" value="SysMLv2FeatureChainEnd_Editor" />
@@ -4595,6 +4999,12 @@
       </node>
       <node concept="l2Vlx" id="7ij$NeCS0C6" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq86" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq87" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq88" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7ij$NeCS0Ch">
     <property role="3GE5qa" value="behavior" />
@@ -4690,6 +5100,12 @@
       </node>
       <node concept="l2Vlx" id="5Z2_GkWy5bz" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq89" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8a" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8b" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7ij$NeFzQ82">
     <property role="TrG5h" value="SysMLv2SatisfyRequirementUsage_Editor" />
@@ -4773,6 +5189,12 @@
       </node>
       <node concept="l2Vlx" id="7ij$NeFQBj7" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8c" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8d" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8e" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7ij$NeFzQbE">
     <property role="TrG5h" value="SysMLv2PerformActionUsage_Editor" />
@@ -4847,6 +5269,12 @@
       </node>
       <node concept="l2Vlx" id="7ij$NeFQBeA" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8f" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8g" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8h" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7ij$NeFzQcl">
     <property role="TrG5h" value="SysMLv2ExhibitStateUsage_Editor" />
@@ -4913,6 +5341,12 @@
       </node>
       <node concept="l2Vlx" id="7ij$NeFQBg8" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8i" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8j" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8k" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7ij$NeFzQd0">
     <property role="TrG5h" value="SysMLv2IncludeUseCaseUsage_Editor" />
@@ -4973,6 +5407,12 @@
         <ref role="PMmxG" node="3Igz0sQDysw" resolve="SysMLv2CalculationUsage_Body" />
       </node>
       <node concept="l2Vlx" id="7ij$NeFQBhy" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8l" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8m" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8n" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6_caVgneDMh">
@@ -5055,6 +5495,12 @@
       </node>
       <node concept="l2Vlx" id="6_caVgneDNF" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8o" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8p" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8q" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6_caVgneDNI">
     <property role="TrG5h" value="SysMLv2FramedConcernUsage_Editor" />
@@ -5135,6 +5581,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="6_caVgneDP8" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8r" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8s" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8t" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6_caVgneDPb">
@@ -5217,6 +5669,12 @@
       </node>
       <node concept="l2Vlx" id="6_caVgneDQ_" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8u" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8v" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8w" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6_caVgneI2Y">
     <property role="3GE5qa" value="cases" />
@@ -5237,6 +5695,12 @@
         <ref role="PMmxG" node="1AVz0_d1wq5" resolve="SysMLv2PartUsage_DeclarationTail" />
       </node>
       <node concept="l2Vlx" id="6_caVgneI3X" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8x" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8y" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8z" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="PKFIW" id="4QEfSMDwg$T">
@@ -6463,6 +6927,12 @@
         </node>
       </node>
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8$" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8_" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8A" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6i6xKqx2xQQ">
     <property role="TrG5h" value="SysMLv2TransitionTriggerMembership_Editor" />
@@ -6552,6 +7022,12 @@
       </node>
       <node concept="l2Vlx" id="6wXJlaqEuPD" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8B" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8C" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8D" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6wXJlaqEuPP">
     <property role="TrG5h" value="SysMLv2JoinNode_Editor" />
@@ -6578,6 +7054,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="6wXJlaqEuQt" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8E" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8F" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8G" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6wXJlaqEuR9">
@@ -6606,6 +7088,12 @@
       </node>
       <node concept="l2Vlx" id="6wXJlaqEuRL" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8H" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8I" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8J" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6wXJlaqEuRX">
     <property role="TrG5h" value="SysMLv2DecisionNode_Editor" />
@@ -6632,6 +7120,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="6wXJlaqEuS_" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8K" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8L" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8M" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6wXJlaqEuSL">
@@ -6701,6 +7195,12 @@
       </node>
       <node concept="l2Vlx" id="6wXJlaqEuTB" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8N" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8O" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8P" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6wXJlasYHkG">
     <property role="TrG5h" value="SysMLv2InitialNodeMember_Editor" />
@@ -6727,6 +7227,12 @@
         <ref role="1k5W1q" to="1ks0:hFDgi_W" resolve="Semicolon" />
       </node>
       <node concept="l2Vlx" id="6wXJlasYHkL" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8Q" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8R" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8S" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6wXJlasYHll">
@@ -6764,6 +7270,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="6wXJlasYHlq" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8T" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8U" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8V" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="6wXJlatG7m_">
@@ -6835,6 +7347,12 @@
       </node>
       <node concept="l2Vlx" id="6wXJlatG7mI" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8W" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq8X" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq8Y" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6wXJlatG7mM">
     <property role="TrG5h" value="SysMLv2GuardedTargetSuccession_Editor" />
@@ -6886,6 +7404,12 @@
       </node>
       <node concept="l2Vlx" id="6wXJlatG7mT" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq8Z" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq90" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq91" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6wXJlatG7nt">
     <property role="TrG5h" value="SysMLv2DefaultTargetSuccession_Editor" />
@@ -6904,6 +7428,12 @@
         <ref role="1k5W1q" to="1ks0:hFDgi_W" resolve="Semicolon" />
       </node>
       <node concept="l2Vlx" id="6wXJlatG7ny" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq92" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq93" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq94" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="7IB8hEly8nW">
@@ -6983,6 +7513,12 @@
       </node>
       <node concept="l2Vlx" id="7IB8hEly8oC" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq95" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq96" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq97" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="7IB8hEly8oO">
     <property role="3GE5qa" value="package" />
@@ -7004,6 +7540,12 @@
         <ref role="1k5W1q" to="1ks0:hFDgi_W" resolve="Semicolon" />
       </node>
       <node concept="l2Vlx" id="7IB8hEly8oU" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq98" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq99" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9a" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3$z5ynUowzt">
@@ -7068,6 +7610,12 @@
       </node>
       <node concept="l2Vlx" id="5Z2_GkSd$np" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9b" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9c" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9d" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="3$z5ynUoyFV">
     <property role="3GE5qa" value="behavior" />
@@ -7128,6 +7676,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="3$z5ynUoyGT" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9e" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9f" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9g" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3$z5ynUoyHl">
@@ -7209,6 +7763,12 @@
       </node>
       <node concept="l2Vlx" id="3$z5ynUoyIq" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9h" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9i" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9j" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="44nD5HpNsxf">
     <property role="3GE5qa" value="part.item" />
@@ -7278,6 +7838,12 @@
         </node>
       </node>
       <node concept="l2Vlx" id="44nD5HpNsxD" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9k" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9l" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9m" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="4K3gUKPg6AH">
@@ -7350,6 +7916,12 @@
         </node>
       </node>
       <node concept="l2Vlx" id="5PKUUe1PKrn" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9n" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9o" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9p" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="QOfrbaMy6">
@@ -12499,6 +13071,12 @@
         <ref role="1NtTu8" to="5rf1:3aEYHDlf4Ct" resolve="member" />
       </node>
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9q" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9r" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9s" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="PKFIW" id="1AFN7vYZa3p">
     <property role="TrG5h" value="ISysMLv2Usage_Direction" />
@@ -13848,6 +14426,12 @@
       </node>
       <node concept="l2Vlx" id="6HQ1eJ71ZZI" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9t" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9u" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9v" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="6HQ1eJ7202j">
     <property role="TrG5h" value="SysMLv2ConnectorEnd_Editor" />
@@ -14174,6 +14758,12 @@
         <ref role="PMmxG" node="7Sln6Hx$vFy" resolve="SysMLv2ReferenceUsage_Body" />
       </node>
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9w" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9x" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9y" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="3INDKC" id="5CIG3cz2jHi">
     <property role="TrG5h" value="ISysMLv2SupportSourceSuccession_ThenContribution" />
@@ -14366,6 +14956,12 @@
       </node>
       <node concept="l2Vlx" id="5yvYm035PZ3" role="2iSdaV" />
     </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9z" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9$" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9_" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
+    </node>
   </node>
   <node concept="24kQdi" id="5yvYm05bPHC">
     <property role="3GE5qa" value="base" />
@@ -14388,6 +14984,12 @@
         <ref role="PMmxG" node="2JnY6EKvy0n" resolve="SysMLv2BodiedUsage_Body" />
       </node>
       <node concept="l2Vlx" id="5yvYm05bPIi" role="2iSdaV" />
+    </node>
+    <node concept="3EZMnI" id="6ZoYoxyYq9A" role="6VMZX">
+      <node concept="2iRkQZ" id="6ZoYoxyYq9B" role="2iSdaV" />
+      <node concept="PMmxH" id="6ZoYoxyYq9C" role="3EZMnx">
+        <ref role="PMmxG" node="6ZoYoxwe2Ja" resolve="ISysmlv2ElementDocumentationEditorComponent" />
+      </node>
     </node>
   </node>
   <node concept="325Ffw" id="5ZAYj_44igy">
@@ -15534,6 +16136,11590 @@
           </node>
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxwe2Ja">
+    <property role="3GE5qa" value="base" />
+    <property role="TrG5h" value="ISysmlv2ElementDocumentationEditorComponent" />
+    <ref role="1XX52x" to="5rf1:7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    <node concept="3EZMnI" id="6ZoYoxwe2Je" role="2wV5jI">
+      <property role="S$Qs1" value="true" />
+      <property role="3EXrWe" value="true" />
+      <node concept="VPM3Z" id="6ZoYoxwe2Jf" role="3F10Kt" />
+      <node concept="2iRkQZ" id="6ZoYoxwe2Jg" role="2iSdaV" />
+      <node concept="3EZMnI" id="6ZoYoxwe2Jh" role="3EZMnx">
+        <node concept="l2Vlx" id="6ZoYoxwe2Ji" role="2iSdaV" />
+        <node concept="3F0ifn" id="6ZoYoxwe2Jj" role="3EZMnx">
+          <property role="3F0ifm" value="Grammar:" />
+        </node>
+        <node concept="PMmxH" id="6ZoYoxwe2JV" role="3EZMnx">
+          <ref role="PMmxG" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxwe2Jl" role="3EZMnx" />
+      <node concept="3F0ifn" id="6ZoYoxwe2Jm" role="3EZMnx">
+        <property role="3F0ifm" value="Basic example:" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxwe2Jn" role="3EZMnx">
+        <node concept="2iRfu4" id="6ZoYoxwe2Jo" role="2iSdaV" />
+        <node concept="3XFhqQ" id="6ZoYoxwe2Jp" role="3EZMnx" />
+        <node concept="3EZMnI" id="6ZoYoxwe2Jq" role="3EZMnx">
+          <node concept="VPM3Z" id="6ZoYoxwe2Jr" role="3F10Kt" />
+          <node concept="PMmxH" id="6ZoYoxwe2K6" role="3EZMnx">
+            <ref role="PMmxG" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+          </node>
+          <node concept="2iRkQZ" id="6ZoYoxwe2Jt" role="2iSdaV" />
+        </node>
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxwe2Jz" role="3EZMnx">
+        <property role="S$Qs1" value="true" />
+        <property role="3EXrWe" value="true" />
+        <node concept="VPM3Z" id="6ZoYoxwe2J$" role="3F10Kt" />
+        <node concept="3F0ifn" id="6ZoYoxwe2J_" role="3EZMnx">
+          <property role="3F0ifm" value="Complex example:" />
+        </node>
+        <node concept="3EZMnI" id="6ZoYoxwe2JA" role="3EZMnx">
+          <node concept="VPM3Z" id="6ZoYoxwe2JB" role="3F10Kt" />
+          <node concept="3XFhqQ" id="6ZoYoxwe2JC" role="3EZMnx" />
+          <node concept="3EZMnI" id="6ZoYoxwe2JD" role="3EZMnx">
+            <node concept="VPM3Z" id="6ZoYoxwe2JE" role="3F10Kt" />
+            <node concept="PMmxH" id="6ZoYoxwe2K7" role="3EZMnx">
+              <ref role="PMmxG" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+            </node>
+            <node concept="2iRkQZ" id="6ZoYoxwe2JG" role="2iSdaV" />
+          </node>
+          <node concept="2iRfu4" id="6ZoYoxwe2JH" role="2iSdaV" />
+        </node>
+        <node concept="2iRkQZ" id="6ZoYoxwe2JI" role="2iSdaV" />
+        <node concept="3EZMnI" id="6ZoYoxwe2JL" role="AHCbl">
+          <node concept="2iRfu4" id="6ZoYoxwe2JM" role="2iSdaV" />
+          <node concept="3F0ifn" id="6ZoYoxwe2JN" role="3EZMnx">
+            <property role="3F0ifm" value="Complex example:" />
+          </node>
+          <node concept="3F0ifn" id="6ZoYoxwe2JO" role="3EZMnx">
+            <property role="3F0ifm" value="..." />
+            <ref role="1k5W1q" to="tpco:3VARyd8XcQs" resolve="Comment" />
+          </node>
+        </node>
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxwe2JP" role="AHCbl">
+        <node concept="2iRfu4" id="6ZoYoxwe2JQ" role="2iSdaV" />
+        <node concept="3F0ifn" id="6ZoYoxwe2JR" role="3EZMnx">
+          <property role="3F0ifm" value="Documentation:" />
+        </node>
+        <node concept="3F0ifn" id="6ZoYoxwe2JS" role="3EZMnx">
+          <property role="3F0ifm" value="..." />
+          <ref role="1k5W1q" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxwe2JT">
+    <property role="3GE5qa" value="base" />
+    <property role="TrG5h" value="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    <ref role="1XX52x" to="5rf1:7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    <node concept="3F0ifn" id="6ZoYoxwe2JW" role="2wV5jI">
+      <property role="3F0ifm" value="TODO" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxwe2JY">
+    <property role="3GE5qa" value="base" />
+    <property role="TrG5h" value="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    <ref role="1XX52x" to="5rf1:7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    <node concept="3F0ifn" id="6ZoYoxwe2K0" role="2wV5jI">
+      <property role="3F0ifm" value="TODO" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxwe2K2">
+    <property role="3GE5qa" value="base" />
+    <property role="TrG5h" value="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    <ref role="1XX52x" to="5rf1:7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    <node concept="3F0ifn" id="6ZoYoxwe2K4" role="2wV5jI">
+      <property role="3F0ifm" value="TODO" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxxkeej">
+    <property role="TrG5h" value="SysMLv2PartDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="part" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxxkeek" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxxkeel" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkeem" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkeen" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkeeo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkeep" role="3EZMnx">
+          <property role="3F0ifm" value="part def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkeeq" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxxkeer" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyrhso" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyrhsp" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxxkees" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxxkeet">
+    <property role="TrG5h" value="SysMLv2PartDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxxkeeu" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxxkeev" role="3EZMnx">
+        <property role="3F0ifm" value="part def Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkeew" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkeex" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkeey" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkeez" role="3EZMnx">
+          <property role="3F0ifm" value="attribute mass : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkee$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkee_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkeeA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkeeB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkeeC" role="3EZMnx">
+          <property role="3F0ifm" value="part engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkeeD" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxxkeeE" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxxkeeF" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxxSdB7" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxxSdB8" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxxkeeG" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxxkeeH">
+    <property role="TrG5h" value="SysMLv2PartDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxxkeeI" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxxkeeJ" role="3EZMnx">
+        <property role="3F0ifm" value="abstract part def Vehicle :&gt; Machine {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkeeK" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkeeL" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkeeM" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkeeN" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* A road vehicle with an engine and four wheels. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkeeO" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkeeP" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkeeQ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkeeR" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkeeS" role="3EZMnx">
+          <property role="3F0ifm" value="attribute mass : ISQ::MassValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkeeT" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkeeU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkeeV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkeeW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkeeX" role="3EZMnx">
+          <property role="3F0ifm" value="part engine : Engine[1];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkeeY" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkeeZ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkef0" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkef1" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkef2" role="3EZMnx">
+          <property role="3F0ifm" value="part wheels : Wheel[4];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkef3" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkef4" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkef5" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkef6" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkef7" role="3EZMnx">
+          <property role="3F0ifm" value="port fuelIn : FuelPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkef8" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxxkef9" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxxkefa" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxxkefb" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxxkefc" role="3EZMnx">
+          <property role="3F0ifm" value="perform action drive : Drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxxkefd" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxxkefe" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxxkeff" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyrhsm" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyrhsn" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxxkefg" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlTp">
+    <property role="TrG5h" value="SysMLv2AttributeDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7JKstLNmmWw" resolve="SysMLv2AttributeDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlTq" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlTr" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlTs" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlTt" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlTu" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlTv" role="3EZMnx">
+          <property role="3F0ifm" value="attribute def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlTw" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlTx" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlTy" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlTz" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlT$" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlT_">
+    <property role="TrG5h" value="SysMLv2AttributeDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7JKstLNmmWw" resolve="SysMLv2AttributeDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlTA" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlTB" role="3EZMnx">
+        <property role="3F0ifm" value="attribute def Speed :&gt; ISQ::SpeedValue;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlTC" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlTD" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlTE" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlTF" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlTG">
+    <property role="TrG5h" value="SysMLv2AttributeDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7JKstLNmmWw" resolve="SysMLv2AttributeDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlTH" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlTI" role="3EZMnx">
+        <property role="3F0ifm" value="abstract attribute def Dimensions {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlTJ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlTK" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlTL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlTM" role="3EZMnx">
+          <property role="3F0ifm" value="attribute length : ISQ::LengthValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlTN" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlTO" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlTP" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlTQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlTR" role="3EZMnx">
+          <property role="3F0ifm" value="attribute width : ISQ::LengthValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlTS" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlTT" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlTU" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlTV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlTW" role="3EZMnx">
+          <property role="3F0ifm" value="attribute height : ISQ::LengthValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlTX" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlTY" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlTZ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlU0" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlU1" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlU2" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlU3">
+    <property role="TrG5h" value="SysMLv2EnumerationDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7PctyxXPFZp" resolve="SysMLv2EnumerationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlU4" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlU5" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlU6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlU7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlU8" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlU9" role="3EZMnx">
+          <property role="3F0ifm" value="enum def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlUa" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlUb" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlUc" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlUd" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlUe" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlUf">
+    <property role="TrG5h" value="SysMLv2EnumerationDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7PctyxXPFZp" resolve="SysMLv2EnumerationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlUg" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlUh" role="3EZMnx">
+        <property role="3F0ifm" value="enum def Color { red; green; blue; }" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlUi" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlUj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlUk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlUl" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlUm">
+    <property role="TrG5h" value="SysMLv2EnumerationDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7PctyxXPFZp" resolve="SysMLv2EnumerationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlUn" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlUo" role="3EZMnx">
+        <property role="3F0ifm" value="enum def GearPosition {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlUp" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlUq" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlUr" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlUs" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Positions of an automatic gear selector. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlUt" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlUu" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlUv" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlUw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlUx" role="3EZMnx">
+          <property role="3F0ifm" value="enum park;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlUy" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlUz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlU$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlU_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlUA" role="3EZMnx">
+          <property role="3F0ifm" value="enum reverse;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlUB" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlUC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlUD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlUE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlUF" role="3EZMnx">
+          <property role="3F0ifm" value="enum neutral;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlUG" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlUH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlUI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlUJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlUK" role="3EZMnx">
+          <property role="3F0ifm" value="enum drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlUL" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlUM" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlUN" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlUO" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlUP" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlUQ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlUR">
+    <property role="TrG5h" value="SysMLv2ItemDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:6coPuU36dCb" resolve="SysMLv2ItemDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlUS" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlUT" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlUU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlUV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlUW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlUX" role="3EZMnx">
+          <property role="3F0ifm" value="item def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlUY" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlUZ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlV0" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlV1" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlV2" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlV3">
+    <property role="TrG5h" value="SysMLv2ItemDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:6coPuU36dCb" resolve="SysMLv2ItemDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlV4" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlV5" role="3EZMnx">
+        <property role="3F0ifm" value="item def Fuel;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlV6" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlV7" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlV8" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlV9" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlVa">
+    <property role="TrG5h" value="SysMLv2ItemDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:6coPuU36dCb" resolve="SysMLv2ItemDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlVb" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlVc" role="3EZMnx">
+        <property role="3F0ifm" value="item def Fuel {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlVd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlVe" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlVf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlVg" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Fuel that flows from the tank to the engine. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlVh" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlVi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlVj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlVk" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlVl" role="3EZMnx">
+          <property role="3F0ifm" value="attribute fuelMass : ISQ::MassValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlVm" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlVn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlVo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlVp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlVq" role="3EZMnx">
+          <property role="3F0ifm" value="attribute temperature : ISQ::TemperatureValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlVr" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlVs" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlVt" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlVu" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlVv" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlVw" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlVx">
+    <property role="TrG5h" value="SysMLv2PortDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.port" />
+    <ref role="1XX52x" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlVy" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlVz" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlV$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlV_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlVA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlVB" role="3EZMnx">
+          <property role="3F0ifm" value="port def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlVC" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlVD" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlVE" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlVF" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlVG" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlVH">
+    <property role="TrG5h" value="SysMLv2PortDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.port" />
+    <ref role="1XX52x" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlVI" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlVJ" role="3EZMnx">
+        <property role="3F0ifm" value="port def FuelPort {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlVK" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlVL" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlVM" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlVN" role="3EZMnx">
+          <property role="3F0ifm" value="out item fuel : Fuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlVO" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlVP" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlVQ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlVR" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlVS" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlVT" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlVU">
+    <property role="TrG5h" value="SysMLv2PortDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.port" />
+    <ref role="1XX52x" to="5rf1:6coPuU2Tg1R" resolve="SysMLv2PortDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlVV" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlVW" role="3EZMnx">
+        <property role="3F0ifm" value="port def DrivePort {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlVX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlVY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlVZ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlW0" role="3EZMnx">
+          <property role="3F0ifm" value="in attribute torque : ISQ::TorqueValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlW1" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlW2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlW3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlW4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlW5" role="3EZMnx">
+          <property role="3F0ifm" value="out attribute speed : ISQ::AngularVelocityValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlW6" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlW7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlW8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlW9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlWa" role="3EZMnx">
+          <property role="3F0ifm" value="ref part shaft : Shaft;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlWb" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlWc" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlWd" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlWe" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlWf" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlWg" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlWh">
+    <property role="TrG5h" value="SysMLv2ConnectionDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlWi" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlWj" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlWk" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlWl" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlWm" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlWn" role="3EZMnx">
+          <property role="3F0ifm" value="connection def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlWo" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlWp" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlWq" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlWr" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlWs" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlWt">
+    <property role="TrG5h" value="SysMLv2ConnectionDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlWu" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlWv" role="3EZMnx">
+        <property role="3F0ifm" value="connection def FuelLine {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlWw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlWx" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlWy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlWz" role="3EZMnx">
+          <property role="3F0ifm" value="end part tank : FuelTank;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlW$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlW_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlWA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlWB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlWC" role="3EZMnx">
+          <property role="3F0ifm" value="end part engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlWD" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlWE" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlWF" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlWG" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlWH" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlWI" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlWJ">
+    <property role="TrG5h" value="SysMLv2ConnectionDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlWK" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlWL" role="3EZMnx">
+        <property role="3F0ifm" value="connection def FuelLine :&gt; Connections::BinaryConnection {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlWM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlWN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlWO" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlWP" role="3EZMnx">
+          <property role="3F0ifm" value="end part tank : FuelTank;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlWQ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlWR" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlWS" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlWT" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlWU" role="3EZMnx">
+          <property role="3F0ifm" value="end part engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlWV" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlWW" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlWX" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlWY" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlWZ" role="3EZMnx">
+          <property role="3F0ifm" value="attribute length : ISQ::LengthValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlX0" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlX1" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlX2" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlX3" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlX4" role="3EZMnx">
+          <property role="3F0ifm" value="flow of Fuel from tank.fuelOut to engine.fuelIn;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlX5" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlX6" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlX7" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlX8" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlX9" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlXa" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlXb">
+    <property role="TrG5h" value="SysMLv2InterfaceDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:3MUZSeG2mDd" resolve="SysMLv2InterfaceDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlXc" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlXd" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlXe" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlXf" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlXg" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlXh" role="3EZMnx">
+          <property role="3F0ifm" value="interface def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlXi" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlXj" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlXk" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlXl" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlXm" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlXn">
+    <property role="TrG5h" value="SysMLv2InterfaceDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:3MUZSeG2mDd" resolve="SysMLv2InterfaceDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlXo" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlXp" role="3EZMnx">
+        <property role="3F0ifm" value="interface def FuelInterface {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlXq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlXr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlXs" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlXt" role="3EZMnx">
+          <property role="3F0ifm" value="end supplierPort : FuelPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlXu" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlXv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlXw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlXx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlXy" role="3EZMnx">
+          <property role="3F0ifm" value="end consumerPort : ~FuelPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlXz" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlX$" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlX_" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlXA" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlXB" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlXC" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlXD">
+    <property role="TrG5h" value="SysMLv2InterfaceDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:3MUZSeG2mDd" resolve="SysMLv2InterfaceDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlXE" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlXF" role="3EZMnx">
+        <property role="3F0ifm" value="interface def FuelInterface {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlXG" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlXH" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlXI" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlXJ" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Fuel supply between tank and engine. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlXK" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlXL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlXM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlXN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlXO" role="3EZMnx">
+          <property role="3F0ifm" value="end supplierPort : FuelPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlXP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlXQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlXR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlXS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlXT" role="3EZMnx">
+          <property role="3F0ifm" value="end consumerPort : ~FuelPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlXU" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlXV" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlXW" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlXX" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlXY" role="3EZMnx">
+          <property role="3F0ifm" value="flow supplierPort.fuel to consumerPort.fuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlXZ" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlY0" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlY1" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlY2" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlY3" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlY4" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlY5">
+    <property role="TrG5h" value="SysMLv2AllocationDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc516" resolve="SysMLv2AllocationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlY6" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlY7" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlY8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlY9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlYa" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlYb" role="3EZMnx">
+          <property role="3F0ifm" value="allocation def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlYc" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlYd" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlYe" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlYf" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlYg" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlYh">
+    <property role="TrG5h" value="SysMLv2AllocationDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc516" resolve="SysMLv2AllocationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlYi" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlYj" role="3EZMnx">
+        <property role="3F0ifm" value="allocation def LogicalToPhysical;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlYk" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlYl" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlYm" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlYn" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlYo">
+    <property role="TrG5h" value="SysMLv2AllocationDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc516" resolve="SysMLv2AllocationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlYp" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlYq" role="3EZMnx">
+        <property role="3F0ifm" value="allocation def LogicalToPhysical {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlYr" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlYs" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlYt" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlYu" role="3EZMnx">
+          <property role="3F0ifm" value="end logical : LogicalComponent;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlYv" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlYw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlYx" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlYy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlYz" role="3EZMnx">
+          <property role="3F0ifm" value="end physical : PhysicalComponent;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlY$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlY_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlYA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlYB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlYC" role="3EZMnx">
+          <property role="3F0ifm" value="allocate logical.function to physical.ecu;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlYD" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlYE" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlYF" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlYG" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlYH" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlYI" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlYJ">
+    <property role="TrG5h" value="SysMLv2FlowDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3MUZSeHmu9H" resolve="SysMLv2FlowDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlYK" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlYL" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlYM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlYN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlYO" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlYP" role="3EZMnx">
+          <property role="3F0ifm" value="flow def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlYQ" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlYR" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlYS" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlYT" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlYU" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlYV">
+    <property role="TrG5h" value="SysMLv2FlowDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3MUZSeHmu9H" resolve="SysMLv2FlowDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlYW" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlYX" role="3EZMnx">
+        <property role="3F0ifm" value="flow def FuelFlow;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlYY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlYZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlZ0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlZ1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlZ2">
+    <property role="TrG5h" value="SysMLv2FlowDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3MUZSeHmu9H" resolve="SysMLv2FlowDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlZ3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlZ4" role="3EZMnx">
+        <property role="3F0ifm" value="flow def FuelFlow {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZ5" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlZ6" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlZ7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlZ8" role="3EZMnx">
+          <property role="3F0ifm" value="end item source;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlZ9" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZa" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlZb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlZc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlZd" role="3EZMnx">
+          <property role="3F0ifm" value="end item target;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlZe" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZf" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlZg" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlZh" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlZi" role="3EZMnx">
+          <property role="3F0ifm" value="attribute flowRate : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlZj" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlZk" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlZl" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlZm" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlZn" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlZo" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlZp">
+    <property role="TrG5h" value="SysMLv2PlainActionDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZL" resolve="SysMLv2PlainActionDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlZq" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlZr" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZs" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlZt" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlZu" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlZv" role="3EZMnx">
+          <property role="3F0ifm" value="action def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlZw" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlZx" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlZy" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlZz" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlZ$" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlZ_">
+    <property role="TrG5h" value="SysMLv2PlainActionDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZL" resolve="SysMLv2PlainActionDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlZA" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlZB" role="3EZMnx">
+        <property role="3F0ifm" value="action def Drive {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlZD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlZE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlZF" role="3EZMnx">
+          <property role="3F0ifm" value="in speed : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlZG" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYlZH" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYlZI" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYlZJ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYlZK" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYlZL" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYlZM">
+    <property role="TrG5h" value="SysMLv2PlainActionDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZL" resolve="SysMLv2PlainActionDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYlZN" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYlZO" role="3EZMnx">
+        <property role="3F0ifm" value="action def ProvidePower {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZP" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlZQ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlZR" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlZS" role="3EZMnx">
+          <property role="3F0ifm" value="in fuelCmd : FuelCmd;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlZT" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYlZV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYlZW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYlZX" role="3EZMnx">
+          <property role="3F0ifm" value="out wheelTorque : Torque;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYlZY" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYlZZ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm00" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm01" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm02" role="3EZMnx">
+          <property role="3F0ifm" value="action generateTorque : GenerateTorque;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm03" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm04" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm05" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm06" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm07" role="3EZMnx">
+          <property role="3F0ifm" value="action distributeTorque : DistributeTorque;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm08" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm09" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm0a" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm0b" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm0c" role="3EZMnx">
+          <property role="3F0ifm" value="first generateTorque then distributeTorque;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm0d" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm0e" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm0f" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm0g" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm0h" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm0i" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm0j">
+    <property role="TrG5h" value="SysMLv2StateDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZR" resolve="SysMLv2StateDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm0k" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm0l" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm0m" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm0n" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm0o" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm0p" role="3EZMnx">
+          <property role="3F0ifm" value="state def [&lt;shortName&gt;] name [:&gt; Super, ...] [parallel] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm0q" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm0r" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm0s" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm0t" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm0u" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm0v">
+    <property role="TrG5h" value="SysMLv2StateDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZR" resolve="SysMLv2StateDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm0w" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm0x" role="3EZMnx">
+        <property role="3F0ifm" value="state def EngineStates {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm0y" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm0z" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm0$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm0_" role="3EZMnx">
+          <property role="3F0ifm" value="entry; then off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm0A" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm0B" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm0C" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm0D" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm0E" role="3EZMnx">
+          <property role="3F0ifm" value="state off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm0F" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm0G" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm0H" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm0I" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm0J" role="3EZMnx">
+          <property role="3F0ifm" value="state on;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm0K" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm0L" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm0M" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm0N" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm0O" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm0P" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm0Q">
+    <property role="TrG5h" value="SysMLv2StateDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZR" resolve="SysMLv2StateDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm0R" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm0S" role="3EZMnx">
+        <property role="3F0ifm" value="state def EngineStates {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm0T" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm0U" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm0V" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm0W" role="3EZMnx">
+          <property role="3F0ifm" value="in attribute ignition : Boolean;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm0X" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm0Y" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm0Z" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm10" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm11" role="3EZMnx">
+          <property role="3F0ifm" value="entry; then off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm12" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm13" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm14" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm15" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm16" role="3EZMnx">
+          <property role="3F0ifm" value="state off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm17" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm18" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm19" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm1a" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm1b" role="3EZMnx">
+          <property role="3F0ifm" value="state on {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm1c" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm1d" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm1e" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm1f" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm1g" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm1h" role="3EZMnx">
+          <property role="3F0ifm" value="entry action warmUp;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm1i" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm1j" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm1k" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm1l" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm1m" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm1n" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm1o" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm1p" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm1q" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm1r" role="3EZMnx">
+          <property role="3F0ifm" value="transition first off accept StartSignal if ignition then on;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm1s" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm1t" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm1u" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm1v" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm1w" role="3EZMnx">
+          <property role="3F0ifm" value="transition first on accept StopSignal then off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm1x" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm1y" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm1z" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm1$" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm1_" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm1A" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm34">
+    <property role="TrG5h" value="SysMLv2CalculationDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="calc" />
+    <ref role="1XX52x" to="5rf1:5wFVtxsPPNy" resolve="SysMLv2CalculationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm35" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm36" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm37" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm38" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm39" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3a" role="3EZMnx">
+          <property role="3F0ifm" value="calc def [&lt;shortName&gt;] name [:&gt; Super, ...] { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3b" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm3c" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm3d" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm3e" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm3f" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm3g">
+    <property role="TrG5h" value="SysMLv2CalculationDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="calc" />
+    <ref role="1XX52x" to="5rf1:5wFVtxsPPNy" resolve="SysMLv2CalculationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm3h" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm3i" role="3EZMnx">
+        <property role="3F0ifm" value="calc def Power {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm3j" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm3k" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm3l" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3m" role="3EZMnx">
+          <property role="3F0ifm" value="in force : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3n" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm3o" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm3p" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm3q" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3r" role="3EZMnx">
+          <property role="3F0ifm" value="in speed : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3s" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm3t" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm3u" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm3v" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3w" role="3EZMnx">
+          <property role="3F0ifm" value="return power : Real = force * speed;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3x" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm3y" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm3z" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm3$" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm3_" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm3A" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm3B">
+    <property role="TrG5h" value="SysMLv2CalculationDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="calc" />
+    <ref role="1XX52x" to="5rf1:5wFVtxsPPNy" resolve="SysMLv2CalculationDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm3C" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm3D" role="3EZMnx">
+        <property role="3F0ifm" value="calc def StoppingDistance {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm3E" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm3F" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm3G" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3H" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Distance needed to stop from a given speed. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3I" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm3J" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm3K" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm3L" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3M" role="3EZMnx">
+          <property role="3F0ifm" value="in speed : ISQ::SpeedValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3N" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm3O" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm3P" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm3Q" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3R" role="3EZMnx">
+          <property role="3F0ifm" value="in deceleration : ISQ::AccelerationValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3S" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm3T" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm3U" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm3V" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm3W" role="3EZMnx">
+          <property role="3F0ifm" value="return distance : ISQ::LengthValue = speed ** 2 / (2 * deceleration);" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm3X" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm3Y" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm3Z" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm40" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm41" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm42" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm43">
+    <property role="TrG5h" value="SysMLv2ConstraintDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm44" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm45" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm46" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm47" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm48" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm49" role="3EZMnx">
+          <property role="3F0ifm" value="constraint def [&lt;shortName&gt;] name [:&gt; Super, ...] { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm4a" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm4b" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm4c" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm4d" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm4e" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm4f">
+    <property role="TrG5h" value="SysMLv2ConstraintDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm4g" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm4h" role="3EZMnx">
+        <property role="3F0ifm" value="constraint def MassLimit {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm4i" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm4j" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm4k" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm4l" role="3EZMnx">
+          <property role="3F0ifm" value="in mass : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm4m" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm4n" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm4o" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm4p" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm4q" role="3EZMnx">
+          <property role="3F0ifm" value="mass &lt;= 2000.0" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm4r" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm4s" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm4t" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm4u" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm4v" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm4w" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm4x">
+    <property role="TrG5h" value="SysMLv2ConstraintDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm4y" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm4z" role="3EZMnx">
+        <property role="3F0ifm" value="constraint def MassBudget {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm4$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm4_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm4A" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm4B" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* The parts together must not exceed the mass limit. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm4C" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm4D" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm4E" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm4F" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm4G" role="3EZMnx">
+          <property role="3F0ifm" value="in partMasses : ISQ::MassValue[0..*];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm4H" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm4I" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm4J" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm4K" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm4L" role="3EZMnx">
+          <property role="3F0ifm" value="in massLimit : ISQ::MassValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm4M" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm4N" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm4O" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm4P" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm4Q" role="3EZMnx">
+          <property role="3F0ifm" value="sum(partMasses) &lt;= massLimit" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm4R" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm4S" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm4T" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm4U" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm4V" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm4W" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm4X">
+    <property role="TrG5h" value="SysMLv2RequirementDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc503" resolve="SysMLv2RequirementDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm4Y" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm4Z" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm50" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm51" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm52" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm53" role="3EZMnx">
+          <property role="3F0ifm" value="requirement def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm54" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm55" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm56" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm57" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm58" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm59">
+    <property role="TrG5h" value="SysMLv2RequirementDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc503" resolve="SysMLv2RequirementDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm5a" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm5b" role="3EZMnx">
+        <property role="3F0ifm" value="requirement def MassRequirement {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm5c" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm5d" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm5e" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm5f" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* The vehicle mass shall not exceed 2000 kg. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm5g" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm5h" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm5i" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm5j" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm5k" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm5l" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm5m">
+    <property role="TrG5h" value="SysMLv2RequirementDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc503" resolve="SysMLv2RequirementDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm5n" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm5o" role="3EZMnx">
+        <property role="3F0ifm" value="requirement def &lt;'R1'&gt; MassRequirement {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm5p" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm5q" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm5r" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm5s" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* The actual mass shall be at most the required mass. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm5t" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm5u" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm5v" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm5w" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm5x" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm5y" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm5z" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm5$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm5_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm5A" role="3EZMnx">
+          <property role="3F0ifm" value="attribute massActual : ISQ::MassValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm5B" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm5C" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm5D" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm5E" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm5F" role="3EZMnx">
+          <property role="3F0ifm" value="attribute massRequired : ISQ::MassValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm5G" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm5H" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm5I" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm5J" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm5K" role="3EZMnx">
+          <property role="3F0ifm" value="require constraint { massActual &lt;= massRequired }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm5L" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm5M" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm5N" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm5O" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm5P" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm5Q" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm5R">
+    <property role="TrG5h" value="SysMLv2ConcernDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc509" resolve="SysMLv2ConcernDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm5S" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm5T" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm5U" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm5V" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm5W" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm5X" role="3EZMnx">
+          <property role="3F0ifm" value="concern def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm5Y" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm5Z" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm60" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm61" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm62" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm63">
+    <property role="TrG5h" value="SysMLv2ConcernDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc509" resolve="SysMLv2ConcernDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm64" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm65" role="3EZMnx">
+        <property role="3F0ifm" value="concern def Safety;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm66" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm67" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm68" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm69" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm6a">
+    <property role="TrG5h" value="SysMLv2ConcernDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc509" resolve="SysMLv2ConcernDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm6b" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm6c" role="3EZMnx">
+        <property role="3F0ifm" value="concern def Safety {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm6d" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm6e" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm6f" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm6g" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* The system must not harm its occupants. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm6h" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm6i" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm6j" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm6k" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm6l" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm6m" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm6n" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm6o" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm6p" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm6q" role="3EZMnx">
+          <property role="3F0ifm" value="stakeholder driver : Driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm6r" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm6s" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm6t" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm6u" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm6v" role="3EZMnx">
+          <property role="3F0ifm" value="stakeholder regulator : Regulator;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm6w" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm6x" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm6y" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm6z" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm6$" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm6_" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm6A">
+    <property role="TrG5h" value="SysMLv2CaseDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm6B" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm6C" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm6D" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm6E" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm6F" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm6G" role="3EZMnx">
+          <property role="3F0ifm" value="case def [&lt;shortName&gt;] name [:&gt; Super, ...] { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm6H" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm6I" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm6J" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm6K" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm6L" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm6M">
+    <property role="TrG5h" value="SysMLv2CaseDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm6N" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm6O" role="3EZMnx">
+        <property role="3F0ifm" value="case def CheckBrakes {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm6P" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm6Q" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm6R" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm6S" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm6T" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm6U" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm6V" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm6W" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm6X" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm6Y" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm6Z">
+    <property role="TrG5h" value="SysMLv2CaseDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm70" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm71" role="3EZMnx">
+        <property role="3F0ifm" value="case def CheckBrakes {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm72" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm73" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm74" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm75" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm76" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm77" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm78" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm79" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm7a" role="3EZMnx">
+          <property role="3F0ifm" value="objective {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm7b" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm7c" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm7d" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm7e" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm7f" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm7g" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Show that the brakes stop the vehicle. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm7h" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm7i" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm7j" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm7k" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm7l" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm7m" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm7n" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm7o" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm7p" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm7q" role="3EZMnx">
+          <property role="3F0ifm" value="action brake;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm7r" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm7s" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm7t" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm7u" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm7v" role="3EZMnx">
+          <property role="3F0ifm" value="return result : Boolean;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm7w" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm7x" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm7y" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm7z" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm7$" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm7_" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm7A">
+    <property role="TrG5h" value="SysMLv2AnalysisCaseDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50y" resolve="SysMLv2AnalysisCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm7B" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm7C" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm7D" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm7E" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm7F" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm7G" role="3EZMnx">
+          <property role="3F0ifm" value="analysis def [&lt;shortName&gt;] name [:&gt; Super, ...] { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm7H" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm7I" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm7J" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm7K" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm7L" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm7M">
+    <property role="TrG5h" value="SysMLv2AnalysisCaseDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50y" resolve="SysMLv2AnalysisCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm7N" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm7O" role="3EZMnx">
+        <property role="3F0ifm" value="analysis def FuelEconomy {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm7P" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm7Q" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm7R" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm7S" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm7T" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm7U" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm7V" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm7W" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm7X" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm7Y" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm7Z">
+    <property role="TrG5h" value="SysMLv2AnalysisCaseDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50y" resolve="SysMLv2AnalysisCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm80" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm81" role="3EZMnx">
+        <property role="3F0ifm" value="analysis def FuelEconomyAnalysis {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm82" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm83" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm84" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm85" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm86" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm87" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm88" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm89" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm8a" role="3EZMnx">
+          <property role="3F0ifm" value="objective {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm8b" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm8c" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm8d" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm8e" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm8f" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm8g" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Estimate the fuel consumption on a drive cycle. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm8h" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm8i" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm8j" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm8k" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm8l" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm8m" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm8n" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm8o" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm8p" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm8q" role="3EZMnx">
+          <property role="3F0ifm" value="in attribute cycle : DriveCycle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm8r" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm8s" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm8t" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm8u" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm8v" role="3EZMnx">
+          <property role="3F0ifm" value="return attribute consumption : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm8w" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm8x" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm8y" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm8z" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm8$" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm8_" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm8A">
+    <property role="TrG5h" value="SysMLv2VerificationCaseDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50C" resolve="SysMLv2VerificationCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm8B" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm8C" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm8D" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm8E" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm8F" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm8G" role="3EZMnx">
+          <property role="3F0ifm" value="verification def [&lt;shortName&gt;] name [:&gt; Super, ...] { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm8H" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm8I" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm8J" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm8K" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm8L" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm8M">
+    <property role="TrG5h" value="SysMLv2VerificationCaseDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50C" resolve="SysMLv2VerificationCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm8N" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm8O" role="3EZMnx">
+        <property role="3F0ifm" value="verification def MassTest {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm8P" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm8Q" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm8R" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm8S" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm8T" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm8U" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm8V" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm8W" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm8X" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm8Y" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm8Z">
+    <property role="TrG5h" value="SysMLv2VerificationCaseDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50C" resolve="SysMLv2VerificationCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm90" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm91" role="3EZMnx">
+        <property role="3F0ifm" value="verification def MassTest {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm92" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm93" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm94" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm95" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm96" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm97" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm98" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm99" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm9a" role="3EZMnx">
+          <property role="3F0ifm" value="objective {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm9b" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm9c" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm9d" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm9e" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm9f" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm9g" role="3EZMnx">
+          <property role="3F0ifm" value="verify requirement massRequirement : MassRequirement;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm9h" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm9i" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm9j" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm9k" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm9l" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm9m" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm9n" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm9o" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm9p" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm9q" role="3EZMnx">
+          <property role="3F0ifm" value="action weigh;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm9r" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm9s" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm9t" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm9u" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm9v" role="3EZMnx">
+          <property role="3F0ifm" value="return verdict : VerdictKind;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm9w" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm9x" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm9y" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm9z" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm9$" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm9_" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm9A">
+    <property role="TrG5h" value="SysMLv2UseCaseDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50I" resolve="SysMLv2UseCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm9B" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm9C" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm9D" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm9E" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm9F" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm9G" role="3EZMnx">
+          <property role="3F0ifm" value="use case def [&lt;shortName&gt;] name [:&gt; Super, ...] { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm9H" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm9I" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm9J" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm9K" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm9L" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm9M">
+    <property role="TrG5h" value="SysMLv2UseCaseDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50I" resolve="SysMLv2UseCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYm9N" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm9O" role="3EZMnx">
+        <property role="3F0ifm" value="use case def TransportPassenger {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm9P" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm9Q" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm9R" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm9S" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm9T" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm9U" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm9V" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm9W" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm9X" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm9Y" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm9Z">
+    <property role="TrG5h" value="SysMLv2UseCaseDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50I" resolve="SysMLv2UseCaseDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYma0" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYma1" role="3EZMnx">
+        <property role="3F0ifm" value="use case def TransportPassenger {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYma2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYma3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYma4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYma5" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYma6" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYma7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYma8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYma9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmaa" role="3EZMnx">
+          <property role="3F0ifm" value="actor driver : Driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmab" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmac" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmad" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmae" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmaf" role="3EZMnx">
+          <property role="3F0ifm" value="actor passenger : Person;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmag" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmah" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmai" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmaj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmak" role="3EZMnx">
+          <property role="3F0ifm" value="objective {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmal" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmam" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYman" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmao" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmap" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmaq" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Bring the passenger to the destination. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmar" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmas" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmat" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmau" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmav" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmaw" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmax" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmay" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmaz" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYma$" role="3EZMnx">
+          <property role="3F0ifm" value="include use case enterVehicle : EnterVehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYma_" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmaA" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmaB" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmaC" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmaD" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmaE" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmaF">
+    <property role="TrG5h" value="SysMLv2ViewDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50O" resolve="SysMLv2ViewDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmaG" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmaH" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmaI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmaJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmaK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmaL" role="3EZMnx">
+          <property role="3F0ifm" value="view def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmaM" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmaN" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmaO" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmaP" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmaQ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmaR">
+    <property role="TrG5h" value="SysMLv2ViewDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50O" resolve="SysMLv2ViewDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmaS" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmaT" role="3EZMnx">
+        <property role="3F0ifm" value="view def PartsTree;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmaU" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmaV" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmaW" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmaX" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmaY">
+    <property role="TrG5h" value="SysMLv2ViewDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50O" resolve="SysMLv2ViewDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmaZ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmb0" role="3EZMnx">
+        <property role="3F0ifm" value="view def PartsTreeView {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmb1" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmb2" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmb3" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmb4" role="3EZMnx">
+          <property role="3F0ifm" value="satisfy requirement structureViewpoint : StructureViewpoint;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmb5" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmb6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmb7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmb8" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmb9" role="3EZMnx">
+          <property role="3F0ifm" value="filter @SysML::PartUsage;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmba" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmbb" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmbc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmbd" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmbe" role="3EZMnx">
+          <property role="3F0ifm" value="render asTreeDiagram;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmbf" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmbg" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmbh" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmbi" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmbj" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmbk" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmbl">
+    <property role="TrG5h" value="SysMLv2ViewpointDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50U" resolve="SysMLv2ViewpointDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmbm" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmbn" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmbo" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmbp" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmbq" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmbr" role="3EZMnx">
+          <property role="3F0ifm" value="viewpoint def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmbs" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmbt" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmbu" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmbv" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmbw" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmbx">
+    <property role="TrG5h" value="SysMLv2ViewpointDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50U" resolve="SysMLv2ViewpointDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmby" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmbz" role="3EZMnx">
+        <property role="3F0ifm" value="viewpoint def StructureViewpoint;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmb$" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmb_" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmbA" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmbB" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmbC">
+    <property role="TrG5h" value="SysMLv2ViewpointDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc50U" resolve="SysMLv2ViewpointDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmbD" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmbE" role="3EZMnx">
+        <property role="3F0ifm" value="viewpoint def StructureViewpoint {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmbF" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmbG" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmbH" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmbI" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Show how the system is decomposed into parts. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmbJ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmbK" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmbL" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmbM" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmbN" role="3EZMnx">
+          <property role="3F0ifm" value="subject system : System;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmbO" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmbP" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmbQ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmbR" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmbS" role="3EZMnx">
+          <property role="3F0ifm" value="frame concern decomposition : Decomposition;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmbT" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmbU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmbV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmbW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmbX" role="3EZMnx">
+          <property role="3F0ifm" value="stakeholder architect : Architect;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmbY" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmbZ" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmc0" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmc1" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmc2" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmc3" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmc7">
+    <property role="TrG5h" value="SysMLv2RenderingDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc510" resolve="SysMLv2RenderingDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmc8" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmc9" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmca" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmcb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmcc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmcd" role="3EZMnx">
+          <property role="3F0ifm" value="rendering def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmce" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmcf" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmcg" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmch" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmci" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmcj">
+    <property role="TrG5h" value="SysMLv2RenderingDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc510" resolve="SysMLv2RenderingDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmck" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmcl" role="3EZMnx">
+        <property role="3F0ifm" value="rendering def TreeDiagram;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmcm" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmcn" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmco" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmcp" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmcq">
+    <property role="TrG5h" value="SysMLv2RenderingDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="definitions" />
+    <ref role="1XX52x" to="5rf1:5wFVtxuc510" resolve="SysMLv2RenderingDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmcr" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmcs" role="3EZMnx">
+        <property role="3F0ifm" value="rendering def TreeDiagram :&gt; Views::TreeDiagram {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmct" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmcu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmcv" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmcw" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Renders the exposed parts as a tree. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmcx" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmcy" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmcz" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmc$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmc_" role="3EZMnx">
+          <property role="3F0ifm" value="attribute layout : String = &quot;top-down&quot;;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmcA" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmcB" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmcC" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmcD" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmcE" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmcF" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmcG">
+    <property role="TrG5h" value="SysMLv2MetadataDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NNehb" resolve="SysMLv2MetadataDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmcH" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmcI" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmcJ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmcK" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmcL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmcM" role="3EZMnx">
+          <property role="3F0ifm" value="metadata def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmcN" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmcO" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmcP" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmcQ" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmcR" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmcS">
+    <property role="TrG5h" value="SysMLv2MetadataDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NNehb" resolve="SysMLv2MetadataDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmcT" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmcU" role="3EZMnx">
+        <property role="3F0ifm" value="metadata def Approved;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmcV" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmcW" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmcX" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmcY" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmcZ">
+    <property role="TrG5h" value="SysMLv2MetadataDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NNehb" resolve="SysMLv2MetadataDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmd0" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmd1" role="3EZMnx">
+        <property role="3F0ifm" value="metadata def SecurityClassification {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmd2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmd3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmd4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmd5" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Marks elements with their security level. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmd6" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmd7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmd8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmd9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmda" role="3EZMnx">
+          <property role="3F0ifm" value="attribute level : String;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmdb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmdc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmdd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmde" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmdf" role="3EZMnx">
+          <property role="3F0ifm" value="attribute owner : String;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmdg" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmdh" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmdi" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmdj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmdk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmdl" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmdm">
+    <property role="TrG5h" value="SysMLv2PlainOccurrenceDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:44nD5HpkMsg" resolve="SysMLv2PlainOccurrenceDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmdn" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmdo" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [individual] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmdp" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmdq" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmdr" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmds" role="3EZMnx">
+          <property role="3F0ifm" value="occurrence def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmdt" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmdu" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmdv" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmdw" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmdx" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmdy">
+    <property role="TrG5h" value="SysMLv2PlainOccurrenceDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:44nD5HpkMsg" resolve="SysMLv2PlainOccurrenceDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmdz" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmd$" role="3EZMnx">
+        <property role="3F0ifm" value="occurrence def Journey;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmd_" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmdA" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmdB" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmdC" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmdD">
+    <property role="TrG5h" value="SysMLv2PlainOccurrenceDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:44nD5HpkMsg" resolve="SysMLv2PlainOccurrenceDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmdE" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmdF" role="3EZMnx">
+        <property role="3F0ifm" value="occurrence def Journey {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmdG" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmdH" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmdI" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmdJ" role="3EZMnx">
+          <property role="3F0ifm" value="attribute distance : ISQ::LengthValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmdK" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmdL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmdM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmdN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmdO" role="3EZMnx">
+          <property role="3F0ifm" value="ref part vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmdP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmdQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmdR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmdS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmdT" role="3EZMnx">
+          <property role="3F0ifm" value="snapshot departure;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmdU" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmdV" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmdW" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmdX" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmdY" role="3EZMnx">
+          <property role="3F0ifm" value="snapshot arrival;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmdZ" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYme0" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYme1" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYme2" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYme3" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYme4" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYme5">
+    <property role="TrG5h" value="SysMLv2PlainDefinition_DocumentationGrammar" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1XX52x" to="5rf1:5yvYm02vWQm" resolve="SysMLv2PlainDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYme6" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYme7" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [abstract|variation] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYme8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYme9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmea" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmeb" role="3EZMnx">
+          <property role="3F0ifm" value="def [&lt;shortName&gt;] name [:&gt; Super, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmec" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmed" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmee" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmef" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmeg" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmeh">
+    <property role="TrG5h" value="SysMLv2PlainDefinition_DocumentationBasicExample" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1XX52x" to="5rf1:5yvYm02vWQm" resolve="SysMLv2PlainDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmei" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmej" role="3EZMnx">
+        <property role="3F0ifm" value="def Thing;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmek" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmel" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmem" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmen" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmeo">
+    <property role="TrG5h" value="SysMLv2PlainDefinition_DocumentationComplexExample" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1XX52x" to="5rf1:5yvYm02vWQm" resolve="SysMLv2PlainDefinition" />
+    <node concept="3EZMnI" id="6ZoYoxyYmep" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmeq" role="3EZMnx">
+        <property role="3F0ifm" value="abstract def Thing :&gt; Base::Anything {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmer" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmes" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmet" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmeu" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* A definition without a kind keyword. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmev" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmew" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmex" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmey" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmez" role="3EZMnx">
+          <property role="3F0ifm" value="attribute id : String;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYme$" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYme_" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmeA" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmeB" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmeC" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmeD" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmeE">
+    <property role="TrG5h" value="SysMLv2PartUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="part" />
+    <ref role="1XX52x" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmeF" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmeG" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmeH" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmeI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmeJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmeK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmeL" role="3EZMnx">
+          <property role="3F0ifm" value="part [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmeM" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmeN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmeO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmeP" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmeQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmeR" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmeS" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmeT" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmeU" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmeV" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmeW" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmeX">
+    <property role="TrG5h" value="SysMLv2PartUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part" />
+    <ref role="1XX52x" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmeY" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmeZ" role="3EZMnx">
+        <property role="3F0ifm" value="part engine : Engine;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmf0" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmf1" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmf2" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmf3" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmf4">
+    <property role="TrG5h" value="SysMLv2PartUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part" />
+    <ref role="1XX52x" to="5rf1:7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmf5" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmf6" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle : Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmf7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmf8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmf9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmfa" role="3EZMnx">
+          <property role="3F0ifm" value="part engine : Engine[1];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmfb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmfc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmfd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmfe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmff" role="3EZMnx">
+          <property role="3F0ifm" value="part wheels : Wheel[4] ordered;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmfg" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmfh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmfi" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmfj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmfk" role="3EZMnx">
+          <property role="3F0ifm" value="part frontWheel :&gt; wheels;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmfl" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmfm" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmfn" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmfo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmfp" role="3EZMnx">
+          <property role="3F0ifm" value="attribute :&gt;&gt; mass = 1500 [kg];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmfq" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmfr" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmfs" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmft" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmfu" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmfv" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmfw">
+    <property role="TrG5h" value="SysMLv2AttributeUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmfx" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmfy" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmfz" role="3EZMnx">
+        <property role="3F0ifm" value="[#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmf$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmf_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmfA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmfB" role="3EZMnx">
+          <property role="3F0ifm" value="attribute [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmfC" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmfD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmfE" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmfF" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmfG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmfH" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmfI" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmfJ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmfK" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmfL" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmfM" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmfN">
+    <property role="TrG5h" value="SysMLv2AttributeUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmfO" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmfP" role="3EZMnx">
+        <property role="3F0ifm" value="attribute mass : ISQ::MassValue;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmfQ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmfR" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmfS" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmfT" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmfU">
+    <property role="TrG5h" value="SysMLv2AttributeUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmfV" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmfW" role="3EZMnx">
+        <property role="3F0ifm" value="part def Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmfX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmfY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmfZ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmg0" role="3EZMnx">
+          <property role="3F0ifm" value="attribute mass : ISQ::MassValue = 1500 [kg];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmg1" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmg2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmg3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmg4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmg5" role="3EZMnx">
+          <property role="3F0ifm" value="attribute maxSpeed : ISQ::SpeedValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmg6" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmg7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmg8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmg9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmga" role="3EZMnx">
+          <property role="3F0ifm" value="derived attribute power : ISQ::PowerValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmgb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmgc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmgd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmge" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmgf" role="3EZMnx">
+          <property role="3F0ifm" value="constant attribute wheelCount : Integer = 4;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmgg" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmgh" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmgi" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmgj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmgk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmgl" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmgm">
+    <property role="TrG5h" value="SysMLv2EnumerationUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumerationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmgn" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmgo" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmgp" role="3EZMnx">
+        <property role="3F0ifm" value="[#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmgq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmgr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmgs" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmgt" role="3EZMnx">
+          <property role="3F0ifm" value="[enum] [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmgu" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmgv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmgw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmgx" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmgy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmgz" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmg$" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmg_" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmgA" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmgB" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmgC" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmgD">
+    <property role="TrG5h" value="SysMLv2EnumerationUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumerationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmgE" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmgF" role="3EZMnx">
+        <property role="3F0ifm" value="enum color : Color = Color::red;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmgG" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmgH" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmgI" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmgJ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmgK">
+    <property role="TrG5h" value="SysMLv2EnumerationUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.attribute" />
+    <ref role="1XX52x" to="5rf1:7PctyxXPFZq" resolve="SysMLv2EnumerationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmgL" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmgM" role="3EZMnx">
+        <property role="3F0ifm" value="enum def Color {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmgN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmgO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmgP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmgQ" role="3EZMnx">
+          <property role="3F0ifm" value="enum red;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmgR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmgS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmgT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmgU" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmgV" role="3EZMnx">
+          <property role="3F0ifm" value="enum green;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmgW" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmgX" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmgY" role="3EZMnx">
+        <property role="3F0ifm" value="part car {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmgZ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmh0" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmh1" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmh2" role="3EZMnx">
+          <property role="3F0ifm" value="enum bodyColor : Color = Color::green;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmh3" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmh4" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmh5" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmh6" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmh7" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmh8" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmh9">
+    <property role="TrG5h" value="SysMLv2ItemUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmha" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmhb" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmhc" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmhd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmhe" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmhg" role="3EZMnx">
+          <property role="3F0ifm" value="item [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmhh" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmhi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmhj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhk" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhl" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmhm" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmhn" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmho" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmhp" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmhq" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmhr" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmhs">
+    <property role="TrG5h" value="SysMLv2ItemUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmht" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmhu" role="3EZMnx">
+        <property role="3F0ifm" value="item fuel : Fuel;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmhv" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmhw" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmhx" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmhy" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmhz">
+    <property role="TrG5h" value="SysMLv2ItemUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.item" />
+    <ref role="1XX52x" to="5rf1:6coPuU36dCd" resolve="SysMLv2ItemUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmh$" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmh_" role="3EZMnx">
+        <property role="3F0ifm" value="part tank : FuelTank {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmhA" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmhB" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhC" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmhD" role="3EZMnx">
+          <property role="3F0ifm" value="item fuelStored : Fuel {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmhE" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmhF" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmhG" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhH" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhI" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmhJ" role="3EZMnx">
+          <property role="3F0ifm" value="attribute :&gt;&gt; fuelMass = 40 [kg];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmhK" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmhL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmhM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmhO" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmhP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmhQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmhR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmhS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmhT" role="3EZMnx">
+          <property role="3F0ifm" value="out item fuelOut : Fuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmhU" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmhV" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmhW" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmhX" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmhY" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmhZ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmi0">
+    <property role="TrG5h" value="SysMLv2PortUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="part.port" />
+    <ref role="1XX52x" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmi1" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmi2" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmi3" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmi4" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmi5" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmi6" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmi7" role="3EZMnx">
+          <property role="3F0ifm" value="port [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmi8" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmi9" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmia" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmib" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmic" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmid" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmie" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmif" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmig" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmih" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmii" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmij">
+    <property role="TrG5h" value="SysMLv2PortUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="part.port" />
+    <ref role="1XX52x" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmik" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmil" role="3EZMnx">
+        <property role="3F0ifm" value="port fuelIn : FuelPort;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmim" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmin" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmio" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmip" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmiq">
+    <property role="TrG5h" value="SysMLv2PortUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="part.port" />
+    <ref role="1XX52x" to="5rf1:6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmir" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmis" role="3EZMnx">
+        <property role="3F0ifm" value="part engine : Engine {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmit" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmiu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmiv" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmiw" role="3EZMnx">
+          <property role="3F0ifm" value="port fuelIn : ~FuelPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmix" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmiy" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmiz" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmi$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmi_" role="3EZMnx">
+          <property role="3F0ifm" value="port drive : DrivePort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmiA" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmiB" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmiC" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmiD" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmiE" role="3EZMnx">
+          <property role="3F0ifm" value="port sensors : SensorPort[2] {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmiF" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmiG" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmiH" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmiI" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmiJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmiK" role="3EZMnx">
+          <property role="3F0ifm" value="out attribute temperature : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmiL" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmiM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmiN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmiO" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmiP" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmiQ" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmiR" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmiS" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmiT" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmiU" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmiV" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmiW">
+    <property role="TrG5h" value="SysMLv2ReferenceUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1XX52x" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmiX" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmiY" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [abstract|variation] [ref] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmiZ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmj0" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmj1" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmj2" role="3EZMnx">
+          <property role="3F0ifm" value="[&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmj3" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmj4" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmj5" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmj6" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmj7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmj8" role="3EZMnx">
+          <property role="3F0ifm" value="[= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmj9" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmja" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmjb" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmjc" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmjd" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmje">
+    <property role="TrG5h" value="SysMLv2ReferenceUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1XX52x" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmjf" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmjg" role="3EZMnx">
+        <property role="3F0ifm" value="ref driver : Person;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmjh" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmji" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmjj" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmjk" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmjl">
+    <property role="TrG5h" value="SysMLv2ReferenceUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1XX52x" to="5rf1:fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmjm" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmjn" role="3EZMnx">
+        <property role="3F0ifm" value="part def Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmjo" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmjp" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmjq" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmjr" role="3EZMnx">
+          <property role="3F0ifm" value="ref driver : Person[0..1];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmjs" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmjt" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmju" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmjv" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmjw" role="3EZMnx">
+          <property role="3F0ifm" value="ref passengers : Person[0..4] nonunique;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmjx" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmjy" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmjz" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmj$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmj_" role="3EZMnx">
+          <property role="3F0ifm" value="in ref route : Route;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmjA" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmjB" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmjC" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmjD" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmjE" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmjF" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmjJ">
+    <property role="TrG5h" value="SysMLv2PlainUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1XX52x" to="5rf1:5yvYm05bI7m" resolve="SysMLv2PlainUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmjK" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmjL" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmjM" role="3EZMnx">
+        <property role="3F0ifm" value="[#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmjN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmjO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmjP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmjQ" role="3EZMnx">
+          <property role="3F0ifm" value="[&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmjR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmjS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmjT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmjU" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmjV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmjW" role="3EZMnx">
+          <property role="3F0ifm" value="[= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmjX" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmjY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmjZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmk0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmk1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmk2">
+    <property role="TrG5h" value="SysMLv2PlainUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1XX52x" to="5rf1:5yvYm05bI7m" resolve="SysMLv2PlainUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmk3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmk4" role="3EZMnx">
+        <property role="3F0ifm" value="wheelCount : Integer;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmk5" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmk6" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmk7" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmk8" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmk9">
+    <property role="TrG5h" value="SysMLv2PlainUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="base" />
+    <ref role="1XX52x" to="5rf1:5yvYm05bI7m" resolve="SysMLv2PlainUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmka" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmkb" role="3EZMnx">
+        <property role="3F0ifm" value="part def Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmkc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmkd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmke" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmkf" role="3EZMnx">
+          <property role="3F0ifm" value="mass : ISQ::MassValue = 1500 [kg];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmkg" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmkh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmki" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmkj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmkk" role="3EZMnx">
+          <property role="3F0ifm" value="wheels[4] : Wheel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmkl" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmkm" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmkn" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmko" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmkp" role="3EZMnx">
+          <property role="3F0ifm" value="in speed : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmkq" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmkr" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmks" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmkt" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmku" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmkv" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmkw">
+    <property role="TrG5h" value="SysMLv2PlainOccurrenceUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6jBzJlxr2HM" resolve="SysMLv2PlainOccurrenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmkx" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmky" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmkz" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmk$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmk_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmkA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmkB" role="3EZMnx">
+          <property role="3F0ifm" value="occurrence [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmkC" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmkD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmkE" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmkF" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmkG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmkH" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmkI" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmkJ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmkK" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmkL" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmkM" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmkN">
+    <property role="TrG5h" value="SysMLv2PlainOccurrenceUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6jBzJlxr2HM" resolve="SysMLv2PlainOccurrenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmkO" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmkP" role="3EZMnx">
+        <property role="3F0ifm" value="occurrence trip : Journey;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmkQ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmkR" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmkS" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmkT" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmkU">
+    <property role="TrG5h" value="SysMLv2PlainOccurrenceUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6jBzJlxr2HM" resolve="SysMLv2PlainOccurrenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmkV" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmkW" role="3EZMnx">
+        <property role="3F0ifm" value="occurrence trip : Journey {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmkX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmkY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmkZ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYml0" role="3EZMnx">
+          <property role="3F0ifm" value="snapshot start;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYml1" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYml2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYml3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYml4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYml5" role="3EZMnx">
+          <property role="3F0ifm" value="snapshot finish;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYml6" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYml7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYml8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYml9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmla" role="3EZMnx">
+          <property role="3F0ifm" value="timeslice cruising;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmlb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmlc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmld" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmle" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmlf" role="3EZMnx">
+          <property role="3F0ifm" value="ref part car : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmlg" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmlh" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmli" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmlj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmlk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmll" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmlm">
+    <property role="TrG5h" value="SysMLv2EventOccurrenceUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLR_" resolve="SysMLv2EventOccurrenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmln" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmlo" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmlp" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmlq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmlr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmls" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmlt" role="3EZMnx">
+          <property role="3F0ifm" value="event ( qname | occurrence [&lt;shortName&gt;] name ) [mult] [ordered] [nonunique] [: Type]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmlu" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmlv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmlw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmlx" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmly" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmlz" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt; subsets] [:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYml$" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYml_" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmlA" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmlB" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmlC" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmlD">
+    <property role="TrG5h" value="SysMLv2EventOccurrenceUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLR_" resolve="SysMLv2EventOccurrenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmlE" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmlF" role="3EZMnx">
+        <property role="3F0ifm" value="event occurrence ignitionOn;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmlG" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmlH" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmlI" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmlJ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmlK">
+    <property role="TrG5h" value="SysMLv2EventOccurrenceUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLR_" resolve="SysMLv2EventOccurrenceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmlL" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmlM" role="3EZMnx">
+        <property role="3F0ifm" value="occurrence def StartSequence {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmlN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmlO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmlP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmlQ" role="3EZMnx">
+          <property role="3F0ifm" value="event occurrence ignitionOn;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmlR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmlS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmlT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmlU" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmlV" role="3EZMnx">
+          <property role="3F0ifm" value="event occurrence engineRunning;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmlW" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmlX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmlY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmlZ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmm0" role="3EZMnx">
+          <property role="3F0ifm" value="first ignitionOn then engineRunning;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmm1" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmm2" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmm3" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmm4" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmm5" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmm6" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmm7">
+    <property role="TrG5h" value="SysMLv2MetadataUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmm8" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmm9" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmma" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmmb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmmc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmmd" role="3EZMnx">
+          <property role="3F0ifm" value="@|metadata [[&lt;shortName&gt;] name :] Type [about qname, ...] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmme" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmmf" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmmg" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmmh" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmmi" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmmj">
+    <property role="TrG5h" value="SysMLv2MetadataUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmmk" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmml" role="3EZMnx">
+        <property role="3F0ifm" value="@Approved;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmmm" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmmn" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmmo" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmmp" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmmq">
+    <property role="TrG5h" value="SysMLv2MetadataUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="metadata" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmmr" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmms" role="3EZMnx">
+        <property role="3F0ifm" value="part engine : Engine {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmmt" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmmu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmmv" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmmw" role="3EZMnx">
+          <property role="3F0ifm" value="metadata SecurityClassification {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmmx" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmmy" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmmz" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmm$" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmm_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmmA" role="3EZMnx">
+          <property role="3F0ifm" value="level = &quot;confidential&quot;;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmmB" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmmC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmmD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmmE" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmmF" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmmG" role="3EZMnx">
+          <property role="3F0ifm" value="owner = &quot;Powertrain team&quot;;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmmH" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmmI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmmJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmmK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmmL" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmmM" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmmN" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmmO" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmmP" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmmQ" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmmR" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmmS">
+    <property role="TrG5h" value="SysMLv2BinaryConnectionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQBY" resolve="SysMLv2BinaryConnectionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmmT" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmmU" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmmV" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmmW" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmmX" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmmY" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmmZ" role="3EZMnx">
+          <property role="3F0ifm" value="[connection [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines] [= value]]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmn0" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmn1" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmn2" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmn3" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmn4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmn5" role="3EZMnx">
+          <property role="3F0ifm" value="connect a to b ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmn6" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmn7" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmn8" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmn9" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmna" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmnb">
+    <property role="TrG5h" value="SysMLv2BinaryConnectionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQBY" resolve="SysMLv2BinaryConnectionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmnc" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmnd" role="3EZMnx">
+        <property role="3F0ifm" value="connect tank.fuelOut to engine.fuelIn;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmne" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmnf" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmng" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmnh" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmni">
+    <property role="TrG5h" value="SysMLv2BinaryConnectionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQBY" resolve="SysMLv2BinaryConnectionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmnj" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmnk" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmnl" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmnm" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmnn" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmno" role="3EZMnx">
+          <property role="3F0ifm" value="part tank : FuelTank;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmnp" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmnq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmnr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmns" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmnt" role="3EZMnx">
+          <property role="3F0ifm" value="part engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmnu" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmnv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmnw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmnx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmny" role="3EZMnx">
+          <property role="3F0ifm" value="connection fuelLine : FuelLine" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmnz" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmn$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmn_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmnA" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmnB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmnC" role="3EZMnx">
+          <property role="3F0ifm" value="connect tank.fuelOut to engine.fuelIn;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmnD" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmnE" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmnF" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmnG" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmnH" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmnI" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmnJ">
+    <property role="TrG5h" value="SysMLv2NaryConnectionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQBZ" resolve="SysMLv2NaryConnectionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmnK" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmnL" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmnM" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmnN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmnO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmnP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmnQ" role="3EZMnx">
+          <property role="3F0ifm" value="[connection [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines] [= value]]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmnR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmnS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmnT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmnU" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmnV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmnW" role="3EZMnx">
+          <property role="3F0ifm" value="connect (a, b, ...) ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmnX" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmnY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmnZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmo0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmo1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmo2">
+    <property role="TrG5h" value="SysMLv2NaryConnectionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQBZ" resolve="SysMLv2NaryConnectionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmo3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmo4" role="3EZMnx">
+        <property role="3F0ifm" value="connect (battery, inverter, motor);" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmo5" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmo6" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmo7" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmo8" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmo9">
+    <property role="TrG5h" value="SysMLv2NaryConnectionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="connection" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQBZ" resolve="SysMLv2NaryConnectionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmoa" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmob" role="3EZMnx">
+        <property role="3F0ifm" value="part powertrain {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmoc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmod" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmof" role="3EZMnx">
+          <property role="3F0ifm" value="part battery : Battery;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmog" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmoh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmoi" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmok" role="3EZMnx">
+          <property role="3F0ifm" value="part inverter : Inverter;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmol" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmom" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmon" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmop" role="3EZMnx">
+          <property role="3F0ifm" value="part motor : Motor;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmoq" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmor" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmos" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmot" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmou" role="3EZMnx">
+          <property role="3F0ifm" value="connection busConnection : PowerBus" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmov" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmow" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmox" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoy" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoz" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmo$" role="3EZMnx">
+          <property role="3F0ifm" value="connect (battery, inverter, motor);" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmo_" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmoA" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmoB" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmoC" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmoD" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmoE" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmoF">
+    <property role="TrG5h" value="SysMLv2BinaryInterfaceUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC0" resolve="SysMLv2BinaryInterfaceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmoG" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmoH" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmoI" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmoJ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmoK" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmoM" role="3EZMnx">
+          <property role="3F0ifm" value="interface [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmoN" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmoO" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmoP" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoQ" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmoR" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmoS" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] connect a to b ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmoT" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmoU" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmoV" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmoW" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmoX" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmoY">
+    <property role="TrG5h" value="SysMLv2BinaryInterfaceUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC0" resolve="SysMLv2BinaryInterfaceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmoZ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmp0" role="3EZMnx">
+        <property role="3F0ifm" value="interface fuelIf : FuelInterface connect tank.fuelOut to engine.fuelIn;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmp1" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmp2" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmp3" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmp4" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmp5">
+    <property role="TrG5h" value="SysMLv2BinaryInterfaceUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC0" resolve="SysMLv2BinaryInterfaceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmp6" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmp7" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmp8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmp9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpa" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpb" role="3EZMnx">
+          <property role="3F0ifm" value="part tank : FuelTank;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmpc" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmpd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmpe" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpg" role="3EZMnx">
+          <property role="3F0ifm" value="part engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmph" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmpi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmpj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpk" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpl" role="3EZMnx">
+          <property role="3F0ifm" value="interface fuelIf : FuelInterface" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmpm" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmpn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmpo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpp" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpq" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpr" role="3EZMnx">
+          <property role="3F0ifm" value="connect supplierPort ::&gt; tank.fuelOut to consumerPort ::&gt; engine.fuelIn {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmps" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmpt" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmpu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpv" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpx" role="3EZMnx">
+          <property role="3F0ifm" value="attribute :&gt;&gt; length = 1.2 [m];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmpy" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmpz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmp$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmp_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpA" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmpB" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmpC" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmpD" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmpE" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmpF" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmpG" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmpH">
+    <property role="TrG5h" value="SysMLv2NaryInterfaceUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC1" resolve="SysMLv2NaryInterfaceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmpI" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmpJ" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmpK" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmpL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmpM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpO" role="3EZMnx">
+          <property role="3F0ifm" value="interface [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmpP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmpQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmpR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpS" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmpT" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmpU" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] connect (a, b, ...) ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmpV" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmpW" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmpX" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmpY" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmpZ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmq0">
+    <property role="TrG5h" value="SysMLv2NaryInterfaceUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC1" resolve="SysMLv2NaryInterfaceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmq1" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmq2" role="3EZMnx">
+        <property role="3F0ifm" value="interface bus : CanBus connect (ecu.can, abs.can, dash.can);" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmq3" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmq4" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmq5" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmq6" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmq7">
+    <property role="TrG5h" value="SysMLv2NaryInterfaceUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="interface" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC1" resolve="SysMLv2NaryInterfaceUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmq8" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmq9" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmqa" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmqb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmqd" role="3EZMnx">
+          <property role="3F0ifm" value="part ecu : Ecu;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmqe" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmqf" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmqg" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqh" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmqi" role="3EZMnx">
+          <property role="3F0ifm" value="part abs : AbsModule;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmqj" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmqk" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmql" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqm" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmqn" role="3EZMnx">
+          <property role="3F0ifm" value="part dash : Dashboard;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmqo" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmqp" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmqq" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqr" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmqs" role="3EZMnx">
+          <property role="3F0ifm" value="interface bus : CanBus" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmqt" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmqu" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmqv" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqw" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmqy" role="3EZMnx">
+          <property role="3F0ifm" value="connect (ecu.can, abs.can, dash.can);" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmqz" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmq$" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmq_" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmqA" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmqB" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmqC" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmqD">
+    <property role="TrG5h" value="SysMLv2BindingUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="binding" />
+    <ref role="1XX52x" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmqE" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmqF" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmqG" role="3EZMnx">
+        <property role="3F0ifm" value="[#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmqH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmqI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmqK" role="3EZMnx">
+          <property role="3F0ifm" value="[binding [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines]]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmqL" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmqM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmqN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqO" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmqP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmqQ" role="3EZMnx">
+          <property role="3F0ifm" value="bind a = b ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmqR" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmqS" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmqT" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmqU" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmqV" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmqW">
+    <property role="TrG5h" value="SysMLv2BindingUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="binding" />
+    <ref role="1XX52x" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmqX" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmqY" role="3EZMnx">
+        <property role="3F0ifm" value="bind engine.fuelIn = fuelIn;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmqZ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmr0" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmr1" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmr2" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmr3">
+    <property role="TrG5h" value="SysMLv2BindingUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="binding" />
+    <ref role="1XX52x" to="5rf1:3MUZSeGZXvw" resolve="SysMLv2BindingUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmr4" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmr5" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmr6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmr7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmr8" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmr9" role="3EZMnx">
+          <property role="3F0ifm" value="port fuelIn : FuelPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmra" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmrb" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmrc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmrd" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmre" role="3EZMnx">
+          <property role="3F0ifm" value="part engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmrf" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmrg" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmrh" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmri" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmrj" role="3EZMnx">
+          <property role="3F0ifm" value="binding fuelBinding bind engine.fuelIn = fuelIn;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmrk" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmrl" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmrm" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmrn" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmro" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmrp" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmrq">
+    <property role="TrG5h" value="SysMLv2FlowUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmrr" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmrs" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmrt" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmru" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmrv" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmrw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmrx" role="3EZMnx">
+          <property role="3F0ifm" value="flow [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmry" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmrz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmr$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmr_" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmrA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmrB" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] [of Type] [from|all a to b] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmrC" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmrD" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmrE" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmrF" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmrG" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmrH">
+    <property role="TrG5h" value="SysMLv2FlowUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmrI" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmrJ" role="3EZMnx">
+        <property role="3F0ifm" value="flow of Fuel from tank.fuelOut to engine.fuelIn;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmrK" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmrL" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmrM" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmrN" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmrO">
+    <property role="TrG5h" value="SysMLv2FlowUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmrP" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmrQ" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmrR" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmrS" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmrT" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmrU" role="3EZMnx">
+          <property role="3F0ifm" value="part tank : FuelTank;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmrV" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmrW" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmrX" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmrY" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmrZ" role="3EZMnx">
+          <property role="3F0ifm" value="part engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYms0" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYms1" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYms2" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYms3" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYms4" role="3EZMnx">
+          <property role="3F0ifm" value="flow fuelFlow : FuelFlow of Fuel" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYms5" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYms6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYms7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYms8" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYms9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmsa" role="3EZMnx">
+          <property role="3F0ifm" value="from tank.fuelOut to engine.fuelIn;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmsb" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmsc" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmsd" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmse" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmsf" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmsg" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmsk">
+    <property role="TrG5h" value="SysMLv2SuccessionFlowUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:swsL8t0nIT" resolve="SysMLv2SuccessionFlowUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmsl" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmsm" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmsn" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmso" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmsp" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmsq" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmsr" role="3EZMnx">
+          <property role="3F0ifm" value="succession flow [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmss" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmst" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmsu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmsv" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmsw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmsx" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] [of Type] [from|all a to b] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmsy" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmsz" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYms$" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYms_" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmsA" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmsB">
+    <property role="TrG5h" value="SysMLv2SuccessionFlowUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:swsL8t0nIT" resolve="SysMLv2SuccessionFlowUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmsC" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmsD" role="3EZMnx">
+        <property role="3F0ifm" value="succession flow of Fuel from pump.out to inject.in;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmsE" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmsF" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmsG" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmsH" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmsI">
+    <property role="TrG5h" value="SysMLv2SuccessionFlowUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:swsL8t0nIT" resolve="SysMLv2SuccessionFlowUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmsJ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmsK" role="3EZMnx">
+        <property role="3F0ifm" value="action refuel {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmsL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmsM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmsN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmsO" role="3EZMnx">
+          <property role="3F0ifm" value="action pump { out fuel : Fuel; }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmsP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmsQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmsR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmsS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmsT" role="3EZMnx">
+          <property role="3F0ifm" value="action inject { in fuel : Fuel; }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmsU" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmsV" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmsW" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmsX" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmsY" role="3EZMnx">
+          <property role="3F0ifm" value="succession flow fuelTransfer of Fuel" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmsZ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmt0" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmt1" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmt2" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmt3" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmt4" role="3EZMnx">
+          <property role="3F0ifm" value="from pump.fuel to inject.fuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmt5" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmt6" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmt7" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmt8" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmt9" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmta" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmtb">
+    <property role="TrG5h" value="SysMLv2MessageUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmtc" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmtd" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmte" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmtf" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmtg" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmth" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmti" role="3EZMnx">
+          <property role="3F0ifm" value="message [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmtj" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmtk" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmtl" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmtm" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmtn" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmto" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] [of Type] [from a to b] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmtp" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmtq" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmtr" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmts" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmtt" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmtu">
+    <property role="TrG5h" value="SysMLv2MessageUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmtv" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmtw" role="3EZMnx">
+        <property role="3F0ifm" value="message of StartSignal from driver to vehicle;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmtx" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmty" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmtz" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmt$" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmt_">
+    <property role="TrG5h" value="SysMLv2MessageUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="flow" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLR$" resolve="SysMLv2MessageUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmtA" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmtB" role="3EZMnx">
+        <property role="3F0ifm" value="occurrence def StartScenario {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmtC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmtD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmtE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmtF" role="3EZMnx">
+          <property role="3F0ifm" value="part driver : Driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmtG" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmtH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmtI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmtJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmtK" role="3EZMnx">
+          <property role="3F0ifm" value="part vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmtL" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmtM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmtN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmtO" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmtP" role="3EZMnx">
+          <property role="3F0ifm" value="message startCmd of StartSignal" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmtQ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmtR" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmtS" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmtT" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmtU" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmtV" role="3EZMnx">
+          <property role="3F0ifm" value="from driver.cmd to vehicle.ctrl;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmtW" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmtX" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmtY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmtZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmu0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmu1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmu2">
+    <property role="TrG5h" value="SysMLv2BinaryAllocationUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC2" resolve="SysMLv2BinaryAllocationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmu3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmu4" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmu5" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmu6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmu7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmu8" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmu9" role="3EZMnx">
+          <property role="3F0ifm" value="[allocation [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines]]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmua" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmub" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmuc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmud" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmue" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmuf" role="3EZMnx">
+          <property role="3F0ifm" value="allocate a to b ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmug" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmuh" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmui" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmuj" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmuk" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmul">
+    <property role="TrG5h" value="SysMLv2BinaryAllocationUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC2" resolve="SysMLv2BinaryAllocationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmum" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmun" role="3EZMnx">
+        <property role="3F0ifm" value="allocate controlBrakes to ecu;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmuo" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmup" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmuq" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmur" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmus">
+    <property role="TrG5h" value="SysMLv2BinaryAllocationUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC2" resolve="SysMLv2BinaryAllocationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmut" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmuu" role="3EZMnx">
+        <property role="3F0ifm" value="part system {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmuv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmuw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmux" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmuy" role="3EZMnx">
+          <property role="3F0ifm" value="action controlBrakes;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmuz" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmu$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmu_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmuA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmuB" role="3EZMnx">
+          <property role="3F0ifm" value="part ecu : Ecu;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmuC" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmuD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmuE" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmuF" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmuG" role="3EZMnx">
+          <property role="3F0ifm" value="allocation brakeAllocation : LogicalToPhysical" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmuH" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmuI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmuJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmuK" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmuL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmuM" role="3EZMnx">
+          <property role="3F0ifm" value="allocate controlBrakes to ecu;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmuN" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmuO" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmuP" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmuQ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmuR" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmuS" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmuT">
+    <property role="TrG5h" value="SysMLv2NaryAllocationUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC3" resolve="SysMLv2NaryAllocationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmuU" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmuV" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmuW" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmuX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmuY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmuZ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmv0" role="3EZMnx">
+          <property role="3F0ifm" value="[allocation [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines]]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmv1" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmv2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmv3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmv4" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmv5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmv6" role="3EZMnx">
+          <property role="3F0ifm" value="allocate (a, b, ...) ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmv7" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmv8" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmv9" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmva" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmvb" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmvc">
+    <property role="TrG5h" value="SysMLv2NaryAllocationUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC3" resolve="SysMLv2NaryAllocationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmvd" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmve" role="3EZMnx">
+        <property role="3F0ifm" value="allocate (controlBrakes, ecu, absModule);" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmvf" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmvg" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmvh" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmvi" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmvj">
+    <property role="TrG5h" value="SysMLv2NaryAllocationUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:2Zh0FIpxQC3" resolve="SysMLv2NaryAllocationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmvk" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmvl" role="3EZMnx">
+        <property role="3F0ifm" value="part system {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmvm" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmvn" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmvo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmvp" role="3EZMnx">
+          <property role="3F0ifm" value="action controlBrakes;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmvq" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmvr" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmvs" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmvt" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmvu" role="3EZMnx">
+          <property role="3F0ifm" value="part ecu : Ecu;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmvv" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmvw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmvx" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmvy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmvz" role="3EZMnx">
+          <property role="3F0ifm" value="part absModule : AbsModule;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmv$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmv_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmvA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmvB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmvC" role="3EZMnx">
+          <property role="3F0ifm" value="allocation brakeAllocation" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmvD" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmvE" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmvF" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmvG" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmvH" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmvI" role="3EZMnx">
+          <property role="3F0ifm" value="allocate (controlBrakes, ecu, absModule);" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmvJ" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmvK" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmvL" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmvM" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmvN" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmvO" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmvP">
+    <property role="TrG5h" value="SysMLv2SuccessionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmvQ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmvR" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmvS" role="3EZMnx">
+        <property role="3F0ifm" value="[#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmvT" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmvU" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmvV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmvW" role="3EZMnx">
+          <property role="3F0ifm" value="[succession [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines]]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmvX" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmvY" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmvZ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmw0" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmw1" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmw2" role="3EZMnx">
+          <property role="3F0ifm" value="first a then b ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmw3" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmw4" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmw5" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmw6" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmw7" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmw8">
+    <property role="TrG5h" value="SysMLv2SuccessionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmw9" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmwa" role="3EZMnx">
+        <property role="3F0ifm" value="first start then drive;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmwb" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmwc" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmwd" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmwe" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmwf">
+    <property role="TrG5h" value="SysMLv2SuccessionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmwg" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmwh" role="3EZMnx">
+        <property role="3F0ifm" value="action trip {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmwi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmwj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwk" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmwl" role="3EZMnx">
+          <property role="3F0ifm" value="action start;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmwm" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmwn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmwo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmwq" role="3EZMnx">
+          <property role="3F0ifm" value="action drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmwr" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmws" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmwt" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwu" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmwv" role="3EZMnx">
+          <property role="3F0ifm" value="action park;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmww" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmwx" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmwy" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwz" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmw$" role="3EZMnx">
+          <property role="3F0ifm" value="succession startToDrive first start then drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmw_" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmwA" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmwB" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwC" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmwD" role="3EZMnx">
+          <property role="3F0ifm" value="first drive then park;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmwE" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmwF" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmwG" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmwH" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmwI" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmwJ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmwK">
+    <property role="TrG5h" value="SysMLv2PlainActionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmwL" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmwM" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmwN" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmwO" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmwP" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmwR" role="3EZMnx">
+          <property role="3F0ifm" value="action [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmwS" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmwT" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmwU" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwV" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmwW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmwX" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmwY" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmwZ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmx0" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmx1" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmx2" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmx3">
+    <property role="TrG5h" value="SysMLv2PlainActionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmx4" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmx5" role="3EZMnx">
+        <property role="3F0ifm" value="action drive : Drive;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmx6" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmx7" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmx8" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmx9" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmxa">
+    <property role="TrG5h" value="SysMLv2PlainActionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmxb" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmxc" role="3EZMnx">
+        <property role="3F0ifm" value="action provideTransport {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmxd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmxe" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmxf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmxg" role="3EZMnx">
+          <property role="3F0ifm" value="in destination : Location;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmxh" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmxi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmxj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmxk" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmxl" role="3EZMnx">
+          <property role="3F0ifm" value="action start : StartEngine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmxm" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmxn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmxo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmxp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmxq" role="3EZMnx">
+          <property role="3F0ifm" value="action drive : Drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmxr" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmxs" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmxt" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmxu" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmxv" role="3EZMnx">
+          <property role="3F0ifm" value="first start then drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmxw" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmxx" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmxy" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmxz" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmx$" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmx_" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmxA">
+    <property role="TrG5h" value="SysMLv2PerformActionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM09" resolve="SysMLv2PerformActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmxB" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmxC" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmxD" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmxE" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmxF" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmxG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmxH" role="3EZMnx">
+          <property role="3F0ifm" value="perform ( qname | action [&lt;shortName&gt;] name ) [mult] [ordered] [nonunique] [: Type]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmxI" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmxJ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmxK" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmxL" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmxM" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmxN" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt; subsets] [:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmxO" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmxP" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmxQ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmxR" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmxS" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmxT">
+    <property role="TrG5h" value="SysMLv2PerformActionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM09" resolve="SysMLv2PerformActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmxU" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmxV" role="3EZMnx">
+        <property role="3F0ifm" value="perform action drive;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmxW" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmxX" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmxY" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmxZ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmy0">
+    <property role="TrG5h" value="SysMLv2PerformActionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM09" resolve="SysMLv2PerformActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmy1" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmy2" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle : Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmy3" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmy4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmy5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmy6" role="3EZMnx">
+          <property role="3F0ifm" value="perform transport.drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmy7" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmy8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmy9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmya" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmyb" role="3EZMnx">
+          <property role="3F0ifm" value="perform action monitor : Monitor {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmyc" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmyd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmye" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmyf" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmyg" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmyh" role="3EZMnx">
+          <property role="3F0ifm" value="in speed = vehicle.speed;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmyi" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmyj" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmyk" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmyl" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmym" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmyn" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmyo" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmyp" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmyq" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmyr" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmys" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmyt">
+    <property role="TrG5h" value="SysMLv2AcceptActionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmyu" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmyv" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmyw" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmyx" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmyy" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmyz" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmy$" role="3EZMnx">
+          <property role="3F0ifm" value="[action [&lt;shortName&gt;] name] accept name [: Type] [via expr] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmy_" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmyA" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmyB" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmyC" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmyD" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmyE">
+    <property role="TrG5h" value="SysMLv2AcceptActionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmyF" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmyG" role="3EZMnx">
+        <property role="3F0ifm" value="accept StartSignal;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmyH" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmyI" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmyJ" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmyK" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmyL">
+    <property role="TrG5h" value="SysMLv2AcceptActionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:6i6xKqwZdb4" resolve="SysMLv2AcceptActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmyM" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmyN" role="3EZMnx">
+        <property role="3F0ifm" value="action waitForStart {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmyO" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmyP" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmyQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmyR" role="3EZMnx">
+          <property role="3F0ifm" value="port cmdPort : CommandPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmyS" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmyT" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmyU" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmyV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmyW" role="3EZMnx">
+          <property role="3F0ifm" value="action awaitStart accept start : StartSignal via cmdPort;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmyX" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmyY" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmyZ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmz0" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmz1" role="3EZMnx">
+          <property role="3F0ifm" value="then action run;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmz2" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmz3" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmz4" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmz5" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmz6" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmz7" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmz8">
+    <property role="TrG5h" value="SysMLv2SendActionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIW" resolve="SysMLv2SendActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmz9" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmza" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmzb" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmzc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmzd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmze" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmzf" role="3EZMnx">
+          <property role="3F0ifm" value="[action [&lt;shortName&gt;] name] send expr [via expr] [to expr] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmzg" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmzh" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmzi" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmzj" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmzk" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmzl">
+    <property role="TrG5h" value="SysMLv2SendActionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIW" resolve="SysMLv2SendActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmzm" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmzn" role="3EZMnx">
+        <property role="3F0ifm" value="send StartSignal() to engine;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmzo" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmzp" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmzq" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmzr" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmzs">
+    <property role="TrG5h" value="SysMLv2SendActionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIW" resolve="SysMLv2SendActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmzt" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmzu" role="3EZMnx">
+        <property role="3F0ifm" value="action startEngine {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmzv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmzw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmzx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmzy" role="3EZMnx">
+          <property role="3F0ifm" value="in engine : Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmzz" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmz$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmz_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmzA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmzB" role="3EZMnx">
+          <property role="3F0ifm" value="action notify send StartSignal() via controlPort to engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmzC" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmzD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmzE" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmzF" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmzG" role="3EZMnx">
+          <property role="3F0ifm" value="then action wait;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmzH" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmzI" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmzJ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmzK" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmzL" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmzM" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmzN">
+    <property role="TrG5h" value="SysMLv2AssignActionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeCRWzW" resolve="SysMLv2AssignActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmzO" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmzP" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmzQ" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmzR" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmzS" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmzT" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmzU" role="3EZMnx">
+          <property role="3F0ifm" value="[action [&lt;shortName&gt;] name] assign a.b := expr ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmzV" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmzW" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmzX" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmzY" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmzZ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm$0">
+    <property role="TrG5h" value="SysMLv2AssignActionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeCRWzW" resolve="SysMLv2AssignActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm$1" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm$2" role="3EZMnx">
+        <property role="3F0ifm" value="assign counter := counter + 1;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm$3" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm$4" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm$5" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm$6" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm$7">
+    <property role="TrG5h" value="SysMLv2AssignActionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeCRWzW" resolve="SysMLv2AssignActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm$8" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm$9" role="3EZMnx">
+        <property role="3F0ifm" value="action countLaps {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm$a" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm$b" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm$c" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm$d" role="3EZMnx">
+          <property role="3F0ifm" value="attribute laps : Integer := 0;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm$e" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm$f" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm$g" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm$h" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm$i" role="3EZMnx">
+          <property role="3F0ifm" value="action increment assign laps := laps + 1;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm$j" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm$k" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm$l" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm$m" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm$n" role="3EZMnx">
+          <property role="3F0ifm" value="then done;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm$o" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm$p" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm$q" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm$r" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm$s" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm$t" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm$x">
+    <property role="TrG5h" value="SysMLv2IfActionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfr" resolve="SysMLv2IfActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm$y" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm$z" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm$$" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm$_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm$A" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm$B" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm$C" role="3EZMnx">
+          <property role="3F0ifm" value="[action [&lt;shortName&gt;] name] if expr { ... } [else { ... }]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm$D" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm$E" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm$F" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm$G" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm$H" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm$I">
+    <property role="TrG5h" value="SysMLv2IfActionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfr" resolve="SysMLv2IfActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm$J" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm$K" role="3EZMnx">
+        <property role="3F0ifm" value="if speed &gt; 120 { action warn; }" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm$L" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm$M" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm$N" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm$O" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm$P">
+    <property role="TrG5h" value="SysMLv2IfActionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfr" resolve="SysMLv2IfActionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm$Q" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm$R" role="3EZMnx">
+        <property role="3F0ifm" value="action checkSpeed {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm$S" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm$T" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm$U" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm$V" role="3EZMnx">
+          <property role="3F0ifm" value="in speed : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm$W" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm$X" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm$Y" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm$Z" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_0" role="3EZMnx">
+          <property role="3F0ifm" value="if speed &gt; 120 {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_1" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm_3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_4" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_6" role="3EZMnx">
+          <property role="3F0ifm" value="action warn;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_7" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm_9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_a" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_b" role="3EZMnx">
+          <property role="3F0ifm" value="} else if speed &lt; 0 {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_c" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_d" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm_e" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_f" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_g" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_h" role="3EZMnx">
+          <property role="3F0ifm" value="action fault;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_i" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_j" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm_k" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_l" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_m" role="3EZMnx">
+          <property role="3F0ifm" value="} else {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_n" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_o" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm_p" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_q" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_r" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_s" role="3EZMnx">
+          <property role="3F0ifm" value="action ok;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_t" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_u" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm_v" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_w" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_x" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_y" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm_z" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm_$" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm__" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm_A" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm_B" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm_C">
+    <property role="TrG5h" value="SysMLv2WhileLoopUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeCRWzX" resolve="SysMLv2WhileLoopUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm_D" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm_E" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYm_F" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_G" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYm_H" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYm_I" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYm_J" role="3EZMnx">
+          <property role="3F0ifm" value="[action [&lt;shortName&gt;] name] ( while expr | loop ) { ... } [until expr]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYm_K" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm_L" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm_M" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm_N" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm_O" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm_P">
+    <property role="TrG5h" value="SysMLv2WhileLoopUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeCRWzX" resolve="SysMLv2WhileLoopUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm_Q" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm_R" role="3EZMnx">
+        <property role="3F0ifm" value="while fuel &gt; 0 { action drive; }" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYm_S" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYm_T" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYm_U" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYm_V" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYm_W">
+    <property role="TrG5h" value="SysMLv2WhileLoopUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeCRWzX" resolve="SysMLv2WhileLoopUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYm_X" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYm_Y" role="3EZMnx">
+        <property role="3F0ifm" value="action driveUntilEmpty {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYm_Z" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmA0" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmA1" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmA2" role="3EZMnx">
+          <property role="3F0ifm" value="attribute fuel : Real := 50.0;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmA3" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmA4" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmA5" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmA6" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmA7" role="3EZMnx">
+          <property role="3F0ifm" value="while fuel &gt; 0 {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmA8" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmA9" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmAa" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmAb" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmAc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmAd" role="3EZMnx">
+          <property role="3F0ifm" value="action driveStep;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmAe" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmAf" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmAg" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmAh" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmAi" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmAj" role="3EZMnx">
+          <property role="3F0ifm" value="assign fuel := fuel - 1.0;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmAk" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmAl" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmAm" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmAn" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmAo" role="3EZMnx">
+          <property role="3F0ifm" value="} until fuel &lt;= 5.0;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmAp" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmAq" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmAr" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmAs" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmAt" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmAu" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmAv">
+    <property role="TrG5h" value="SysMLv2ForLoopUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIX" resolve="SysMLv2ForLoopUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmAw" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmAx" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmAy" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmAz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmA$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmA_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmAA" role="3EZMnx">
+          <property role="3F0ifm" value="[action [&lt;shortName&gt;] name] for name [: Type] in expr { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmAB" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmAC" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmAD" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmAE" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmAF" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmAG">
+    <property role="TrG5h" value="SysMLv2ForLoopUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIX" resolve="SysMLv2ForLoopUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmAH" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmAI" role="3EZMnx">
+        <property role="3F0ifm" value="for wheel in wheels { action inspect; }" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmAJ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmAK" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmAL" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmAM" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmAN">
+    <property role="TrG5h" value="SysMLv2ForLoopUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIX" resolve="SysMLv2ForLoopUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmAO" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmAP" role="3EZMnx">
+        <property role="3F0ifm" value="action inspectWheels {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmAQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmAR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmAS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmAT" role="3EZMnx">
+          <property role="3F0ifm" value="in wheels : Wheel[4];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmAU" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmAV" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmAW" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmAX" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmAY" role="3EZMnx">
+          <property role="3F0ifm" value="for wheel : Wheel in wheels {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmAZ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmB0" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmB1" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmB2" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmB3" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmB4" role="3EZMnx">
+          <property role="3F0ifm" value="action checkPressure;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmB5" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmB6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmB7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmB8" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmB9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmBa" role="3EZMnx">
+          <property role="3F0ifm" value="then action checkTread;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmBb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmBc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmBd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmBe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmBf" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmBg" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmBh" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmBi" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmBj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmBk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmBl" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmBm">
+    <property role="TrG5h" value="SysMLv2TerminateNode_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIY" resolve="SysMLv2TerminateNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmBn" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmBo" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmBp" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmBq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmBr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmBs" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmBt" role="3EZMnx">
+          <property role="3F0ifm" value="[action [&lt;shortName&gt;] name] terminate [expr] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmBu" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmBv" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmBw" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmBx" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmBy" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmBz">
+    <property role="TrG5h" value="SysMLv2TerminateNode_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIY" resolve="SysMLv2TerminateNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmB$" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmB_" role="3EZMnx">
+        <property role="3F0ifm" value="terminate;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmBA" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmBB" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmBC" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmBD" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmBE">
+    <property role="TrG5h" value="SysMLv2TerminateNode_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3$z5ynSjIIY" resolve="SysMLv2TerminateNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmBF" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmBG" role="3EZMnx">
+        <property role="3F0ifm" value="action shutdown {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmBH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmBI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmBJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmBK" role="3EZMnx">
+          <property role="3F0ifm" value="action stopEngine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmBL" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmBM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmBN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmBO" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmBP" role="3EZMnx">
+          <property role="3F0ifm" value="then action lockDoors;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmBQ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmBR" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmBS" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmBT" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmBU" role="3EZMnx">
+          <property role="3F0ifm" value="then terminate;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmBV" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmBW" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmBX" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmBY" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmBZ" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmC0" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmC1">
+    <property role="TrG5h" value="SysMLv2DecisionNode_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfo" resolve="SysMLv2DecisionNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmC2" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmC3" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmC4" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmC5" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmC6" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmC7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmC8" role="3EZMnx">
+          <property role="3F0ifm" value="decide [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmC9" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmCa" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmCb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCc" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCd" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmCe" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmCf" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmCg" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmCh" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmCi" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmCj" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmCk">
+    <property role="TrG5h" value="SysMLv2DecisionNode_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfo" resolve="SysMLv2DecisionNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmCl" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmCm" role="3EZMnx">
+        <property role="3F0ifm" value="decide checkFuel;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmCn" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmCo" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmCp" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmCq" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmCr">
+    <property role="TrG5h" value="SysMLv2DecisionNode_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfo" resolve="SysMLv2DecisionNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmCs" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmCt" role="3EZMnx">
+        <property role="3F0ifm" value="action refuelIfNeeded {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmCu" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmCv" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmCx" role="3EZMnx">
+          <property role="3F0ifm" value="action measure;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmCy" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmCz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmC$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmC_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmCA" role="3EZMnx">
+          <property role="3F0ifm" value="then decide checkFuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmCB" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmCC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmCD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCE" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCF" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmCG" role="3EZMnx">
+          <property role="3F0ifm" value="if fuelLow then refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmCH" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmCI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmCJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCK" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmCM" role="3EZMnx">
+          <property role="3F0ifm" value="else drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmCN" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmCO" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmCP" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmCR" role="3EZMnx">
+          <property role="3F0ifm" value="action refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmCS" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmCT" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmCU" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmCV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmCW" role="3EZMnx">
+          <property role="3F0ifm" value="action drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmCX" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmCY" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmCZ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmD0" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmD1" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmD2" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmD3">
+    <property role="TrG5h" value="SysMLv2MergeNode_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfn" resolve="SysMLv2MergeNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmD4" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmD5" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmD6" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmD7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmD8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmD9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmDa" role="3EZMnx">
+          <property role="3F0ifm" value="merge [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmDb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmDc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmDd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmDe" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmDf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmDg" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmDh" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmDi" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmDj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmDk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmDl" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmDm">
+    <property role="TrG5h" value="SysMLv2MergeNode_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfn" resolve="SysMLv2MergeNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmDn" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmDo" role="3EZMnx">
+        <property role="3F0ifm" value="merge continue;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmDp" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmDq" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmDr" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmDs" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmDt">
+    <property role="TrG5h" value="SysMLv2MergeNode_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfn" resolve="SysMLv2MergeNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmDu" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmDv" role="3EZMnx">
+        <property role="3F0ifm" value="action route {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmDw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmDx" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmDy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmDz" role="3EZMnx">
+          <property role="3F0ifm" value="first start;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmD$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmD_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmDA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmDB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmDC" role="3EZMnx">
+          <property role="3F0ifm" value="then merge rejoin;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmDD" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmDE" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmDF" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmDG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmDH" role="3EZMnx">
+          <property role="3F0ifm" value="then action drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmDI" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmDJ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmDK" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmDL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmDM" role="3EZMnx">
+          <property role="3F0ifm" value="action detour;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmDN" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmDO" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmDP" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmDQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmDR" role="3EZMnx">
+          <property role="3F0ifm" value="first detour then rejoin;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmDS" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmDT" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmDU" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmDV" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmDW" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmDX" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmDY">
+    <property role="TrG5h" value="SysMLv2ForkNode_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfq" resolve="SysMLv2ForkNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmDZ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmE0" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmE1" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmE2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmE3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmE4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmE5" role="3EZMnx">
+          <property role="3F0ifm" value="fork [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmE6" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmE7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmE8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmE9" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEa" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmEb" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmEc" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmEd" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmEe" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmEf" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmEg" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmEh">
+    <property role="TrG5h" value="SysMLv2ForkNode_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfq" resolve="SysMLv2ForkNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmEi" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmEj" role="3EZMnx">
+        <property role="3F0ifm" value="fork split;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmEk" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmEl" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmEm" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmEn" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmEo">
+    <property role="TrG5h" value="SysMLv2ForkNode_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfq" resolve="SysMLv2ForkNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmEp" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmEq" role="3EZMnx">
+        <property role="3F0ifm" value="action prepare {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmEr" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmEs" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEt" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmEu" role="3EZMnx">
+          <property role="3F0ifm" value="first start then split;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmEv" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmEw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmEx" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmEz" role="3EZMnx">
+          <property role="3F0ifm" value="fork split;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmE$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmE_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmEA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEB" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEC" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmED" role="3EZMnx">
+          <property role="3F0ifm" value="then checkOil;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmEE" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmEF" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmEG" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEH" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEI" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmEJ" role="3EZMnx">
+          <property role="3F0ifm" value="then checkTires;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmEK" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmEL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmEM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmEN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmEO" role="3EZMnx">
+          <property role="3F0ifm" value="action checkOil;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmEP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmEQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmER" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmES" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmET" role="3EZMnx">
+          <property role="3F0ifm" value="action checkTires;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmEU" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmEV" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmEW" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmEX" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmEY" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmEZ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmF0">
+    <property role="TrG5h" value="SysMLv2JoinNode_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfp" resolve="SysMLv2JoinNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmF1" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmF2" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmF3" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmF4" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmF5" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmF6" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmF7" role="3EZMnx">
+          <property role="3F0ifm" value="join [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmF8" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmF9" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmFa" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmFb" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmFc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmFd" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmFe" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmFf" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmFg" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmFh" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmFi" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmFj">
+    <property role="TrG5h" value="SysMLv2JoinNode_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfp" resolve="SysMLv2JoinNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmFk" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmFl" role="3EZMnx">
+        <property role="3F0ifm" value="join ready;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmFm" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmFn" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmFo" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmFp" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmFq">
+    <property role="TrG5h" value="SysMLv2JoinNode_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6wXJlaqEpfp" resolve="SysMLv2JoinNode" />
+    <node concept="3EZMnI" id="6ZoYoxyYmFr" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmFs" role="3EZMnx">
+        <property role="3F0ifm" value="action prepare {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmFt" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmFu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmFv" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmFw" role="3EZMnx">
+          <property role="3F0ifm" value="action checkOil;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmFx" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmFy" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmFz" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmF$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmF_" role="3EZMnx">
+          <property role="3F0ifm" value="action checkTires;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmFA" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmFB" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmFC" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmFD" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmFE" role="3EZMnx">
+          <property role="3F0ifm" value="first checkOil then ready;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmFF" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmFG" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmFH" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmFI" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmFJ" role="3EZMnx">
+          <property role="3F0ifm" value="first checkTires then ready;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmFK" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmFL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmFM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmFN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmFO" role="3EZMnx">
+          <property role="3F0ifm" value="join ready;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmFP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmFQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmFR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmFS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmFT" role="3EZMnx">
+          <property role="3F0ifm" value="then action depart;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmFU" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmFV" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmFW" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmFX" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmFY" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmFZ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmG0">
+    <property role="TrG5h" value="SysMLv2InitialNodeMember_DocumentationGrammar" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlasYBQD" resolve="SysMLv2InitialNodeMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmG1" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmG2" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmG3" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmG4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmG5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmG6" role="3EZMnx">
+          <property role="3F0ifm" value="first a" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmG7" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmG8" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmG9" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmGa" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmGb" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmGc">
+    <property role="TrG5h" value="SysMLv2InitialNodeMember_DocumentationBasicExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlasYBQD" resolve="SysMLv2InitialNodeMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmGd" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmGe" role="3EZMnx">
+        <property role="3F0ifm" value="first start;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmGf" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmGg" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmGh" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmGi" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmGj">
+    <property role="TrG5h" value="SysMLv2InitialNodeMember_DocumentationComplexExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlasYBQD" resolve="SysMLv2InitialNodeMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmGk" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmGl" role="3EZMnx">
+        <property role="3F0ifm" value="action trip {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmGm" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmGn" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmGo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmGp" role="3EZMnx">
+          <property role="3F0ifm" value="first start;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmGq" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmGr" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmGs" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmGt" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmGu" role="3EZMnx">
+          <property role="3F0ifm" value="then action drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmGv" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmGw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmGx" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmGy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmGz" role="3EZMnx">
+          <property role="3F0ifm" value="action start;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmG$" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmG_" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmGA" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmGB" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmGC" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmGD" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmGE">
+    <property role="TrG5h" value="SysMLv2TargetSuccession_DocumentationGrammar" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmGF" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmGG" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmGH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmGI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmGJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmGK" role="3EZMnx">
+          <property role="3F0ifm" value="then a ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmGL" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmGM" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmGN" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmGO" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmGP" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmGQ">
+    <property role="TrG5h" value="SysMLv2TargetSuccession_DocumentationBasicExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmGR" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmGS" role="3EZMnx">
+        <property role="3F0ifm" value="then drive;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmGT" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmGU" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmGV" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmGW" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmGX">
+    <property role="TrG5h" value="SysMLv2TargetSuccession_DocumentationComplexExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlasYBQE" resolve="SysMLv2TargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmGY" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmGZ" role="3EZMnx">
+        <property role="3F0ifm" value="action trip {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmH0" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmH1" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmH2" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmH3" role="3EZMnx">
+          <property role="3F0ifm" value="action start;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmH4" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmH5" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmH6" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmH7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmH8" role="3EZMnx">
+          <property role="3F0ifm" value="then action drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmH9" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmHa" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmHb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmHc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmHd" role="3EZMnx">
+          <property role="3F0ifm" value="then action park;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmHe" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmHf" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmHg" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmHh" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmHi" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmHj" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmHn">
+    <property role="TrG5h" value="SysMLv2DefaultTargetSuccession_DocumentationGrammar" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OE" resolve="SysMLv2DefaultTargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmHo" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmHp" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmHq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmHr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmHs" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmHt" role="3EZMnx">
+          <property role="3F0ifm" value="else a" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmHu" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmHv" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmHw" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmHx" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmHy" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmHz">
+    <property role="TrG5h" value="SysMLv2DefaultTargetSuccession_DocumentationBasicExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OE" resolve="SysMLv2DefaultTargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmH$" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmH_" role="3EZMnx">
+        <property role="3F0ifm" value="else drive;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmHA" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmHB" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmHC" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmHD" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmHE">
+    <property role="TrG5h" value="SysMLv2DefaultTargetSuccession_DocumentationComplexExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OE" resolve="SysMLv2DefaultTargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmHF" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmHG" role="3EZMnx">
+        <property role="3F0ifm" value="action refuelIfNeeded {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmHH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmHI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmHJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmHK" role="3EZMnx">
+          <property role="3F0ifm" value="decide checkFuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmHL" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmHM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmHN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmHO" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmHP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmHQ" role="3EZMnx">
+          <property role="3F0ifm" value="if fuelLow then refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmHR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmHS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmHT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmHU" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmHV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmHW" role="3EZMnx">
+          <property role="3F0ifm" value="else drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmHX" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmHY" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmHZ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmI0" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmI1" role="3EZMnx">
+          <property role="3F0ifm" value="action refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmI2" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmI3" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmI4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmI5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmI6" role="3EZMnx">
+          <property role="3F0ifm" value="action drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmI7" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmI8" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmI9" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmIa" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmIb" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmIc" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmId">
+    <property role="TrG5h" value="SysMLv2GuardedTargetSuccession_DocumentationGrammar" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OD" resolve="SysMLv2GuardedTargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmIe" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmIf" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmIg" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmIh" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmIi" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmIj" role="3EZMnx">
+          <property role="3F0ifm" value="if expr then a" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmIk" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmIl" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmIm" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmIn" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmIo" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmIp">
+    <property role="TrG5h" value="SysMLv2GuardedTargetSuccession_DocumentationBasicExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OD" resolve="SysMLv2GuardedTargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmIq" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmIr" role="3EZMnx">
+        <property role="3F0ifm" value="if fuelLow then refuel;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmIs" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmIt" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmIu" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmIv" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmIw">
+    <property role="TrG5h" value="SysMLv2GuardedTargetSuccession_DocumentationComplexExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OD" resolve="SysMLv2GuardedTargetSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmIx" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmIy" role="3EZMnx">
+        <property role="3F0ifm" value="action refuelIfNeeded {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmIz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmI$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmI_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmIA" role="3EZMnx">
+          <property role="3F0ifm" value="attribute fuelLow : Boolean;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmIB" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmIC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmID" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmIE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmIF" role="3EZMnx">
+          <property role="3F0ifm" value="decide checkFuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmIG" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmIH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmII" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmIJ" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmIK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmIL" role="3EZMnx">
+          <property role="3F0ifm" value="if fuelLow then refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmIM" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmIN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmIO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmIP" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmIQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmIR" role="3EZMnx">
+          <property role="3F0ifm" value="if not fuelLow then drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmIS" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmIT" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmIU" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmIV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmIW" role="3EZMnx">
+          <property role="3F0ifm" value="action refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmIX" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmIY" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmIZ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmJ0" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmJ1" role="3EZMnx">
+          <property role="3F0ifm" value="action drive;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmJ2" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmJ3" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmJ4" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmJ5" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmJ6" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmJ7" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmJ8">
+    <property role="TrG5h" value="SysMLv2GuardedSuccession_DocumentationGrammar" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmJ9" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmJa" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmJb" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmJc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmJd" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmJe" role="3EZMnx">
+          <property role="3F0ifm" value="[succession [&lt;shortName&gt;] name] first a if expr then b" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmJf" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmJg" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmJh" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmJi" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmJj" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmJk">
+    <property role="TrG5h" value="SysMLv2GuardedSuccession_DocumentationBasicExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmJl" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmJm" role="3EZMnx">
+        <property role="3F0ifm" value="first check if fuelLow then refuel;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmJn" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmJo" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmJp" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmJq" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmJr">
+    <property role="TrG5h" value="SysMLv2GuardedSuccession_DocumentationComplexExample" />
+    <property role="3GE5qa" value="succession" />
+    <ref role="1XX52x" to="5rf1:6wXJlatG1OC" resolve="SysMLv2GuardedSuccession" />
+    <node concept="3EZMnI" id="6ZoYoxyYmJs" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmJt" role="3EZMnx">
+        <property role="3F0ifm" value="action refuelIfNeeded {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmJu" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmJv" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmJw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmJx" role="3EZMnx">
+          <property role="3F0ifm" value="attribute fuelLow : Boolean;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmJy" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmJz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmJ$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmJ_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmJA" role="3EZMnx">
+          <property role="3F0ifm" value="action check;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmJB" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmJC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmJD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmJE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmJF" role="3EZMnx">
+          <property role="3F0ifm" value="action refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmJG" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmJH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmJI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmJJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmJK" role="3EZMnx">
+          <property role="3F0ifm" value="succession refuelPath first check if fuelLow then refuel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmJL" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmJM" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmJN" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmJO" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmJP" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmJQ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmJR">
+    <property role="TrG5h" value="SysMLv2ReturnParameterMember_DocumentationGrammar" />
+    <property role="3GE5qa" value="calc" />
+    <ref role="1XX52x" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmJS" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmJT" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmJU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmJV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmJW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmJX" role="3EZMnx">
+          <property role="3F0ifm" value="return name [mult] [: Type] [= value]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmJY" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmJZ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmK0" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmK1" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmK2" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmK3">
+    <property role="TrG5h" value="SysMLv2ReturnParameterMember_DocumentationBasicExample" />
+    <property role="3GE5qa" value="calc" />
+    <ref role="1XX52x" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmK4" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmK5" role="3EZMnx">
+        <property role="3F0ifm" value="return power : Real;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmK6" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmK7" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmK8" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmK9" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmKa">
+    <property role="TrG5h" value="SysMLv2ReturnParameterMember_DocumentationComplexExample" />
+    <property role="3GE5qa" value="calc" />
+    <ref role="1XX52x" to="5rf1:3aEYHDlf4Cs" resolve="SysMLv2ReturnParameterMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmKb" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmKc" role="3EZMnx">
+        <property role="3F0ifm" value="calc def Power {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmKd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmKe" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmKf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmKg" role="3EZMnx">
+          <property role="3F0ifm" value="in force : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmKh" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmKi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmKj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmKk" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmKl" role="3EZMnx">
+          <property role="3F0ifm" value="in speed : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmKm" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmKn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmKo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmKp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmKq" role="3EZMnx">
+          <property role="3F0ifm" value="return power : Real = force * speed;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmKr" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmKs" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmKt" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmKu" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmKv" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmKw" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmKx">
+    <property role="TrG5h" value="SysMLv2StateUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmKy" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmKz" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmK$" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmK_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmKA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmKB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmKC" role="3EZMnx">
+          <property role="3F0ifm" value="state [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmKD" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmKE" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmKF" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmKG" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmKH" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmKI" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] [parallel] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmKJ" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmKK" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmKL" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmKM" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmKN" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmKO">
+    <property role="TrG5h" value="SysMLv2StateUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmKP" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmKQ" role="3EZMnx">
+        <property role="3F0ifm" value="state off;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmKR" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmKS" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmKT" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmKU" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmKV">
+    <property role="TrG5h" value="SysMLv2StateUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmKW" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmKX" role="3EZMnx">
+        <property role="3F0ifm" value="state engineStates : EngineStates {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmKY" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmKZ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmL0" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmL1" role="3EZMnx">
+          <property role="3F0ifm" value="entry; then off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmL2" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmL3" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmL4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmL5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmL6" role="3EZMnx">
+          <property role="3F0ifm" value="state off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmL7" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmL8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmL9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLa" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmLb" role="3EZMnx">
+          <property role="3F0ifm" value="state on {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmLc" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmLd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmLe" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLf" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLg" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmLh" role="3EZMnx">
+          <property role="3F0ifm" value="entry action warmUp;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmLi" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmLj" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmLk" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLl" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLm" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmLn" role="3EZMnx">
+          <property role="3F0ifm" value="do action run;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmLo" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmLp" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmLq" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLr" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLs" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmLt" role="3EZMnx">
+          <property role="3F0ifm" value="exit action coolDown;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmLu" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmLv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmLw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmLy" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmLz" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmL$" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmL_" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmLA" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmLB" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmLC" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmLD">
+    <property role="TrG5h" value="SysMLv2ExhibitStateUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0a" resolve="SysMLv2ExhibitStateUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmLE" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmLF" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmLG" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmLH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmLI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmLK" role="3EZMnx">
+          <property role="3F0ifm" value="exhibit ( qname | state [&lt;shortName&gt;] name ) [mult] [ordered] [nonunique] [: Type]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmLL" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmLM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmLN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLO" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmLP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmLQ" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt; subsets] [:&gt;&gt; redefines] [= value] [parallel] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmLR" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmLS" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmLT" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmLU" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmLV" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmLW">
+    <property role="TrG5h" value="SysMLv2ExhibitStateUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0a" resolve="SysMLv2ExhibitStateUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmLX" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmLY" role="3EZMnx">
+        <property role="3F0ifm" value="exhibit state engineStates : EngineStates;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmLZ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmM0" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmM1" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmM2" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmM3">
+    <property role="TrG5h" value="SysMLv2ExhibitStateUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0a" resolve="SysMLv2ExhibitStateUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmM4" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmM5" role="3EZMnx">
+        <property role="3F0ifm" value="part engine : Engine {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmM6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmM7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmM8" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmM9" role="3EZMnx">
+          <property role="3F0ifm" value="exhibit state engineStates : EngineStates parallel {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmMa" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmMb" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmMc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMd" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmMf" role="3EZMnx">
+          <property role="3F0ifm" value="state power;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmMg" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmMh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmMi" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMj" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMk" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmMl" role="3EZMnx">
+          <property role="3F0ifm" value="state cooling;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmMm" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmMn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmMo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmMq" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmMr" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmMs" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmMt" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmMu" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmMv" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmMw" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmMx">
+    <property role="TrG5h" value="SysMLv2TransitionUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmMy" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmMz" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmM$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmM_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmMB" role="3EZMnx">
+          <property role="3F0ifm" value="transition [[&lt;shortName&gt;] name first] a [accept name] [if expr] [do action name] then" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmMC" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmMD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmME" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMF" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmMH" role="3EZMnx">
+          <property role="3F0ifm" value="b ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmMI" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmMJ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmMK" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmML" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmMM" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmMN">
+    <property role="TrG5h" value="SysMLv2TransitionUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmMO" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmMP" role="3EZMnx">
+        <property role="3F0ifm" value="transition first off accept StartSignal then on;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmMQ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmMR" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmMS" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmMT" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmMU">
+    <property role="TrG5h" value="SysMLv2TransitionUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmMV" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmMW" role="3EZMnx">
+        <property role="3F0ifm" value="state def EngineStates {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmMX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmMY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmMZ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmN0" role="3EZMnx">
+          <property role="3F0ifm" value="state off;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmN1" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmN2" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmN3" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmN4" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmN5" role="3EZMnx">
+          <property role="3F0ifm" value="state on;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmN6" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmN7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmN8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmN9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmNa" role="3EZMnx">
+          <property role="3F0ifm" value="transition start" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmNb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmNc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmNd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNe" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmNg" role="3EZMnx">
+          <property role="3F0ifm" value="first off" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmNh" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmNi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmNj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNk" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNl" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmNm" role="3EZMnx">
+          <property role="3F0ifm" value="accept StartSignal" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmNn" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmNo" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmNp" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNq" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNr" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmNs" role="3EZMnx">
+          <property role="3F0ifm" value="if ignition" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmNt" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmNu" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmNv" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNw" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmNy" role="3EZMnx">
+          <property role="3F0ifm" value="do action ignite" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmNz" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmN$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmN_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNA" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmNC" role="3EZMnx">
+          <property role="3F0ifm" value="then on;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmND" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmNE" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmNF" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmNG" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmNH" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmNI" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmNJ">
+    <property role="TrG5h" value="SysMLv2EntryActionMember_DocumentationGrammar" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXQ" resolve="SysMLv2EntryActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmNK" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmNL" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmNM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmNN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmNO" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmNP" role="3EZMnx">
+          <property role="3F0ifm" value="entry action [name] [: Type] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmNQ" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmNR" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmNS" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmNT" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmNU" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmNV">
+    <property role="TrG5h" value="SysMLv2EntryActionMember_DocumentationBasicExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXQ" resolve="SysMLv2EntryActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmNW" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmNX" role="3EZMnx">
+        <property role="3F0ifm" value="entry action warmUp;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmNY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmNZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmO0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmO1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmO2">
+    <property role="TrG5h" value="SysMLv2EntryActionMember_DocumentationComplexExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXQ" resolve="SysMLv2EntryActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmO3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmO4" role="3EZMnx">
+        <property role="3F0ifm" value="state on {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmO5" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmO6" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmO7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmO8" role="3EZMnx">
+          <property role="3F0ifm" value="entry action warmUp : WarmUp {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmO9" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmOa" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmOb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmOc" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmOd" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmOe" role="3EZMnx">
+          <property role="3F0ifm" value="in temperature : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmOf" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmOg" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmOh" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmOi" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmOj" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmOk" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmOl" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmOm" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmOn" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmOo" role="3EZMnx">
+          <property role="3F0ifm" value="do action run;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmOp" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmOq" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmOr" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmOs" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmOt" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmOu" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmOv">
+    <property role="TrG5h" value="SysMLv2DoActionMember_DocumentationGrammar" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXR" resolve="SysMLv2DoActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmOw" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmOx" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmOy" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmOz" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmO$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmO_" role="3EZMnx">
+          <property role="3F0ifm" value="do action [name] [: Type] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmOA" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmOB" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmOC" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmOD" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmOE" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmOF">
+    <property role="TrG5h" value="SysMLv2DoActionMember_DocumentationBasicExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXR" resolve="SysMLv2DoActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmOG" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmOH" role="3EZMnx">
+        <property role="3F0ifm" value="do action run;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmOI" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmOJ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmOK" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmOL" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmOM">
+    <property role="TrG5h" value="SysMLv2DoActionMember_DocumentationComplexExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXR" resolve="SysMLv2DoActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmON" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmOO" role="3EZMnx">
+        <property role="3F0ifm" value="state on {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmOP" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmOQ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmOR" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmOS" role="3EZMnx">
+          <property role="3F0ifm" value="entry action warmUp;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmOT" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmOU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmOV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmOW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmOX" role="3EZMnx">
+          <property role="3F0ifm" value="do action run : Run {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmOY" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmOZ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmP0" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmP1" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmP2" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmP3" role="3EZMnx">
+          <property role="3F0ifm" value="in throttle : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmP4" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmP5" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmP6" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmP7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmP8" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmP9" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmPa" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmPb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmPc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmPd" role="3EZMnx">
+          <property role="3F0ifm" value="exit action coolDown;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmPe" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmPf" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmPg" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmPh" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmPi" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmPj" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmPk">
+    <property role="TrG5h" value="SysMLv2ExitActionMember_DocumentationGrammar" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXS" resolve="SysMLv2ExitActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmPl" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmPm" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmPn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmPo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmPp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmPq" role="3EZMnx">
+          <property role="3F0ifm" value="exit action [name] [: Type] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmPr" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmPs" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmPt" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmPu" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmPv" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmPw">
+    <property role="TrG5h" value="SysMLv2ExitActionMember_DocumentationBasicExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXS" resolve="SysMLv2ExitActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmPx" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmPy" role="3EZMnx">
+        <property role="3F0ifm" value="exit action coolDown;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmPz" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmP$" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmP_" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmPA" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmPB">
+    <property role="TrG5h" value="SysMLv2ExitActionMember_DocumentationComplexExample" />
+    <property role="3GE5qa" value="state" />
+    <ref role="1XX52x" to="5rf1:7O9Ql6xWDXS" resolve="SysMLv2ExitActionMember" />
+    <node concept="3EZMnI" id="6ZoYoxyYmPC" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmPD" role="3EZMnx">
+        <property role="3F0ifm" value="state on {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmPE" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmPF" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmPG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmPH" role="3EZMnx">
+          <property role="3F0ifm" value="do action run;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmPI" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmPJ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmPK" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmPL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmPM" role="3EZMnx">
+          <property role="3F0ifm" value="exit action coolDown : CoolDown {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmPN" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmPO" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmPP" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmPQ" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmPR" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmPS" role="3EZMnx">
+          <property role="3F0ifm" value="out finalTemperature : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmPT" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmPU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmPV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmPW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmPX" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmPY" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmPZ" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmQ0" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmQ1" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmQ2" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmQ3" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmQ7">
+    <property role="TrG5h" value="SysMLv2CalculationUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmQ8" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmQ9" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmQa" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmQb" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmQc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQd" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmQe" role="3EZMnx">
+          <property role="3F0ifm" value="calc [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmQf" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmQg" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmQh" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQi" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmQk" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmQl" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmQm" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmQn" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmQo" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmQp" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmQq">
+    <property role="TrG5h" value="SysMLv2CalculationUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmQr" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmQs" role="3EZMnx">
+        <property role="3F0ifm" value="calc power : Power;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmQt" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmQu" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmQv" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmQw" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmQx">
+    <property role="TrG5h" value="SysMLv2CalculationUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmQy" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmQz" role="3EZMnx">
+        <property role="3F0ifm" value="part engine : Engine {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmQ$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmQ_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmQB" role="3EZMnx">
+          <property role="3F0ifm" value="calc power : Power {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmQC" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmQD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmQE" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQF" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmQH" role="3EZMnx">
+          <property role="3F0ifm" value="in force = engine.force;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmQI" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmQJ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmQK" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQL" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQM" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmQN" role="3EZMnx">
+          <property role="3F0ifm" value="in speed = engine.speed;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmQO" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmQP" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmQQ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQR" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmQS" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmQT" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmQU" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmQV" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmQW" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmQX" role="3EZMnx">
+          <property role="3F0ifm" value="attribute ratedPower = power.power;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmQY" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmQZ" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmR0" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmR1" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmR2" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmR3" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmR4">
+    <property role="TrG5h" value="SysMLv2ConstraintUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmR5" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmR6" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmR7" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmR8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmR9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRa" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmRb" role="3EZMnx">
+          <property role="3F0ifm" value="constraint [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmRc" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmRd" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmRe" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRf" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRg" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmRh" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmRi" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmRj" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmRk" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmRl" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmRm" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmRn">
+    <property role="TrG5h" value="SysMLv2ConstraintUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmRo" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmRp" role="3EZMnx">
+        <property role="3F0ifm" value="constraint massLimit : MassLimit;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmRq" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmRr" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmRs" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmRt" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmRu">
+    <property role="TrG5h" value="SysMLv2ConstraintUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmRv" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmRw" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle : Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmRx" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmRy" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRz" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmR$" role="3EZMnx">
+          <property role="3F0ifm" value="constraint massLimit : MassLimit {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmR_" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmRA" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmRB" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRC" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRD" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmRE" role="3EZMnx">
+          <property role="3F0ifm" value="in mass = vehicle.mass;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmRF" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmRG" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmRH" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRI" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmRJ" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmRK" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmRL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmRM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmRN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmRO" role="3EZMnx">
+          <property role="3F0ifm" value="constraint { vehicle.mass &gt; 0 [kg] }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmRP" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmRQ" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmRR" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmRS" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmRT" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmRU" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmRV">
+    <property role="TrG5h" value="SysMLv2AssertConstraintUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmRW" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmRX" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmRY" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmRZ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmS0" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmS1" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmS2" role="3EZMnx">
+          <property role="3F0ifm" value="assert [not] ( qname | constraint [&lt;shortName&gt;] name ) [mult] [ordered] [nonunique]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmS3" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmS4" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmS5" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmS6" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmS7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmS8" role="3EZMnx">
+          <property role="3F0ifm" value="[: Type] [:&gt; subsets] [:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmS9" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmSa" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmSb" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmSc" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmSd" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmSe">
+    <property role="TrG5h" value="SysMLv2AssertConstraintUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmSf" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmSg" role="3EZMnx">
+        <property role="3F0ifm" value="assert constraint massLimit : MassLimit;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmSh" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmSi" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmSj" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmSk" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmSl">
+    <property role="TrG5h" value="SysMLv2AssertConstraintUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tY" resolve="SysMLv2AssertConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmSm" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmSn" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicle : Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmSo" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmSp" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmSq" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmSr" role="3EZMnx">
+          <property role="3F0ifm" value="assert constraint massOk : MassLimit {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmSs" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmSt" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmSu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmSv" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmSw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmSx" role="3EZMnx">
+          <property role="3F0ifm" value="in mass = vehicle.mass;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmSy" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmSz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmS$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmS_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmSA" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmSB" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmSC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmSD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmSE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmSF" role="3EZMnx">
+          <property role="3F0ifm" value="assert not constraint { vehicle.speed &lt; 0 [km/h] }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmSG" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmSH" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmSI" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmSJ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmSK" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmSL" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmSM">
+    <property role="TrG5h" value="SysMLv2RequirementUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmSN" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmSO" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmSP" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmSQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmSR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmSS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmST" role="3EZMnx">
+          <property role="3F0ifm" value="requirement [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmSU" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmSV" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmSW" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmSX" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmSY" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmSZ" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmT0" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmT1" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmT2" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmT3" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmT4" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmT5">
+    <property role="TrG5h" value="SysMLv2RequirementUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmT6" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmT7" role="3EZMnx">
+        <property role="3F0ifm" value="requirement massReq : MassRequirement;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmT8" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmT9" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmTa" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmTb" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmTc">
+    <property role="TrG5h" value="SysMLv2RequirementUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmTd" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmTe" role="3EZMnx">
+        <property role="3F0ifm" value="requirement vehicleRequirements {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmTf" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmTg" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTh" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmTi" role="3EZMnx">
+          <property role="3F0ifm" value="requirement &lt;'R1.1'&gt; massReq : MassRequirement {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmTj" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmTk" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmTl" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTm" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTn" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmTo" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmTp" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmTq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmTr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTs" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTt" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmTu" role="3EZMnx">
+          <property role="3F0ifm" value="attribute :&gt;&gt; massRequired = 2000 [kg];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmTv" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmTw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmTx" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTy" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmTz" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmT$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmT_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmTA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmTC" role="3EZMnx">
+          <property role="3F0ifm" value="requirement &lt;'R1.2'&gt; speedReq : SpeedRequirement;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmTD" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmTE" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmTF" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmTG" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmTH" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmTI" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmTJ">
+    <property role="TrG5h" value="SysMLv2SatisfyRequirementUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0c" resolve="SysMLv2SatisfyRequirementUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmTK" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmTL" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmTM" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmTN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmTO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmTQ" role="3EZMnx">
+          <property role="3F0ifm" value="[assert [not]] satisfy ( qname | requirement [&lt;shortName&gt;] name ) [mult] [ordered]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmTR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmTS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmTT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTU" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmTV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmTW" role="3EZMnx">
+          <property role="3F0ifm" value="[nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines] [= value] [by qname] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmTX" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmTY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmTZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmU0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmU1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmU2">
+    <property role="TrG5h" value="SysMLv2SatisfyRequirementUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0c" resolve="SysMLv2SatisfyRequirementUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmU3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmU4" role="3EZMnx">
+        <property role="3F0ifm" value="satisfy massReq by vehicle;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmU5" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmU6" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmU7" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmU8" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmU9">
+    <property role="TrG5h" value="SysMLv2SatisfyRequirementUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0c" resolve="SysMLv2SatisfyRequirementUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmUa" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmUb" role="3EZMnx">
+        <property role="3F0ifm" value="part system {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmUc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmUd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmUf" role="3EZMnx">
+          <property role="3F0ifm" value="part vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmUg" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmUh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmUi" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmUk" role="3EZMnx">
+          <property role="3F0ifm" value="satisfy requirement massSatisfaction : MassRequirement by vehicle {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmUl" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmUm" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmUn" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUo" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmUq" role="3EZMnx">
+          <property role="3F0ifm" value="attribute :&gt;&gt; massActual = vehicle.mass;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmUr" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmUs" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmUt" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUu" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmUv" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmUw" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmUx" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmUy" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUz" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmU$" role="3EZMnx">
+          <property role="3F0ifm" value="assert not satisfy speedReq by vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmU_" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmUA" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmUB" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmUC" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmUD" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmUE" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmUF">
+    <property role="TrG5h" value="SysMLv2RequirementConstraintUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURD" resolve="SysMLv2RequirementConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmUG" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmUH" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmUI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmUJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmUL" role="3EZMnx">
+          <property role="3F0ifm" value="( assume | require ) ( qname | constraint [&lt;shortName&gt;] name ) [mult] [ordered]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmUM" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmUN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmUO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUP" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmUQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmUR" role="3EZMnx">
+          <property role="3F0ifm" value="[nonunique] [: Type] [:&gt; subsets] [:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmUS" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmUT" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmUU" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmUV" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmUW" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmUX">
+    <property role="TrG5h" value="SysMLv2RequirementConstraintUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURD" resolve="SysMLv2RequirementConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmUY" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmUZ" role="3EZMnx">
+        <property role="3F0ifm" value="require constraint { massActual &lt;= massRequired }" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmV0" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmV1" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmV2" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmV3" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmV4">
+    <property role="TrG5h" value="SysMLv2RequirementConstraintUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURD" resolve="SysMLv2RequirementConstraintUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmV5" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmV6" role="3EZMnx">
+        <property role="3F0ifm" value="requirement def MassRequirement {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmV7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmV8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmV9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmVa" role="3EZMnx">
+          <property role="3F0ifm" value="attribute massActual : ISQ::MassValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmVb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmVc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmVd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmVf" role="3EZMnx">
+          <property role="3F0ifm" value="attribute massRequired : ISQ::MassValue;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmVg" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmVh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmVi" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmVk" role="3EZMnx">
+          <property role="3F0ifm" value="assume constraint { massRequired &gt; 0 [kg] }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmVl" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmVm" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmVn" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmVp" role="3EZMnx">
+          <property role="3F0ifm" value="require constraint massLimit : MassLimit {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmVq" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmVr" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmVs" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVt" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVu" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmVv" role="3EZMnx">
+          <property role="3F0ifm" value="in mass = massActual;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmVw" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmVx" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmVy" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVz" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmV$" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmV_" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmVA" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmVB" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmVC" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmVD" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmVE" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmVF">
+    <property role="TrG5h" value="SysMLv2FramedConcernUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURE" resolve="SysMLv2FramedConcernUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmVG" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmVH" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmVI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmVJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmVL" role="3EZMnx">
+          <property role="3F0ifm" value="frame ( qname | concern [&lt;shortName&gt;] name ) [mult] [ordered] [nonunique] [: Type]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmVM" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmVN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmVO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVP" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmVQ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmVR" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt; subsets] [:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmVS" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmVT" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmVU" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmVV" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmVW" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmVX">
+    <property role="TrG5h" value="SysMLv2FramedConcernUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURE" resolve="SysMLv2FramedConcernUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmVY" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmVZ" role="3EZMnx">
+        <property role="3F0ifm" value="frame concern safety : Safety;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmW0" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmW1" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmW2" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmW3" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmW4">
+    <property role="TrG5h" value="SysMLv2FramedConcernUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURE" resolve="SysMLv2FramedConcernUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmW5" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmW6" role="3EZMnx">
+        <property role="3F0ifm" value="requirement def SafetyRequirement {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmW7" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmW8" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmW9" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmWa" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmWb" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmWc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmWd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmWe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmWf" role="3EZMnx">
+          <property role="3F0ifm" value="frame concern safety : Safety;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmWg" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmWh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmWi" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmWj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmWk" role="3EZMnx">
+          <property role="3F0ifm" value="frame emissions;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmWl" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmWm" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmWn" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmWo" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmWp" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmWq" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmWr">
+    <property role="TrG5h" value="SysMLv2ConcernUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tQ" resolve="SysMLv2ConcernUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmWs" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmWt" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmWu" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmWv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmWw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmWx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmWy" role="3EZMnx">
+          <property role="3F0ifm" value="concern [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmWz" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmW$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmW_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmWA" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmWB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmWC" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmWD" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmWE" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmWF" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmWG" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmWH" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmWI">
+    <property role="TrG5h" value="SysMLv2ConcernUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tQ" resolve="SysMLv2ConcernUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmWJ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmWK" role="3EZMnx">
+        <property role="3F0ifm" value="concern safety : Safety;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmWL" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmWM" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmWN" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmWO" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmWP">
+    <property role="TrG5h" value="SysMLv2ConcernUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tQ" resolve="SysMLv2ConcernUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmWQ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmWR" role="3EZMnx">
+        <property role="3F0ifm" value="viewpoint def SafetyViewpoint {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmWS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmWT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmWU" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmWV" role="3EZMnx">
+          <property role="3F0ifm" value="concern safety : Safety {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmWW" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmWX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmWY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmWZ" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmX0" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmX1" role="3EZMnx">
+          <property role="3F0ifm" value="stakeholder driver : Driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmX2" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmX3" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmX4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmX5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmX6" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmX7" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmX8" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmX9" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmXa" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmXb" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmXc" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmXd">
+    <property role="TrG5h" value="SysMLv2SubjectUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmXe" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmXf" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmXg" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmXh" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmXi" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmXj" role="3EZMnx">
+          <property role="3F0ifm" value="subject [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmXk" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmXl" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmXm" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmXn" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmXo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmXp" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmXq" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmXr" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmXs" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmXt" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmXu" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmXv">
+    <property role="TrG5h" value="SysMLv2SubjectUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmXw" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmXx" role="3EZMnx">
+        <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmXy" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmXz" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmX$" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmX_" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmXA">
+    <property role="TrG5h" value="SysMLv2SubjectUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4b" resolve="SysMLv2SubjectUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmXB" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmXC" role="3EZMnx">
+        <property role="3F0ifm" value="requirement def MassRequirement {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmXD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmXE" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmXF" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmXG" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* The subject is the element the requirement is about. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmXH" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmXI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmXJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmXK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmXL" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmXM" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmXN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmXO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmXP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmXQ" role="3EZMnx">
+          <property role="3F0ifm" value="require constraint { vehicle.mass &lt;= 2000 [kg] }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmXR" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmXS" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmXT" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmXU" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmXV" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmXW" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmXX">
+    <property role="TrG5h" value="SysMLv2ActorUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4c" resolve="SysMLv2ActorUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmXY" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmXZ" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmY0" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmY1" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmY2" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmY3" role="3EZMnx">
+          <property role="3F0ifm" value="actor [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmY4" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmY5" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmY6" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmY7" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmY8" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmY9" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmYa" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmYb" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmYc" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmYd" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmYe" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmYf">
+    <property role="TrG5h" value="SysMLv2ActorUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4c" resolve="SysMLv2ActorUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmYg" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmYh" role="3EZMnx">
+        <property role="3F0ifm" value="actor driver : Driver;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmYi" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmYj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmYk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmYl" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmYm">
+    <property role="TrG5h" value="SysMLv2ActorUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4c" resolve="SysMLv2ActorUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmYn" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmYo" role="3EZMnx">
+        <property role="3F0ifm" value="use case def TransportPassenger {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmYp" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmYq" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmYr" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmYs" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmYt" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmYu" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmYv" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmYw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmYx" role="3EZMnx">
+          <property role="3F0ifm" value="actor driver : Driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmYy" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmYz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmY$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmY_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmYA" role="3EZMnx">
+          <property role="3F0ifm" value="actor passengers : Person[0..4];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmYB" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmYC" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmYD" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmYE" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmYF" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmYG" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmYK">
+    <property role="TrG5h" value="SysMLv2StakeholderUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURG" resolve="SysMLv2StakeholderUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmYL" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmYM" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmYN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmYO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmYP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmYQ" role="3EZMnx">
+          <property role="3F0ifm" value="stakeholder [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmYR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmYS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmYT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmYU" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmYV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmYW" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmYX" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmYY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmYZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmZ0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmZ1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmZ2">
+    <property role="TrG5h" value="SysMLv2StakeholderUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURG" resolve="SysMLv2StakeholderUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmZ3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmZ4" role="3EZMnx">
+        <property role="3F0ifm" value="stakeholder driver : Driver;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmZ5" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmZ6" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmZ7" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmZ8" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmZ9">
+    <property role="TrG5h" value="SysMLv2StakeholderUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURG" resolve="SysMLv2StakeholderUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmZa" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmZb" role="3EZMnx">
+        <property role="3F0ifm" value="concern def Safety {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmZc" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmZd" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmZf" role="3EZMnx">
+          <property role="3F0ifm" value="stakeholder driver : Driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmZg" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmZh" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmZi" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZj" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmZk" role="3EZMnx">
+          <property role="3F0ifm" value="stakeholder regulator : Regulator {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmZl" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmZm" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmZn" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZo" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZp" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmZq" role="3EZMnx">
+          <property role="3F0ifm" value="attribute jurisdiction : String;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmZr" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmZs" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmZt" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZu" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmZv" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmZw" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYmZx" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmZy" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmZz" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmZ$" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmZ_" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmZA">
+    <property role="TrG5h" value="SysMLv2ObjectiveUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4d" resolve="SysMLv2ObjectiveUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmZB" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmZC" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmZD" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmZE" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZF" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmZG" role="3EZMnx">
+          <property role="3F0ifm" value="objective [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmZH" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYmZI" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYmZJ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZK" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYmZL" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYmZM" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYmZN" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmZO" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmZP" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmZQ" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmZR" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmZS">
+    <property role="TrG5h" value="SysMLv2ObjectiveUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4d" resolve="SysMLv2ObjectiveUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYmZT" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYmZU" role="3EZMnx">
+        <property role="3F0ifm" value="objective { doc /* Show that the brakes work. */ }" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYmZV" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYmZW" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYmZX" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYmZY" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYmZZ">
+    <property role="TrG5h" value="SysMLv2ObjectiveUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:6jBzJlBLx4d" resolve="SysMLv2ObjectiveUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn00" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn01" role="3EZMnx">
+        <property role="3F0ifm" value="case def CheckBrakes {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn02" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn03" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn04" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn05" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn06" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn07" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn08" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn09" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn0a" role="3EZMnx">
+          <property role="3F0ifm" value="objective brakingObjective {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn0b" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn0c" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn0d" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0e" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0f" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn0g" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Stop from 100 km/h within 40 m. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn0h" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn0i" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn0j" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0k" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0l" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn0m" role="3EZMnx">
+          <property role="3F0ifm" value="require constraint { stoppingDistance &lt;= 40 [m] }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn0n" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn0o" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn0p" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0q" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn0r" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn0s" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn0t" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn0u" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn0v" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn0w" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn0x" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn0y">
+    <property role="TrG5h" value="SysMLv2CaseUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn0z" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn0$" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn0_" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn0A" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn0B" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0C" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn0D" role="3EZMnx">
+          <property role="3F0ifm" value="case [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn0E" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn0F" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn0G" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0H" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn0I" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn0J" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn0K" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn0L" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn0M" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn0N" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn0O" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn0P">
+    <property role="TrG5h" value="SysMLv2CaseUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn0Q" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn0R" role="3EZMnx">
+        <property role="3F0ifm" value="case checkBrakes : CheckBrakes;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn0S" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn0T" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn0U" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn0V" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn0W">
+    <property role="TrG5h" value="SysMLv2CaseUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn0X" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn0Y" role="3EZMnx">
+        <property role="3F0ifm" value="part testBench {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn0Z" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn10" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn11" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn12" role="3EZMnx">
+          <property role="3F0ifm" value="case checkBrakes : CheckBrakes {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn13" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn14" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn15" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn16" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn17" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn18" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle = testVehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn19" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn1a" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn1b" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1c" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1d" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn1e" role="3EZMnx">
+          <property role="3F0ifm" value="return result : Boolean;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn1f" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn1g" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn1h" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1i" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn1j" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn1k" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn1l" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn1m" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn1n" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn1o" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn1p" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn1q">
+    <property role="TrG5h" value="SysMLv2AnalysisCaseUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tS" resolve="SysMLv2AnalysisCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn1r" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn1s" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn1t" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn1u" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn1v" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1w" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn1x" role="3EZMnx">
+          <property role="3F0ifm" value="analysis [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn1y" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn1z" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn1$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1_" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1A" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn1B" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn1C" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn1D" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn1E" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn1F" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn1G" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn1H">
+    <property role="TrG5h" value="SysMLv2AnalysisCaseUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tS" resolve="SysMLv2AnalysisCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn1I" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn1J" role="3EZMnx">
+        <property role="3F0ifm" value="analysis fuelEconomy : FuelEconomyAnalysis;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn1K" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn1L" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn1M" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn1N" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn1O">
+    <property role="TrG5h" value="SysMLv2AnalysisCaseUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tS" resolve="SysMLv2AnalysisCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn1P" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn1Q" role="3EZMnx">
+        <property role="3F0ifm" value="part studies {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn1R" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn1S" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1T" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn1U" role="3EZMnx">
+          <property role="3F0ifm" value="analysis fuelEconomy : FuelEconomyAnalysis {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn1V" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn1W" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn1X" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1Y" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn1Z" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn20" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle = testVehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn21" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn22" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn23" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn24" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn25" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn26" role="3EZMnx">
+          <property role="3F0ifm" value="in attribute cycle = wltpCycle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn27" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn28" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn29" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2a" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2b" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn2c" role="3EZMnx">
+          <property role="3F0ifm" value="return attribute consumption : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn2d" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn2e" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn2f" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2g" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn2h" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn2i" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn2j" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn2k" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn2l" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn2m" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn2n" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn2o">
+    <property role="TrG5h" value="SysMLv2VerificationCaseUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tT" resolve="SysMLv2VerificationCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn2p" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn2q" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn2r" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn2s" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn2t" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2u" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn2v" role="3EZMnx">
+          <property role="3F0ifm" value="verification [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn2w" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn2x" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn2y" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2z" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn2_" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn2A" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn2B" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn2C" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn2D" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn2E" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn2F">
+    <property role="TrG5h" value="SysMLv2VerificationCaseUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tT" resolve="SysMLv2VerificationCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn2G" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn2H" role="3EZMnx">
+        <property role="3F0ifm" value="verification massTest : MassTest;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn2I" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn2J" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn2K" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn2L" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn2M">
+    <property role="TrG5h" value="SysMLv2VerificationCaseUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tT" resolve="SysMLv2VerificationCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn2N" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn2O" role="3EZMnx">
+        <property role="3F0ifm" value="part testPlan {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn2P" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn2Q" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2R" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn2S" role="3EZMnx">
+          <property role="3F0ifm" value="verification massTest : MassTest {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn2T" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn2U" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn2V" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2W" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn2X" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn2Y" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle = prototype;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn2Z" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn30" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn31" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn32" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn33" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn34" role="3EZMnx">
+          <property role="3F0ifm" value="objective {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn35" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn36" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn37" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn38" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn39" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3a" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn3b" role="3EZMnx">
+          <property role="3F0ifm" value="verify massReq;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn3c" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn3d" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn3e" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3f" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3g" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn3h" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn3i" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn3j" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn3k" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3l" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn3m" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn3n" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn3o" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn3p" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn3q" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn3r" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn3s" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn3t">
+    <property role="TrG5h" value="SysMLv2RequirementVerificationUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURF" resolve="SysMLv2RequirementVerificationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn3u" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn3v" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn3w" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn3x" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3y" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn3z" role="3EZMnx">
+          <property role="3F0ifm" value="verify ( qname | requirement [&lt;shortName&gt;] name ) [mult] [ordered] [nonunique]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn3$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn3_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn3A" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3B" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3C" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn3D" role="3EZMnx">
+          <property role="3F0ifm" value="[: Type] [:&gt; subsets] [:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn3E" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn3F" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn3G" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn3H" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn3I" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn3J">
+    <property role="TrG5h" value="SysMLv2RequirementVerificationUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURF" resolve="SysMLv2RequirementVerificationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn3K" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn3L" role="3EZMnx">
+        <property role="3F0ifm" value="verify massReq;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn3M" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn3N" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn3O" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn3P" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn3Q">
+    <property role="TrG5h" value="SysMLv2RequirementVerificationUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:6r95PavsURF" resolve="SysMLv2RequirementVerificationUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn3R" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn3S" role="3EZMnx">
+        <property role="3F0ifm" value="verification def MassTest {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn3T" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn3U" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn3V" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn3W" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn3X" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn3Y" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn3Z" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn40" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn41" role="3EZMnx">
+          <property role="3F0ifm" value="objective {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn42" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn43" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn44" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn45" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn46" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn47" role="3EZMnx">
+          <property role="3F0ifm" value="verify requirement massRequirement : MassRequirement {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn48" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn49" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn4a" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4b" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4c" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4d" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn4e" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle = MassTest::vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn4f" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn4g" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn4h" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4i" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4j" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn4k" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn4l" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn4m" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn4n" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4o" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn4p" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn4q" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn4r" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn4s" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn4t" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn4u" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn4v" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn4w">
+    <property role="TrG5h" value="SysMLv2UseCaseUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tU" resolve="SysMLv2UseCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn4x" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn4y" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn4z" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn4$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn4_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4A" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn4B" role="3EZMnx">
+          <property role="3F0ifm" value="use case [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn4C" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn4D" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn4E" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4F" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4G" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn4H" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn4I" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn4J" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn4K" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn4L" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn4M" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn4N">
+    <property role="TrG5h" value="SysMLv2UseCaseUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tU" resolve="SysMLv2UseCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn4O" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn4P" role="3EZMnx">
+        <property role="3F0ifm" value="use case transport : TransportPassenger;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn4Q" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn4R" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn4S" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn4T" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn4U">
+    <property role="TrG5h" value="SysMLv2UseCaseUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tU" resolve="SysMLv2UseCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn4V" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn4W" role="3EZMnx">
+        <property role="3F0ifm" value="part vehicleSystem {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn4X" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn4Y" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn4Z" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn50" role="3EZMnx">
+          <property role="3F0ifm" value="use case transport : TransportPassenger {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn51" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn52" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn53" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn54" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn55" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn56" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle = car;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn57" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn58" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn59" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5a" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5b" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn5c" role="3EZMnx">
+          <property role="3F0ifm" value="actor driver = alice;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn5d" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn5e" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn5f" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5g" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn5h" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn5i" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn5j" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn5k" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn5l" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn5m" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn5n" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn5o">
+    <property role="TrG5h" value="SysMLv2IncludeUseCaseUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0b" resolve="SysMLv2IncludeUseCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn5p" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn5q" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn5r" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn5s" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn5t" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5u" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn5v" role="3EZMnx">
+          <property role="3F0ifm" value="include ( qname | use case [&lt;shortName&gt;] name ) [mult] [ordered] [nonunique] [: Type]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn5w" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn5x" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn5y" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5z" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn5_" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt; subsets] [:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn5A" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn5B" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn5C" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn5D" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn5E" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn5F">
+    <property role="TrG5h" value="SysMLv2IncludeUseCaseUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0b" resolve="SysMLv2IncludeUseCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn5G" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn5H" role="3EZMnx">
+        <property role="3F0ifm" value="include use case enterVehicle : EnterVehicle;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn5I" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn5J" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn5K" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn5L" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn5M">
+    <property role="TrG5h" value="SysMLv2IncludeUseCaseUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:7ij$NeFzM0b" resolve="SysMLv2IncludeUseCaseUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn5N" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn5O" role="3EZMnx">
+        <property role="3F0ifm" value="use case def TransportPassenger {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn5P" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn5Q" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5R" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn5S" role="3EZMnx">
+          <property role="3F0ifm" value="subject vehicle : Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn5T" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn5U" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn5V" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn5W" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn5X" role="3EZMnx">
+          <property role="3F0ifm" value="actor driver : Driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn5Y" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn5Z" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn60" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn61" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn62" role="3EZMnx">
+          <property role="3F0ifm" value="include use case enterVehicle : EnterVehicle {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn63" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn64" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn65" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn66" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn67" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn68" role="3EZMnx">
+          <property role="3F0ifm" value="actor :&gt;&gt; driver = TransportPassenger::driver;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn69" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn6a" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn6b" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn6c" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn6d" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn6e" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn6f" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn6g" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn6h" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn6i" role="3EZMnx">
+          <property role="3F0ifm" value="include exitVehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn6j" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn6k" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn6l" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn6m" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn6n" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn6o" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn6p">
+    <property role="TrG5h" value="SysMLv2ViewUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLRx" resolve="SysMLv2ViewUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn6q" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn6r" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn6s" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn6t" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn6u" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn6v" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn6w" role="3EZMnx">
+          <property role="3F0ifm" value="view [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn6x" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn6y" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn6z" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn6$" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn6_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn6A" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn6B" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn6C" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn6D" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn6E" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn6F" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn6G">
+    <property role="TrG5h" value="SysMLv2ViewUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLRx" resolve="SysMLv2ViewUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn6H" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn6I" role="3EZMnx">
+        <property role="3F0ifm" value="view partsTree : PartsTreeView;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn6J" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn6K" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn6L" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn6M" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn6N">
+    <property role="TrG5h" value="SysMLv2ViewUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLRx" resolve="SysMLv2ViewUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn6O" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn6P" role="3EZMnx">
+        <property role="3F0ifm" value="view vehicleStructure : PartsTreeView {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn6Q" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn6R" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn6S" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn6T" role="3EZMnx">
+          <property role="3F0ifm" value="expose vehicle::**;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn6U" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn6V" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn6W" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn6X" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn6Y" role="3EZMnx">
+          <property role="3F0ifm" value="filter @SysML::PartUsage;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn6Z" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn70" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn71" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn72" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn73" role="3EZMnx">
+          <property role="3F0ifm" value="render asTreeDiagram;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn74" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn75" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn76" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn77" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn78" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn79" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn7a">
+    <property role="TrG5h" value="SysMLv2ViewpointUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tV" resolve="SysMLv2ViewpointUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn7b" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn7c" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn7d" role="3EZMnx">
+        <property role="3F0ifm" value="[individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn7e" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn7f" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn7g" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn7h" role="3EZMnx">
+          <property role="3F0ifm" value="viewpoint [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn7i" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn7j" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn7k" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn7l" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn7m" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn7n" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn7o" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn7p" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn7q" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn7r" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn7s" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn7t">
+    <property role="TrG5h" value="SysMLv2ViewpointUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tV" resolve="SysMLv2ViewpointUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn7u" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn7v" role="3EZMnx">
+        <property role="3F0ifm" value="viewpoint structure : StructureViewpoint;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn7w" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn7x" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn7y" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn7z" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn7$">
+    <property role="TrG5h" value="SysMLv2ViewpointUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:5wFVtxwZ4tV" resolve="SysMLv2ViewpointUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn7_" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn7A" role="3EZMnx">
+        <property role="3F0ifm" value="view def PartsTreeView {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn7B" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn7C" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn7D" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn7E" role="3EZMnx">
+          <property role="3F0ifm" value="viewpoint structure : StructureViewpoint {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn7F" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn7G" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn7H" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn7I" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn7J" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn7K" role="3EZMnx">
+          <property role="3F0ifm" value="frame concern decomposition;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn7L" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn7M" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn7N" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn7O" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn7P" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn7Q" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn7R" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn7S" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn7T" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn7U" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn7V" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn7Z">
+    <property role="TrG5h" value="SysMLv2RenderingUsage_DocumentationGrammar" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLRy" resolve="SysMLv2RenderingUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn80" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn81" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [in|out|inout] [derived] [abstract|variation] [constant] [ref]" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn82" role="3EZMnx">
+        <property role="3F0ifm" value="[render] [individual] [snapshot|timeslice] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn83" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn84" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn85" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn86" role="3EZMnx">
+          <property role="3F0ifm" value="rendering [&lt;shortName&gt;] name [mult] [ordered] [nonunique] [: Type] [:&gt; subsets]" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn87" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn88" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn89" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8a" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8b" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn8c" role="3EZMnx">
+          <property role="3F0ifm" value="[:&gt;&gt; redefines] [= value] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn8d" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn8e" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn8f" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn8g" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn8h" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn8i">
+    <property role="TrG5h" value="SysMLv2RenderingUsage_DocumentationBasicExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLRy" resolve="SysMLv2RenderingUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn8j" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn8k" role="3EZMnx">
+        <property role="3F0ifm" value="rendering asTree : TreeDiagram;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn8l" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn8m" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn8n" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn8o" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn8p">
+    <property role="TrG5h" value="SysMLv2RenderingUsage_DocumentationComplexExample" />
+    <property role="3GE5qa" value="behavior" />
+    <ref role="1XX52x" to="5rf1:3WfSgMNgLRy" resolve="SysMLv2RenderingUsage" />
+    <node concept="3EZMnI" id="6ZoYoxyYn8q" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn8r" role="3EZMnx">
+        <property role="3F0ifm" value="view def PartsTreeView {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn8s" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn8t" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8u" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn8v" role="3EZMnx">
+          <property role="3F0ifm" value="rendering asTree : TreeDiagram {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn8w" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn8x" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn8y" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8z" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn8_" role="3EZMnx">
+          <property role="3F0ifm" value="attribute :&gt;&gt; layout = &quot;left-right&quot;;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn8A" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn8B" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn8C" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8D" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn8E" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn8F" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn8G" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn8H" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8I" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn8J" role="3EZMnx">
+          <property role="3F0ifm" value="render asTree;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn8K" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn8L" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn8M" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn8N" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn8O" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn8P" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn8Q">
+    <property role="TrG5h" value="SysMLv2Expose_DocumentationGrammar" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:7IB8hEl3JBU" resolve="SysMLv2Expose" />
+    <node concept="3EZMnI" id="6ZoYoxyYn8R" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn8S" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn8T" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn8U" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn8V" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn8W" role="3EZMnx">
+          <property role="3F0ifm" value="expose qname[::*|::**] [[expr]] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn8X" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn8Y" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn8Z" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn90" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn91" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn92">
+    <property role="TrG5h" value="SysMLv2Expose_DocumentationBasicExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:7IB8hEl3JBU" resolve="SysMLv2Expose" />
+    <node concept="3EZMnI" id="6ZoYoxyYn93" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn94" role="3EZMnx">
+        <property role="3F0ifm" value="expose vehicle::**;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn95" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn96" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn97" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn98" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn99">
+    <property role="TrG5h" value="SysMLv2Expose_DocumentationComplexExample" />
+    <property role="3GE5qa" value="cases" />
+    <ref role="1XX52x" to="5rf1:7IB8hEl3JBU" resolve="SysMLv2Expose" />
+    <node concept="3EZMnI" id="6ZoYoxyYn9a" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn9b" role="3EZMnx">
+        <property role="3F0ifm" value="view vehicleStructure : PartsTreeView {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn9c" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn9d" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn9e" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn9f" role="3EZMnx">
+          <property role="3F0ifm" value="expose vehicle::*;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn9g" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn9h" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn9i" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn9j" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn9k" role="3EZMnx">
+          <property role="3F0ifm" value="expose vehicle::engine::**;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn9l" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn9m" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn9n" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn9o" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn9p" role="3EZMnx">
+          <property role="3F0ifm" value="expose Requirements::*[@Approved];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn9q" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYn9r" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn9s" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn9t" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn9u" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn9v" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn9w">
+    <property role="TrG5h" value="SysMLv2ElementFilter_DocumentationGrammar" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:7IB8hEl3JBT" resolve="SysMLv2ElementFilter" />
+    <node concept="3EZMnI" id="6ZoYoxyYn9x" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn9y" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn9z" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn9$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn9_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn9A" role="3EZMnx">
+          <property role="3F0ifm" value="filter expr" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn9B" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn9C" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn9D" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn9E" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn9F" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn9G">
+    <property role="TrG5h" value="SysMLv2ElementFilter_DocumentationBasicExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:7IB8hEl3JBT" resolve="SysMLv2ElementFilter" />
+    <node concept="3EZMnI" id="6ZoYoxyYn9H" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn9I" role="3EZMnx">
+        <property role="3F0ifm" value="filter @SysML::PartUsage;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYn9J" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYn9K" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYn9L" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYn9M" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYn9N">
+    <property role="TrG5h" value="SysMLv2ElementFilter_DocumentationComplexExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:7IB8hEl3JBT" resolve="SysMLv2ElementFilter" />
+    <node concept="3EZMnI" id="6ZoYoxyYn9O" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYn9P" role="3EZMnx">
+        <property role="3F0ifm" value="package ApprovedParts {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn9Q" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn9R" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn9S" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn9T" role="3EZMnx">
+          <property role="3F0ifm" value="import Vehicles::**;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn9U" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYn9V" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYn9W" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYn9X" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYn9Y" role="3EZMnx">
+          <property role="3F0ifm" value="filter @Approved;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYn9Z" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYna0" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYna1" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYna2" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYna3" role="3EZMnx">
+          <property role="3F0ifm" value="filter @SysML::PartUsage;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYna4" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYna5" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYna6" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYna7" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYna8" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYna9" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnaa">
+    <property role="TrG5h" value="SysMLv2VariantReference_DocumentationGrammar" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1XX52x" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+    <node concept="3EZMnI" id="6ZoYoxyYnab" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnac" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnad" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnae" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnaf" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnag" role="3EZMnx">
+          <property role="3F0ifm" value="variant qname [: Type] [:&gt; subsets] [:&gt;&gt; redefines] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnah" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnai" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnaj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnak" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnal" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnam">
+    <property role="TrG5h" value="SysMLv2VariantReference_DocumentationBasicExample" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1XX52x" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+    <node concept="3EZMnI" id="6ZoYoxyYnan" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnao" role="3EZMnx">
+        <property role="3F0ifm" value="variant smallEngine;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnap" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnaq" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnar" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnas" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnat">
+    <property role="TrG5h" value="SysMLv2VariantReference_DocumentationComplexExample" />
+    <property role="3GE5qa" value="reference" />
+    <ref role="1XX52x" to="5rf1:ghNkf6gQqP" resolve="SysMLv2VariantReference" />
+    <node concept="3EZMnI" id="6ZoYoxyYnau" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnav" role="3EZMnx">
+        <property role="3F0ifm" value="variation part def EngineChoice {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnaw" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnax" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnay" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnaz" role="3EZMnx">
+          <property role="3F0ifm" value="variant part smallEngine : Engine4Cyl;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYna$" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYna_" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnaA" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnaB" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnaC" role="3EZMnx">
+          <property role="3F0ifm" value="variant part bigEngine : Engine6Cyl;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnaD" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnaE" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnaF" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnaG" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnaH" role="3EZMnx">
+          <property role="3F0ifm" value="variant existingEngine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnaI" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYnaJ" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnaK" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnaL" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnaM" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnaN" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnaO">
+    <property role="TrG5h" value="SysMLv2Package_DocumentationGrammar" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+    <node concept="3EZMnI" id="6ZoYoxyYnaP" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnaQ" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnaR" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnaS" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnaT" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnaU" role="3EZMnx">
+          <property role="3F0ifm" value="package [&lt;shortName&gt;] name { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnaV" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnaW" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnaX" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnaY" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnaZ" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnb0">
+    <property role="TrG5h" value="SysMLv2Package_DocumentationBasicExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+    <node concept="3EZMnI" id="6ZoYoxyYnb1" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnb2" role="3EZMnx">
+        <property role="3F0ifm" value="package Vehicles {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnb3" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnb4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnb5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnb6" role="3EZMnx">
+          <property role="3F0ifm" value="part def Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnb7" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYnb8" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnb9" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnba" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnbb" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnbc" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnbd">
+    <property role="TrG5h" value="SysMLv2Package_DocumentationComplexExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2nMR4" resolve="SysMLv2Package" />
+    <node concept="3EZMnI" id="6ZoYoxyYnbe" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnbf" role="3EZMnx">
+        <property role="3F0ifm" value="package &lt;'VEH'&gt; Vehicles {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnbg" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnbh" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnbi" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnbj" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Definitions for the vehicle product line. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnbk" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnbl" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnbm" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnbn" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnbo" role="3EZMnx">
+          <property role="3F0ifm" value="private import ScalarValues::*;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnbp" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnbq" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnbr" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnbs" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnbt" role="3EZMnx">
+          <property role="3F0ifm" value="public import Parts::Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnbu" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnbv" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnbw" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnbx" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnby" role="3EZMnx">
+          <property role="3F0ifm" value="part def Vehicle;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnbz" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnb$" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnb_" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnbA" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnbB" role="3EZMnx">
+          <property role="3F0ifm" value="package Subsystems;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnbC" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYnbD" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnbE" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnbF" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnbG" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnbH" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnbI">
+    <property role="TrG5h" value="SysMLv2LibraryPackage_DocumentationGrammar" />
+    <ref role="1XX52x" to="5rf1:6jpO12_xkrj" resolve="SysMLv2LibraryPackage" />
+    <node concept="3EZMnI" id="6ZoYoxyYnbJ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnbK" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [standard] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnbL" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnbM" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnbN" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnbO" role="3EZMnx">
+          <property role="3F0ifm" value="library package [&lt;shortName&gt;] name { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnbP" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnbQ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnbR" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnbS" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnbT" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnbU">
+    <property role="TrG5h" value="SysMLv2LibraryPackage_DocumentationBasicExample" />
+    <ref role="1XX52x" to="5rf1:6jpO12_xkrj" resolve="SysMLv2LibraryPackage" />
+    <node concept="3EZMnI" id="6ZoYoxyYnbV" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnbW" role="3EZMnx">
+        <property role="3F0ifm" value="library package VehicleLibrary {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnbX" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnbY" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnbZ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnc0" role="3EZMnx">
+          <property role="3F0ifm" value="part def Wheel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnc1" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYnc2" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnc3" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnc4" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnc5" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnc6" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnc7">
+    <property role="TrG5h" value="SysMLv2LibraryPackage_DocumentationComplexExample" />
+    <ref role="1XX52x" to="5rf1:6jpO12_xkrj" resolve="SysMLv2LibraryPackage" />
+    <node concept="3EZMnI" id="6ZoYoxyYnc8" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnc9" role="3EZMnx">
+        <property role="3F0ifm" value="standard library package VehicleLibrary {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnca" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYncb" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYncc" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYncd" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Reusable definitions shared across projects. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnce" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYncf" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYncg" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnch" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnci" role="3EZMnx">
+          <property role="3F0ifm" value="import ScalarValues::*;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYncj" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnck" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYncl" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYncm" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYncn" role="3EZMnx">
+          <property role="3F0ifm" value="part def Wheel;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnco" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYncp" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYncq" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYncr" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYncs" role="3EZMnx">
+          <property role="3F0ifm" value="attribute def Pressure :&gt; Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnct" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYncu" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYncv" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYncw" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYncx" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYncy" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYncz">
+    <property role="TrG5h" value="SysMLv2Import_DocumentationGrammar" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2ukTG" resolve="SysMLv2Import" />
+    <node concept="3EZMnI" id="6ZoYoxyYnc$" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnc_" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYncA" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYncB" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYncC" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYncD" role="3EZMnx">
+          <property role="3F0ifm" value="import [all] qname[::*|::**] [[expr]] ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYncE" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYncF" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYncG" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYncH" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYncI" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYncJ">
+    <property role="TrG5h" value="SysMLv2Import_DocumentationBasicExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2ukTG" resolve="SysMLv2Import" />
+    <node concept="3EZMnI" id="6ZoYoxyYncK" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYncL" role="3EZMnx">
+        <property role="3F0ifm" value="import ScalarValues::*;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYncM" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYncN" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYncO" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYncP" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYncQ">
+    <property role="TrG5h" value="SysMLv2Import_DocumentationComplexExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:3PUPjB2ukTG" resolve="SysMLv2Import" />
+    <node concept="3EZMnI" id="6ZoYoxyYncR" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYncS" role="3EZMnx">
+        <property role="3F0ifm" value="package Vehicles {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYncT" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYncU" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYncV" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYncW" role="3EZMnx">
+          <property role="3F0ifm" value="private import ScalarValues::Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYncX" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYncY" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYncZ" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnd0" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnd1" role="3EZMnx">
+          <property role="3F0ifm" value="public import Parts::*;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnd2" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnd3" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnd4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnd5" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnd6" role="3EZMnx">
+          <property role="3F0ifm" value="import all Library::**;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnd7" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnd8" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnd9" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnda" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYndb" role="3EZMnx">
+          <property role="3F0ifm" value="import Requirements::*[@Approved];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYndc" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYndd" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnde" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYndf" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYndg" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYndh" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYndi">
+    <property role="TrG5h" value="SysMLv2Alias_DocumentationGrammar" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:6ohPCO08Ffu" resolve="SysMLv2Alias" />
+    <node concept="3EZMnI" id="6ZoYoxyYndj" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYndk" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYndl" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYndm" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYndn" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYndo" role="3EZMnx">
+          <property role="3F0ifm" value="alias [&lt;shortName&gt;] name for qname ( ; | { ... } )" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYndp" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYndq" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYndr" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnds" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYndt" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYndu">
+    <property role="TrG5h" value="SysMLv2Alias_DocumentationBasicExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:6ohPCO08Ffu" resolve="SysMLv2Alias" />
+    <node concept="3EZMnI" id="6ZoYoxyYndv" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYndw" role="3EZMnx">
+        <property role="3F0ifm" value="alias Car for Vehicles::Vehicle;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYndx" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYndy" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYndz" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnd$" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnd_">
+    <property role="TrG5h" value="SysMLv2Alias_DocumentationComplexExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:6ohPCO08Ffu" resolve="SysMLv2Alias" />
+    <node concept="3EZMnI" id="6ZoYoxyYndA" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYndB" role="3EZMnx">
+        <property role="3F0ifm" value="package Shortcuts {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYndC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYndD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYndE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYndF" role="3EZMnx">
+          <property role="3F0ifm" value="alias &lt;'V'&gt; Car for Vehicles::Vehicle {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYndG" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYndH" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYndI" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYndJ" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYndK" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYndL" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* Short name used by the sales team. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYndM" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYndN" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYndO" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYndP" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYndQ" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYndR" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYndS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYndT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYndU" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYndV" role="3EZMnx">
+          <property role="3F0ifm" value="private alias Motor for Parts::Engine;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYndW" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYndX" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYndY" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYndZ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYne0" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYne1" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYne2">
+    <property role="TrG5h" value="SysMLv2Dependency_DocumentationGrammar" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:4K3gUKPg0t2" resolve="SysMLv2Dependency" />
+    <node concept="3EZMnI" id="6ZoYoxyYne3" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYne4" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected] [#Metadata ...]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYne5" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYne6" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYne7" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYne8" role="3EZMnx">
+          <property role="3F0ifm" value="dependency [&lt;shortName&gt;] name from qname, ... to qname, ... { ... }" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYne9" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnea" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYneb" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnec" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYned" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnee">
+    <property role="TrG5h" value="SysMLv2Dependency_DocumentationBasicExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:4K3gUKPg0t2" resolve="SysMLv2Dependency" />
+    <node concept="3EZMnI" id="6ZoYoxyYnef" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYneg" role="3EZMnx">
+        <property role="3F0ifm" value="dependency from Ui to Logic;" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYneh" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnei" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnej" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnek" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnel">
+    <property role="TrG5h" value="SysMLv2Dependency_DocumentationComplexExample" />
+    <property role="3GE5qa" value="package" />
+    <ref role="1XX52x" to="5rf1:4K3gUKPg0t2" resolve="SysMLv2Dependency" />
+    <node concept="3EZMnI" id="6ZoYoxyYnem" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnen" role="3EZMnx">
+        <property role="3F0ifm" value="package Architecture {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYneo" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnep" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYneq" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYner" role="3EZMnx">
+          <property role="3F0ifm" value="package Ui;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnes" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnet" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYneu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnev" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnew" role="3EZMnx">
+          <property role="3F0ifm" value="package Logic;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnex" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYney" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnez" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYne$" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYne_" role="3EZMnx">
+          <property role="3F0ifm" value="package Data;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYneA" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYneB" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYneC" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYneD" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYneE" role="3EZMnx">
+          <property role="3F0ifm" value="dependency layering from Ui to Logic, Data {" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYneF" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYneG" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYneH" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYneI" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYneJ" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYneK" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* The UI may use logic and data, not the reverse. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYneL" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYneM" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYneN" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYneO" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYneP" role="3EZMnx">
+          <property role="3F0ifm" value="}" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYneQ" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYneR" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYneS" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYneT" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYneU" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYneV" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYneW">
+    <property role="TrG5h" value="SysMLv2Comment_DocumentationGrammar" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
+    <node concept="3EZMnI" id="6ZoYoxyYneX" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYneY" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYneZ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnf0" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnf1" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnf2" role="3EZMnx">
+          <property role="3F0ifm" value="[comment [&lt;shortName&gt;] name] [about qname, ...] [locale &quot;...&quot;] /* text */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnf3" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnf4" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnf5" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnf6" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnf7" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnf8">
+    <property role="TrG5h" value="SysMLv2Comment_DocumentationBasicExample" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
+    <node concept="3EZMnI" id="6ZoYoxyYnf9" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnfa" role="3EZMnx">
+        <property role="3F0ifm" value="/* Wheels are replaced every 50,000 km. */" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnfb" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnfc" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnfd" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnfe" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnff">
+    <property role="TrG5h" value="SysMLv2Comment_DocumentationComplexExample" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
+    <node concept="3EZMnI" id="6ZoYoxyYnfg" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnfh" role="3EZMnx">
+        <property role="3F0ifm" value="part def Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnfi" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnfj" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnfk" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnfl" role="3EZMnx">
+          <property role="3F0ifm" value="comment maintenance about wheels, brakes" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnfm" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnfn" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnfo" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnfp" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnfq" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnfr" role="3EZMnx">
+          <property role="3F0ifm" value="locale &quot;en_US&quot;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnfs" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnft" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnfu" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnfv" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnfw" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnfx" role="3EZMnx">
+          <property role="3F0ifm" value="/* Wheels and brakes are checked every 10,000 km. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnfy" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnfz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnf$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnf_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnfA" role="3EZMnx">
+          <property role="3F0ifm" value="part wheels : Wheel[4];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnfB" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnfC" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnfD" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnfE" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnfF" role="3EZMnx">
+          <property role="3F0ifm" value="part brakes : Brake[4];" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnfG" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYnfH" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnfI" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnfJ" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnfK" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnfL" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYnfP">
+    <property role="TrG5h" value="SysMLv2Documentation_DocumentationGrammar" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:3kx1GVo$P6a" resolve="SysMLv2Documentation" />
+    <node concept="3EZMnI" id="6ZoYoxyYnfQ" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnfR" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnfS" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnfT" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnfU" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnfV" role="3EZMnx">
+          <property role="3F0ifm" value="doc [[&lt;shortName&gt;] name] [locale &quot;...&quot;] /* text */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnfW" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnfX" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnfY" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnfZ" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYng0" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYng1">
+    <property role="TrG5h" value="SysMLv2Documentation_DocumentationBasicExample" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:3kx1GVo$P6a" resolve="SysMLv2Documentation" />
+    <node concept="3EZMnI" id="6ZoYoxyYng2" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYng3" role="3EZMnx">
+        <property role="3F0ifm" value="doc /* A road vehicle. */" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYng4" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYng5" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYng6" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYng7" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYng8">
+    <property role="TrG5h" value="SysMLv2Documentation_DocumentationComplexExample" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:3kx1GVo$P6a" resolve="SysMLv2Documentation" />
+    <node concept="3EZMnI" id="6ZoYoxyYng9" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYnga" role="3EZMnx">
+        <property role="3F0ifm" value="part def Vehicle {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYngb" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYngc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYngd" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnge" role="3EZMnx">
+          <property role="3F0ifm" value="doc /* A road vehicle with an engine and four wheels. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYngf" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYngg" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYngh" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYngi" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYngj" role="3EZMnx">
+          <property role="3F0ifm" value="doc &lt;'de'&gt; german locale &quot;de_DE&quot;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYngk" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYngl" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYngm" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYngn" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYngo" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYngp" role="3EZMnx">
+          <property role="3F0ifm" value="/* Ein Straßenfahrzeug mit Motor und vier Rädern. */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYngq" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYngr" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYngs" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYngt" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYngu" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYngv" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYngw">
+    <property role="TrG5h" value="SysMLv2TextualRepresentation_DocumentationGrammar" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NGOn8" resolve="SysMLv2TextualRepresentation" />
+    <node concept="3EZMnI" id="6ZoYoxyYngx" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYngy" role="3EZMnx">
+        <property role="3F0ifm" value="[public|private|protected]" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYngz" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYng$" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYng_" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYngA" role="3EZMnx">
+          <property role="3F0ifm" value="[rep [&lt;shortName&gt;] name] language &quot;...&quot; /* text */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYngB" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYngC" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYngD" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYngE" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYngF" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JT" resolve="ISysmlv2ElementDocumentationGrammarEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYngG">
+    <property role="TrG5h" value="SysMLv2TextualRepresentation_DocumentationBasicExample" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NGOn8" resolve="SysMLv2TextualRepresentation" />
+    <node concept="3EZMnI" id="6ZoYoxyYngH" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYngI" role="3EZMnx">
+        <property role="3F0ifm" value="language &quot;ocl&quot; /* self.mass &lt;= 2000 */" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYngJ" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYngK" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYngL" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYngM" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2JY" resolve="ISysmlv2ElementDocumentationBasicExampleEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="6ZoYoxyYngN">
+    <property role="TrG5h" value="SysMLv2TextualRepresentation_DocumentationComplexExample" />
+    <property role="3GE5qa" value="annotation" />
+    <ref role="1XX52x" to="5rf1:5oZmK$NGOn8" resolve="SysMLv2TextualRepresentation" />
+    <node concept="3EZMnI" id="6ZoYoxyYngO" role="2wV5jI">
+      <node concept="3F0ifn" id="6ZoYoxyYngP" role="3EZMnx">
+        <property role="3F0ifm" value="constraint def MassLimit {" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYngQ" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYngR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYngS" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYngT" role="3EZMnx">
+          <property role="3F0ifm" value="in mass : Real;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYngU" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYngV" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYngW" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYngX" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYngY" role="3EZMnx">
+          <property role="3F0ifm" value="rep oclForm language &quot;ocl&quot;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYngZ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnh0" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnh1" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnh2" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnh3" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnh4" role="3EZMnx">
+          <property role="3F0ifm" value="/* mass &lt;= 2000.0 */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnh5" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnh6" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnh7" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnh8" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnh9" role="3EZMnx">
+          <property role="3F0ifm" value="rep pythonForm language &quot;python&quot;" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnha" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="6ZoYoxyYnhb" role="3EZMnx">
+        <node concept="VPM3Z" id="6ZoYoxyYnhc" role="3F10Kt" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnhd" role="3EZMnx" />
+        <node concept="3XFhqQ" id="6ZoYoxyYnhe" role="3EZMnx" />
+        <node concept="3F0ifn" id="6ZoYoxyYnhf" role="3EZMnx">
+          <property role="3F0ifm" value="/* assert mass &lt;= 2000.0 */" />
+        </node>
+        <node concept="2iRfu4" id="6ZoYoxyYnhg" role="2iSdaV" />
+      </node>
+      <node concept="3F0ifn" id="6ZoYoxyYnhh" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+      </node>
+      <node concept="2iRkQZ" id="6ZoYoxyYnhi" role="2iSdaV" />
+      <node concept="3Xmtl4" id="6ZoYoxyYnhj" role="3F10Kt">
+        <node concept="1wgc9g" id="6ZoYoxyYnhk" role="3XvnJa">
+          <ref role="1wgcnl" to="tpco:3VARyd8XcQs" resolve="Comment" />
+        </node>
+      </node>
+    </node>
+    <node concept="1PE4EZ" id="6ZoYoxyYnhl" role="1PM95z">
+      <ref role="1PE7su" node="6ZoYoxwe2K2" resolve="ISysmlv2ElementDocumentationComplexExampleEditorComponent" />
     </node>
   </node>
 </model>

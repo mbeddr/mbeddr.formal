@@ -74,6 +74,7 @@
     <property role="EcuMT" value="4211673189923939176" />
     <property role="TrG5h" value="SysMLv2File" />
     <property role="19KtqR" value="true" />
+    <property role="R4oN_" value="SysML file" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="3DMRBeFsYdD" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
@@ -96,6 +97,7 @@
     <property role="EcuMT" value="4211673189923939179" />
     <property role="TrG5h" value="SysMLv2EmptyLine" />
     <property role="3GE5qa" value="base" />
+    <property role="R4oN_" value="empty line" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="3DMRBeFsYdI" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
@@ -123,6 +125,7 @@
     <property role="TrG5h" value="SysMLv2Package" />
     <property role="34LRSv" value="package" />
     <property role="3GE5qa" value="package" />
+    <property role="R4oN_" value="package name { ... }" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="3PUPjB2nMRp" role="PzmwI">
       <ref role="PrY4T" node="3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
@@ -168,6 +171,7 @@
     <property role="TrG5h" value="SysMLv2Import" />
     <property role="34LRSv" value="import" />
     <property role="3GE5qa" value="package" />
+    <property role="R4oN_" value="import qname::*" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="3PUPjB2umRI" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
@@ -218,6 +222,7 @@
     <property role="TrG5h" value="SysMLv2PartDefinition" />
     <property role="34LRSv" value="part def" />
     <property role="3GE5qa" value="part" />
+    <property role="R4oN_" value="part def name [:&gt; Super] { ... }" />
     <ref role="1TJDcQ" node="6coPuU36dCb" resolve="SysMLv2ItemDefinition" />
     <node concept="PrWs8" id="3PUPjB2$P9C" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
@@ -231,6 +236,7 @@
     <property role="TrG5h" value="SysMLv2PartUsage" />
     <property role="34LRSv" value="part" />
     <property role="3GE5qa" value="part" />
+    <property role="R4oN_" value="part name : Type" />
     <ref role="1TJDcQ" node="6coPuU36dCd" resolve="SysMLv2ItemUsage" />
     <node concept="PrWs8" id="6coPuU39G2P" role="PzmwI">
       <ref role="PrY4T" node="6coPuU39G2r" resolve="ISysMLv2StructuralUsage" />
@@ -247,6 +253,7 @@
     <property role="TrG5h" value="SysMLv2AttributeDefinition" />
     <property role="34LRSv" value="attribute def" />
     <property role="3GE5qa" value="part.attribute" />
+    <property role="R4oN_" value="attribute def name [:&gt; Super] { ... }" />
     <ref role="1TJDcQ" node="3MUZSeI$44h" resolve="SysMLv2Definition" />
     <node concept="PrWs8" id="7JKstLNmmWy" role="PzmwI">
       <ref role="PrY4T" node="3DMRBeFsYdH" resolve="ISysMLv2FileContent" />
@@ -265,6 +272,7 @@
     <property role="TrG5h" value="SysMLv2AttributeUsage" />
     <property role="34LRSv" value="attribute" />
     <property role="3GE5qa" value="part.attribute" />
+    <property role="R4oN_" value="attribute name : Type" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="7JKstLNmmXm" role="PzmwI">
       <ref role="PrY4T" node="3tSWG0_KrpC" resolve="ISysMLv2IdentifierNameConcept" />
@@ -314,7 +322,7 @@
     <property role="TrG5h" value="SysMLv2Multiplicity" />
     <property role="3GE5qa" value="part.base" />
     <property role="34LRSv" value="[ lower .. upper ]" />
-    <property role="R4oN_" value="multiplicity" />
+    <property role="R4oN_" value="[a..b]" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6HQ1eJp3kjB" role="1TKVEi">
       <property role="IQ2ns" value="7743382020315497703" />
@@ -357,7 +365,7 @@
     <property role="EcuMT" value="7140692429570900087" />
     <property role="TrG5h" value="SysMLv2PortDefinition" />
     <property role="34LRSv" value="port def" />
-    <property role="R4oN_" value="port definition" />
+    <property role="R4oN_" value="port def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="part.port" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
     <node concept="1TJgyj" id="6coPuU2Tg1X" role="1TKVEi">
@@ -381,7 +389,7 @@
     <property role="EcuMT" value="7140692429570900089" />
     <property role="TrG5h" value="SysMLv2PortUsage" />
     <property role="34LRSv" value="port" />
-    <property role="R4oN_" value="port usage" />
+    <property role="R4oN_" value="port name : Type" />
     <property role="3GE5qa" value="part.port" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="6coPuU2Tg26" role="PzmwI">
@@ -435,7 +443,7 @@
     <property role="EcuMT" value="7140692429574298123" />
     <property role="TrG5h" value="SysMLv2ItemDefinition" />
     <property role="34LRSv" value="item def" />
-    <property role="R4oN_" value="item definition" />
+    <property role="R4oN_" value="item def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="part.item" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
     <node concept="1TJgyj" id="6coPuU36dCg" role="1TKVEi">
@@ -459,7 +467,7 @@
     <property role="EcuMT" value="7140692429574298125" />
     <property role="TrG5h" value="SysMLv2ItemUsage" />
     <property role="34LRSv" value="item" />
-    <property role="R4oN_" value="item usage" />
+    <property role="R4oN_" value="item name : Type" />
     <property role="3GE5qa" value="part.item" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="6coPuU36dCo" role="PzmwI">
@@ -584,7 +592,7 @@
     <property role="EcuMT" value="3828348643708195210" />
     <property role="TrG5h" value="SysMLv2Documentation" />
     <property role="34LRSv" value="doc" />
-    <property role="R4oN_" value="documentation" />
+    <property role="R4oN_" value="doc /* text */" />
     <property role="3GE5qa" value="annotation" />
     <property role="OYnhT" value="documentation comment: [visibility] doc [name] [locale &quot;..&quot;] /* ... */ (spec: Documentation, a Comment whose documented element is its owner). Inherited comment parts 'about' and 'bare' are deliberately hidden in editor and text: the spec's doc grammar has no about list and always uses the doc keyword." />
     <ref role="1TJDcQ" node="5oZmK$Nm2Kh" resolve="SysMLv2Comment" />
@@ -596,7 +604,7 @@
     <property role="EcuMT" value="6214786105868823569" />
     <property role="TrG5h" value="SysMLv2Comment" />
     <property role="34LRSv" value="comment /*" />
-    <property role="R4oN_" value="comment" />
+    <property role="R4oN_" value="comment /* text */" />
     <property role="3GE5qa" value="annotation" />
     <property role="OYnhT" value="SysML v2 comment: [visibility] [comment [name] [about A, B] [locale &quot;..&quot;]] /* ... */" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
@@ -657,7 +665,7 @@
     <property role="EcuMT" value="6214786105874793928" />
     <property role="TrG5h" value="SysMLv2TextualRepresentation" />
     <property role="34LRSv" value="rep" />
-    <property role="R4oN_" value="textual representation" />
+    <property role="R4oN_" value="rep language &quot;...&quot; /* text */" />
     <property role="3GE5qa" value="annotation" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="5oZmK$NGOn9" role="1TKVEl">
@@ -710,7 +718,7 @@
     <property role="EcuMT" value="6214786105876472907" />
     <property role="TrG5h" value="SysMLv2MetadataDefinition" />
     <property role="34LRSv" value="metadata def" />
-    <property role="R4oN_" value="metadata definition" />
+    <property role="R4oN_" value="metadata def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="metadata" />
     <ref role="1TJDcQ" node="6coPuU36dCb" resolve="SysMLv2ItemDefinition" />
     <node concept="t5JxF" id="6ZoYoxv3Pyi" role="lGtFl">
@@ -721,7 +729,7 @@
     <property role="EcuMT" value="6214786105876472909" />
     <property role="TrG5h" value="SysMLv2MetadataUsage" />
     <property role="34LRSv" value="metadata" />
-    <property role="R4oN_" value="metadata usage" />
+    <property role="R4oN_" value="metadata Type" />
     <property role="3GE5qa" value="metadata" />
     <ref role="1TJDcQ" node="6coPuU36dCd" resolve="SysMLv2ItemUsage" />
     <node concept="1TJgyi" id="5oZmK$NNeho" role="1TKVEl">
@@ -788,7 +796,7 @@
     <property role="EcuMT" value="717440187291777379" />
     <property role="TrG5h" value="SysMLv2ConnectionDefinition" />
     <property role="34LRSv" value="connection def" />
-    <property role="R4oN_" value="connection definition" />
+    <property role="R4oN_" value="connection def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
     <node concept="t5JxF" id="6ZoYoxv3Pyq" role="lGtFl">
@@ -798,7 +806,7 @@
   <node concept="1TIwiD" id="BOR0Mn7r__">
     <property role="EcuMT" value="717440187291777381" />
     <property role="TrG5h" value="SysMLv2ConnectorEnd" />
-    <property role="R4oN_" value="connector end" />
+    <property role="R4oN_" value="[name ::&gt;] a.b" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="fNDJbaAFwY" role="PzmwI">
@@ -835,7 +843,7 @@
     <property role="EcuMT" value="4376090928935955021" />
     <property role="TrG5h" value="SysMLv2InterfaceDefinition" />
     <property role="34LRSv" value="interface def" />
-    <property role="R4oN_" value="interface definition" />
+    <property role="R4oN_" value="interface def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="interface" />
     <ref role="1TJDcQ" node="BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
     <node concept="t5JxF" id="6ZoYoxv3PyA" role="lGtFl">
@@ -870,7 +878,7 @@
     <property role="EcuMT" value="4376090928952104928" />
     <property role="TrG5h" value="SysMLv2BindingUsage" />
     <property role="34LRSv" value="bind" />
-    <property role="R4oN_" value="binding connector" />
+    <property role="R4oN_" value="bind a = b" />
     <property role="3GE5qa" value="binding" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="1TJgyi" id="3MUZSeGZXvx" role="1TKVEl">
@@ -914,7 +922,7 @@
     <property role="EcuMT" value="4376090928958005869" />
     <property role="TrG5h" value="SysMLv2FlowDefinition" />
     <property role="34LRSv" value="flow def" />
-    <property role="R4oN_" value="flow definition" />
+    <property role="R4oN_" value="flow def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
     <node concept="PrWs8" id="3MUZSeHMA4n" role="PzmwI">
@@ -938,7 +946,7 @@
     <property role="EcuMT" value="4376090928958005870" />
     <property role="TrG5h" value="SysMLv2FlowUsage" />
     <property role="34LRSv" value="flow" />
-    <property role="R4oN_" value="flow usage" />
+    <property role="R4oN_" value="flow of Type from a to b" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3MUZSeHmu9J" role="1TKVEi">
@@ -1103,12 +1111,15 @@
     <property role="EcuMT" value="7267068243654035155" />
     <property role="TrG5h" value="SysMLv2LibraryPackage" />
     <property role="34LRSv" value="library package" />
-    <property role="R4oN_" value="library package with an optional standard keyword" />
+    <property role="R4oN_" value="library package name { ... }" />
     <ref role="1TJDcQ" node="3PUPjB2nMR4" resolve="SysMLv2Package" />
     <node concept="1TJgyi" id="6jpO12_xkrk" role="1TKVEl">
       <property role="IQ2nx" value="7267068243654035156" />
       <property role="TrG5h" value="isStandard" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf26J" role="lGtFl">
+      <property role="t5JxN" value="Library package with an optional standard keyword." />
     </node>
   </node>
   <node concept="25R3W" id="6jpO12DyoSb">
@@ -1161,7 +1172,7 @@
     <property role="EcuMT" value="7354895567553737694" />
     <property role="TrG5h" value="SysMLv2Alias" />
     <property role="34LRSv" value="alias" />
-    <property role="R4oN_" value="alias" />
+    <property role="R4oN_" value="alias name for qname" />
     <property role="3GE5qa" value="package" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="6ohPCO08Ffw" role="PzmwI">
@@ -1225,15 +1236,18 @@
   <node concept="1TIwiD" id="fNDJb6KWCy">
     <property role="EcuMT" value="284754763101489698" />
     <property role="TrG5h" value="SysMLv2DefinitionRef" />
-    <property role="R4oN_" value="reference to any definition (FeatureTyping.type), with fallback name as written" />
+    <property role="R4oN_" value="[~]qname" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="2Omrm_KyNP" resolve="SysMLv2QualifiedDefinitionRef" />
+    <node concept="t5JxF" id="6ZoYoxvf263" role="lGtFl">
+      <property role="t5JxN" value="Reference to any definition (the type of a FeatureTyping), keeping the name as written as a fallback." />
+    </node>
   </node>
   <node concept="1TIwiD" id="fNDJb6KWCz">
     <property role="EcuMT" value="284754763101489699" />
     <property role="TrG5h" value="SysMLv2ReferenceUsage" />
     <property role="34LRSv" value="ref" />
-    <property role="R4oN_" value="reference usage" />
+    <property role="R4oN_" value="ref name : Type" />
     <property role="3GE5qa" value="reference" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="fNDJb6KWCE" role="PzmwI">
@@ -1277,7 +1291,7 @@
   <node concept="1TIwiD" id="fNDJb8FIGU">
     <property role="EcuMT" value="284754763133676346" />
     <property role="TrG5h" value="SysMLv2PlainTextExpression" />
-    <property role="R4oN_" value="expression as text" />
+    <property role="R4oN_" value="# text #" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="fNDJb8FIGV" role="1TKVEl">
@@ -1300,7 +1314,7 @@
   <node concept="1TIwiD" id="7PctyxXPFZp">
     <property role="EcuMT" value="9028721269252997081" />
     <property role="TrG5h" value="SysMLv2EnumerationDefinition" />
-    <property role="R4oN_" value="enumeration definition" />
+    <property role="R4oN_" value="enum def name { ... }" />
     <property role="3GE5qa" value="part.attribute" />
     <property role="34LRSv" value="enum def" />
     <ref role="1TJDcQ" node="7JKstLNmmWw" resolve="SysMLv2AttributeDefinition" />
@@ -1311,7 +1325,7 @@
   <node concept="1TIwiD" id="7PctyxXPFZq">
     <property role="EcuMT" value="9028721269252997082" />
     <property role="TrG5h" value="SysMLv2EnumerationUsage" />
-    <property role="R4oN_" value="enumeration usage" />
+    <property role="R4oN_" value="enum name : Type" />
     <property role="3GE5qa" value="part.attribute" />
     <property role="34LRSv" value="enum" />
     <ref role="1TJDcQ" node="7JKstLNmmXl" resolve="SysMLv2AttributeUsage" />
@@ -1328,7 +1342,7 @@
     <property role="EcuMT" value="6353433212862553314" />
     <property role="TrG5h" value="SysMLv2CalculationDefinition" />
     <property role="34LRSv" value="calc def" />
-    <property role="R4oN_" value="calculation definition" />
+    <property role="R4oN_" value="calc def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="calc" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
     <node concept="PrWs8" id="5wFVtxsPPNF" role="PzmwI">
@@ -1353,7 +1367,7 @@
   <node concept="1TIwiD" id="5wFVtxuc4ZL">
     <property role="EcuMT" value="6353433212885159921" />
     <property role="34LRSv" value="action def" />
-    <property role="R4oN_" value="action definition" />
+    <property role="R4oN_" value="action def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2PlainActionDefinition" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
@@ -1367,7 +1381,7 @@
   <node concept="1TIwiD" id="5wFVtxuc4ZR">
     <property role="EcuMT" value="6353433212885159927" />
     <property role="34LRSv" value="state def" />
-    <property role="R4oN_" value="state definition" />
+    <property role="R4oN_" value="state def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2StateDefinition" />
     <ref role="1TJDcQ" node="3MUZSeHM$aJ" resolve="SysMLv2ActionDefinition" />
@@ -1386,7 +1400,7 @@
   <node concept="1TIwiD" id="5wFVtxuc4ZX">
     <property role="EcuMT" value="6353433212885159933" />
     <property role="34LRSv" value="constraint def" />
-    <property role="R4oN_" value="constraint definition" />
+    <property role="R4oN_" value="constraint def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ConstraintDefinition" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
@@ -1412,7 +1426,7 @@
   <node concept="1TIwiD" id="5wFVtxuc503">
     <property role="EcuMT" value="6353433212885159939" />
     <property role="34LRSv" value="requirement def" />
-    <property role="R4oN_" value="requirement definition" />
+    <property role="R4oN_" value="requirement def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2RequirementDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc4ZX" resolve="SysMLv2ConstraintDefinition" />
@@ -1426,7 +1440,7 @@
   <node concept="1TIwiD" id="5wFVtxuc509">
     <property role="EcuMT" value="6353433212885159945" />
     <property role="34LRSv" value="concern def" />
-    <property role="R4oN_" value="concern def" />
+    <property role="R4oN_" value="concern def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ConcernDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc503" resolve="SysMLv2RequirementDefinition" />
@@ -1437,7 +1451,7 @@
   <node concept="1TIwiD" id="5wFVtxuc50s">
     <property role="EcuMT" value="6353433212885159964" />
     <property role="34LRSv" value="case def" />
-    <property role="R4oN_" value="case definition" />
+    <property role="R4oN_" value="case def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2CaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxsPPNy" resolve="SysMLv2CalculationDefinition" />
@@ -1454,7 +1468,7 @@
   <node concept="1TIwiD" id="5wFVtxuc50y">
     <property role="EcuMT" value="6353433212885159970" />
     <property role="34LRSv" value="analysis def" />
-    <property role="R4oN_" value="analysis case definition: analysis def" />
+    <property role="R4oN_" value="analysis def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2AnalysisCaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
@@ -1465,7 +1479,7 @@
   <node concept="1TIwiD" id="5wFVtxuc50C">
     <property role="EcuMT" value="6353433212885159976" />
     <property role="34LRSv" value="verification def" />
-    <property role="R4oN_" value="verification case definition: verification def" />
+    <property role="R4oN_" value="verification def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2VerificationCaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
@@ -1476,7 +1490,7 @@
   <node concept="1TIwiD" id="5wFVtxuc50I">
     <property role="EcuMT" value="6353433212885159982" />
     <property role="34LRSv" value="use case def" />
-    <property role="R4oN_" value="use case definition: use case def" />
+    <property role="R4oN_" value="use case def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2UseCaseDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc50s" resolve="SysMLv2CaseDefinition" />
@@ -1487,7 +1501,7 @@
   <node concept="1TIwiD" id="5wFVtxuc50O">
     <property role="EcuMT" value="6353433212885159988" />
     <property role="34LRSv" value="view def" />
-    <property role="R4oN_" value="view definition" />
+    <property role="R4oN_" value="view def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ViewDefinition" />
     <ref role="1TJDcQ" node="3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
@@ -1498,7 +1512,7 @@
   <node concept="1TIwiD" id="5wFVtxuc50U">
     <property role="EcuMT" value="6353433212885159994" />
     <property role="34LRSv" value="viewpoint def" />
-    <property role="R4oN_" value="viewpoint def" />
+    <property role="R4oN_" value="viewpoint def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2ViewpointDefinition" />
     <ref role="1TJDcQ" node="5wFVtxuc503" resolve="SysMLv2RequirementDefinition" />
@@ -1509,7 +1523,7 @@
   <node concept="1TIwiD" id="5wFVtxuc510">
     <property role="EcuMT" value="6353433212885160000" />
     <property role="34LRSv" value="rendering def" />
-    <property role="R4oN_" value="rendering def" />
+    <property role="R4oN_" value="rendering def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2RenderingDefinition" />
     <ref role="1TJDcQ" node="3PUPjB2$P9d" resolve="SysMLv2PartDefinition" />
@@ -1520,7 +1534,7 @@
   <node concept="1TIwiD" id="5wFVtxuc516">
     <property role="EcuMT" value="6353433212885160006" />
     <property role="34LRSv" value="allocation def" />
-    <property role="R4oN_" value="allocation def" />
+    <property role="R4oN_" value="allocation def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="definitions" />
     <property role="TrG5h" value="SysMLv2AllocationDefinition" />
     <ref role="1TJDcQ" node="BOR0Mn7r_z" resolve="SysMLv2ConnectionDefinition" />
@@ -1532,7 +1546,7 @@
     <property role="EcuMT" value="6353433212932081523" />
     <property role="TrG5h" value="SysMLv2PlainActionUsage" />
     <property role="34LRSv" value="action" />
-    <property role="R4oN_" value="action usage" />
+    <property role="R4oN_" value="action name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="PrWs8" id="34Y23q9TWAe" role="PzmwI">
@@ -1549,7 +1563,7 @@
     <property role="EcuMT" value="6353433212932081524" />
     <property role="TrG5h" value="SysMLv2StateUsage" />
     <property role="34LRSv" value="state" />
-    <property role="R4oN_" value="state usage" />
+    <property role="R4oN_" value="state name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="PrWs8" id="34Y23q9TWAi" role="PzmwI">
@@ -1571,7 +1585,7 @@
     <property role="EcuMT" value="6353433212932081525" />
     <property role="TrG5h" value="SysMLv2RequirementUsage" />
     <property role="34LRSv" value="requirement" />
-    <property role="R4oN_" value="requirement usage" />
+    <property role="R4oN_" value="requirement name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
     <node concept="PrWs8" id="4QEfSMD6mlb" role="PzmwI">
@@ -1585,7 +1599,7 @@
     <property role="EcuMT" value="6353433212932081526" />
     <property role="TrG5h" value="SysMLv2ConcernUsage" />
     <property role="34LRSv" value="concern" />
-    <property role="R4oN_" value="concern usage" />
+    <property role="R4oN_" value="concern name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="t5JxF" id="6ZoYoxuM0Ch" role="lGtFl">
@@ -1596,7 +1610,7 @@
     <property role="EcuMT" value="6353433212932081527" />
     <property role="TrG5h" value="SysMLv2CaseUsage" />
     <property role="34LRSv" value="case" />
-    <property role="R4oN_" value="case usage" />
+    <property role="R4oN_" value="case name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tW" resolve="SysMLv2CalculationUsage" />
     <node concept="PrWs8" id="4QEfSMD6ml3" role="PzmwI">
@@ -1613,7 +1627,7 @@
     <property role="EcuMT" value="6353433212932081528" />
     <property role="TrG5h" value="SysMLv2AnalysisCaseUsage" />
     <property role="34LRSv" value="analysis" />
-    <property role="R4oN_" value="analysis case usage" />
+    <property role="R4oN_" value="analysis name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
     <node concept="t5JxF" id="6ZoYoxuMaxD" role="lGtFl">
@@ -1624,7 +1638,7 @@
     <property role="EcuMT" value="6353433212932081529" />
     <property role="TrG5h" value="SysMLv2VerificationCaseUsage" />
     <property role="34LRSv" value="verification" />
-    <property role="R4oN_" value="verification case usage" />
+    <property role="R4oN_" value="verification name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
     <node concept="t5JxF" id="6ZoYoxuMbnO" role="lGtFl">
@@ -1635,7 +1649,7 @@
     <property role="EcuMT" value="6353433212932081530" />
     <property role="TrG5h" value="SysMLv2UseCaseUsage" />
     <property role="34LRSv" value="use case" />
-    <property role="R4oN_" value="use case usage" />
+    <property role="R4oN_" value="use case name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tR" resolve="SysMLv2CaseUsage" />
     <node concept="t5JxF" id="6ZoYoxuMcdZ" role="lGtFl">
@@ -1646,7 +1660,7 @@
     <property role="EcuMT" value="6353433212932081531" />
     <property role="TrG5h" value="SysMLv2ViewpointUsage" />
     <property role="34LRSv" value="viewpoint" />
-    <property role="R4oN_" value="viewpoint usage" />
+    <property role="R4oN_" value="viewpoint name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="t5JxF" id="6ZoYoxuMlhc" role="lGtFl">
@@ -1657,7 +1671,7 @@
     <property role="EcuMT" value="6353433212932081532" />
     <property role="TrG5h" value="SysMLv2CalculationUsage" />
     <property role="34LRSv" value="calc" />
-    <property role="R4oN_" value="calculation usage" />
+    <property role="R4oN_" value="calc name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="PrWs8" id="34Y23q9TWAm" role="PzmwI">
@@ -1683,7 +1697,7 @@
     <property role="EcuMT" value="6353433212932081533" />
     <property role="TrG5h" value="SysMLv2ConstraintUsage" />
     <property role="34LRSv" value="constraint" />
-    <property role="R4oN_" value="constraint usage" />
+    <property role="R4oN_" value="constraint name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="2yFW2a8o8_E" role="PzmwI">
@@ -1727,7 +1741,7 @@
     <property role="EcuMT" value="6353433212932081534" />
     <property role="TrG5h" value="SysMLv2AssertConstraintUsage" />
     <property role="34LRSv" value="assert constraint" />
-    <property role="R4oN_" value="assert constraint usage" />
+    <property role="R4oN_" value="assert constraint name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
     <node concept="PrWs8" id="3Igz0sRBrVD" role="PzmwI">
@@ -1741,7 +1755,7 @@
     <property role="EcuMT" value="7270937307965565810" />
     <property role="TrG5h" value="SysMLv2PlainOccurrenceUsage" />
     <property role="34LRSv" value="occurrence" />
-    <property role="R4oN_" value="occurrence usage" />
+    <property role="R4oN_" value="occurrence name : Type" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="1TJgyi" id="44nD5HqNSlX" role="1TKVEl">
@@ -1783,7 +1797,8 @@
   <node concept="1TIwiD" id="6jBzJlBLx4b">
     <property role="EcuMT" value="7270937308072120587" />
     <property role="TrG5h" value="SysMLv2SubjectUsage" />
-    <property role="R4oN_" value="subject" />
+    <property role="R4oN_" value="subject name : Type" />
+    <property role="34LRSv" value="subject" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqB" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfql" resolve="ISysMLv2SubjectMembership" />
@@ -1795,7 +1810,8 @@
   <node concept="1TIwiD" id="6jBzJlBLx4c">
     <property role="EcuMT" value="7270937308072120588" />
     <property role="TrG5h" value="SysMLv2ActorUsage" />
-    <property role="R4oN_" value="actor" />
+    <property role="R4oN_" value="actor name : Type" />
+    <property role="34LRSv" value="actor" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqF" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqm" resolve="ISysMLv2ActorMembership" />
@@ -1807,7 +1823,8 @@
   <node concept="1TIwiD" id="6jBzJlBLx4d">
     <property role="EcuMT" value="7270937308072120589" />
     <property role="TrG5h" value="SysMLv2ObjectiveUsage" />
-    <property role="R4oN_" value="objective" />
+    <property role="R4oN_" value="objective name { ... }" />
+    <property role="34LRSv" value="objective" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqN" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqo" resolve="ISysMLv2ObjectiveMembership" />
@@ -1819,7 +1836,7 @@
   <node concept="1TIwiD" id="3WfSgMNgLRx">
     <property role="EcuMT" value="4544097993703497185" />
     <property role="TrG5h" value="SysMLv2ViewUsage" />
-    <property role="R4oN_" value="view usage" />
+    <property role="R4oN_" value="view name : Type" />
     <property role="34LRSv" value="view" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="t5JxF" id="6ZoYoxuMxH5" role="lGtFl">
@@ -1829,7 +1846,7 @@
   <node concept="1TIwiD" id="3WfSgMNgLRy">
     <property role="EcuMT" value="4544097993703497186" />
     <property role="TrG5h" value="SysMLv2RenderingUsage" />
-    <property role="R4oN_" value="rendering usage" />
+    <property role="R4oN_" value="rendering name : Type" />
     <property role="34LRSv" value="rendering" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="1TJgyi" id="82rUnGU_BV" role="1TKVEl">
@@ -1855,7 +1872,7 @@
   <node concept="1TIwiD" id="3WfSgMNgLR$">
     <property role="EcuMT" value="4544097993703497188" />
     <property role="TrG5h" value="SysMLv2MessageUsage" />
-    <property role="R4oN_" value="message" />
+    <property role="R4oN_" value="message of Type from a to b" />
     <property role="34LRSv" value="message" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
@@ -1876,7 +1893,7 @@
   <node concept="1TIwiD" id="3WfSgMNgLR_">
     <property role="EcuMT" value="4544097993703497189" />
     <property role="TrG5h" value="SysMLv2EventOccurrenceUsage" />
-    <property role="R4oN_" value="event occurrence usage" />
+    <property role="R4oN_" value="event occurrence name : Type" />
     <property role="34LRSv" value="event occurrence" />
     <ref role="1TJDcQ" node="3MUZSeHM$aI" resolve="SysMLv2OccurrenceUsage" />
     <node concept="PrWs8" id="2yFW2a8oY5Y" role="PzmwI">
@@ -1948,31 +1965,40 @@
     <property role="EcuMT" value="9009971474163998582" />
     <property role="TrG5h" value="SysMLv2EntryActionMember" />
     <property role="34LRSv" value="entry" />
-    <property role="R4oN_" value="entry action x; the action performed on entering the state" />
+    <property role="R4oN_" value="entry action name" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="7O9Ql6xWDXP" resolve="SysMLv2StateActionMember" />
+    <node concept="t5JxF" id="6ZoYoxvf26j" role="lGtFl">
+      <property role="t5JxN" value="entry action x; the action performed on entering the state." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXR">
     <property role="EcuMT" value="9009971474163998583" />
     <property role="TrG5h" value="SysMLv2DoActionMember" />
     <property role="34LRSv" value="do" />
-    <property role="R4oN_" value="do action x; the action performed while in the state" />
+    <property role="R4oN_" value="do action name" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="7O9Ql6xWDXP" resolve="SysMLv2StateActionMember" />
+    <node concept="t5JxF" id="6ZoYoxvf26f" role="lGtFl">
+      <property role="t5JxN" value="do action x; the action performed while in the state." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6xWDXS">
     <property role="EcuMT" value="9009971474163998584" />
     <property role="TrG5h" value="SysMLv2ExitActionMember" />
     <property role="34LRSv" value="exit" />
-    <property role="R4oN_" value="exit action x; the action performed on leaving the state" />
+    <property role="R4oN_" value="exit action name" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="7O9Ql6xWDXP" resolve="SysMLv2StateActionMember" />
+    <node concept="t5JxF" id="6ZoYoxvf26n" role="lGtFl">
+      <property role="t5JxN" value="exit action x; the action performed on leaving the state." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6$x0kC">
     <property role="EcuMT" value="9009971474207081768" />
     <property role="TrG5h" value="SysMLv2SuccessionUsage" />
     <property role="34LRSv" value="succession" />
-    <property role="R4oN_" value="succession" />
+    <property role="R4oN_" value="first a then b" />
     <property role="3GE5qa" value="succession" />
     <property role="OYnhT" value="succession usage: [succession [name] ...] first a then b { body } (spec: SuccessionAsUsage, a ConnectorAsUsage, not an OccurrenceUsage). The name is only shown and written with the succession keyword (withKeyword). Inherited feature parts (direction, multiplicity, types, subsets, redefines, flags) are deliberately hidden in editor and text: the spec's SuccessionAsUsage takes no specialization part and its multiplicities sit on the ends; the importer rejects specialization." />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
@@ -2019,7 +2045,7 @@
     <property role="EcuMT" value="9009971474229543187" />
     <property role="TrG5h" value="SysMLv2TransitionUsage" />
     <property role="34LRSv" value="transition" />
-    <property role="R4oN_" value="Explicit state transition: transition [name] first source [accept trigger] [if guard] [do effect] then target;" />
+    <property role="R4oN_" value="transition first a accept Trigger then b" />
     <property role="3GE5qa" value="state" />
     <property role="OYnhT" value="Transition usage in a state body: transition [name] first source [accept trigger] [if guard] [do effect] then target" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
@@ -2054,13 +2080,19 @@
       <property role="TrG5h" value="omitTransitionKeyword" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf27F" role="lGtFl">
+      <property role="t5JxN" value="Explicit state transition: transition [name] first source [accept trigger] [if guard] [do effect] then target;" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7O9Ql6Cf9IB">
     <property role="EcuMT" value="9009971474269510567" />
     <property role="TrG5h" value="SysMLv2FeatureChainEnd" />
-    <property role="R4oN_" value="feature chain a.b.c that ends a transition; no end name or multiplicity" />
+    <property role="R4oN_" value="feature chain end" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="7ij$Nezl5Dh" resolve="SysMLv2ChainEnd" />
+    <node concept="t5JxF" id="6ZoYoxvf26v" role="lGtFl">
+      <property role="t5JxN" value="Feature chain a.b.c that ends a transition; no end name or multiplicity." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7ij$Nezl5Dh">
     <property role="EcuMT" value="8400219579968936529" />
@@ -2096,6 +2128,8 @@
   <node concept="1TIwiD" id="7ij$NeCRWzW">
     <property role="EcuMT" value="8400219580061960444" />
     <property role="TrG5h" value="SysMLv2AssignActionUsage" />
+    <property role="R4oN_" value="assign a := expr" />
+    <property role="34LRSv" value="assign" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="7ij$NeCRW$0" role="1TKVEi">
       <property role="IQ2ns" value="8400219580061960448" />
@@ -2119,6 +2153,7 @@
   <node concept="1TIwiD" id="7ij$NeCRWzX">
     <property role="EcuMT" value="8400219580061960445" />
     <property role="TrG5h" value="SysMLv2WhileLoopUsage" />
+    <property role="R4oN_" value="while expr { ... }" />
     <ref role="1TJDcQ" node="5Z2_GkRGVm_" resolve="SysMLv2LoopActionUsage" />
     <node concept="1TJgyj" id="7ij$NeCRW$2" role="1TKVEi">
       <property role="IQ2ns" value="8400219580061960450" />
@@ -2141,8 +2176,9 @@
   <node concept="1TIwiD" id="7ij$NeFzM09">
     <property role="EcuMT" value="8400219580107005961" />
     <property role="TrG5h" value="SysMLv2PerformActionUsage" />
-    <property role="R4oN_" value="perform action" />
+    <property role="R4oN_" value="perform action name" />
     <property role="OYnhT" value="perform usage: references an action (perform helper;) or declares one inline (perform action doIt { ... })" />
+    <property role="34LRSv" value="perform" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tN" resolve="SysMLv2PlainActionUsage" />
     <node concept="PrWs8" id="61dxE2jvYUU" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUK" resolve="ISysMLv2PerformActionUsage" />
@@ -2154,8 +2190,9 @@
   <node concept="1TIwiD" id="7ij$NeFzM0a">
     <property role="EcuMT" value="8400219580107005962" />
     <property role="TrG5h" value="SysMLv2ExhibitStateUsage" />
-    <property role="R4oN_" value="exhibit state" />
+    <property role="R4oN_" value="exhibit state name" />
     <property role="OYnhT" value="exhibit usage: references a state (exhibit Machine.running;) or declares one inline (exhibit state active { ... })" />
+    <property role="34LRSv" value="exhibit" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tO" resolve="SysMLv2StateUsage" />
     <node concept="PrWs8" id="61dxE2jvYUY" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUK" resolve="ISysMLv2PerformActionUsage" />
@@ -2167,8 +2204,9 @@
   <node concept="1TIwiD" id="7ij$NeFzM0b">
     <property role="EcuMT" value="8400219580107005963" />
     <property role="TrG5h" value="SysMLv2IncludeUseCaseUsage" />
-    <property role="R4oN_" value="include use case" />
+    <property role="R4oN_" value="include use case name" />
     <property role="OYnhT" value="include usage: references a use case (include driveCar;) or declares one inline (include use case drive { ... })" />
+    <property role="34LRSv" value="include" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tU" resolve="SysMLv2UseCaseUsage" />
     <node concept="PrWs8" id="61dxE2jvYV2" role="PzmwI">
       <ref role="PrY4T" node="61dxE2jvYUK" resolve="ISysMLv2PerformActionUsage" />
@@ -2180,8 +2218,9 @@
   <node concept="1TIwiD" id="7ij$NeFzM0c">
     <property role="EcuMT" value="8400219580107005964" />
     <property role="TrG5h" value="SysMLv2SatisfyRequirementUsage" />
-    <property role="R4oN_" value="satisfy requirement" />
+    <property role="R4oN_" value="satisfy requirement by qname" />
     <property role="OYnhT" value="satisfy usage: references a requirement (satisfy safety by vehicle;) or declares one inline (satisfy requirement r by x { ... }), optionally asserted or negated" />
+    <property role="34LRSv" value="satisfy" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="1TJgyi" id="7ij$NeFzM0g" role="1TKVEl">
       <property role="IQ2nx" value="8400219580107005968" />
@@ -2204,7 +2243,7 @@
   <node concept="1TIwiD" id="6r95PavsURD">
     <property role="EcuMT" value="7406476705817406953" />
     <property role="TrG5h" value="SysMLv2RequirementConstraintUsage" />
-    <property role="R4oN_" value="assume or require constraint" />
+    <property role="R4oN_" value="require constraint { ... }" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tX" resolve="SysMLv2ConstraintUsage" />
     <node concept="1TJgyi" id="6_caVgmUmV1" role="1TKVEl">
       <property role="IQ2nx" value="7587487524690947777" />
@@ -2221,7 +2260,8 @@
   <node concept="1TIwiD" id="6r95PavsURE">
     <property role="EcuMT" value="7406476705817406954" />
     <property role="TrG5h" value="SysMLv2FramedConcernUsage" />
-    <property role="R4oN_" value="framed concern" />
+    <property role="R4oN_" value="frame concern name" />
+    <property role="34LRSv" value="frame" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tQ" resolve="SysMLv2ConcernUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqV" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqq" resolve="ISysMLv2FramedConcernMembership" />
@@ -2233,7 +2273,8 @@
   <node concept="1TIwiD" id="6r95PavsURF">
     <property role="EcuMT" value="7406476705817406955" />
     <property role="TrG5h" value="SysMLv2RequirementVerificationUsage" />
-    <property role="R4oN_" value="verified requirement" />
+    <property role="R4oN_" value="verify requirement name" />
+    <property role="34LRSv" value="verify" />
     <ref role="1TJDcQ" node="5wFVtxwZ4tP" resolve="SysMLv2RequirementUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqZ" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqr" resolve="ISysMLv2RequirementVerificationMembership" />
@@ -2245,7 +2286,8 @@
   <node concept="1TIwiD" id="6r95PavsURG">
     <property role="EcuMT" value="7406476705817406956" />
     <property role="TrG5h" value="SysMLv2StakeholderUsage" />
-    <property role="R4oN_" value="stakeholder" />
+    <property role="R4oN_" value="stakeholder name : Type" />
+    <property role="34LRSv" value="stakeholder" />
     <ref role="1TJDcQ" node="7JKstLNgG7Z" resolve="SysMLv2PartUsage" />
     <node concept="PrWs8" id="1AVz0_cCfqJ" role="PzmwI">
       <ref role="PrY4T" node="1AVz0_cCfqn" resolve="ISysMLv2StakeholderMembership" />
@@ -2306,7 +2348,7 @@
     <property role="EcuMT" value="8642959026948349259" />
     <property role="TrG5h" value="SysMLv2QualifiedNameSegment" />
     <property role="3GE5qa" value="references" />
-    <property role="R4oN_" value="One segment of a qualified name: a plain reference to a named element, resolved in the scope narrowed by the previous segment." />
+    <property role="R4oN_" value="qualified name segment" />
     <ref role="1TJDcQ" node="5ZAYj_5X4$W" resolve="SysMLv2AbstractQualifiedNameSegment" />
     <node concept="1TJgyj" id="7vLXn5hwLPd" role="1TKVEi">
       <property role="IQ2ns" value="8642959026948349261" />
@@ -2319,11 +2361,14 @@
       <property role="TrG5h" value="useShortName" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf27f" role="lGtFl">
+      <property role="t5JxN" value="One segment of a qualified name: a plain reference to a named element, resolved in the scope narrowed by the previous segment." />
+    </node>
   </node>
   <node concept="1TIwiD" id="7vLXn5hwLPc">
     <property role="EcuMT" value="8642959026948349260" />
     <property role="TrG5h" value="SysMLv2QualifiedName" />
-    <property role="R4oN_" value="A qualified name has either named reference segments or unresolved plain text. An import or expose may end with wildcard segments after the base name in either form." />
+    <property role="R4oN_" value="qualified name" />
     <property role="3GE5qa" value="references" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="7vLXn5hwLPe" role="1TKVEl">
@@ -2340,6 +2385,9 @@
     </node>
     <node concept="PrWs8" id="7vLXn5hRnX8" role="PzmwI">
       <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf27b" role="lGtFl">
+      <property role="t5JxN" value="A qualified name has either named reference segments or unresolved plain text. An import or expose may end with wildcard segments after the base name in either form." />
     </node>
   </node>
   <node concept="1TIwiD" id="2Omrm_KyNP">
@@ -2631,7 +2679,7 @@
     <property role="R4oN_" value="name reference" />
     <property role="3GE5qa" value="references" />
     <node concept="t5JxF" id="6ZoYoxv3Pzm" role="lGtFl">
-      <property role="t5JxN" value="Not a SysML v2 metaclass: common contract of all name-reference syntax nodes: the effective name as written or resolved, and the resolved target element." />
+      <property role="t5JxN" value="Not a SysML v2 metaclass: common contract of all name-reference syntax nodes: the effective name as written or resolved, and the resolved target element. See ADR 0030." />
     </node>
   </node>
   <node concept="PlHQZ" id="1AVz0_cCfqj">
@@ -2754,7 +2802,7 @@
     <property role="EcuMT" value="6939350625132162848" />
     <property role="TrG5h" value="SysMLv2TransitionEffectMembership" />
     <property role="34LRSv" value="do" />
-    <property role="R4oN_" value="Owns the action usage performed as a transition effect." />
+    <property role="R4oN_" value="do action name [: Type] [{ … }]" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="61dxE2mSMWv" resolve="SysMLv2TransitionFeatureMembership" />
     <node concept="1TJgyj" id="61dxE2mSMWy" role="1TKVEi">
@@ -2764,12 +2812,15 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf27v" role="lGtFl">
+      <property role="t5JxN" value="Owns the action usage performed as a transition effect." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6i6xKqwZdb4">
     <property role="EcuMT" value="7243625513212498628" />
     <property role="TrG5h" value="SysMLv2AcceptActionUsage" />
     <property role="34LRSv" value="accept" />
-    <property role="R4oN_" value="accept action" />
+    <property role="R4oN_" value="accept name : Type" />
     <property role="3GE5qa" value="action" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="6i6xKqwZdb6" role="1TKVEi">
@@ -2803,7 +2854,7 @@
     <property role="EcuMT" value="7243625513212498629" />
     <property role="TrG5h" value="SysMLv2TransitionTriggerMembership" />
     <property role="34LRSv" value="accept" />
-    <property role="R4oN_" value="transition trigger" />
+    <property role="R4oN_" value="accept name [: Type] [via expr]" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="61dxE2mSMWv" resolve="SysMLv2TransitionFeatureMembership" />
     <node concept="1TJgyj" id="6i6xKqwZdb8" role="1TKVEi">
@@ -2821,7 +2872,7 @@
     <property role="EcuMT" value="7243625513254459054" />
     <property role="TrG5h" value="SysMLv2TransitionGuardMembership" />
     <property role="34LRSv" value="if" />
-    <property role="R4oN_" value="transition guard" />
+    <property role="R4oN_" value="if expr" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" node="61dxE2mSMWv" resolve="SysMLv2TransitionFeatureMembership" />
     <node concept="1TJgyj" id="6i6xKqzvhqJ" role="1TKVEi">
@@ -2838,7 +2889,7 @@
   <node concept="1TIwiD" id="6i6xKq_EIhi">
     <property role="EcuMT" value="7243625513291015250" />
     <property role="TrG5h" value="SysMLv2TransitionSourceMembership" />
-    <property role="R4oN_" value="Non-owning transition source membership; owns the reference syntax, not the referenced action." />
+    <property role="R4oN_" value="transition source" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6i6xKq_EIhl" role="1TKVEi">
@@ -2851,11 +2902,14 @@
     <node concept="PrWs8" id="7Sln6Ho3Cgw" role="PzmwI">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf27z" role="lGtFl">
+      <property role="t5JxN" value="Non-owning transition source membership; owns the reference syntax, not the referenced action." />
+    </node>
   </node>
   <node concept="1TIwiD" id="6i6xKq_EIhj">
     <property role="EcuMT" value="7243625513291015251" />
     <property role="TrG5h" value="SysMLv2TransitionSuccession" />
-    <property role="R4oN_" value="The succession owned by a transition. Its source derives from that transition; its target end is owned here." />
+    <property role="R4oN_" value="transition succession" />
     <property role="3GE5qa" value="state" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6i6xKq_EIhm" role="1TKVEi">
@@ -2867,6 +2921,9 @@
     </node>
     <node concept="PrWs8" id="6i6xKq_EIhn" role="PzmwI">
       <ref role="PrY4T" node="6i6xKq_EIhk" resolve="ISysMLv2SemanticSuccession" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf27B" role="lGtFl">
+      <property role="t5JxN" value="The succession owned by a transition. Its source derives from that transition; its target end is owned here." />
     </node>
   </node>
   <node concept="PlHQZ" id="6i6xKq_EIhk">
@@ -2881,7 +2938,7 @@
   <node concept="1TIwiD" id="1GUTkSj3JOu">
     <property role="EcuMT" value="1962132711163231518" />
     <property role="TrG5h" value="SysMLv2FeatureReferenceExpression" />
-    <property role="R4oN_" value="Expression referencing a feature by qualified name" />
+    <property role="R4oN_" value="qname" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="t5JxF" id="1GUTkSj3JOv" role="lGtFl">
@@ -2901,7 +2958,7 @@
   <node concept="1TIwiD" id="1GUTkSkmQBx">
     <property role="EcuMT" value="1962132711185017313" />
     <property role="TrG5h" value="SysMLv2QualifiedUsageRef" />
-    <property role="R4oN_" value="Namespace-qualified usage reference with reified name segments" />
+    <property role="R4oN_" value="qname" />
     <property role="3GE5qa" value="references" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="1GUTkSkmQBz" role="1TKVEi">
@@ -2916,6 +2973,9 @@
     </node>
     <node concept="PrWs8" id="VFfRM1OWLd" role="PzmwI">
       <ref role="PrY4T" node="VFfRM1OWL6" resolve="ISysMLv2MeasurementReference" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf27j" role="lGtFl">
+      <property role="t5JxN" value="Namespace-qualified usage reference with reified name segments." />
     </node>
   </node>
   <node concept="PlHQZ" id="1GUTkSkmQBy">
@@ -2948,7 +3008,7 @@
     <property role="EcuMT" value="7511367916003627991" />
     <property role="TrG5h" value="SysMLv2MergeNode" />
     <property role="34LRSv" value="merge" />
-    <property role="R4oN_" value="merge node" />
+    <property role="R4oN_" value="merge name" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
     <node concept="t5JxF" id="6ZoYoxv3Pzq" role="lGtFl">
@@ -2959,7 +3019,7 @@
     <property role="EcuMT" value="7511367916003627992" />
     <property role="TrG5h" value="SysMLv2DecisionNode" />
     <property role="34LRSv" value="decide" />
-    <property role="R4oN_" value="decision node" />
+    <property role="R4oN_" value="decide name" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
     <node concept="t5JxF" id="6ZoYoxv3Pzu" role="lGtFl">
@@ -2970,7 +3030,7 @@
     <property role="EcuMT" value="7511367916003627993" />
     <property role="TrG5h" value="SysMLv2JoinNode" />
     <property role="34LRSv" value="join" />
-    <property role="R4oN_" value="join node" />
+    <property role="R4oN_" value="join name" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
     <node concept="t5JxF" id="6ZoYoxv3Pzy" role="lGtFl">
@@ -2981,7 +3041,7 @@
     <property role="EcuMT" value="7511367916003627994" />
     <property role="TrG5h" value="SysMLv2ForkNode" />
     <property role="34LRSv" value="fork" />
-    <property role="R4oN_" value="fork node" />
+    <property role="R4oN_" value="fork name" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="6wXJlaqEpfm" resolve="SysMLv2ControlNode" />
     <node concept="t5JxF" id="6ZoYoxv3PzA" role="lGtFl">
@@ -2992,7 +3052,7 @@
     <property role="EcuMT" value="7511367916003627995" />
     <property role="TrG5h" value="SysMLv2IfActionUsage" />
     <property role="34LRSv" value="if" />
-    <property role="R4oN_" value="if action" />
+    <property role="R4oN_" value="if expr { ... } else { ... }" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="6wXJlaqEpfu" role="1TKVEi">
@@ -3041,7 +3101,7 @@
     <property role="EcuMT" value="7511367916042485161" />
     <property role="TrG5h" value="SysMLv2InitialNodeMember" />
     <property role="34LRSv" value="first" />
-    <property role="R4oN_" value="initial node" />
+    <property role="R4oN_" value="first a" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6wXJlasYBQF" role="1TKVEi">
@@ -3071,7 +3131,7 @@
     <property role="EcuMT" value="7511367916042485162" />
     <property role="TrG5h" value="SysMLv2TargetSuccession" />
     <property role="34LRSv" value="then" />
-    <property role="R4oN_" value="target succession" />
+    <property role="R4oN_" value="then a" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6$x0kC" resolve="SysMLv2SuccessionUsage" />
     <node concept="t5JxF" id="6ZoYoxv3PzQ" role="lGtFl">
@@ -3082,7 +3142,7 @@
     <property role="EcuMT" value="7511367916054388008" />
     <property role="TrG5h" value="SysMLv2GuardedSuccession" />
     <property role="34LRSv" value="first if then" />
-    <property role="R4oN_" value="guarded succession" />
+    <property role="R4oN_" value="first a if expr then b" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OJ" role="PzmwI">
@@ -3096,7 +3156,7 @@
     <property role="EcuMT" value="7511367916054388009" />
     <property role="TrG5h" value="SysMLv2GuardedTargetSuccession" />
     <property role="34LRSv" value="if then" />
-    <property role="R4oN_" value="guarded target succession" />
+    <property role="R4oN_" value="if expr then a" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OO" role="PzmwI">
@@ -3110,7 +3170,7 @@
     <property role="EcuMT" value="7511367916054388010" />
     <property role="TrG5h" value="SysMLv2DefaultTargetSuccession" />
     <property role="34LRSv" value="else" />
-    <property role="R4oN_" value="default target succession" />
+    <property role="R4oN_" value="else a" />
     <property role="3GE5qa" value="succession" />
     <ref role="1TJDcQ" node="7O9Ql6_QG4j" resolve="SysMLv2TransitionUsage" />
     <node concept="PrWs8" id="6wXJlatG1OS" role="PzmwI">
@@ -3125,7 +3185,7 @@
     <property role="TrG5h" value="SysMLv2ElementFilter" />
     <property role="34LRSv" value="filter" />
     <property role="3GE5qa" value="package" />
-    <property role="R4oN_" value="element filter" />
+    <property role="R4oN_" value="filter expr" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="7IB8hEl3JBV" role="1TKVEi">
       <property role="IQ2ns" value="8910126785829468667" />
@@ -3155,7 +3215,7 @@
     <property role="TrG5h" value="SysMLv2Expose" />
     <property role="34LRSv" value="expose" />
     <property role="3GE5qa" value="cases" />
-    <property role="R4oN_" value="expose" />
+    <property role="R4oN_" value="expose qname" />
     <ref role="1TJDcQ" node="3PUPjB2ukTG" resolve="SysMLv2Import" />
     <node concept="t5JxF" id="6ZoYoxuNenB" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.3.26.2 Expose. General classes: Import (KerML); see 7.26.2 View Definitions and Usages. A view-usage relationship that imports exposed elements with protected visibility and may use import-style filters." />
@@ -3164,8 +3224,9 @@
   <node concept="1TIwiD" id="3$z5ynSjIIW">
     <property role="EcuMT" value="4117158836682288060" />
     <property role="TrG5h" value="SysMLv2SendActionUsage" />
-    <property role="R4oN_" value="send action" />
+    <property role="R4oN_" value="send expr to expr" />
     <property role="3GE5qa" value="behavior" />
+    <property role="34LRSv" value="send" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIIZ" role="1TKVEi">
       <property role="IQ2ns" value="4117158836682288063" />
@@ -3198,8 +3259,9 @@
   <node concept="1TIwiD" id="3$z5ynSjIIX">
     <property role="EcuMT" value="4117158836682288061" />
     <property role="TrG5h" value="SysMLv2ForLoopUsage" />
-    <property role="R4oN_" value="for loop" />
+    <property role="R4oN_" value="for name in expr { ... }" />
     <property role="3GE5qa" value="behavior" />
+    <property role="34LRSv" value="for" />
     <ref role="1TJDcQ" node="5Z2_GkRGVm_" resolve="SysMLv2LoopActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIJ3" role="1TKVEi">
       <property role="IQ2ns" value="4117158836682288067" />
@@ -3221,8 +3283,9 @@
   <node concept="1TIwiD" id="3$z5ynSjIIY">
     <property role="EcuMT" value="4117158836682288062" />
     <property role="TrG5h" value="SysMLv2TerminateNode" />
-    <property role="R4oN_" value="terminate action" />
+    <property role="R4oN_" value="terminate" />
     <property role="3GE5qa" value="behavior" />
+    <property role="34LRSv" value="terminate" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyj" id="3$z5ynSjIJ4" role="1TKVEi">
       <property role="IQ2ns" value="4117158836682288068" />
@@ -3244,7 +3307,7 @@
     <property role="EcuMT" value="4690398249177261840" />
     <property role="TrG5h" value="SysMLv2PlainOccurrenceDefinition" />
     <property role="34LRSv" value="occurrence def" />
-    <property role="R4oN_" value="occurrence definition" />
+    <property role="R4oN_" value="occurrence def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="part.item" />
     <ref role="1TJDcQ" node="3MUZSeHM$aH" resolve="SysMLv2OccurrenceDefinition" />
     <node concept="1TJgyj" id="44nD5HpkMsi" role="1TKVEi">
@@ -3268,7 +3331,7 @@
     <property role="EcuMT" value="5477295978719479618" />
     <property role="TrG5h" value="SysMLv2Dependency" />
     <property role="34LRSv" value="dependency" />
-    <property role="R4oN_" value="dependency" />
+    <property role="R4oN_" value="dependency from a to b" />
     <property role="3GE5qa" value="package" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="4K3gUKPg0t3" role="1TKVEi">
@@ -3359,7 +3422,7 @@
   <node concept="1TIwiD" id="QOfraDMrr">
     <property role="EcuMT" value="15429407122859739" />
     <property role="TrG5h" value="SysMLv2TriggerInvocationExpression" />
-    <property role="R4oN_" value="trigger expression" />
+    <property role="R4oN_" value="at|after|when expr" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="QOfraDMrs" role="1TKVEl">
@@ -3384,7 +3447,7 @@
   <node concept="1TIwiD" id="QOfrkleBq">
     <property role="EcuMT" value="15429407285242330" />
     <property role="TrG5h" value="SysMLv2QualifiedCalcRef" />
-    <property role="R4oN_" value="Calculation invocation, optionally applying a receiver as its first argument." />
+    <property role="R4oN_" value="[expr -&gt;] qname(expr, …)" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="QOfrkleBs" role="1TKVEi">
@@ -3409,6 +3472,9 @@
       <property role="20kJfa" value="receiver" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf277" role="lGtFl">
+      <property role="t5JxN" value="Calculation invocation, optionally applying a receiver as its first argument." />
     </node>
   </node>
   <node concept="PlHQZ" id="QOfrkleBr">
@@ -3452,15 +3518,18 @@
     <property role="EcuMT" value="6565018810658700184" />
     <property role="TrG5h" value="SysMLv2NotExpression" />
     <property role="34LRSv" value="not" />
-    <property role="R4oN_" value="Boolean negation" />
+    <property role="R4oN_" value="not a" />
     <property role="3GE5qa" value="expressions.unary" />
     <ref role="1TJDcQ" node="5GrCtdc7bDC" resolve="SysMLv2UnaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVWn" role="lGtFl">
+      <property role="t5JxN" value="Boolean negation not a." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5GrCtd94rIp">
     <property role="EcuMT" value="6565018810658700185" />
     <property role="TrG5h" value="SysMLv2MetadataAccessExpression" />
     <property role="34LRSv" value="@" />
-    <property role="R4oN_" value="Test metadata applicable to a filtered element" />
+    <property role="R4oN_" value="@Type" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="5GrCtd94rIw" role="1TKVEi">
@@ -3473,44 +3542,59 @@
     <node concept="PrWs8" id="5GrCtd94rIx" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf26Z" role="lGtFl">
+      <property role="t5JxN" value="Tests metadata applicable to a filtered element." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5GrCtdaLhkv">
     <property role="EcuMT" value="6565018810687231263" />
     <property role="TrG5h" value="SysMLv2AndExpression" />
     <property role="34LRSv" value="and" />
-    <property role="R4oN_" value="Binary and expression" />
+    <property role="R4oN_" value="a and b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVW7" role="lGtFl">
+      <property role="t5JxN" value="Conditional and a and b: the right operand is evaluated only if the left one is true." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5GrCtdaLhkw">
     <property role="EcuMT" value="6565018810687231264" />
     <property role="TrG5h" value="SysMLv2OrExpression" />
     <property role="34LRSv" value="or" />
-    <property role="R4oN_" value="Binary or expression" />
+    <property role="R4oN_" value="a or b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVWb" role="lGtFl">
+      <property role="t5JxN" value="Conditional or a or b: the right operand is evaluated only if the left one is false." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5GrCtdaLhkx">
     <property role="EcuMT" value="6565018810687231265" />
     <property role="TrG5h" value="SysMLv2BooleanAndExpression" />
     <property role="34LRSv" value="&amp;" />
-    <property role="R4oN_" value="Binary &amp; expression" />
+    <property role="R4oN_" value="a &amp; b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVWf" role="lGtFl">
+      <property role="t5JxN" value="Boolean (non-conditional) and a &amp; b: both operands are evaluated." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5GrCtdaLhky">
     <property role="EcuMT" value="6565018810687231266" />
     <property role="TrG5h" value="SysMLv2BooleanOrExpression" />
     <property role="34LRSv" value="|" />
-    <property role="R4oN_" value="Binary | expression" />
+    <property role="R4oN_" value="a | b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVWj" role="lGtFl">
+      <property role="t5JxN" value="Boolean (non-conditional) or a | b: both operands are evaluated." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5GrCtdaLhkz">
     <property role="EcuMT" value="6565018810687231267" />
     <property role="TrG5h" value="SysMLv2EqualsExpression" />
     <property role="34LRSv" value="==" />
-    <property role="R4oN_" value="Binary == expression" />
+    <property role="R4oN_" value="a == b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
   </node>
@@ -3518,7 +3602,7 @@
     <property role="EcuMT" value="6565018810687231268" />
     <property role="TrG5h" value="SysMLv2NotEqualsExpression" />
     <property role="34LRSv" value="!=" />
-    <property role="R4oN_" value="Binary != expression" />
+    <property role="R4oN_" value="a != b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
   </node>
@@ -3526,7 +3610,7 @@
     <property role="EcuMT" value="6565018810687231269" />
     <property role="TrG5h" value="SysMLv2LessThanExpression" />
     <property role="34LRSv" value="&lt;" />
-    <property role="R4oN_" value="Binary &lt; expression" />
+    <property role="R4oN_" value="a &lt; b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
   </node>
@@ -3534,7 +3618,7 @@
     <property role="EcuMT" value="6565018810687231270" />
     <property role="TrG5h" value="SysMLv2LessThanOrEqualExpression" />
     <property role="34LRSv" value="&lt;=" />
-    <property role="R4oN_" value="Binary &lt;= expression" />
+    <property role="R4oN_" value="a &lt;= b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
   </node>
@@ -3542,7 +3626,7 @@
     <property role="EcuMT" value="6565018810687231271" />
     <property role="TrG5h" value="SysMLv2GreaterThanExpression" />
     <property role="34LRSv" value="&gt;" />
-    <property role="R4oN_" value="Binary &gt; expression" />
+    <property role="R4oN_" value="a &gt; b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
   </node>
@@ -3550,7 +3634,7 @@
     <property role="EcuMT" value="6565018810687231272" />
     <property role="TrG5h" value="SysMLv2GreaterThanOrEqualExpression" />
     <property role="34LRSv" value="&gt;=" />
-    <property role="R4oN_" value="Binary &gt;= expression" />
+    <property role="R4oN_" value="a &gt;= b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
   </node>
@@ -3577,13 +3661,13 @@
     <property role="3GE5qa" value="expressions.unary" />
     <property role="TrG5h" value="SysMLv2ParensExpression" />
     <property role="34LRSv" value="(" />
-    <property role="R4oN_" value="parens" />
+    <property role="R4oN_" value="(expr)" />
     <ref role="1TJDcQ" node="5GrCtdc7bDC" resolve="SysMLv2UnaryExpression" />
   </node>
   <node concept="1TIwiD" id="7Ay_afo3Vj2">
     <property role="EcuMT" value="8764731256241894594" />
     <property role="TrG5h" value="SysMLv2FeatureChain" />
-    <property role="R4oN_" value="feature chain" />
+    <property role="R4oN_" value="a.b[.c…]" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="7Ay_afo3Vj3" role="1TKVEi">
@@ -3606,7 +3690,7 @@
   <node concept="1TIwiD" id="53JXwH$fL9k">
     <property role="EcuMT" value="5832150571255009876" />
     <property role="TrG5h" value="SysMLv2FeatureChainExpression" />
-    <property role="R4oN_" value="feature chain expression" />
+    <property role="R4oN_" value="expr.b" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="t5JxF" id="53JXwH$fL9l" role="lGtFl">
@@ -3633,9 +3717,12 @@
   <node concept="1TIwiD" id="5Z2_GkPJxhv">
     <property role="EcuMT" value="6900243352839394399" />
     <property role="TrG5h" value="SysMLv2ForLoopVariable" />
-    <property role="R4oN_" value="Named reference declaration bound to the current for-loop element; visible only in the loop body." />
+    <property role="R4oN_" value="for loop variable" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
+    <node concept="t5JxF" id="6ZoYoxvf26z" role="lGtFl">
+      <property role="t5JxN" value="Named reference declaration bound to the current for-loop element; visible only in the loop body." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5Z2_GkRGVm_">
     <property role="EcuMT" value="6900243352872269221" />
@@ -3661,7 +3748,7 @@
   <node concept="1TIwiD" id="5Z2_GkRGVmA">
     <property role="EcuMT" value="6900243352872269222" />
     <property role="TrG5h" value="SysMLv2LoopBodyActionUsage" />
-    <property role="R4oN_" value="Action body parameter of a loop; braces are mandatory, even for an empty body." />
+    <property role="R4oN_" value="loop body" />
     <property role="3GE5qa" value="behavior" />
     <ref role="1TJDcQ" node="3MUZSeHM$aK" resolve="SysMLv2ActionUsage" />
     <node concept="1TJgyi" id="5Z2_GkRHyqB" role="1TKVEl">
@@ -3672,12 +3759,15 @@
     <node concept="PrWs8" id="1AFN7wcdg6t" role="PzmwI">
       <ref role="PrY4T" node="34Y23q8cBCq" resolve="ISysMLv2BodiedUsage" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf26N" role="lGtFl">
+      <property role="t5JxN" value="Action body parameter of a loop; braces are mandatory, even for an empty body." />
+    </node>
   </node>
   <node concept="1TIwiD" id="cHHaqKWWUP">
     <property role="EcuMT" value="229037784092102325" />
     <property role="TrG5h" value="SysMLv2QuantityExpression" />
     <property role="34LRSv" value="quantity" />
-    <property role="R4oN_" value="quantity" />
+    <property role="R4oN_" value="expr [unit]" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="cHHaqKWWUQ" role="1TKVEi">
@@ -3705,7 +3795,7 @@
     <property role="EcuMT" value="229037784138182259" />
     <property role="TrG5h" value="SysMLv2SequenceExpression" />
     <property role="34LRSv" value="sequence" />
-    <property role="R4oN_" value="Ordered sequence construction (including the empty sequence)." />
+    <property role="R4oN_" value="(a, b, …)" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="cHHaqNGITQ" role="1TKVEi">
@@ -3718,20 +3808,26 @@
     <node concept="PrWs8" id="cHHaqNGITR" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf27r" role="lGtFl">
+      <property role="t5JxN" value="Ordered sequence construction (including the empty sequence)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="cHHaqNGITO">
     <property role="EcuMT" value="229037784138182260" />
     <property role="TrG5h" value="SysMLv2RangeExpression" />
     <property role="34LRSv" value=".." />
-    <property role="R4oN_" value="Inclusive integer range; an upper bound below the lower bound gives an empty sequence." />
+    <property role="R4oN_" value="a..b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="5GrCtd94rIn" resolve="SysMLv2BinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvf27n" role="lGtFl">
+      <property role="t5JxN" value="Inclusive integer range; an upper bound below the lower bound gives an empty sequence." />
+    </node>
   </node>
   <node concept="1TIwiD" id="cHHaqNGITP">
     <property role="EcuMT" value="229037784138182261" />
     <property role="TrG5h" value="SysMLv2IndexExpression" />
     <property role="34LRSv" value="index" />
-    <property role="R4oN_" value="One-based sequence indexing with an optional single result." />
+    <property role="R4oN_" value="a#(b)" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="cHHaqNGITS" role="1TKVEi">
@@ -3751,11 +3847,14 @@
     <node concept="PrWs8" id="cHHaqNGITU" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf26F" role="lGtFl">
+      <property role="t5JxN" value="One-based sequence indexing with an optional single result." />
+    </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N04YLDg">
     <property role="EcuMT" value="1765159472008469072" />
     <property role="TrG5h" value="SysMLv2BodyExpression" />
-    <property role="R4oN_" value="Inline expression reference owning a reusable expression body." />
+    <property role="R4oN_" value="{ … }" />
     <property role="3GE5qa" value="expressions" />
     <property role="34LRSv" value="body" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
@@ -3769,11 +3868,14 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="1xZ6N04YLDh" resolve="SysMLv2ExpressionBody" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf267" role="lGtFl">
+      <property role="t5JxN" value="Inline expression reference owning a reusable expression body." />
+    </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N04YLDh">
     <property role="EcuMT" value="1765159472008469073" />
     <property role="TrG5h" value="SysMLv2ExpressionBody" />
-    <property role="R4oN_" value="Anonymous expression body with scoped declarations and a final result expression." />
+    <property role="R4oN_" value="expression body" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="1xZ6N04YLDj" role="PzmwI">
@@ -3792,6 +3894,9 @@
     <node concept="PrWs8" id="1AFN7wgNiFu" role="PzmwI">
       <ref role="PrY4T" node="1AFN7wgNigK" resolve="ISysMLv2ResultExpressionOwner" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf26r" role="lGtFl">
+      <property role="t5JxN" value="Anonymous expression body with scoped declarations and a final result expression." />
+    </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N05OD$i">
     <property role="EcuMT" value="1765159472022591762" />
@@ -3805,7 +3910,7 @@
     <property role="EcuMT" value="1765159472022591763" />
     <property role="TrG5h" value="SysMLv2SelectExpression" />
     <property role="34LRSv" value=".?" />
-    <property role="R4oN_" value="Selection shorthand, receiver.?{ body }." />
+    <property role="R4oN_" value="expr.?{ … }" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" node="1xZ6N05OD$i" resolve="SysMLv2CollectionBodyExpression" />
   </node>
@@ -3813,7 +3918,7 @@
     <property role="EcuMT" value="1765159472022591764" />
     <property role="TrG5h" value="SysMLv2CollectExpression" />
     <property role="34LRSv" value="." />
-    <property role="R4oN_" value="Collection shorthand, receiver.{ body }." />
+    <property role="R4oN_" value="expr.{ … }" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" node="1xZ6N05OD$i" resolve="SysMLv2CollectionBodyExpression" />
   </node>
@@ -3821,15 +3926,18 @@
     <property role="EcuMT" value="1765159472055648154" />
     <property role="TrG5h" value="SysMLv2AddExpression" />
     <property role="34LRSv" value="+" />
-    <property role="R4oN_" value="Scalar addition or string concatenation." />
+    <property role="R4oN_" value="a + b" />
     <property role="3GE5qa" value="expressions.binary" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVW3" role="lGtFl">
+      <property role="t5JxN" value="Addition a + b, or string concatenation when both operands are strings." />
+    </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N08npEQ">
     <property role="EcuMT" value="1765159472065256118" />
     <property role="TrG5h" value="SysMLv2FunctionReferenceExpression" />
     <property role="34LRSv" value="function reference" />
-    <property role="R4oN_" value="A callable value referring to a calculation, rather than invoking it." />
+    <property role="R4oN_" value="qname" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="1xZ6N08npER" role="1TKVEi">
@@ -3841,6 +3949,9 @@
     </node>
     <node concept="PrWs8" id="1xZ6N08npES" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf26B" role="lGtFl">
+      <property role="t5JxN" value="A callable value referring to a calculation, rather than invoking it." />
     </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbg4">
@@ -3862,6 +3973,7 @@
     <property role="TrG5h" value="SysMLv2SubtractExpression" />
     <property role="34LRSv" value="-" />
     <property role="3GE5qa" value="expressions.binary" />
+    <property role="R4oN_" value="a - b" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbg7">
@@ -3869,6 +3981,7 @@
     <property role="TrG5h" value="SysMLv2MultiplyExpression" />
     <property role="34LRSv" value="*" />
     <property role="3GE5qa" value="expressions.binary" />
+    <property role="R4oN_" value="a * b" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbg8">
@@ -3876,6 +3989,7 @@
     <property role="TrG5h" value="SysMLv2DivideExpression" />
     <property role="34LRSv" value="/" />
     <property role="3GE5qa" value="expressions.binary" />
+    <property role="R4oN_" value="a / b" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbg9">
@@ -3883,6 +3997,7 @@
     <property role="TrG5h" value="SysMLv2RemainderExpression" />
     <property role="34LRSv" value="%" />
     <property role="3GE5qa" value="expressions.binary" />
+    <property role="R4oN_" value="a % b" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbga">
@@ -3890,20 +4005,29 @@
     <property role="TrG5h" value="SysMLv2ExponentExpression" />
     <property role="34LRSv" value="**" />
     <property role="3GE5qa" value="expressions.binary" />
+    <property role="R4oN_" value="a ** b" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVWv" role="lGtFl">
+      <property role="t5JxN" value="Exponentiation written with ** (the same operation as a ^ b)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbgb">
     <property role="EcuMT" value="1765159472090100747" />
     <property role="TrG5h" value="SysMLv2PowerExpression" />
     <property role="34LRSv" value="^" />
     <property role="3GE5qa" value="expressions.binary" />
+    <property role="R4oN_" value="a ^ b" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg4" resolve="SysMLv2ArithmeticBinaryExpression" />
+    <node concept="t5JxF" id="6ZoYoxvsVWr" role="lGtFl">
+      <property role="t5JxN" value="Exponentiation written with ^ (the same operation as a ** b)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbgc">
     <property role="EcuMT" value="1765159472090100748" />
     <property role="TrG5h" value="SysMLv2UnaryPlusExpression" />
     <property role="34LRSv" value="+" />
     <property role="3GE5qa" value="expressions.unary" />
+    <property role="R4oN_" value="+a" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
   </node>
   <node concept="1TIwiD" id="1xZ6N09Qbgd">
@@ -3911,6 +4035,7 @@
     <property role="TrG5h" value="SysMLv2UnaryMinusExpression" />
     <property role="34LRSv" value="-" />
     <property role="3GE5qa" value="expressions.unary" />
+    <property role="R4oN_" value="-a" />
     <ref role="1TJDcQ" node="1xZ6N09Qbg5" resolve="SysMLv2ArithmeticUnaryExpression" />
   </node>
   <node concept="PlHQZ" id="VFfRM1OWL6">
@@ -3923,7 +4048,7 @@
     <property role="EcuMT" value="1075022740044631124" />
     <property role="TrG5h" value="SysMLv2ConditionalExpression" />
     <property role="34LRSv" value="if" />
-    <property role="R4oN_" value="Conditional value: if condition ? thenValue else elseValue." />
+    <property role="R4oN_" value="if expr ? a else b" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="VFfRM1OWLm" role="PzmwI">
@@ -3955,7 +4080,7 @@
     <property role="EcuMT" value="1075022740044631125" />
     <property role="TrG5h" value="SysMLv2MeasurementReferenceExpression" />
     <property role="34LRSv" value="unit expression" />
-    <property role="R4oN_" value="A compound unit expression, for example metre / second." />
+    <property role="R4oN_" value="unit expression" />
     <property role="3GE5qa" value="expressions.quantities" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="VFfRM1OWLn" role="PzmwI">
@@ -3970,6 +4095,9 @@
     </node>
     <node concept="PrWs8" id="7Sln6Ho3CfG" role="PzmwI">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf26R" role="lGtFl">
+      <property role="t5JxN" value="A compound unit expression, for example metre / second." />
     </node>
   </node>
   <node concept="PlHQZ" id="3aEYHD7zB6r">
@@ -3988,7 +4116,7 @@
     <property role="EcuMT" value="3651006263577037340" />
     <property role="TrG5h" value="SysMLv2ReturnParameterMember" />
     <property role="34LRSv" value="return" />
-    <property role="R4oN_" value="return parameter" />
+    <property role="R4oN_" value="return name : Type" />
     <property role="3GE5qa" value="calc" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="3aEYHDlf4Ct" role="1TKVEi">
@@ -4054,7 +4182,7 @@
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
     </node>
     <node concept="t5JxF" id="6ZoYoxv3P$u" role="lGtFl">
-      <property role="t5JxN" value="Not a SysML v2 metaclass: KerML Functions and Expressions that can own a result expression (ResultExpressionMembership, KerML 1.1 Beta 2, 8.3.4.7.7)." />
+      <property role="t5JxN" value="Not a SysML v2 metaclass: KerML Functions and Expressions that can own a result expression (ResultExpressionMembership, KerML 1.1 Beta 2, 8.3.4.7.7). See ADR 0039." />
     </node>
   </node>
   <node concept="1TIwiD" id="36pb41zIyZf">
@@ -4081,7 +4209,7 @@
   <node concept="1TIwiD" id="swsL8oZKw2">
     <property role="EcuMT" value="513536879086209026" />
     <property role="TrG5h" value="SysMLv2MetadataBodyUsage" />
-    <property role="R4oN_" value="metadata body feature" />
+    <property role="R4oN_" value="redefines [mult] [: Type] [:&gt; subsets] [= value] [{ … }]" />
     <property role="3GE5qa" value="metadata" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="1TJgyj" id="swsL8oZKw3" role="1TKVEi">
@@ -4101,15 +4229,19 @@
   <node concept="1TIwiD" id="swsL8r$z8J">
     <property role="EcuMT" value="513536879129408047" />
     <property role="TrG5h" value="SysMLv2PrefixMetadataUsage" />
-    <property role="R4oN_" value="prefix metadata usage: #Type in front of a package, definition or usage" />
+    <property role="R4oN_" value="#Type" />
     <property role="3GE5qa" value="metadata" />
+    <property role="34LRSv" value="#" />
     <ref role="1TJDcQ" node="5oZmK$NNehd" resolve="SysMLv2MetadataUsage" />
+    <node concept="t5JxF" id="6ZoYoxvf273" role="lGtFl">
+      <property role="t5JxN" value="Prefix metadata: #Type in front of a package, definition or usage." />
+    </node>
   </node>
   <node concept="1TIwiD" id="swsL8t0nIT">
     <property role="EcuMT" value="513536879153478585" />
     <property role="TrG5h" value="SysMLv2SuccessionFlowUsage" />
     <property role="34LRSv" value="succession flow" />
-    <property role="R4oN_" value="succession flow" />
+    <property role="R4oN_" value="succession flow of Type from a to b" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="3MUZSeHmu9I" resolve="SysMLv2FlowUsage" />
     <node concept="t5JxF" id="6ZoYoxv3P$A" role="lGtFl">
@@ -4119,7 +4251,7 @@
   <node concept="1TIwiD" id="swsL8t0nIU">
     <property role="EcuMT" value="513536879153478586" />
     <property role="TrG5h" value="SysMLv2PayloadFeature" />
-    <property role="R4oN_" value="payload" />
+    <property role="R4oN_" value="name [: Type] [mult] [:&gt; subsets] [:&gt;&gt; redefines] [= value]" />
     <property role="3GE5qa" value="flow" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="PrWs8" id="swsL8t0nIV" role="PzmwI">
@@ -4132,7 +4264,7 @@
   <node concept="1TIwiD" id="swsL8wzPq7">
     <property role="EcuMT" value="513536879213106823" />
     <property role="TrG5h" value="SysMLv2InterfaceEnd" />
-    <property role="R4oN_" value="interface end" />
+    <property role="R4oN_" value="[name ::&gt;] a.b" />
     <property role="3GE5qa" value="interface" />
     <ref role="1TJDcQ" node="6coPuU2Tg1T" resolve="SysMLv2PortUsage" />
     <node concept="PrWs8" id="swsL8wzPqa" role="PzmwI">
@@ -4173,7 +4305,7 @@
     <property role="EcuMT" value="3445538194673068542" />
     <property role="TrG5h" value="SysMLv2BinaryConnectionUsage" />
     <property role="34LRSv" value="connect" />
-    <property role="R4oN_" value="connection usage in binary notation: ... connect a to b" />
+    <property role="R4oN_" value="connect a to b" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
     <node concept="PrWs8" id="2Zh0FIpxQC6" role="PzmwI">
@@ -4184,7 +4316,7 @@
     <property role="EcuMT" value="3445538194673068543" />
     <property role="TrG5h" value="SysMLv2NaryConnectionUsage" />
     <property role="34LRSv" value="connect (...)" />
-    <property role="R4oN_" value="connection usage in n-ary notation: ... connect (a, b, c)" />
+    <property role="R4oN_" value="connect (a, b, ...)" />
     <property role="3GE5qa" value="connection" />
     <ref role="1TJDcQ" node="BOR0Mn7r_A" resolve="SysMLv2ConnectionUsage" />
     <node concept="PrWs8" id="2Zh0FIpxQC7" role="PzmwI">
@@ -4195,7 +4327,7 @@
     <property role="EcuMT" value="3445538194673068544" />
     <property role="TrG5h" value="SysMLv2BinaryInterfaceUsage" />
     <property role="34LRSv" value="interface" />
-    <property role="R4oN_" value="interface usage in binary notation: ... connect a to b" />
+    <property role="R4oN_" value="interface name : Type connect a to b" />
     <property role="3GE5qa" value="interface" />
     <ref role="1TJDcQ" node="3MUZSeG2mDe" resolve="SysMLv2InterfaceUsage" />
     <node concept="PrWs8" id="2Zh0FIpxQC8" role="PzmwI">
@@ -4206,7 +4338,7 @@
     <property role="EcuMT" value="3445538194673068545" />
     <property role="TrG5h" value="SysMLv2NaryInterfaceUsage" />
     <property role="34LRSv" value="interface (...)" />
-    <property role="R4oN_" value="interface usage in n-ary notation: ... connect (a, b, c)" />
+    <property role="R4oN_" value="interface name : Type connect (a, b, ...)" />
     <property role="3GE5qa" value="interface" />
     <ref role="1TJDcQ" node="3MUZSeG2mDe" resolve="SysMLv2InterfaceUsage" />
     <node concept="PrWs8" id="2Zh0FIpxQC9" role="PzmwI">
@@ -4217,7 +4349,7 @@
     <property role="EcuMT" value="3445538194673068546" />
     <property role="TrG5h" value="SysMLv2BinaryAllocationUsage" />
     <property role="34LRSv" value="allocation" />
-    <property role="R4oN_" value="allocation usage in binary notation: ... allocate a to b" />
+    <property role="R4oN_" value="allocate a to b" />
     <property role="3GE5qa" value="allocation" />
     <ref role="1TJDcQ" node="3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
     <node concept="PrWs8" id="2Zh0FIpxQCa" role="PzmwI">
@@ -4228,7 +4360,7 @@
     <property role="EcuMT" value="3445538194673068547" />
     <property role="TrG5h" value="SysMLv2NaryAllocationUsage" />
     <property role="34LRSv" value="allocation (...)" />
-    <property role="R4oN_" value="allocation usage in n-ary notation: ... allocate (a, b, c)" />
+    <property role="R4oN_" value="allocate (a, b, ...)" />
     <property role="3GE5qa" value="allocation" />
     <ref role="1TJDcQ" node="3WfSgMNgLRz" resolve="SysMLv2AllocationUsage" />
     <node concept="PrWs8" id="2Zh0FIpxQCb" role="PzmwI">
@@ -4355,7 +4487,7 @@
   <node concept="1TIwiD" id="6HQ1eJjBmUj">
     <property role="EcuMT" value="7743382020224282259" />
     <property role="TrG5h" value="SysMLv2LiteralBoolean" />
-    <property role="R4oN_" value="boolean literal" />
+    <property role="R4oN_" value="true|false" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
     <node concept="1TJgyi" id="6HQ1eJjBmUp" role="1TKVEl">
@@ -4370,7 +4502,7 @@
   <node concept="1TIwiD" id="6HQ1eJjBmUk">
     <property role="EcuMT" value="7743382020224282260" />
     <property role="TrG5h" value="SysMLv2LiteralInteger" />
-    <property role="R4oN_" value="integer literal" />
+    <property role="R4oN_" value="123" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
     <node concept="1TJgyi" id="6HQ1eJjBmUq" role="1TKVEl">
@@ -4385,7 +4517,7 @@
   <node concept="1TIwiD" id="6HQ1eJjBmUl">
     <property role="EcuMT" value="7743382020224282261" />
     <property role="TrG5h" value="SysMLv2LiteralRational" />
-    <property role="R4oN_" value="real literal" />
+    <property role="R4oN_" value="1.5" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
     <node concept="1TJgyi" id="6HQ1eJjBmUr" role="1TKVEl">
@@ -4400,7 +4532,7 @@
   <node concept="1TIwiD" id="6HQ1eJjBmUm">
     <property role="EcuMT" value="7743382020224282262" />
     <property role="TrG5h" value="SysMLv2LiteralString" />
-    <property role="R4oN_" value="string literal" />
+    <property role="R4oN_" value="&quot;text&quot;" />
     <property role="3GE5qa" value="expressions.literals" />
     <property role="34LRSv" value="&quot;" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
@@ -4417,7 +4549,7 @@
     <property role="EcuMT" value="7743382020224282263" />
     <property role="TrG5h" value="SysMLv2LiteralInfinity" />
     <property role="34LRSv" value="*" />
-    <property role="R4oN_" value="unbounded value *" />
+    <property role="R4oN_" value="*" />
     <property role="3GE5qa" value="expressions.literals" />
     <ref role="1TJDcQ" node="5oZmK$NNehf" resolve="SysMLv2LiteralExpression" />
     <node concept="t5JxF" id="6ZoYoxuNKKe" role="lGtFl">
@@ -4450,7 +4582,7 @@
     <property role="EcuMT" value="293241141728601781" />
     <property role="TrG5h" value="SysMLv2VariantReference" />
     <property role="34LRSv" value="variant" />
-    <property role="R4oN_" value="variant reference" />
+    <property role="R4oN_" value="variant qname" />
     <property role="3GE5qa" value="reference" />
     <ref role="1TJDcQ" node="fNDJb6KWCz" resolve="SysMLv2ReferenceUsage" />
     <node concept="t5JxF" id="6ZoYoxuNUNu" role="lGtFl">
@@ -4498,7 +4630,7 @@
   <node concept="1TIwiD" id="2WI4P5iYxz5">
     <property role="EcuMT" value="3399676008716703941" />
     <property role="TrG5h" value="SysMLv2MetaclassificationExpression" />
-    <property role="R4oN_" value="meta-cast (x meta T) or metaclassification test (x @@ T)" />
+    <property role="R4oN_" value="qname meta|@@ Type" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="2WI4P5iYxz6" role="1TKVEl">
@@ -4523,12 +4655,15 @@
     <node concept="PrWs8" id="2WI4P5iYxz9" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
     </node>
+    <node concept="t5JxF" id="6ZoYoxvf26V" role="lGtFl">
+      <property role="t5JxN" value="Meta cast (x meta T) or metaclassification test (x @@ T)." />
+    </node>
   </node>
   <node concept="1TIwiD" id="5yvYm02vWQm">
     <property role="EcuMT" value="6386096987388759446" />
     <property role="TrG5h" value="SysMLv2PlainDefinition" />
     <property role="34LRSv" value="def" />
-    <property role="R4oN_" value="definition" />
+    <property role="R4oN_" value="def name [:&gt; Super] { ... }" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="3MUZSeI$44h" resolve="SysMLv2Definition" />
     <node concept="1TJgyj" id="5yvYm02vWQn" role="1TKVEi">
@@ -4552,7 +4687,7 @@
     <property role="EcuMT" value="6386096987433787862" />
     <property role="TrG5h" value="SysMLv2PlainUsage" />
     <property role="34LRSv" value="usage" />
-    <property role="R4oN_" value="usage" />
+    <property role="R4oN_" value="name : Type" />
     <property role="3GE5qa" value="base" />
     <ref role="1TJDcQ" node="6coPuU3buuw" resolve="SysMLv2Usage" />
     <node concept="1TJgyi" id="5yvYm05bI7n" role="1TKVEl">
@@ -4603,7 +4738,7 @@
     <property role="EcuMT" value="6910484702563321695" />
     <property role="TrG5h" value="SysMLv2NamespaceImportSuffix" />
     <property role="34LRSv" value="::*" />
-    <property role="R4oN_" value="Namespace import suffix" />
+    <property role="R4oN_" value="::*" />
     <property role="3GE5qa" value="references" />
     <ref role="1TJDcQ" node="5ZAYj_23Gtu" resolve="SysMLv2ImportSuffix" />
   </node>
@@ -4611,7 +4746,7 @@
     <property role="EcuMT" value="6910484702563321696" />
     <property role="TrG5h" value="SysMLv2RecursiveImportSuffix" />
     <property role="34LRSv" value="::**" />
-    <property role="R4oN_" value="Recursive import suffix" />
+    <property role="R4oN_" value="::**" />
     <property role="3GE5qa" value="references" />
     <ref role="1TJDcQ" node="5ZAYj_23Gtu" resolve="SysMLv2ImportSuffix" />
   </node>
@@ -4627,7 +4762,7 @@
     <property role="EcuMT" value="3980823506435276259" />
     <property role="TrG5h" value="SysMLv2ConstructorExpression" />
     <property role="34LRSv" value="new" />
-    <property role="R4oN_" value="Construction of a value of a specified definition with positional arguments." />
+    <property role="R4oN_" value="new Type(expr, …)" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="3sYIud6AnR$" role="1TKVEi">
@@ -4646,6 +4781,9 @@
     </node>
     <node concept="PrWs8" id="3sYIud6AnRA" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf26b" role="lGtFl">
+      <property role="t5JxN" value="Construction of a value of a specified definition with positional arguments." />
     </node>
   </node>
   <node concept="25R3W" id="3sYIud8x8sY">
@@ -4666,7 +4804,7 @@
   <node concept="1TIwiD" id="3sYIud8x8up">
     <property role="EcuMT" value="3980823506467456921" />
     <property role="TrG5h" value="SysMLv2TypeOperationExpression" />
-    <property role="R4oN_" value="An exact type test (istype) or cast (as) of an expression against a definition." />
+    <property role="R4oN_" value="expr istype|as Type" />
     <property role="3GE5qa" value="expressions" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="3sYIud8x8uq" role="1TKVEl">
@@ -4690,6 +4828,9 @@
     </node>
     <node concept="PrWs8" id="3sYIud8x8ut" role="PzmwI">
       <ref role="PrY4T" node="3MUZSeG_f$B" resolve="ISysMLv2Expression" />
+    </node>
+    <node concept="t5JxF" id="6ZoYoxvf27J" role="lGtFl">
+      <property role="t5JxN" value="An exact type test (istype) or cast (as) of an expression against a definition." />
     </node>
   </node>
   <node concept="PlHQZ" id="7Sln6Ho3C6O">
