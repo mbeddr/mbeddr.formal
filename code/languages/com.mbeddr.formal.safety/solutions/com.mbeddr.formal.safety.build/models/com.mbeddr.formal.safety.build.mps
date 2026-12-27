@@ -665,6 +665,9 @@
               </node>
             </node>
           </node>
+          <node concept="L2wRC" id="6ZoYoxB0ydN" role="39821P">
+            <ref role="L2wRA" node="7Sln6H8MO3Q" resolve="com.symo.sysmlv2.baselan.persistence" />
+          </node>
         </node>
         <node concept="398223" id="7Sln6HfL8Dw" role="39821P">
           <node concept="3_J27D" id="7Sln6HfL8Dx" role="Nbhlr">

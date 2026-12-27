@@ -6,6 +6,8 @@
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
   </languages>
   <imports>
     <import index="82uw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.function(JDK/)" />
@@ -17,7 +19,6 @@
     <import index="mhfm" ref="3f233e7f-b8a6-46d2-a57f-795d56775243/java:org.jetbrains.annotations(Annotations/)" />
     <import index="w1kc" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel(MPS.Core/)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
-    <import index="uj5z" ref="r:3614c828-91c8-4645-a104-ddb59784795f(com.symo.sysmlv2.baselan.importer.main)" />
     <import index="dush" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.persistence(MPS.OpenAPI/)" />
     <import index="wwqx" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.logging(MPS.Core/)" />
     <import index="g3l6" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.extapi.model(MPS.Core/)" />
@@ -39,6 +40,9 @@
     <import index="5wt7" ref="r:340302a6-5c40-4ce4-b492-437d8a67da64(com.symo.sysmlv2.baselan.behavior)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="5rf1" ref="r:46502bdd-1e0c-47cf-8eed-483f76d95b20(com.symo.sysmlv2.baselan.structure)" />
+    <import index="t6h5" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang.reflect(JDK/)" />
+    <import index="3a50" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.ide(MPS.Platform/)" />
+    <import index="3qmy" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.classloading(MPS.Core/)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -95,6 +99,13 @@
       <concept id="1081236700938" name="jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" flags="ig" index="2YIFZL" />
       <concept id="1081236700937" name="jetbrains.mps.baseLanguage.structure.StaticMethodCall" flags="nn" index="2YIFZM">
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
+      </concept>
+      <concept id="1164991038168" name="jetbrains.mps.baseLanguage.structure.ThrowStatement" flags="nn" index="YS8fn">
+        <child id="1164991057263" name="throwable" index="YScLw" />
+      </concept>
+      <concept id="1081256982272" name="jetbrains.mps.baseLanguage.structure.InstanceOfExpression" flags="nn" index="2ZW3vV">
+        <child id="1081256993305" name="classType" index="2ZW6by" />
+        <child id="1081256993304" name="leftExpression" index="2ZW6bz" />
       </concept>
       <concept id="1070533707846" name="jetbrains.mps.baseLanguage.structure.StaticFieldReference" flags="nn" index="10M0yZ">
         <reference id="1144433057691" name="classifier" index="1PxDUh" />
@@ -183,6 +194,7 @@
         <property id="2791683072064593257" name="packageName" index="2HnT6v" />
         <child id="5375687026011219971" name="member" index="jymVt" unordered="true" />
       </concept>
+      <concept id="1171903607971" name="jetbrains.mps.baseLanguage.structure.WildCardType" flags="in" index="3qTvmN" />
       <concept id="7812454656619025412" name="jetbrains.mps.baseLanguage.structure.LocalMethodCall" flags="nn" index="1rXfSq" />
       <concept id="1107535904670" name="jetbrains.mps.baseLanguage.structure.ClassifierType" flags="in" index="3uibUv">
         <reference id="1107535924139" name="classifier" index="3uigEE" />
@@ -218,6 +230,9 @@
         <child id="1163668934364" name="ifFalse" index="3K4GZi" />
       </concept>
       <concept id="1082113931046" name="jetbrains.mps.baseLanguage.structure.ContinueStatement" flags="nn" index="3N13vt" />
+      <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
+        <child id="8356039341262087992" name="line" index="1aUNEU" />
+      </concept>
       <concept id="1146644602865" name="jetbrains.mps.baseLanguage.structure.PublicVisibility" flags="nn" index="3Tm1VV" />
       <concept id="1146644623116" name="jetbrains.mps.baseLanguage.structure.PrivateVisibility" flags="nn" index="3Tm6S6" />
       <concept id="1146644641414" name="jetbrains.mps.baseLanguage.structure.ProtectedVisibility" flags="nn" index="3Tmbuc" />
@@ -238,6 +253,12 @@
         <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
       </concept>
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="361130699826193249" name="jetbrains.mps.lang.modelapi.structure.ModulePointer" flags="ng" index="1dCxOk">
+        <property id="1863527487546097500" name="moduleId" index="1XweGW" />
+        <property id="1863527487545993577" name="moduleName" index="1XxBO9" />
+      </concept>
+    </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
@@ -248,6 +269,9 @@
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
       <concept id="1171500988903" name="jetbrains.mps.lang.smodel.structure.Node_GetChildrenOperation" flags="nn" index="32TBzR" />
+      <concept id="1678062499342629858" name="jetbrains.mps.lang.smodel.structure.ModuleRefExpression" flags="ng" index="37shsh">
+        <child id="1678062499342629861" name="moduleId" index="37shsm" />
+      </concept>
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI">
         <property id="1238684351431" name="asCast" index="1BlNFB" />
       </concept>
@@ -1674,18 +1698,20 @@
                 <node concept="3Tqbb2" id="7Sln6HhtPQm" role="1tU5fm">
                   <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
                 </node>
-                <node concept="2YIFZM" id="5GrCtd8o8Em" role="33vP2m">
-                  <ref role="1Pybhc" to="uj5z:5PDtixSTyh2" resolve="SysMLv2Importer" />
-                  <ref role="37wK5l" to="uj5z:5GrCtd8nNO1" resolve="importTextAsDetachedRoot" />
-                  <node concept="2OqwBi" id="5GrCtd8o8Iv" role="37wK5m">
-                    <node concept="37vLTw" id="5GrCtd8o8Gq" role="2Oq$k0">
+                <node concept="1rXfSq" id="6ZoYoxB91sc" role="33vP2m">
+                  <ref role="37wK5l" node="6ZoYoxB8RxO" resolve="importDetached" />
+                  <node concept="1rXfSq" id="6ZoYoxB91sd" role="37wK5m">
+                    <ref role="37wK5l" to="g3l6:~SModelBase.getRepository()" resolve="getRepository" />
+                  </node>
+                  <node concept="2OqwBi" id="6ZoYoxB91sU" role="37wK5m">
+                    <node concept="37vLTw" id="6ZoYoxB91sJ" role="2Oq$k0">
                       <ref role="3cqZAo" node="5GrCtd8o8B0" resolve="text" />
                     </node>
-                    <node concept="liA8E" id="5GrCtd8o8Iw" role="2OqNvi">
+                    <node concept="liA8E" id="6ZoYoxB91sV" role="2OqNvi">
                       <ref role="37wK5l" to="wyt6:~StringBuilder.toString()" resolve="toString" />
                     </node>
                   </node>
-                  <node concept="37vLTw" id="5GrCtd8o8Eo" role="37wK5m">
+                  <node concept="37vLTw" id="6ZoYoxB91sf" role="37wK5m">
                     <ref role="3cqZAo" node="5GrCtd8o8AU" resolve="fileName" />
                   </node>
                 </node>
@@ -1895,6 +1921,368 @@
             <property role="3oM_SC" value="unknown." />
           </node>
         </node>
+      </node>
+    </node>
+    <node concept="2YIFZL" id="6ZoYoxB8RxO" role="jymVt">
+      <property role="TrG5h" value="importDetached" />
+      <node concept="37vLTG" id="6ZoYoxB8RxP" role="3clF46">
+        <property role="TrG5h" value="repository" />
+        <node concept="3uibUv" id="6ZoYoxB8RxQ" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="6ZoYoxB8RxR" role="3clF46">
+        <property role="TrG5h" value="text" />
+        <node concept="17QB3L" id="6ZoYoxB8ZI4" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="6ZoYoxB8RxT" role="3clF46">
+        <property role="TrG5h" value="fileName" />
+        <node concept="17QB3L" id="6ZoYoxB90iR" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="6ZoYoxB8RxV" role="3clF47">
+        <node concept="3SKdUt" id="6ZoYoxB8Rzc" role="3cqZAp">
+          <node concept="1PaTwC" id="6ZoYoxB8Rzd" role="1aUNEU">
+            <node concept="3oM_SD" id="6ZoYoxB8Rzf" role="1PaTwD">
+              <property role="3oM_SC" value="This" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzg" role="1PaTwD">
+              <property role="3oM_SC" value="class" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzh" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzi" role="1PaTwD">
+              <property role="3oM_SC" value="also" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzj" role="1PaTwD">
+              <property role="3oM_SC" value="loaded" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzk" role="1PaTwD">
+              <property role="3oM_SC" value="by" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzl" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzm" role="1PaTwD">
+              <property role="3oM_SC" value="IDEA" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzn" role="1PaTwD">
+              <property role="3oM_SC" value="plugin" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzo" role="1PaTwD">
+              <property role="3oM_SC" value="classloader" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzp" role="1PaTwD">
+              <property role="3oM_SC" value="(mps.modelRootFactory" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzq" role="1PaTwD">
+              <property role="3oM_SC" value="extension," />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzr" role="1PaTwD">
+              <property role="3oM_SC" value="jar" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzs" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzt" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzu" role="1PaTwD">
+              <property role="3oM_SC" value="plugin's" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzv" role="1PaTwD">
+              <property role="3oM_SC" value="lib/)," />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzw" role="1PaTwD">
+              <property role="3oM_SC" value="which" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzx" role="1PaTwD">
+              <property role="3oM_SC" value="cannot" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzy" role="1PaTwD">
+              <property role="3oM_SC" value="see" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rzz" role="1PaTwD">
+              <property role="3oM_SC" value="MPS" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rz$" role="1PaTwD">
+              <property role="3oM_SC" value="module" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8Rz_" role="1PaTwD">
+              <property role="3oM_SC" value="classes;" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzA" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzB" role="1PaTwD">
+              <property role="3oM_SC" value="importer" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzC" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzD" role="1PaTwD">
+              <property role="3oM_SC" value="therefore" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzE" role="1PaTwD">
+              <property role="3oM_SC" value="reached" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzF" role="1PaTwD">
+              <property role="3oM_SC" value="through" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzG" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzH" role="1PaTwD">
+              <property role="3oM_SC" value="own" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzI" role="1PaTwD">
+              <property role="3oM_SC" value="module" />
+            </node>
+            <node concept="3oM_SD" id="6ZoYoxB8RzJ" role="1PaTwD">
+              <property role="3oM_SC" value="classloader." />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYoxB8RxX" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYoxB8RxW" role="3cpWs9">
+            <property role="TrG5h" value="importer" />
+            <node concept="3uibUv" id="6ZoYoxB8RxY" role="1tU5fm">
+              <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
+            </node>
+            <node concept="2OqwBi" id="6ZoYoxB8S0E" role="33vP2m">
+              <node concept="37shsh" id="6ZoYoxB8WQI" role="2Oq$k0">
+                <node concept="1dCxOk" id="6ZoYoxB8WQJ" role="37shsm">
+                  <property role="1XweGW" value="e62ef9c8-3912-4804-90f3-0907cb700273" />
+                  <property role="1XxBO9" value="com.symo.sysmlv2.baselan.importer" />
+                </node>
+              </node>
+              <node concept="liA8E" id="6ZoYoxB8S0F" role="2OqNvi">
+                <ref role="37wK5l" to="lui2:~SModuleReference.resolve(org.jetbrains.mps.openapi.module.SRepository)" resolve="resolve" />
+                <node concept="37vLTw" id="6ZoYoxB8S0G" role="37wK5m">
+                  <ref role="3cqZAo" node="6ZoYoxB8RxP" resolve="repository" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="6ZoYoxBhD$Y" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYoxBhD$X" role="3cpWs9">
+            <property role="TrG5h" value="importerLoader" />
+            <node concept="3uibUv" id="6ZoYoxBhD$Z" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~ClassLoader" resolve="ClassLoader" />
+            </node>
+            <node concept="1eOMI4" id="6ZoYoxBhD_9" role="33vP2m">
+              <node concept="3K4zz7" id="6ZoYoxBhD_8" role="1eOMHV">
+                <node concept="3clFbC" id="6ZoYoxBhD_0" role="3K4Cdx">
+                  <node concept="37vLTw" id="6ZoYoxBhD_1" role="3uHU7B">
+                    <ref role="3cqZAo" node="6ZoYoxB8RxW" resolve="importer" />
+                  </node>
+                  <node concept="10Nm6u" id="6ZoYoxBhD_2" role="3uHU7w" />
+                </node>
+                <node concept="10Nm6u" id="6ZoYoxBhD_3" role="3K4E3e" />
+                <node concept="2OqwBi" id="6ZoYoxBhDGJ" role="3K4GZi">
+                  <node concept="2OqwBi" id="6ZoYoxBhDGo" role="2Oq$k0">
+                    <node concept="2YIFZM" id="6ZoYoxBhD_Q" role="2Oq$k0">
+                      <ref role="1Pybhc" to="3a50:~MPSCoreComponents" resolve="MPSCoreComponents" />
+                      <ref role="37wK5l" to="3a50:~MPSCoreComponents.getInstance()" resolve="getInstance" />
+                    </node>
+                    <node concept="liA8E" id="6ZoYoxBhDGp" role="2OqNvi">
+                      <ref role="37wK5l" to="3a50:~MPSCoreComponents.getClassLoaderManager()" resolve="getClassLoaderManager" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="6ZoYoxBhDGK" role="2OqNvi">
+                    <ref role="37wK5l" to="3qmy:~ClassLoaderManager.getClassLoader(org.jetbrains.mps.openapi.module.SModule)" resolve="getClassLoader" />
+                    <node concept="37vLTw" id="6ZoYoxBhDGL" role="37wK5m">
+                      <ref role="3cqZAo" node="6ZoYoxB8RxW" resolve="importer" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="6ZoYoxBhD_a" role="3cqZAp">
+          <node concept="3clFbC" id="6ZoYoxBhD_b" role="3clFbw">
+            <node concept="37vLTw" id="6ZoYoxBhD_c" role="3uHU7B">
+              <ref role="3cqZAo" node="6ZoYoxBhD$X" resolve="importerLoader" />
+            </node>
+            <node concept="10Nm6u" id="6ZoYoxBhD_d" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="6ZoYoxBhD_f" role="3clFbx">
+            <node concept="YS8fn" id="6ZoYoxBhD_i" role="3cqZAp">
+              <node concept="2ShNRf" id="6ZoYoxBhD_R" role="YScLw">
+                <node concept="1pGfFk" id="6ZoYoxBhDG2" role="2ShVmc">
+                  <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                  <node concept="Xl_RD" id="6ZoYoxBhDG3" role="37wK5m">
+                    <property role="Xl_RC" value="Module com.symo.sysmlv2.baselan.importer is not available or its classes are not loaded" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3J1_TO" id="6ZoYoxB8Rz7" role="3cqZAp">
+          <node concept="3uVAMA" id="6ZoYoxB8Rz8" role="1zxBo5">
+            <node concept="3clFbS" id="6ZoYoxB8RyM" role="1zc67A">
+              <node concept="3clFbJ" id="6ZoYoxB8RyN" role="3cqZAp">
+                <node concept="2ZW3vV" id="6ZoYoxB8RyQ" role="3clFbw">
+                  <node concept="2OqwBi" id="6ZoYoxB8RYi" role="2ZW6bz">
+                    <node concept="37vLTw" id="6ZoYoxB8REE" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6ZoYoxB8RyF" resolve="e" />
+                    </node>
+                    <node concept="liA8E" id="6ZoYoxB8RYj" role="2OqNvi">
+                      <ref role="37wK5l" to="t6h5:~InvocationTargetException.getCause()" resolve="getCause" />
+                    </node>
+                  </node>
+                  <node concept="3uibUv" id="6ZoYoxB8RyP" role="2ZW6by">
+                    <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                  </node>
+                </node>
+                <node concept="3clFbS" id="6ZoYoxB8RyS" role="3clFbx">
+                  <node concept="YS8fn" id="6ZoYoxB8RyW" role="3cqZAp">
+                    <node concept="10QFUN" id="6ZoYoxB8RyT" role="YScLw">
+                      <node concept="2OqwBi" id="6ZoYoxB8RYy" role="10QFUP">
+                        <node concept="37vLTw" id="6ZoYoxB8REH" role="2Oq$k0">
+                          <ref role="3cqZAo" node="6ZoYoxB8RyF" resolve="e" />
+                        </node>
+                        <node concept="liA8E" id="6ZoYoxB8RYz" role="2OqNvi">
+                          <ref role="37wK5l" to="t6h5:~InvocationTargetException.getCause()" resolve="getCause" />
+                        </node>
+                      </node>
+                      <node concept="3uibUv" id="6ZoYoxB8RyV" role="10QFUM">
+                        <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="YS8fn" id="6ZoYoxB8Rz0" role="3cqZAp">
+                <node concept="2ShNRf" id="6ZoYoxB8REJ" role="YScLw">
+                  <node concept="1pGfFk" id="6ZoYoxB8RLa" role="2ShVmc">
+                    <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String,java.lang.Throwable)" resolve="RuntimeException" />
+                    <node concept="Xl_RD" id="6ZoYoxB8RLb" role="37wK5m">
+                      <property role="Xl_RC" value="Importer of module com.symo.sysmlv2.baselan.importer failed" />
+                    </node>
+                    <node concept="2OqwBi" id="6ZoYoxB8S0V" role="37wK5m">
+                      <node concept="37vLTw" id="6ZoYoxB8RY_" role="2Oq$k0">
+                        <ref role="3cqZAo" node="6ZoYoxB8RyF" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="6ZoYoxB8S0W" role="2OqNvi">
+                        <ref role="37wK5l" to="t6h5:~InvocationTargetException.getCause()" resolve="getCause" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="XOnhg" id="6ZoYoxB8RyF" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="6ZoYoxB8RyH" role="1tU5fm">
+                <node concept="3uibUv" id="6ZoYoxB8RyG" role="nSUat">
+                  <ref role="3uigEE" to="t6h5:~InvocationTargetException" resolve="InvocationTargetException" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3uVAMA" id="6ZoYoxB8Rz9" role="1zxBo5">
+            <node concept="3clFbS" id="6ZoYoxB8Rz2" role="1zc67A">
+              <node concept="YS8fn" id="6ZoYoxB8Rz6" role="3cqZAp">
+                <node concept="2ShNRf" id="6ZoYoxB8RLd" role="YScLw">
+                  <node concept="1pGfFk" id="6ZoYoxB8RXg" role="2ShVmc">
+                    <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String,java.lang.Throwable)" resolve="RuntimeException" />
+                    <node concept="Xl_RD" id="6ZoYoxB8RXh" role="37wK5m">
+                      <property role="Xl_RC" value="Cannot call the importer of module com.symo.sysmlv2.baselan.importer" />
+                    </node>
+                    <node concept="37vLTw" id="6ZoYoxB8RXi" role="37wK5m">
+                      <ref role="3cqZAo" node="6ZoYoxB8RyI" resolve="e" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="XOnhg" id="6ZoYoxB8RyI" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="6ZoYoxB8RyK" role="1tU5fm">
+                <node concept="3uibUv" id="6ZoYoxB8RyJ" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~ReflectiveOperationException" resolve="ReflectiveOperationException" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="6ZoYoxB8Ryg" role="1zxBo7">
+            <node concept="3cpWs8" id="6ZoYoxB8Ryi" role="3cqZAp">
+              <node concept="3cpWsn" id="6ZoYoxB8Ryh" role="3cpWs9">
+                <property role="TrG5h" value="importerClass" />
+                <node concept="3uibUv" id="6ZoYoxB8Ryj" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Class" resolve="Class" />
+                  <node concept="3qTvmN" id="6ZoYoxB8Ryk" role="11_B2D" />
+                </node>
+                <node concept="2OqwBi" id="6ZoYoxBhJct" role="33vP2m">
+                  <node concept="37vLTw" id="6ZoYoxBhJch" role="2Oq$k0">
+                    <ref role="3cqZAo" node="6ZoYoxBhD$X" resolve="importerLoader" />
+                  </node>
+                  <node concept="liA8E" id="6ZoYoxBhJcu" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~ClassLoader.loadClass(java.lang.String)" resolve="loadClass" />
+                    <node concept="Xl_RD" id="6ZoYoxBhJcv" role="37wK5m">
+                      <property role="Xl_RC" value="com.symo.sysmlv2.baselan.importer.main.SysMLv2Importer" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="6ZoYoxB8Rys" role="3cqZAp">
+              <node concept="3cpWsn" id="6ZoYoxB8Ryr" role="3cpWs9">
+                <property role="TrG5h" value="method" />
+                <node concept="3uibUv" id="6ZoYoxB8Ryt" role="1tU5fm">
+                  <ref role="3uigEE" to="t6h5:~Method" resolve="Method" />
+                </node>
+                <node concept="2OqwBi" id="6ZoYoxB8RZT" role="33vP2m">
+                  <node concept="37vLTw" id="6ZoYoxB8RXy" role="2Oq$k0">
+                    <ref role="3cqZAo" node="6ZoYoxB8Ryh" resolve="importerClass" />
+                  </node>
+                  <node concept="liA8E" id="6ZoYoxB8RZU" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Class.getMethod(java.lang.String,java.lang.Class...)" resolve="getMethod" />
+                    <node concept="Xl_RD" id="6ZoYoxB8RZV" role="37wK5m">
+                      <property role="Xl_RC" value="importTextAsDetachedRoot" />
+                    </node>
+                    <node concept="3VsKOn" id="6ZoYoxB8RZW" role="37wK5m">
+                      <ref role="3VsUkX" to="wyt6:~String" resolve="String" />
+                    </node>
+                    <node concept="3VsKOn" id="6ZoYoxB8RZX" role="37wK5m">
+                      <ref role="3VsUkX" to="wyt6:~String" resolve="String" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs6" id="6ZoYoxB8Ry$" role="3cqZAp">
+              <node concept="10QFUN" id="6ZoYoxB8Ry_" role="3cqZAk">
+                <node concept="2OqwBi" id="6ZoYoxB8S07" role="10QFUP">
+                  <node concept="37vLTw" id="6ZoYoxB8RXC" role="2Oq$k0">
+                    <ref role="3cqZAo" node="6ZoYoxB8Ryr" resolve="method" />
+                  </node>
+                  <node concept="liA8E" id="6ZoYoxB8S08" role="2OqNvi">
+                    <ref role="37wK5l" to="t6h5:~Method.invoke(java.lang.Object,java.lang.Object...)" resolve="invoke" />
+                    <node concept="10Nm6u" id="6ZoYoxB8S09" role="37wK5m" />
+                    <node concept="37vLTw" id="6ZoYoxB8S0a" role="37wK5m">
+                      <ref role="3cqZAo" node="6ZoYoxB8RxR" resolve="text" />
+                    </node>
+                    <node concept="37vLTw" id="6ZoYoxB8S0b" role="37wK5m">
+                      <ref role="3cqZAo" node="6ZoYoxB8RxT" resolve="fileName" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3Tqbb2" id="6ZoYoxB8Y$N" role="10QFUM">
+                  <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="6ZoYoxB8Rza" role="1B3o_S" />
+      <node concept="3Tqbb2" id="6ZoYoxB8X_O" role="3clF45">
+        <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
       </node>
     </node>
   </node>

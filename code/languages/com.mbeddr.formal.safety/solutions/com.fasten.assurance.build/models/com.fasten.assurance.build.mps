@@ -192,6 +192,9 @@
         <child id="781140262677906401" name="name" index="IuM$f" />
         <child id="2355727383336213970" name="copyrightStar" index="3fQQh0" />
       </concept>
+      <concept id="1265949165890536423" name="jetbrains.mps.build.mps.structure.BuildMpsLayout_ModuleJars" flags="ng" index="L2wRC">
+        <reference id="1265949165890536425" name="module" index="L2wRA" />
+      </concept>
       <concept id="868032131020265945" name="jetbrains.mps.build.mps.structure.BuildMPSPlugin" flags="ng" index="3b7kt6" />
       <concept id="5253498789149381388" name="jetbrains.mps.build.mps.structure.BuildMps_Module" flags="ng" index="3bQrTs">
         <child id="5253498789149547825" name="sources" index="3bR31x" />
@@ -525,6 +528,9 @@
                 </node>
               </node>
             </node>
+          </node>
+          <node concept="L2wRC" id="6ZoYoxB0ydO" role="39821P">
+            <ref role="L2wRA" node="7Sln6H8MOdC" resolve="com.symo.sysmlv2.baselan.persistence" />
           </node>
         </node>
         <node concept="pUk6x" id="7a7$evTWEB3" role="pUk7w" />

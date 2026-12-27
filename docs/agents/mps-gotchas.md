@@ -10,6 +10,20 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Custom persistence registered via plugin.xml: the extension classes must be in the plugin's `lib/` (2026-12-27)
+
+IntelliJ instantiates the `className` of `mps.modelRootFactory` / `mps.modelRootEntry` /
+`mps.ModelFactoryProvider` with the plugin classloader, which reads only `<plugin>/lib`. MPS module
+jars under `languages/` are invisible to it, so the packaged plugin fails with ClassNotFound; the
+in-IDE dev project never reads `plugin.xml` and shows nothing. Fix as in MPS's `xmlPersistence` /
+`propertyPersistence` samples: add `BuildMpsLayout_ModuleJars` of the persistence module to a
+`folder lib` of the plugin layout entry (keep `languages/` too). Classes loaded that way cannot see
+other MPS module classes: keep the persistence module's runtime references to platform classes and
+reach other modules through their own classloader:
+`MPSCoreComponents.getInstance().getClassLoaderManager().getClassLoader(module).loadClass(...)`
+(`ReloadableModule.getOwnClass` and `ClassLoaderManager.getInstance()` are deprecated in 2026.1).
+An unused constant-pool `Class` entry left by an inlined `static final String` constant is harmless.
+
 ## Console code cannot pass a resolved `SNode` to a `node<C>` parameter (2026-12-27)
 
 `SNodeReference.resolve(repo)` returns an `SNode`; passing it to a behavior or helper method that
