@@ -25379,6 +25379,24 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="6ZoYoxAUpKo" role="1SL9yI">
+      <property role="TrG5h" value="testLexerErrorIsSyntaxError" />
+      <node concept="3cqZAl" id="6ZoYoxAUpKp" role="3clF45" />
+      <node concept="3clFbS" id="6ZoYoxAUpKq" role="3clF47">
+        <node concept="3clFbF" id="6ZoYoxAUpKr" role="3cqZAp">
+          <node concept="2YIFZM" id="6ZoYoxAUpKs" role="3clFbG">
+            <ref role="1Pybhc" node="3PUPjB2n9$z" resolve="TestUtils" />
+            <ref role="37wK5l" node="5yvYm01ObtB" resolve="assertRejected" />
+            <node concept="Xl_RD" id="6ZoYoxAUpKt" role="37wK5m">
+              <property role="Xl_RC" value="package P { part def D { attribute voltage = §12; } }" />
+            </node>
+            <node concept="Xl_RD" id="6ZoYoxAUpKu" role="37wK5m">
+              <property role="Xl_RC" value="SysML v2 syntax errors while importing Rejected: line 1:45 token recognition error at: '§'" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1LZb2c" id="1AFN7wnnfCo" role="1SL9yI">
       <property role="TrG5h" value="testSecondReferenceSubsettingRejected" />
       <node concept="3cqZAl" id="1AFN7wnnfCp" role="3clF45" />
