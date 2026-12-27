@@ -1240,6 +1240,24 @@
             </node>
           </node>
         </node>
+        <node concept="mXxR0" id="6ZoYoxAvafY" role="mXAiC">
+          <property role="Z2I3b" value="sysmlv2.baselan.importconfig" />
+          <node concept="37shsh" id="6ZoYoxAvafZ" role="mXxR3">
+            <node concept="1dCxOk" id="6ZoYoxAvag0" role="37shsm">
+              <property role="1XweGW" value="11a30c73-56a9-4987-99bd-14fdbe13d0b9" />
+              <property role="1XxBO9" value="com.symo.sysmlv2.baselan.importconfig" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="6ZoYoxAvavR" role="mXAiC">
+          <property role="Z2I3b" value="sysmlv2.baselan.persistence" />
+          <node concept="37shsh" id="6ZoYoxAvavS" role="mXxR3">
+            <node concept="1dCxOk" id="6ZoYoxAvavT" role="37shsm">
+              <property role="1XweGW" value="7f353a5a-1a6d-48d2-973a-bd5757ae6962" />
+              <property role="1XxBO9" value="com.symo.sysmlv2.baselan.persistence" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="mXAGQ" id="7k4FpArLGGj" role="mXAGU">
