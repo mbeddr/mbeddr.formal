@@ -3160,6 +3160,9 @@
     <node concept="t5JxF" id="6ZoYoxv3PzU" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.8 GuardedSuccession, which produces a TransitionUsage (8.3.18.9): first a if g then b;. The guard is kept as an expression. See ADR 0022." />
     </node>
+    <node concept="PrWs8" id="6ZoYox$sTNo" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6wXJlatG1OD">
     <property role="EcuMT" value="7511367916054388009" />
@@ -3187,6 +3190,9 @@
     </node>
     <node concept="t5JxF" id="6ZoYoxv3P$2" role="lGtFl">
       <property role="t5JxN" value="SysML 2.1 Beta 2, Part 1, 8.2.2.17.8 DefaultTargetSuccession, which produces a TransitionUsage (8.3.18.9): else x;. Taken when no guard of the preceding decision holds. See ADR 0022." />
+    </node>
+    <node concept="PrWs8" id="6ZoYox$sTNk" role="PzmwI">
+      <ref role="PrY4T" node="ghNkf7Z_bS" resolve="ISysMLv2ActionBodyItem" />
     </node>
   </node>
   <node concept="1TIwiD" id="7IB8hEl3JBT">
