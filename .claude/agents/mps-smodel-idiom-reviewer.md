@@ -384,6 +384,11 @@ branches on them (then `ifInstanceOf` is the fix, category 4).
          `isExactly`) when it must not apply to them.
       3. **A checking rule** only when the restriction depends on a property value (e.g. "only
          referential features"), which neither an interface nor `canBeChild` can see.
+    - Placement restricts only by *kind* (which kinds of member belong in the slot). A restriction that
+      depends on order, a neighbouring sibling or other context belongs in a checking rule with an
+      explanatory message. Flag a `canBeChild`, substitute-menu filter or hidden completion entry that
+      enforces such a context rule (the user cannot enter the member and gets no reason), and do not
+      report the missing restriction as a placement finding.
     - Not a finding: a restriction that an existing `canBeChild` already enforces (check the
       constraints of the concept and all its super-concepts, since `canBeChild` is inherited).
 

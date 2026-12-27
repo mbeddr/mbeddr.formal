@@ -30,6 +30,13 @@ Keep models correct by construction, and decide in this order:
 3. **Add a checking rule** only when the restriction depends on a property value (for example "only
    referential features in this body"), which neither an interface nor `canBeChild` can see.
 
+**Where placement stops.** Restrict placement only by *kind*: which kinds of member belong in a slot
+at all (no transition in a part body). A rule that depends on order, on the preceding or following
+sibling, or on other context (for example "a `then x;` succession must follow an action") is a
+checking rule with a message that says what is wrong, never a `canBeChild` or a hidden completion
+entry. Users must be able to enter such a member and learn why it is wrong; an editor that silently
+refuses it looks broken.
+
 ## How to apply
 
 - For each content slot, list the concepts it offers: read the slot's target type, then query the
