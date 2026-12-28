@@ -10,6 +10,19 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## New module in a build script: add its resources entry, or CI's `remigrate` dirties the build model (2026-12-28)
+
+**Reload Modules From Disk** fills in a new `BuildMps_Solution` / `BuildMps_Language`: its model root,
+its dependencies and the "should be extracted" fixes. It does not add a resources entry
+(`BuildMps_ModuleResources`, `icons/**, resources/**` under the module folder). The model checker
+says nothing either, unless the module uses `jetbrains.mps.lang.resources`. The CI step
+`./gradlew migrate remigrate` reruns MPS's build-language migrations, and one of them adds that entry
+to every module declaration that lacks it. The "Check for dirty files" step then fails on a diff in
+the build model. Whenever you declare a new module in a build script, add the same resources entry
+the other declarations have: `sources` → `BuildMps_ModuleResources` → `files` = `BuildInputFiles`
+(`dir` = the module folder via the script's macro, `selectors` = `BuildFileIncludesSelector` with
+pattern `icons/**, resources/**`).
+
 ## Text generation inside `save()`: `TextGeneratorEngine.generateText(SModel)` deadlocks (2026-12-28)
 
 MPS saves models under the model write lock (`SaveRepositoryCommand` runs `repo.saveAll()` in a
