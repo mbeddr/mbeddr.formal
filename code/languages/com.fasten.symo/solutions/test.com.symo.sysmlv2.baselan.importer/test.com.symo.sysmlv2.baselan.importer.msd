@@ -9,6 +9,7 @@
     <facet type="java" compile="mps" classes="mps" ext="no">
       <classes generated="true" path="${module}/classes_gen" />
     </facet>
+    <facet type="tests" />
   </facets>
   <dependencies>
     <dependency reexport="false">e62ef9c8-3912-4804-90f3-0907cb700273(com.symo.sysmlv2.baselan.importer)</dependency>
