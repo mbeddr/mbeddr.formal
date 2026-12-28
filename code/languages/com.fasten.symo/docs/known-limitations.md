@@ -68,10 +68,11 @@ only as text.
   are lost (an auto-formatter is expected to keep the layout consistent).
 - Node ids are derived from the file name and the qualified names. Renaming an element or a file
   changes the ids of the nodes below it, which breaks references to them from ordinary MPS models.
-- Files changed outside MPS are not reloaded automatically; reload the model in MPS.
+- Files changed outside MPS are reloaded when MPS notices the change (usually when its window gets
+  the focus again). A model with unsaved changes is not reloaded; saving it overwrites the files.
 - MPS cannot create a new model in such a model root: create the folder with a `.sysml` file on disk.
   Folders created after the model root was loaded may not appear until the module is reloaded.
-- A file the importer cannot read is kept unchanged on save; it has no root in the model.
+- A file the importer cannot read has no root in the model and is kept unchanged on save. MPS shows a warning notification naming the file and the reason; the details are in the IDE log.
 - Names are resolved shortly after a model loads, not at once: code that reads a model right after
   loading it can still see unresolved references.
 - A root whose name is empty or not a file name, or two roots with the same name, stop the save of

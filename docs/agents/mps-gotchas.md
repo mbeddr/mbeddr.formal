@@ -33,7 +33,11 @@ model), and the sibling model imports are silently missing. Hand the descriptor 
 ("method does not override"). Override `save()` yourself: `EditableSModel`'s default `save()` calls
 `save(SaveOptions.LEGACY)`, whose default calls `save()` again. Also implement `reloadFromSource()`
 (e.g. `replace(createModel()); setChanged(false);`). Nothing reloads the model when its files change
-outside MPS; only an explicit reload does.
+outside MPS either: `EditableSModelBase` attaches a `ModelSourceChangeTracker` (package
+`jetbrains.mps.extapi.persistence`) to its data source in `attach(SRepository)`, this class does not.
+Do the same yourself: attach it in `attach`, detach it in `detach`, reload in its callback inside a
+write action when `needsReloading(getSource())`, and call `updateTimestamp(getSource())` after
+reloading and after saving.
 
 ## Custom persistence registered via plugin.xml: the extension classes must be in the plugin's `lib/` (2026-12-27)
 

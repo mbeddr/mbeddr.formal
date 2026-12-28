@@ -47,6 +47,7 @@
     <import index="ao3" ref="7124e466-fc92-4803-a656-d7a6b7eb3910/java:jetbrains.mps.text(MPS.TextGen/)" />
     <import index="et5u" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.messages(MPS.Core/)" />
     <import index="kpbf" ref="7124e466-fc92-4803-a656-d7a6b7eb3910/java:jetbrains.mps.text.impl(MPS.TextGen/)" />
+    <import index="fnpx" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.notification(MPS.IDEA/)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -1927,6 +1928,27 @@
                   </node>
                 </node>
               </node>
+              <node concept="3clFbF" id="6ZoYoxCJm9m" role="3cqZAp">
+                <node concept="1rXfSq" id="6ZoYoxCJm9n" role="3clFbG">
+                  <ref role="37wK5l" node="6ZoYoxCJ5IW" resolve="reportUnreadableFile" />
+                  <node concept="37vLTw" id="6ZoYoxCJm9o" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtd8o8AU" resolve="fileName" />
+                  </node>
+                  <node concept="3cpWs3" id="6ZoYoxCJm9p" role="37wK5m">
+                    <node concept="Xl_RD" id="6ZoYoxCJm9q" role="3uHU7B">
+                      <property role="Xl_RC" value="It cannot be read: " />
+                    </node>
+                    <node concept="2OqwBi" id="6ZoYoxCJma9" role="3uHU7w">
+                      <node concept="37vLTw" id="6ZoYoxCJm9T" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5GrCtd8o8BD" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="6ZoYoxCJmaa" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
             </node>
             <node concept="XOnhg" id="5GrCtd8o8BD" role="1zc67B">
               <property role="TrG5h" value="e" />
@@ -1986,6 +2008,27 @@
                     </node>
                     <node concept="37vLTw" id="5GrCtd8o8FI" role="37wK5m">
                       <ref role="3cqZAo" node="5GrCtd8o8BG" resolve="e" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbF" id="6ZoYoxCJAhJ" role="3cqZAp">
+                <node concept="1rXfSq" id="6ZoYoxCJAhK" role="3clFbG">
+                  <ref role="37wK5l" node="6ZoYoxCJ5IW" resolve="reportUnreadableFile" />
+                  <node concept="37vLTw" id="6ZoYoxCJAhL" role="37wK5m">
+                    <ref role="3cqZAo" node="5GrCtd8o8AU" resolve="fileName" />
+                  </node>
+                  <node concept="3cpWs3" id="6ZoYoxCJAhM" role="37wK5m">
+                    <node concept="Xl_RD" id="6ZoYoxCJAhN" role="3uHU7B">
+                      <property role="Xl_RC" value="The importer reports: " />
+                    </node>
+                    <node concept="2OqwBi" id="6ZoYoxCJAiy" role="3uHU7w">
+                      <node concept="37vLTw" id="6ZoYoxCJAii" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5GrCtd8o8BG" resolve="e" />
+                      </node>
+                      <node concept="liA8E" id="6ZoYoxCJAiz" role="2OqNvi">
+                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -2155,6 +2198,70 @@
       <node concept="3Tqbb2" id="7Sln6HldEG3" role="3clF45">
         <ref role="ehGHo" to="5rf1:3DMRBeFsYdC" resolve="SysMLv2File" />
       </node>
+    </node>
+    <node concept="3clFb_" id="6ZoYoxCJ5IW" role="jymVt">
+      <property role="TrG5h" value="reportUnreadableFile" />
+      <node concept="37vLTG" id="6ZoYoxCJ5IX" role="3clF46">
+        <property role="TrG5h" value="fileName" />
+        <node concept="17QB3L" id="6ZoYoxCJm9d" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="6ZoYoxCJ5IZ" role="3clF46">
+        <property role="TrG5h" value="reason" />
+        <node concept="17QB3L" id="6ZoYoxCJm9h" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="6ZoYoxCJ5J1" role="3clF47">
+        <node concept="3clFbF" id="6ZoYoxCJ5J2" role="3cqZAp">
+          <node concept="2YIFZM" id="6ZoYoxCJ5JG" role="3clFbG">
+            <ref role="1Pybhc" to="fnpx:~Notifications$Bus" resolve="Notifications.Bus" />
+            <ref role="37wK5l" to="fnpx:~Notifications$Bus.notify(com.intellij.notification.Notification)" resolve="notify" />
+            <node concept="2ShNRf" id="6ZoYoxCJ5JW" role="37wK5m">
+              <node concept="1pGfFk" id="6ZoYoxCJ698" role="2ShVmc">
+                <ref role="37wK5l" to="fnpx:~Notification.&lt;init&gt;(java.lang.String,java.lang.String,java.lang.String,com.intellij.notification.NotificationType)" resolve="Notification" />
+                <node concept="Xl_RD" id="6ZoYoxCJ699" role="37wK5m">
+                  <property role="Xl_RC" value="Load Error" />
+                </node>
+                <node concept="Xl_RD" id="6ZoYoxCJ69a" role="37wK5m">
+                  <property role="Xl_RC" value="SysML v2 file not loaded" />
+                </node>
+                <node concept="3cpWs3" id="6ZoYoxCJ69b" role="37wK5m">
+                  <node concept="3cpWs3" id="6ZoYoxCJ69c" role="3uHU7B">
+                    <node concept="3cpWs3" id="6ZoYoxCJ69d" role="3uHU7B">
+                      <node concept="3cpWs3" id="6ZoYoxCJ69e" role="3uHU7B">
+                        <node concept="3cpWs3" id="6ZoYoxCJ69f" role="3uHU7B">
+                          <node concept="Xl_RD" id="6ZoYoxCJ69g" role="3uHU7B">
+                            <property role="Xl_RC" value="The file " />
+                          </node>
+                          <node concept="37vLTw" id="6ZoYoxCJ69h" role="3uHU7w">
+                            <ref role="3cqZAo" node="6ZoYoxCJ5IX" resolve="fileName" />
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="6ZoYoxCJ69i" role="3uHU7w">
+                          <property role="Xl_RC" value=" of model " />
+                        </node>
+                      </node>
+                      <node concept="1rXfSq" id="6ZoYoxCJ69j" role="3uHU7w">
+                        <ref role="37wK5l" to="g3l6:~SModelBase.getName()" resolve="getName" />
+                      </node>
+                    </node>
+                    <node concept="Xl_RD" id="6ZoYoxCJ69k" role="3uHU7w">
+                      <property role="Xl_RC" value=" cannot be read, so it is not shown in the model and stays unchanged when the model is saved. " />
+                    </node>
+                  </node>
+                  <node concept="37vLTw" id="6ZoYoxCJ69l" role="3uHU7w">
+                    <ref role="3cqZAo" node="6ZoYoxCJ5IZ" resolve="reason" />
+                  </node>
+                </node>
+                <node concept="Rm8GO" id="6ZoYoxCJ69s" role="37wK5m">
+                  <ref role="1Px2BO" to="fnpx:~NotificationType" resolve="NotificationType" />
+                  <ref role="Rm8GQ" to="fnpx:~NotificationType.WARNING" resolve="WARNING" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="6ZoYoxCJ5Jj" role="1B3o_S" />
+      <node concept="3cqZAl" id="6ZoYoxCJ5Jk" role="3clF45" />
     </node>
     <node concept="3clFb_" id="5GrCtd8ofJd" role="jymVt">
       <property role="TrG5h" value="currentVersion" />
@@ -3804,6 +3911,19 @@
                 <node concept="3clFbT" id="6ZoYoxC8tfi" role="37wK5m" />
               </node>
             </node>
+            <node concept="3clFbF" id="6ZoYoxCIhAv" role="3cqZAp">
+              <node concept="2OqwBi" id="6ZoYoxCIhBh" role="3clFbG">
+                <node concept="37vLTw" id="6ZoYoxCIhAT" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6ZoYoxCHLsx" resolve="sourceTracker" />
+                </node>
+                <node concept="liA8E" id="6ZoYoxCIhBi" role="2OqNvi">
+                  <ref role="37wK5l" to="ends:~ModelSourceChangeTracker.updateTimestamp(org.jetbrains.mps.openapi.persistence.DataSource)" resolve="updateTimestamp" />
+                  <node concept="1rXfSq" id="6ZoYoxCIhBj" role="37wK5m">
+                    <ref role="37wK5l" node="5GrCtd8nXqM" resolve="getSource" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
@@ -3893,9 +4013,224 @@
             <node concept="3clFbT" id="6ZoYoxC8tfL" role="37wK5m" />
           </node>
         </node>
+        <node concept="3clFbF" id="6ZoYoxCI1w2" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYoxCI1wO" role="3clFbG">
+            <node concept="37vLTw" id="6ZoYoxCI1ws" role="2Oq$k0">
+              <ref role="3cqZAo" node="6ZoYoxCHLsx" resolve="sourceTracker" />
+            </node>
+            <node concept="liA8E" id="6ZoYoxCI1wP" role="2OqNvi">
+              <ref role="37wK5l" to="ends:~ModelSourceChangeTracker.updateTimestamp(org.jetbrains.mps.openapi.persistence.DataSource)" resolve="updateTimestamp" />
+              <node concept="1rXfSq" id="6ZoYoxCI1wQ" role="37wK5m">
+                <ref role="37wK5l" node="5GrCtd8nXqM" resolve="getSource" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3Tm1VV" id="6ZoYoxC8tfM" role="1B3o_S" />
       <node concept="3cqZAl" id="6ZoYoxC8tfN" role="3clF45" />
+    </node>
+    <node concept="312cEg" id="6ZoYoxCHLsx" role="jymVt">
+      <property role="TrG5h" value="sourceTracker" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3uibUv" id="6ZoYoxCHLsz" role="1tU5fm">
+        <ref role="3uigEE" to="ends:~ModelSourceChangeTracker" resolve="ModelSourceChangeTracker" />
+      </node>
+      <node concept="2ShNRf" id="6ZoYoxCHLvX" role="33vP2m">
+        <node concept="1pGfFk" id="6ZoYoxCHLwR" role="2ShVmc">
+          <ref role="37wK5l" to="ends:~ModelSourceChangeTracker.&lt;init&gt;(jetbrains.mps.extapi.persistence.ModelSourceChangeTracker$ReloadCallback)" resolve="ModelSourceChangeTracker" />
+          <node concept="1bVj0M" id="6ZoYoxCHLwS" role="37wK5m">
+            <node concept="3clFbS" id="6ZoYoxCHLwT" role="1bW5cS">
+              <node concept="3clFbF" id="6ZoYoxCHLwU" role="3cqZAp">
+                <node concept="1rXfSq" id="6ZoYoxCHLwV" role="3clFbG">
+                  <ref role="37wK5l" node="6ZoYoxCHLt1" resolve="reloadFromDisk" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="6ZoYoxCHLsD" role="1B3o_S" />
+    </node>
+    <node concept="3clFb_" id="6ZoYoxCHLsE" role="jymVt">
+      <property role="TrG5h" value="attach" />
+      <node concept="2AHcQZ" id="6ZoYoxCHLsF" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="37vLTG" id="6ZoYoxCHLsG" role="3clF46">
+        <property role="TrG5h" value="repository" />
+        <node concept="3uibUv" id="6ZoYoxCHLsH" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="6ZoYoxCHLsI" role="3clF47">
+        <node concept="3clFbF" id="6ZoYoxCHLsJ" role="3cqZAp">
+          <node concept="3nyPlj" id="6ZoYoxCHLsK" role="3clFbG">
+            <ref role="37wK5l" to="g3l6:~SModelBase.attach(org.jetbrains.mps.openapi.module.SRepository)" resolve="attach" />
+            <node concept="37vLTw" id="6ZoYoxCHLsL" role="37wK5m">
+              <ref role="3cqZAo" node="6ZoYoxCHLsG" resolve="repository" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6ZoYoxCHLsM" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYoxCHLyc" role="3clFbG">
+            <node concept="37vLTw" id="6ZoYoxCHLx1" role="2Oq$k0">
+              <ref role="3cqZAo" node="6ZoYoxCHLsx" resolve="sourceTracker" />
+            </node>
+            <node concept="liA8E" id="6ZoYoxCHLyd" role="2OqNvi">
+              <ref role="37wK5l" to="ends:~ModelSourceChangeTracker.attach(org.jetbrains.mps.openapi.model.SModel)" resolve="attach" />
+              <node concept="Xjq3P" id="6ZoYoxCHLye" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="6ZoYoxCHLsP" role="1B3o_S" />
+      <node concept="3cqZAl" id="6ZoYoxCHLsQ" role="3clF45" />
+    </node>
+    <node concept="3clFb_" id="6ZoYoxCHLsR" role="jymVt">
+      <property role="TrG5h" value="detach" />
+      <node concept="2AHcQZ" id="6ZoYoxCHLsS" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
+      </node>
+      <node concept="3clFbS" id="6ZoYoxCHLsT" role="3clF47">
+        <node concept="3clFbF" id="6ZoYoxCHLsU" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYoxCHLy$" role="3clFbG">
+            <node concept="37vLTw" id="6ZoYoxCHLx9" role="2Oq$k0">
+              <ref role="3cqZAo" node="6ZoYoxCHLsx" resolve="sourceTracker" />
+            </node>
+            <node concept="liA8E" id="6ZoYoxCHLy_" role="2OqNvi">
+              <ref role="37wK5l" to="ends:~ModelSourceChangeTracker.detach(org.jetbrains.mps.openapi.model.SModel)" resolve="detach" />
+              <node concept="Xjq3P" id="6ZoYoxCHLyA" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6ZoYoxCHLsX" role="3cqZAp">
+          <node concept="3nyPlj" id="6ZoYoxCHLsY" role="3clFbG">
+            <ref role="37wK5l" to="g3l6:~SModelBase.detach()" resolve="detach" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="6ZoYoxCHLsZ" role="1B3o_S" />
+      <node concept="3cqZAl" id="6ZoYoxCHLt0" role="3clF45" />
+    </node>
+    <node concept="3clFb_" id="6ZoYoxCHLt1" role="jymVt">
+      <property role="TrG5h" value="reloadFromDisk" />
+      <node concept="3clFbS" id="6ZoYoxCHLt2" role="3clF47">
+        <node concept="3cpWs8" id="6ZoYoxCHLt4" role="3cqZAp">
+          <node concept="3cpWsn" id="6ZoYoxCHLt3" role="3cpWs9">
+            <property role="TrG5h" value="repository" />
+            <node concept="3uibUv" id="6ZoYoxCHLt5" role="1tU5fm">
+              <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+            </node>
+            <node concept="1rXfSq" id="6ZoYoxCHLt6" role="33vP2m">
+              <ref role="37wK5l" to="g3l6:~SModelBase.getRepository()" resolve="getRepository" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="6ZoYoxCHLt7" role="3cqZAp">
+          <node concept="3clFbC" id="6ZoYoxCHLt8" role="3clFbw">
+            <node concept="37vLTw" id="6ZoYoxCHLt9" role="3uHU7B">
+              <ref role="3cqZAo" node="6ZoYoxCHLt3" resolve="repository" />
+            </node>
+            <node concept="10Nm6u" id="6ZoYoxCHLta" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="6ZoYoxCHLtc" role="3clFbx">
+            <node concept="3cpWs6" id="6ZoYoxCHLtd" role="3cqZAp" />
+          </node>
+        </node>
+        <node concept="3clFbF" id="6ZoYoxCHLte" role="3cqZAp">
+          <node concept="2OqwBi" id="6ZoYoxCHL$w" role="3clFbG">
+            <node concept="2OqwBi" id="6ZoYoxCHLyT" role="2Oq$k0">
+              <node concept="37vLTw" id="6ZoYoxCHLxp" role="2Oq$k0">
+                <ref role="3cqZAo" node="6ZoYoxCHLt3" resolve="repository" />
+              </node>
+              <node concept="liA8E" id="6ZoYoxCHLyU" role="2OqNvi">
+                <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
+              </node>
+            </node>
+            <node concept="liA8E" id="6ZoYoxCHL$x" role="2OqNvi">
+              <ref role="37wK5l" to="lui2:~ModelAccess.runWriteAction(java.lang.Runnable)" resolve="runWriteAction" />
+              <node concept="1bVj0M" id="6ZoYoxCHL$y" role="37wK5m">
+                <node concept="3clFbS" id="6ZoYoxCHL$z" role="1bW5cS">
+                  <node concept="9aQIb" id="6ZoYoxCHL$$" role="3cqZAp">
+                    <node concept="3clFbS" id="6ZoYoxCHL$_" role="9aQI4">
+                      <node concept="3clFbJ" id="6ZoYoxCHL$A" role="3cqZAp">
+                        <node concept="3fqX7Q" id="6ZoYoxCHL$B" role="3clFbw">
+                          <node concept="2OqwBi" id="6ZoYoxCHL$C" role="3fr31v">
+                            <node concept="37vLTw" id="6ZoYoxCHL$D" role="2Oq$k0">
+                              <ref role="3cqZAo" node="6ZoYoxCHLsx" resolve="sourceTracker" />
+                            </node>
+                            <node concept="liA8E" id="6ZoYoxCHL$E" role="2OqNvi">
+                              <ref role="37wK5l" to="ends:~ModelSourceChangeTracker.needsReloading(org.jetbrains.mps.openapi.persistence.DataSource)" resolve="needsReloading" />
+                              <node concept="1rXfSq" id="6ZoYoxCHL$F" role="37wK5m">
+                                <ref role="37wK5l" node="5GrCtd8nXqM" resolve="getSource" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3clFbS" id="6ZoYoxCHL$G" role="3clFbx">
+                          <node concept="3cpWs6" id="6ZoYoxCHL$H" role="3cqZAp" />
+                        </node>
+                      </node>
+                      <node concept="3clFbJ" id="6ZoYoxCHL$I" role="3cqZAp">
+                        <node concept="1rXfSq" id="6ZoYoxCHL$J" role="3clFbw">
+                          <ref role="37wK5l" to="w1kc:~EditableModelDescriptor.isChanged()" resolve="isChanged" />
+                        </node>
+                        <node concept="3clFbS" id="6ZoYoxCHL$K" role="3clFbx">
+                          <node concept="3clFbF" id="6ZoYoxCHL$L" role="3cqZAp">
+                            <node concept="2OqwBi" id="6ZoYoxCHL$M" role="3clFbG">
+                              <node concept="37vLTw" id="6ZoYoxCHL$N" role="2Oq$k0">
+                                <ref role="3cqZAo" node="6ZoYoxCHLsx" resolve="sourceTracker" />
+                              </node>
+                              <node concept="liA8E" id="6ZoYoxCHL$O" role="2OqNvi">
+                                <ref role="37wK5l" to="ends:~ModelSourceChangeTracker.updateTimestamp(org.jetbrains.mps.openapi.persistence.DataSource)" resolve="updateTimestamp" />
+                                <node concept="1rXfSq" id="6ZoYoxCHL$P" role="37wK5m">
+                                  <ref role="37wK5l" node="5GrCtd8nXqM" resolve="getSource" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3clFbF" id="6ZoYoxCHL$Q" role="3cqZAp">
+                            <node concept="2OqwBi" id="6ZoYoxCHL$R" role="3clFbG">
+                              <node concept="37vLTw" id="6ZoYoxCHL$S" role="2Oq$k0">
+                                <ref role="3cqZAo" node="5GrCtd8nXqo" resolve="LOG" />
+                              </node>
+                              <node concept="liA8E" id="6ZoYoxCHL$T" role="2OqNvi">
+                                <ref role="37wK5l" to="wwqx:~Logger.warning(java.lang.String)" resolve="warning" />
+                                <node concept="3cpWs3" id="6ZoYoxCHL$U" role="37wK5m">
+                                  <node concept="3cpWs3" id="6ZoYoxCHL$V" role="3uHU7B">
+                                    <node concept="Xl_RD" id="6ZoYoxCHL$W" role="3uHU7B">
+                                      <property role="Xl_RC" value="SysML v2 model " />
+                                    </node>
+                                    <node concept="1rXfSq" id="6ZoYoxCHL$X" role="3uHU7w">
+                                      <ref role="37wK5l" to="g3l6:~SModelBase.getName()" resolve="getName" />
+                                    </node>
+                                  </node>
+                                  <node concept="Xl_RD" id="6ZoYoxCHL$Y" role="3uHU7w">
+                                    <property role="Xl_RC" value=" is not reloaded from its changed files, it has unsaved changes; saving overwrites the files" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="3cpWs6" id="6ZoYoxCHL$Z" role="3cqZAp" />
+                        </node>
+                      </node>
+                      <node concept="3clFbF" id="6ZoYoxCHL_0" role="3cqZAp">
+                        <node concept="1rXfSq" id="6ZoYoxCHL_1" role="3clFbG">
+                          <ref role="37wK5l" node="6ZoYoxC8tfD" resolve="reloadFromSource" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="6ZoYoxCHLtH" role="1B3o_S" />
+      <node concept="3cqZAl" id="6ZoYoxCHLtI" role="3clF45" />
     </node>
     <node concept="3clFb_" id="6ZoYoxC8tfO" role="jymVt">
       <property role="TrG5h" value="writeFiles" />
