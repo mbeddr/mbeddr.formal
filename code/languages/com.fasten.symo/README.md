@@ -36,7 +36,7 @@ These links use the commit, not the tag or `master`, so they keep showing the sa
 | `com.symo.sysmlv2.baselan` | language | The SysML v2 language: structure, textual editors, scoping and name resolution, checking rules, and text generation back to `.sysml` |
 | `com.symo.sysmlv2.baselan.importconfig` | language | A `sysml import` root that imports a folder of `.sysml` files into a target model |
 | `com.symo.sysmlv2.baselan.importer` | solution | Imports `.sysml` text into models. It is built on an ANTLR grammar for SysML v2 |
-| `com.symo.sysmlv2.baselan.persistence` | solution | Model root type `sysmlv2_files`: each folder below a source root that directly contains `.sysml` files becomes one read-only model, with one `SysMLv2File` root per file |
+| `com.symo.sysmlv2.baselan.persistence` | solution | Model root type `sysmlv2_files`: each folder below a source root that directly contains `.sysml` files becomes one editable model, with one `SysMLv2File` root per file; saving writes the canonical text back |
 | `com.symo.sysmlv2.baselan.system_model_library` | accessory model of the language | The SysML v2 Systems Model Library (the 58 files of `sysml.library`), already imported and resolved. It is visible in every model that uses the language, without an import |
 | `com.symo.sysmlv2.tutorial` | solution in the `tutorial-safety` project | A hands-on tutorial for systems engineers, built around a drone example |
 
@@ -82,7 +82,10 @@ imported, because SysML v2 defines them as notes on the text, not model elements
 `comment` for text that must stay in the model. The context assistant also offers *Empty target model*.
 
 Alternatively, add a model root of type `sysmlv2_files` to a solution. The files then stay text on disk
-and appear in MPS as read-only models.
+and appear in MPS as editable models: each root is named after its file, and saving the model writes
+every file in canonical form (adding a root creates a file, deleting a root deletes its file). Names
+across all folders of the model root resolve against each other. A folder that cannot be written
+appears read-only.
 
 ## Limitations
 

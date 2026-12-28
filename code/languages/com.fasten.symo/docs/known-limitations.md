@@ -1,8 +1,8 @@
 # Known limitations of the SysML v2 base language 1.0
 
 `com.symo.sysmlv2.baselan` follows the textual notation of SysML v2 (2.1 Beta 2; see the [specification baseline](../README.md#specification-baseline)). This page lists what
-1.0 does not support yet, or supports with a known gap, in five groups: scope, parsing and syntax,
-name resolution, round-trip fidelity, and missing checks.
+1.0 does not support yet, or supports with a known gap, in six groups: scope, parsing and syntax,
+name resolution, round-trip fidelity, files on disk, and missing checks.
 
 ## Scope
 
@@ -61,6 +61,21 @@ only as text.
   text. The shipped library is corrected; re-importing it brings both back.
 - The short form `render x;` is displayed as `render rendering ;` in the editor. The model, importer
   and text generation are correct.
+
+## Files on disk (`sysmlv2_files` model roots)
+
+- Saving rewrites each file of a changed model in canonical form; layout and `//` notes of the file
+  are lost (an auto-formatter is expected to keep the layout consistent).
+- Node ids are derived from the file name and the qualified names. Renaming an element or a file
+  changes the ids of the nodes below it, which breaks references to them from ordinary MPS models.
+- Files changed outside MPS are not reloaded automatically; reload the model in MPS.
+- MPS cannot create a new model in such a model root: create the folder with a `.sysml` file on disk.
+  Folders created after the model root was loaded may not appear until the module is reloaded.
+- A file the importer cannot read is kept unchanged on save; it has no root in the model.
+- Names are resolved shortly after a model loads, not at once: code that reads a model right after
+  loading it can still see unresolved references.
+- A root whose name is empty or not a file name, or two roots with the same name, stop the save of
+  their model; its files stay unchanged and the IDE log says why.
 
 ## Missing checks
 

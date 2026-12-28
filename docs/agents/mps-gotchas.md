@@ -10,6 +10,31 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Text generation inside `save()`: `TextGeneratorEngine.generateText(SModel)` deadlocks (2026-12-28)
+
+MPS saves models under the model write lock (`SaveRepositoryCommand` runs `repo.saveAll()` in a
+write action). `TextGeneratorEngine.generateText(SModel)` runs each text unit on a pool thread that
+first takes a read lock, so called from `save()` it waits until its timeout and nothing is written.
+Generate in the saving thread instead: `new RegularTextUnit(root, fileName, null, charset,
+MPSCoreComponents.getInstance().getPlatform())`, then `generate()`, `getState()`, `getMessages()`,
+`getBytes()` (module MPS.TextGen; build scripts then need that dependency too).
+
+## Custom model root: `createModel` must not rely on `ModelRoot.getModels()` for its siblings (2026-12-28)
+
+`createModel` of a descriptor can run while the root's models are still being registered one by one,
+so `getModelRoot().getModels()` returns only the already registered ones (here: none for the first
+model), and the sibling model imports are silently missing. Hand the descriptor the live list that
+`loadModels()` fills instead.
+
+## Editable custom model: `EditableModelDescriptor` has no `saveModel` hook, override `save()` (2026-12-28)
+
+`jetbrains.mps.smodel.EditableModelDescriptor` implements `EditableSModel` directly; it does not extend
+`EditableSModelBase`, so the `saveModel()` / `reloadContents()` hooks known from there do not exist
+("method does not override"). Override `save()` yourself: `EditableSModel`'s default `save()` calls
+`save(SaveOptions.LEGACY)`, whose default calls `save()` again. Also implement `reloadFromSource()`
+(e.g. `replace(createModel()); setChanged(false);`). Nothing reloads the model when its files change
+outside MPS; only an explicit reload does.
+
 ## Custom persistence registered via plugin.xml: the extension classes must be in the plugin's `lib/` (2026-12-27)
 
 IntelliJ instantiates the `className` of `mps.modelRootFactory` / `mps.modelRootEntry` /
