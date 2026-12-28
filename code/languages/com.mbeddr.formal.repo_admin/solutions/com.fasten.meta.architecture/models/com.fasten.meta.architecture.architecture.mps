@@ -1215,6 +1215,50 @@
           </node>
         </node>
       </node>
+      <node concept="mXAGQ" id="3MUZSeJsNdQ" role="mXAiC">
+        <property role="TrG5h" value="sysmlv2_lancomp" />
+        <node concept="mXA1B" id="3MUZSeJsNdR" role="mXAiC">
+          <node concept="mXAj4" id="3MUZSeJsNdS" role="mXvOw">
+            <ref role="mXAj7" node="7k4FpArKOLp" resolve="mpsbasics_base_enablers_lancomp" />
+          </node>
+        </node>
+        <node concept="mXxR0" id="3MUZSeJsNdU" role="mXAiC">
+          <property role="Z2I3b" value="sysmlv2.baselan" />
+          <node concept="37shsh" id="3MUZSeJsNdV" role="mXxR3">
+            <node concept="1dCxOk" id="3MUZSeJsNdW" role="37shsm">
+              <property role="1XweGW" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+              <property role="1XxBO9" value="com.symo.sysmlv2.baselan" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="3MUZSeJsNdX" role="mXAiC">
+          <property role="Z2I3b" value="sysmlv2.baselan.importer" />
+          <node concept="37shsh" id="3MUZSeJsNdY" role="mXxR3">
+            <node concept="1dCxOk" id="3MUZSeJsNdZ" role="37shsm">
+              <property role="1XweGW" value="e62ef9c8-3912-4804-90f3-0907cb700273" />
+              <property role="1XxBO9" value="com.symo.sysmlv2.baselan.importer" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="6ZoYoxAvafY" role="mXAiC">
+          <property role="Z2I3b" value="sysmlv2.baselan.importconfig" />
+          <node concept="37shsh" id="6ZoYoxAvafZ" role="mXxR3">
+            <node concept="1dCxOk" id="6ZoYoxAvag0" role="37shsm">
+              <property role="1XweGW" value="11a30c73-56a9-4987-99bd-14fdbe13d0b9" />
+              <property role="1XxBO9" value="com.symo.sysmlv2.baselan.importconfig" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="6ZoYoxAvavR" role="mXAiC">
+          <property role="Z2I3b" value="sysmlv2.baselan.persistence" />
+          <node concept="37shsh" id="6ZoYoxAvavS" role="mXxR3">
+            <node concept="1dCxOk" id="6ZoYoxAvavT" role="37shsm">
+              <property role="1XweGW" value="7f353a5a-1a6d-48d2-973a-bd5757ae6962" />
+              <property role="1XxBO9" value="com.symo.sysmlv2.baselan.persistence" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="mXAGQ" id="7k4FpArLGGj" role="mXAGU">
       <property role="TrG5h" value="fasten_base_languages" />

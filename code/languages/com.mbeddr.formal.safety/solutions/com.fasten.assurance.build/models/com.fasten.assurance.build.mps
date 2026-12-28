@@ -5,6 +5,7 @@
   <languages>
     <use id="0cf935df-4699-4e9c-a132-fa109541cba3" name="jetbrains.mps.build.mps" version="8" />
     <use id="798100da-4f0a-421a-b991-71f8c50ce5d2" name="jetbrains.mps.build" version="0" />
+    <use id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml" version="0" />
   </languages>
   <imports>
     <import index="al5i" ref="r:742f344d-4dc4-4862-992c-4bc94b094870(com.mbeddr.mpsutil.dev.build)" />
@@ -14,6 +15,21 @@
     <import index="k3fp" ref="r:ef07c49a-32d8-46ff-a533-57b4dbca7bb4(com.mpsbasics.build.build)" />
   </imports>
   <registry>
+    <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
+      <concept id="6666499814681541919" name="jetbrains.mps.core.xml.structure.XmlTextValue" flags="ng" index="2pMdtt">
+        <property id="6666499814681541920" name="text" index="2pMdty" />
+      </concept>
+      <concept id="6666499814681415858" name="jetbrains.mps.core.xml.structure.XmlElement" flags="ng" index="2pNNFK">
+        <property id="6666499814681415862" name="tagName" index="2pNNFO" />
+        <property id="6999033275467544021" name="shortEmptyNotation" index="qg3DV" />
+        <child id="6666499814681415861" name="attributes" index="2pNNFR" />
+        <child id="1622293396948928802" name="content" index="3o6s8t" />
+      </concept>
+      <concept id="6666499814681447923" name="jetbrains.mps.core.xml.structure.XmlAttribute" flags="ng" index="2pNUuL">
+        <property id="6666499814681447926" name="attrName" index="2pNUuO" />
+        <child id="6666499814681541918" name="value" index="2pMdts" />
+      </concept>
+    </language>
     <language id="798100da-4f0a-421a-b991-71f8c50ce5d2" name="jetbrains.mps.build">
       <concept id="5481553824944787378" name="jetbrains.mps.build.structure.BuildSourceProjectRelativePath" flags="ng" index="55IIr" />
       <concept id="9126048691955220717" name="jetbrains.mps.build.structure.BuildLayout_File" flags="ng" index="28jJK3">
@@ -153,6 +169,7 @@
       </concept>
       <concept id="6592112598314498932" name="jetbrains.mps.build.mps.structure.BuildMps_IdeaPlugin" flags="ng" index="m$_wf">
         <property id="6592112598314498927" name="id" index="m$_wk" />
+        <child id="1359186315025500371" name="xml" index="20twgj" />
         <child id="6592112598314498931" name="version" index="m$_w8" />
         <child id="6592112598314499050" name="content" index="m$_yh" />
         <child id="6592112598314499028" name="dependencies" index="m$_yJ" />
@@ -174,6 +191,9 @@
         <child id="781140262677906402" name="url" index="IuM$c" />
         <child id="781140262677906401" name="name" index="IuM$f" />
         <child id="2355727383336213970" name="copyrightStar" index="3fQQh0" />
+      </concept>
+      <concept id="1265949165890536423" name="jetbrains.mps.build.mps.structure.BuildMpsLayout_ModuleJars" flags="ng" index="L2wRC">
+        <reference id="1265949165890536425" name="module" index="L2wRA" />
       </concept>
       <concept id="868032131020265945" name="jetbrains.mps.build.mps.structure.BuildMPSPlugin" flags="ng" index="3b7kt6" />
       <concept id="5253498789149381388" name="jetbrains.mps.build.mps.structure.BuildMps_Module" flags="ng" index="3bQrTs">
@@ -495,6 +515,23 @@
               </node>
             </node>
           </node>
+          <node concept="2HvfSZ" id="7Sln6H8MOeY" role="39821P">
+            <node concept="398BVA" id="7Sln6H8MOeZ" role="2HvfZ0">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOf0" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7Sln6H8MOf1" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="7Sln6H8MOf2" role="2Ry0An">
+                    <property role="2Ry0Am" value="lib" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="L2wRC" id="6ZoYoxB0ydO" role="39821P">
+            <ref role="L2wRA" node="7Sln6H8MOdC" resolve="com.symo.sysmlv2.baselan.persistence" />
+          </node>
         </node>
         <node concept="pUk6x" id="7a7$evTWEB3" role="pUk7w" />
       </node>
@@ -576,6 +613,53 @@
       </node>
       <node concept="m$_yC" id="7a7$evTWI7Z" role="m$_yJ">
         <ref role="m$_y1" to="90a9:F1NWDqr5lJ" resolve="de.itemis.mps.grammarcells" />
+      </node>
+      <node concept="2pNNFK" id="6ZoYoxAi2Z4" role="20twgj">
+        <property role="2pNNFO" value="extensions" />
+        <node concept="2pNUuL" id="6ZoYoxAi2Z5" role="2pNNFR">
+          <property role="2pNUuO" value="defaultExtensionNs" />
+          <node concept="2pMdtt" id="6ZoYoxAi2Z6" role="2pMdts">
+            <property role="2pMdty" value="com.intellij" />
+          </node>
+        </node>
+        <node concept="2pNNFK" id="6ZoYoxAi2Z7" role="3o6s8t">
+          <property role="2pNNFO" value="mps.modelRootFactory" />
+          <property role="qg3DV" value="true" />
+          <node concept="2pNUuL" id="6ZoYoxAi2Z8" role="2pNNFR">
+            <property role="2pNUuO" value="rootType" />
+            <node concept="2pMdtt" id="6ZoYoxAi2Z9" role="2pMdts">
+              <property role="2pMdty" value="sysmlv2_files" />
+            </node>
+          </node>
+          <node concept="2pNUuL" id="6ZoYoxAi2Za" role="2pNNFR">
+            <property role="2pNUuO" value="className" />
+            <node concept="2pMdtt" id="6ZoYoxAi2Zb" role="2pMdts">
+              <property role="2pMdty" value="com.symo.sysmlv2.baselan.persistence.persistence.SysMLv2FilesModelRootFactory" />
+            </node>
+          </node>
+        </node>
+        <node concept="2pNNFK" id="6ZoYoxAi2Zc" role="3o6s8t">
+          <property role="2pNNFO" value="mps.modelRootEntry" />
+          <property role="qg3DV" value="true" />
+          <node concept="2pNUuL" id="6ZoYoxAi2Zd" role="2pNNFR">
+            <property role="2pNUuO" value="rootType" />
+            <node concept="2pMdtt" id="6ZoYoxAi2Ze" role="2pMdts">
+              <property role="2pMdty" value="sysmlv2_files" />
+            </node>
+          </node>
+          <node concept="2pNUuL" id="6ZoYoxAi2Zf" role="2pNNFR">
+            <property role="2pNUuO" value="title" />
+            <node concept="2pMdtt" id="6ZoYoxAi2Zg" role="2pMdts">
+              <property role="2pMdty" value="SysML v2 files" />
+            </node>
+          </node>
+          <node concept="2pNUuL" id="6ZoYoxAi2Zh" role="2pNNFR">
+            <property role="2pNUuO" value="className" />
+            <node concept="2pMdtt" id="6ZoYoxAi2Zi" role="2pMdts">
+              <property role="2pMdty" value="com.symo.sysmlv2.baselan.persistence.persistence.SysMLv2FilesModelRootEntryFactory" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="m$_wf" id="6hyv0iVPlE5" role="3989C9">
@@ -1197,6 +1281,439 @@
               </node>
             </node>
             <node concept="3qWCbU" id="7a7$evTWAD5" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtD" id="7Sln6H8MOau" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="3LESm3" value="df90562e-2282-4284-81c0-42a7e5d43d37" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan" />
+        <node concept="1BupzO" id="7Sln6H8MOaw" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="7Sln6H8MOax" role="1HemKq">
+            <node concept="398BVA" id="7Sln6H8MOay" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOaz" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="7Sln6H8MOa$" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+                  <node concept="2Ry0Ak" id="7Sln6H8MOa_" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7Sln6H8MOaA" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="7Sln6H8MOaB" role="3bR31x">
+          <node concept="3LXTmp" id="7Sln6H8MOaC" role="3rtmxm">
+            <node concept="398BVA" id="7Sln6H8MOaD" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOaE" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="7Sln6H8MOaF" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7Sln6H8MOaG" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOaH" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOaI" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOaJ" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOaK" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOaL" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOaM" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOaN" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOaO" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIZ" resolve="MPS.Editor" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOaP" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOaQ" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOaR" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOaS" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOaT" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOaU" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:4lJSf3LkfPw" resolve="com.mpsbasics.core" />
+          </node>
+        </node>
+        <node concept="398BVA" id="7Sln6H8MOaV" role="3LF7KH">
+          <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+          <node concept="2Ry0Ak" id="7Sln6H8MOaW" role="iGT6I">
+            <property role="2Ry0Am" value="languages" />
+            <node concept="2Ry0Ak" id="7Sln6H8MOaX" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOaY" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.mpl" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MP1b" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MP1c" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtD" id="6ZoYoxAzsbV" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="3LESm3" value="11a30c73-56a9-4987-99bd-14fdbe13d0b9" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan.importconfig" />
+        <node concept="1BupzO" id="6ZoYoxAzsbX" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="6ZoYoxAzsbY" role="1HemKq">
+            <node concept="398BVA" id="6ZoYoxAzsbZ" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxAzsc0" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="6ZoYoxAzsc1" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importconfig" />
+                  <node concept="2Ry0Ak" id="6ZoYoxAzsc2" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxAzsc3" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="6ZoYoxAzsc4" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxAzsc5" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxAzsc6" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxAzsc7" role="iGT6I">
+                <property role="2Ry0Am" value="languages" />
+                <node concept="2Ry0Ak" id="6ZoYoxAzsc8" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importconfig" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxAzsc9" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzsca" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscb" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzscc" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscd" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzsce" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscf" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzscg" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzsch" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzsci" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscj" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:4lJSf3LkfPw" resolve="com.mpsbasics.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzsck" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscl" role="1SiIV1">
+            <ref role="3bR37D" node="7Sln6H8MOcn" resolve="com.symo.sysmlv2.baselan.importer" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzscm" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscn" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:4SM2EuqHUPF" resolve="jetbrains.mps.lang.modelapi" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzsco" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscp" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1ia2VB5guYy" resolve="MPS.IDEA" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzscq" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscr" role="1SiIV1">
+            <ref role="3bR37D" node="7Sln6H8MOau" resolve="com.symo.sysmlv2.baselan" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzscs" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzsct" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:uqqfP8JWSl" resolve="MPS.IDEA.Modules" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzscu" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzscv" role="1SiIV1">
+            <ref role="3bR37D" to="al5i:Vtr7jyAKU4" resolve="com.mbeddr.mpsutil.filepicker" />
+          </node>
+        </node>
+        <node concept="398BVA" id="6ZoYoxAzscw" role="3LF7KH">
+          <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+          <node concept="2Ry0Ak" id="6ZoYoxAzscx" role="iGT6I">
+            <property role="2Ry0Am" value="languages" />
+            <node concept="2Ry0Ak" id="6ZoYoxAzscy" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importconfig" />
+              <node concept="2Ry0Ak" id="6ZoYoxAzscz" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importconfig.mpl" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAzsLC" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAzsLD" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L9O" resolve="jetbrains.mps.lang.smodel" />
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="7Sln6H8MOcn" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="3LESm3" value="e62ef9c8-3912-4804-90f3-0907cb700273" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan.importer" />
+        <node concept="1BupzO" id="7Sln6H8MOcp" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="7Sln6H8MOcq" role="1HemKq">
+            <node concept="398BVA" id="7Sln6H8MOcr" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOcs" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7Sln6H8MOct" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="7Sln6H8MOcu" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7Sln6H8MOcv" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOcw" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOcx" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOcy" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOcz" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOc$" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOc_" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:uqqfP8JWSl" resolve="MPS.IDEA.Modules" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOcA" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOcB" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOcC" role="3bR37C">
+          <node concept="1BurEX" id="7Sln6H8MOcD" role="1SiIV1">
+            <node concept="398BVA" id="7Sln6H8MOcE" role="1BurEY">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOcF" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7Sln6H8MOcG" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="7Sln6H8MOcH" role="2Ry0An">
+                    <property role="2Ry0Am" value="lib" />
+                    <node concept="2Ry0Ak" id="7Sln6H8MOcI" role="2Ry0An">
+                      <property role="2Ry0Am" value="antlr4-runtime-4.13.2.jar" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOcJ" role="3bR37C">
+          <node concept="1BurEX" id="7Sln6H8MOcK" role="1SiIV1">
+            <node concept="398BVA" id="7Sln6H8MOcL" role="1BurEY">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOcM" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7Sln6H8MOcN" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                  <node concept="2Ry0Ak" id="7Sln6H8MOcO" role="2Ry0An">
+                    <property role="2Ry0Am" value="lib" />
+                    <node concept="2Ry0Ak" id="7Sln6H8MOcP" role="2Ry0An">
+                      <property role="2Ry0Am" value="sysmlv2-grammar.jar" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOcQ" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOcR" role="1SiIV1">
+            <ref role="3bR37D" node="7Sln6H8MOau" resolve="com.symo.sysmlv2.baselan" />
+          </node>
+        </node>
+        <node concept="398BVA" id="7Sln6H8MOcS" role="3LF7KH">
+          <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+          <node concept="2Ry0Ak" id="7Sln6H8MOcT" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="7Sln6H8MOcU" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOcV" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyAH" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyAI" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyAJ" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyAK" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyAL" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyAM" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="7Sln6H8MOdC" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="3LESm3" value="7f353a5a-1a6d-48d2-973a-bd5757ae6962" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan.persistence" />
+        <node concept="1BupzO" id="7Sln6H8MOdE" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="7Sln6H8MOdF" role="1HemKq">
+            <node concept="398BVA" id="7Sln6H8MOdG" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOdH" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7Sln6H8MOdI" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence" />
+                  <node concept="2Ry0Ak" id="7Sln6H8MOdJ" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7Sln6H8MOdK" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdL" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOdM" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdN" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOdO" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdP" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOdQ" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1ia2VB5guYy" resolve="MPS.IDEA" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdR" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOdS" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:44LXwdzyvTi" resolve="Annotations" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdT" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOdU" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdV" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOdW" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdX" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOdY" role="1SiIV1">
+            <ref role="3bR37D" node="7Sln6H8MOcn" resolve="com.symo.sysmlv2.baselan.importer" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7Sln6H8MOdZ" role="3bR37C">
+          <node concept="3bR9La" id="7Sln6H8MOe0" role="1SiIV1">
+            <ref role="3bR37D" node="7Sln6H8MOau" resolve="com.symo.sysmlv2.baselan" />
+          </node>
+        </node>
+        <node concept="398BVA" id="7Sln6H8MOe1" role="3LF7KH">
+          <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+          <node concept="2Ry0Ak" id="7Sln6H8MOe2" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="7Sln6H8MOe3" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence" />
+              <node concept="2Ry0Ak" id="7Sln6H8MOe4" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxAi2Zj" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxAi2Zk" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxC_CSt" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxC_CSu" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:rD7wKO5Iy" resolve="MPS.TextGen" />
+          </node>
+        </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyAQ" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyAR" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyAS" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyAT" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyAU" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyAV" role="3LXTna">
               <property role="3qWCbO" value="icons/**, resources/**" />
             </node>
           </node>
@@ -3885,11 +4402,6 @@
         <node concept="1SiIV0" id="2K8T9FD4pHi" role="3bR37C">
           <node concept="1Busua" id="2K8T9FD4pHj" role="1SiIV1">
             <ref role="1Busuk" node="2K8T9FD4ngl" resolve="com.mbeddr.formal.safety.gsn.modularization.claim_points" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="4dQiu9n0jWq" role="3bR37C">
-          <node concept="3bR9La" id="4dQiu9n0jWr" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
           </node>
         </node>
       </node>

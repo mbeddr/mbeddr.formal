@@ -559,14 +559,14 @@ tasks {
 
     val generateSafetyTutorial by registering(MpsGenerate::class) {
         projectLocation = file("code/tutorial-safety")
-        modules = listOf("com.mbeddr.formal.safety.tutorial", "com.mbeddr.formal.safety.tutorial.linters")
+        modules = listOf("com.mbeddr.formal.safety.tutorial", "com.mbeddr.formal.safety.tutorial.linters", "com.symo.sysmlv2.tutorial")
         environmentKind = EnvironmentKind.IDEA
     }
 
     val checkSafetyTutorial by registering(MpsCheck::class) {
         dependsOn(generateSafetyTutorial)
         projectLocation = file("code/tutorial-safety")
-        modules = listOf("com.mbeddr.formal.safety.tutorial", "com.mbeddr.formal.safety.tutorial.linters")
+        modules = listOf("com.mbeddr.formal.safety.tutorial", "com.mbeddr.formal.safety.tutorial.linters", "com.symo.sysmlv2.tutorial")
     }
 
     val checkNusmvTutorial by registering(MpsCheck::class) {

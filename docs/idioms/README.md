@@ -26,3 +26,4 @@ aspect quirks) — not restatements of general programming wisdom.
 - [Use `command { }`, not `write action { }`, for cross-editor refresh](command-for-cross-editor-refresh.md) — the only one of the two that goes through MPS's refresh-notification machinery.
 - [Pair an alias-like interface with a `getPresentation()` override](getpresentation-override-for-alias.md) — a `text()` fallback to an alias doesn't also drive completion-menu presentation.
 - [Override one aspect of a shared `StyleClass` with a local `styleItem`](local-style-item-overrides-shared-class.md) — don't fork the shared class just to flip one item.
+- [Restrict placement by narrow content interfaces](placement-by-narrow-interfaces.md) — completion offers only children that make sense: narrow interfaces first, `canBeChild` only for inherited cases, checking rules only for property-dependent ones.

@@ -10,6 +10,468 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Every `@tests` model needs a `TestInfo` root, or its tests fail headless with "The project path is not specified." (2026-12-28)
+
+The generator of `jetbrains.mps.lang.test` writes the project path of each test class
+(`TestParametersCacheBuilder.projectPath(...)`) from the `TestInfo` root of the test's own model.
+Without one it writes `projectPath(null)`. In the IDE the open project fills the gap, so such tests
+pass there. In the headless build (`run_all_tests`, the `launchtests` task) every test of the
+model throws `ProjectPathIsNullException` in `beforeAll` and the JUnit report shows each one failed
+in 0 s. The Tests facet of the module does not matter for this. Give each new `@tests` model a
+`TestInfo` root (`jetbrains.mps.lang.test.structure.TestInfo`) whose `projectPath` is the MPS project
+that holds the module, written with the build's path macro, for example
+`${mbeddr.formal.home}/code/languages/com.fasten.symo/`. To spot it, look in the generated `*_Test.java`
+for `projectPath(null)`.
+
+## New module in a build script: add its resources entry, or CI's `remigrate` dirties the build model (2026-12-28)
+
+**Reload Modules From Disk** fills in a new `BuildMps_Solution` / `BuildMps_Language`: its model root,
+its dependencies and the "should be extracted" fixes. It does not add a resources entry
+(`BuildMps_ModuleResources`, `icons/**, resources/**` under the module folder). The model checker
+says nothing either, unless the module uses `jetbrains.mps.lang.resources`. The CI step
+`./gradlew migrate remigrate` reruns MPS's build-language migrations, and one of them adds that entry
+to every module declaration that lacks it. The "Check for dirty files" step then fails on a diff in
+the build model. Whenever you declare a new module in a build script, add the same resources entry
+the other declarations have: `sources` → `BuildMps_ModuleResources` → `files` = `BuildInputFiles`
+(`dir` = the module folder via the script's macro, `selectors` = `BuildFileIncludesSelector` with
+pattern `icons/**, resources/**`).
+
+## Text generation inside `save()`: `TextGeneratorEngine.generateText(SModel)` deadlocks (2026-12-28)
+
+MPS saves models under the model write lock (`SaveRepositoryCommand` runs `repo.saveAll()` in a
+write action). `TextGeneratorEngine.generateText(SModel)` runs each text unit on a pool thread that
+first takes a read lock, so called from `save()` it waits until its timeout and nothing is written.
+Generate in the saving thread instead: `new RegularTextUnit(root, fileName, null, charset,
+MPSCoreComponents.getInstance().getPlatform())`, then `generate()`, `getState()`, `getMessages()`,
+`getBytes()` (module MPS.TextGen; build scripts then need that dependency too).
+
+## Custom model root: `createModel` must not rely on `ModelRoot.getModels()` for its siblings (2026-12-28)
+
+`createModel` of a descriptor can run while the root's models are still being registered one by one,
+so `getModelRoot().getModels()` returns only the already registered ones (here: none for the first
+model), and the sibling model imports are silently missing. Hand the descriptor the live list that
+`loadModels()` fills instead.
+
+## Editable custom model: `EditableModelDescriptor` has no `saveModel` hook, override `save()` (2026-12-28)
+
+`jetbrains.mps.smodel.EditableModelDescriptor` implements `EditableSModel` directly; it does not extend
+`EditableSModelBase`, so the `saveModel()` / `reloadContents()` hooks known from there do not exist
+("method does not override"). Override `save()` yourself: `EditableSModel`'s default `save()` calls
+`save(SaveOptions.LEGACY)`, whose default calls `save()` again. Also implement `reloadFromSource()`
+(e.g. `replace(createModel()); setChanged(false);`). Nothing reloads the model when its files change
+outside MPS either: `EditableSModelBase` attaches a `ModelSourceChangeTracker` (package
+`jetbrains.mps.extapi.persistence`) to its data source in `attach(SRepository)`, this class does not.
+Do the same yourself: attach it in `attach`, detach it in `detach`, reload in its callback inside a
+write action when `needsReloading(getSource())`, and call `updateTimestamp(getSource())` after
+reloading and after saving.
+
+## Custom persistence registered via plugin.xml: the extension classes must be in the plugin's `lib/` (2026-12-27)
+
+IntelliJ instantiates the `className` of `mps.modelRootFactory` / `mps.modelRootEntry` /
+`mps.ModelFactoryProvider` with the plugin classloader, which reads only `<plugin>/lib`. MPS module
+jars under `languages/` are invisible to it, so the packaged plugin fails with ClassNotFound; the
+in-IDE dev project never reads `plugin.xml` and shows nothing. Fix as in MPS's `xmlPersistence` /
+`propertyPersistence` samples: add `BuildMpsLayout_ModuleJars` of the persistence module to a
+`folder lib` of the plugin layout entry (keep `languages/` too). Classes loaded that way cannot see
+other MPS module classes: keep the persistence module's runtime references to platform classes and
+reach other modules through their own classloader:
+`MPSCoreComponents.getInstance().getClassLoaderManager().getClassLoader(module).loadClass(...)`
+(`ReloadableModule.getOwnClass` and `ClassLoaderManager.getInstance()` are deprecated in 2026.1).
+An unused constant-pool `Class` entry left by an inlined `static final String` constant is harmless.
+
+## Console code cannot pass a resolved `SNode` to a `node<C>` parameter (2026-12-27)
+
+`SNodeReference.resolve(repo)` returns an `SNode`; passing it to a behavior or helper method that
+takes `node<C>` fails the console's make ("The console command was not executed because its make
+failed"). Java parser input cannot express the smodel cast. Set the argument to an
+`SNodeTypeCastExpression` (`asCast=false`, `conceptArgument` = `RefConcept_Reference`) with a
+`NullLiteral` as `leftExpression`, then replace the literal with the parsed Java expression.
+
+## Build scripts: `idea plugin` extra XML, and stale module dependencies failing MAKE (2026-12-27)
+
+The `xml` role of `BuildMps_IdeaPlugin` is emitted verbatim as children of `<idea-plugin>`, before
+the synthesized `<extensions>` block holding `mps.LanguageLibrary`. So an extension needs its own
+`<extensions defaultExtensionNs="com.intellij">` wrapper element in `xml`; the descriptor then has
+two such blocks. A separate `jetbrains.mps.core.xml` solution that generates a `plugin.xml` is only
+packed as a source file and registers nothing in the installed plugin.
+
+A build model whose `BuildMps_Solution` lacks a dependency the module has gained since the last
+reload reports `dependencies should be extracted into build script: <module>`, and this error makes
+MAKE of the whole build model fail. The last generated `build/scripts/*.xml` then stays silently
+outdated. Add a `BuildMps_ExtractedModuleDependency` (or reload the modules from disk) and MAKE again.
+
+## Empty list cells widen the gap between their neighbours; punctuation-left plus first-position-allowed removes it (2026-12-25)
+
+An empty `CellModel_RefNodeList` (or its `emptyCellModel` constant) with no text still takes part
+in the horizontal layout: it is at least 2 px wide (selectable) and the layout gives it a left and
+a right gap like any other cell. Two empty lists in a row (`via # radio #    then` in
+`SysMLv2TransitionUsage_Editor`) add four half-gaps. Padding is not the cause: `padding-left/right`
+default to 0, so setting them to 0 changes nothing. The gaps come from
+`PunctuationUtil.hasLeftGap/hasRightGap`: a cell loses its right gap when the next leaf has
+punctuation-left, and its left gap when it has punctuation-left itself.
+
+Fix: on the empty cell set `punctuation-left: true` **and** `first-position-allowed: true`.
+Punctuation-left drops both gaps on that side; `first-position-allowed` overrides the
+"punctuation-left forbids caret position 0" rule in `StyleAttributesUtil.isFirstPositionAllowed`,
+so the caret can still enter the empty cell (compare the entry below, which used punctuation alone).
+Do not add `punctuation-right` too, or the following keyword sticks to the preceding text.
+
+The `PLAIN TEXT` printer is not reliable for such spacing (it moved the gap to another place);
+check with `IMAGE`.
+
+## Grammar cells: an `optional` decides its visibility from the first feature in it only (2026-12-25)
+
+A grammar-cells `OptionalCell` is shown only when the **first** feature cell in its option
+(property, child or reference; constants and collections are skipped) has a value. Later features
+in the same option are ignored. An optional `{ [content…] [result] }` body whose node has only
+`result` set is therefore hidden, together with the result. In `com.symo.sysmlv2.baselan` this hid
+the result expression of a body-only `require constraint { … }` (ConstraintUsage_Body,
+CalculationUsage_Body).
+
+Where the condition goes matters (verified in the grammarcells generator,
+`QueriesGenerated` rules for `OptionalCell`):
+
+- A `renderingCondition` on the `OptionalCell` itself is only ANDed in front of the first-feature
+  test (`if (!rc) return false;` then the test). It can hide more, never show more. It does
+  **not** fix the case above.
+- A `renderingCondition` on the option (the inner cell, e.g. the option collection) switches the
+  first-feature test off and becomes the whole visibility test.
+
+So the condition on the `OptionalCell` does not help, and a condition on its inner cell bypasses
+grammar cells' own logic. Prefer to restructure instead: keep each `optional` single-feature. For
+`';' | '{' content* result? '}'` use a plain collection `{ optional(content) result }` with a
+`renderingCondition` that covers every feature, plus a `;` constant with the opposite condition
+(`SysMLv2ConstraintUsage_Body`, `SysMLv2CalculationUsage_Body`). Wrapping the content list in its
+own `optional` also hides the `<< ... >>` placeholder when only the result is set.
+
+## A conditional punctuation-left on an empty name cell breaks caret placement (2026-12-25)
+
+`PunctuationLeftStyleClassItem` with a query such as `node.name == null` on a property cell does
+remove the double space that an empty name cell leaves (`doc  /* … */`). But on an empty label,
+punctuation-left makes caret position 0 illegal. With assertions on (editor tests),
+`EditorCell_Label.setCaretPosition` then fails with
+`AssertionError: Position 0 is not allowed for EditorCell_Label: ""`, for example while a
+`NodeSubstitutePatternEditor` is disposed. Interactively, the caret can no longer enter the empty
+name cell. Do not use punctuation alone on an empty editable cell to fix spacing. Either add
+`first-position-allowed: true` next to it (see the entry above; not yet tried on name cells), hide
+the cell (an `optional`, or `emptyNoTargetText` for the `<no name>` text), or accept the extra space.
+
+## Grammar cells: a component made only of hidden optionals/flags leaves an empty collection that swallows side transforms (2026-12-25)
+
+When an editor component, inlined by grammar cells or not, holds only grammar `optional`/`flag`
+cells and they are all hidden, it renders as an **empty `EditorCell_Collection`**. Grammar cells
+treats that collection as a syntax cell (`GrammarCellsUtil.isSyntaxCell` is false only for
+`SideTransformationHolderCell`, `EditorCell_STHint` and non-selectable labels), so it breaks things
+in two ways:
+
+- `SideTransformationHolderCell.processParentCollection` runs once per collection. It attaches each
+  hidden holder to the previous syntax sibling in **that** collection, or else to the collection
+  itself. Holders inside the component therefore land on the empty collection. Holders after the
+  component in the outer collection land on it too, as their previous syntax sibling. Typing the
+  optional's keyword next to the visible text then does nothing.
+- `RedirectToBeforeAndAfter.getAlignedCells` uses a cell as an anchor only when the typed leaf is
+  its first (or last) syntax leaf. An empty collection in front of the keyword is itself a leaf, so
+  the node's big cell never lines up with the keyword. The `before` items of the node's **default**
+  transformation menu, including `section(before)` contributions, are never offered at the keyword.
+  In this repo the visible effect was that typing `#` in front of a usage keyword stopped adding
+  prefix metadata once the prefix cells moved into a shared component.
+
+What still works: lookups on a *non-empty* collection, and the lookups of an empty collection that is
+the previous syntax sibling of an aligned cell, which `getBeforeAfterActions` includes explicitly.
+
+- Keep holders in the same collection as a visible anchor (the `{name}` cell, the keyword). Such
+  holders can only be shared in a component that also contains that anchor, e.g. one
+  `[#ShortName {name} typing… value…]` declaration component, not a typing-only component.
+- For default-menu `before` items that should fire after a holder-only component, attach a named
+  transformation menu with a grammar-cells `after` section to the component's root collection
+  (`transformationMenu` child). It is then reached through `previousNextLeaf`.
+- Give each grammar-cells location its own `TransformationMenuSection`. A section listing both
+  `before` and `after` generates a class with a repeated interface and fails to compile.
+
+## Console bulk edits: an exception does not roll back what already ran; `LinkDeclaration.getName()` can be null (2026-12-25)
+
+A console command that edits models through `ModelAccess`/`executeCommand` keeps every change made
+before an exception. One NPE in the middle of a bulk editor restructure can leave orphan roots
+behind, which surface later as "duplicate unit name" at MAKE. Write bulk phases so that each one
+first plans everything and then mutates, and re-check the model after a failed run. Separately, when
+matching structure links by name from console code, `LinkDeclaration.getName()` returns null for some
+links: match on `getName()` **or** the `role` property.
+
+## `SModel` → `model` bulk pass: only Java calls on the operand break (2026-12-25)
+
+`model` and `SModel` are weak subtypes of each other in both directions (`IS_SUBTYPE`
+`isStrongSubtype:false`). After retyping 304 `SModel` type nodes to `model`, the only errors were
+Java method calls with a `model`-typed operand (`m.getRepository()`, `m.getModule()`,
+`m.createNode(c)`, `m.getReference()`, `m.getRootNodes()`, `m.isReadOnly()`): "type model is not a
+strong subtype of org.jetbrains.mps.openapi.model.SModel" plus "reference ... out of search scope".
+These still compiled without errors: `model` values passed as arguments to Java methods and
+constructors taking `SModel` (`new ModelImports(m)`), Java generics with a `model` type argument
+(`Collection<model>` parameters called with `Arrays.asList(m)`), `model[]` arrays, `==`, and
+`instanceof` on the result of `m/.getModule()`.
+
+- Find the broken calls with console Java: `TypeChecker.getInstance().getTypeOf(operand)` whose
+  concept is `SModelType`, for every `DotExpression` with an `InstanceMethodCallOperation`. Then wrap
+  the operand in `SemanticDowncastExpression` (`m/`, child `leftExpression`). Where there is a 1:1
+  smodel operation, use it instead. `for (SNode r : m.getRootNodes())` becomes `m.roots(<all>)`, which
+  is a `Model_RootsOperation` with no `conceptArgument` and generates `SModelOperations.roots(m,
+  null)`. A statement `m.addRootNode(n)` becomes `Model_AddRootOperation` (child `nodeArgument`).
+- `concept<X>` behaves differently: Java `SAbstractConcept` calls such as `kind.isSubConceptOf(..)`
+  on a `concept<X>`-typed operand still type-check, and `concept<X>` values are accepted where a
+  method returns `SConcept`. A `node-ptr<C>` operand breaks like `model` (`ptr.resolve(repo)` needs
+  `ptr/`).
+- When retyping a `SNodeReference` field initialized by `node-ptr/…/` (`NodePointerExpression`), take
+  `C` from the initializer's type (`GET_TYPE`). The first reference under its `NamedNodeReference`
+  child can name a different node (here the containing `SysMLv2File`), which gives a wrong `C` and
+  "node-ptr<A> is not a subtype of node-ptr<B>".
+
+## Java collections → MPS collections bulk pass: what breaks after the retype (2026-12-25)
+
+Retyping `List<T>`/`Set<T>`/`Map<K,V>` declarations to `list<T>`/`set<T>`/`map<K,V>` (and
+`new ArrayList<>()` to `new arraylist<T>`) leaves call sites that MAKE may still compile but the
+model check rejects. `IS_SUBTYPE` says `list<T>` and `java.util.List<T>` are strong subtypes of each
+other, but a Java method call on an MPS-collection-typed operand still fails with "type list<string>
+is not a strong subtype of java.util.List" plus "reference ... out of search scope".
+
+- Rewrite each call to the collections operation (`.add`, `.addAll`, `.contains`, `.size`,
+  `.isEmpty`, `map[k]`, `map[k] = v`, `.containsKey`, `.removeAt`, `.indexOf`, ...). Where none
+  exists (`subList`, `toArray`, `iterator`, `entrySet`, `computeIfAbsent`, `getOrDefault`,
+  `putIfAbsent`, `retainAll`, a value-used `set.add`/`list.remove`), wrap the operand in
+  `downcast` (`DowncastExpression`).
+- `java.lang.Object` methods break too: `names.toString()` on a `set<string>` needs `downcast`.
+  A scan for `java.util` targets alone misses them.
+- A collections creator as an argument of a Java method call (`CopyUtil.copy(list, new
+  hashmap<..>)`, `Collections.synchronizedMap(new hashmap<..>)`) reports "Error: not available
+  here". Keep the Java `new HashMap<..>()` there.
+- An untyped `nlist<>` (for example a behavior method's bare return type) is not assignable to
+  `nlist<C>`. Retyping `List<node<C>>` to `nlist<C>` then breaks the assignment. Use
+  `list<node<C>>` there, which accepts both.
+- When a script creates operation nodes by short concept name, `IsEmptyOperation` exists in both
+  `collections` and `baseLanguage` (the string one). Picking the wrong one compiles to
+  `list.length() == 0`. Resolve concepts by fully qualified name.
+- In console scripts, `SModelName.getValue()` includes the stereotype (`java.util@java_stub`).
+  To compare a reference's target model with `java.util`, use `getLongName()`.
+
+## `java.lang.String` → `string` bulk pass: generic type arguments are fine, find sites via the info check (2026-12-25)
+
+BaseLanguage `string` (`StringType`) is accepted everywhere `java.lang.String` was a type in our code,
+also as a type argument of Java generics (`Map<string, X>`, `new HashMap<string, X>()`,
+`List<string>`, a `StaticMethodCall` type argument) and as an array component type. Callers that still
+pass or receive `String` values (Java APIs returning `Map<String, X>`, ANTLR `getText()`) type-check
+unchanged, and the generated Java is identical. Keep `String` only on `@Override` signatures.
+
+- `mps_mcp_check_root_node_problems` lists every remaining site as info "It's recommended to use string
+  type" (`ConvertString_QuickFix`); the count is a cheap per-model before/after measure.
+- Every role that held such a `ClassifierType` accepted `StringType`; no `instanceof String` existed.
+  Check `link.getTargetConcept()` before replacing anyway, because `InstanceOfExpression.classType` and
+  `superclass`/`implementedInterface` only take a `ClassifierType`.
+- Do the replacement with console Java over the openapi (`PersistenceFacade...createNodeReference(id)
+  .resolve(repo)`, `model.createNode(StringType concept)`, `parent.insertChildBefore(link, new, old)`,
+  `parent.removeChild(old)`) that reads the node ids from a scratch file. Recall the same history entry
+  for each model, so one command does about 1000 sites per run.
+
+## Whole-repository type-flow analysis from the console: compile outside MPS, load with a URLClassLoader (2026-12-25)
+
+A large console analysis (every slot, every call, every return across all models) is too big and
+too slow to write and edit as a BaseLanguage console command.
+
+- **No compiler inside MPS.** `javax.tools.ToolProvider.getSystemJavaCompiler()` returns `null`
+  in the MPS process.
+- **Compile outside MPS instead.** Use the bundled JBR: `$MPS/jbr/bin/javac -cp
+  "$MPS/lib/mps-openapi.jar:$MPS/lib/mps-core.jar" -d cls X.java`.
+- **Keep one generic runner** in the console history. Call it again with
+  `recall_console_command` + `run_console_command`. On each run it:
+  - creates a fresh `URLClassLoader` over `cls/`, with parent `SNode.class.getClassLoader()`, so
+    recompiled classes are picked up;
+  - reads the class name to run from a file;
+  - calls `static run(Object repo)`, passing
+    `ProjectManager.getInstance().getOpenedProjects().get(0).getRepository()`.
+- **Writes work too.** Console commands run inside a command, so
+  `setReferenceTarget`/`insertChildBefore` from the loaded class are undoable model edits.
+  Create new nodes with `model.createNode(MetaAdapterFactory.getConcept(...))`.
+
+Traps in such an analysis:
+
+- **Test-model flows.** `@tests` models also contain "@". A filter like "skip models whose name
+  contains @" (meant for `@descriptor`/stubs) silently drops every test-model flow. Narrowed
+  helper parameters then break the tests' `SNode` locals.
+- **Java methods on smodel collections.** `nlist<>.add(x)` / `.addAll(..)` written as Java method
+  calls are `InstanceMethodCallOperation`s whose `baseMethodDeclaration` points into the JDK. They
+  are not collections-language `AddElementOperation`s, so the analysis must handle them
+  separately, as element and alias flows.
+- **`SNodeOperations.cast` throws `NodeCastException`** when casts are enabled. A blanket
+  `(x.parent as/: ISysMLv2Element)` to unblock a flow is not safe where a parent can be a
+  notation node (qualified-name segment, `SysMLv2File` before the Element marker, ...).
+
+## Narrowing bare `node<>` signatures: untyped collection types are the hidden blocker (2026-12-25)
+
+When you infer a concrete `node<C>` for a bare `node<>` parameter or return from its callers'
+argument types, most entries stay blocked. The cause is usually not the parameter itself: the
+argument comes from a `foreach` variable over an untyped `nlist<>` / `sequence<node<>>` /
+`set<node<>>`, from `.parent`, or from a chain of other bare helpers. An inventory that counts
+only `SNodeType` directly under a parameter, local or method misses these collection element
+types completely. In `com.symo.sysmlv2.baselan` there were 209 bare collection types in
+parameter or return position next to the 402 bare `node<>` ones.
+
+- Type the collection at its source first, from the child link's target concept. Example:
+  `nlist<> filters = imp:SysMLv2Import.filters` becomes `nlist<ISysMLv2Expression>`. The
+  `foreach` variables, the helpers they feed and those helpers' callees can then be narrowed in
+  waves.
+- A dependency cluster whose concrete argument types have only `BaseConcept` in common has no
+  answer without a common element interface. Do not force `node<BaseConcept>` there.
+- No superfluous-cast hint appears for `x:C` after `x` became `node<C>`. Find these casts with a
+  console scan (operand type == cast concept) and remove them by hand.
+
+## Console Java through `parse_java_and_insert`: names, overloads, `#project` (2026-12-25)
+
+Analysis or bulk-edit code written as Java and inserted with `mps_mcp_parse_java_and_insert`
+(`insert.mode:"console"`, `featureKind:"STATEMENTS"`) needs these workarounds:
+
+- Short names that more than one imported model declares (`SNode`, `SModel`, `SReference`)
+  stay unresolved. Write them fully qualified (`org.jetbrains.mps.openapi.model.SNode`).
+- `java.nio.file.Paths.get("...")` binds to the wrong overload. Use
+  `new java.io.File("...").toPath()`.
+- The parser has no syntax for console `#project`. Write a placeholder variable (`PROJX`) and replace
+  it with one `update_node SET CHILD`: a `DotExpression` with operand
+  `jetbrains.mps.console.base.structure.ProjectExpression` and an `InstanceMethodCallOperation` on
+  `~Project.getRepository()`.
+- `parameters` must be inline JSON; a file path is rejected. For large inputs, let the Java
+  read a scratch file. Write results to a scratch file too: a bare expression statement is a syntax
+  error, and printing is limited.
+- `jetbrains.mps.typesystem.inference.TypeChecker.getInstance().getTypeOf(node)` works in the console
+  (deprecation warning only). It gives each call argument's inferred type (`node<X>`, `node<>`,
+  `SNode`, `nulltype`), which is enough to infer parameter types across the whole project in one run.
+- After the first run, re-run the command with `recall_console_command` on its history entry.
+  The `CommandHolder` reference stays valid across later commands.
+
+## Retyping `SNode` to `node<C>`: Java `SNode` methods on the receiver stop resolving (2026-12-25)
+
+After a parameter, local or return type changes from `SNode` to `node<C>` (also `node<BaseConcept>`),
+every Java `SNode` API call on that value breaks: `x.getChildren()`, `x.getConcept()`,
+`x.getModel()`, `x.getParent()`, `x.getContainmentLink()`, `x.addChild(link, n)`. The check reports
+"reference ... is out of search scope" plus "type node<C> is not a strong subtype of
+org.jetbrains.mps.openapi.model.SNode". The same applies to a call whose result became `node<C>`,
+such as `named(model, "X").addChild(...)`. MAKE still succeeds (see the MAKE entry below).
+
+- Replace each call with the smodel operation: `x.children`, `x.concept`, `x.model`, `x.parent`,
+  `x.containingLink`, `x.detach`, `(x as INamedConcept).name` for `getName()`.
+- Where smodel has no operation (`addChild`/`removeChild` with a link only known at run time), wrap
+  the receiver in a semantic downcast `x/` (`SemanticDowncastExpression`). Do not change the type back.
+- The concept for `.containingLink` is `Node_ContainingLinkOperation`, not
+  `Node_GetContainingLinkOperation`.
+
+## `SNode` and `node<>` are not assignable to `node<X>`; `node<BaseConcept>` is (2026-12-25)
+
+`SNode` and `node<BaseConcept>` are mutually assignable. `node<>` is assignable to
+`node<BaseConcept>`. Neither `SNode` nor `node<>` is assignable to `node<X>` for any other concept
+`X`: a caller passing such a value, or a method returning one, needs an explicit `value:X` cast (or a
+retyped local). So retype bottom-up: narrow a helper to `node<X>` only after its callers' values are
+`node<X>` too, and use `node<BaseConcept>` where the values are really heterogeneous (maps or sets
+keyed by any element, generic tree walks). `SNode` locals in callers then need no change.
+
+## Bulk-retype many types by node id with one console command (2026-12-25)
+
+Retyping dozens of `ClassifierType SNode` nodes with one `update_node SET CHILD` each costs one
+response envelope per node. A single console command does it in one run:
+`#instances(ClassifierType)`, filtered with `.where` to the target node ids (one string literal
+holding the id list), then `.forEach` replacing each node with a `.copy` of an existing `node<C>`
+type node (the template). Generate the blueprint with a script that
+substitutes the id list and the template id, insert it with `mps_mcp_insert_console_command_from_json`
+and run it with `mps_mcp_run_console_command`. For `SNodeType` targets query `#instances(SNodeType)`
+instead. Check the affected roots afterwards: callers can break (see the assignability entry above).
+
+## Retyping a parameter to `node<I>`: callers typed with an abstract concept break (2026-12-25)
+
+Narrowing a behavior or importer parameter from `node<C>` to `node<I>` (to drop a `param:I` cast in
+the body) fails at every caller whose argument is statically typed with a concept that does not
+itself implement `I`, even if every concrete subconcept does. Example: `SysMLv2ActionUsage` callers
+cannot pass to `node<ISysMLv2BodiedUsage>`. Callers that pass a plain `SNode` (ANTLR visitor
+results, `this.context.visit(...)`) fail too.
+
+- Decide by the caller's static type: run the model check on the caller models after the retype. The
+  concrete concepts that appear at run time are not evidence.
+- If the callers are wider, the body cast is a real downcast: keep it, or cast at an SNode caller.
+
+## MAKE succeeds while smodel type errors remain; no excess-cast hint after a retype (2026-12-25)
+
+`mps_mcp_alter_nodes MAKE` generates and compiles a model even when `node<C>` argument or return
+types do not match. The smodel types are erased to `SNode` in the generated Java. Only
+`mps_mcp_check_root_node_problems` on the callers' models shows the errors, so check them after
+every signature change.
+
+After a parameter retype makes a `param:C` cast redundant, the check reports no "superfluous
+typecast" for it. Do not count on the `RemoveExcessTypeCast` quick fix to find these casts: remove
+them by hand. `autoApplyQuickFixes=true` is not a shortcut either, because it also applies every
+info-level fix in the root, for example the string-type conversions.
+
+## smodel `EnumMemberReference` resolves only in a property-set context; use `enum/E/.member` elsewhere (2026-12-25)
+
+The smodel enum-member literal `EnumMemberReference` (reference role `decl`) gets its scope from
+an expected enum type, as on the right-hand side of a property assignment (`node.kind = ...`).
+In other positions, for example a branch of a ternary (`flag ? A : B`), the reference is reported
+as "out of search scope". MAKE then fails with "No textgen for EnumMemberReference".
+
+- Outside a property-set context, write the member as `enum/E/.member`. In a blueprint this is a
+  `DotExpression` with operand `EnumerationIdRefExpression` (`enumDeclaration` = the enum) and
+  operation `Enum_MemberLiteral` (`memberDeclaration` = the member).
+- This also replaces `enum/E/.from name("member")`: the typed literal shows up in Find Usages and
+  survives a rename.
+
+## `RemoveExcessTypeCast` can break negative `isInstanceOf` tests (2026-12-25)
+
+A cast to `node<>` around a typed node, for example `((node<>) partControl).isInstanceOf(C)`, is
+flagged "Superfluous typecast expression". In a test that asserts the node is *not* a `C`, the
+cast is needed: without it the checker reports "type node<X> is not comparable with node<C>".
+Typing such a test variable as `node<X>`, instead of a bare `node<>`, breaks the test the same way.
+
+- Keep these casts, and keep the bare `node<>` type. Ignore that info in test models with
+  negative instance-of assertions.
+
+## `print_node` PLAIN TEXT hides class members in the deprecated `method`/`staticMethod` roles (2026-12-25)
+
+Older BaseLanguage classes can still hold methods in the deprecated `ClassConcept` roles `method`
+and `staticMethod` (the current role is `member`). `mps_mcp_print_node` with `format="PLAIN TEXT"`
+uses the editor projection, which does not show these roles. So the methods are missing from the
+printout, and a scan of PLAIN TEXT dumps for code smells misses them completely. `AGENTIC VIEW`
+prints them, marked `!deprecated`. `mps_mcp_check_root_node_problems` warns about a node that holds
+children in a deprecated role.
+
+- When you audit code through PLAIN TEXT, also count the members with `FIND_INSTANCES`
+  (`StaticMethodDeclaration`, `InstanceMethodDeclaration`) or read the class with `AGENTIC VIEW`.
+- Move such a member to `member` with `mps_mcp_alter_nodes` `MOVE_NODE_TO_PARENT`
+  (`role: "member"`). The move keeps the node ids, so callers stay resolved.
+
+## `check_root_node_problems` drops problems reported on nodes outside the checked scope (2026-12-25)
+
+A checking rule may report on any node, not only on the node it is applicable to. Suppose a rule
+applied to a node in model A reports on a node in model B, for example a library or stdlib node
+reached through an implicit import. Then `mps_mcp_check_root_node_problems` on A (root, model or
+whole module) does not list the problem: it lists only problems that sit on nodes inside the
+checked scope. The IDE's Model Checker run on the same module *does* show it, and double-clicking
+the message opens the foreign node. So a clean MCP verdict is not a guarantee that the IDE check is
+green.
+
+- Treat an error that the IDE shows and MCP does not as a sign that the rule reports on the wrong
+  node. Fix the rule so it reports on a node of the checked model.
+- After a fix like that, ask the user to re-run the IDE Model Checker. Do not take the MCP verdict
+  as final.
+
+## Replaying a printed JSON blueprint leaves its internal references dangling (2026-12-24)
+
+`mps_mcp_print_node` JSON gives every reference target as an `r:<model>/<id>` of the *original*
+nodes. If you feed that JSON back into `update_node` SET/ADD CHILD to rebuild a subtree (say, a
+BaseLanguage method body), the new nodes get new ids. Every reference that pointed *inside* the
+replaced subtree (local variables, parameters, `foreach` variables) still names the deleted
+original, so it no longer resolves. The checker only reports "Unused variable" on the new
+declaration, not a broken reference, so it is easy to miss. Fixes:
+
+- Edit surgically (`update_node` on the one child that changes), or `COPY_NODE`, instead of replaying.
+- When a whole subtree must be rebuilt, refer to nodes created in the same blueprint **by name**
+  (`"target":"x"`), not by the printed `r:` id. Then re-point any leftovers with `SET REFERENCE`.
+
+Two deprecated BaseLanguage shapes that hand-written blueprints tend to produce, and the checker
+flags: `SingleLineComment.commentPart` (use the `line` role with a `Line` of `Word`s, one word per
+`Word`), and `LocalStaticMethodCall` (use `LocalMethodCall`).
+
 ## Replacing a bundled lib jar with `MPS.IDEA.Modules` (2026-10-30)
 
 `MPS.IDEA.Modules` (uuid `b00f36f0-49b7-456c-8405-740447ebb192`) exposes `@java_stub` models for
