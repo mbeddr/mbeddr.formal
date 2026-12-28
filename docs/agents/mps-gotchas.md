@@ -10,6 +10,19 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Every `@tests` model needs a `TestInfo` root, or its tests fail headless with "The project path is not specified." (2026-12-28)
+
+The generator of `jetbrains.mps.lang.test` writes the project path of each test class
+(`TestParametersCacheBuilder.projectPath(...)`) from the `TestInfo` root of the test's own model.
+Without one it writes `projectPath(null)`. In the IDE the open project fills the gap, so such tests
+pass there. In the headless build (`run_all_tests`, the `launchtests` task) every test of the
+model throws `ProjectPathIsNullException` in `beforeAll` and the JUnit report shows each one failed
+in 0 s. The Tests facet of the module does not matter for this. Give each new `@tests` model a
+`TestInfo` root (`jetbrains.mps.lang.test.structure.TestInfo`) whose `projectPath` is the MPS project
+that holds the module, written with the build's path macro, for example
+`${mbeddr.formal.home}/code/languages/com.fasten.symo/`. To spot it, look in the generated `*_Test.java`
+for `projectPath(null)`.
+
 ## New module in a build script: add its resources entry, or CI's `remigrate` dirties the build model (2026-12-28)
 
 **Reload Modules From Disk** fills in a new `BuildMps_Solution` / `BuildMps_Language`: its model root,
