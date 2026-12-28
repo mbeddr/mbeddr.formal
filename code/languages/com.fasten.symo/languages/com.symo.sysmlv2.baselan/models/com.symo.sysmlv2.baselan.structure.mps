@@ -3,12 +3,36 @@
   <persistence version="9" />
   <languages>
     <use id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure" version="9" />
+    <use id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources" version="4" />
     <devkit ref="78434eb8-b0e5-444b-850d-e7c4ad2da9ab(jetbrains.mps.devkit.aspect.structure)" />
   </languages>
   <imports>
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
   </imports>
   <registry>
+    <language id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources">
+      <concept id="2756621024541681841" name="jetbrains.mps.lang.resources.structure.Primitive" flags="ng" index="1irPi6">
+        <child id="1860120738943552529" name="fillColor" index="3PKjn_" />
+        <child id="1860120738943552531" name="borderColor" index="3PKjnB" />
+      </concept>
+      <concept id="2756621024541681849" name="jetbrains.mps.lang.resources.structure.Text" flags="ng" index="1irPie">
+        <property id="2756621024541681854" name="text" index="1irPi9" />
+        <child id="1860120738943552534" name="color" index="3PKjny" />
+      </concept>
+      <concept id="2756621024541674821" name="jetbrains.mps.lang.resources.structure.TextIcon" flags="ng" index="1irR5M">
+        <property id="1358878980655415353" name="iconId" index="2$rrk2" />
+        <child id="8984883884167239995" name="newuiLayers" index="2rmM5M" />
+      </concept>
+      <concept id="2756621024541675105" name="jetbrains.mps.lang.resources.structure.Rect" flags="ng" index="1irR9m" />
+      <concept id="4188043193671928227" name="jetbrains.mps.lang.resources.structure.IThemeKindSpecific" flags="ngI" index="1kO2aV">
+        <child id="4188043193671952036" name="targetThemeKind" index="1kOsQW" />
+      </concept>
+      <concept id="5112823507789885988" name="jetbrains.mps.lang.resources.structure.LightTargetThemes" flags="ng" index="1NSlv0" />
+      <concept id="5112823507789885989" name="jetbrains.mps.lang.resources.structure.DarkTargetThemes" flags="ng" index="1NSlv1" />
+      <concept id="1860120738943552477" name="jetbrains.mps.lang.resources.structure.ColorLiteral" flags="ng" index="3PKj8D">
+        <property id="1860120738943552481" name="val" index="3PKj8l" />
+      </concept>
+    </language>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
       <concept id="3348158742936976480" name="jetbrains.mps.lang.structure.structure.EnumerationMemberDeclaration" flags="ng" index="25R33">
         <property id="1421157252384165432" name="memberId" index="3tVfz5" />
@@ -44,6 +68,7 @@
       <concept id="1071489090640" name="jetbrains.mps.lang.structure.structure.ConceptDeclaration" flags="ig" index="1TIwiD">
         <property id="1096454100552" name="rootable" index="19KtqR" />
         <reference id="1071489389519" name="extends" index="1TJDcQ" />
+        <child id="6327362524875300597" name="icon" index="rwd14" />
         <child id="1169129564478" name="implements" index="PzmwI" />
       </concept>
       <concept id="1071489288299" name="jetbrains.mps.lang.structure.structure.PropertyDeclaration" flags="ig" index="1TJgyi">
@@ -91,6 +116,41 @@
     </node>
     <node concept="PrWs8" id="4QEfSMBnOHK" role="PzmwI">
       <ref role="PrY4T" node="4QEfSMBnOG_" resolve="ISysMLv2StructuralUsageOwner" />
+    </node>
+    <node concept="1irR5M" id="6ZoYoxCWNos" role="rwd14">
+      <property role="2$rrk2" value="1" />
+      <node concept="1irR9m" id="6ZoYoxCWNot" role="2rmM5M">
+        <node concept="3PKj8D" id="6ZoYoxCWNou" role="3PKjn_">
+          <property role="3PKj8l" value="1565C0" />
+        </node>
+        <node concept="3PKj8D" id="6ZoYoxCWNov" role="3PKjnB">
+          <property role="3PKj8l" value="0D47A1" />
+        </node>
+        <node concept="1NSlv0" id="6ZoYoxCWNow" role="1kOsQW" />
+      </node>
+      <node concept="1irR9m" id="6ZoYoxCWNox" role="2rmM5M">
+        <node concept="3PKj8D" id="6ZoYoxCWNoy" role="3PKjn_">
+          <property role="3PKj8l" value="3D5F86" />
+        </node>
+        <node concept="3PKj8D" id="6ZoYoxCWNoz" role="3PKjnB">
+          <property role="3PKj8l" value="4A6D94" />
+        </node>
+        <node concept="1NSlv1" id="6ZoYoxCWNo$" role="1kOsQW" />
+      </node>
+      <node concept="1irPie" id="6ZoYoxCWNo_" role="2rmM5M">
+        <property role="1irPi9" value="◆" />
+        <node concept="3PKj8D" id="6ZoYoxCWNoA" role="3PKjny">
+          <property role="3PKj8l" value="FFFFFF" />
+        </node>
+        <node concept="1NSlv0" id="6ZoYoxCWNoB" role="1kOsQW" />
+      </node>
+      <node concept="1irPie" id="6ZoYoxCWNoC" role="2rmM5M">
+        <property role="1irPi9" value="◆" />
+        <node concept="3PKj8D" id="6ZoYoxCWNoD" role="3PKjny">
+          <property role="3PKj8l" value="D6E2F0" />
+        </node>
+        <node concept="1NSlv1" id="6ZoYoxCWNoE" role="1kOsQW" />
+      </node>
     </node>
   </node>
   <node concept="1TIwiD" id="3DMRBeFsYdF">
