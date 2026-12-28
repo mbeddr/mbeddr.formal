@@ -2055,6 +2055,11 @@
             <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
           </node>
         </node>
+        <node concept="1SiIV0" id="6ZoYoxCbXeV" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxCbXeW" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:rD7wKO5Iy" resolve="MPS.TextGen" />
+          </node>
+        </node>
       </node>
     </node>
     <node concept="2G$12M" id="7he_lUumCVe" role="3989C9">
@@ -18789,6 +18794,11 @@
         <node concept="1SiIV0" id="6ZoYoxBIhgS" role="3bR37C">
           <node concept="3bR9La" id="6ZoYoxBIhgT" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:1xb0AuwN7WS" resolve="JUnit" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6ZoYoxC138b" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxC138c" role="1SiIV1">
+            <ref role="3bR37D" node="7Sln6H8MO3Q" resolve="com.symo.sysmlv2.baselan.persistence" />
           </node>
         </node>
       </node>

@@ -20,6 +20,7 @@
     <dependency reexport="false">e62ef9c8-3912-4804-90f3-0907cb700273(com.symo.sysmlv2.baselan.importer)</dependency>
     <dependency reexport="false">df90562e-2282-4284-81c0-42a7e5d43d37(com.symo.sysmlv2.baselan)</dependency>
     <dependency reexport="false">ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)</dependency>
+    <dependency reexport="false">7124e466-fc92-4803-a656-d7a6b7eb3910(MPS.TextGen)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
@@ -40,6 +41,7 @@
     <module reference="498d89d2-c2e9-11e2-ad49-6cf049e62fe5(MPS.IDEA)" version="0" />
     <module reference="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" version="0" />
     <module reference="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" version="0" />
+    <module reference="7124e466-fc92-4803-a656-d7a6b7eb3910(MPS.TextGen)" version="0" />
     <module reference="df90562e-2282-4284-81c0-42a7e5d43d37(com.symo.sysmlv2.baselan)" version="0" />
     <module reference="e62ef9c8-3912-4804-90f3-0907cb700273(com.symo.sysmlv2.baselan.importer)" version="0" />
     <module reference="7f353a5a-1a6d-48d2-973a-bd5757ae6962(com.symo.sysmlv2.baselan.persistence)" version="0" />
