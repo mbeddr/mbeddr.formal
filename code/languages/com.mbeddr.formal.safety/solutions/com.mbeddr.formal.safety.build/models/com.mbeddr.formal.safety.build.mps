@@ -18801,6 +18801,11 @@
             <ref role="3bR37D" node="7Sln6H8MO3Q" resolve="com.symo.sysmlv2.baselan.persistence" />
           </node>
         </node>
+        <node concept="1SiIV0" id="6ZoYoxC_D8c" role="3bR37C">
+          <node concept="3bR9La" id="6ZoYoxC_D8d" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
       </node>
     </node>
     <node concept="22LTRH" id="6ucyvMUDFeT" role="1hWBAP">
