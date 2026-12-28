@@ -1971,6 +1971,22 @@
             </node>
           </node>
         </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyAZ" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyB0" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyB1" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyB2" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyB3" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyB4" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="7Sln6H8MO3Q" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -2058,6 +2074,22 @@
         <node concept="1SiIV0" id="6ZoYoxCbXeV" role="3bR37C">
           <node concept="3bR9La" id="6ZoYoxCbXeW" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:rD7wKO5Iy" resolve="MPS.TextGen" />
+          </node>
+        </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyB8" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyB9" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyBa" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyBb" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyBc" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyBd" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
           </node>
         </node>
       </node>
@@ -18696,6 +18728,22 @@
             <ref role="3bR37D" to="ffeo:1xb0AuwN7WS" resolve="JUnit" />
           </node>
         </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyBh" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyBi" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyBj" role="3LXTmr">
+              <ref role="398BVh" node="7Sln6H8MO5X" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyBk" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyBl" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.com.symo.sysmlv2.baselan" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyBm" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="7Sln6H8MO7P" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -18804,6 +18852,22 @@
         <node concept="1SiIV0" id="6ZoYoxC_D8c" role="3bR37C">
           <node concept="3bR9La" id="6ZoYoxC_D8d" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyBn" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyBo" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyBp" role="3LXTmr">
+              <ref role="398BVh" node="7Sln6H8MO5X" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyBq" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyBr" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.com.symo.sysmlv2.baselan.importer" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyBs" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
           </node>
         </node>
       </node>

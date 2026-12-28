@@ -1597,6 +1597,22 @@
             </node>
           </node>
         </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyAH" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyAI" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyAJ" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyAK" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyAL" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.importer" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyAM" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="7Sln6H8MOdC" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -1684,6 +1700,22 @@
         <node concept="1SiIV0" id="6ZoYoxC_CSt" role="3bR37C">
           <node concept="3bR9La" id="6ZoYoxC_CSu" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:rD7wKO5Iy" resolve="MPS.TextGen" />
+          </node>
+        </node>
+        <node concept="3rtmxn" id="6ZoYoxCOyAQ" role="3bR31x">
+          <node concept="3LXTmp" id="6ZoYoxCOyAR" role="3rtmxm">
+            <node concept="398BVA" id="6ZoYoxCOyAS" role="3LXTmr">
+              <ref role="398BVh" node="7a7$evTWnQq" resolve="symo.code" />
+              <node concept="2Ry0Ak" id="6ZoYoxCOyAT" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6ZoYoxCOyAU" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.persistence" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6ZoYoxCOyAV" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
           </node>
         </node>
       </node>
