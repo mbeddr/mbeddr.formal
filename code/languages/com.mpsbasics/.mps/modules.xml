@@ -3,6 +3,7 @@
   <component name="MPSProject">
     <projectModules>
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.core/com.mpsbasics.core.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.custom_views/com.mpsbasics.custom_views.mpl" folder="svg_viewer" />
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.editor.svg_viewer.demolan/com.mpsbasics.editor.svg_viewer.demolan.mpl" folder="svg_viewer.tests" />
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.editor.svg_viewer/com.mpsbasics.editor.svg_viewer.mpl" folder="svg_viewer" />
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.genai/com.mpsbasics.genai.mpl" folder="langchain4j" />
@@ -13,6 +14,9 @@
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.words.generic/com.mpsbasics.words.generic.mpl" folder="words" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasic.editor.svg_viewer.sandbox/com.mpsbasic.editor.svg_viewer.sandbox.msd" folder="svg_viewer.tests" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.build/com.mpsbasics.build.msd" folder="_001_build" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.custom_views.model_management.lib/com.mpsbasics.custom_views.model_management.lib.msd" folder="svg_viewer" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.custom_views.rt/com.mpsbasics.custom_views.rt.msd" folder="svg_viewer" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.custom_views.sandbox/com.mpsbasics.custom_views.sandbox.msd" folder="svg_viewer.tests" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.docx4j.core/com.mpsbasics.docx4j.core.msd" folder="docx4j" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.docx4j.lib/com.mpsbasics.docx4j.lib.msd" folder="docx4j" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.docx4j.sandbox/com.mpsbasics.docx4j.sandbox.msd" folder="docx4j" />

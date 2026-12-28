@@ -9705,7 +9705,7 @@
           </node>
         </node>
       </node>
-      <node concept="3Tm6S6" id="1rz1JrdMNRm" role="1B3o_S" />
+      <node concept="3Tm1VV" id="7Nmygpl1GOM" role="1B3o_S" />
       <node concept="3cqZAl" id="1rz1JrdMNRn" role="3clF45" />
     </node>
     <node concept="3clFbW" id="7IsGrgKMjlM" role="jymVt">
@@ -9900,11 +9900,19 @@
             </node>
             <node concept="liA8E" id="7IsGrgKa6PI" role="2OqNvi">
               <ref role="37wK5l" to="z60i:~Graphics2D.setStroke(java.awt.Stroke)" resolve="setStroke" />
-              <node concept="2ShNRf" id="7IsGrgKa7Fg" role="37wK5m">
-                <node concept="1pGfFk" id="7IsGrgKa8fa" role="2ShVmc">
-                  <ref role="37wK5l" to="z60i:~BasicStroke.&lt;init&gt;(float)" resolve="BasicStroke" />
-                  <node concept="3cmrfG" id="7IsGrgKa8fb" role="37wK5m">
-                    <property role="3cmrfH" value="3" />
+              <node concept="2ShNRf" id="7Nmygpl1dWS" role="37wK5m">
+                <node concept="1pGfFk" id="7Nmygpl1dXu" role="2ShVmc">
+                  <ref role="37wK5l" to="z60i:~BasicStroke.&lt;init&gt;(float,int,int)" resolve="BasicStroke" />
+                  <node concept="2$xPTn" id="7Nmygpl1dXv" role="37wK5m">
+                    <property role="2$xPTl" value="5.0f" />
+                  </node>
+                  <node concept="10M0yZ" id="7Nmygpl1dX$" role="37wK5m">
+                    <ref role="1PxDUh" to="z60i:~BasicStroke" resolve="BasicStroke" />
+                    <ref role="3cqZAo" to="z60i:~BasicStroke.CAP_ROUND" resolve="CAP_ROUND" />
+                  </node>
+                  <node concept="10M0yZ" id="7Nmygpl1dXB" role="37wK5m">
+                    <ref role="1PxDUh" to="z60i:~BasicStroke" resolve="BasicStroke" />
+                    <ref role="3cqZAo" to="z60i:~BasicStroke.JOIN_ROUND" resolve="JOIN_ROUND" />
                   </node>
                 </node>
               </node>

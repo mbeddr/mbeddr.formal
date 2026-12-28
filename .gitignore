@@ -39,6 +39,8 @@ build.xml
 buildDistribution.xml
 /build-nusmv-languages.xml
 /build-fasten-distribution.xml
+/code/languages/com.mpsbasics/build-custom-views.xml
+/code/languages/com.mpsbasics/build/
 
 
 # ---------------------------------------

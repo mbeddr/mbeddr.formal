@@ -10,6 +10,91 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Opening an editor inside a model read action freezes the IDE (2026-12-28)
+
+`NavigationSupport.openNode(project, node, …)` called inside `runReadAction` on the EDT (for
+example from a Swing mouse listener) hangs MPS 2026.1 for good. `FileEditorManagerImpl.openFile`
+waits for the editor to open and pumps the EDT. The editor cannot open while the read lock is held,
+and the log shows `WriteIntentReadAction can not be called from ReadAction`. Call
+`new EditorNavigator(project).shallFocus(true).selectIfChild().open(nodeReference)`
+(`jetbrains.mps.openapi.navigation`, MPS.Editor) from the EDT with no lock held: it takes the
+`SNodeReference` and does its own locking. Resolve only what else you need in a short read action,
+then leave the read action before opening.
+
+## Behavior calls: use `lang.behavior`'s `Node_ConceptMethodCall`, not smodel's (2026-12-28)
+
+A blueprint that calls a behavior method as `node.m()` through
+`jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall` gets through the write, MAKE and
+generation, but the checker reports an info "obsolete concept method call" on every call. The
+current concept is `jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall`; it has the same
+`baseMethodDeclaration` reference and `actualArgument` children. Write that one in blueprints. For
+existing calls, run `mps_mcp_check_root_node_problems` with `autoApplyQuickFixes=true` on each root
+(a node reference: the option is ignored for a model reference). The quick fix is "Update obsolete
+concept method call".
+
+## Moving a class to another model can hide its callers' package-private members (2026-12-28)
+
+When a class moves to a model with another name, it lands in another Java package. Calls from it to
+members of its old neighbours that have no visibility (package-private) now fail the check. The
+check reports `reference ... is out of search scope`, which reads like a missing import, and javac
+reports `... is not public`. Make those members `public` (or move them along). The model import
+alone does not help.
+
+## smodel `model.module` is a `node<Module>`, not an `SModule` (2026-12-28)
+
+The smodel operation `Model_GetModule` (`node.model.module`) returns a `jetbrains.mps.lang.project`
+`node<Module>`, so assigning it to an `SModule` fails with `type node<Module> is not a subtype of
+SModule`. Calling `getModule()` directly on the `model<>` value fails too: `model` is not a strong
+subtype of `SModel`. When Java module API such as `Project.isProjectModule` or
+`getModuleReference()` comes next, write `node.model/.getModule()` (the semantic downcast `/`).
+
+## The model-query generator introduces a local named `context` (2026-12-28)
+
+A `jetbrains.mps.lang.smodel.query` `WithStatement` can introduce a `QueryExecutionContext` local
+named `context`. When generating a method that receives a different context object and also embeds a
+`with` block, give the generated parameter a distinct name. The editor can still present its
+implicit parameter as `context`. Verify the Java output with a use of the parameter inside the block.
+
+## Put an ordinary helper class in a regular model of the generator module (2026-12-28)
+
+A call from a macro to a plain BaseLanguage helper root in the same `@generator` templates model
+failed text generation with `Unknown target for role baseMethodDeclaration` in `QueriesGenerated`.
+Moving the helper class to a regular model of the generator module and importing that model from
+the templates let the generated queries link to it. Moving a root through MCP preserves its ID, so
+the call's classifier and method references only need the new model reference.
+
+## Use the original input model when a generated method name must match the editor model (2026-12-28)
+
+A macro's `node` can come from an intermediate generation model. Its references may differ from
+those of the corresponding live source node, even when both hold the same node ID. Computing an
+expression fingerprint from that intermediate node produced a method name the editor could not
+look up. Use `genContext.originalModel` and the input ID to retrieve the source node for the
+fingerprint. Continue copying the expression from the current input so it participates in generation.
+
+## A `node-ptr` to a nested named node follows a reference path (2026-12-28)
+
+The first `NamedNodeReference.target` in `NodePointerExpression.ref` is scoped to named roots.
+Setting it directly to a named child through MCP can produce valid generated Java while the model
+checker reports an out-of-scope reference. Point the first reference at the named root and add a
+`NamedNodeReference` in its `child` role for each nested named target. The generated pointer resolves
+to the final target, and MPS can check every segment of the path.
+
+## Scaffolding a reference to an unnamed concept can generate an uninitialized property (2026-12-28)
+
+`mps_mcp_scaffold_editor` can report success for a reference targeting `BaseConcept` while its
+`CellModel_RefCell` contains an inline `CellModel_Property` with an unset `relationDeclaration`.
+Make then fails in the generated editor builder with `variable property might not have been
+initialized`. Inspect the inline editor and choose a cell that presents the reference target. If
+the DSL genuinely requires named targets, use `INamedConcept` as the link target and explicitly
+bind the read-only inline property cell to `INamedConcept.name`.
+
+## Creating a module or model can leave MPS waiting to add files to Git (2026-12-28)
+
+After creating a module, model, or generated build script, MPS can show an **Add File to Git** or
+**Add Files to Git** dialog after the MCP call has already returned success. The next tool then
+reports `MODAL_BLOCKED`. Dismiss the dialog to continue without staging, and check if the requested
+module or model already exists before retrying its creation.
+
 ## Every `@tests` model needs a `TestInfo` root, or its tests fail headless with "The project path is not specified." (2026-12-28)
 
 The generator of `jetbrains.mps.lang.test` writes the project path of each test class
