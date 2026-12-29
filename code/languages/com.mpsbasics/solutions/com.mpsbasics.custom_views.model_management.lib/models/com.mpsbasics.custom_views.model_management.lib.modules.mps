@@ -231,6 +231,7 @@
   </registry>
   <node concept="6BkB8" id="7NmygplamPS">
     <property role="TrG5h" value="Project Modules Tree Map" />
+    <property role="DNeCb" value="true" />
     <node concept="6m21z" id="7NmygplamPT" role="6BkB2">
       <node concept="6m21$" id="7NmygplamPU" role="6m21S">
         <node concept="3clFbS" id="7NmygplamPV" role="2VODD2">
@@ -342,85 +343,123 @@
                   </node>
                 </node>
               </node>
-              <node concept="3clFbF" id="7Nmygplawls" role="3cqZAp">
-                <node concept="2OqwBi" id="7Nmygplawnw" role="3clFbG">
-                  <node concept="liA8E" id="7Nmygplawnx" role="2OqNvi">
-                    <ref role="37wK5l" to="2b9v:7NmygpmaBW_" resolve="weight" />
-                    <node concept="17qRlL" id="7Nmygplawnz" role="37wK5m">
-                      <node concept="2YIFZM" id="7Nmygplm7Hg" role="3uHU7B">
-                        <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
-                        <ref role="37wK5l" to="wyt6:~Math.max(double,double)" resolve="max" />
-                        <node concept="3b6qkQ" id="7Nmygplm7Hh" role="37wK5m">
-                          <property role="$nhwW" value="1.0" />
+              <node concept="3clFbF" id="7NmygpmNEBo" role="3cqZAp">
+                <node concept="2OqwBi" id="7NmygpmNGfg" role="3clFbG">
+                  <node concept="2OqwBi" id="7NmygpmNEKg" role="2Oq$k0">
+                    <node concept="2OqwBi" id="7NmygpmNECJ" role="2Oq$k0">
+                      <node concept="6m21A" id="7NmygpmNEBV" role="2Oq$k0" />
+                      <node concept="liA8E" id="7NmygpmNECK" role="2OqNvi">
+                        <ref role="37wK5l" to="2b9v:6ZoYoxDwGoO" resolve="node" />
+                        <node concept="2OqwBi" id="7NmygpmNGfI" role="37wK5m">
+                          <node concept="37vLTw" id="7NmygpmNGfv" role="2Oq$k0">
+                            <ref role="3cqZAo" node="7NmygplawlC" resolve="module" />
+                          </node>
+                          <node concept="liA8E" id="7NmygpmNGfJ" role="2OqNvi">
+                            <ref role="37wK5l" to="lui2:~SModule.getModuleReference()" resolve="getModuleReference" />
+                          </node>
                         </node>
-                        <node concept="37vLTw" id="7Nmygplm7Hi" role="37wK5m">
-                          <ref role="3cqZAo" node="7NmygplawkL" resolve="roots" />
+                        <node concept="3cpWs3" id="7NmygpmNECM" role="37wK5m">
+                          <node concept="3cpWs3" id="7NmygpmNECN" role="3uHU7B">
+                            <node concept="3cpWs3" id="7NmygpmNECO" role="3uHU7B">
+                              <node concept="3cpWs3" id="7NmygpmNECP" role="3uHU7B">
+                                <node concept="3cpWs3" id="7NmygpmNECQ" role="3uHU7B">
+                                  <node concept="2OqwBi" id="7NmygpmNGfT" role="3uHU7B">
+                                    <node concept="37vLTw" id="7NmygpmNGfx" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="7NmygplawlC" resolve="module" />
+                                    </node>
+                                    <node concept="liA8E" id="7NmygpmNGfU" role="2OqNvi">
+                                      <ref role="37wK5l" to="lui2:~SModule.getModuleName()" resolve="getModuleName" />
+                                    </node>
+                                  </node>
+                                  <node concept="Xl_RD" id="7NmygpmNECS" role="3uHU7w">
+                                    <property role="Xl_RC" value="\n (" />
+                                  </node>
+                                </node>
+                                <node concept="37vLTw" id="7NmygpmNECT" role="3uHU7w">
+                                  <ref role="3cqZAo" node="7NmygplawkL" resolve="roots" />
+                                </node>
+                              </node>
+                              <node concept="Xl_RD" id="7NmygpmNECU" role="3uHU7w">
+                                <property role="Xl_RC" value=" roots, " />
+                              </node>
+                            </node>
+                            <node concept="37vLTw" id="7NmygpmNECV" role="3uHU7w">
+                              <ref role="3cqZAo" node="7NmygplawkP" resolve="nodes" />
+                            </node>
+                          </node>
+                          <node concept="Xl_RD" id="7NmygpmNECW" role="3uHU7w">
+                            <property role="Xl_RC" value=" nodes)" />
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="7NmygpmNGg4" role="37wK5m">
+                          <node concept="37vLTw" id="7NmygpmNGfz" role="2Oq$k0">
+                            <ref role="3cqZAo" node="7NmygplawlC" resolve="module" />
+                          </node>
+                          <node concept="liA8E" id="7NmygpmNGg5" role="2OqNvi">
+                            <ref role="37wK5l" to="lui2:~SModule.getModuleReference()" resolve="getModuleReference" />
+                          </node>
                         </node>
                       </node>
-                      <node concept="2YIFZM" id="7Nmygplawot" role="3uHU7w">
-                        <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
-                        <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
-                        <node concept="3cmrfG" id="7Nmygplawou" role="37wK5m">
-                          <property role="3cmrfH" value="1" />
+                    </node>
+                    <node concept="liA8E" id="7NmygpmNEKh" role="2OqNvi">
+                      <ref role="37wK5l" to="2b9v:7NmygpmaBW_" resolve="weight" />
+                      <node concept="17qRlL" id="7NmygpmNEKi" role="37wK5m">
+                        <node concept="2YIFZM" id="7NmygpmNEKj" role="3uHU7B">
+                          <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                          <ref role="37wK5l" to="wyt6:~Math.max(double,double)" resolve="max" />
+                          <node concept="3b6qkQ" id="7NmygpmNEKk" role="37wK5m">
+                            <property role="$nhwW" value="1.0" />
+                          </node>
+                          <node concept="37vLTw" id="7NmygpmNEKl" role="37wK5m">
+                            <ref role="3cqZAo" node="7NmygplawkL" resolve="roots" />
+                          </node>
                         </node>
-                        <node concept="37vLTw" id="7Nmygplawov" role="37wK5m">
-                          <ref role="3cqZAo" node="7NmygplawkP" resolve="nodes" />
+                        <node concept="2YIFZM" id="7NmygpmNEKm" role="3uHU7w">
+                          <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                          <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+                          <node concept="3cmrfG" id="7NmygpmNEKn" role="37wK5m">
+                            <property role="3cmrfH" value="1" />
+                          </node>
+                          <node concept="37vLTw" id="7NmygpmNEKo" role="37wK5m">
+                            <ref role="3cqZAo" node="7NmygplawkP" resolve="nodes" />
+                          </node>
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="2OqwBi" id="7Nmygplawn8" role="2Oq$k0">
-                    <node concept="6m21A" id="7NmygplawlL" role="2Oq$k0" />
-                    <node concept="liA8E" id="7Nmygplawn9" role="2OqNvi">
-                      <ref role="37wK5l" to="2b9v:6ZoYoxDwGoO" resolve="node" />
-                      <node concept="2OqwBi" id="7NmygplawoD" role="37wK5m">
-                        <node concept="37vLTw" id="7Nmygplawoi" role="2Oq$k0">
-                          <ref role="3cqZAo" node="7NmygplawlC" resolve="module" />
-                        </node>
-                        <node concept="liA8E" id="7NmygplawoE" role="2OqNvi">
-                          <ref role="37wK5l" to="lui2:~SModule.getModuleReference()" resolve="getModuleReference" />
-                        </node>
-                      </node>
-                      <node concept="3cpWs3" id="7Nmygplawnb" role="37wK5m">
-                        <node concept="3cpWs3" id="7Nmygplawnc" role="3uHU7B">
-                          <node concept="3cpWs3" id="7Nmygplawnd" role="3uHU7B">
-                            <node concept="3cpWs3" id="7Nmygplawne" role="3uHU7B">
-                              <node concept="3cpWs3" id="7Nmygplawnf" role="3uHU7B">
-                                <node concept="2OqwBi" id="7NmygplawoO" role="3uHU7B">
-                                  <node concept="37vLTw" id="7Nmygplawok" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="7NmygplawlC" resolve="module" />
-                                  </node>
-                                  <node concept="liA8E" id="7NmygplawoP" role="2OqNvi">
-                                    <ref role="37wK5l" to="lui2:~SModule.getModuleName()" resolve="getModuleName" />
-                                  </node>
+                  <node concept="liA8E" id="7NmygpmNGfh" role="2OqNvi">
+                    <ref role="37wK5l" to="2b9v:7NmygpmGGCG" resolve="tooltip" />
+                    <node concept="3cpWs3" id="7NmygpmNGfi" role="37wK5m">
+                      <node concept="3cpWs3" id="7NmygpmNGfj" role="3uHU7B">
+                        <node concept="3cpWs3" id="7NmygpmNGfk" role="3uHU7B">
+                          <node concept="3cpWs3" id="7NmygpmNGfl" role="3uHU7B">
+                            <node concept="3cpWs3" id="7NmygpmNGfm" role="3uHU7B">
+                              <node concept="2OqwBi" id="7NmygpmNGfn" role="3uHU7B">
+                                <node concept="37vLTw" id="7NmygpmNGfo" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="7NmygplawlC" resolve="module" />
                                 </node>
-                                <node concept="Xl_RD" id="7Nmygplawnh" role="3uHU7w">
-                                  <property role="Xl_RC" value="\n (" />
+                                <node concept="liA8E" id="7NmygpmNGfp" role="2OqNvi">
+                                  <ref role="37wK5l" to="lui2:~SModule.getModuleName()" resolve="getModuleName" />
                                 </node>
                               </node>
-                              <node concept="37vLTw" id="7Nmygplawni" role="3uHU7w">
-                                <ref role="3cqZAo" node="7NmygplawkL" resolve="roots" />
+                              <node concept="Xl_RD" id="7NmygpmNGfq" role="3uHU7w">
+                                <property role="Xl_RC" value="\n" />
                               </node>
                             </node>
-                            <node concept="Xl_RD" id="7Nmygplawnj" role="3uHU7w">
-                              <property role="Xl_RC" value=" roots, " />
+                            <node concept="37vLTw" id="7NmygpmNGfr" role="3uHU7w">
+                              <ref role="3cqZAo" node="7NmygplawkL" resolve="roots" />
                             </node>
                           </node>
-                          <node concept="37vLTw" id="7Nmygplawnk" role="3uHU7w">
-                            <ref role="3cqZAo" node="7NmygplawkP" resolve="nodes" />
+                          <node concept="Xl_RD" id="7NmygpmNGfs" role="3uHU7w">
+                            <property role="Xl_RC" value=" roots, " />
                           </node>
                         </node>
-                        <node concept="Xl_RD" id="7Nmygplawnl" role="3uHU7w">
-                          <property role="Xl_RC" value=" nodes)" />
+                        <node concept="37vLTw" id="7NmygpmNGft" role="3uHU7w">
+                          <ref role="3cqZAo" node="7NmygplawkP" resolve="nodes" />
                         </node>
                       </node>
-                      <node concept="2OqwBi" id="7NmygplawoZ" role="37wK5m">
-                        <node concept="37vLTw" id="7Nmygplawom" role="2Oq$k0">
-                          <ref role="3cqZAo" node="7NmygplawlC" resolve="module" />
-                        </node>
-                        <node concept="liA8E" id="7Nmygplawp0" role="2OqNvi">
-                          <ref role="37wK5l" to="lui2:~SModule.getModuleReference()" resolve="getModuleReference" />
-                        </node>
+                      <node concept="Xl_RD" id="7NmygpmNGfu" role="3uHU7w">
+                        <property role="Xl_RC" value=" nodes" />
                       </node>
                     </node>
                   </node>
@@ -1154,6 +1193,54 @@
                                 <ref role="37wK5l" to="2b9v:7NmygpmaF2H" resolve="strokeWidth" />
                                 <node concept="3b6qkQ" id="7NmygpmlQUW" role="37wK5m">
                                   <property role="$nhwW" value="3.5" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3clFbF" id="7NmygpmNMmL" role="3cqZAp">
+                        <node concept="2OqwBi" id="7NmygpmNMnh" role="3clFbG">
+                          <node concept="37vLTw" id="7NmygpmNMmW" role="2Oq$k0">
+                            <ref role="3cqZAo" node="7NmygpmlGAd" resolve="edge" />
+                          </node>
+                          <node concept="liA8E" id="7NmygpmNMni" role="2OqNvi">
+                            <ref role="37wK5l" to="2b9v:7NmygpmGJgu" resolve="tooltip" />
+                            <node concept="3cpWs3" id="7NmygpmNMnj" role="37wK5m">
+                              <node concept="3cpWs3" id="7NmygpmNMnk" role="3uHU7B">
+                                <node concept="3cpWs3" id="7NmygpmNMnl" role="3uHU7B">
+                                  <node concept="3cpWs3" id="7NmygpmNMnm" role="3uHU7B">
+                                    <node concept="2OqwBi" id="7NmygpmNMnF" role="3uHU7B">
+                                      <node concept="37vLTw" id="7NmygpmNMns" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="7Nmygpm7E47" resolve="current" />
+                                      </node>
+                                      <node concept="liA8E" id="7NmygpmNMnG" role="2OqNvi">
+                                        <ref role="37wK5l" to="lui2:~SModule.getModuleName()" resolve="getModuleName" />
+                                      </node>
+                                    </node>
+                                    <node concept="Xl_RD" id="7NmygpmNMno" role="3uHU7w">
+                                      <property role="Xl_RC" value=" → " />
+                                    </node>
+                                  </node>
+                                  <node concept="2OqwBi" id="7NmygpmNMnQ" role="3uHU7w">
+                                    <node concept="37vLTw" id="7NmygpmNMnu" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="7NmygpmlxXA" resolve="target" />
+                                    </node>
+                                    <node concept="liA8E" id="7NmygpmNMnR" role="2OqNvi">
+                                      <ref role="37wK5l" to="lui2:~SModule.getModuleName()" resolve="getModuleName" />
+                                    </node>
+                                  </node>
+                                </node>
+                                <node concept="Xl_RD" id="7NmygpmNMnq" role="3uHU7w">
+                                  <property role="Xl_RC" value="\n" />
+                                </node>
+                              </node>
+                              <node concept="2OqwBi" id="7NmygpmNMo6" role="3uHU7w">
+                                <node concept="37vLTw" id="7NmygpmNMnw" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="7NmygpmlxXf" resolve="scope" />
+                                </node>
+                                <node concept="liA8E" id="7NmygpmNMo7" role="2OqNvi">
+                                  <ref role="37wK5l" to="lui2:~SDependencyScope.toString()" resolve="toString" />
                                 </node>
                               </node>
                             </node>
