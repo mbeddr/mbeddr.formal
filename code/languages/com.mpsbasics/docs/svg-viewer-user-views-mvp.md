@@ -18,7 +18,7 @@ To author a view, create a **view definition** root, add named parameters with B
 
 Use `graph.node`, `graph.port`, and `graph.edge` to describe a diagram. Optional node and module references let a user navigate from the result. The generated query body already runs inside a model read action, so model access, model queries, and `context.resolveNode` or `context.resolveModule` (to resolve a bound reference) can be used directly. For other sources, such as a directory, use BaseLanguage and JDK APIs directly in the body. `context.checkCancelled()` lets long-running queries stop on refresh or editor close. Each of the three reference definitions lives in the sandbox and can delegate to ordinary BaseLanguage helpers there.
 
-For standalone use, Make the SVG viewer and Custom Views modules and the `com.mpsbasics.build.build` model, then run `ant -f build-custom-views.xml -Dartifacts.mps=/path/to/MPS build` from the `mpsbasics` directory. The generated `custom-views.zip` is under `build/artifacts/com.mpsbasics.custom_views/`. Install it into an MPS profile that does not already provide the same SVG viewer module IDs through the umbrella `com.mpsbasics` plugin. The ZIP contains the two languages, their generators and runtimes, and the renderer libraries. The sandbox remains available in the source project.
+Custom Views ship in the umbrella `com.mpsbasics` plugin, next to the SVG viewer: the `com.mpsbasics` build project in `com.mpsbasics.build.build` declares both languages, their runtimes and the library views (`com.mpsbasics.custom_views.model_management.lib`), so `build-mpsbasics-languages.xml` (Gradle task `build_mpsbasics_languages`) packages them. The sandbox remains available in the source project.
 
 ## MVP outcome
 
@@ -40,14 +40,9 @@ All source modules live under `code/languages/com.mpsbasics`. The language is `c
 
 Keep production references to platform APIs and the two SVG viewer modules. In particular, MPS QA is a modeling precedent for definition references and parameter bindings. The Views modules require no QA, mbeddr Platform, other `mpsbasics` utilities, or domain languages. Any domain-specific model imports used by a definition belong to its own model. Put repeatable tests in the existing SVG viewer test solution or a sibling Views test solution, according to which keeps test wiring smallest.
 
-### Standalone package
+### Standalone package (dropped)
 
-The current `com.mpsbasics.build.build` model packages `svg_viewer` and `svg_viewer.rt` inside the `com.mpsbasics` IDEA plugin. That plugin has external plugin dependencies, so source module isolation alone does not give consumers a standalone install.
-
-1. Add a dedicated MPS `BuildProject` in `mpsbasics` for the SVG viewer family. Declare the core SVG language, its runtime, the Views language and its runtime. Import the MPS build dependency and reuse the existing SVG runtime `lib` inputs populated by the Gradle `svgViewer` configuration. Preserve existing library versions and MPS-provided jar exclusions.
-2. Give the SVG modules one packaging owner. Update the existing build and distribution wiring so the full distribution includes that same SVG plugin artifact. Check references from downstream build models and the tests when moving declarations out of the umbrella build. Preserve module UUIDs and include the SVG runtime libraries once.
-3. Generate the build scripts from the MPS build model. Verify the standalone plugin manifest, packaged module descriptors, and jars. Its dependency closure must be the target MPS distribution, the JDK, and the dependencies already carried by SVG viewer. The sandbox and tests are source-project modules and stay outside the production package.
-4. Install the artifact in a clean MPS configuration with no FASTEN or mbeddr Platform plugins or repo path macros. In a new project with one ordinary solution, author and Make a module-dependency definition, then create its instance and render it. Repeat with the packaged artifact in the regular `mpsbasics` project to catch duplicate module ownership or compatibility problems. Run the clean-install check for each MPS baseline the package claims to support. The live development project used to inspect this plan is MPS 2026.1.
+A first iteration added a second `BuildProject` (`build-custom-views.xml`, `custom-views.zip`) for a standalone Custom Views plugin. It redeclared `svg_viewer` and `svg_viewer.rt`, which the umbrella `com.mpsbasics` build project already packages, so the SVG modules had two packaging owners and the second script did not check clean. The Custom Views modules are now part of the `com.mpsbasics` group and plugin instead. A standalone install, if needed later, should move the whole SVG viewer family into one build project that the umbrella distribution then depends on, rather than declaring the SVG modules twice.
 
 ## Structure and authoring experience
 
