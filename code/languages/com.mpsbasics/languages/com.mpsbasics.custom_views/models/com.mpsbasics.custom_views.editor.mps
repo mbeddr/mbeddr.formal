@@ -30,6 +30,7 @@
     <import index="tpen" ref="r:00000000-0000-4000-0000-011c895902c3(jetbrains.mps.baseLanguage.editor)" />
     <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
     <import index="82uw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.function(JDK/)" />
+    <import index="k5h3" ref="r:ae32cfbd-79ae-4cce-b484-e2ab3bd9ef6f(com.mpsbasics.editor.svg_viewer.editor)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -988,6 +989,21 @@
           <property role="VOm3f" value="true" />
         </node>
         <node concept="lj46D" id="7Nmygplj3D$" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="7NmygpmXaei" role="3EZMnx">
+        <property role="3F0ifm" value="Canvas:" />
+        <node concept="pVoyu" id="7NmygpmXaej" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="PMmxH" id="7NmygpmXanH" role="3EZMnx">
+        <ref role="PMmxG" to="k5h3:7NmygpmXa4L" resolve="ISvgCanvasSize_Component" />
+        <node concept="pVoyu" id="7NmygpmXanI" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7NmygpmXanJ" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
       </node>

@@ -10,6 +10,16 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Parsed JDK type before its model import: "Make reference static" unresolves it (2026-12-29)
+
+`mps_mcp_parse_java_and_insert` of code naming a JDK class whose stub model the target model does not
+import yet (e.g. `Dimension`, `java.awt`) leaves a dynamic, unresolved `ClassifierType`. Adding the
+import afterwards turns that into "Error: Dynamic reference", whose auto-applicable quick fix "Make
+reference static" (run by `check_root_node_problems autoApplyQuickFixes=true`) leaves the reference
+**unresolved**: `?no classifier?`. Fix: `mps_mcp_update_node SET REFERENCE classifier` to the stub
+node (`6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt(JDK/)/~Dimension`). Better, add the model import
+with `mps_mcp_model_dependency` **before** parsing.
+
 ## `SModule.getDeclaredDependencies()` can list the same target more than once (2026-12-29)
 
 A language that both depends on another language and extends it (`<dependency>` plus

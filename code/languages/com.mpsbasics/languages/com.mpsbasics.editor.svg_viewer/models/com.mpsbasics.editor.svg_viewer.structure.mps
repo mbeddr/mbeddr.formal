@@ -232,6 +232,9 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
     </node>
+    <node concept="PrWs8" id="7NmygpmWDAJ" role="PzmwI">
+      <ref role="PrY4T" node="7NmygpmWD14" resolve="ISvgCanvasSize" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7JXu42kMTiR">
     <property role="EcuMT" value="8934429454542542007" />
@@ -638,7 +641,7 @@
   <node concept="1TIwiD" id="ALyYuE7Ils">
     <property role="EcuMT" value="698493244326995292" />
     <property role="TrG5h" value="SvgDiagramCanvasSize_BLQuery" />
-    <property role="R4oN_" value="Optional per-diagram query returning the embedded viewer's initial on-screen java.awt.Dimension" />
+    <property role="R4oN_" value="Optional per-diagram query returning the canvas size as a java.awt.Dimension: the viewer opens at it, and the tree map and scatter layouts fill it; overrides the diagram's own canvas size" />
     <ref role="1TJDcQ" to="tpee:gyVMwX8" resolve="ConceptFunction" />
   </node>
   <node concept="1TIwiD" id="ALyYuEe7H2">
@@ -674,16 +677,6 @@
     <property role="R4oN_" value="squarified tree map; box areas follow the nodes' tree-map weights" />
     <property role="3GE5qa" value="svg_baselan.layout" />
     <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
-    <node concept="1TJgyi" id="7Nmygplespa" role="1TKVEl">
-      <property role="IQ2nx" value="8995527966011803210" />
-      <property role="TrG5h" value="canvasWidth" />
-      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
-    </node>
-    <node concept="1TJgyi" id="7Nmygplespb" role="1TKVEl">
-      <property role="IQ2nx" value="8995527966011803211" />
-      <property role="TrG5h" value="canvasHeight" />
-      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
-    </node>
     <node concept="1TJgyi" id="7Nmygplespc" role="1TKVEl">
       <property role="IQ2nx" value="8995527966011803212" />
       <property role="TrG5h" value="padding" />
@@ -697,11 +690,6 @@
     <property role="R4oN_" value="places top-level boxes in rows, children scattered inside their parents" />
     <property role="3GE5qa" value="svg_baselan.layout" />
     <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
-    <node concept="1TJgyi" id="7Nmygplespd" role="1TKVEl">
-      <property role="IQ2nx" value="8995527966011803213" />
-      <property role="TrG5h" value="canvasWidth" />
-      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
-    </node>
     <node concept="1TJgyi" id="7Nmygplespe" role="1TKVEl">
       <property role="IQ2nx" value="8995527966011803214" />
       <property role="TrG5h" value="moduleMaxWidth" />
@@ -728,6 +716,21 @@
     <node concept="1TJgyi" id="7Nmygplesph" role="1TKVEl">
       <property role="IQ2nx" value="8995527966011803217" />
       <property role="TrG5h" value="nodeSpacing" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="7NmygpmWD14">
+    <property role="EcuMT" value="8995527966040690756" />
+    <property role="TrG5h" value="ISvgCanvasSize" />
+    <property role="R4oN_" value="a diagram with a canvas size: the viewer opens at it, and the tree map and scatter layouts fill it" />
+    <node concept="1TJgyi" id="7NmygpmWD15" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966040690757" />
+      <property role="TrG5h" value="canvasWidth" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7NmygpmWD16" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966040690758" />
+      <property role="TrG5h" value="canvasHeight" />
       <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
     </node>
   </node>

@@ -105,6 +105,9 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" to="g2od:7IsGrgMQFvE" resolve="SvgLayoutBase" />
     </node>
+    <node concept="PrWs8" id="7NmygpmWDKa" role="PzmwI">
+      <ref role="PrY4T" to="g2od:7NmygpmWD14" resolve="ISvgCanvasSize" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6ZoYoxDhr11">
     <property role="EcuMT" value="8059465897456545857" />

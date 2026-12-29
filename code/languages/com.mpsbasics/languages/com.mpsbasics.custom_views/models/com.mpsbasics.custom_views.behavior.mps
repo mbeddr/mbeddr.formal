@@ -28,6 +28,7 @@
     <import index="s6nb" ref="r:f80142d0-1750-489d-858a-e9fd8b656217(com.mpsbasics.editor.svg_viewer.rt.runtime)" />
     <import index="3b3v" ref="r:e0b0a2bb-c9fb-4076-9843-79b2050e9884(com.mpsbasics.editor.svg_viewer.behavior)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
+    <import index="z60i" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt(JDK/)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -1072,6 +1073,22 @@
                 </node>
               </node>
             </node>
+            <node concept="3cpWs8" id="7NmygpmXaxb" role="3cqZAp">
+              <node concept="3cpWsn" id="7NmygpmXaxa" role="3cpWs9">
+                <property role="TrG5h" value="canvasSize" />
+                <node concept="3uibUv" id="7NmygpmXaxc" role="1tU5fm">
+                  <ref role="3uigEE" to="z60i:~Dimension" resolve="Dimension" />
+                </node>
+                <node concept="2OqwBi" id="7NmygpmXePX" role="33vP2m">
+                  <node concept="37vLTw" id="7NmygpmXePY" role="2Oq$k0">
+                    <ref role="3cqZAo" node="6ZoYoxDIAhN" resolve="definition" />
+                  </node>
+                  <node concept="3zqWPK" id="7NmygpmXePZ" role="2OqNvi">
+                    <ref role="37wK5l" to="3b3v:7NmygpmWEY6" resolve="canvasSize" />
+                  </node>
+                </node>
+              </node>
+            </node>
             <node concept="3cpWs8" id="6ZoYoxDIAkk" role="3cqZAp">
               <node concept="3cpWsn" id="6ZoYoxDIAkl" role="3cpWs9">
                 <property role="TrG5h" value="context" />
@@ -1106,6 +1123,9 @@
                       </node>
                       <node concept="37vLTw" id="7Nmygplku3u" role="37wK5m">
                         <ref role="3cqZAo" node="7Nmygplkm3o" resolve="fixedLayout" />
+                      </node>
+                      <node concept="37vLTw" id="7NmygpmXf8O" role="37wK5m">
+                        <ref role="3cqZAo" node="7NmygpmXaxa" resolve="canvasSize" />
                       </node>
                       <node concept="37vLTw" id="6ZoYoxDIAkx" role="37wK5m">
                         <ref role="3cqZAo" node="6ZoYoxDIAkl" resolve="context" />
@@ -1181,6 +1201,12 @@
         <property role="TrG5h" value="fixedLayout" />
         <node concept="3uibUv" id="7NmygpljX5e" role="1tU5fm">
           <ref role="3uigEE" to="s6nb:7IsGrgMWT2k" resolve="GraphLayoutBase" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="7NmygpmXeZp" role="3clF46">
+        <property role="TrG5h" value="canvasSize" />
+        <node concept="3uibUv" id="7NmygpmXeZq" role="1tU5fm">
+          <ref role="3uigEE" to="z60i:~Dimension" resolve="Dimension" />
         </node>
       </node>
       <node concept="37vLTG" id="7NmygpljX5f" role="3clF46">
@@ -1322,6 +1348,26 @@
                   <ref role="3cqZAo" node="7NmygpljX5t" resolve="layout" />
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7NmygpmXfif" role="3cqZAp">
+          <node concept="37vLTI" id="7NmygpmXfig" role="3clFbG">
+            <node concept="2OqwBi" id="7NmygpmXfit" role="37vLTJ">
+              <node concept="2OqwBi" id="7NmygpmXfir" role="2Oq$k0">
+                <node concept="37vLTw" id="7NmygpmXfiq" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7NmygpljX5L" resolve="view" />
+                </node>
+                <node concept="2OwXpG" id="7NmygpmXfis" role="2OqNvi">
+                  <ref role="2Oxat5" to="2b9v:6ZoYoxDhr$1" resolve="graph" />
+                </node>
+              </node>
+              <node concept="2OwXpG" id="7NmygpmXfiu" role="2OqNvi">
+                <ref role="2Oxat5" to="s6nb:7NmygpmS6ud" resolve="canvasSize" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="7NmygpmXfii" role="37vLTx">
+              <ref role="3cqZAo" node="7NmygpmXeZp" resolve="canvasSize" />
             </node>
           </node>
         </node>

@@ -183,8 +183,10 @@
     <language id="d65295a5-39df-4441-9b2d-26081bdc4b4f" name="com.mpsbasics.editor.svg_viewer">
       <concept id="8995527966011803207" name="com.mpsbasics.editor.svg_viewer.structure.SvgLayoutTreemap" flags="ng" index="DVOX1">
         <property id="8995527966011803212" name="padding" index="DVOXa" />
-        <property id="8995527966011803210" name="canvasWidth" index="DVOXc" />
-        <property id="8995527966011803211" name="canvasHeight" index="DVOXd" />
+      </concept>
+      <concept id="8995527966040690756" name="com.mpsbasics.editor.svg_viewer.structure.ISvgCanvasSize" flags="ngI" index="E91_2">
+        <property id="8995527966040690758" name="canvasHeight" index="E91_0" />
+        <property id="8995527966040690757" name="canvasWidth" index="E91_3" />
       </concept>
       <concept id="8907189550537444618" name="com.mpsbasics.editor.svg_viewer.structure.SvgLayoutHierarchical" flags="ng" index="19hVMY">
         <property id="8907189550537444620" name="nodeSpacing" index="19hVMS" />
@@ -232,6 +234,8 @@
   <node concept="6BkB8" id="7NmygplamPS">
     <property role="TrG5h" value="Project Modules Tree Map" />
     <property role="DNeCb" value="true" />
+    <property role="E91_3" value="1000" />
+    <property role="E91_0" value="1000" />
     <node concept="6m21z" id="7NmygplamPT" role="6BkB2">
       <node concept="6m21$" id="7NmygplamPU" role="6m21S">
         <node concept="3clFbS" id="7NmygplamPV" role="2VODD2">
@@ -590,8 +594,6 @@
       </node>
     </node>
     <node concept="DVOX1" id="7NmygplkJ3t" role="D$YkR">
-      <property role="DVOXc" value="1000" />
-      <property role="DVOXd" value="1000" />
       <property role="DVOXa" value="5" />
     </node>
   </node>
