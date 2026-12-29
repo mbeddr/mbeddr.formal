@@ -57,6 +57,10 @@
       <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
         <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
+      <concept id="8327533136638022871" name="com.mpsbasics.custom_views.structure.ViewTableOutput" flags="ng" index="N2Wej">
+        <property id="8327533136638022875" name="visibleRows" index="N2Wev" />
+      </concept>
+      <concept id="8327533136638022872" name="com.mpsbasics.custom_views.structure.ViewTableParameter" flags="ng" index="N2Wes" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -537,6 +541,253 @@
         <property role="19hVMU" value="15" />
         <property role="19hVMV" value="10" />
       </node>
+    </node>
+  </node>
+  <node concept="6BkB8" id="7ehlOh0Lugb">
+    <property role="TrG5h" value="Git Churn Hotspots Table" />
+    <property role="DNeCb" value="true" />
+    <node concept="6BkBa" id="7ehlOh0Lugc" role="6BkB1">
+      <property role="TrG5h" value="days" />
+      <node concept="10Oyi0" id="7ehlOh0Lugd" role="6JM3q" />
+      <node concept="3cmrfG" id="7ehlOh0Luge" role="6JM37">
+        <property role="3cmrfH" value="180" />
+      </node>
+    </node>
+    <node concept="6m21z" id="7ehlOh0Lugf" role="6BkB2">
+      <node concept="6m21$" id="7ehlOh0Lugg" role="6m21S">
+        <node concept="3clFbS" id="7ehlOh0Lugh" role="2VODD2">
+          <node concept="3clFbF" id="7ehlOh0Lugi" role="3cqZAp">
+            <node concept="2YIFZM" id="7ehlOh0Lugj" role="3clFbG">
+              <ref role="1Pybhc" to="pdcq:7ehlOgZV5KL" resolve="ChurnHotspotsView" />
+              <ref role="37wK5l" to="pdcq:7ehlOh0IOpL" resolve="buildTable" />
+              <node concept="6m21_" id="7ehlOh0Lugk" role="37wK5m" />
+              <node concept="N2Wes" id="7ehlOh0Luix" role="37wK5m" />
+              <node concept="6m21B" id="7ehlOh0Lugm" role="37wK5m">
+                <ref role="6m21T" node="7ehlOh0Lugc" resolve="days" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="7ehlOh0QB27" role="6hHpK">
+      <node concept="1PaTwC" id="7ehlOh0QB28" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOh0QB2a" role="1PaTwD">
+          <property role="3oM_SC" value="Lists" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2b" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2c" role="1PaTwD">
+          <property role="3oM_SC" value="editable" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2d" role="1PaTwD">
+          <property role="3oM_SC" value="models" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2e" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2f" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2g" role="1PaTwD">
+          <property role="3oM_SC" value="project" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2h" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2i" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2j" role="1PaTwD">
+          <property role="3oM_SC" value="module," />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2k" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2l" role="1PaTwD">
+          <property role="3oM_SC" value="number" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2m" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2n" role="1PaTwD">
+          <property role="3oM_SC" value="nodes," />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOh0QB2o" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOh0QB2q" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2r" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2s" role="1PaTwD">
+          <property role="3oM_SC" value="commits," />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2t" role="1PaTwD">
+          <property role="3oM_SC" value="changed" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2u" role="1PaTwD">
+          <property role="3oM_SC" value="lines" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2v" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2w" role="1PaTwD">
+          <property role="3oM_SC" value="day" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2x" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2y" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2z" role="1PaTwD">
+          <property role="3oM_SC" value="last" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2$" role="1PaTwD">
+          <property role="3oM_SC" value="change" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2_" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2A" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2B" role="1PaTwD">
+          <property role="3oM_SC" value="last" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2C" role="1PaTwD">
+          <property role="3oM_SC" value="days." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOh0QB2D" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOh0QB2F" role="1PaTwD">
+          <property role="3oM_SC" value="Sort" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2G" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2H" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2I" role="1PaTwD">
+          <property role="3oM_SC" value="column" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2J" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2K" role="1PaTwD">
+          <property role="3oM_SC" value="find" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2L" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2M" role="1PaTwD">
+          <property role="3oM_SC" value="hotspots;" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2N" role="1PaTwD">
+          <property role="3oM_SC" value="double-click" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2O" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2P" role="1PaTwD">
+          <property role="3oM_SC" value="row" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2Q" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2R" role="1PaTwD">
+          <property role="3oM_SC" value="select" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2S" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2T" role="1PaTwD">
+          <property role="3oM_SC" value="model" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2U" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2V" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2W" role="1PaTwD">
+          <property role="3oM_SC" value="project" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB2X" role="1PaTwD">
+          <property role="3oM_SC" value="view." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOh0QB2Y" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOh0QB30" role="1PaTwD">
+          <property role="3oM_SC" value="Runs" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB31" role="1PaTwD">
+          <property role="3oM_SC" value="git" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB32" role="1PaTwD">
+          <property role="3oM_SC" value="log" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB33" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB34" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB35" role="1PaTwD">
+          <property role="3oM_SC" value="project" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB36" role="1PaTwD">
+          <property role="3oM_SC" value="directory:" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB37" role="1PaTwD">
+          <property role="3oM_SC" value="keep" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB38" role="1PaTwD">
+          <property role="3oM_SC" value="Refresh" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB39" role="1PaTwD">
+          <property role="3oM_SC" value="automatically" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3a" role="1PaTwD">
+          <property role="3oM_SC" value="off," />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3b" role="1PaTwD">
+          <property role="3oM_SC" value="otherwise" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3c" role="1PaTwD">
+          <property role="3oM_SC" value="git" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3d" role="1PaTwD">
+          <property role="3oM_SC" value="runs" />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOh0QB3e" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOh0QB3g" role="1PaTwD">
+          <property role="3oM_SC" value="after" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3h" role="1PaTwD">
+          <property role="3oM_SC" value="every" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3i" role="1PaTwD">
+          <property role="3oM_SC" value="change" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3j" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3k" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOh0QB3l" role="1PaTwD">
+          <property role="3oM_SC" value="editor." />
+        </node>
+      </node>
+    </node>
+    <node concept="N2Wej" id="7ehlOh0Luiw" role="N2Weq">
+      <property role="N2Wev" value="15" />
     </node>
   </node>
 </model>
