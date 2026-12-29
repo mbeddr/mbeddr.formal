@@ -52,11 +52,14 @@
         <child id="8059465897462345720" name="documentation" index="6hHpK" />
         <child id="8059465897456545865" name="parameters" index="6BkB1" />
         <child id="8059465897456545866" name="query" index="6BkB2" />
-        <child id="8995527966012566577" name="layout" index="D$YkR" />
+        <child id="8327533136638022878" name="output" index="N2Weq" />
       </concept>
       <concept id="8059465897456545858" name="com.mpsbasics.custom_views.structure.ViewParameter" flags="ng" index="6BkBa">
         <child id="8059465897458784591" name="defaultExpression" index="6JM37" />
         <child id="8059465897458784594" name="type" index="6JM3q" />
+      </concept>
+      <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
+        <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -88,8 +91,6 @@
   <node concept="6BkB8" id="7ehlOgZWXos">
     <property role="TrG5h" value="File System Footprint of Sub-directories" />
     <property role="DNeCb" value="true" />
-    <property role="E91_3" value="1200" />
-    <property role="E91_0" value="1000" />
     <node concept="6BkBa" id="7ehlOgZWXot" role="6BkB1">
       <property role="TrG5h" value="directory" />
       <node concept="17QB3L" id="7ehlOgZWXou" role="6JM3q" />
@@ -288,15 +289,17 @@
         </node>
       </node>
     </node>
-    <node concept="DVOX1" id="7ehlOgZWXpD" role="D$YkR">
-      <property role="DVOXa" value="5" />
+    <node concept="N2Wei" id="7ehlOh0AV8V" role="N2Weq">
+      <property role="E91_3" value="1200" />
+      <property role="E91_0" value="1000" />
+      <node concept="DVOX1" id="7ehlOgZWXpD" role="N2Wet">
+        <property role="DVOXa" value="5" />
+      </node>
     </node>
   </node>
   <node concept="6BkB8" id="7ehlOh0e$o3">
     <property role="TrG5h" value="Module Footprint Tree Map" />
     <property role="DNeCb" value="true" />
-    <property role="E91_3" value="1200" />
-    <property role="E91_0" value="1000" />
     <node concept="6BkBa" id="7ehlOh0e$o4" role="6BkB1">
       <property role="TrG5h" value="moduleFilter" />
       <node concept="17QB3L" id="7ehlOh0e$o5" role="6JM3q" />
@@ -520,8 +523,12 @@
         </node>
       </node>
     </node>
-    <node concept="DVOX1" id="7ehlOh0e$pn" role="D$YkR">
-      <property role="DVOXa" value="5" />
+    <node concept="N2Wei" id="7ehlOh0AV8W" role="N2Weq">
+      <property role="E91_3" value="1200" />
+      <property role="E91_0" value="1000" />
+      <node concept="DVOX1" id="7ehlOh0e$pn" role="N2Wet">
+        <property role="DVOXa" value="5" />
+      </node>
     </node>
   </node>
 </model>

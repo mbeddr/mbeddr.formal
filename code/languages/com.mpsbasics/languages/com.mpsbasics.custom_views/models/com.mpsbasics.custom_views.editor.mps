@@ -344,7 +344,7 @@
         <node concept="l2Vlx" id="6ZoYoxDhrw2" role="2czzBx" />
       </node>
       <node concept="3F0ifn" id="7Nmygpl6UkS" role="3EZMnx">
-        <property role="3F0ifm" value="Show Diagram:" />
+        <property role="3F0ifm" value="Show Result:" />
         <node concept="pVoyu" id="7Nmygpl86io" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
@@ -961,6 +961,21 @@
     <ref role="1XX52x" to="dg8j:6ZoYoxDhr10" resolve="ViewDefinition" />
     <node concept="3EZMnI" id="7Nmygpl59re" role="2wV5jI">
       <node concept="l2Vlx" id="7Nmygpl59rf" role="2iSdaV" />
+      <node concept="3F0ifn" id="7ehlOh0BMdZ" role="3EZMnx">
+        <property role="3F0ifm" value="Output:" />
+        <node concept="pVoyu" id="7ehlOh0BMe0" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F1sOY" id="7ehlOh0BMe3" role="3EZMnx">
+        <ref role="1NtTu8" to="dg8j:7ehlOh0ADju" resolve="output" />
+        <node concept="pVoyu" id="7ehlOh0BMe4" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7ehlOh0BMe5" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
       <node concept="3F0ifn" id="6ZoYoxDhrw4" role="3EZMnx">
         <property role="3F0ifm" value="Evaluate:" />
         <node concept="pVoyu" id="6ZoYoxDhrw5" role="3F10Kt">
@@ -973,37 +988,6 @@
           <property role="VOm3f" value="true" />
         </node>
         <node concept="lj46D" id="6ZoYoxDhrw8" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-      </node>
-      <node concept="3F0ifn" id="7Nmygplj0YQ" role="3EZMnx">
-        <property role="3F0ifm" value="Layout:" />
-        <node concept="pVoyu" id="7Nmygplj0YR" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-      </node>
-      <node concept="3F1sOY" id="7Nmygplj3Dy" role="3EZMnx">
-        <property role="1$x2rV" value="&lt;default layout&gt;" />
-        <ref role="1NtTu8" to="dg8j:7NmygplhmKL" resolve="layout" />
-        <node concept="pVoyu" id="7Nmygplj3Dz" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-        <node concept="lj46D" id="7Nmygplj3D$" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-      </node>
-      <node concept="3F0ifn" id="7NmygpmXaei" role="3EZMnx">
-        <property role="3F0ifm" value="Canvas:" />
-        <node concept="pVoyu" id="7NmygpmXaej" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-      </node>
-      <node concept="PMmxH" id="7NmygpmXanH" role="3EZMnx">
-        <ref role="PMmxG" to="k5h3:7NmygpmXa4L" resolve="ISvgCanvasSize_Component" />
-        <node concept="pVoyu" id="7NmygpmXanI" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-        <node concept="lj46D" id="7NmygpmXanJ" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
       </node>
@@ -1055,6 +1039,69 @@
         <node concept="pVoyu" id="7NmygpliZmP" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="7ehlOh0BMdB">
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="1XX52x" to="dg8j:7ehlOh0ADjm" resolve="ViewDiagramOutput" />
+    <node concept="3EZMnI" id="7ehlOh0BMdC" role="2wV5jI">
+      <node concept="l2Vlx" id="7ehlOh0BMdD" role="2iSdaV" />
+      <node concept="3F0ifn" id="7ehlOh0BMdE" role="3EZMnx">
+        <property role="3F0ifm" value="diagram" />
+      </node>
+      <node concept="3F0ifn" id="7Nmygplj0YQ" role="3EZMnx">
+        <property role="3F0ifm" value="Layout:" />
+        <node concept="pVoyu" id="7Nmygplj0YR" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F1sOY" id="7Nmygplj3Dy" role="3EZMnx">
+        <property role="1$x2rV" value="&lt;default layout&gt;" />
+        <ref role="1NtTu8" to="dg8j:7ehlOh0ADjp" resolve="layout" />
+        <node concept="pVoyu" id="7Nmygplj3Dz" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7Nmygplj3D$" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="7NmygpmXaei" role="3EZMnx">
+        <property role="3F0ifm" value="Canvas:" />
+        <node concept="pVoyu" id="7NmygpmXaej" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="PMmxH" id="7NmygpmXanH" role="3EZMnx">
+        <ref role="PMmxG" to="k5h3:7NmygpmXa4L" resolve="ISvgCanvasSize_Component" />
+        <node concept="pVoyu" id="7NmygpmXanI" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7NmygpmXanJ" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="7ehlOh0BMdF">
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="1XX52x" to="dg8j:7ehlOh0ADjn" resolve="ViewTableOutput" />
+    <node concept="3EZMnI" id="7ehlOh0BMdG" role="2wV5jI">
+      <node concept="l2Vlx" id="7ehlOh0BMdH" role="2iSdaV" />
+      <node concept="3F0ifn" id="7ehlOh0BMdI" role="3EZMnx">
+        <property role="3F0ifm" value="table" />
+      </node>
+      <node concept="3F0ifn" id="7ehlOh0BMdJ" role="3EZMnx">
+        <property role="3F0ifm" value="Visible Rows:" />
+        <node concept="pVoyu" id="7ehlOh0BMdK" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7ehlOh0BMdL" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0A7n" id="7ehlOh0BMdM" role="3EZMnx">
+        <ref role="1NtTu8" to="dg8j:7ehlOh0ADjr" resolve="visibleRows" />
       </node>
     </node>
   </node>

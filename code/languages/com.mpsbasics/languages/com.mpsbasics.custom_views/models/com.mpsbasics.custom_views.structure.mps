@@ -99,14 +99,12 @@
       <property role="TrG5h" value="showDiagram" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
-    <node concept="1TJgyj" id="7NmygplhmKL" role="1TKVEi">
-      <property role="IQ2ns" value="8995527966012566577" />
-      <property role="20kJfa" value="layout" />
+    <node concept="1TJgyj" id="7ehlOh0ADju" role="1TKVEi">
+      <property role="IQ2ns" value="8327533136638022878" />
+      <property role="20kJfa" value="output" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <ref role="20lvS9" to="g2od:7IsGrgMQFvE" resolve="SvgLayoutBase" />
-    </node>
-    <node concept="PrWs8" id="7NmygpmWDKa" role="PzmwI">
-      <ref role="PrY4T" to="g2od:7NmygpmWD14" resolve="ISvgCanvasSize" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="7ehlOh0ADjl" resolve="ViewOutput" />
     </node>
   </node>
   <node concept="1TIwiD" id="6ZoYoxDhr11">
@@ -273,6 +271,52 @@
     <property role="TrG5h" value="ViewLayoutFunction" />
     <property role="R4oN_" value="function returning the GraphLayoutBase of a view" />
     <ref role="1TJDcQ" to="tpee:gyVMwX8" resolve="ConceptFunction" />
+  </node>
+  <node concept="1TIwiD" id="7ehlOh0ADjl">
+    <property role="EcuMT" value="8327533136638022869" />
+    <property role="TrG5h" value="ViewOutput" />
+    <property role="R4oN_" value="what a view shows: a diagram or a table" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+  </node>
+  <node concept="1TIwiD" id="7ehlOh0ADjm">
+    <property role="EcuMT" value="8327533136638022870" />
+    <property role="TrG5h" value="ViewDiagramOutput" />
+    <property role="34LRSv" value="diagram" />
+    <property role="R4oN_" value="the view shows a diagram built through the graph parameter" />
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="1TJDcQ" node="7ehlOh0ADjl" resolve="ViewOutput" />
+    <node concept="1TJgyj" id="7ehlOh0ADjp" role="1TKVEi">
+      <property role="IQ2ns" value="8327533136638022873" />
+      <property role="20kJfa" value="layout" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" to="g2od:7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    </node>
+    <node concept="PrWs8" id="7ehlOh0ADjq" role="PzmwI">
+      <ref role="PrY4T" to="g2od:7NmygpmWD14" resolve="ISvgCanvasSize" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7ehlOh0ADjn">
+    <property role="EcuMT" value="8327533136638022871" />
+    <property role="TrG5h" value="ViewTableOutput" />
+    <property role="34LRSv" value="table" />
+    <property role="R4oN_" value="the view shows a table built through the table parameter" />
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="1TJDcQ" node="7ehlOh0ADjl" resolve="ViewOutput" />
+    <node concept="1TJgyi" id="7ehlOh0ADjr" role="1TKVEl">
+      <property role="IQ2nx" value="8327533136638022875" />
+      <property role="TrG5h" value="visibleRows" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7ehlOh0ADjo">
+    <property role="EcuMT" value="8327533136638022872" />
+    <property role="TrG5h" value="ViewTableParameter" />
+    <property role="34LRSv" value="table" />
+    <property role="R4oN_" value="the table builder of a view with a table output" />
+    <property role="3GE5qa" value="view_definition.special_params" />
+    <ref role="1TJDcQ" to="tpee:g76ryKb" resolve="ConceptFunctionParameter" />
   </node>
 </model>
 

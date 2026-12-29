@@ -48,11 +48,14 @@
         <child id="8059465897462345720" name="documentation" index="6hHpK" />
         <child id="8059465897456545865" name="parameters" index="6BkB1" />
         <child id="8059465897456545866" name="query" index="6BkB2" />
-        <child id="8995527966012566577" name="layout" index="D$YkR" />
+        <child id="8327533136638022878" name="output" index="N2Weq" />
       </concept>
       <concept id="8059465897456545858" name="com.mpsbasics.custom_views.structure.ViewParameter" flags="ng" index="6BkBa">
         <child id="8059465897458784591" name="defaultExpression" index="6JM37" />
         <child id="8059465897458784594" name="type" index="6JM3q" />
+      </concept>
+      <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
+        <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -90,8 +93,6 @@
   <node concept="6BkB8" id="7ehlOgZX1Zu">
     <property role="TrG5h" value="Git Churn Hotspots" />
     <property role="DNeCb" value="true" />
-    <property role="E91_3" value="1200" />
-    <property role="E91_0" value="1000" />
     <node concept="6BkBa" id="7ehlOgZX1Zv" role="6BkB1">
       <property role="TrG5h" value="days" />
       <node concept="10Oyi0" id="7ehlOgZX1Zw" role="6JM3q" />
@@ -291,15 +292,17 @@
         </node>
       </node>
     </node>
-    <node concept="DVOX1" id="7ehlOgZX20E" role="D$YkR">
-      <property role="DVOXa" value="5" />
+    <node concept="N2Wei" id="7ehlOh0AV8X" role="N2Weq">
+      <property role="E91_3" value="1200" />
+      <property role="E91_0" value="1000" />
+      <node concept="DVOX1" id="7ehlOgZX20E" role="N2Wet">
+        <property role="DVOXa" value="5" />
+      </node>
     </node>
   </node>
   <node concept="6BkB8" id="7ehlOgZX20F">
     <property role="TrG5h" value="Git Change Coupling" />
     <property role="DNeCb" value="true" />
-    <property role="E91_3" value="900" />
-    <property role="E91_0" value="700" />
     <node concept="6BkBa" id="7ehlOgZX20G" role="6BkB1">
       <property role="TrG5h" value="days" />
       <node concept="10Oyi0" id="7ehlOgZX20H" role="6JM3q" />
@@ -525,11 +528,15 @@
         </node>
       </node>
     </node>
-    <node concept="19hVMY" id="7ehlOgZX221" role="D$YkR">
-      <property role="19hVMS" value="30" />
-      <property role="19hVMT" value="60" />
-      <property role="19hVMU" value="15" />
-      <property role="19hVMV" value="10" />
+    <node concept="N2Wei" id="7ehlOh0AV8Y" role="N2Weq">
+      <property role="E91_3" value="900" />
+      <property role="E91_0" value="700" />
+      <node concept="19hVMY" id="7ehlOgZX221" role="N2Wet">
+        <property role="19hVMS" value="30" />
+        <property role="19hVMT" value="60" />
+        <property role="19hVMU" value="15" />
+        <property role="19hVMV" value="10" />
+      </node>
     </node>
   </node>
 </model>

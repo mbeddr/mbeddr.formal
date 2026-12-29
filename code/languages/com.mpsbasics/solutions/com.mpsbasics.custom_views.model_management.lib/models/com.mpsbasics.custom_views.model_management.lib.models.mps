@@ -116,11 +116,14 @@
         <child id="8059465897462345720" name="documentation" index="6hHpK" />
         <child id="8059465897456545865" name="parameters" index="6BkB1" />
         <child id="8059465897456545866" name="query" index="6BkB2" />
-        <child id="8995527966012566577" name="layout" index="D$YkR" />
+        <child id="8327533136638022878" name="output" index="N2Weq" />
       </concept>
       <concept id="8059465897456545858" name="com.mpsbasics.custom_views.structure.ViewParameter" flags="ng" index="6BkBa">
         <child id="8059465897458784591" name="defaultExpression" index="6JM37" />
         <child id="8059465897458784594" name="type" index="6JM3q" />
+      </concept>
+      <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
+        <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
     </language>
     <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
@@ -178,8 +181,6 @@
   <node concept="6BkB8" id="7NmygpmQHfi">
     <property role="TrG5h" value="Project Models Tree Map" />
     <property role="DNeCb" value="true" />
-    <property role="E91_3" value="1200" />
-    <property role="E91_0" value="1200" />
     <node concept="6m21z" id="7NmygpmQHfj" role="6BkB2">
       <node concept="6m21$" id="7NmygpmQHfk" role="6m21S">
         <node concept="3clFbS" id="7NmygpmQHfl" role="2VODD2">
@@ -775,8 +776,12 @@
         </node>
       </node>
     </node>
-    <node concept="DVOX1" id="7NmygpmQHhx" role="D$YkR">
-      <property role="DVOXa" value="5" />
+    <node concept="N2Wei" id="7ehlOh0AV8Z" role="N2Weq">
+      <property role="E91_3" value="1200" />
+      <property role="E91_0" value="1200" />
+      <node concept="DVOX1" id="7NmygpmQHhx" role="N2Wet">
+        <property role="DVOXa" value="5" />
+      </node>
     </node>
   </node>
   <node concept="6BkB8" id="7ehlOgZWZYO">
@@ -1030,11 +1035,13 @@
         </node>
       </node>
     </node>
-    <node concept="19hVMY" id="7ehlOgZX00j" role="D$YkR">
-      <property role="19hVMS" value="30" />
-      <property role="19hVMT" value="60" />
-      <property role="19hVMU" value="15" />
-      <property role="19hVMV" value="10" />
+    <node concept="N2Wei" id="7ehlOh0AV90" role="N2Weq">
+      <node concept="19hVMY" id="7ehlOgZX00j" role="N2Wet">
+        <property role="19hVMS" value="30" />
+        <property role="19hVMT" value="60" />
+        <property role="19hVMU" value="15" />
+        <property role="19hVMV" value="10" />
+      </node>
     </node>
   </node>
 </model>

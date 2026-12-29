@@ -188,8 +188,8 @@
           <node concept="17R0WA" id="7NmygpliUT5" role="3cqZAk">
             <node concept="2DA6wF" id="7NmygpliUT6" role="3uHU7B" />
             <node concept="359W_D" id="7NmygpliUT7" role="3uHU7w">
-              <ref role="359W_E" to="dg8j:6ZoYoxDhr10" resolve="ViewDefinition" />
-              <ref role="359W_F" to="dg8j:7NmygplhmKL" resolve="layout" />
+              <ref role="359W_E" to="dg8j:7ehlOh0ADjm" resolve="ViewDiagramOutput" />
+              <ref role="359W_F" to="dg8j:7ehlOh0ADjp" resolve="layout" />
             </node>
           </node>
         </node>

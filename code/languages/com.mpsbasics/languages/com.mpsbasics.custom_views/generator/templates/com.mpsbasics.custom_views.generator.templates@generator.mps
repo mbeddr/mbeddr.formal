@@ -257,6 +257,38 @@
         </node>
       </node>
     </node>
+    <node concept="3aamgX" id="7ehlOh0BIHE" role="3acgRq">
+      <ref role="30HIoZ" to="dg8j:7ehlOh0ADjo" resolve="ViewTableParameter" />
+      <node concept="1Koe21" id="7ehlOh0BIHF" role="1lVwrX">
+        <node concept="2YIFZL" id="7ehlOh0BIHG" role="1Koe22">
+          <property role="TrG5h" value="context" />
+          <node concept="3Tm1VV" id="7ehlOh0BIHH" role="1B3o_S" />
+          <node concept="3uibUv" id="7ehlOh0BIHI" role="3clF45">
+            <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+          </node>
+          <node concept="37vLTG" id="7ehlOh0BIHJ" role="3clF46">
+            <property role="TrG5h" value="__viewContext" />
+            <node concept="3uibUv" id="7ehlOh0BIHK" role="1tU5fm">
+              <ref role="3uigEE" to="2b9v:6ZoYoxDwEpL" resolve="ViewExecutionContext" />
+            </node>
+          </node>
+          <node concept="37vLTG" id="7ehlOh0BIHL" role="3clF46">
+            <property role="TrG5h" value="__viewTable" />
+            <node concept="3uibUv" id="7ehlOh0BIHM" role="1tU5fm">
+              <ref role="3uigEE" to="2b9v:7ehlOh0r8vE" resolve="ViewTableBuilder" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="7ehlOh0BIHN" role="3clF47">
+            <node concept="3cpWs6" id="7ehlOh0BIHO" role="3cqZAp">
+              <node concept="37vLTw" id="7ehlOh0BIHP" role="3cqZAk">
+                <ref role="3cqZAo" node="7ehlOh0BIHL" resolve="__viewTable" />
+                <node concept="raruj" id="7ehlOh0BIHQ" role="lGtFl" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="3aamgX" id="6ZoYoxDGHzP" role="3acgRq">
       <ref role="30HIoZ" to="dg8j:6ZoYoxDwdBJ" resolve="ViewArgument" />
       <node concept="1Koe21" id="6ZoYoxDGHzQ" role="1lVwrX">
@@ -498,6 +530,12 @@
         <property role="TrG5h" value="__viewGraph" />
         <node concept="3uibUv" id="6ZoYoxDxl$q" role="1tU5fm">
           <ref role="3uigEE" to="2b9v:6ZoYoxDwGn9" resolve="ViewGraphBuilder" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="7ehlOh0BIHC" role="3clF46">
+        <property role="TrG5h" value="__viewTable" />
+        <node concept="3uibUv" id="7ehlOh0BIHD" role="1tU5fm">
+          <ref role="3uigEE" to="2b9v:7ehlOh0r8vE" resolve="ViewTableBuilder" />
         </node>
       </node>
       <node concept="3clFbS" id="6ZoYoxDGATd" role="3clF47">

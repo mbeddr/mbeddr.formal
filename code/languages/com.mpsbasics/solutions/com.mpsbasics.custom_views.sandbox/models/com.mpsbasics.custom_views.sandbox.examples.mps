@@ -186,7 +186,7 @@
         <child id="8059465897462345720" name="documentation" index="6hHpK" />
         <child id="8059465897456545865" name="parameters" index="6BkB1" />
         <child id="8059465897456545866" name="query" index="6BkB2" />
-        <child id="8995527966012566577" name="layout" index="D$YkR" />
+        <child id="8327533136638022878" name="output" index="N2Weq" />
       </concept>
       <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
         <property id="8059465897456545868" name="manualRefresh" index="6BkB4" />
@@ -205,6 +205,9 @@
         <child id="8995527966012559920" name="function" index="D$XGQ" />
       </concept>
       <concept id="8995527966012559919" name="com.mpsbasics.custom_views.structure.ViewLayoutFunction" flags="ig" index="D$XGD" />
+      <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
+        <child id="8327533136638022873" name="layout" index="N2Wet" />
+      </concept>
     </language>
     <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
       <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
@@ -508,54 +511,56 @@
         </node>
       </node>
     </node>
-    <node concept="D$XGC" id="7NmygplmIkU" role="D$YkR">
-      <node concept="D$XGD" id="7NmygplmIkV" role="D$XGQ">
-        <node concept="3clFbS" id="7NmygplmNHf" role="2VODD2">
-          <node concept="3cpWs8" id="7NmygplmNH1" role="3cqZAp">
-            <node concept="3cpWsn" id="7NmygplmNH0" role="3cpWs9">
-              <property role="TrG5h" value="layout" />
-              <node concept="3uibUv" id="7NmygplmNH2" role="1tU5fm">
-                <ref role="3uigEE" to="extx:7IsGrgMWYou" resolve="ElkGraphLayoutHierarchical" />
-              </node>
-              <node concept="2ShNRf" id="7NmygplmNHg" role="33vP2m">
-                <node concept="1pGfFk" id="7NmygplmNHi" role="2ShVmc">
-                  <ref role="37wK5l" to="extx:7IsGrgMZblD" resolve="ElkGraphLayoutHierarchical" />
+    <node concept="N2Wei" id="7ehlOh0AV97" role="N2Weq">
+      <node concept="D$XGC" id="7NmygplmIkU" role="N2Wet">
+        <node concept="D$XGD" id="7NmygplmIkV" role="D$XGQ">
+          <node concept="3clFbS" id="7NmygplmNHf" role="2VODD2">
+            <node concept="3cpWs8" id="7NmygplmNH1" role="3cqZAp">
+              <node concept="3cpWsn" id="7NmygplmNH0" role="3cpWs9">
+                <property role="TrG5h" value="layout" />
+                <node concept="3uibUv" id="7NmygplmNH2" role="1tU5fm">
+                  <ref role="3uigEE" to="extx:7IsGrgMWYou" resolve="ElkGraphLayoutHierarchical" />
+                </node>
+                <node concept="2ShNRf" id="7NmygplmNHg" role="33vP2m">
+                  <node concept="1pGfFk" id="7NmygplmNHi" role="2ShVmc">
+                    <ref role="37wK5l" to="extx:7IsGrgMZblD" resolve="ElkGraphLayoutHierarchical" />
+                  </node>
                 </node>
               </node>
             </node>
-          </node>
-          <node concept="3clFbF" id="7NmygplmNH4" role="3cqZAp">
-            <node concept="37vLTI" id="7NmygplmNH5" role="3clFbG">
-              <node concept="2OqwBi" id="7NmygplmNHk" role="37vLTJ">
-                <node concept="37vLTw" id="7NmygplmNHj" role="2Oq$k0">
-                  <ref role="3cqZAo" node="7NmygplmNH0" resolve="layout" />
-                </node>
-                <node concept="2OwXpG" id="7NmygplmNHl" role="2OqNvi">
-                  <ref role="2Oxat5" to="extx:7IsGrgMX3HM" resolve="direction" />
-                </node>
-              </node>
-              <node concept="3K4zz7" id="7NmygplmNHc" role="37vLTx">
-                <node concept="3clFbC" id="7NmygplmNH7" role="3K4Cdx">
-                  <node concept="6m21B" id="7NmygplmQ4m" role="3uHU7B">
-                    <ref role="6m21T" node="6ZoYoxDifnI" resolve="direction" />
+            <node concept="3clFbF" id="7NmygplmNH4" role="3cqZAp">
+              <node concept="37vLTI" id="7NmygplmNH5" role="3clFbG">
+                <node concept="2OqwBi" id="7NmygplmNHk" role="37vLTJ">
+                  <node concept="37vLTw" id="7NmygplmNHj" role="2Oq$k0">
+                    <ref role="3cqZAo" node="7NmygplmNH0" resolve="layout" />
                   </node>
-                  <node concept="Rm8GO" id="7NmygplmNHn" role="3uHU7w">
-                    <ref role="1Px2BO" node="6ZoYoxDzfv6" resolve="DependencyDirection" />
-                    <ref role="Rm8GQ" node="6ZoYoxDzfv9" resolve="INCOMING" />
+                  <node concept="2OwXpG" id="7NmygplmNHl" role="2OqNvi">
+                    <ref role="2Oxat5" to="extx:7IsGrgMX3HM" resolve="direction" />
                   </node>
                 </node>
-                <node concept="Xl_RD" id="7NmygplmNHa" role="3K4E3e">
-                  <property role="Xl_RC" value="up" />
-                </node>
-                <node concept="Xl_RD" id="7NmygplmNHb" role="3K4GZi">
-                  <property role="Xl_RC" value="down" />
+                <node concept="3K4zz7" id="7NmygplmNHc" role="37vLTx">
+                  <node concept="3clFbC" id="7NmygplmNH7" role="3K4Cdx">
+                    <node concept="6m21B" id="7NmygplmQ4m" role="3uHU7B">
+                      <ref role="6m21T" node="6ZoYoxDifnI" resolve="direction" />
+                    </node>
+                    <node concept="Rm8GO" id="7NmygplmNHn" role="3uHU7w">
+                      <ref role="1Px2BO" node="6ZoYoxDzfv6" resolve="DependencyDirection" />
+                      <ref role="Rm8GQ" node="6ZoYoxDzfv9" resolve="INCOMING" />
+                    </node>
+                  </node>
+                  <node concept="Xl_RD" id="7NmygplmNHa" role="3K4E3e">
+                    <property role="Xl_RC" value="up" />
+                  </node>
+                  <node concept="Xl_RD" id="7NmygplmNHb" role="3K4GZi">
+                    <property role="Xl_RC" value="down" />
+                  </node>
                 </node>
               </node>
             </node>
-          </node>
-          <node concept="3cpWs6" id="7NmygplmNHd" role="3cqZAp">
-            <node concept="37vLTw" id="7NmygplmNHe" role="3cqZAk">
-              <ref role="3cqZAo" node="7NmygplmNH0" resolve="layout" />
+            <node concept="3cpWs6" id="7NmygplmNHd" role="3cqZAp">
+              <node concept="37vLTw" id="7NmygplmNHe" role="3cqZAk">
+                <ref role="3cqZAo" node="7NmygplmNH0" resolve="layout" />
+              </node>
             </node>
           </node>
         </node>
@@ -642,6 +647,7 @@
         </node>
       </node>
     </node>
+    <node concept="N2Wei" id="7ehlOh0FZmr" role="N2Weq" />
   </node>
   <node concept="6BkB8" id="6ZoYoxDifnP">
     <property role="TrG5h" value="Method Call Graph" />
@@ -745,6 +751,7 @@
         </node>
       </node>
     </node>
+    <node concept="N2Wei" id="7ehlOh0AV99" role="N2Weq" />
   </node>
   <node concept="6BkB9" id="6ZoYoxDifnU">
     <property role="TrG5h" value="Custom Views module dependencies" />
@@ -919,6 +926,7 @@
         </node>
       </node>
     </node>
+    <node concept="N2Wei" id="7ehlOh0AV9a" role="N2Weq" />
   </node>
   <node concept="6BkB9" id="6ZoYoxDkpRH">
     <property role="TrG5h" value="Scripted module preview of Custom Views" />

@@ -141,11 +141,14 @@
         <child id="8059465897462345720" name="documentation" index="6hHpK" />
         <child id="8059465897456545865" name="parameters" index="6BkB1" />
         <child id="8059465897456545866" name="query" index="6BkB2" />
-        <child id="8995527966012566577" name="layout" index="D$YkR" />
+        <child id="8327533136638022878" name="output" index="N2Weq" />
       </concept>
       <concept id="8059465897456545858" name="com.mpsbasics.custom_views.structure.ViewParameter" flags="ng" index="6BkBa">
         <child id="8059465897458784591" name="defaultExpression" index="6JM37" />
         <child id="8059465897458784594" name="type" index="6JM3q" />
+      </concept>
+      <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
+        <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
     </language>
     <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
@@ -238,8 +241,6 @@
   <node concept="6BkB8" id="7NmygplamPS">
     <property role="TrG5h" value="Project Modules Tree Map" />
     <property role="DNeCb" value="true" />
-    <property role="E91_3" value="1000" />
-    <property role="E91_0" value="1000" />
     <node concept="6m21z" id="7NmygplamPT" role="6BkB2">
       <node concept="6m21$" id="7NmygplamPU" role="6m21S">
         <node concept="3clFbS" id="7NmygplamPV" role="2VODD2">
@@ -597,8 +598,12 @@
         </node>
       </node>
     </node>
-    <node concept="DVOX1" id="7NmygplkJ3t" role="D$YkR">
-      <property role="DVOXa" value="5" />
+    <node concept="N2Wei" id="7ehlOh0AV91" role="N2Weq">
+      <property role="E91_3" value="1000" />
+      <property role="E91_0" value="1000" />
+      <node concept="DVOX1" id="7NmygplkJ3t" role="N2Wet">
+        <property role="DVOXa" value="5" />
+      </node>
     </node>
   </node>
   <node concept="6BkB8" id="7Nmygpm7uBX">
@@ -1511,12 +1516,6 @@
         </node>
       </node>
     </node>
-    <node concept="19hVMY" id="7Nmygpm7BwC" role="D$YkR">
-      <property role="19hVMS" value="30" />
-      <property role="19hVMT" value="60" />
-      <property role="19hVMU" value="15" />
-      <property role="19hVMV" value="10" />
-    </node>
     <node concept="6BkBa" id="7Nmygpm7xxp" role="6BkB1">
       <property role="TrG5h" value="module" />
       <node concept="3uibUv" id="7Nmygpm7xxq" role="6JM3q">
@@ -1540,6 +1539,14 @@
       <property role="TrG5h" value="projectModulesOnly" />
       <node concept="10P_77" id="7Nmygpm7$Z9" role="6JM3q" />
       <node concept="3clFbT" id="7Nmygpm7$Za" role="6JM37" />
+    </node>
+    <node concept="N2Wei" id="7ehlOh0AV92" role="N2Weq">
+      <node concept="19hVMY" id="7Nmygpm7BwC" role="N2Wet">
+        <property role="19hVMS" value="30" />
+        <property role="19hVMT" value="60" />
+        <property role="19hVMU" value="15" />
+        <property role="19hVMV" value="10" />
+      </node>
     </node>
   </node>
   <node concept="6BkB8" id="7ehlOh0gHL7">
@@ -1762,8 +1769,10 @@
         </node>
       </node>
     </node>
-    <node concept="DVOXf" id="7ehlOh0gHMp" role="D$YkR">
-      <property role="DVOXn" value="160" />
+    <node concept="N2Wei" id="7ehlOh0AV93" role="N2Weq">
+      <node concept="DVOXf" id="7ehlOh0gHMp" role="N2Wet">
+        <property role="DVOXn" value="160" />
+      </node>
     </node>
   </node>
   <node concept="6BkB8" id="7ehlOh0gHMq">
@@ -2031,8 +2040,10 @@
         </node>
       </node>
     </node>
-    <node concept="DVOXf" id="7ehlOh0gHNS" role="D$YkR">
-      <property role="DVOXn" value="80" />
+    <node concept="N2Wei" id="7ehlOh0AV94" role="N2Weq">
+      <node concept="DVOXf" id="7ehlOh0gHNS" role="N2Wet">
+        <property role="DVOXn" value="80" />
+      </node>
     </node>
   </node>
 </model>
