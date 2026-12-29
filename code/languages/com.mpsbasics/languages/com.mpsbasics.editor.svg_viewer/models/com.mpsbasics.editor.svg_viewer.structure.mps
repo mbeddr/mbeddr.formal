@@ -151,6 +151,11 @@
       <property role="20kJfa" value="styleClass" />
       <ref role="20lvS9" node="ALyYuEe7H2" resolve="SvgStyleClass" />
     </node>
+    <node concept="1TJgyi" id="7NmygpmOkjr" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966038508763" />
+      <property role="TrG5h" value="tooltip" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7JXu42kL_3m">
     <property role="EcuMT" value="8934429454542196950" />
@@ -189,6 +194,11 @@
       <property role="IQ2nx" value="8907189550485122105" />
       <property role="TrG5h" value="strokeWidth" />
       <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7NmygpmOl81" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966038512129" />
+      <property role="TrG5h" value="tooltip" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
   </node>
   <node concept="1TIwiD" id="7JXu42kL_3n">
