@@ -1186,35 +1186,6 @@
           </node>
         </node>
       </node>
-      <node concept="mXAGQ" id="7k4FpArLHcl" role="mXAiC">
-        <property role="TrG5h" value="sysml_lancomp" />
-        <node concept="mXA1B" id="7k4FpArLHcm" role="mXAiC">
-          <node concept="mXAj4" id="7k4FpArLHcn" role="mXvOw">
-            <ref role="mXAj7" node="7k4FpArKOLp" resolve="mpsbasics_base_enablers_lancomp" />
-          </node>
-          <node concept="mXAj4" id="7k4FpArLHco" role="mXvOw">
-            <ref role="mXAj7" node="7k4FpArLGHM" resolve="symo_base_lancomp" />
-          </node>
-        </node>
-        <node concept="mXxR0" id="7k4FpArLHcp" role="mXAiC">
-          <property role="Z2I3b" value="symo.ibd" />
-          <node concept="37shsh" id="7k4FpArLHcq" role="mXxR3">
-            <node concept="1dCxOk" id="7k4FpArLHcF" role="37shsm">
-              <property role="1XweGW" value="d7ce0776-e180-44b6-8b3f-a274ad438311" />
-              <property role="1XxBO9" value="com.symo.sysml.ibd" />
-            </node>
-          </node>
-        </node>
-        <node concept="mXxR0" id="7k4FpArLHcs" role="mXAiC">
-          <property role="Z2I3b" value="symo.hw" />
-          <node concept="37shsh" id="7k4FpArLHct" role="mXxR3">
-            <node concept="1dCxOk" id="7k4FpArLHcJ" role="37shsm">
-              <property role="1XweGW" value="c2f3ae03-6a71-4e2a-88c9-c9e6eb4e20fa" />
-              <property role="1XxBO9" value="com.fasten.symo.hw" />
-            </node>
-          </node>
-        </node>
-      </node>
       <node concept="mXAGQ" id="3MUZSeJsNdQ" role="mXAiC">
         <property role="TrG5h" value="sysmlv2_lancomp" />
         <node concept="mXA1B" id="3MUZSeJsNdR" role="mXAiC">
@@ -1255,6 +1226,24 @@
             <node concept="1dCxOk" id="6ZoYoxAvavT" role="37shsm">
               <property role="1XweGW" value="7f353a5a-1a6d-48d2-973a-bd5757ae6962" />
               <property role="1XxBO9" value="com.symo.sysmlv2.baselan.persistence" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="7ehlOgOHyI7" role="mXAiC">
+          <property role="Z2I3b" value="test.sysmlv2.baselan" />
+          <node concept="37shsh" id="7ehlOgOHyI8" role="mXxR3">
+            <node concept="1dCxOk" id="7ehlOgOHyI9" role="37shsm">
+              <property role="1XweGW" value="d07e7883-9538-4cc4-92a9-e6123c5c7a68" />
+              <property role="1XxBO9" value="test.com.symo.sysmlv2.baselan" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="7ehlOgOHyIW" role="mXAiC">
+          <property role="Z2I3b" value="test.sysmlv2.baselan.importer" />
+          <node concept="37shsh" id="7ehlOgOHyIX" role="mXxR3">
+            <node concept="1dCxOk" id="7ehlOgOHyIY" role="37shsm">
+              <property role="1XweGW" value="81eec215-f2aa-44a8-8fa3-d2de52ab55e8" />
+              <property role="1XxBO9" value="test.com.symo.sysmlv2.baselan.importer" />
             </node>
           </node>
         </node>
