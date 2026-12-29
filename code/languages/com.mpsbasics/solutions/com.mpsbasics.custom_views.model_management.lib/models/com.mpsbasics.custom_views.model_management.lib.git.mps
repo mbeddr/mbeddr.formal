@@ -298,6 +298,8 @@
   <node concept="6BkB8" id="7ehlOgZX20F">
     <property role="TrG5h" value="Git Change Coupling" />
     <property role="DNeCb" value="true" />
+    <property role="E91_3" value="900" />
+    <property role="E91_0" value="700" />
     <node concept="6BkBa" id="7ehlOgZX20G" role="6BkB1">
       <property role="TrG5h" value="days" />
       <node concept="10Oyi0" id="7ehlOgZX20H" role="6JM3q" />
