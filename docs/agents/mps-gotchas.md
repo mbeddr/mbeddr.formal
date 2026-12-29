@@ -10,6 +10,14 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## `SModule.getDeclaredDependencies()` can list the same target more than once (2026-12-29)
+
+A language that both depends on another language and extends it (`<dependency>` plus
+`<extendedLanguage>` in the `.mpl`) gets one `SDependency` entry per relation. Both entries resolve
+to the same `SModule`. Code that turns dependencies into graph edges or other keyed elements must
+deduplicate the targets, for example with a `set<SModule>` per source module. Otherwise it gets
+duplicate keys, such as the custom_views error `Graph element keys must be distinct and non-null`.
+
 ## `parse_java_and_insert` in behavior: `this.prop` needs METHOD mode; no `ParameterReference` (2026-12-29)
 
 - `featureKind: "STATEMENTS"` into a `ConceptBehavior` method body leaves `this` as a BaseLanguage
