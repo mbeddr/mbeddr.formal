@@ -45,6 +45,8 @@
       <concept id="1078308402140" name="jetbrains.mps.lang.editor.structure.CellModel_Custom" flags="sg" stub="8104358048506730068" index="gc7cB">
         <child id="1176795024817" name="cellProvider" index="3YsKMw" />
       </concept>
+      <concept id="1106270549637" name="jetbrains.mps.lang.editor.structure.CellLayout_Horizontal" flags="nn" index="2iRfu4" />
+      <concept id="1106270571710" name="jetbrains.mps.lang.editor.structure.CellLayout_Vertical" flags="nn" index="2iRkQZ" />
       <concept id="1237303669825" name="jetbrains.mps.lang.editor.structure.CellLayout_Indent" flags="nn" index="l2Vlx" />
       <concept id="1237307900041" name="jetbrains.mps.lang.editor.structure.IndentLayoutIndentStyleClassItem" flags="ln" index="lj46D" />
       <concept id="1237375020029" name="jetbrains.mps.lang.editor.structure.IndentLayoutNewLineChildrenStyleClassItem" flags="ln" index="pj6Ft" />
@@ -80,7 +82,10 @@
         <child id="1142887637401" name="renderingCondition" index="pqm2j" />
       </concept>
       <concept id="1073389446423" name="jetbrains.mps.lang.editor.structure.CellModel_Collection" flags="sn" stub="3013115976261988961" index="3EZMnI">
+        <property id="1160590353935" name="usesFolding" index="S$Qs1" />
+        <property id="6240706158490734113" name="collapseByDefault" index="3EXrWe" />
         <child id="1106270802874" name="cellLayout" index="2iSdaV" />
+        <child id="7723470090030138869" name="foldedCellModel" index="AHCbl" />
         <child id="1073389446424" name="childCellModel" index="3EZMnx" />
       </concept>
       <concept id="1073389577006" name="jetbrains.mps.lang.editor.structure.CellModel_Constant" flags="sn" stub="3610246225209162225" index="3F0ifn">
@@ -283,20 +288,39 @@
       <node concept="3F0A7n" id="6ZoYoxDhrvU" role="3EZMnx">
         <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
       </node>
-      <node concept="3F0ifn" id="6ZoYoxDC6YB" role="3EZMnx">
-        <property role="3F0ifm" value="Documentation:" />
-        <node concept="pVoyu" id="6ZoYoxDC6YC" role="3F10Kt">
+      <node concept="3EZMnI" id="7Nmygpmm$D5" role="3EZMnx">
+        <property role="S$Qs1" value="true" />
+        <property role="3EXrWe" value="true" />
+        <node concept="2iRkQZ" id="7Nmygpmm$D6" role="2iSdaV" />
+        <node concept="3F0ifn" id="6ZoYoxDC6YB" role="3EZMnx">
+          <property role="3F0ifm" value="Documentation:" />
+          <node concept="pVoyu" id="6ZoYoxDC6YC" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+        </node>
+        <node concept="pVoyu" id="7Nmygpmm$UZ" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
-      </node>
-      <node concept="3F1sOY" id="6ZoYoxDC6YF" role="3EZMnx">
-        <property role="1$x2rV" value="&lt;add documentation&gt;" />
-        <ref role="1NtTu8" to="dg8j:6ZoYoxDByZS" resolve="documentation" />
-        <node concept="pVoyu" id="6ZoYoxDC6YG" role="3F10Kt">
-          <property role="VOm3f" value="true" />
+        <node concept="3F1sOY" id="6ZoYoxDC6YF" role="3EZMnx">
+          <property role="1$x2rV" value="&lt;add documentation&gt;" />
+          <ref role="1NtTu8" to="dg8j:6ZoYoxDByZS" resolve="documentation" />
+          <ref role="1k5W1q" to="tpen:hshO_Yc" resolve="Comment" />
+          <node concept="pVoyu" id="6ZoYoxDC6YG" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="lj46D" id="6ZoYoxDC6YH" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
         </node>
-        <node concept="lj46D" id="6ZoYoxDC6YH" role="3F10Kt">
-          <property role="VOm3f" value="true" />
+        <node concept="3EZMnI" id="7Nmygpmm$Zx" role="AHCbl">
+          <node concept="2iRfu4" id="7Nmygpmm$Zy" role="2iSdaV" />
+          <node concept="3F0ifn" id="7Nmygpmm$Z$" role="3EZMnx">
+            <property role="3F0ifm" value="Documentation:" />
+          </node>
+          <node concept="3F0ifn" id="7Nmygpmm$ZB" role="3EZMnx">
+            <property role="3F0ifm" value="..." />
+            <ref role="1k5W1q" to="tpen:hshO_Yc" resolve="Comment" />
+          </node>
         </node>
       </node>
       <node concept="3F0ifn" id="6ZoYoxDhrvV" role="3EZMnx">
