@@ -3626,6 +3626,11 @@
             </node>
           </node>
         </node>
+        <node concept="1SiIV0" id="7ehlOh0zvWt" role="3bR37C">
+          <node concept="3bR9La" id="7ehlOh0zvWu" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
       </node>
     </node>
     <node concept="2G$12M" id="2MrvZqtGQDM" role="3989C9">
