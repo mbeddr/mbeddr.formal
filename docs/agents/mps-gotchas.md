@@ -10,6 +10,25 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Parsed Java: imported short names stay unresolved; quick fixes pick the wrong overload (2026-12-29)
+
+- In some models (seen in `com.mpsbasics.custom_views.rt`, which imports JDK, MPS.OpenAPI, MPS.Editor
+  and IntelliJ platform stubs) `parse_java_and_insert` leaves the short names `List`, `SNode`,
+  `SModel`, `SModelReference` and `EditorContext` unresolved, although their stub models are
+  imported. The likely cause is that more than one visible stub model declares the name. Write the
+  fully qualified name in the parsed code (`java.util.List`), which resolves. Or repair the reference
+  afterwards with `mps_mcp_update_node SET REFERENCE classifier` to the stub node, e.g.
+  `6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)/~List`,
+  `8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)/~SNode`,
+  `1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor(MPS.Editor/)/~EditorContext`.
+- `check_root_node_problems autoApplyQuickFixes=true` resolves an `UnknownInstanceMethodCall` one
+  call-chain level per pass, so run it again until no such error is left. It can also bind an
+  overloaded name to the wrong overload, for example the setter `visibleRows(int)` where the getter
+  `visibleRows()` was meant. Read the resolved calls, and fix a wrong one with `SET REFERENCE
+  baseMethodDeclaration`.
+- `parse_java_and_insert` in `replace` mode gives the new node a new id, so references to the replaced
+  node break. Run `mps_mcp_alter_nodes FIX_REFERENCES` on the root afterwards.
+
 ## Parsed Java: `String.format` overload, method references; custom views print as "Preparing view…" (2026-12-29)
 
 - `parse_java_and_insert` binds `String.format("%.1f %s", value, text)` (mixed argument types) to the
