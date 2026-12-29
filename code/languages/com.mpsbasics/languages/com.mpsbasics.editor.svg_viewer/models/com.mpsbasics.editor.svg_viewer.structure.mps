@@ -657,5 +657,69 @@
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
   </node>
+  <node concept="1TIwiD" id="7Nmygplesp7">
+    <property role="EcuMT" value="8995527966011803207" />
+    <property role="TrG5h" value="SvgLayoutTreemap" />
+    <property role="34LRSv" value="tree map layout" />
+    <property role="R4oN_" value="squarified tree map; box areas follow the nodes' tree-map weights" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    <node concept="1TJgyi" id="7Nmygplespa" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803210" />
+      <property role="TrG5h" value="canvasWidth" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7Nmygplespb" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803211" />
+      <property role="TrG5h" value="canvasHeight" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7Nmygplespc" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803212" />
+      <property role="TrG5h" value="padding" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7Nmygplesp8">
+    <property role="EcuMT" value="8995527966011803208" />
+    <property role="TrG5h" value="SvgLayoutScatter" />
+    <property role="34LRSv" value="scatter layout" />
+    <property role="R4oN_" value="places top-level boxes in rows, children scattered inside their parents" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    <node concept="1TJgyi" id="7Nmygplespd" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803213" />
+      <property role="TrG5h" value="canvasWidth" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7Nmygplespe" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803214" />
+      <property role="TrG5h" value="moduleMaxWidth" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7Nmygplespf" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803215" />
+      <property role="TrG5h" value="padding" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7Nmygplesp9">
+    <property role="EcuMT" value="8995527966011803209" />
+    <property role="TrG5h" value="SvgLayoutTree" />
+    <property role="34LRSv" value="tree layout" />
+    <property role="R4oN_" value="ELK tree layout" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    <node concept="1TJgyi" id="7Nmygplespg" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803216" />
+      <property role="TrG5h" value="direction" />
+      <ref role="AX2Wp" node="7IsGrgMQE2J" resolve="SvgLayoutDirection" />
+    </node>
+    <node concept="1TJgyi" id="7Nmygplesph" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803217" />
+      <property role="TrG5h" value="nodeSpacing" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
 </model>
 

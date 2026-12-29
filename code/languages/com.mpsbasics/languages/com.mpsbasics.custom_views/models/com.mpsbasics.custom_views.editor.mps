@@ -27,7 +27,6 @@
     <import index="exr9" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.nodeEditor(MPS.Editor/)" />
     <import index="f4zo" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor.cells(MPS.Editor/)" />
     <import index="s6nb" ref="r:f80142d0-1750-489d-858a-e9fd8b656217(com.mpsbasics.editor.svg_viewer.rt.runtime)" />
-    <import index="9f2s" ref="r:d34a48cc-126b-492b-b8f3-62be06c3aacd(com.mpsbasics.editor.svg_viewer.demolan.editor)" />
     <import index="tpen" ref="r:00000000-0000-4000-0000-011c895902c3(jetbrains.mps.baseLanguage.editor)" />
     <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
     <import index="82uw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.function(JDK/)" />
@@ -949,6 +948,71 @@
           <property role="VOm3f" value="true" />
         </node>
         <node concept="lj46D" id="6ZoYoxDhrw8" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="7Nmygplj0YQ" role="3EZMnx">
+        <property role="3F0ifm" value="Layout:" />
+        <node concept="pVoyu" id="7Nmygplj0YR" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F1sOY" id="7Nmygplj3Dy" role="3EZMnx">
+        <property role="1$x2rV" value="&lt;default layout&gt;" />
+        <ref role="1NtTu8" to="dg8j:7NmygplhmKL" resolve="layout" />
+        <node concept="pVoyu" id="7Nmygplj3Dz" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7Nmygplj3D$" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="7NmygpliXHI">
+    <property role="3GE5qa" value="view_definition" />
+    <ref role="1XX52x" to="dg8j:7Nmygplhl8J" resolve="ViewLayoutFunction" />
+    <node concept="3EZMnI" id="7NmygpliXHJ" role="2wV5jI">
+      <node concept="l2Vlx" id="7NmygpliXHK" role="2iSdaV" />
+      <node concept="3F1sOY" id="7NmygpliXHL" role="3EZMnx">
+        <ref role="1NtTu8" to="tpee:gyVODHa" resolve="body" />
+        <node concept="pVoyu" id="7NmygpliXHM" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7NmygpliXHN" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="7NmygpliZlO">
+    <property role="3GE5qa" value="view_definition" />
+    <ref role="1XX52x" to="dg8j:7Nmygplhl8I" resolve="ViewLayoutQuery" />
+    <node concept="3EZMnI" id="7NmygpliZlP" role="2wV5jI">
+      <node concept="l2Vlx" id="7NmygpliZlQ" role="2iSdaV" />
+      <node concept="3F0ifn" id="7Nmygplj6kf" role="3EZMnx">
+        <property role="3F0ifm" value="layout query (context) -&gt; GraphLayoutBase" />
+      </node>
+      <node concept="3F0ifn" id="7NmygpliZmJ" role="3EZMnx">
+        <property role="3F0ifm" value="{" />
+        <ref role="1k5W1q" to="tpen:hFD5onb" resolve="LeftBrace" />
+      </node>
+      <node concept="3F1sOY" id="7NmygpliZmK" role="3EZMnx">
+        <ref role="1NtTu8" to="dg8j:7Nmygplhl8K" resolve="function" />
+        <node concept="pVoyu" id="7NmygpliZmL" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7NmygpliZmM" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="pVoyu" id="7NmygpliZmN" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="7NmygpliZmO" role="3EZMnx">
+        <property role="3F0ifm" value="}" />
+        <ref role="1k5W1q" to="tpen:hFD5_7H" resolve="RightBrace" />
+        <node concept="pVoyu" id="7NmygpliZmP" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
       </node>

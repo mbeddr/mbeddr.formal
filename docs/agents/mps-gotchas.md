@@ -10,6 +10,24 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## `parse_java_and_insert` in behavior: `this.prop` needs METHOD mode; no `ParameterReference` (2026-12-29)
+
+- `featureKind: "STATEMENTS"` into a `ConceptBehavior` method body leaves `this` as a BaseLanguage
+  `ThisExpression` and `this.prop` as a field access, so you get errors. Parse the whole method with
+  `featureKind: "METHOD"` and `contextNodeRef` = the `ConceptBehavior`. That mode rewrites them to
+  `ThisNodeExpression` and smodel access.
+- BaseLanguage has no `ParameterReference` concept. A reference to a method parameter is a
+  `VariableReference` whose `variableDeclaration` is the `ParameterDeclaration`.
+
+## "Superfluous typecast" on `(double) (a * b)` hides an int overflow (2026-12-29)
+
+`RemoveExcessTypeCast` removes the cast from `(double) (intA * intB)` passed to a `double`
+parameter. That is safe there, because the product was already computed in `int` before the cast.
+Once the cast is gone, the overflow is easy to miss. To get a `double` product, make one operand
+`double`, for example `Math.max(1.0, roots) * Math.max(1, nodes)`. A cast on the first operand,
+`(double) Math.max(1, roots) * …`, is also reported as superfluous, wrongly, but the `double`
+overload of `Math.max` is not.
+
 ## Opening an editor inside a model read action freezes the IDE (2026-12-28)
 
 `NavigationSupport.openNode(project, node, …)` called inside `runReadAction` on the EDT (for

@@ -116,6 +116,7 @@
       </concept>
       <concept id="1068498886292" name="jetbrains.mps.baseLanguage.structure.ParameterDeclaration" flags="ir" index="37vLTG" />
       <concept id="1068498886294" name="jetbrains.mps.baseLanguage.structure.AssignmentExpression" flags="nn" index="37vLTI" />
+      <concept id="1225271177708" name="jetbrains.mps.baseLanguage.structure.StringType" flags="in" index="17QB3L" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
@@ -466,10 +467,8 @@
               </node>
             </node>
             <node concept="2OqwBi" id="53AnhGy6Sfi" role="33vP2m">
-              <node concept="1eOMI4" id="53AnhGy6RCX" role="2Oq$k0">
-                <node concept="Xl_RD" id="53AnhGy6RCW" role="1eOMHV">
-                  <property role="Xl_RC" value="Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim" />
-                </node>
+              <node concept="Xl_RD" id="53AnhGy6RCW" role="2Oq$k0">
+                <property role="Xl_RC" value="Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim" />
               </node>
               <node concept="liA8E" id="53AnhGy6Sfj" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~String.split(java.lang.String)" resolve="split" />
@@ -3520,10 +3519,8 @@
               </node>
             </node>
             <node concept="2OqwBi" id="53AnhGy6Syc" role="33vP2m">
-              <node concept="1eOMI4" id="53AnhGy6RPZ" role="2Oq$k0">
-                <node concept="Xl_RD" id="53AnhGy6RPY" role="1eOMHV">
-                  <property role="Xl_RC" value="Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco" />
-                </node>
+              <node concept="Xl_RD" id="53AnhGy6RPY" role="2Oq$k0">
+                <property role="Xl_RC" value="Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco" />
               </node>
               <node concept="liA8E" id="53AnhGy6Syd" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~String.split(java.lang.String)" resolve="split" />
@@ -7837,9 +7834,7 @@
       <node concept="37vLTG" id="7IsGrgKOVUF" role="3clF46">
         <property role="TrG5h" value="args" />
         <node concept="10Q1$e" id="7IsGrgKOVUH" role="1tU5fm">
-          <node concept="3uibUv" id="7IsGrgKOVUG" role="10Q1$1">
-            <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-          </node>
+          <node concept="17QB3L" id="7NmygplSi89" role="10Q1$1" />
         </node>
       </node>
       <node concept="3clFbS" id="7IsGrgKOVUI" role="3clF47">
@@ -8038,6 +8033,7 @@
                 <ref role="3cqZAo" node="7IsGrgKOVUJ" resolve="graph" />
               </node>
               <node concept="10Nm6u" id="7IsGrgKOVWS" role="37wK5m" />
+              <node concept="10Nm6u" id="7NmygplSdCG" role="37wK5m" />
             </node>
           </node>
         </node>

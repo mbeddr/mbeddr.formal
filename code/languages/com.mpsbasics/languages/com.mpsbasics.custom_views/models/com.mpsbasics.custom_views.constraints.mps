@@ -41,6 +41,7 @@
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
+      <concept id="1225271283259" name="jetbrains.mps.baseLanguage.structure.NPEEqualsExpression" flags="nn" index="17R0WA" />
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
       </concept>
@@ -69,6 +70,7 @@
       <concept id="6702802731807351367" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_CanBeAChild" flags="in" index="9S07l" />
       <concept id="1202989658459" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_parentNode" flags="nn" index="nLn13" />
       <concept id="8966504967485224688" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_contextNode" flags="nn" index="2rP1CM" />
+      <concept id="4303308395523343364" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_link" flags="ng" index="2DA6wF" />
       <concept id="5564765827938091039" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_ReferentSearchScope_Scope" flags="ig" index="3dgokm" />
       <concept id="1163200647017" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_referenceNode" flags="nn" index="3kakTB" />
       <concept id="1159285995602" name="jetbrains.mps.lang.constraints.structure.NodeDefaultSearchScope" flags="ng" index="3EP7_v">
@@ -88,6 +90,16 @@
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
       <concept id="1171407110247" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorOperation" flags="nn" index="2Xjw5R" />
+      <concept id="2644386474301421077" name="jetbrains.mps.lang.smodel.structure.LinkIdRefExpression" flags="nn" index="359W_D">
+        <reference id="2644386474301421078" name="conceptDeclaration" index="359W_E" />
+        <reference id="2644386474301421079" name="linkDeclaration" index="359W_F" />
+      </concept>
+      <concept id="1154546920561" name="jetbrains.mps.lang.smodel.structure.OperationParm_ConceptList" flags="ng" index="3gmYPX">
+        <child id="1154546920563" name="concept" index="3gmYPZ" />
+      </concept>
+      <concept id="1154546950173" name="jetbrains.mps.lang.smodel.structure.ConceptReference" flags="ng" index="3gn64h">
+        <reference id="1154546997487" name="concept" index="3gnhBz" />
+      </concept>
       <concept id="1172008320231" name="jetbrains.mps.lang.smodel.structure.Node_IsNotNullOperation" flags="nn" index="3x8VRR" />
       <concept id="1144100932627" name="jetbrains.mps.lang.smodel.structure.OperationParm_Inclusion" flags="ng" index="1xIGOp" />
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
@@ -150,15 +162,35 @@
             <node concept="2OqwBi" id="6ZoYoxDJDdA" role="2Oq$k0">
               <node concept="nLn13" id="6ZoYoxDJDdB" role="2Oq$k0" />
               <node concept="2Xjw5R" id="6ZoYoxDJDdC" role="2OqNvi">
-                <node concept="1xMEDy" id="6ZoYoxDJDdF" role="1xVPHs">
-                  <node concept="chp4Y" id="6ZoYoxDJDdG" role="ri$Ld">
-                    <ref role="cht4Q" to="dg8j:6ZoYoxDwdBG" resolve="ViewQueryFunction" />
+                <node concept="3gmYPX" id="7NmygpliOO6" role="1xVPHs">
+                  <node concept="3gn64h" id="7NmygpliOO7" role="3gmYPZ">
+                    <ref role="3gnhBz" to="dg8j:6ZoYoxDwdBG" resolve="ViewQueryFunction" />
+                  </node>
+                  <node concept="3gn64h" id="7NmygpliOO8" role="3gmYPZ">
+                    <ref role="3gnhBz" to="dg8j:7Nmygplhl8J" resolve="ViewLayoutFunction" />
                   </node>
                 </node>
                 <node concept="1xIGOp" id="6ZoYoxDJDdH" role="1xVPHs" />
               </node>
             </node>
             <node concept="3x8VRR" id="6ZoYoxDJDdI" role="2OqNvi" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="7NmygpliRuN">
+    <property role="3GE5qa" value="view_definition" />
+    <ref role="1M2myG" to="dg8j:7Nmygplhl8I" resolve="ViewLayoutQuery" />
+    <node concept="9S07l" id="7NmygpliRuO" role="9Vyp8">
+      <node concept="3clFbS" id="7NmygpliRuP" role="2VODD2">
+        <node concept="3cpWs6" id="7NmygpliRuQ" role="3cqZAp">
+          <node concept="17R0WA" id="7NmygpliUT5" role="3cqZAk">
+            <node concept="2DA6wF" id="7NmygpliUT6" role="3uHU7B" />
+            <node concept="359W_D" id="7NmygpliUT7" role="3uHU7w">
+              <ref role="359W_E" to="dg8j:6ZoYoxDhr10" resolve="ViewDefinition" />
+              <ref role="359W_F" to="dg8j:7NmygplhmKL" resolve="layout" />
+            </node>
           </node>
         </node>
       </node>

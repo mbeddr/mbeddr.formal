@@ -247,9 +247,6 @@
         <node concept="3F0A7n" id="7IsGrgMWslu" role="3EZMnx">
           <ref role="1NtTu8" to="g2od:7IsGrgMQKOf" resolve="edgeSpacing" />
         </node>
-        <node concept="3F0ifn" id="7IsGrgMWslv" role="3EZMnx">
-          <property role="3F0ifm" value="]" />
-        </node>
       </node>
     </node>
   </node>
@@ -296,6 +293,136 @@
       <node concept="3F0A7n" id="ALyYuEesBP" role="3EZMnx">
         <ref role="1NtTu8" to="g2od:ALyYuEe7H5" resolve="strokeWidth" />
       </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="7NmygplgcN$">
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1XX52x" to="g2od:7Nmygplesp7" resolve="SvgLayoutTreemap" />
+    <node concept="3EZMnI" id="7NmygplgcN_" role="2wV5jI">
+      <node concept="3EZMnI" id="7NmygplgcNA" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcNB" role="3F10Kt" />
+        <node concept="3F0ifn" id="7NmygplgcNC" role="3EZMnx">
+          <property role="3F0ifm" value="tree map layout" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcND" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcNE" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcNF" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcNG" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcNH" role="3EZMnx">
+          <property role="3F0ifm" value="canvasWidth:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcNI" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplespa" resolve="canvasWidth" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcNJ" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcNK" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcNL" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcNM" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcNN" role="3EZMnx">
+          <property role="3F0ifm" value="canvasHeight:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcNO" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplespb" resolve="canvasHeight" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcNP" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcNQ" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcNR" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcNS" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcNT" role="3EZMnx">
+          <property role="3F0ifm" value="padding:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcNU" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplespc" resolve="padding" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcNV" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="7NmygplgcNW" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="24kQdi" id="7NmygplgcNX">
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1XX52x" to="g2od:7Nmygplesp8" resolve="SvgLayoutScatter" />
+    <node concept="3EZMnI" id="7NmygplgcNY" role="2wV5jI">
+      <node concept="3EZMnI" id="7NmygplgcNZ" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcO0" role="3F10Kt" />
+        <node concept="3F0ifn" id="7NmygplgcO1" role="3EZMnx">
+          <property role="3F0ifm" value="scatter layout" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcO2" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcO3" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcO4" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcO5" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcO6" role="3EZMnx">
+          <property role="3F0ifm" value="canvasWidth:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcO7" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplespd" resolve="canvasWidth" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcO8" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcO9" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcOa" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcOb" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcOc" role="3EZMnx">
+          <property role="3F0ifm" value="moduleMaxWidth:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcOd" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplespe" resolve="moduleMaxWidth" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcOe" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcOf" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcOg" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcOh" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcOi" role="3EZMnx">
+          <property role="3F0ifm" value="padding:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcOj" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplespf" resolve="padding" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcOk" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="7NmygplgcOl" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="24kQdi" id="7NmygplgcOm">
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1XX52x" to="g2od:7Nmygplesp9" resolve="SvgLayoutTree" />
+    <node concept="3EZMnI" id="7NmygplgcOn" role="2wV5jI">
+      <node concept="3EZMnI" id="7NmygplgcOo" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcOp" role="3F10Kt" />
+        <node concept="3F0ifn" id="7NmygplgcOq" role="3EZMnx">
+          <property role="3F0ifm" value="tree layout" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcOr" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcOs" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcOt" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcOu" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcOv" role="3EZMnx">
+          <property role="3F0ifm" value="direction:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcOw" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplespg" resolve="direction" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcOx" role="2iSdaV" />
+      </node>
+      <node concept="3EZMnI" id="7NmygplgcOy" role="3EZMnx">
+        <node concept="VPM3Z" id="7NmygplgcOz" role="3F10Kt" />
+        <node concept="3XFhqQ" id="7NmygplgcO$" role="3EZMnx" />
+        <node concept="3F0ifn" id="7NmygplgcO_" role="3EZMnx">
+          <property role="3F0ifm" value="nodeSpacing:" />
+        </node>
+        <node concept="3F0A7n" id="7NmygplgcOA" role="3EZMnx">
+          <ref role="1NtTu8" to="g2od:7Nmygplesph" resolve="nodeSpacing" />
+        </node>
+        <node concept="2iRfu4" id="7NmygplgcOB" role="2iSdaV" />
+      </node>
+      <node concept="2iRkQZ" id="7NmygplgcOC" role="2iSdaV" />
     </node>
   </node>
 </model>

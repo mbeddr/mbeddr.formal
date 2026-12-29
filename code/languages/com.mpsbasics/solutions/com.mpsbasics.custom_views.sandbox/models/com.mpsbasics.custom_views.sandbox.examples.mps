@@ -25,6 +25,7 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="8dfc" ref="r:5c1bdcec-8d52-4f1a-a319-a97a482d0774(com.mpsbasics.editor.svg_viewer.demolan.structure)" />
     <import index="tpee" ref="r:00000000-0000-4000-0000-011c895902ca(jetbrains.mps.baseLanguage.structure)" />
+    <import index="extx" ref="r:6731df3a-0697-42bd-851e-15c8e9cc608a(com.mpsbasics.editor.svg_viewer.rt.runtime.layout.elk)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -44,6 +45,9 @@
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
         <child id="1197027771414" name="operand" index="2Oq$k0" />
         <child id="1197027833540" name="operation" index="2OqNvi" />
+      </concept>
+      <concept id="1197029447546" name="jetbrains.mps.baseLanguage.structure.FieldReferenceOperation" flags="nn" index="2OwXpG">
+        <reference id="1197029500499" name="fieldDeclaration" index="2Oxat5" />
       </concept>
       <concept id="1083245097125" name="jetbrains.mps.baseLanguage.structure.EnumClass" flags="ig" index="Qs71p">
         <child id="1083245396908" name="enumConstant" index="Qtgdg" />
@@ -180,6 +184,7 @@
         <child id="8059465897462345720" name="documentation" index="6hHpK" />
         <child id="8059465897456545865" name="parameters" index="6BkB1" />
         <child id="8059465897456545866" name="query" index="6BkB2" />
+        <child id="8995527966012566577" name="layout" index="D$YkR" />
       </concept>
       <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
         <property id="8059465897456545868" name="manualRefresh" index="6BkB4" />
@@ -194,6 +199,10 @@
         <reference id="8059465897456545877" name="parameter" index="6BkBt" />
         <child id="8059465897458784588" name="expression" index="6JM34" />
       </concept>
+      <concept id="8995527966012559918" name="com.mpsbasics.custom_views.structure.ViewLayoutQuery" flags="ng" index="D$XGC">
+        <child id="8995527966012559920" name="function" index="D$XGQ" />
+      </concept>
+      <concept id="8995527966012559919" name="com.mpsbasics.custom_views.structure.ViewLayoutFunction" flags="ig" index="D$XGD" />
     </language>
     <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
       <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
@@ -494,6 +503,59 @@
         </node>
         <node concept="3oM_SD" id="6ZoYoxDCk1F" role="1PaTwD">
           <property role="3oM_SC" value="appear." />
+        </node>
+      </node>
+    </node>
+    <node concept="D$XGC" id="7NmygplmIkU" role="D$YkR">
+      <node concept="D$XGD" id="7NmygplmIkV" role="D$XGQ">
+        <node concept="3clFbS" id="7NmygplmNHf" role="2VODD2">
+          <node concept="3cpWs8" id="7NmygplmNH1" role="3cqZAp">
+            <node concept="3cpWsn" id="7NmygplmNH0" role="3cpWs9">
+              <property role="TrG5h" value="layout" />
+              <node concept="3uibUv" id="7NmygplmNH2" role="1tU5fm">
+                <ref role="3uigEE" to="extx:7IsGrgMWYou" resolve="ElkGraphLayoutHierarchical" />
+              </node>
+              <node concept="2ShNRf" id="7NmygplmNHg" role="33vP2m">
+                <node concept="1pGfFk" id="7NmygplmNHi" role="2ShVmc">
+                  <ref role="37wK5l" to="extx:7IsGrgMZblD" resolve="ElkGraphLayoutHierarchical" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbF" id="7NmygplmNH4" role="3cqZAp">
+            <node concept="37vLTI" id="7NmygplmNH5" role="3clFbG">
+              <node concept="2OqwBi" id="7NmygplmNHk" role="37vLTJ">
+                <node concept="37vLTw" id="7NmygplmNHj" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7NmygplmNH0" resolve="layout" />
+                </node>
+                <node concept="2OwXpG" id="7NmygplmNHl" role="2OqNvi">
+                  <ref role="2Oxat5" to="extx:7IsGrgMX3HM" resolve="direction" />
+                </node>
+              </node>
+              <node concept="3K4zz7" id="7NmygplmNHc" role="37vLTx">
+                <node concept="3clFbC" id="7NmygplmNH7" role="3K4Cdx">
+                  <node concept="6m21B" id="7NmygplmQ4m" role="3uHU7B">
+                    <ref role="6m21T" node="6ZoYoxDifnI" resolve="direction" />
+                  </node>
+                  <node concept="Rm8GO" id="7NmygplmNHn" role="3uHU7w">
+                    <ref role="1Px2BO" node="6ZoYoxDzfv6" resolve="DependencyDirection" />
+                    <ref role="Rm8GQ" node="6ZoYoxDzfv9" resolve="INCOMING" />
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="7NmygplmNHa" role="3K4E3e">
+                  <property role="Xl_RC" value="up" />
+                </node>
+                <node concept="Xl_RD" id="7NmygplmNHb" role="3K4GZi">
+                  <property role="Xl_RC" value="down" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3cpWs6" id="7NmygplmNHd" role="3cqZAp">
+            <node concept="37vLTw" id="7NmygplmNHe" role="3cqZAk">
+              <ref role="3cqZAo" node="7NmygplmNH0" resolve="layout" />
+            </node>
+          </node>
         </node>
       </node>
     </node>

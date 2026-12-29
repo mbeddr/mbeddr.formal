@@ -10,6 +10,7 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="tpee" ref="r:00000000-0000-4000-0000-011c895902ca(jetbrains.mps.baseLanguage.structure)" />
     <import index="zqge" ref="r:59e90602-6655-4552-86eb-441a42a9a0e4(jetbrains.mps.lang.text.structure)" />
+    <import index="g2od" ref="r:78bb8cb4-be0c-474b-ab43-9918cf7e596a(com.mpsbasics.editor.svg_viewer.structure)" />
   </imports>
   <registry>
     <language id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources">
@@ -97,6 +98,12 @@
       <property role="IQ2nx" value="8995527966009746189" />
       <property role="TrG5h" value="showDiagram" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyj" id="7NmygplhmKL" role="1TKVEi">
+      <property role="IQ2ns" value="8995527966012566577" />
+      <property role="20kJfa" value="layout" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <ref role="20lvS9" to="g2od:7IsGrgMQFvE" resolve="SvgLayoutBase" />
     </node>
   </node>
   <node concept="1TIwiD" id="6ZoYoxDhr11">
@@ -243,6 +250,26 @@
     <property role="TrG5h" value="IViewInput" />
     <property role="R4oN_" value="A value supplied to a view: a parameter default or an instance binding" />
     <property role="3GE5qa" value="view_definition" />
+  </node>
+  <node concept="1TIwiD" id="7Nmygplhl8I">
+    <property role="EcuMT" value="8995527966012559918" />
+    <property role="TrG5h" value="ViewLayoutQuery" />
+    <property role="34LRSv" value="layout query" />
+    <property role="R4oN_" value="layout computed by a BaseLanguage function returning a GraphLayoutBase" />
+    <ref role="1TJDcQ" to="g2od:7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    <node concept="1TJgyj" id="7Nmygplhl8K" role="1TKVEi">
+      <property role="IQ2ns" value="8995527966012559920" />
+      <property role="20kJfa" value="function" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="7Nmygplhl8J" resolve="ViewLayoutFunction" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7Nmygplhl8J">
+    <property role="EcuMT" value="8995527966012559919" />
+    <property role="TrG5h" value="ViewLayoutFunction" />
+    <property role="R4oN_" value="function returning the GraphLayoutBase of a view" />
+    <ref role="1TJDcQ" to="tpee:gyVMwX8" resolve="ConceptFunction" />
   </node>
 </model>
 
