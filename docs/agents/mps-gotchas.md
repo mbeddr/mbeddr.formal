@@ -10,6 +10,18 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Parsed Java: `String.format` overload, method references; custom views print as "Preparing view…" (2026-12-29)
+
+- `parse_java_and_insert` binds `String.format("%.1f %s", value, text)` (mixed argument types) to the
+  `format(Locale, String, Object...)` overload, so the type check fails. Use string concatenation, or
+  pass the arguments as a typed array or of a single type.
+- An array-constructor method reference (`.toArray(File[]::new)`) stays unresolved after parsing.
+  Write the loop or `toArray(new File[0])` instead.
+- `mps_mcp_print_node` `IMAGE` / `PLAIN TEXT` of a custom_views `ViewDefinition` (or a view use) with
+  the diagram on shows only "Preparing view…": the printer paints a fresh editor and does not wait for
+  the asynchronous query. Look at the diagram in the open editor (`mps_mcp_open_node`), and read the
+  IDE log for exceptions from the query.
+
 ## Parsed JDK type before its model import: "Make reference static" unresolves it (2026-12-29)
 
 `mps_mcp_parse_java_and_insert` of code naming a JDK class whose stub model the target model does not

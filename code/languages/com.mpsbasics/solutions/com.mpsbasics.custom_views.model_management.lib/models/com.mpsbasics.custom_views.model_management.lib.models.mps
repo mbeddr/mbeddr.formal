@@ -8,6 +8,7 @@
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="d65295a5-39df-4441-9b2d-26081bdc4b4f" name="com.mpsbasics.editor.svg_viewer" version="0" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
   </languages>
   <imports>
     <import index="z1c3" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.project(MPS.Core/)" />
@@ -15,6 +16,7 @@
     <import index="2b9v" ref="r:33b390d2-1f19-46a5-842a-0b0b13ed05ef(com.mpsbasics.custom_views.rt)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
+    <import index="pdcq" ref="r:a0b8e94f-cc20-4d8d-baf1-7263c523197b(com.mpsbasics.custom_views.model_management.lib.support)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -42,6 +44,7 @@
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
       <concept id="1070534370425" name="jetbrains.mps.baseLanguage.structure.IntegerType" flags="in" index="10Oyi0" />
+      <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
@@ -66,6 +69,9 @@
       </concept>
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
+      </concept>
+      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT">
+        <property id="1068580123138" name="value" index="3clFbU" />
       </concept>
       <concept id="1068580320020" name="jetbrains.mps.baseLanguage.structure.IntegerConstant" flags="nn" index="3cmrfG">
         <property id="1068580320021" name="value" index="3cmrfH" />
@@ -102,11 +108,25 @@
       <concept id="8059465897460423148" name="com.mpsbasics.custom_views.structure.ViewQueryFunction" flags="ig" index="6m21$" />
       <concept id="8059465897460423149" name="com.mpsbasics.custom_views.structure.ViewExecutionContextParameter" flags="ng" index="6m21_" />
       <concept id="8059465897460423150" name="com.mpsbasics.custom_views.structure.ViewGraphParameter" flags="ng" index="6m21A" />
+      <concept id="8059465897460423151" name="com.mpsbasics.custom_views.structure.ViewArgument" flags="ng" index="6m21B">
+        <reference id="8059465897460423153" name="parameter" index="6m21T" />
+      </concept>
       <concept id="8059465897456545856" name="com.mpsbasics.custom_views.structure.ViewDefinition" flags="ng" index="6BkB8">
         <property id="8995527966009746189" name="showDiagram" index="DNeCb" />
         <child id="8059465897462345720" name="documentation" index="6hHpK" />
+        <child id="8059465897456545865" name="parameters" index="6BkB1" />
         <child id="8059465897456545866" name="query" index="6BkB2" />
         <child id="8995527966012566577" name="layout" index="D$YkR" />
+      </concept>
+      <concept id="8059465897456545858" name="com.mpsbasics.custom_views.structure.ViewParameter" flags="ng" index="6BkBa">
+        <child id="8059465897458784591" name="defaultExpression" index="6JM37" />
+        <child id="8059465897458784594" name="type" index="6JM3q" />
+      </concept>
+    </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="361130699826193249" name="jetbrains.mps.lang.modelapi.structure.ModulePointer" flags="ng" index="1dCxOk">
+        <property id="1863527487546097500" name="moduleId" index="1XweGW" />
+        <property id="1863527487545993577" name="moduleName" index="1XxBO9" />
       </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
@@ -116,6 +136,9 @@
       </concept>
       <concept id="1171315804604" name="jetbrains.mps.lang.smodel.structure.Model_RootsOperation" flags="nn" index="2RRcyG" />
       <concept id="1171323947159" name="jetbrains.mps.lang.smodel.structure.Model_NodesOperation" flags="nn" index="2SmgA7" />
+      <concept id="1678062499342629858" name="jetbrains.mps.lang.smodel.structure.ModuleRefExpression" flags="ng" index="37shsh">
+        <child id="1678062499342629861" name="moduleId" index="37shsm" />
+      </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -140,6 +163,12 @@
       <concept id="8995527966040690756" name="com.mpsbasics.editor.svg_viewer.structure.ISvgCanvasSize" flags="ngI" index="E91_2">
         <property id="8995527966040690758" name="canvasHeight" index="E91_0" />
         <property id="8995527966040690757" name="canvasWidth" index="E91_3" />
+      </concept>
+      <concept id="8907189550537444618" name="com.mpsbasics.editor.svg_viewer.structure.SvgLayoutHierarchical" flags="ng" index="19hVMY">
+        <property id="8907189550537444620" name="nodeSpacing" index="19hVMS" />
+        <property id="8907189550537444621" name="layerSpacing" index="19hVMT" />
+        <property id="8907189550537444622" name="edgeNodeSpacing" index="19hVMU" />
+        <property id="8907189550537444623" name="edgeSpacing" index="19hVMV" />
       </concept>
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
@@ -748,6 +777,264 @@
     </node>
     <node concept="DVOX1" id="7NmygpmQHhx" role="D$YkR">
       <property role="DVOXa" value="5" />
+    </node>
+  </node>
+  <node concept="6BkB8" id="7ehlOgZWZYO">
+    <property role="TrG5h" value="Cross-Model Reference Graph" />
+    <property role="DNeCb" value="true" />
+    <node concept="6BkBa" id="7ehlOgZWZYP" role="6BkB1">
+      <property role="TrG5h" value="module" />
+      <node concept="3uibUv" id="7ehlOgZWZYQ" role="6JM3q">
+        <ref role="3uigEE" to="lui2:~SModuleReference" resolve="SModuleReference" />
+      </node>
+      <node concept="37shsh" id="7ehlOgZWZYR" role="6JM37">
+        <node concept="1dCxOk" id="7ehlOgZWZYS" role="37shsm">
+          <property role="1XxBO9" value="com.mpsbasics.custom_views" />
+          <property role="1XweGW" value="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" />
+        </node>
+      </node>
+    </node>
+    <node concept="6BkBa" id="7ehlOgZWZYT" role="6BkB1">
+      <property role="TrG5h" value="otherModules" />
+      <node concept="10P_77" id="7ehlOgZWZYU" role="6JM3q" />
+      <node concept="3clFbT" id="7ehlOgZWZYV" role="6JM37" />
+    </node>
+    <node concept="6BkBa" id="7ehlOgZWZYW" role="6BkB1">
+      <property role="TrG5h" value="unusedImports" />
+      <node concept="10P_77" id="7ehlOgZWZYX" role="6JM3q" />
+      <node concept="3clFbT" id="7ehlOgZWZYY" role="6JM37">
+        <property role="3clFbU" value="true" />
+      </node>
+    </node>
+    <node concept="6m21z" id="7ehlOgZWZYZ" role="6BkB2">
+      <node concept="6m21$" id="7ehlOgZWZZ0" role="6m21S">
+        <node concept="3clFbS" id="7ehlOgZWZZ1" role="2VODD2">
+          <node concept="3clFbF" id="7ehlOgZWZZ2" role="3cqZAp">
+            <node concept="2YIFZM" id="7ehlOgZWZZ3" role="3clFbG">
+              <ref role="1Pybhc" to="pdcq:7ehlOgZR4kI" resolve="CrossModelReferencesView" />
+              <ref role="37wK5l" to="pdcq:7ehlOgZR4kO" resolve="build" />
+              <node concept="6m21_" id="7ehlOgZWZZ4" role="37wK5m" />
+              <node concept="6m21A" id="7ehlOgZWZZ5" role="37wK5m" />
+              <node concept="6m21B" id="7ehlOgZWZZ6" role="37wK5m">
+                <ref role="6m21T" node="7ehlOgZWZYP" resolve="module" />
+              </node>
+              <node concept="6m21B" id="7ehlOgZWZZ7" role="37wK5m">
+                <ref role="6m21T" node="7ehlOgZWZYT" resolve="otherModules" />
+              </node>
+              <node concept="6m21B" id="7ehlOgZWZZ8" role="37wK5m">
+                <ref role="6m21T" node="7ehlOgZWZYW" resolve="unusedImports" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="7ehlOgZWZZ9" role="6hHpK">
+      <node concept="1PaTwC" id="7ehlOgZWZZa" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOgZWZZc" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZd" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZe" role="1PaTwD">
+          <property role="3oM_SC" value="editable" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZf" role="1PaTwD">
+          <property role="3oM_SC" value="models" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZg" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZh" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZi" role="1PaTwD">
+          <property role="3oM_SC" value="module" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZj" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZk" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZl" role="1PaTwD">
+          <property role="3oM_SC" value="references" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZm" role="1PaTwD">
+          <property role="3oM_SC" value="between" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZn" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZo" role="1PaTwD">
+          <property role="3oM_SC" value="nodes." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOgZWZZp" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOgZWZZr" role="1PaTwD">
+          <property role="3oM_SC" value="Edge" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZs" role="1PaTwD">
+          <property role="3oM_SC" value="width" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZt" role="1PaTwD">
+          <property role="3oM_SC" value="grows" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZu" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZv" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZw" role="1PaTwD">
+          <property role="3oM_SC" value="number" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZx" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZy" role="1PaTwD">
+          <property role="3oM_SC" value="references." />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZz" role="1PaTwD">
+          <property role="3oM_SC" value="A" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZ$" role="1PaTwD">
+          <property role="3oM_SC" value="red" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZ_" role="1PaTwD">
+          <property role="3oM_SC" value="edge" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZA" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZB" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZC" role="1PaTwD">
+          <property role="3oM_SC" value="reference" />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOgZWZZD" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOgZWZZF" role="1PaTwD">
+          <property role="3oM_SC" value="whose" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZG" role="1PaTwD">
+          <property role="3oM_SC" value="target" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZH" role="1PaTwD">
+          <property role="3oM_SC" value="model" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZI" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZJ" role="1PaTwD">
+          <property role="3oM_SC" value="not" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZK" role="1PaTwD">
+          <property role="3oM_SC" value="declared" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZL" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZM" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZN" role="1PaTwD">
+          <property role="3oM_SC" value="model" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZO" role="1PaTwD">
+          <property role="3oM_SC" value="import." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOgZWZZP" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOgZWZZR" role="1PaTwD">
+          <property role="3oM_SC" value="With" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZS" role="1PaTwD">
+          <property role="3oM_SC" value="otherModules," />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZT" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZU" role="1PaTwD">
+          <property role="3oM_SC" value="referenced" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZV" role="1PaTwD">
+          <property role="3oM_SC" value="models" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZW" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZX" role="1PaTwD">
+          <property role="3oM_SC" value="other" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZY" role="1PaTwD">
+          <property role="3oM_SC" value="modules" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZWZZZ" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX000" role="1PaTwD">
+          <property role="3oM_SC" value="shown" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX001" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX002" role="1PaTwD">
+          <property role="3oM_SC" value="grey" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX003" role="1PaTwD">
+          <property role="3oM_SC" value="nodes." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7ehlOgZX004" role="1PaQFQ">
+        <node concept="3oM_SD" id="7ehlOgZX006" role="1PaTwD">
+          <property role="3oM_SC" value="With" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX007" role="1PaTwD">
+          <property role="3oM_SC" value="unusedImports," />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX008" role="1PaTwD">
+          <property role="3oM_SC" value="imports" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX009" role="1PaTwD">
+          <property role="3oM_SC" value="that" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00a" role="1PaTwD">
+          <property role="3oM_SC" value="no" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00b" role="1PaTwD">
+          <property role="3oM_SC" value="reference" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00c" role="1PaTwD">
+          <property role="3oM_SC" value="uses" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00d" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00e" role="1PaTwD">
+          <property role="3oM_SC" value="shown" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00f" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00g" role="1PaTwD">
+          <property role="3oM_SC" value="dashed" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00h" role="1PaTwD">
+          <property role="3oM_SC" value="grey" />
+        </node>
+        <node concept="3oM_SD" id="7ehlOgZX00i" role="1PaTwD">
+          <property role="3oM_SC" value="edges." />
+        </node>
+      </node>
+    </node>
+    <node concept="19hVMY" id="7ehlOgZX00j" role="D$YkR">
+      <property role="19hVMS" value="30" />
+      <property role="19hVMT" value="60" />
+      <property role="19hVMU" value="15" />
+      <property role="19hVMV" value="10" />
     </node>
   </node>
 </model>
