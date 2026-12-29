@@ -231,7 +231,6 @@
   </registry>
   <node concept="6BkB8" id="7NmygplamPS">
     <property role="TrG5h" value="Project Modules Tree Map" />
-    <property role="DNeCb" value="true" />
     <node concept="6m21z" id="7NmygplamPT" role="6BkB2">
       <node concept="6m21$" id="7NmygplamPU" role="6m21S">
         <node concept="3clFbS" id="7NmygplamPV" role="2VODD2">
@@ -396,7 +395,7 @@
                                   </node>
                                 </node>
                                 <node concept="Xl_RD" id="7Nmygplawnh" role="3uHU7w">
-                                  <property role="Xl_RC" value=" (" />
+                                  <property role="Xl_RC" value="\n (" />
                                 </node>
                               </node>
                               <node concept="37vLTw" id="7Nmygplawni" role="3uHU7w">
@@ -471,6 +470,11 @@
           <property role="3oM_SC" value="map." />
         </node>
         <node concept="3oM_SD" id="7NmygplamQb" role="1PaTwD">
+          <property role="3oM_SC" value="" />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7NmygpmprDu" role="1PaQFQ">
+        <node concept="3oM_SD" id="7NmygpmprDt" role="1PaTwD">
           <property role="3oM_SC" value="The" />
         </node>
         <node concept="3oM_SD" id="7NmygplamQc" role="1PaTwD">
@@ -513,6 +517,11 @@
           <property role="3oM_SC" value="times" />
         </node>
         <node concept="3oM_SD" id="7NmygplamQp" role="1PaTwD">
+          <property role="3oM_SC" value="" />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="7NmygpmprEi" role="1PaQFQ">
+        <node concept="3oM_SD" id="7NmygpmprEh" role="1PaTwD">
           <property role="3oM_SC" value="its" />
         </node>
         <node concept="3oM_SD" id="7NmygplamQq" role="1PaTwD">
@@ -542,8 +551,8 @@
       </node>
     </node>
     <node concept="DVOX1" id="7NmygplkJ3t" role="D$YkR">
-      <property role="DVOXc" value="600" />
-      <property role="DVOXd" value="600" />
+      <property role="DVOXc" value="1000" />
+      <property role="DVOXd" value="1000" />
       <property role="DVOXa" value="5" />
     </node>
   </node>
