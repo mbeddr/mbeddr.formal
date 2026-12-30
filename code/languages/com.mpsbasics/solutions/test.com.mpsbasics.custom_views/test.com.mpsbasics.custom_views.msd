@@ -14,6 +14,8 @@
   <dependencies>
     <dependency reexport="false">4e6dce2e-ca2a-461c-8f14-ff22fd05abff(com.mpsbasics.custom_views.rt)</dependency>
     <dependency reexport="false">6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)</dependency>
+    <dependency reexport="false">6e7a3b37-cbf2-4ae5-ac73-9ba530ddca94(com.mpsbasics.editor.svg_viewer.rt)</dependency>
+    <dependency reexport="false">49808fad-9d41-4b96-83fa-9231640f6b2b(JUnit)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
@@ -25,7 +27,9 @@
   </languageVersions>
   <dependencyVersions>
     <module reference="6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)" version="0" />
+    <module reference="49808fad-9d41-4b96-83fa-9231640f6b2b(JUnit)" version="0" />
     <module reference="4e6dce2e-ca2a-461c-8f14-ff22fd05abff(com.mpsbasics.custom_views.rt)" version="0" />
+    <module reference="6e7a3b37-cbf2-4ae5-ac73-9ba530ddca94(com.mpsbasics.editor.svg_viewer.rt)" version="0" />
     <module reference="8f2d6ff3-8fa3-491f-aea4-b60763b8263b(test.com.mpsbasics.custom_views)" version="0" />
   </dependencyVersions>
 </solution>
