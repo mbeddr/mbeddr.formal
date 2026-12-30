@@ -2133,7 +2133,8 @@
         </node>
       </node>
       <node concept="3s$Bmu" id="4bF5GcRgdbx" role="3s_gse">
-        <property role="3s$Bm0" value="drawsPseudostatesAndContainerCompartments" />
+        <property role="3s$Bm0" value="drawsCirclesAndContainerCompartments" />
+        <property role="TrG5h" value="drawsCirclesAndContainerCompartments" />
         <node concept="3cqZAl" id="4bF5GcRgdby" role="3clF45" />
         <node concept="3Tm1VV" id="4bF5GcRgdbz" role="1B3o_S" />
         <node concept="3clFbS" id="4bF5GcRgdfq" role="3clF47">
@@ -2201,7 +2202,7 @@
                 <node concept="liA8E" id="4bF5GcRgdmG" role="2OqNvi">
                   <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                   <node concept="Xl_RD" id="4bF5GcRgdmH" role="37wK5m">
-                    <property role="Xl_RC" value="initial" />
+                    <property role="Xl_RC" value="filledCircle" />
                   </node>
                 </node>
               </node>
@@ -2232,7 +2233,7 @@
               <node concept="liA8E" id="4bF5GcRgdne" role="2OqNvi">
                 <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                 <node concept="Xl_RD" id="4bF5GcRgdnf" role="37wK5m">
-                  <property role="Xl_RC" value="final" />
+                  <property role="Xl_RC" value="ringedCircle" />
                 </node>
               </node>
             </node>
@@ -2297,7 +2298,7 @@
               <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
               <ref role="37wK5l" to="rjhg:~Assert.assertTrue(java.lang.String,boolean)" resolve="assertTrue" />
               <node concept="Xl_RD" id="4bF5GcRgdhu" role="37wK5m">
-                <property role="Xl_RC" value="start pseudostate" />
+                <property role="Xl_RC" value="filled circle drawn" />
               </node>
               <node concept="2OqwBi" id="4bF5GcRgdnu" role="37wK5m">
                 <node concept="37vLTw" id="4bF5GcRgdkg" role="2Oq$k0">
@@ -2306,7 +2307,7 @@
                 <node concept="liA8E" id="4bF5GcRgdnv" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
                   <node concept="Xl_RD" id="4bF5GcRgdnw" role="37wK5m">
-                    <property role="Xl_RC" value="&lt;circle class=\&quot;initial\&quot;" />
+                    <property role="Xl_RC" value="&lt;circle class=\&quot;filledCircle\&quot;" />
                   </node>
                 </node>
               </node>
@@ -2317,7 +2318,7 @@
               <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
               <ref role="37wK5l" to="rjhg:~Assert.assertTrue(java.lang.String,boolean)" resolve="assertTrue" />
               <node concept="Xl_RD" id="4bF5GcRgdh$" role="37wK5m">
-                <property role="Xl_RC" value="final state" />
+                <property role="Xl_RC" value="ringed circle drawn" />
               </node>
               <node concept="2OqwBi" id="4bF5GcRgdnJ" role="37wK5m">
                 <node concept="37vLTw" id="4bF5GcRgdkl" role="2Oq$k0">
@@ -2326,7 +2327,7 @@
                 <node concept="liA8E" id="4bF5GcRgdnK" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
                   <node concept="Xl_RD" id="4bF5GcRgdnL" role="37wK5m">
-                    <property role="Xl_RC" value="&lt;circle class=\&quot;final\&quot;" />
+                    <property role="Xl_RC" value="&lt;circle class=\&quot;ringedCircle\&quot;" />
                   </node>
                 </node>
               </node>
@@ -3125,7 +3126,7 @@
                   <node concept="liA8E" id="4bF5GcRTu8S" role="2OqNvi">
                     <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                     <node concept="Xl_RD" id="4bF5GcRTu8T" role="37wK5m">
-                      <property role="Xl_RC" value="lifeline" />
+                      <property role="Xl_RC" value="headedLine" />
                     </node>
                   </node>
                 </node>
@@ -3171,7 +3172,7 @@
                   <node concept="liA8E" id="4bF5GcRTu9E" role="2OqNvi">
                     <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                     <node concept="Xl_RD" id="4bF5GcRTu9F" role="37wK5m">
-                      <property role="Xl_RC" value="initial" />
+                      <property role="Xl_RC" value="filledCircle" />
                     </node>
                   </node>
                 </node>
@@ -3217,7 +3218,7 @@
                   <node concept="liA8E" id="4bF5GcRTuas" role="2OqNvi">
                     <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                     <node concept="Xl_RD" id="4bF5GcRTuat" role="37wK5m">
-                      <property role="Xl_RC" value="initial" />
+                      <property role="Xl_RC" value="filledCircle" />
                     </node>
                   </node>
                 </node>
@@ -3263,7 +3264,7 @@
                   <node concept="liA8E" id="4bF5GcRTube" role="2OqNvi">
                     <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                     <node concept="Xl_RD" id="4bF5GcRTubf" role="37wK5m">
-                      <property role="Xl_RC" value="initial" />
+                      <property role="Xl_RC" value="filledCircle" />
                     </node>
                   </node>
                 </node>
@@ -3309,7 +3310,7 @@
                   <node concept="liA8E" id="4bF5GcRTuc0" role="2OqNvi">
                     <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                     <node concept="Xl_RD" id="4bF5GcRTuc1" role="37wK5m">
-                      <property role="Xl_RC" value="initial" />
+                      <property role="Xl_RC" value="filledCircle" />
                     </node>
                   </node>
                 </node>
@@ -3778,7 +3779,7 @@
               <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
               <ref role="37wK5l" to="rjhg:~Assert.assertTrue(java.lang.String,boolean)" resolve="assertTrue" />
               <node concept="Xl_RD" id="4bF5GcRTtTE" role="37wK5m">
-                <property role="Xl_RC" value="lifeline drawn" />
+                <property role="Xl_RC" value="headed line drawn" />
               </node>
               <node concept="2OqwBi" id="4bF5GcRTuo0" role="37wK5m">
                 <node concept="37vLTw" id="4bF5GcRTu80" role="2Oq$k0">
@@ -3787,7 +3788,7 @@
                 <node concept="liA8E" id="4bF5GcRTuo1" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
                   <node concept="Xl_RD" id="4bF5GcRTuo2" role="37wK5m">
-                    <property role="Xl_RC" value="&lt;line class=\&quot;lifeline\&quot;" />
+                    <property role="Xl_RC" value="&lt;line class=\&quot;headedLine\&quot;" />
                   </node>
                 </node>
               </node>

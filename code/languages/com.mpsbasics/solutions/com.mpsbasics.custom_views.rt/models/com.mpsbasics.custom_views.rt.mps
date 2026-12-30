@@ -4247,7 +4247,7 @@
               <node concept="22lmx$" id="4bF5GcRgzA4" role="3clFbw">
                 <node concept="2OqwBi" id="4bF5GcRgzBO" role="3uHU7B">
                   <node concept="Xl_RD" id="4bF5GcRgzA6" role="2Oq$k0">
-                    <property role="Xl_RC" value="initial" />
+                    <property role="Xl_RC" value="filledCircle" />
                   </node>
                   <node concept="liA8E" id="4bF5GcRgzBP" role="2OqNvi">
                     <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
@@ -4263,7 +4263,7 @@
                 </node>
                 <node concept="2OqwBi" id="4bF5GcRgzC5" role="3uHU7w">
                   <node concept="Xl_RD" id="4bF5GcRgzA9" role="2Oq$k0">
-                    <property role="Xl_RC" value="final" />
+                    <property role="Xl_RC" value="ringedCircle" />
                   </node>
                   <node concept="liA8E" id="4bF5GcRgzC6" role="2OqNvi">
                     <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />

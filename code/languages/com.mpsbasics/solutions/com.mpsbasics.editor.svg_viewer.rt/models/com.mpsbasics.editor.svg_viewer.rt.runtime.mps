@@ -2700,7 +2700,7 @@
         <node concept="3clFbJ" id="4bF5GcRYFqp" role="3cqZAp">
           <node concept="2OqwBi" id="4bF5GcRYFr5" role="3clFbw">
             <node concept="Xl_RD" id="4bF5GcRYFqr" role="2Oq$k0">
-              <property role="Xl_RC" value="lifeline" />
+              <property role="Xl_RC" value="headedLine" />
             </node>
             <node concept="liA8E" id="4bF5GcRYFr6" role="2OqNvi">
               <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
@@ -2717,7 +2717,7 @@
           <node concept="3clFbS" id="4bF5GcRYFqu" role="3clFbx">
             <node concept="3cpWs6" id="4bF5GcRYFqv" role="3cqZAp">
               <node concept="1rXfSq" id="4bF5GcRYFqw" role="3cqZAk">
-                <ref role="37wK5l" node="4bF5GcRVzMW" resolve="lifelineToSvg" />
+                <ref role="37wK5l" node="4bF5GcRVzMW" resolve="headedLineToSvg" />
                 <node concept="37vLTw" id="4bF5GcRYFqx" role="37wK5m">
                   <ref role="3cqZAo" node="5qYffcVG9Gi" resolve="n" />
                 </node>
@@ -3164,7 +3164,7 @@
           <node concept="22lmx$" id="4bF5GcRiXX_" role="3clFbw">
             <node concept="2OqwBi" id="4bF5GcRiXYr" role="3uHU7B">
               <node concept="Xl_RD" id="4bF5GcRiXXB" role="2Oq$k0">
-                <property role="Xl_RC" value="initial" />
+                <property role="Xl_RC" value="filledCircle" />
               </node>
               <node concept="liA8E" id="4bF5GcRiXYs" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
@@ -3180,7 +3180,7 @@
             </node>
             <node concept="2OqwBi" id="4bF5GcRiXYG" role="3uHU7w">
               <node concept="Xl_RD" id="4bF5GcRiXXE" role="2Oq$k0">
-                <property role="Xl_RC" value="final" />
+                <property role="Xl_RC" value="ringedCircle" />
               </node>
               <node concept="liA8E" id="4bF5GcRiXYH" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
@@ -3198,7 +3198,7 @@
           <node concept="3clFbS" id="4bF5GcRiXXH" role="3clFbx">
             <node concept="3cpWs6" id="4bF5GcRiXXI" role="3cqZAp">
               <node concept="1rXfSq" id="4bF5GcRiXXJ" role="3cqZAk">
-                <ref role="37wK5l" node="4bF5GcRgOca" resolve="pseudostateToSvg" />
+                <ref role="37wK5l" node="4bF5GcRgOca" resolve="circleToSvg" />
                 <node concept="37vLTw" id="4bF5GcRiXXK" role="37wK5m">
                   <ref role="3cqZAo" node="5qYffcVG9Gi" resolve="n" />
                 </node>
@@ -11304,7 +11304,7 @@
       </node>
     </node>
     <node concept="2YIFZL" id="4bF5GcRgOca" role="jymVt">
-      <property role="TrG5h" value="pseudostateToSvg" />
+      <property role="TrG5h" value="circleToSvg" />
       <node concept="37vLTG" id="4bF5GcRgOcb" role="3clF46">
         <property role="TrG5h" value="n" />
         <node concept="3uibUv" id="4bF5GcRgOcc" role="1tU5fm">
@@ -11425,7 +11425,7 @@
         <node concept="3clFbJ" id="4bF5GcRgOcM" role="3cqZAp">
           <node concept="2OqwBi" id="4bF5GcRgOhS" role="3clFbw">
             <node concept="Xl_RD" id="4bF5GcRgOcO" role="2Oq$k0">
-              <property role="Xl_RC" value="initial" />
+              <property role="Xl_RC" value="filledCircle" />
             </node>
             <node concept="liA8E" id="4bF5GcRgOhT" role="2OqNvi">
               <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
@@ -11459,7 +11459,7 @@
                                       <node concept="liA8E" id="4bF5GcRgOn7" role="2OqNvi">
                                         <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
                                         <node concept="Xl_RD" id="4bF5GcRgOn8" role="37wK5m">
-                                          <property role="Xl_RC" value="&lt;circle class=\&quot;final\&quot; cx=\&quot;" />
+                                          <property role="Xl_RC" value="&lt;circle class=\&quot;ringedCircle\&quot; cx=\&quot;" />
                                         </node>
                                       </node>
                                     </node>
@@ -11635,7 +11635,7 @@
                                 <node concept="liA8E" id="4bF5GcRgOpv" role="2OqNvi">
                                   <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
                                   <node concept="Xl_RD" id="4bF5GcRgOpw" role="37wK5m">
-                                    <property role="Xl_RC" value="&lt;circle class=\&quot;initial\&quot; cx=\&quot;" />
+                                    <property role="Xl_RC" value="&lt;circle class=\&quot;filledCircle\&quot; cx=\&quot;" />
                                   </node>
                                 </node>
                               </node>
@@ -11715,7 +11715,7 @@
       </node>
     </node>
     <node concept="2YIFZL" id="4bF5GcRVzMW" role="jymVt">
-      <property role="TrG5h" value="lifelineToSvg" />
+      <property role="TrG5h" value="headedLineToSvg" />
       <node concept="37vLTG" id="4bF5GcRVzMX" role="3clF46">
         <property role="TrG5h" value="n" />
         <node concept="3uibUv" id="4bF5GcRVzMY" role="1tU5fm">
@@ -11768,7 +11768,7 @@
               <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
               <ref role="37wK5l" to="wyt6:~Math.min(double,double)" resolve="min" />
               <node concept="37vLTw" id="4bF5GcRVzUQ" role="37wK5m">
-                <ref role="3cqZAo" node="4bF5GcRVzPO" resolve="LIFELINE_HEADER" />
+                <ref role="3cqZAo" node="4bF5GcRVzPO" resolve="HEADED_LINE_HEADER" />
               </node>
               <node concept="2OqwBi" id="4bF5GcRV$0h" role="37wK5m">
                 <node concept="37vLTw" id="4bF5GcRV$0g" role="2Oq$k0">
@@ -11823,7 +11823,7 @@
                                 <node concept="liA8E" id="4bF5GcRV$1H" role="2OqNvi">
                                   <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
                                   <node concept="Xl_RD" id="4bF5GcRV$1I" role="37wK5m">
-                                    <property role="Xl_RC" value="&lt;line class=\&quot;lifeline\&quot; x1=\&quot;" />
+                                    <property role="Xl_RC" value="&lt;line class=\&quot;headedLine\&quot; x1=\&quot;" />
                                   </node>
                                 </node>
                               </node>
@@ -12421,7 +12421,7 @@
       </node>
     </node>
     <node concept="Wx3nA" id="4bF5GcRVzPO" role="jymVt">
-      <property role="TrG5h" value="LIFELINE_HEADER" />
+      <property role="TrG5h" value="HEADED_LINE_HEADER" />
       <property role="3TUv4t" value="true" />
       <node concept="10P55v" id="4bF5GcRVzPP" role="1tU5fm" />
       <node concept="3cmrfG" id="4bF5GcRVzPQ" role="33vP2m">
@@ -12460,7 +12460,7 @@
             <property role="3oM_SC" value="a" />
           </node>
           <node concept="3oM_SD" id="4bF5GcRVzQp" role="1PaTwD">
-            <property role="3oM_SC" value="lifeline" />
+            <property role="3oM_SC" value="headedLine" />
           </node>
           <node concept="3oM_SD" id="4bF5GcRVzQq" role="1PaTwD">
             <property role="3oM_SC" value="node." />
@@ -18510,7 +18510,7 @@
                                   <node concept="3K4zz7" id="4bF5GcS0v0_" role="1eOMHV">
                                     <node concept="2OqwBi" id="4bF5GcS0v0Y" role="3K4Cdx">
                                       <node concept="Xl_RD" id="4bF5GcS0v0x" role="2Oq$k0">
-                                        <property role="Xl_RC" value="lifeline" />
+                                        <property role="Xl_RC" value="headedLine" />
                                       </node>
                                       <node concept="liA8E" id="4bF5GcS0v0Z" role="2OqNvi">
                                         <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
@@ -18526,7 +18526,7 @@
                                     </node>
                                     <node concept="10M0yZ" id="4bF5GcS0v13" role="3K4E3e">
                                       <ref role="1PxDUh" node="7JXu42ki_zC" resolve="SvgWriter" />
-                                      <ref role="3cqZAo" node="4bF5GcRVzPO" resolve="LIFELINE_HEADER" />
+                                      <ref role="3cqZAo" node="4bF5GcRVzPO" resolve="HEADED_LINE_HEADER" />
                                     </node>
                                     <node concept="2OqwBi" id="4bF5GcS0v17" role="3K4GZi">
                                       <node concept="37vLTw" id="4bF5GcS0v16" role="2Oq$k0">
@@ -25202,7 +25202,7 @@
             <node concept="22lmx$" id="4bF5GcRTFEB" role="3uHU7B">
               <node concept="2OqwBi" id="4bF5GcRTFRQ" role="3uHU7B">
                 <node concept="Xl_RD" id="4bF5GcRTFED" role="2Oq$k0">
-                  <property role="Xl_RC" value="initial" />
+                  <property role="Xl_RC" value="filledCircle" />
                 </node>
                 <node concept="liA8E" id="4bF5GcRTFRR" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
@@ -25218,7 +25218,7 @@
               </node>
               <node concept="2OqwBi" id="4bF5GcRTFS7" role="3uHU7w">
                 <node concept="Xl_RD" id="4bF5GcRTFEG" role="2Oq$k0">
-                  <property role="Xl_RC" value="final" />
+                  <property role="Xl_RC" value="ringedCircle" />
                 </node>
                 <node concept="liA8E" id="4bF5GcRTFS8" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
