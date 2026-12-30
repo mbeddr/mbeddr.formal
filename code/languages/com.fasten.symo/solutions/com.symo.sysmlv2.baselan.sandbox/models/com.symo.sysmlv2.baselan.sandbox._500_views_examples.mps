@@ -44,6 +44,10 @@
       <concept id="8930763252717678421" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeUsage" flags="ng" index="8EhU9" />
       <concept id="8930763252717678368" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinition" flags="ng" index="8EhVW" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="4544097993703497188" name="com.symo.sysmlv2.baselan.structure.SysMLv2MessageUsage" flags="ng" index="2cjfNC">
+        <child id="7743382020003444941" name="messageEvents" index="2H1rKA" />
+      </concept>
+      <concept id="4544097993703497189" name="com.symo.sysmlv2.baselan.structure.SysMLv2EventOccurrenceUsage" flags="ng" index="2cjfND" />
       <concept id="1962132711185017313" name="com.symo.sysmlv2.baselan.structure.SysMLv2QualifiedUsageRef" flags="ng" index="fooMJ">
         <child id="1962132711185017315" name="qualifiedName" index="fooMH" />
       </concept>
@@ -68,6 +72,9 @@
       </concept>
       <concept id="1849796887958137884" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ValuedUsage" flags="ngI" index="kXu1$">
         <child id="7270937307996101804" name="value" index="7Qp9p" />
+      </concept>
+      <concept id="4690398249177261840" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainOccurrenceDefinition" flags="ng" index="oh8db">
+        <child id="4690398249177261842" name="content" index="oh8d9" />
       </concept>
       <concept id="513536879153478586" name="com.symo.sysmlv2.baselan.structure.SysMLv2PayloadFeature" flags="ng" index="q8gyC" />
       <concept id="513536879153478585" name="com.symo.sysmlv2.baselan.structure.SysMLv2SuccessionFlowUsage" flags="ng" index="q8gyF" />
@@ -96,6 +103,7 @@
       </concept>
       <concept id="7743382020098053596" name="com.symo.sysmlv2.baselan.structure.SysMLv2EmptySourceEnd" flags="ng" index="2Bol4R" />
       <concept id="513536879213106823" name="com.symo.sysmlv2.baselan.structure.SysMLv2InterfaceEnd" flags="ng" index="BFMml" />
+      <concept id="7743382020003444899" name="com.symo.sysmlv2.baselan.structure.SysMLv2MessageEvent" flags="ng" index="2H1rL8" />
       <concept id="229037784138182259" name="com.symo.sysmlv2.baselan.structure.SysMLv2SequenceExpression" flags="ng" index="2KBPFl">
         <child id="229037784138182262" name="elements" index="2KBPFg" />
       </concept>
@@ -175,6 +183,7 @@
         <child id="7243625513291015290" name="succession" index="31b6dW" />
         <child id="6939350625132162854" name="transitionFeatures" index="3QFEA6" />
       </concept>
+      <concept id="9009971474207081768" name="com.symo.sysmlv2.baselan.structure.SysMLv2SuccessionUsage" flags="ng" index="3pztLT" />
       <concept id="8400219580061960445" name="com.symo.sysmlv2.baselan.structure.SysMLv2WhileLoopUsage" flags="ng" index="3sj5Je">
         <child id="8400219580061960450" name="condition" index="3sj5CL" />
       </concept>
@@ -190,7 +199,9 @@
       <concept id="9009971474163998584" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExitActionMember" flags="ng" index="3sYOoD" />
       <concept id="8400219580107005962" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExhibitStateUsage" flags="ng" index="3v7bcT" />
       <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU" />
-      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz" />
+      <concept id="7140692429574298125" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemUsage" flags="ng" index="3w00Zz">
+        <child id="8930763252716192330" name="content" index="8GFem" />
+      </concept>
       <concept id="7140692429574298123" name="com.symo.sysmlv2.baselan.structure.SysMLv2ItemDefinition" flags="ng" index="3w00Z_">
         <child id="7140692429574298128" name="content" index="3w00ZY" />
       </concept>
@@ -2489,6 +2500,473 @@
       <ref role="6BkBt" to="ilfp:4bF5GcRNheN" resolve="depth" />
       <node concept="3cmrfG" id="4bF5GcRNhrd" role="6JM34">
         <property role="3cmrfH" value="1" />
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="4bF5GcS8oNH">
+    <property role="TrG5h" value="SequenceExample" />
+    <node concept="3Z9vzX" id="4bF5GcS8oNI" role="2h0jOs">
+      <property role="TrG5h" value="SequenceExample" />
+      <node concept="3w00Z_" id="4bF5GcS8oNJ" role="3Z9vGx">
+        <property role="TrG5h" value="MissionRequest" />
+      </node>
+      <node concept="3w00Z_" id="4bF5GcS8oNK" role="3Z9vGx">
+        <property role="TrG5h" value="Route" />
+      </node>
+      <node concept="3w00Z_" id="4bF5GcS8oNL" role="3Z9vGx">
+        <property role="TrG5h" value="Acknowledgement" />
+      </node>
+      <node concept="3w00Z_" id="4bF5GcS8oNM" role="3Z9vGx">
+        <property role="TrG5h" value="StatusReport" />
+      </node>
+      <node concept="3w00Z_" id="4bF5GcS8oNN" role="3Z9vGx">
+        <property role="TrG5h" value="Confirmation" />
+      </node>
+      <node concept="3ZUotO" id="4bF5GcS8oNO" role="3Z9vGx">
+        <property role="TrG5h" value="Operator" />
+      </node>
+      <node concept="3ZUotO" id="4bF5GcS8oNP" role="3Z9vGx">
+        <property role="TrG5h" value="GroundStation" />
+      </node>
+      <node concept="3ZUotO" id="4bF5GcS8oNQ" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+      </node>
+      <node concept="3ZUotO" id="4bF5GcS8oNR" role="3Z9vGx">
+        <property role="TrG5h" value="Recipient" />
+      </node>
+      <node concept="oh8db" id="4bF5GcS8oNS" role="3Z9vGx">
+        <property role="TrG5h" value="DeliveryInteraction" />
+        <node concept="8GF0z" id="4bF5GcS8oNT" role="oh8d9">
+          <property role="TrG5h" value="operator" />
+          <node concept="35c6Ng" id="4bF5GcS8oNU" role="SPUDp">
+            <node concept="AsIwX" id="4bF5GcS8oNW" role="2_tBl3">
+              <node concept="AsIwU" id="4bF5GcS8oRo" role="AsIwY">
+                <ref role="AsIwW" node="4bF5GcS8oNO" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oNX" role="8GFem">
+            <property role="TrG5h" value="requestSent" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oNY" role="8GFem">
+            <property role="TrG5h" value="confirmationReceived" />
+            <property role="1W9pzm" value="true" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4bF5GcS8oNZ" role="oh8d9">
+          <property role="TrG5h" value="groundStation" />
+          <node concept="35c6Ng" id="4bF5GcS8oO0" role="SPUDp">
+            <node concept="AsIwX" id="4bF5GcS8oO2" role="2_tBl3">
+              <node concept="AsIwU" id="4bF5GcS8oRp" role="AsIwY">
+                <ref role="AsIwW" node="4bF5GcS8oNP" resolve="GroundStation" />
+              </node>
+            </node>
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oO3" role="8GFem">
+            <property role="TrG5h" value="requestReceived" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oO4" role="8GFem">
+            <property role="TrG5h" value="planningStarted" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oO5" role="8GFem">
+            <property role="TrG5h" value="planningDone" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oO6" role="8GFem">
+            <property role="TrG5h" value="routeSent" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oO7" role="8GFem">
+            <property role="TrG5h" value="ackReceived" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oO8" role="8GFem">
+            <property role="TrG5h" value="departureReported" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oO9" role="8GFem">
+            <property role="TrG5h" value="approachReported" />
+            <property role="1W9pzm" value="true" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4bF5GcS8oOa" role="oh8d9">
+          <property role="TrG5h" value="drone" />
+          <node concept="35c6Ng" id="4bF5GcS8oOb" role="SPUDp">
+            <node concept="AsIwX" id="4bF5GcS8oOd" role="2_tBl3">
+              <node concept="AsIwU" id="4bF5GcS8oRG" role="AsIwY">
+                <ref role="AsIwW" node="4bF5GcS8oNQ" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oOe" role="8GFem">
+            <property role="TrG5h" value="routeReceived" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oOf" role="8GFem">
+            <property role="TrG5h" value="ackSent" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oOg" role="8GFem">
+            <property role="TrG5h" value="departureSent" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oOh" role="8GFem">
+            <property role="TrG5h" value="approachSent" />
+            <property role="1W9pzm" value="true" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oOi" role="8GFem">
+            <property role="TrG5h" value="parcelDropped" />
+            <property role="1W9pzm" value="true" />
+          </node>
+        </node>
+        <node concept="8GF0z" id="4bF5GcS8oOj" role="oh8d9">
+          <property role="TrG5h" value="recipient" />
+          <node concept="35c6Ng" id="4bF5GcS8oOk" role="SPUDp">
+            <node concept="AsIwX" id="4bF5GcS8oOm" role="2_tBl3">
+              <node concept="AsIwU" id="4bF5GcS8oRq" role="AsIwY">
+                <ref role="AsIwW" node="4bF5GcS8oNR" resolve="Recipient" />
+              </node>
+            </node>
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oOn" role="8GFem">
+            <property role="TrG5h" value="parcelReceived" />
+          </node>
+          <node concept="2cjfND" id="4bF5GcS8oOo" role="8GFem">
+            <property role="TrG5h" value="confirmationSent" />
+            <property role="1W9pzm" value="true" />
+          </node>
+        </node>
+        <node concept="2cjfNC" id="4bF5GcS8oOs" role="oh8d9">
+          <property role="TrG5h" value="missionRequest" />
+          <node concept="q8gyC" id="4bF5GcS8oOp" role="2hSLRG">
+            <node concept="35c6Ng" id="4bF5GcS8oOq" role="SPUDp">
+              <node concept="AsIwX" id="4bF5GcS8oOr" role="2_tBl3">
+                <node concept="AsIwU" id="4bF5GcS8oRr" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNJ" resolve="MissionRequest" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oOF" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oOG" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oOH" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRH" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNT" resolve="operator" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oOI" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRI" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNX" resolve="requestSent" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oOJ" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oOK" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oOL" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRs" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNZ" resolve="groundStation" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oOM" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRJ" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oO3" resolve="requestReceived" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNC" id="4bF5GcS8oOQ" role="oh8d9">
+          <property role="TrG5h" value="planRoute" />
+          <node concept="q8gyC" id="4bF5GcS8oON" role="2hSLRG">
+            <node concept="35c6Ng" id="4bF5GcS8oOO" role="SPUDp">
+              <node concept="AsIwX" id="4bF5GcS8oOP" role="2_tBl3">
+                <node concept="AsIwU" id="4bF5GcS8oRt" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNK" resolve="Route" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oP5" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oP6" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oP7" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRu" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNZ" resolve="groundStation" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oP8" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRK" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oO4" resolve="planningStarted" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oP9" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oPa" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oPb" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRv" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNZ" resolve="groundStation" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oPc" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRL" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oO5" resolve="planningDone" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNC" id="4bF5GcS8oPg" role="oh8d9">
+          <property role="TrG5h" value="deliveryConfirmation" />
+          <node concept="q8gyC" id="4bF5GcS8oPd" role="2hSLRG">
+            <node concept="35c6Ng" id="4bF5GcS8oPe" role="SPUDp">
+              <node concept="AsIwX" id="4bF5GcS8oPf" role="2_tBl3">
+                <node concept="AsIwU" id="4bF5GcS8oRw" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNN" resolve="Confirmation" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oPv" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oPw" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oPx" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRx" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOj" resolve="recipient" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oPy" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRM" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOo" resolve="confirmationSent" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oPz" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oP$" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oP_" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRN" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNT" resolve="operator" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oPA" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRO" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNY" resolve="confirmationReceived" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNC" id="4bF5GcS8oPE" role="oh8d9">
+          <property role="TrG5h" value="uploadRoute" />
+          <node concept="q8gyC" id="4bF5GcS8oPB" role="2hSLRG">
+            <node concept="35c6Ng" id="4bF5GcS8oPC" role="SPUDp">
+              <node concept="AsIwX" id="4bF5GcS8oPD" role="2_tBl3">
+                <node concept="AsIwU" id="4bF5GcS8oRy" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNK" resolve="Route" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oPT" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oPU" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oPV" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRz" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNZ" resolve="groundStation" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oPW" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRP" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oO6" resolve="routeSent" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oPX" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oPY" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oPZ" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oR$" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOa" resolve="drone" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oQ0" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRQ" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOe" resolve="routeReceived" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNC" id="4bF5GcS8oQ4" role="oh8d9">
+          <property role="TrG5h" value="ack" />
+          <node concept="q8gyC" id="4bF5GcS8oQ1" role="2hSLRG">
+            <node concept="35c6Ng" id="4bF5GcS8oQ2" role="SPUDp">
+              <node concept="AsIwX" id="4bF5GcS8oQ3" role="2_tBl3">
+                <node concept="AsIwU" id="4bF5GcS8oR_" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNL" resolve="Acknowledgement" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oQj" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oQk" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oQl" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRA" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOa" resolve="drone" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oQm" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRR" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOf" resolve="ackSent" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oQn" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oQo" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oQp" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRB" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNZ" resolve="groundStation" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oQq" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRS" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oO7" resolve="ackReceived" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNC" id="4bF5GcS8oQu" role="oh8d9">
+          <property role="TrG5h" value="statusUpdate1" />
+          <node concept="q8gyC" id="4bF5GcS8oQr" role="2hSLRG">
+            <node concept="35c6Ng" id="4bF5GcS8oQs" role="SPUDp">
+              <node concept="AsIwX" id="4bF5GcS8oQt" role="2_tBl3">
+                <node concept="AsIwU" id="4bF5GcS8oRT" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNM" resolve="StatusReport" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oQH" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oQI" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oQJ" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRC" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOa" resolve="drone" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oQK" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRU" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOg" resolve="departureSent" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oQL" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oQM" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oQN" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRD" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNZ" resolve="groundStation" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oQO" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRV" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oO8" resolve="departureReported" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2cjfNC" id="4bF5GcS8oQS" role="oh8d9">
+          <property role="TrG5h" value="statusUpdate2" />
+          <node concept="q8gyC" id="4bF5GcS8oQP" role="2hSLRG">
+            <node concept="35c6Ng" id="4bF5GcS8oQQ" role="SPUDp">
+              <node concept="AsIwX" id="4bF5GcS8oQR" role="2_tBl3">
+                <node concept="AsIwU" id="4bF5GcS8oRW" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNM" resolve="StatusReport" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oR7" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oR8" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oR9" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRE" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOa" resolve="drone" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oRa" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRX" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOh" resolve="approachSent" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2H1rL8" id="4bF5GcS8oRb" role="2H1rKA">
+            <node concept="2xFi1x" id="4bF5GcS8oRc" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oRd" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRF" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oNZ" resolve="groundStation" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oRe" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oRY" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oO9" resolve="approachReported" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3pztLT" id="4bF5GcS8oRn" role="oh8d9">
+          <node concept="2uUmlD" id="4bF5GcS8oRf" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="2xFi1x" id="4bF5GcS8oRg" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oRh" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oS0" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOa" resolve="drone" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oRi" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oS1" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOi" resolve="parcelDropped" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2uUmlD" id="4bF5GcS8oRj" role="2uUmly">
+            <property role="2uUgYw" value="true" />
+            <node concept="2xFi1x" id="4bF5GcS8oRk" role="3fR_Pr">
+              <node concept="AsIwX" id="4bF5GcS8oRl" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oS2" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOj" resolve="recipient" />
+                </node>
+              </node>
+              <node concept="AsIwX" id="4bF5GcS8oRm" role="2xFi1w">
+                <node concept="AsIwU" id="4bF5GcS8oS3" role="AsIwY">
+                  <ref role="AsIwW" node="4bF5GcS8oOn" resolve="parcelReceived" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="4bF5GcS8SmN">
+    <property role="TrG5h" value="Delivery interaction" />
+    <property role="3GE5qa" value="sequence" />
+    <ref role="6BkB6" to="ilfp:4bF5GcS8Sgz" resolve="Sequence View" />
+    <node concept="6BkBb" id="4bF5GcS8SmO" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcS8Sg$" resolve="root" />
+      <node concept="2tJFMh" id="4bF5GcS8SmP" role="6JM34">
+        <node concept="ZC_QK" id="4bF5GcS8SmQ" role="2tJFKM">
+          <ref role="2aWVGs" node="4bF5GcS8oNH" resolve="SequenceExample" />
+          <node concept="ZC_QK" id="4bF5GcS8SmR" role="2aWVGa">
+            <ref role="2aWVGs" node="4bF5GcS8oNI" resolve="SequenceExample" />
+            <node concept="ZC_QK" id="4bF5GcS8SmS" role="2aWVGa">
+              <ref role="2aWVGs" node="4bF5GcS8oNS" resolve="DeliveryInteraction" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
   </node>
