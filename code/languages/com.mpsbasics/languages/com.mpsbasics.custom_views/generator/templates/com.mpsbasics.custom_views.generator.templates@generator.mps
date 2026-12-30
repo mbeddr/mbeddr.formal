@@ -471,20 +471,6 @@
       <node concept="3Tm1VV" id="6ZoYoxDqvoH" role="1B3o_S" />
       <node concept="3uibUv" id="6ZoYoxDqvoI" role="3clF45">
         <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
-        <node concept="29HgVG" id="6ZoYoxDu4ka" role="lGtFl">
-          <node concept="3NFfHV" id="6ZoYoxDu4kb" role="3NFExx">
-            <node concept="3clFbS" id="6ZoYoxDu4kg" role="2VODD2">
-              <node concept="3cpWs6" id="6ZoYoxDu4kd" role="3cqZAp">
-                <node concept="2OqwBi" id="6ZoYoxDJGIQ" role="3cqZAk">
-                  <node concept="30H73N" id="6ZoYoxDJGIR" role="2Oq$k0" />
-                  <node concept="3zqWPK" id="6ZoYoxDJGIS" role="2OqNvi">
-                    <ref role="37wK5l" to="7egx:6ZoYoxDIiPS" resolve="valueType" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
       </node>
       <node concept="1WS0z7" id="6ZoYoxDqvNe" role="lGtFl">
         <node concept="3JmXsc" id="6ZoYoxDqvNf" role="3Jn$fo">
