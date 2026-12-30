@@ -22,7 +22,8 @@ Diagram notation (the `diagram` package of the sandbox has the example `Edge End
 
 - Edge ends: `sourceEnd(ViewEdgeEnd)` and `targetEnd(ViewEdgeEnd)` choose `NONE`, `ARROW`, `OPEN_ARROW`, `TRIANGLE`, `DIAMOND`, `HOLLOW_DIAMOND`, `CIRCLE` or `TRIANGLE_COLON` (hollow triangle with two dots, SysML feature typing) for each end independently. The default is an `ARROW` at the target; `arrowAtSource()` moves it to the source.
 - End labels: `sourceLabel(String)` and `targetLabel(String)` draw a text beside the line next to that end, in addition to the middle `label`. They are placed after layout, so they may cross other edges in dense diagrams.
-- Compartments: `ViewNodeSpec.compartment(title, lines)` adds a section below the header, separated by a divider; the title may be null and empty compartments are not drawn. Container nodes (parents of other nodes) ignore compartments. Tree-map layout sizes nodes by weight, so compartments may not fit there.
+- Compartments: `ViewNodeSpec.compartment(title, lines)` adds a section below the header, separated by a divider; the title may be null and empty compartments are not drawn. A container node (a parent of other nodes) draws its compartments at its top, and hierarchical layout places the children below them. Tree-map layout sizes nodes by weight, so compartments may not fit there.
+- Pseudostates: the node shapes `initial` (filled circle) and `final` (bullseye) have a fixed size of 20x20 and draw no label, markers or compartments; give them an empty label and, if useful, a tooltip.
 
 Custom Views ship in the umbrella `com.mpsbasics` plugin, next to the SVG viewer: the `com.mpsbasics` build project in `com.mpsbasics.build.build` declares both languages, their runtimes and the library views (`com.mpsbasics.custom_views.model_management.lib`), so `build-mpsbasics-languages.xml` (Gradle task `build_mpsbasics_languages`) packages them. The sandbox remains available in the source project.
 
