@@ -361,5 +361,111 @@
       <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
     </node>
   </node>
+  <node concept="1TIwiD" id="39$mPNUiKPr">
+    <property role="EcuMT" value="3631127654461803867" />
+    <property role="TrG5h" value="PackageDiagram" />
+    <property role="34LRSv" value="package diagram" />
+    <property role="R4oN_" value="Packages, elements, notes and their dependencies, drawn with composite figures" />
+    <property role="19KtqR" value="true" />
+    <property role="3GE5qa" value="packages" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="39$mPNUiKPy" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461803874" />
+      <property role="20kJfa" value="members" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="39$mPNUiKPs" resolve="PackageMemberBase" />
+    </node>
+    <node concept="1TJgyj" id="39$mPNUiKPz" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461803875" />
+      <property role="20kJfa" value="dependencies" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="39$mPNUiKPx" resolve="PackageDependency" />
+    </node>
+    <node concept="PrWs8" id="39$mPNUiKP$" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUiKPs">
+    <property role="EcuMT" value="3631127654461803868" />
+    <property role="TrG5h" value="PackageMemberBase" />
+    <property role="R4oN_" value="Anything that can be owned by a package or a package diagram" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="packages" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+  </node>
+  <node concept="1TIwiD" id="39$mPNUiKPt">
+    <property role="EcuMT" value="3631127654461803869" />
+    <property role="TrG5h" value="PackageNamedMemberBase" />
+    <property role="R4oN_" value="A named package member that dependencies can connect" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="packages" />
+    <ref role="1TJDcQ" node="39$mPNUiKPs" resolve="PackageMemberBase" />
+    <node concept="PrWs8" id="39$mPNUiKP_" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUiKPu">
+    <property role="EcuMT" value="3631127654461803870" />
+    <property role="TrG5h" value="Package" />
+    <property role="34LRSv" value="package" />
+    <property role="R4oN_" value="A package, drawn as a folder; external packages get a dashed outline" />
+    <property role="3GE5qa" value="packages" />
+    <ref role="1TJDcQ" node="39$mPNUiKPt" resolve="PackageNamedMemberBase" />
+    <node concept="1TJgyi" id="39$mPNUiKPA" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461803878" />
+      <property role="TrG5h" value="external" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyj" id="39$mPNUiKPB" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461803879" />
+      <property role="20kJfa" value="members" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="39$mPNUiKPs" resolve="PackageMemberBase" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUiKPv">
+    <property role="EcuMT" value="3631127654461803871" />
+    <property role="TrG5h" value="PackageElement" />
+    <property role="34LRSv" value="element" />
+    <property role="R4oN_" value="A plain element owned by a package" />
+    <property role="3GE5qa" value="packages" />
+    <ref role="1TJDcQ" node="39$mPNUiKPt" resolve="PackageNamedMemberBase" />
+  </node>
+  <node concept="1TIwiD" id="39$mPNUiKPw">
+    <property role="EcuMT" value="3631127654461803872" />
+    <property role="TrG5h" value="PackageNote" />
+    <property role="34LRSv" value="note" />
+    <property role="R4oN_" value="A comment, drawn as a dog-eared note" />
+    <property role="3GE5qa" value="packages" />
+    <ref role="1TJDcQ" node="39$mPNUiKPs" resolve="PackageMemberBase" />
+    <node concept="1TJgyi" id="39$mPNUiKPC" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461803880" />
+      <property role="TrG5h" value="text" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUiKPx">
+    <property role="EcuMT" value="3631127654461803873" />
+    <property role="TrG5h" value="PackageDependency" />
+    <property role="34LRSv" value="import" />
+    <property role="R4oN_" value="A dependency from one package member to another" />
+    <property role="3GE5qa" value="packages" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="39$mPNUiKPD" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461803881" />
+      <property role="20kJfa" value="source" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="39$mPNUiKPt" resolve="PackageNamedMemberBase" />
+    </node>
+    <node concept="1TJgyj" id="39$mPNUiKPE" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461803882" />
+      <property role="20kJfa" value="target" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="39$mPNUiKPt" resolve="PackageNamedMemberBase" />
+    </node>
+  </node>
 </model>
 
