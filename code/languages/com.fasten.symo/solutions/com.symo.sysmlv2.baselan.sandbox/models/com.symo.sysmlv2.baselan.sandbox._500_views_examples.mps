@@ -286,6 +286,7 @@
       <concept id="7406476705817406954" name="com.symo.sysmlv2.baselan.structure.SysMLv2FramedConcernUsage" flags="ng" index="3TIFES" />
       <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
+      <concept id="7406476705817406956" name="com.symo.sysmlv2.baselan.structure.SysMLv2StakeholderUsage" flags="ng" index="3TIFEY" />
       <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
         <property id="7683152174536561380" name="withThen" index="1W9pzm" />
       </concept>
@@ -3823,6 +3824,9 @@
           </node>
         </node>
       </node>
+      <node concept="3ZUotO" id="39$mPNSTxP8" role="3Z9vGx">
+        <property role="TrG5h" value="Person" />
+      </node>
       <node concept="8GF0z" id="39$mPNRfERe" role="3Z9vGx">
         <property role="TrG5h" value="drone" />
         <node concept="35c6Ng" id="39$mPNRfERf" role="SPUDp">
@@ -3896,6 +3900,16 @@
             </node>
           </node>
         </node>
+        <node concept="3TIFEY" id="39$mPNSTVJm" role="SPUDq">
+          <property role="TrG5h" value="customer" />
+          <node concept="35c6Ng" id="39$mPNSTVJn" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNSTVJp" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNSTVJq" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNSTxP8" resolve="Person" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="SPUEH" id="39$mPNRfERJ" role="SPUDq">
           <property role="TrG5h" value="carryParcel" />
           <property role="6zCXJ" value="D11" />
@@ -3961,6 +3975,16 @@
         <property role="TrG5h" value="safeLanding" />
         <node concept="3HG_t4" id="39$mPNSM7sX" role="SPUDq">
           <property role="1_pRss" value="The drone shall never land where people stand." />
+        </node>
+        <node concept="3TIFEY" id="39$mPNSUhWf" role="SPUDq">
+          <property role="TrG5h" value="bystander" />
+          <node concept="35c6Ng" id="39$mPNSUhWg" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNSUhWi" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNSUhWj" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNSTxP8" resolve="Person" />
+              </node>
+            </node>
+          </node>
         </node>
       </node>
       <node concept="SPUE_" id="39$mPNSM7tc" role="3Z9vGx">

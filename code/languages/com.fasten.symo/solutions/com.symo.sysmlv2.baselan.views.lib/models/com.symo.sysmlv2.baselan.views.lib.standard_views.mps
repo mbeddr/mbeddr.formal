@@ -33303,10 +33303,158 @@
                 <node concept="2jxLKc" id="39$mPNSIIsr" role="1tU5fm" />
               </node>
             </node>
+            <node concept="Jncv_" id="39$mPNSSCUE" role="3cqZAp">
+              <ref role="JncvD" to="5rf1:6r95PavsURG" resolve="SysMLv2StakeholderUsage" />
+              <node concept="2GrUjf" id="39$mPNSSCUF" role="JncvB">
+                <ref role="2Gs0qQ" node="39$mPNSIIrP" resolve="child" />
+              </node>
+              <node concept="3clFbS" id="39$mPNSSCUG" role="Jncv$">
+                <node concept="3clFbF" id="39$mPNSSCUH" role="3cqZAp">
+                  <node concept="1rXfSq" id="39$mPNSSCUI" role="3clFbG">
+                    <ref role="37wK5l" node="39$mPNSSf8_" resolve="stakeholderBox" />
+                    <node concept="37vLTw" id="39$mPNSSCUJ" role="37wK5m">
+                      <ref role="3cqZAo" node="39$mPNSIIrD" resolve="graph" />
+                    </node>
+                    <node concept="37vLTw" id="39$mPNSSCUK" role="37wK5m">
+                      <ref role="3cqZAo" node="39$mPNSIIrF" resolve="owner" />
+                    </node>
+                    <node concept="Jnkvi" id="39$mPNSSCUL" role="37wK5m">
+                      <ref role="1M0zk5" node="39$mPNSSCUM" resolve="stakeholder" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="JncvC" id="39$mPNSSCUM" role="JncvA">
+                <property role="TrG5h" value="stakeholder" />
+                <node concept="2jxLKc" id="39$mPNSSCUN" role="1tU5fm" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
       <node concept="3Tm6S6" id="39$mPNSIIss" role="1B3o_S" />
+    </node>
+    <node concept="2YIFZL" id="39$mPNSSf8_" role="jymVt">
+      <property role="TrG5h" value="stakeholderBox" />
+      <node concept="3cqZAl" id="39$mPNSSf8C" role="3clF45" />
+      <node concept="37vLTG" id="39$mPNSSf8D" role="3clF46">
+        <property role="TrG5h" value="graph" />
+        <node concept="3uibUv" id="39$mPNSSf8E" role="1tU5fm">
+          <ref role="3uigEE" to="2b9v:6ZoYoxDwGn9" resolve="ViewGraphBuilder" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="39$mPNSSf8F" role="3clF46">
+        <property role="TrG5h" value="owner" />
+        <node concept="3Tqbb2" id="39$mPNSSf8G" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:4N4m7hrYNgN" resolve="ISysMLv2Namespace" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="39$mPNSSf8H" role="3clF46">
+        <property role="TrG5h" value="stakeholder" />
+        <node concept="3Tqbb2" id="39$mPNSSf8I" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:6r95PavsURG" resolve="SysMLv2StakeholderUsage" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="39$mPNSSf8J" role="3clF47">
+        <node concept="3cpWs8" id="39$mPNSSf8K" role="3cqZAp">
+          <node concept="3cpWsn" id="39$mPNSSf8L" role="3cpWs9">
+            <property role="TrG5h" value="boxKey" />
+            <node concept="17QB3L" id="39$mPNSSf8M" role="1tU5fm" />
+            <node concept="1rXfSq" id="39$mPNSSf8N" role="33vP2m">
+              <ref role="37wK5l" node="39$mPNR26YT" resolve="keyOf" />
+              <node concept="37vLTw" id="39$mPNSSf8O" role="37wK5m">
+                <ref role="3cqZAo" node="39$mPNSSf8H" resolve="stakeholder" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="39$mPNSSf8P" role="3cqZAp">
+          <node concept="1rXfSq" id="39$mPNSSf8Q" role="3clFbG">
+            <ref role="37wK5l" node="39$mPNR279G" resolve="elementBox" />
+            <node concept="37vLTw" id="39$mPNSSf8R" role="37wK5m">
+              <ref role="3cqZAo" node="39$mPNSSf8D" resolve="graph" />
+            </node>
+            <node concept="37vLTw" id="39$mPNSSf8S" role="37wK5m">
+              <ref role="3cqZAo" node="39$mPNSSf8L" resolve="boxKey" />
+            </node>
+            <node concept="37vLTw" id="39$mPNSSf8T" role="37wK5m">
+              <ref role="3cqZAo" node="39$mPNSSf8H" resolve="stakeholder" />
+            </node>
+            <node concept="2YIFZM" id="39$mPNSSf8U" role="37wK5m">
+              <ref role="1Pybhc" node="4bF5GcScFIY" resolve="SysMLViewGridSupport" />
+              <ref role="37wK5l" node="4bF5GcScFLj" resolve="nameOf" />
+              <node concept="37vLTw" id="39$mPNSSf8V" role="37wK5m">
+                <ref role="3cqZAo" node="39$mPNSSf8H" resolve="stakeholder" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="39$mPNSSf8W" role="3cqZAp">
+          <node concept="2OqwBi" id="39$mPNSSf8X" role="3clFbG">
+            <node concept="2OqwBi" id="39$mPNSSf8Y" role="2Oq$k0">
+              <node concept="2OqwBi" id="39$mPNSSf8Z" role="2Oq$k0">
+                <node concept="2OqwBi" id="39$mPNSSf90" role="2Oq$k0">
+                  <node concept="2OqwBi" id="39$mPNSSf91" role="2Oq$k0">
+                    <node concept="37vLTw" id="39$mPNSSf92" role="2Oq$k0">
+                      <ref role="3cqZAo" node="39$mPNSSf8D" resolve="graph" />
+                    </node>
+                    <node concept="liA8E" id="39$mPNSSf93" role="2OqNvi">
+                      <ref role="37wK5l" to="2b9v:6ZoYoxDwGpR" resolve="edge" />
+                      <node concept="3cpWs3" id="39$mPNSSf94" role="37wK5m">
+                        <node concept="Xl_RD" id="39$mPNSSf95" role="3uHU7B">
+                          <property role="Xl_RC" value="stakeholder:" />
+                        </node>
+                        <node concept="37vLTw" id="39$mPNSSf96" role="3uHU7w">
+                          <ref role="3cqZAo" node="39$mPNSSf8L" resolve="boxKey" />
+                        </node>
+                      </node>
+                      <node concept="1rXfSq" id="39$mPNSSf97" role="37wK5m">
+                        <ref role="37wK5l" node="39$mPNR26YT" resolve="keyOf" />
+                        <node concept="37vLTw" id="39$mPNSSf98" role="37wK5m">
+                          <ref role="3cqZAo" node="39$mPNSSf8F" resolve="owner" />
+                        </node>
+                      </node>
+                      <node concept="37vLTw" id="39$mPNSSf99" role="37wK5m">
+                        <ref role="3cqZAo" node="39$mPNSSf8L" resolve="boxKey" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="39$mPNSSf9a" role="2OqNvi">
+                    <ref role="37wK5l" to="2b9v:4bF5GcQEALK" resolve="sourceEnd" />
+                    <node concept="Rm8GO" id="39$mPNSSf9b" role="37wK5m">
+                      <ref role="1Px2BO" to="2b9v:4bF5GcQEAbq" resolve="ViewEdgeEnd" />
+                      <ref role="Rm8GQ" to="2b9v:4bF5GcQEAbt" resolve="NONE" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="39$mPNSSf9c" role="2OqNvi">
+                  <ref role="37wK5l" to="2b9v:4bF5GcQEAM1" resolve="targetEnd" />
+                  <node concept="Rm8GO" id="39$mPNSSf9d" role="37wK5m">
+                    <ref role="1Px2BO" to="2b9v:4bF5GcQEAbq" resolve="ViewEdgeEnd" />
+                    <ref role="Rm8GQ" to="2b9v:4bF5GcQEAbt" resolve="NONE" />
+                  </node>
+                </node>
+              </node>
+              <node concept="liA8E" id="39$mPNSSf9e" role="2OqNvi">
+                <ref role="37wK5l" to="2b9v:7NmygpmaF2e" resolve="navigateTo" />
+                <node concept="2OqwBi" id="39$mPNSSf9f" role="37wK5m">
+                  <node concept="37vLTw" id="39$mPNSSf9g" role="2Oq$k0">
+                    <ref role="3cqZAo" node="39$mPNSSf8H" resolve="stakeholder" />
+                  </node>
+                  <node concept="iZEcu" id="39$mPNSSf9h" role="2OqNvi" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="39$mPNSSf9i" role="2OqNvi">
+              <ref role="37wK5l" to="2b9v:7NmygpmGJgu" resolve="tooltip" />
+              <node concept="Xl_RD" id="39$mPNSSf9j" role="37wK5m">
+                <property role="Xl_RC" value="stakeholder" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="39$mPNSSf9k" role="1B3o_S" />
     </node>
   </node>
   <node concept="6BkB8" id="39$mPNRbjcu">
