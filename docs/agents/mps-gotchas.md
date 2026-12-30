@@ -10,6 +10,20 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## ELK grows nodes that were given a fixed size (2026-12-30)
+
+ELK layered can enlarge a node whose width and height were set by hand (an 80x8 fork bar came back
+40 high) when the node has ports or several edges. Pin it with the node size constraint option set
+to `MINIMUM_SIZE` and the minimum set to the wanted size. See `ElkLayoutEngine` in
+`com.mpsbasics.editor.svg_viewer.rt`.
+
+## Negations built from JSON blueprints need the parentheses node (2026-12-30)
+
+A `NotExpression` whose operand is not a variable reference or a local method call is reported as
+"Parentheses needed around the negated expression". Put a `ParenthesizedExpression` in between
+when writing the blueprint. The quick fix is not auto-applicable, so `autoApplyQuickFixes` leaves
+it; apply `AddMissingParensToNotExpression_QuickFix` with `apply_intention` per node.
+
 ## Use BaseLanguage `continue` in a collections `foreach` (2026-12-30)
 
 A collections `SkipStatement` inside `ForEachStatement` can pass model checks and then generate
