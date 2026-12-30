@@ -1354,6 +1354,19 @@
               <ref role="3cqZAo" node="7IsGrgMIiRU" resolve="labelsDoNotOverlap" />
             </node>
           </node>
+          <node concept="3vwNmj" id="4bF5GcR8gMY" role="3cqZAp">
+            <node concept="2OqwBi" id="4bF5GcR8gOb" role="3vwVQn">
+              <node concept="37vLTw" id="4bF5GcR8gNU" role="2Oq$k0">
+                <ref role="3cqZAo" node="7IsGrgMIiRd" resolve="svg" />
+              </node>
+              <node concept="liA8E" id="4bF5GcR8gOc" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
+                <node concept="Xl_RD" id="4bF5GcR8gOd" role="37wK5m">
+                  <property role="Xl_RC" value="fill-opacity=\&quot;0.85\&quot;" />
+                </node>
+              </node>
+            </node>
+          </node>
         </node>
       </node>
       <node concept="3s$Bmu" id="7IsGrgJUGY9" role="3s_gse">
