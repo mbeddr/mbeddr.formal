@@ -10,6 +10,13 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Console Java generation reserves `context` (2026-12-30)
+
+A local named `context` in a BaseLanguage console command can pass model checks and then fail
+compilation. The generator creates an `execute` method with a `ConsoleContext context` parameter.
+Rename the local to avoid the collision. If the run tool reports `finished:true` but the response
+says make failed, the IDE log entry from `jetbrains.mps.make.ModuleMaker` gives the compiler error.
+
 ## Parsed Java: imported short names stay unresolved; quick fixes pick the wrong overload (2026-12-29)
 
 - In some models (seen in `com.mpsbasics.custom_views.rt`, which imports JDK, MPS.OpenAPI, MPS.Editor

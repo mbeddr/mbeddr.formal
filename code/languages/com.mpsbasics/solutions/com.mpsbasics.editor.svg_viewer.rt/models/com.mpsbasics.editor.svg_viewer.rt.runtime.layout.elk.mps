@@ -306,6 +306,11 @@
       <node concept="3Tm1VV" id="5qYffcV7upl" role="1B3o_S" />
       <node concept="3cqZAl" id="5qYffcV7upm" role="3clF45" />
     </node>
+    <node concept="312cEg" id="4bF5GcPzAKr" role="jymVt">
+      <property role="TrG5h" value="preserveNodeOrder" />
+      <node concept="10P_77" id="4bF5GcPzAKt" role="1tU5fm" />
+      <node concept="3Tm1VV" id="4bF5GcPzAKu" role="1B3o_S" />
+    </node>
   </node>
   <node concept="312cEu" id="7JXu42kiiFv">
     <property role="TrG5h" value="ElkLayoutEngine" />
@@ -1317,6 +1322,98 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbJ" id="4bF5GcP$gNI" role="3cqZAp">
+          <node concept="1Wc70l" id="4bF5GcP$gNJ" role="3clFbw">
+            <node concept="2ZW3vV" id="4bF5GcP$gNM" role="3uHU7B">
+              <node concept="2OqwBi" id="4bF5GcP$gOl" role="2ZW6bz">
+                <node concept="37vLTw" id="4bF5GcP$gOk" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7IsGrgNbN1m" resolve="graph" />
+                </node>
+                <node concept="2OwXpG" id="4bF5GcP$gOm" role="2OqNvi">
+                  <ref role="2Oxat5" to="s6nb:7IsGrgMXhgd" resolve="layout" />
+                </node>
+              </node>
+              <node concept="3uibUv" id="4bF5GcP$gNL" role="2ZW6by">
+                <ref role="3uigEE" node="7IsGrgMWYou" resolve="ElkGraphLayoutHierarchical" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="4bF5GcP$gNN" role="3uHU7w">
+              <node concept="1eOMI4" id="4bF5GcP$gNR" role="2Oq$k0">
+                <node concept="10QFUN" id="4bF5GcP$gNO" role="1eOMHV">
+                  <node concept="2OqwBi" id="4bF5GcP$gOq" role="10QFUP">
+                    <node concept="37vLTw" id="4bF5GcP$gOp" role="2Oq$k0">
+                      <ref role="3cqZAo" node="7IsGrgNbN1m" resolve="graph" />
+                    </node>
+                    <node concept="2OwXpG" id="4bF5GcP$gOr" role="2OqNvi">
+                      <ref role="2Oxat5" to="s6nb:7IsGrgMXhgd" resolve="layout" />
+                    </node>
+                  </node>
+                  <node concept="3uibUv" id="4bF5GcP$gNQ" role="10QFUM">
+                    <ref role="3uigEE" node="7IsGrgMWYou" resolve="ElkGraphLayoutHierarchical" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OwXpG" id="4bF5GcP$gNS" role="2OqNvi">
+                <ref role="2Oxat5" node="4bF5GcPzAKr" resolve="preserveNodeOrder" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="4bF5GcP$gNU" role="3clFbx">
+            <node concept="3clFbF" id="4bF5GcP$gNV" role="3cqZAp">
+              <node concept="2OqwBi" id="4bF5GcP$gOT" role="3clFbG">
+                <node concept="37vLTw" id="4bF5GcP$gOu" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7IsGrgNbN1r" resolve="root" />
+                </node>
+                <node concept="liA8E" id="4bF5GcP$gOU" role="2OqNvi">
+                  <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
+                  <node concept="10M0yZ" id="4bF5GcP$gPt" role="37wK5m">
+                    <ref role="1PxDUh" to="u8j:~LayeredOptions" resolve="LayeredOptions" />
+                    <ref role="3cqZAo" to="u8j:~LayeredOptions.CONSIDER_MODEL_ORDER_STRATEGY" resolve="CONSIDER_MODEL_ORDER_STRATEGY" />
+                  </node>
+                  <node concept="Rm8GO" id="4bF5GcP$h2t" role="37wK5m">
+                    <ref role="1Px2BO" to="u8j:~OrderingStrategy" resolve="OrderingStrategy" />
+                    <ref role="Rm8GQ" to="u8j:~OrderingStrategy.NODES_AND_EDGES" resolve="NODES_AND_EDGES" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="4bF5GcP$gNZ" role="3cqZAp">
+              <node concept="2OqwBi" id="4bF5GcP$gP8" role="3clFbG">
+                <node concept="37vLTw" id="4bF5GcP$gO$" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7IsGrgNbN1r" resolve="root" />
+                </node>
+                <node concept="liA8E" id="4bF5GcP$gP9" role="2OqNvi">
+                  <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
+                  <node concept="10M0yZ" id="4bF5GcP$h2w" role="37wK5m">
+                    <ref role="1PxDUh" to="u8j:~LayeredOptions" resolve="LayeredOptions" />
+                    <ref role="3cqZAo" to="u8j:~LayeredOptions.CROSSING_MINIMIZATION_FORCE_NODE_MODEL_ORDER" resolve="CROSSING_MINIMIZATION_FORCE_NODE_MODEL_ORDER" />
+                  </node>
+                  <node concept="3clFbT" id="4bF5GcP$gPb" role="37wK5m">
+                    <property role="3clFbU" value="true" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="4bF5GcP$gO3" role="3cqZAp">
+              <node concept="2OqwBi" id="4bF5GcP$gPn" role="3clFbG">
+                <node concept="37vLTw" id="4bF5GcP$gOE" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7IsGrgNbN1r" resolve="root" />
+                </node>
+                <node concept="liA8E" id="4bF5GcP$gPo" role="2OqNvi">
+                  <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
+                  <node concept="10M0yZ" id="4bF5GcP$h2z" role="37wK5m">
+                    <ref role="1PxDUh" to="u8j:~LayeredOptions" resolve="LayeredOptions" />
+                    <ref role="3cqZAo" to="u8j:~LayeredOptions.CROSSING_MINIMIZATION_GREEDY_SWITCH_TYPE" resolve="CROSSING_MINIMIZATION_GREEDY_SWITCH_TYPE" />
+                  </node>
+                  <node concept="Rm8GO" id="4bF5GcP$h2A" role="37wK5m">
+                    <ref role="1Px2BO" to="u8j:~GreedySwitchType" resolve="GreedySwitchType" />
+                    <ref role="Rm8GQ" to="u8j:~GreedySwitchType.OFF" resolve="OFF" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3cpWs8" id="7IsGrgNbN4c" role="3cqZAp">
           <node concept="3cpWsn" id="7IsGrgNbN4b" role="3cpWs9">
             <property role="TrG5h" value="hasChildren" />
@@ -1560,30 +1657,30 @@
                 </node>
               </node>
               <node concept="9aQIb" id="7IsGrgNbN68" role="9aQIa">
-                <node concept="3clFbS" id="7IsGrgNbN69" role="9aQI4">
-                  <node concept="3clFbF" id="7IsGrgNbN6a" role="3cqZAp">
-                    <node concept="2OqwBi" id="7IsGrgNbNGD" role="3clFbG">
-                      <node concept="37vLTw" id="7IsGrgNbNk4" role="2Oq$k0">
+                <node concept="3clFbS" id="4bF5GcPB5vR" role="9aQI4">
+                  <node concept="3clFbF" id="4bF5GcPB5vo" role="3cqZAp">
+                    <node concept="2OqwBi" id="4bF5GcPB5wH" role="3clFbG">
+                      <node concept="37vLTw" id="4bF5GcPB5vU" role="2Oq$k0">
                         <ref role="3cqZAo" node="7IsGrgNbN58" resolve="elkNode" />
                       </node>
-                      <node concept="liA8E" id="7IsGrgNbNGE" role="2OqNvi">
+                      <node concept="liA8E" id="4bF5GcPB5wI" role="2OqNvi">
                         <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
-                        <node concept="10M0yZ" id="7IsGrgNbP1d" role="37wK5m">
+                        <node concept="10M0yZ" id="4bF5GcPB5xo" role="37wK5m">
                           <ref role="1PxDUh" to="gwyy:~CoreOptions" resolve="CoreOptions" />
                           <ref role="3cqZAo" to="gwyy:~CoreOptions.NODE_SIZE_CONSTRAINTS" resolve="NODE_SIZE_CONSTRAINTS" />
                         </node>
-                        <node concept="2YIFZM" id="7IsGrgNbP1g" role="37wK5m">
+                        <node concept="2YIFZM" id="4bF5GcPB5xr" role="37wK5m">
                           <ref role="1Pybhc" to="33ny:~EnumSet" resolve="EnumSet" />
                           <ref role="37wK5l" to="33ny:~EnumSet.of(java.lang.Enum,java.lang.Enum,java.lang.Enum)" resolve="of" />
-                          <node concept="Rm8GO" id="7IsGrgNbQF0" role="37wK5m">
+                          <node concept="Rm8GO" id="4bF5GcPB5yz" role="37wK5m">
                             <ref role="1Px2BO" to="gwyy:~SizeConstraint" resolve="SizeConstraint" />
                             <ref role="Rm8GQ" to="gwyy:~SizeConstraint.PORTS" resolve="PORTS" />
                           </node>
-                          <node concept="Rm8GO" id="7IsGrgNbQF3" role="37wK5m">
+                          <node concept="Rm8GO" id="4bF5GcPB5yA" role="37wK5m">
                             <ref role="1Px2BO" to="gwyy:~SizeConstraint" resolve="SizeConstraint" />
                             <ref role="Rm8GQ" to="gwyy:~SizeConstraint.PORT_LABELS" resolve="PORT_LABELS" />
                           </node>
-                          <node concept="Rm8GO" id="7IsGrgNbQF6" role="37wK5m">
+                          <node concept="Rm8GO" id="4bF5GcPB5yD" role="37wK5m">
                             <ref role="1Px2BO" to="gwyy:~SizeConstraint" resolve="SizeConstraint" />
                             <ref role="Rm8GQ" to="gwyy:~SizeConstraint.MINIMUM_SIZE" resolve="MINIMUM_SIZE" />
                           </node>
@@ -1591,227 +1688,101 @@
                       </node>
                     </node>
                   </node>
-                  <node concept="3cpWs8" id="7IsGrgNbN6i" role="3cqZAp">
-                    <node concept="3cpWsn" id="7IsGrgNbN6h" role="3cpWs9">
-                      <property role="TrG5h" value="minHeight" />
-                      <node concept="10P55v" id="7IsGrgNbN6j" role="1tU5fm" />
-                      <node concept="2OqwBi" id="7IsGrgNbNke" role="33vP2m">
-                        <node concept="37vLTw" id="7IsGrgNbNkd" role="2Oq$k0">
-                          <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
-                        </node>
-                        <node concept="2OwXpG" id="7IsGrgNbNkf" role="2OqNvi">
-                          <ref role="2Oxat5" to="s6nb:7JXu42kiero" resolve="height" />
-                        </node>
+                  <node concept="3clFbJ" id="4bF5GcPB5vv" role="3cqZAp">
+                    <node concept="2YIFZM" id="4bF5GcPB5w3" role="3clFbw">
+                      <ref role="1Pybhc" to="s6nb:4bF5GcPAT$s" resolve="SvgNodeTextLayout" />
+                      <ref role="37wK5l" to="s6nb:4bF5GcPATCu" resolve="hasBody" />
+                      <node concept="37vLTw" id="4bF5GcPB5w4" role="37wK5m">
+                        <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
                       </node>
                     </node>
-                  </node>
-                  <node concept="3cpWs8" id="7IsGrgNbN6m" role="3cqZAp">
-                    <node concept="3cpWsn" id="7IsGrgNbN6l" role="3cpWs9">
-                      <property role="TrG5h" value="hasBody" />
-                      <node concept="10P_77" id="7IsGrgNbN6n" role="1tU5fm" />
-                      <node concept="1eOMI4" id="7IsGrgNbN6w" role="33vP2m">
-                        <node concept="1Wc70l" id="7IsGrgNbN6o" role="1eOMHV">
-                          <node concept="3y3z36" id="7IsGrgNbN6p" role="3uHU7B">
-                            <node concept="2OqwBi" id="7IsGrgNbNkj" role="3uHU7B">
-                              <node concept="37vLTw" id="7IsGrgNbNki" role="2Oq$k0">
-                                <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
-                              </node>
-                              <node concept="2OwXpG" id="7IsGrgNbNkk" role="2OqNvi">
-                                <ref role="2Oxat5" to="s6nb:7IsGrgN28nn" resolve="bodyText" />
-                              </node>
+                    <node concept="9aQIb" id="4bF5GcPB5vJ" role="9aQIa">
+                      <node concept="3clFbS" id="4bF5GcPB5vK" role="9aQI4">
+                        <node concept="3clFbF" id="4bF5GcPB5vL" role="3cqZAp">
+                          <node concept="2OqwBi" id="4bF5GcPB5wZ" role="3clFbG">
+                            <node concept="37vLTw" id="4bF5GcPB5w7" role="2Oq$k0">
+                              <ref role="3cqZAo" node="7IsGrgNbN58" resolve="elkNode" />
                             </node>
-                            <node concept="10Nm6u" id="7IsGrgNbN6r" role="3uHU7w" />
-                          </node>
-                          <node concept="3eOSWO" id="7IsGrgNbN6s" role="3uHU7w">
-                            <node concept="2OqwBi" id="7IsGrgNbP1Q" role="3uHU7B">
-                              <node concept="2OqwBi" id="7IsGrgNbNHi" role="2Oq$k0">
-                                <node concept="2OqwBi" id="7IsGrgNbNkw" role="2Oq$k0">
-                                  <node concept="37vLTw" id="7IsGrgNbNkv" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
-                                  </node>
-                                  <node concept="2OwXpG" id="7IsGrgNbNkx" role="2OqNvi">
-                                    <ref role="2Oxat5" to="s6nb:7IsGrgN28nn" resolve="bodyText" />
-                                  </node>
-                                </node>
-                                <node concept="liA8E" id="7IsGrgNbNHj" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~String.trim()" resolve="trim" />
-                                </node>
+                            <node concept="liA8E" id="4bF5GcPB5x0" role="2OqNvi">
+                              <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
+                              <node concept="10M0yZ" id="4bF5GcPB5xx" role="37wK5m">
+                                <ref role="1PxDUh" to="gwyy:~CoreOptions" resolve="CoreOptions" />
+                                <ref role="3cqZAo" to="gwyy:~CoreOptions.NODE_SIZE_MINIMUM" resolve="NODE_SIZE_MINIMUM" />
                               </node>
-                              <node concept="liA8E" id="7IsGrgNbP1R" role="2OqNvi">
-                                <ref role="37wK5l" to="wyt6:~String.length()" resolve="length" />
-                              </node>
-                            </node>
-                            <node concept="3cmrfG" id="7IsGrgNbN6v" role="3uHU7w">
-                              <property role="3cmrfH" value="0" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbJ" id="7IsGrgNbN6x" role="3cqZAp">
-                    <node concept="37vLTw" id="7IsGrgNbN6y" role="3clFbw">
-                      <ref role="3cqZAo" node="7IsGrgNbN6l" resolve="hasBody" />
-                    </node>
-                    <node concept="3clFbS" id="7IsGrgNbN6$" role="3clFbx">
-                      <node concept="3cpWs8" id="7IsGrgNbN6A" role="3cqZAp">
-                        <node concept="3cpWsn" id="7IsGrgNbN6_" role="3cpWs9">
-                          <property role="TrG5h" value="bodyLines" />
-                          <node concept="3uibUv" id="7IsGrgNbN6B" role="1tU5fm">
-                            <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                            <node concept="3uibUv" id="7IsGrgNbN6C" role="11_B2D">
-                              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                            </node>
-                          </node>
-                          <node concept="2YIFZM" id="7IsGrgNbNk_" role="33vP2m">
-                            <ref role="1Pybhc" to="s6nb:7IsGrgN28RT" resolve="TextWrap" />
-                            <ref role="37wK5l" to="s6nb:7IsGrgN2anp" resolve="wrap" />
-                            <node concept="2OqwBi" id="7IsGrgNbNHn" role="37wK5m">
-                              <node concept="37vLTw" id="7IsGrgNbNHm" role="2Oq$k0">
-                                <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
-                              </node>
-                              <node concept="2OwXpG" id="7IsGrgNbNHo" role="2OqNvi">
-                                <ref role="2Oxat5" to="s6nb:7IsGrgN28nn" resolve="bodyText" />
-                              </node>
-                            </node>
-                            <node concept="3cpWsd" id="7IsGrgNbNkB" role="37wK5m">
-                              <node concept="2OqwBi" id="7IsGrgNbNHs" role="3uHU7B">
-                                <node concept="37vLTw" id="7IsGrgNbNHr" role="2Oq$k0">
-                                  <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
-                                </node>
-                                <node concept="2OwXpG" id="7IsGrgNbNHt" role="2OqNvi">
-                                  <ref role="2Oxat5" to="s6nb:7JXu42kierk" resolve="width" />
-                                </node>
-                              </node>
-                              <node concept="3cmrfG" id="7IsGrgNbNkD" role="3uHU7w">
-                                <property role="3cmrfH" value="16" />
-                              </node>
-                            </node>
-                            <node concept="3b6qkQ" id="7IsGrgNbNkE" role="37wK5m">
-                              <property role="$nhwW" value="6.0" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="3cpWs8" id="7IsGrgNbN6K" role="3cqZAp">
-                        <node concept="3cpWsn" id="7IsGrgNbN6J" role="3cpWs9">
-                          <property role="TrG5h" value="headerHeight" />
-                          <node concept="10P55v" id="7IsGrgNbN6L" role="1tU5fm" />
-                          <node concept="3K4zz7" id="7IsGrgNdetB" role="33vP2m">
-                            <node concept="1eOMI4" id="7IsGrgNdet$" role="3K4Cdx">
-                              <node concept="1Wc70l" id="7IsGrgNdett" role="1eOMHV">
-                                <node concept="3y3z36" id="7IsGrgNdetu" role="3uHU7B">
-                                  <node concept="2OqwBi" id="7IsGrgNdetF" role="3uHU7B">
-                                    <node concept="37vLTw" id="7IsGrgNdetE" role="2Oq$k0">
+                              <node concept="2ShNRf" id="4bF5GcPB5xy" role="37wK5m">
+                                <node concept="1pGfFk" id="4bF5GcPB5xX" role="2ShVmc">
+                                  <ref role="37wK5l" to="vgho:~KVector.&lt;init&gt;(double,double)" resolve="KVector" />
+                                  <node concept="2OqwBi" id="4bF5GcPB5yH" role="37wK5m">
+                                    <node concept="37vLTw" id="4bF5GcPB5yG" role="2Oq$k0">
                                       <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
                                     </node>
-                                    <node concept="2OwXpG" id="7IsGrgNdetG" role="2OqNvi">
-                                      <ref role="2Oxat5" to="s6nb:7JXu42kierg" resolve="label" />
+                                    <node concept="2OwXpG" id="4bF5GcPB5yI" role="2OqNvi">
+                                      <ref role="2Oxat5" to="s6nb:7JXu42kierk" resolve="width" />
                                     </node>
                                   </node>
-                                  <node concept="10Nm6u" id="7IsGrgNdetw" role="3uHU7w" />
-                                </node>
-                                <node concept="3eOSWO" id="7IsGrgNdetx" role="3uHU7w">
-                                  <node concept="2OqwBi" id="7IsGrgNdeud" role="3uHU7B">
-                                    <node concept="2OqwBi" id="7IsGrgNdetK" role="2Oq$k0">
-                                      <node concept="37vLTw" id="7IsGrgNdetJ" role="2Oq$k0">
-                                        <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
-                                      </node>
-                                      <node concept="2OwXpG" id="7IsGrgNdetL" role="2OqNvi">
-                                        <ref role="2Oxat5" to="s6nb:7JXu42kierg" resolve="label" />
-                                      </node>
+                                  <node concept="2OqwBi" id="4bF5GcPB5yM" role="37wK5m">
+                                    <node concept="37vLTw" id="4bF5GcPB5yL" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
                                     </node>
-                                    <node concept="liA8E" id="7IsGrgNdeue" role="2OqNvi">
-                                      <ref role="37wK5l" to="wyt6:~String.length()" resolve="length" />
+                                    <node concept="2OwXpG" id="4bF5GcPB5yN" role="2OqNvi">
+                                      <ref role="2Oxat5" to="s6nb:7JXu42kiero" resolve="height" />
                                     </node>
-                                  </node>
-                                  <node concept="3cmrfG" id="7IsGrgNdetz" role="3uHU7w">
-                                    <property role="3cmrfH" value="0" />
                                   </node>
                                 </node>
                               </node>
-                            </node>
-                            <node concept="3b6qkQ" id="7IsGrgNdet_" role="3K4E3e">
-                              <property role="$nhwW" value="30.0" />
-                            </node>
-                            <node concept="3b6qkQ" id="7IsGrgNdetA" role="3K4GZi">
-                              <property role="$nhwW" value="16.0" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="3cpWs8" id="7IsGrgNbN6Z" role="3cqZAp">
-                        <node concept="3cpWsn" id="7IsGrgNbN6Y" role="3cpWs9">
-                          <property role="TrG5h" value="neededHeight" />
-                          <node concept="10P55v" id="7IsGrgNbN70" role="1tU5fm" />
-                          <node concept="3cpWs3" id="7IsGrgNdT9k" role="33vP2m">
-                            <node concept="3cpWs3" id="7IsGrgNdT9l" role="3uHU7B">
-                              <node concept="37vLTw" id="7IsGrgNdT9m" role="3uHU7B">
-                                <ref role="3cqZAo" node="7IsGrgNbN6J" resolve="headerHeight" />
-                              </node>
-                              <node concept="17qRlL" id="7IsGrgNdT9n" role="3uHU7w">
-                                <node concept="2OqwBi" id="7IsGrgNdTbL" role="3uHU7B">
-                                  <node concept="37vLTw" id="7IsGrgNdT9t" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="7IsGrgNbN6_" resolve="bodyLines" />
-                                  </node>
-                                  <node concept="liA8E" id="7IsGrgNdTbM" role="2OqNvi">
-                                    <ref role="37wK5l" to="33ny:~List.size()" resolve="size" />
-                                  </node>
-                                </node>
-                                <node concept="3b6qkQ" id="7IsGrgNdT9p" role="3uHU7w">
-                                  <property role="$nhwW" value="14.0" />
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="3b6qkQ" id="7IsGrgNdT9q" role="3uHU7w">
-                              <property role="$nhwW" value="10.0" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="3clFbF" id="7IsGrgNbN78" role="3cqZAp">
-                        <node concept="37vLTI" id="7IsGrgNbN79" role="3clFbG">
-                          <node concept="37vLTw" id="7IsGrgNbN7a" role="37vLTJ">
-                            <ref role="3cqZAo" node="7IsGrgNbN6h" resolve="minHeight" />
-                          </node>
-                          <node concept="2YIFZM" id="7IsGrgNbNkW" role="37vLTx">
-                            <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
-                            <ref role="37wK5l" to="wyt6:~Math.max(double,double)" resolve="max" />
-                            <node concept="37vLTw" id="7IsGrgNbNkX" role="37wK5m">
-                              <ref role="3cqZAo" node="7IsGrgNbN6h" resolve="minHeight" />
-                            </node>
-                            <node concept="37vLTw" id="7IsGrgNbNkY" role="37wK5m">
-                              <ref role="3cqZAo" node="7IsGrgNbN6Y" resolve="neededHeight" />
                             </node>
                           </node>
                         </node>
                       </node>
                     </node>
-                  </node>
-                  <node concept="3clFbF" id="7IsGrgNbN7e" role="3cqZAp">
-                    <node concept="2OqwBi" id="7IsGrgNbNKp" role="3clFbG">
-                      <node concept="37vLTw" id="7IsGrgNbNl1" role="2Oq$k0">
-                        <ref role="3cqZAo" node="7IsGrgNbN58" resolve="elkNode" />
-                      </node>
-                      <node concept="liA8E" id="7IsGrgNbNKq" role="2OqNvi">
-                        <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
-                        <node concept="10M0yZ" id="7IsGrgNbP1U" role="37wK5m">
-                          <ref role="1PxDUh" to="gwyy:~CoreOptions" resolve="CoreOptions" />
-                          <ref role="3cqZAo" to="gwyy:~CoreOptions.NODE_SIZE_MINIMUM" resolve="NODE_SIZE_MINIMUM" />
-                        </node>
-                        <node concept="2ShNRf" id="7IsGrgNbP1V" role="37wK5m">
-                          <node concept="1pGfFk" id="7IsGrgNbP2m" role="2ShVmc">
-                            <ref role="37wK5l" to="vgho:~KVector.&lt;init&gt;(double,double)" resolve="KVector" />
-                            <node concept="2OqwBi" id="7IsGrgNbQFa" role="37wK5m">
-                              <node concept="37vLTw" id="7IsGrgNbQF9" role="2Oq$k0">
+                    <node concept="3clFbS" id="4bF5GcPB5vz" role="3clFbx">
+                      <node concept="3cpWs8" id="4bF5GcPB5v_" role="3cqZAp">
+                        <node concept="3cpWsn" id="4bF5GcPB5v$" role="3cpWs9">
+                          <property role="TrG5h" value="text" />
+                          <node concept="3uibUv" id="4bF5GcPB5vA" role="1tU5fm">
+                            <ref role="3uigEE" to="s6nb:4bF5GcPAT$s" resolve="SvgNodeTextLayout" />
+                          </node>
+                          <node concept="2ShNRf" id="4bF5GcPB5wd" role="33vP2m">
+                            <node concept="1pGfFk" id="4bF5GcPB5wo" role="2ShVmc">
+                              <ref role="37wK5l" to="s6nb:4bF5GcPAT_9" resolve="SvgNodeTextLayout" />
+                              <node concept="37vLTw" id="4bF5GcPB5wp" role="37wK5m">
                                 <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
                               </node>
-                              <node concept="2OwXpG" id="7IsGrgNbQFb" role="2OqNvi">
-                                <ref role="2Oxat5" to="s6nb:7JXu42kierk" resolve="width" />
-                              </node>
                             </node>
-                            <node concept="37vLTw" id="7IsGrgNbP2o" role="37wK5m">
-                              <ref role="3cqZAo" node="7IsGrgNbN6h" resolve="minHeight" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3clFbF" id="4bF5GcPB5vD" role="3cqZAp">
+                        <node concept="2OqwBi" id="4bF5GcPB5xg" role="3clFbG">
+                          <node concept="37vLTw" id="4bF5GcPB5ws" role="2Oq$k0">
+                            <ref role="3cqZAo" node="7IsGrgNbN58" resolve="elkNode" />
+                          </node>
+                          <node concept="liA8E" id="4bF5GcPB5xh" role="2OqNvi">
+                            <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
+                            <node concept="10M0yZ" id="4bF5GcPB5y2" role="37wK5m">
+                              <ref role="1PxDUh" to="gwyy:~CoreOptions" resolve="CoreOptions" />
+                              <ref role="3cqZAo" to="gwyy:~CoreOptions.NODE_SIZE_MINIMUM" resolve="NODE_SIZE_MINIMUM" />
+                            </node>
+                            <node concept="2ShNRf" id="4bF5GcPB5y3" role="37wK5m">
+                              <node concept="1pGfFk" id="4bF5GcPB5yu" role="2ShVmc">
+                                <ref role="37wK5l" to="vgho:~KVector.&lt;init&gt;(double,double)" resolve="KVector" />
+                                <node concept="2OqwBi" id="4bF5GcPB5yR" role="37wK5m">
+                                  <node concept="37vLTw" id="4bF5GcPB5yQ" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="4bF5GcPB5v$" resolve="text" />
+                                  </node>
+                                  <node concept="2OwXpG" id="4bF5GcPB5yS" role="2OqNvi">
+                                    <ref role="2Oxat5" to="s6nb:4bF5GcPAT_1" resolve="width" />
+                                  </node>
+                                </node>
+                                <node concept="2OqwBi" id="4bF5GcPB5yW" role="37wK5m">
+                                  <node concept="37vLTw" id="4bF5GcPB5yV" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="4bF5GcPB5v$" resolve="text" />
+                                  </node>
+                                  <node concept="2OwXpG" id="4bF5GcPB5yX" role="2OqNvi">
+                                    <ref role="2Oxat5" to="s6nb:4bF5GcPAT_5" resolve="height" />
+                                  </node>
+                                </node>
+                              </node>
                             </node>
                           </node>
                         </node>
