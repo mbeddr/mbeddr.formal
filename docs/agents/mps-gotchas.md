@@ -10,6 +10,12 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Use BaseLanguage `continue` in a collections `foreach` (2026-12-30)
+
+A collections `SkipStatement` inside `ForEachStatement` can pass model checks and then generate
+an undefined `__skip__` label. Use BaseLanguage `ContinueStatement` in the loop body. The
+collections `SkipStatement` is for enumerating closures such as a `translate` closure.
+
 ## Console Java generation reserves `context` (2026-12-30)
 
 A local named `context` in a BaseLanguage console command can pass model checks and then fail
