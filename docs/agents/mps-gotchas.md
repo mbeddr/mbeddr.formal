@@ -10,6 +10,13 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## `update_node` may not resolve a local variable inside a Console command (2026-12-30)
+
+In the Console input, `SET REFERENCE` / blueprint references given by node reference to a local
+variable of the command (for example a `foreach` variable) can fail to resolve. The variable's
+plain name works: create the `VariableReference` without a target, then `SET REFERENCE` with the
+name.
+
 ## ELK grows nodes that were given a fixed size (2026-12-30)
 
 ELK layered can enlarge a node whose width and height were set by hand (an 80x8 fork bar came back
@@ -1554,6 +1561,9 @@ general just work. Embedded quotes are the exception.
 output, write the JSON value as `\\\"` for each embedded quote. Validate by rebuilding and checking. If
 already inserted wrong, delete the broken root and re-insert the corrected blueprint rather than trying
 to patch the single property in place.
+
+The same holds for backslashes (2026-12-30): the stored value is the escaped source form, so a regex
+`\s+` needs the value `\\s+` (two backslashes in the node).
 
 ## A ternary used as a binary operand needs an explicit `ParenthesizedExpression` (2026-08-24)
 
