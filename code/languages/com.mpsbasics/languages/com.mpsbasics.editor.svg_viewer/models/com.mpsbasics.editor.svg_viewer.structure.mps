@@ -734,5 +734,13 @@
       <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
     </node>
   </node>
+  <node concept="1TIwiD" id="4bF5GcS11Sv">
+    <property role="EcuMT" value="4821972853744475679" />
+    <property role="TrG5h" value="SvgLayoutFixed" />
+    <property role="34LRSv" value="fixed layout" />
+    <property role="R4oN_" value="keeps the positions and sizes that the diagram's query gave its nodes" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+  </node>
 </model>
 

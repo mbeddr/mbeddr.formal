@@ -413,5 +413,12 @@
       </node>
     </node>
   </node>
+  <node concept="24kQdi" id="4bF5GcS13r1">
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1XX52x" to="g2od:4bF5GcS11Sv" resolve="SvgLayoutFixed" />
+    <node concept="3F0ifn" id="4bF5GcS13r2" role="2wV5jI">
+      <property role="3F0ifm" value="fixed layout" />
+    </node>
+  </node>
 </model>
 
