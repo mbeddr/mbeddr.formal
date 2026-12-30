@@ -318,5 +318,26 @@
     <property role="3GE5qa" value="view_definition.special_params" />
     <ref role="1TJDcQ" to="tpee:g76ryKb" resolve="ConceptFunctionParameter" />
   </node>
+  <node concept="1TIwiD" id="7ehlOh1_RVW">
+    <property role="EcuMT" value="8327533136654597884" />
+    <property role="TrG5h" value="ViewMatrixOutput" />
+    <property role="34LRSv" value="matrix" />
+    <property role="R4oN_" value="the view shows a matrix built through the matrix parameter" />
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="1TJDcQ" node="7ehlOh0ADjl" resolve="ViewOutput" />
+    <node concept="1TJgyi" id="7ehlOh1_RVY" role="1TKVEl">
+      <property role="IQ2nx" value="8327533136654597886" />
+      <property role="TrG5h" value="visibleRows" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7ehlOh1_RVX">
+    <property role="EcuMT" value="8327533136654597885" />
+    <property role="TrG5h" value="ViewMatrixParameter" />
+    <property role="34LRSv" value="matrix" />
+    <property role="R4oN_" value="the builder of the matrix that the view shows" />
+    <property role="3GE5qa" value="view_definition.special_params" />
+    <ref role="1TJDcQ" to="tpee:g76ryKb" resolve="ConceptFunctionParameter" />
+  </node>
 </model>
 

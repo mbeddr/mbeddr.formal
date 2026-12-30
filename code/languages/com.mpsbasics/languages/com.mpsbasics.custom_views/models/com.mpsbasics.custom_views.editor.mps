@@ -10,6 +10,7 @@
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <use id="602c36ad-cc55-47ff-8c40-73d7f12f035c" name="jetbrains.mps.lang.editor.forms" version="0" />
+    <use id="120e1c9d-4e27-4478-b2af-b2c3bd3850b0" name="com.mbeddr.mpsutil.editor.querylist" version="0" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -57,6 +58,7 @@
       <concept id="1080736578640" name="jetbrains.mps.lang.editor.structure.BaseEditorComponent" flags="ig" index="2wURMF">
         <child id="1080736633877" name="cellModel" index="2wV5jI" />
       </concept>
+      <concept id="795210086017940429" name="jetbrains.mps.lang.editor.structure.ReadOnlyStyleClassItem" flags="lg" index="xShMh" />
       <concept id="1078938745671" name="jetbrains.mps.lang.editor.structure.EditorComponentDeclaration" flags="ig" index="PKFIW" />
       <concept id="1078939183254" name="jetbrains.mps.lang.editor.structure.CellModel_Component" flags="sg" stub="3162947552742194261" index="PMmxH">
         <reference id="1078939183255" name="editorComponent" index="PMmxG" />
@@ -74,6 +76,9 @@
         <reference id="1381004262292426837" name="parentStyleClass" index="1k5W1q" />
       </concept>
       <concept id="1088185857835" name="jetbrains.mps.lang.editor.structure.InlineEditorComponent" flags="ig" index="1sVBvm" />
+      <concept id="9122903797312246523" name="jetbrains.mps.lang.editor.structure.StyleReference" flags="ng" index="1wgc9g">
+        <reference id="9122903797312247166" name="style" index="1wgcnl" />
+      </concept>
       <concept id="1139848536355" name="jetbrains.mps.lang.editor.structure.CellModel_WithRole" flags="ng" index="1$h60E">
         <property id="1139852716018" name="noTargetText" index="1$x2rV" />
         <property id="1140017977771" name="readOnly" index="1Intyy" />
@@ -114,6 +119,9 @@
       </concept>
       <concept id="1176717841777" name="jetbrains.mps.lang.editor.structure.QueryFunction_ModelAccess_Getter" flags="in" index="3TQlhw" />
       <concept id="1176749715029" name="jetbrains.mps.lang.editor.structure.QueryFunction_CellProvider" flags="in" index="3VJUX4" />
+      <concept id="1950447826681509042" name="jetbrains.mps.lang.editor.structure.ApplyStyleClass" flags="lg" index="3Xmtl4">
+        <child id="1950447826683828796" name="target" index="3XvnJa" />
+      </concept>
       <concept id="1166049232041" name="jetbrains.mps.lang.editor.structure.AbstractComponent" flags="ng" index="1XWOmA">
         <reference id="1166049300910" name="conceptDeclaration" index="1XX52x" />
       </concept>
@@ -236,6 +244,14 @@
         <child id="1340057216891284122" name="ui" index="1563LE" />
       </concept>
     </language>
+    <language id="120e1c9d-4e27-4478-b2af-b2c3bd3850b0" name="com.mbeddr.mpsutil.editor.querylist">
+      <concept id="6202678563380238499" name="com.mbeddr.mpsutil.editor.querylist.structure.Function_GetElements" flags="ig" index="s8sZD" />
+      <concept id="6202678563380233810" name="com.mbeddr.mpsutil.editor.querylist.structure.CellModel_QueryList" flags="ng" index="s8t4o">
+        <property id="730823979356023502" name="duplicatesSafe" index="28Zw97" />
+        <reference id="730823979350682502" name="elementsConcept" index="28F8cf" />
+        <child id="6202678563380433923" name="query" index="sbcd9" />
+      </concept>
+    </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
@@ -257,6 +273,9 @@
       </concept>
       <concept id="1138056022639" name="jetbrains.mps.lang.smodel.structure.SPropertyAccess" flags="nn" index="3TrcHB">
         <reference id="1138056395725" name="property" index="3TsBF5" />
+      </concept>
+      <concept id="1138056143562" name="jetbrains.mps.lang.smodel.structure.SLinkAccess" flags="nn" index="3TrEf2">
+        <reference id="1138056516764" name="link" index="3Tt5mk" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -460,13 +479,13 @@
     <node concept="3EZMnI" id="6ZoYoxDhrwd" role="2wV5jI">
       <node concept="l2Vlx" id="6ZoYoxDhrwe" role="2iSdaV" />
       <node concept="3F0ifn" id="6ZoYoxDhrwf" role="3EZMnx">
-        <property role="3F0ifm" value="view instance" />
+        <property role="3F0ifm" value="View Instance:" />
       </node>
       <node concept="3F0A7n" id="6ZoYoxDhrwi" role="3EZMnx">
         <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
       </node>
       <node concept="3F0ifn" id="6ZoYoxDhrwm" role="3EZMnx">
-        <property role="3F0ifm" value="Uses" />
+        <property role="3F0ifm" value="Uses:" />
         <node concept="pVoyu" id="6ZoYoxDhrwn" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
@@ -480,8 +499,67 @@
           </node>
         </node>
       </node>
+      <node concept="3EZMnI" id="4bF5GcPuZAt" role="3EZMnx">
+        <property role="S$Qs1" value="true" />
+        <property role="3EXrWe" value="true" />
+        <node concept="2iRkQZ" id="4bF5GcPuZAu" role="2iSdaV" />
+        <node concept="3EZMnI" id="4bF5GcPv0Yd" role="3EZMnx">
+          <node concept="2iRfu4" id="4bF5GcPv0Ye" role="2iSdaV" />
+          <node concept="3F0ifn" id="7ehlOh1R30u" role="3EZMnx">
+            <property role="3F0ifm" value="Documentation:" />
+            <node concept="pVoyu" id="7ehlOh1R3LL" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="s8t4o" id="7ehlOh1R5yt" role="3EZMnx">
+            <property role="28Zw97" value="true" />
+            <ref role="28F8cf" to="tpck:gw2VY9q" resolve="BaseConcept" />
+            <node concept="xShMh" id="7ehlOh1R5yv" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+            <node concept="3Xmtl4" id="7ehlOh1SeiU" role="3F10Kt">
+              <node concept="1wgc9g" id="7ehlOh1SeiW" role="3XvnJa">
+                <ref role="1wgcnl" to="tpen:hshO_Yc" resolve="Comment" />
+              </node>
+            </node>
+            <node concept="s8sZD" id="7ehlOh1R5yw" role="sbcd9">
+              <node concept="3clFbS" id="7ehlOh1R5yx" role="2VODD2">
+                <node concept="3clFbF" id="7ehlOh1R6Dn" role="3cqZAp">
+                  <node concept="2OqwBi" id="7ehlOh1R8Gc" role="3clFbG">
+                    <node concept="2OqwBi" id="7ehlOh1R7e5" role="2Oq$k0">
+                      <node concept="pncrf" id="7ehlOh1R6Dm" role="2Oq$k0" />
+                      <node concept="3TrEf2" id="7ehlOh1R8i1" role="2OqNvi">
+                        <ref role="3Tt5mk" to="dg8j:6ZoYoxDhr1e" resolve="definition" />
+                      </node>
+                    </node>
+                    <node concept="3TrEf2" id="7ehlOh1R9PN" role="2OqNvi">
+                      <ref role="3Tt5mk" to="dg8j:6ZoYoxDByZS" resolve="documentation" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="pVoyu" id="4bF5GcPv0hE" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="3EZMnI" id="4bF5GcPv1gY" role="AHCbl">
+          <node concept="2iRfu4" id="4bF5GcPv1gZ" role="2iSdaV" />
+          <node concept="3F0ifn" id="4bF5GcPv1h0" role="3EZMnx">
+            <property role="3F0ifm" value="Documentation:" />
+            <node concept="pVoyu" id="4bF5GcPv1h1" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="3F0ifn" id="4bF5GcPv1q6" role="3EZMnx">
+            <property role="3F0ifm" value="..." />
+            <ref role="1k5W1q" to="tpen:hshO_Yc" resolve="Comment" />
+          </node>
+        </node>
+      </node>
       <node concept="3F0ifn" id="6ZoYoxDhrwz" role="3EZMnx">
-        <property role="3F0ifm" value="Arguments" />
+        <property role="3F0ifm" value="Arguments:" />
         <node concept="pVoyu" id="6ZoYoxDhrw$" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
@@ -1102,6 +1180,28 @@
       </node>
       <node concept="3F0A7n" id="7ehlOh0BMdM" role="3EZMnx">
         <ref role="1NtTu8" to="dg8j:7ehlOh0ADjr" resolve="visibleRows" />
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="7ehlOh1_RZ9">
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="1XX52x" to="dg8j:7ehlOh1_RVW" resolve="ViewMatrixOutput" />
+    <node concept="3EZMnI" id="7ehlOh1_RZa" role="2wV5jI">
+      <node concept="l2Vlx" id="7ehlOh1_RZb" role="2iSdaV" />
+      <node concept="3F0ifn" id="7ehlOh1_RZc" role="3EZMnx">
+        <property role="3F0ifm" value="matrix" />
+      </node>
+      <node concept="3F0ifn" id="7ehlOh1_RZd" role="3EZMnx">
+        <property role="3F0ifm" value="Visible Rows:" />
+        <node concept="pVoyu" id="7ehlOh1_RZe" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="7ehlOh1_RZf" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0A7n" id="7ehlOh1_RZg" role="3EZMnx">
+        <ref role="1NtTu8" to="dg8j:7ehlOh1_RVY" resolve="visibleRows" />
       </node>
     </node>
   </node>

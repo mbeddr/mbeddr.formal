@@ -1079,6 +1079,9 @@
                     <node concept="3VsKOn" id="7ehlOh0BmLo" role="37wK5m">
                       <ref role="3VsUkX" to="2b9v:7ehlOh0r8vE" resolve="ViewTableBuilder" />
                     </node>
+                    <node concept="3VsKOn" id="7ehlOh1_S4b" role="37wK5m">
+                      <ref role="3VsUkX" to="2b9v:7ehlOh1kROk" resolve="ViewMatrixBuilder" />
+                    </node>
                   </node>
                 </node>
               </node>
@@ -1147,6 +1150,59 @@
                             <ref role="3cqZAo" node="7ehlOh0BruD" resolve="visibleRows" />
                           </node>
                           <node concept="37vLTw" id="7ehlOh0BruN" role="37wK5m">
+                            <ref role="3cqZAo" node="6ZoYoxDIAkl" resolve="context" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="Jncv_" id="7ehlOh1_S57" role="3cqZAp">
+              <ref role="JncvD" to="dg8j:7ehlOh1_RVW" resolve="ViewMatrixOutput" />
+              <node concept="2OqwBi" id="7ehlOh1_S58" role="JncvB">
+                <node concept="37vLTw" id="7ehlOh1_S59" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6ZoYoxDIAhN" resolve="definition" />
+                </node>
+                <node concept="3TrEf2" id="7ehlOh1_S5a" role="2OqNvi">
+                  <ref role="3Tt5mk" to="dg8j:7ehlOh0ADju" resolve="output" />
+                </node>
+              </node>
+              <node concept="JncvC" id="7ehlOh1_S5b" role="JncvA">
+                <property role="TrG5h" value="matrixOutput" />
+                <node concept="3Tqbb2" id="7ehlOh1_S5c" role="1tU5fm">
+                  <ref role="ehGHo" to="dg8j:7ehlOh1_RVW" resolve="ViewMatrixOutput" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="7ehlOh1_S5d" role="Jncv$">
+                <node concept="3cpWs8" id="7ehlOh1_S5e" role="3cqZAp">
+                  <node concept="3cpWsn" id="7ehlOh1_S5f" role="3cpWs9">
+                    <property role="TrG5h" value="visibleRows" />
+                    <node concept="10Oyi0" id="7ehlOh1_S5g" role="1tU5fm" />
+                    <node concept="2OqwBi" id="7ehlOh1_S5h" role="33vP2m">
+                      <node concept="Jnkvi" id="7ehlOh1_S5i" role="2Oq$k0">
+                        <ref role="1M0zk5" node="7ehlOh1_S5b" resolve="matrixOutput" />
+                      </node>
+                      <node concept="3TrcHB" id="7ehlOh1_S5j" role="2OqNvi">
+                        <ref role="3TsBF5" to="dg8j:7ehlOh1_RVY" resolve="visibleRows" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs6" id="7ehlOh1_S5k" role="3cqZAp">
+                  <node concept="1bVj0M" id="7ehlOh1_S5l" role="3cqZAk">
+                    <node concept="3clFbS" id="7ehlOh1_S5m" role="1bW5cS">
+                      <node concept="3clFbF" id="7ehlOh1_S5n" role="3cqZAp">
+                        <node concept="1rXfSq" id="7ehlOh1_S5o" role="3clFbG">
+                          <ref role="37wK5l" node="7ehlOh1_S5u" resolve="executeMatrix" />
+                          <node concept="37vLTw" id="7ehlOh1_S5p" role="37wK5m">
+                            <ref role="3cqZAo" node="6ZoYoxDIAk8" resolve="build" />
+                          </node>
+                          <node concept="37vLTw" id="7ehlOh1_S5q" role="37wK5m">
+                            <ref role="3cqZAo" node="7ehlOh1_S5f" resolve="visibleRows" />
+                          </node>
+                          <node concept="37vLTw" id="7ehlOh1_S5r" role="37wK5m">
                             <ref role="3cqZAo" node="6ZoYoxDIAkl" resolve="context" />
                           </node>
                         </node>
@@ -1405,6 +1461,7 @@
               <ref role="3cqZAo" node="7NmygpljX5k" resolve="graph" />
             </node>
             <node concept="10Nm6u" id="7ehlOh0Bw8J" role="37wK5m" />
+            <node concept="10Nm6u" id="7ehlOh1_Sbx" role="37wK5m" />
           </node>
         </node>
         <node concept="3cpWs8" id="7NmygpljX5u" role="3cqZAp">
@@ -1591,6 +1648,7 @@
             <node concept="37vLTw" id="7ehlOh0BmMa" role="37wK5m">
               <ref role="3cqZAo" node="7ehlOh0BmM1" resolve="table" />
             </node>
+            <node concept="10Nm6u" id="7ehlOh1_Sbu" role="37wK5m" />
           </node>
         </node>
         <node concept="3clFbF" id="7ehlOh0BmMb" role="3cqZAp">
@@ -1625,6 +1683,98 @@
       <node concept="3Tm6S6" id="7ehlOh0BmMh" role="1B3o_S" />
       <node concept="3uibUv" id="7ehlOh0BmMi" role="3clF45">
         <ref role="3uigEE" to="2b9v:7ehlOh0qlzY" resolve="ViewTable" />
+      </node>
+    </node>
+    <node concept="2YIFZL" id="7ehlOh1_S5u" role="jymVt">
+      <property role="TrG5h" value="executeMatrix" />
+      <node concept="37vLTG" id="7ehlOh1_S5v" role="3clF46">
+        <property role="TrG5h" value="build" />
+        <node concept="3uibUv" id="7ehlOh1_S5w" role="1tU5fm">
+          <ref role="3uigEE" to="t6h5:~Method" resolve="Method" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="7ehlOh1_S5x" role="3clF46">
+        <property role="TrG5h" value="visibleRows" />
+        <node concept="10Oyi0" id="7ehlOh1_S5y" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="7ehlOh1_S5z" role="3clF46">
+        <property role="TrG5h" value="context" />
+        <node concept="3uibUv" id="7ehlOh1_S5$" role="1tU5fm">
+          <ref role="3uigEE" to="2b9v:6ZoYoxDwEpL" resolve="ViewExecutionContext" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="7ehlOh1_S5_" role="3clF47">
+        <node concept="3clFbF" id="7ehlOh1_S5A" role="3cqZAp">
+          <node concept="2OqwBi" id="7ehlOh1_S5B" role="3clFbG">
+            <node concept="37vLTw" id="7ehlOh1_S5C" role="2Oq$k0">
+              <ref role="3cqZAo" node="7ehlOh1_S5z" resolve="context" />
+            </node>
+            <node concept="liA8E" id="7ehlOh1_S5D" role="2OqNvi">
+              <ref role="37wK5l" to="2b9v:6ZoYoxDwEqy" resolve="checkCancelled" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="7ehlOh1_S5E" role="3cqZAp">
+          <node concept="3cpWsn" id="7ehlOh1_S5F" role="3cpWs9">
+            <property role="TrG5h" value="matrix" />
+            <node concept="3uibUv" id="7ehlOh1_S5G" role="1tU5fm">
+              <ref role="3uigEE" to="2b9v:7ehlOh1kROk" resolve="ViewMatrixBuilder" />
+            </node>
+            <node concept="2ShNRf" id="7ehlOh1_S5H" role="33vP2m">
+              <node concept="HV5vD" id="7ehlOh1_S5I" role="2ShVmc">
+                <ref role="HV5vE" to="2b9v:7ehlOh1kROk" resolve="ViewMatrixBuilder" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7ehlOh1_S5J" role="3cqZAp">
+          <node concept="1rXfSq" id="7ehlOh1_S5K" role="3clFbG">
+            <ref role="37wK5l" node="7Nmygplk3jE" resolve="invoke" />
+            <node concept="37vLTw" id="7ehlOh1_S5L" role="37wK5m">
+              <ref role="3cqZAo" node="7ehlOh1_S5v" resolve="build" />
+            </node>
+            <node concept="37vLTw" id="7ehlOh1_S5M" role="37wK5m">
+              <ref role="3cqZAo" node="7ehlOh1_S5z" resolve="context" />
+            </node>
+            <node concept="10Nm6u" id="7ehlOh1_S5N" role="37wK5m" />
+            <node concept="10Nm6u" id="7ehlOh1_S9$" role="37wK5m" />
+            <node concept="37vLTw" id="7ehlOh1_S5O" role="37wK5m">
+              <ref role="3cqZAo" node="7ehlOh1_S5F" resolve="matrix" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7ehlOh1_S5P" role="3cqZAp">
+          <node concept="2OqwBi" id="7ehlOh1_S5Q" role="3clFbG">
+            <node concept="37vLTw" id="7ehlOh1_S5R" role="2Oq$k0">
+              <ref role="3cqZAo" node="7ehlOh1_S5z" resolve="context" />
+            </node>
+            <node concept="liA8E" id="7ehlOh1_S5S" role="2OqNvi">
+              <ref role="37wK5l" to="2b9v:6ZoYoxDwEqy" resolve="checkCancelled" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="7ehlOh1_S5T" role="3cqZAp">
+          <node concept="2OqwBi" id="7ehlOh1_S5U" role="3cqZAk">
+            <node concept="2OqwBi" id="7ehlOh1_S5V" role="2Oq$k0">
+              <node concept="37vLTw" id="7ehlOh1_S5W" role="2Oq$k0">
+                <ref role="3cqZAo" node="7ehlOh1_S5F" resolve="matrix" />
+              </node>
+              <node concept="liA8E" id="7ehlOh1_S5X" role="2OqNvi">
+                <ref role="37wK5l" to="2b9v:7ehlOh1kRRE" resolve="build" />
+              </node>
+            </node>
+            <node concept="liA8E" id="7ehlOh1_S5Y" role="2OqNvi">
+              <ref role="37wK5l" to="2b9v:7ehlOh1kJAh" resolve="visibleRows" />
+              <node concept="37vLTw" id="7ehlOh1_S5Z" role="37wK5m">
+                <ref role="3cqZAo" node="7ehlOh1_S5x" resolve="visibleRows" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="7ehlOh1_S60" role="1B3o_S" />
+      <node concept="3uibUv" id="7ehlOh1_S61" role="3clF45">
+        <ref role="3uigEE" to="2b9v:7ehlOh1kJsm" resolve="ViewMatrix" />
       </node>
     </node>
     <node concept="2YIFZL" id="7Nmygplk3jE" role="jymVt">
@@ -3359,6 +3509,67 @@
         </node>
       </node>
       <node concept="3Tqbb2" id="7ehlOh0BmKP" role="3clF45">
+        <ref role="ehGHo" to="tpee:fz3vP1H" resolve="Type" />
+      </node>
+    </node>
+  </node>
+  <node concept="13h7C7" id="7ehlOh1_RWU">
+    <property role="3GE5qa" value="view_definition.output" />
+    <ref role="13h7C2" to="dg8j:7ehlOh1_RVW" resolve="ViewMatrixOutput" />
+    <node concept="13hLZK" id="7ehlOh1_RWV" role="13h7CW">
+      <node concept="3clFbS" id="7ehlOh1_RWW" role="2VODD2">
+        <node concept="3clFbF" id="7ehlOh1_RWX" role="3cqZAp">
+          <node concept="37vLTI" id="7ehlOh1_RWY" role="3clFbG">
+            <node concept="2OqwBi" id="7ehlOh1_RWZ" role="37vLTJ">
+              <node concept="13iPFW" id="7ehlOh1_RX0" role="2Oq$k0" />
+              <node concept="3TrcHB" id="7ehlOh1_RX1" role="2OqNvi">
+                <ref role="3TsBF5" to="dg8j:7ehlOh1_RVY" resolve="visibleRows" />
+              </node>
+            </node>
+            <node concept="3cmrfG" id="7ehlOh1_RX2" role="37vLTx">
+              <property role="3cmrfH" value="15" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="13i0hz" id="7ehlOh1_RX3" role="13h7CS">
+      <property role="TrG5h" value="builderParameter" />
+      <property role="13i0it" value="true" />
+      <ref role="13i0hy" node="7ehlOh0BmKd" resolve="builderParameter" />
+      <node concept="3Tm1VV" id="7ehlOh1_RX4" role="1B3o_S" />
+      <node concept="3clFbS" id="7ehlOh1_RX5" role="3clF47">
+        <node concept="3cpWs6" id="7ehlOh1_RX6" role="3cqZAp">
+          <node concept="35c_gC" id="7ehlOh1_RX7" role="3cqZAk">
+            <ref role="35c_gD" to="dg8j:7ehlOh1_RVX" resolve="ViewMatrixParameter" />
+          </node>
+        </node>
+      </node>
+      <node concept="3bZ5Sz" id="7ehlOh1_RX8" role="3clF45">
+        <ref role="3bZ5Sy" to="tpee:g76ryKb" resolve="ConceptFunctionParameter" />
+      </node>
+    </node>
+  </node>
+  <node concept="13h7C7" id="7ehlOh1_RY4">
+    <property role="3GE5qa" value="view_definition.special_params" />
+    <ref role="13h7C2" to="dg8j:7ehlOh1_RVX" resolve="ViewMatrixParameter" />
+    <node concept="13hLZK" id="7ehlOh1_RY5" role="13h7CW">
+      <node concept="3clFbS" id="7ehlOh1_RY6" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="7ehlOh1_RY7" role="13h7CS">
+      <property role="TrG5h" value="getType" />
+      <ref role="13i0hy" to="tpek:27DJnJtIQ9C" resolve="getType" />
+      <node concept="3Tm1VV" id="7ehlOh1_RY8" role="1B3o_S" />
+      <node concept="3clFbS" id="7ehlOh1_RY9" role="3clF47">
+        <node concept="3cpWs6" id="7ehlOh1_RYa" role="3cqZAp">
+          <node concept="2c44tf" id="7ehlOh1_RYb" role="3cqZAk">
+            <node concept="3uibUv" id="7ehlOh1_RYc" role="2c44tc">
+              <ref role="3uigEE" to="2b9v:7ehlOh1kROk" resolve="ViewMatrixBuilder" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tqbb2" id="7ehlOh1_RYd" role="3clF45">
         <ref role="ehGHo" to="tpee:fz3vP1H" resolve="Type" />
       </node>
     </node>
