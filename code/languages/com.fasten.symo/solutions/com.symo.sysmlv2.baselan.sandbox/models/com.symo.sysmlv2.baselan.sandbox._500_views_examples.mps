@@ -34,6 +34,8 @@
     </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
+      <concept id="7270937308072120588" name="com.symo.sysmlv2.baselan.structure.SysMLv2ActorUsage" flags="ng" index="38pZT" />
+      <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
       <concept id="6353433212862553314" name="com.symo.sysmlv2.baselan.structure.SysMLv2CalculationDefinition" flags="ng" index="4Zb4U" />
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J">
@@ -41,6 +43,7 @@
       </concept>
       <concept id="6353433212885159939" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementDefinition" flags="ng" index="66VRr" />
       <concept id="6353433212885159976" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseDefinition" flags="ng" index="66VRK" />
+      <concept id="6353433212885159982" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseDefinition" flags="ng" index="66VRQ" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
       </concept>
@@ -50,6 +53,9 @@
       </concept>
       <concept id="8930763252717678368" name="com.symo.sysmlv2.baselan.structure.SysMLv2AttributeDefinition" flags="ng" index="8EhVW" />
       <concept id="8930763252716192255" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartUsage" flags="ng" index="8GF0z" />
+      <concept id="1849796888015742000" name="com.symo.sysmlv2.baselan.structure.ISysMLv2ResultExpressionOwner" flags="ngI" index="9pIx8">
+        <child id="6353433212932081546" name="result" index="SPUDi" />
+      </concept>
       <concept id="4544097993703497188" name="com.symo.sysmlv2.baselan.structure.SysMLv2MessageUsage" flags="ng" index="2cjfNC">
         <child id="7743382020003444941" name="messageEvents" index="2H1rKA" />
       </concept>
@@ -123,6 +129,10 @@
         <child id="229037784092102326" name="magnitude" index="2NRBCg" />
         <child id="229037784092102327" name="measurementReference" index="2NRBCh" />
       </concept>
+      <concept id="5832150571255009876" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureChainExpression" flags="ng" index="OOehv">
+        <child id="5832150571255009879" name="targetFeature" index="OOehs" />
+        <child id="5832150571255009878" name="operand" index="OOeht" />
+      </concept>
       <concept id="3445538194673068546" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryAllocationUsage" flags="ng" index="2QlAyT" />
       <concept id="3445538194673068544" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryInterfaceUsage" flags="ng" index="2QlAyV" />
       <concept id="3445538194673068542" name="com.symo.sysmlv2.baselan.structure.SysMLv2BinaryConnectionUsage" flags="ng" index="2QlAH5" />
@@ -133,9 +143,11 @@
         <child id="6353433212932081536" name="multiplicity" index="SPUDo" />
         <child id="6353433212932081537" name="types" index="SPUDp" />
         <child id="4117158836660161406" name="references" index="3fR_Pr" />
+        <child id="7140692429575677858" name="subsets" index="3wdj9c" />
         <child id="7140692429575677859" name="redefines" index="3wdj9d" />
       </concept>
       <concept id="6353433212932081529" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseUsage" flags="ng" index="SPUEx" />
+      <concept id="6353433212932081530" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseUsage" flags="ng" index="SPUEy" />
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
       <concept id="6353433212932081525" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementUsage" flags="ng" index="SPUEH" />
@@ -216,6 +228,7 @@
       <concept id="9009971474163998583" name="com.symo.sysmlv2.baselan.structure.SysMLv2DoActionMember" flags="ng" index="3sYOoA" />
       <concept id="9009971474163998582" name="com.symo.sysmlv2.baselan.structure.SysMLv2EntryActionMember" flags="ng" index="3sYOoB" />
       <concept id="9009971474163998584" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExitActionMember" flags="ng" index="3sYOoD" />
+      <concept id="8400219580107005963" name="com.symo.sysmlv2.baselan.structure.SysMLv2IncludeUseCaseUsage" flags="ng" index="3v7bcS" />
       <concept id="8400219580107005962" name="com.symo.sysmlv2.baselan.structure.SysMLv2ExhibitStateUsage" flags="ng" index="3v7bcT" />
       <concept id="8400219580107005961" name="com.symo.sysmlv2.baselan.structure.SysMLv2PerformActionUsage" flags="ng" index="3v7bcU" />
       <concept id="8400219580107005964" name="com.symo.sysmlv2.baselan.structure.SysMLv2SatisfyRequirementUsage" flags="ng" index="3v7bcZ">
@@ -269,6 +282,7 @@
         <child id="5477295978719479619" name="sources" index="1TgOjJ" />
       </concept>
       <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET" />
+      <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
         <property id="7683152174536561380" name="withThen" index="1W9pzm" />
       </concept>
@@ -3567,6 +3581,558 @@
             <node concept="ZC_QK" id="4bF5GcSiglj" role="2aWVGa">
               <ref role="2aWVGs" node="4bF5GcSifbm" resolve="Drone" />
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="39$mPNR1T0I">
+    <property role="TrG5h" value="UseCaseExample" />
+    <property role="3GE5qa" value="use_case" />
+    <node concept="3Z9vzX" id="39$mPNR1T0J" role="2h0jOs">
+      <property role="TrG5h" value="DroneDeliveryUseCases" />
+      <node concept="3ZUotO" id="39$mPNR1T0K" role="3Z9vGx">
+        <property role="TrG5h" value="DeliveryDrone" />
+      </node>
+      <node concept="3ZUotO" id="39$mPNR1T0L" role="3Z9vGx">
+        <property role="TrG5h" value="Operator" />
+      </node>
+      <node concept="3ZUotO" id="39$mPNR1T0M" role="3Z9vGx">
+        <property role="TrG5h" value="Recipient" />
+      </node>
+      <node concept="3ZUotO" id="39$mPNR1T0N" role="3Z9vGx">
+        <property role="TrG5h" value="MaintenanceTechnician" />
+        <node concept="35c6Ng" id="39$mPNR1T0O" role="66U85">
+          <node concept="AsIwX" id="39$mPNR1T0P" role="2_tBl3">
+            <node concept="AsIwU" id="39$mPNR1WaU" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNR1T0L" resolve="Operator" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66VRQ" id="39$mPNR1T0Q" role="3Z9vGx">
+        <property role="TrG5h" value="MonitorMission" />
+        <node concept="38pZY" id="39$mPNR1T0R" role="66U86">
+          <property role="TrG5h" value="drone" />
+          <node concept="35c6Ng" id="39$mPNR1T0S" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T0T" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaM" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0K" resolve="DeliveryDrone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="38pZT" id="39$mPNR1T0U" role="66U86">
+          <property role="TrG5h" value="operator" />
+          <node concept="35c6Ng" id="39$mPNR1T0V" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T0W" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaV" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0L" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEy" id="39$mPNR1T0X" role="3Z9vGx">
+        <property role="TrG5h" value="deliverParcel" />
+        <node concept="38pZY" id="39$mPNR1T0Y" role="SPUDq">
+          <property role="TrG5h" value="drone" />
+          <node concept="35c6Ng" id="39$mPNR1T0Z" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T10" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaN" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0K" resolve="DeliveryDrone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="38pZT" id="39$mPNR1T11" role="SPUDq">
+          <property role="TrG5h" value="operator" />
+          <node concept="35c6Ng" id="39$mPNR1T12" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T13" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaW" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0L" resolve="Operator" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="38pZT" id="39$mPNR1T14" role="SPUDq">
+          <property role="TrG5h" value="recipient" />
+          <node concept="35c6Ng" id="39$mPNR1T15" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T16" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaX" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0M" resolve="Recipient" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="38pZS" id="39$mPNR1T17" role="SPUDq">
+          <node concept="3HG_t4" id="39$mPNR1T18" role="SPUDq">
+            <property role="1_pRss" value="Bring the parcel safely to the recipient." />
+          </node>
+        </node>
+        <node concept="3v7bcS" id="39$mPNR1T19" role="SPUDq">
+          <node concept="fooMJ" id="39$mPNR1T1a" role="3fR_Pr">
+            <node concept="AsIwX" id="39$mPNR1T1e" role="fooMH">
+              <node concept="AsIwU" id="39$mPNR1WaO" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T1j" resolve="planRoute" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3v7bcS" id="39$mPNR1T1f" role="SPUDq">
+          <property role="TrG5h" value="confirmDelivery" />
+          <node concept="38pZT" id="39$mPNR1T1g" role="SPUDq">
+            <property role="TrG5h" value="recipient" />
+            <node concept="35c6Ng" id="39$mPNR1T1h" role="SPUDp">
+              <node concept="AsIwX" id="39$mPNR1T1i" role="2_tBl3">
+                <node concept="AsIwU" id="39$mPNR1WaY" role="AsIwY">
+                  <ref role="AsIwW" node="39$mPNR1T0M" resolve="Recipient" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEy" id="39$mPNR1T1j" role="3Z9vGx">
+        <property role="TrG5h" value="planRoute" />
+        <node concept="38pZY" id="39$mPNR1T1k" role="SPUDq">
+          <property role="TrG5h" value="drone" />
+          <node concept="35c6Ng" id="39$mPNR1T1l" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T1m" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaP" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0K" resolve="DeliveryDrone" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEy" id="39$mPNR1T1n" role="3Z9vGx">
+        <property role="TrG5h" value="monitorFlight" />
+        <node concept="35c6Ng" id="39$mPNR1T1o" role="SPUDp">
+          <node concept="AsIwX" id="39$mPNR1T1p" role="2_tBl3">
+            <node concept="AsIwU" id="39$mPNR1WaQ" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNR1T0Q" resolve="MonitorMission" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEy" id="39$mPNR1T1q" role="3Z9vGx">
+        <property role="TrG5h" value="performMaintenance" />
+        <node concept="38pZY" id="39$mPNR1T1r" role="SPUDq">
+          <property role="TrG5h" value="drone" />
+          <node concept="35c6Ng" id="39$mPNR1T1s" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T1t" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaR" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0K" resolve="DeliveryDrone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="38pZT" id="39$mPNR1T1u" role="SPUDq">
+          <property role="TrG5h" value="maintenanceTechnician" />
+          <node concept="35c6Ng" id="39$mPNR1T1v" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNR1T1w" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNR1WaS" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNR1T0N" resolve="MaintenanceTechnician" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEy" id="39$mPNR1T1x" role="3Z9vGx">
+        <property role="TrG5h" value="replaceBattery" />
+        <node concept="fooMJ" id="39$mPNR1T1y" role="3wdj9c">
+          <node concept="AsIwX" id="39$mPNR1T1A" role="fooMH">
+            <node concept="AsIwU" id="39$mPNR1WaT" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNR1T1q" resolve="performMaintenance" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="39$mPNRfEQU">
+    <property role="TrG5h" value="DroneDeliveryRequirements" />
+    <property role="3GE5qa" value="requirement" />
+    <node concept="3Z9vzX" id="39$mPNRfEQV" role="2h0jOs">
+      <property role="TrG5h" value="DroneDeliveryRequirements" />
+      <node concept="3Z0THl" id="39$mPNRfEQW" role="3Z9vGx">
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="39$mPNRfEQX" role="AsIwy">
+          <node concept="AsIwU" id="39$mPNRfET9" role="AsIwY">
+            <ref role="AsIwW" to="l681:4QEfSMD5_lT" resolve="DerivationConnections" />
+          </node>
+          <node concept="tU3TA" id="39$mPNRfEQY" role="AsIwY" />
+        </node>
+      </node>
+      <node concept="3Z0THl" id="39$mPNRfEQZ" role="3Z9vGx">
+        <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+        <node concept="AsIwX" id="39$mPNRfER0" role="AsIwy">
+          <node concept="AsIwU" id="39$mPNRfETa" role="AsIwY">
+            <ref role="AsIwW" to="l681:4QEfSMD5vW4" resolve="ModelingMetadata" />
+          </node>
+          <node concept="tU3TA" id="39$mPNRfER1" role="AsIwY" />
+        </node>
+      </node>
+      <node concept="3ZUotO" id="39$mPNRfER2" role="3Z9vGx">
+        <property role="TrG5h" value="Battery" />
+      </node>
+      <node concept="3ZUotO" id="39$mPNRfER3" role="3Z9vGx">
+        <property role="TrG5h" value="Gripper" />
+        <node concept="3v7bcZ" id="39$mPNRElsO" role="3w00ZY">
+          <node concept="2xFi1x" id="39$mPNRElsP" role="3fR_Pr">
+            <node concept="AsIwX" id="39$mPNRElsQ" role="2xFi1w">
+              <node concept="AsIwU" id="39$mPNRElsR" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERG" resolve="parcelDelivery" />
+              </node>
+            </node>
+            <node concept="AsIwX" id="39$mPNRElsS" role="2xFi1w">
+              <node concept="AsIwU" id="39$mPNRElsT" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERL" resolve="releaseParcel" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3ZUotO" id="39$mPNRfER4" role="3Z9vGx">
+        <property role="TrG5h" value="Drone" />
+        <node concept="8EhU9" id="39$mPNRfER5" role="3w00ZY">
+          <property role="TrG5h" value="range" />
+        </node>
+        <node concept="8GF0z" id="39$mPNRfER6" role="3w00ZY">
+          <property role="TrG5h" value="battery" />
+          <node concept="35c6Ng" id="39$mPNRfER7" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNRfER9" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNRfETm" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfER2" resolve="Battery" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8GF0z" id="39$mPNRfERa" role="3w00ZY">
+          <property role="TrG5h" value="gripper" />
+          <node concept="35c6Ng" id="39$mPNRfERb" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNRfERd" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNRfETn" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfER3" resolve="Gripper" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8GF0z" id="39$mPNRfERe" role="3Z9vGx">
+        <property role="TrG5h" value="drone" />
+        <node concept="35c6Ng" id="39$mPNRfERf" role="SPUDp">
+          <node concept="AsIwX" id="39$mPNRfERh" role="2_tBl3">
+            <node concept="AsIwU" id="39$mPNRfETo" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNRfER4" resolve="Drone" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="66VRr" id="39$mPNRfERi" role="3Z9vGx">
+        <property role="TrG5h" value="DeliveryRequirement" />
+        <node concept="3HG_t4" id="39$mPNRfERj" role="66U86">
+          <property role="1_pRss" value="A parcel shall reach the customer in time." />
+        </node>
+        <node concept="38pZY" id="39$mPNRfERk" role="66U86">
+          <property role="TrG5h" value="vehicle" />
+          <node concept="35c6Ng" id="39$mPNRfERl" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNRfERm" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNRfETp" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfER4" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8EhU9" id="39$mPNRfERn" role="66U86">
+          <property role="TrG5h" value="requiredRange" />
+        </node>
+        <node concept="3TIFEV" id="39$mPNRfERo" role="66U86">
+          <node concept="hRFjV" id="39$mPNRfERp" role="SPUDi">
+            <node concept="OOehv" id="39$mPNRfERw" role="i2xD8">
+              <node concept="8d1xg" id="39$mPNRfERq" role="OOeht">
+                <node concept="fooMJ" id="39$mPNRfERr" role="OOehQ">
+                  <node concept="AsIwX" id="39$mPNRfERv" role="fooMH">
+                    <node concept="AsIwU" id="39$mPNRfETb" role="AsIwY">
+                      <ref role="AsIwW" node="39$mPNRfERk" resolve="vehicle" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="fooMJ" id="39$mPNRfERx" role="OOehs">
+                <node concept="AsIwX" id="39$mPNRfER_" role="fooMH">
+                  <node concept="AsIwU" id="39$mPNRfETq" role="AsIwY">
+                    <ref role="AsIwW" node="39$mPNRfER5" resolve="range" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="8d1xg" id="39$mPNRfERA" role="i2xDf">
+              <node concept="fooMJ" id="39$mPNRfERB" role="OOehQ">
+                <node concept="AsIwX" id="39$mPNRfERF" role="fooMH">
+                  <node concept="AsIwU" id="39$mPNRfETc" role="AsIwY">
+                    <ref role="AsIwW" node="39$mPNRfERn" resolve="requiredRange" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEH" id="39$mPNRfERG" role="3Z9vGx">
+        <property role="TrG5h" value="parcelDelivery" />
+        <property role="6zCXJ" value="D1" />
+        <node concept="35c6Ng" id="39$mPNRfERH" role="SPUDp">
+          <node concept="AsIwX" id="39$mPNRfERI" role="2_tBl3">
+            <node concept="AsIwU" id="39$mPNRfETd" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNRfERi" resolve="DeliveryRequirement" />
+            </node>
+          </node>
+        </node>
+        <node concept="SPUEH" id="39$mPNRfERJ" role="SPUDq">
+          <property role="TrG5h" value="carryParcel" />
+          <property role="6zCXJ" value="D11" />
+          <node concept="3HG_t4" id="39$mPNRfERK" role="SPUDq">
+            <property role="1_pRss" value="The drone shall carry a parcel of two kilograms." />
+          </node>
+        </node>
+        <node concept="SPUEH" id="39$mPNRfERL" role="SPUDq">
+          <property role="TrG5h" value="releaseParcel" />
+          <property role="6zCXJ" value="D12" />
+          <node concept="3HG_t4" id="39$mPNRfERM" role="SPUDq">
+            <property role="1_pRss" value="The drone shall release the parcel at the delivery point." />
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEH" id="39$mPNRfERN" role="3Z9vGx">
+        <property role="TrG5h" value="flightRange" />
+        <property role="6zCXJ" value="D2" />
+        <node concept="3HG_t4" id="39$mPNRfERO" role="SPUDq">
+          <property role="1_pRss" value="The drone shall fly ten kilometres with a parcel." />
+        </node>
+      </node>
+      <node concept="SPUEH" id="39$mPNRfERP" role="3Z9vGx">
+        <property role="TrG5h" value="batteryEnergy" />
+        <property role="6zCXJ" value="D3" />
+        <node concept="3HG_t4" id="39$mPNRfERQ" role="SPUDq">
+          <property role="1_pRss" value="The battery shall store at least one hundred watt hours." />
+        </node>
+      </node>
+      <node concept="SPUEH" id="39$mPNRfERR" role="3Z9vGx">
+        <property role="TrG5h" value="returnToHome" />
+        <property role="6zCXJ" value="D4" />
+        <node concept="3HG_t4" id="39$mPNRfERS" role="SPUDq">
+          <property role="1_pRss" value="The drone shall return home before the battery is empty." />
+        </node>
+      </node>
+      <node concept="SPUEH" id="39$mPNRfERT" role="3Z9vGx">
+        <property role="TrG5h" value="noiseLimit" />
+        <property role="6zCXJ" value="D5" />
+        <node concept="3HG_t4" id="39$mPNRfERU" role="SPUDq">
+          <property role="1_pRss" value="The drone shall emit less than sixty decibels." />
+        </node>
+      </node>
+      <node concept="2QlAH5" id="39$mPNRfES7" role="3Z9vGx">
+        <property role="2uUmlw" value="true" />
+        <property role="TrG5h" value="energyDerivation" />
+        <node concept="35c6Ng" id="39$mPNRfESk" role="SPUDp">
+          <node concept="AsIwX" id="39$mPNRfESm" role="2_tBl3">
+            <node concept="AsIwU" id="39$mPNRfETe" role="AsIwY">
+              <ref role="AsIwW" to="l681:4QEfSMD5_m5" resolve="Derivation" />
+            </node>
+          </node>
+        </node>
+        <node concept="2uUmlD" id="39$mPNRfERV" role="2uUmly">
+          <property role="2uUgYw" value="true" />
+          <node concept="fooMJ" id="39$mPNRfERW" role="3fR_Pr">
+            <node concept="AsIwX" id="39$mPNRfES0" role="fooMH">
+              <node concept="AsIwU" id="39$mPNRfETy" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERN" resolve="flightRange" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2uUmlD" id="39$mPNRfES1" role="2uUmly">
+          <property role="2uUgYw" value="true" />
+          <node concept="fooMJ" id="39$mPNRfES2" role="3fR_Pr">
+            <node concept="AsIwX" id="39$mPNRfES6" role="fooMH">
+              <node concept="AsIwU" id="39$mPNRfETz" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERP" resolve="batteryEnergy" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1TgOjI" id="39$mPNRfESn" role="3Z9vGx">
+        <property role="TrG5h" value="returnRefinement" />
+        <node concept="AsIwX" id="39$mPNRfESo" role="1TgOjJ">
+          <node concept="AsIwU" id="39$mPNRfET$" role="AsIwY">
+            <ref role="AsIwW" node="39$mPNRfERR" resolve="returnToHome" />
+          </node>
+        </node>
+        <node concept="AsIwX" id="39$mPNRfESp" role="1TgOjC">
+          <node concept="AsIwU" id="39$mPNRfETf" role="AsIwY">
+            <ref role="AsIwW" node="39$mPNRfERN" resolve="flightRange" />
+          </node>
+        </node>
+        <node concept="sG$4X" id="39$mPNRfESq" role="1y9Dp3">
+          <node concept="35c6Ng" id="39$mPNRfESr" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNRfESs" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNRfETg" role="AsIwY">
+                <property role="27wswJ" value="true" />
+                <ref role="AsIwW" to="l681:4QEfSMD5vWT" resolve="Refinement" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1TgOjI" id="39$mPNRElrs" role="3Z9vGx">
+        <property role="TrG5h" value="noiseBudget" />
+        <node concept="AsIwX" id="39$mPNRElrt" role="1TgOjJ">
+          <node concept="AsIwU" id="39$mPNRElru" role="AsIwY">
+            <ref role="AsIwW" node="39$mPNRfERT" resolve="noiseLimit" />
+          </node>
+        </node>
+        <node concept="AsIwX" id="39$mPNRElrv" role="1TgOjC">
+          <node concept="AsIwU" id="39$mPNRElrw" role="AsIwY">
+            <ref role="AsIwW" node="39$mPNRfERG" resolve="parcelDelivery" />
+          </node>
+        </node>
+      </node>
+      <node concept="1TgOjI" id="39$mPNRElsx" role="3Z9vGx">
+        <node concept="AsIwX" id="39$mPNRElsy" role="1TgOjJ">
+          <node concept="AsIwU" id="39$mPNRElsz" role="AsIwY">
+            <ref role="AsIwW" node="39$mPNRfERR" resolve="returnToHome" />
+          </node>
+        </node>
+        <node concept="AsIwX" id="39$mPNREls$" role="1TgOjC">
+          <node concept="AsIwU" id="39$mPNREls_" role="AsIwY">
+            <ref role="AsIwW" node="39$mPNRfERP" resolve="batteryEnergy" />
+          </node>
+        </node>
+      </node>
+      <node concept="3v7bcZ" id="39$mPNRfESt" role="3Z9vGx">
+        <node concept="fooMJ" id="39$mPNRfESu" role="3fR_Pr">
+          <node concept="AsIwX" id="39$mPNRfESy" role="fooMH">
+            <node concept="AsIwU" id="39$mPNRfETh" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNRfERN" resolve="flightRange" />
+            </node>
+          </node>
+        </node>
+        <node concept="8d1xg" id="39$mPNRfESz" role="3v7bcw">
+          <node concept="fooMJ" id="39$mPNRfES$" role="OOehQ">
+            <node concept="AsIwX" id="39$mPNRfESC" role="fooMH">
+              <node concept="AsIwU" id="39$mPNRfETr" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERe" resolve="drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3v7bcZ" id="39$mPNRfESD" role="3Z9vGx">
+        <node concept="fooMJ" id="39$mPNRfESE" role="3fR_Pr">
+          <node concept="AsIwX" id="39$mPNRfESI" role="fooMH">
+            <node concept="AsIwU" id="39$mPNRfETi" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNRfERP" resolve="batteryEnergy" />
+            </node>
+          </node>
+        </node>
+        <node concept="8d1xg" id="39$mPNRfESJ" role="3v7bcw">
+          <node concept="2xFi1x" id="39$mPNRfESK" role="OOehQ">
+            <node concept="AsIwX" id="39$mPNRfESL" role="2xFi1w">
+              <node concept="AsIwU" id="39$mPNRfETs" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERe" resolve="drone" />
+              </node>
+            </node>
+            <node concept="AsIwX" id="39$mPNRfESM" role="2xFi1w">
+              <node concept="AsIwU" id="39$mPNRfETt" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfER6" resolve="battery" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3v7bcZ" id="39$mPNRfESN" role="3Z9vGx">
+        <node concept="2xFi1x" id="39$mPNRfESO" role="3fR_Pr">
+          <node concept="AsIwX" id="39$mPNRfESP" role="2xFi1w">
+            <node concept="AsIwU" id="39$mPNRfETj" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNRfERG" resolve="parcelDelivery" />
+            </node>
+          </node>
+          <node concept="AsIwX" id="39$mPNRfESQ" role="2xFi1w">
+            <node concept="AsIwU" id="39$mPNRfETu" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNRfERJ" resolve="carryParcel" />
+            </node>
+          </node>
+        </node>
+        <node concept="8d1xg" id="39$mPNRfESR" role="3v7bcw">
+          <node concept="2xFi1x" id="39$mPNRfESS" role="OOehQ">
+            <node concept="AsIwX" id="39$mPNRfEST" role="2xFi1w">
+              <node concept="AsIwU" id="39$mPNRfETv" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERe" resolve="drone" />
+              </node>
+            </node>
+            <node concept="AsIwX" id="39$mPNRfESU" role="2xFi1w">
+              <node concept="AsIwU" id="39$mPNRfETw" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNRfERa" resolve="gripper" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="SPUEx" id="39$mPNRfESV" role="3Z9vGx">
+        <property role="TrG5h" value="deliveryFlightTest" />
+        <node concept="38pZS" id="39$mPNRfESW" role="SPUDq">
+          <node concept="3TIFET" id="39$mPNRfESX" role="SPUDq">
+            <node concept="fooMJ" id="39$mPNRfESY" role="3fR_Pr">
+              <node concept="AsIwX" id="39$mPNRfET2" role="fooMH">
+                <node concept="AsIwU" id="39$mPNRfETk" role="AsIwY">
+                  <ref role="AsIwW" node="39$mPNRfERN" resolve="flightRange" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3TIFET" id="39$mPNRfET3" role="SPUDq">
+            <node concept="fooMJ" id="39$mPNRfET4" role="3fR_Pr">
+              <node concept="AsIwX" id="39$mPNRfET8" role="fooMH">
+                <node concept="AsIwU" id="39$mPNRfETl" role="AsIwY">
+                  <ref role="AsIwW" node="39$mPNRfERP" resolve="batteryEnergy" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="39$mPNRfEVm">
+    <property role="TrG5h" value="Drone requirements" />
+    <property role="3GE5qa" value="requirement" />
+    <ref role="6BkB6" to="ilfp:39$mPNRbjcu" resolve="Requirement View" />
+    <node concept="6BkBb" id="39$mPNRfEVn" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNRbjcv" resolve="root" />
+      <node concept="2tJFMh" id="39$mPNRfEVo" role="6JM34">
+        <node concept="ZC_QK" id="39$mPNRfEVp" role="2tJFKM">
+          <ref role="2aWVGs" node="39$mPNRfEQU" resolve="DroneDeliveryRequirements" />
+          <node concept="ZC_QK" id="39$mPNRfEVq" role="2aWVGa">
+            <ref role="2aWVGs" node="39$mPNRfEQV" resolve="DroneDeliveryRequirements" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="39$mPNRiLGn">
+    <property role="TrG5h" value="Drone delivery use cases" />
+    <property role="3GE5qa" value="use_case" />
+    <ref role="6BkB6" to="ilfp:39$mPNRiL$M" resolve="Use Case View" />
+    <node concept="6BkBb" id="39$mPNRiLGo" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNRiL$N" resolve="root" />
+      <node concept="2tJFMh" id="39$mPNRiLGp" role="6JM34">
+        <node concept="ZC_QK" id="39$mPNRiLGq" role="2tJFKM">
+          <ref role="2aWVGs" node="39$mPNR1T0I" resolve="UseCaseExample" />
+          <node concept="ZC_QK" id="39$mPNRiLGr" role="2aWVGa">
+            <ref role="2aWVGs" node="39$mPNR1T0J" resolve="DroneDeliveryUseCases" />
           </node>
         </node>
       </node>
