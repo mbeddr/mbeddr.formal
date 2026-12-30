@@ -148,9 +148,11 @@
       </concept>
       <concept id="6353433212932081529" name="com.symo.sysmlv2.baselan.structure.SysMLv2VerificationCaseUsage" flags="ng" index="SPUEx" />
       <concept id="6353433212932081530" name="com.symo.sysmlv2.baselan.structure.SysMLv2UseCaseUsage" flags="ng" index="SPUEy" />
+      <concept id="6353433212932081533" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConstraintUsage" flags="ng" index="SPUE_" />
       <concept id="6353433212932081523" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionUsage" flags="ng" index="SPUEF" />
       <concept id="6353433212932081524" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateUsage" flags="ng" index="SPUEG" />
       <concept id="6353433212932081525" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementUsage" flags="ng" index="SPUEH" />
+      <concept id="6353433212932081526" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConcernUsage" flags="ng" index="SPUEI" />
       <concept id="7743382020224282261" name="com.symo.sysmlv2.baselan.structure.SysMLv2LiteralRational" flags="ng" index="2SUQDY">
         <property id="7743382020224282267" name="value" index="2SUQDK" />
       </concept>
@@ -281,6 +283,7 @@
         <child id="5477295978719479620" name="targets" index="1TgOjC" />
         <child id="5477295978719479619" name="sources" index="1TgOjJ" />
       </concept>
+      <concept id="7406476705817406954" name="com.symo.sysmlv2.baselan.structure.SysMLv2FramedConcernUsage" flags="ng" index="3TIFES" />
       <concept id="7406476705817406955" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementVerificationUsage" flags="ng" index="3TIFET" />
       <concept id="7406476705817406953" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementConstraintUsage" flags="ng" index="3TIFEV" />
       <concept id="6498325045999509491" name="com.symo.sysmlv2.baselan.structure.ISysMLv2SupportSourceSuccession" flags="ngI" index="1VZqZ0">
@@ -3879,6 +3882,9 @@
             </node>
           </node>
         </node>
+        <node concept="3TIFES" id="39$mPNSM7y0" role="66U86">
+          <property role="TrG5h" value="operatorAwareness" />
+        </node>
       </node>
       <node concept="SPUEH" id="39$mPNRfERG" role="3Z9vGx">
         <property role="TrG5h" value="parcelDelivery" />
@@ -3925,12 +3931,42 @@
         <node concept="3HG_t4" id="39$mPNRfERS" role="SPUDq">
           <property role="1_pRss" value="The drone shall return home before the battery is empty." />
         </node>
+        <node concept="3TIFES" id="39$mPNSM7ue" role="SPUDq">
+          <node concept="fooMJ" id="39$mPNSM7uf" role="3fR_Pr">
+            <node concept="AsIwX" id="39$mPNSM7uj" role="fooMH">
+              <node concept="AsIwU" id="39$mPNSM7uk" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNSM7sW" resolve="safeLanding" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3TIFEV" id="39$mPNSM7uz" role="SPUDq">
+          <node concept="fooMJ" id="39$mPNSM7u$" role="3fR_Pr">
+            <node concept="AsIwX" id="39$mPNSM7uC" role="fooMH">
+              <node concept="AsIwU" id="39$mPNSM7uD" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNSM7tc" resolve="batteryReserve" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="SPUEH" id="39$mPNRfERT" role="3Z9vGx">
         <property role="TrG5h" value="noiseLimit" />
         <property role="6zCXJ" value="D5" />
         <node concept="3HG_t4" id="39$mPNRfERU" role="SPUDq">
           <property role="1_pRss" value="The drone shall emit less than sixty decibels." />
+        </node>
+      </node>
+      <node concept="SPUEI" id="39$mPNSM7sW" role="3Z9vGx">
+        <property role="TrG5h" value="safeLanding" />
+        <node concept="3HG_t4" id="39$mPNSM7sX" role="SPUDq">
+          <property role="1_pRss" value="The drone shall never land where people stand." />
+        </node>
+      </node>
+      <node concept="SPUE_" id="39$mPNSM7tc" role="3Z9vGx">
+        <property role="TrG5h" value="batteryReserve" />
+        <node concept="3HG_t4" id="39$mPNSM7td" role="SPUDq">
+          <property role="1_pRss" value="At least twenty percent charge is left on arrival." />
         </node>
       </node>
       <node concept="2QlAH5" id="39$mPNRfES7" role="3Z9vGx">
