@@ -3131,7 +3131,7 @@
         <node concept="17QB3L" id="4bF5GcRGsux" role="1tU5fm" />
       </node>
       <node concept="37vLTG" id="4bF5GcRGsuy" role="3clF46">
-        <property role="TrG5h" value="shape" />
+        <property role="TrG5h" value="kind" />
         <node concept="17QB3L" id="4bF5GcRGsuz" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="4bF5GcRGsu$" role="3clF47">
@@ -3149,7 +3149,7 @@
                 </node>
               </node>
               <node concept="37vLTw" id="4bF5GcRGsuG" role="3uHU7w">
-                <ref role="3cqZAo" node="4bF5GcRGsuy" resolve="shape" />
+                <ref role="3cqZAo" node="4bF5GcRGsuy" resolve="kind" />
               </node>
             </node>
           </node>
@@ -3208,7 +3208,7 @@
                 <node concept="liA8E" id="4bF5GcRGsv4" role="2OqNvi">
                   <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                   <node concept="37vLTw" id="4bF5GcRGsv5" role="37wK5m">
-                    <ref role="3cqZAo" node="4bF5GcRGsuy" resolve="shape" />
+                    <ref role="3cqZAo" node="39$mPNQSduU" resolve="shape" />
                   </node>
                 </node>
               </node>
@@ -3221,7 +3221,7 @@
                 <node concept="liA8E" id="4bF5GcRGsv9" role="2OqNvi">
                   <ref role="37wK5l" to="2b9v:7NmygpmGGCG" resolve="tooltip" />
                   <node concept="37vLTw" id="4bF5GcRGsva" role="37wK5m">
-                    <ref role="3cqZAo" node="4bF5GcRGsuy" resolve="shape" />
+                    <ref role="3cqZAo" node="4bF5GcRGsuy" resolve="kind" />
                   </node>
                 </node>
               </node>
@@ -3248,6 +3248,10 @@
         </node>
       </node>
       <node concept="3Tm1VV" id="4bF5GcRGsvi" role="1B3o_S" />
+      <node concept="37vLTG" id="39$mPNQSduU" role="3clF46">
+        <property role="TrG5h" value="shape" />
+        <node concept="17QB3L" id="39$mPNQSduV" role="1tU5fm" />
+      </node>
     </node>
     <node concept="2YIFZL" id="4bF5GcRGsyV" role="jymVt">
       <property role="TrG5h" value="transitionText" />
@@ -10550,6 +10554,9 @@
                         <node concept="Xl_RD" id="4bF5GcRLNMZ" role="37wK5m">
                           <property role="Xl_RC" value="initial" />
                         </node>
+                        <node concept="Xl_RD" id="39$mPNQSdxY" role="37wK5m">
+                          <property role="Xl_RC" value="filledCircle" />
+                        </node>
                       </node>
                     </node>
                   </node>
@@ -10612,6 +10619,9 @@
                     </node>
                     <node concept="Xl_RD" id="4bF5GcRLNNQ" role="37wK5m">
                       <property role="Xl_RC" value="initial" />
+                    </node>
+                    <node concept="Xl_RD" id="39$mPNQSdxZ" role="37wK5m">
+                      <property role="Xl_RC" value="filledCircle" />
                     </node>
                   </node>
                 </node>
@@ -10933,6 +10943,9 @@
                     </node>
                     <node concept="Xl_RD" id="4bF5GcRLNNV" role="37wK5m">
                       <property role="Xl_RC" value="final" />
+                    </node>
+                    <node concept="Xl_RD" id="39$mPNQSdy0" role="37wK5m">
+                      <property role="Xl_RC" value="ringedCircle" />
                     </node>
                   </node>
                 </node>
@@ -14970,6 +14983,9 @@
                 <node concept="Xl_RD" id="4bF5GcRLnmm" role="37wK5m">
                   <property role="Xl_RC" value="initial" />
                 </node>
+                <node concept="Xl_RD" id="39$mPNQSdy1" role="37wK5m">
+                  <property role="Xl_RC" value="filledCircle" />
+                </node>
               </node>
             </node>
           </node>
@@ -15018,6 +15034,9 @@
                 </node>
                 <node concept="Xl_RD" id="4bF5GcRLnmB" role="37wK5m">
                   <property role="Xl_RC" value="final" />
+                </node>
+                <node concept="Xl_RD" id="39$mPNQSdy2" role="37wK5m">
+                  <property role="Xl_RC" value="ringedCircle" />
                 </node>
               </node>
             </node>
@@ -18289,7 +18308,7 @@
                 <node concept="liA8E" id="4bF5GcS8COy" role="2OqNvi">
                   <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
                   <node concept="Xl_RD" id="4bF5GcS8COz" role="37wK5m">
-                    <property role="Xl_RC" value="lifeline" />
+                    <property role="Xl_RC" value="headedLine" />
                   </node>
                 </node>
               </node>
@@ -18984,7 +19003,7 @@
             <node concept="liA8E" id="4bF5GcS8CSU" role="2OqNvi">
               <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
               <node concept="Xl_RD" id="4bF5GcS8CSV" role="37wK5m">
-                <property role="Xl_RC" value="initial" />
+                <property role="Xl_RC" value="filledCircle" />
               </node>
             </node>
           </node>
