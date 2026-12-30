@@ -4513,6 +4513,35 @@
                 </node>
               </node>
             </node>
+            <node concept="3clFbJ" id="39$mPNRbjlM" role="3cqZAp">
+              <node concept="2OqwBi" id="39$mPNRbjmh" role="3clFbw">
+                <node concept="Xl_RD" id="39$mPNRbjlO" role="2Oq$k0">
+                  <property role="Xl_RC" value="stickFigure" />
+                </node>
+                <node concept="liA8E" id="39$mPNRbjmi" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="2OqwBi" id="39$mPNRblET" role="37wK5m">
+                    <node concept="37vLTw" id="39$mPNRblES" role="2Oq$k0">
+                      <ref role="3cqZAo" node="4bF5GcRgz_T" resolve="spec" />
+                    </node>
+                    <node concept="2OwXpG" id="39$mPNRblEU" role="2OqNvi">
+                      <ref role="2Oxat5" node="4bF5GcPAF2x" resolve="shape" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="39$mPNRbjlR" role="3clFbx">
+                <node concept="3clFbF" id="39$mPNRbjlS" role="3cqZAp">
+                  <node concept="2YIFZM" id="39$mPNRblEI" role="3clFbG">
+                    <ref role="1Pybhc" to="s6nb:7JXu42ki_zC" resolve="SvgWriter" />
+                    <ref role="37wK5l" to="s6nb:39$mPNR3983" resolve="sizeStickFigure" />
+                    <node concept="37vLTw" id="39$mPNRblEJ" role="37wK5m">
+                      <ref role="3cqZAo" node="4bF5GcRgz_X" resolve="node" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
             <node concept="3clFbF" id="4bF5GcRSXMy" role="3cqZAp">
               <node concept="37vLTI" id="4bF5GcRSXMz" role="3clFbG">
                 <node concept="2OqwBi" id="4bF5GcRSXN1" role="37vLTJ">

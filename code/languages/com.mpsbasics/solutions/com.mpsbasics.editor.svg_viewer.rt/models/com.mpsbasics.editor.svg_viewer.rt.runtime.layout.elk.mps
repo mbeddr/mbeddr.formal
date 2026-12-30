@@ -2152,34 +2152,52 @@
               </node>
             </node>
             <node concept="3clFbJ" id="4bF5GcREDAE" role="3cqZAp">
-              <node concept="22lmx$" id="4bF5GcREDAF" role="3clFbw">
-                <node concept="2OqwBi" id="4bF5GcREDBn" role="3uHU7B">
-                  <node concept="Xl_RD" id="4bF5GcREDAH" role="2Oq$k0">
-                    <property role="Xl_RC" value="diamond" />
-                  </node>
-                  <node concept="liA8E" id="4bF5GcREDBo" role="2OqNvi">
-                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-                    <node concept="2OqwBi" id="4bF5GcREDBP" role="37wK5m">
-                      <node concept="37vLTw" id="4bF5GcREDBO" role="2Oq$k0">
-                        <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
+              <node concept="22lmx$" id="39$mPNRbA3A" role="3clFbw">
+                <node concept="22lmx$" id="39$mPNRbA3B" role="3uHU7B">
+                  <node concept="2OqwBi" id="39$mPNRbA4n" role="3uHU7B">
+                    <node concept="Xl_RD" id="39$mPNRbA3D" role="2Oq$k0">
+                      <property role="Xl_RC" value="diamond" />
+                    </node>
+                    <node concept="liA8E" id="39$mPNRbA4o" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="2OqwBi" id="39$mPNRbA4Z" role="37wK5m">
+                        <node concept="37vLTw" id="39$mPNRbA4Y" role="2Oq$k0">
+                          <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
+                        </node>
+                        <node concept="2OwXpG" id="39$mPNRbA50" role="2OqNvi">
+                          <ref role="2Oxat5" to="s6nb:7JXu42kiers" resolve="shape" />
+                        </node>
                       </node>
-                      <node concept="2OwXpG" id="4bF5GcREDBQ" role="2OqNvi">
-                        <ref role="2Oxat5" to="s6nb:7JXu42kiers" resolve="shape" />
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="39$mPNRbA4C" role="3uHU7w">
+                    <node concept="Xl_RD" id="39$mPNRbA3G" role="2Oq$k0">
+                      <property role="Xl_RC" value="bar" />
+                    </node>
+                    <node concept="liA8E" id="39$mPNRbA4D" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="2OqwBi" id="39$mPNRbA54" role="37wK5m">
+                        <node concept="37vLTw" id="39$mPNRbA53" role="2Oq$k0">
+                          <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
+                        </node>
+                        <node concept="2OwXpG" id="39$mPNRbA55" role="2OqNvi">
+                          <ref role="2Oxat5" to="s6nb:7JXu42kiers" resolve="shape" />
+                        </node>
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="2OqwBi" id="4bF5GcREDBC" role="3uHU7w">
-                  <node concept="Xl_RD" id="4bF5GcREDAK" role="2Oq$k0">
-                    <property role="Xl_RC" value="bar" />
+                <node concept="2OqwBi" id="39$mPNRbA4T" role="3uHU7w">
+                  <node concept="Xl_RD" id="39$mPNRbA3J" role="2Oq$k0">
+                    <property role="Xl_RC" value="stickFigure" />
                   </node>
-                  <node concept="liA8E" id="4bF5GcREDBD" role="2OqNvi">
+                  <node concept="liA8E" id="39$mPNRbA4U" role="2OqNvi">
                     <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-                    <node concept="2OqwBi" id="4bF5GcREDBU" role="37wK5m">
-                      <node concept="37vLTw" id="4bF5GcREDBT" role="2Oq$k0">
+                    <node concept="2OqwBi" id="39$mPNRbA59" role="37wK5m">
+                      <node concept="37vLTw" id="39$mPNRbA58" role="2Oq$k0">
                         <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
                       </node>
-                      <node concept="2OwXpG" id="4bF5GcREDBV" role="2OqNvi">
+                      <node concept="2OwXpG" id="39$mPNRbA5a" role="2OqNvi">
                         <ref role="2Oxat5" to="s6nb:7JXu42kiers" resolve="shape" />
                       </node>
                     </node>
@@ -2858,6 +2876,31 @@
                   </node>
                   <node concept="37vLTw" id="7IsGrgNbOkr" role="37wK5m">
                     <ref role="3cqZAo" node="7IsGrgNbN9s" resolve="elkEdge" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="39$mPNRnIxB" role="3cqZAp">
+          <node concept="3fqX7Q" id="39$mPNRnIxC" role="3clFbw">
+            <node concept="37vLTw" id="39$mPNRnIxD" role="3fr31v">
+              <ref role="3cqZAo" node="ALyYuEuvUW" resolve="isTree" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="39$mPNRnIxF" role="3clFbx">
+            <node concept="3clFbF" id="39$mPNRnIxG" role="3cqZAp">
+              <node concept="1rXfSq" id="39$mPNRnIxH" role="3clFbG">
+                <ref role="37wK5l" node="39$mPNRn0SK" resolve="includeCrossContainerEdges" />
+                <node concept="37vLTw" id="39$mPNRnIxI" role="37wK5m">
+                  <ref role="3cqZAo" node="7IsGrgNbN1r" resolve="root" />
+                </node>
+                <node concept="2OqwBi" id="39$mPNRnI_F" role="37wK5m">
+                  <node concept="37vLTw" id="39$mPNRnIxU" role="2Oq$k0">
+                    <ref role="3cqZAo" node="7IsGrgNbN8W" resolve="edgeById" />
+                  </node>
+                  <node concept="liA8E" id="39$mPNRnI_G" role="2OqNvi">
+                    <ref role="37wK5l" to="33ny:~Map.values()" resolve="values" />
                   </node>
                 </node>
               </node>
@@ -7511,6 +7554,247 @@
       </node>
       <node concept="3Tm6S6" id="4bF5GcRAMlR" role="1B3o_S" />
       <node concept="3cqZAl" id="4bF5GcRAMlS" role="3clF45" />
+    </node>
+    <node concept="2YIFZL" id="39$mPNRn0SK" role="jymVt">
+      <property role="TrG5h" value="includeCrossContainerEdges" />
+      <node concept="37vLTG" id="39$mPNRn0SL" role="3clF46">
+        <property role="TrG5h" value="root" />
+        <node concept="3uibUv" id="39$mPNRn0SM" role="1tU5fm">
+          <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="39$mPNRn0SN" role="3clF46">
+        <property role="TrG5h" value="edges" />
+        <node concept="3uibUv" id="39$mPNRn0SO" role="1tU5fm">
+          <ref role="3uigEE" to="wyt6:~Iterable" resolve="Iterable" />
+          <node concept="3uibUv" id="39$mPNRn0SP" role="11_B2D">
+            <ref role="3uigEE" to="8ob7:~ElkEdge" resolve="ElkEdge" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="39$mPNRn0SQ" role="3clF47">
+        <node concept="1DcWWT" id="39$mPNRn0SR" role="3cqZAp">
+          <node concept="37vLTw" id="39$mPNRn0T_" role="1DdaDG">
+            <ref role="3cqZAo" node="39$mPNRn0SN" resolve="edges" />
+          </node>
+          <node concept="3cpWsn" id="39$mPNRn0Ty" role="1Duv9x">
+            <property role="TrG5h" value="edge" />
+            <node concept="3uibUv" id="39$mPNRn0T$" role="1tU5fm">
+              <ref role="3uigEE" to="8ob7:~ElkEdge" resolve="ElkEdge" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="39$mPNRn0ST" role="2LFqv$">
+            <node concept="3cpWs8" id="39$mPNRn0SV" role="3cqZAp">
+              <node concept="3cpWsn" id="39$mPNRn0SU" role="3cpWs9">
+                <property role="TrG5h" value="source" />
+                <node concept="3uibUv" id="39$mPNRn0SW" role="1tU5fm">
+                  <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
+                </node>
+                <node concept="2YIFZM" id="39$mPNRn0Uy" role="33vP2m">
+                  <ref role="1Pybhc" to="m1h9:~ElkGraphUtil" resolve="ElkGraphUtil" />
+                  <ref role="37wK5l" to="m1h9:~ElkGraphUtil.connectableShapeToNode(org.eclipse.elk.graph.ElkConnectableShape)" resolve="connectableShapeToNode" />
+                  <node concept="2OqwBi" id="39$mPNRn0ZL" role="37wK5m">
+                    <node concept="2OqwBi" id="39$mPNRn0WI" role="2Oq$k0">
+                      <node concept="37vLTw" id="39$mPNRn0Vc" role="2Oq$k0">
+                        <ref role="3cqZAo" node="39$mPNRn0Ty" resolve="edge" />
+                      </node>
+                      <node concept="liA8E" id="39$mPNRn0WJ" role="2OqNvi">
+                        <ref role="37wK5l" to="8ob7:~ElkEdge.getSources()" resolve="getSources" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="39$mPNRn0ZM" role="2OqNvi">
+                      <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                      <node concept="3cmrfG" id="39$mPNRn0ZN" role="37wK5m">
+                        <property role="3cmrfH" value="0" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="39$mPNRn0T2" role="3cqZAp">
+              <node concept="3cpWsn" id="39$mPNRn0T1" role="3cpWs9">
+                <property role="TrG5h" value="target" />
+                <node concept="3uibUv" id="39$mPNRn0T3" role="1tU5fm">
+                  <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
+                </node>
+                <node concept="2YIFZM" id="39$mPNRn0UC" role="33vP2m">
+                  <ref role="1Pybhc" to="m1h9:~ElkGraphUtil" resolve="ElkGraphUtil" />
+                  <ref role="37wK5l" to="m1h9:~ElkGraphUtil.connectableShapeToNode(org.eclipse.elk.graph.ElkConnectableShape)" resolve="connectableShapeToNode" />
+                  <node concept="2OqwBi" id="39$mPNRn12r" role="37wK5m">
+                    <node concept="2OqwBi" id="39$mPNRn0X2" role="2Oq$k0">
+                      <node concept="37vLTw" id="39$mPNRn0Vo" role="2Oq$k0">
+                        <ref role="3cqZAo" node="39$mPNRn0Ty" resolve="edge" />
+                      </node>
+                      <node concept="liA8E" id="39$mPNRn0X3" role="2OqNvi">
+                        <ref role="37wK5l" to="8ob7:~ElkEdge.getTargets()" resolve="getTargets" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="39$mPNRn12s" role="2OqNvi">
+                      <ref role="37wK5l" to="33ny:~List.get(int)" resolve="get" />
+                      <node concept="3cmrfG" id="39$mPNRn12t" role="37wK5m">
+                        <property role="3cmrfH" value="0" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="39$mPNRn0T9" role="3cqZAp">
+              <node concept="3cpWsn" id="39$mPNRn0T8" role="3cpWs9">
+                <property role="TrG5h" value="nested" />
+                <node concept="10P_77" id="39$mPNRn0Ta" role="1tU5fm" />
+                <node concept="22lmx$" id="39$mPNRn0Tb" role="33vP2m">
+                  <node concept="3y3z36" id="39$mPNRn0Tc" role="3uHU7B">
+                    <node concept="2OqwBi" id="39$mPNRn0V_" role="3uHU7B">
+                      <node concept="37vLTw" id="39$mPNRn0UI" role="2Oq$k0">
+                        <ref role="3cqZAo" node="39$mPNRn0SU" resolve="source" />
+                      </node>
+                      <node concept="liA8E" id="39$mPNRn0VA" role="2OqNvi">
+                        <ref role="37wK5l" to="8ob7:~ElkNode.getParent()" resolve="getParent" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="39$mPNRn0Te" role="3uHU7w">
+                      <ref role="3cqZAo" node="39$mPNRn0SL" resolve="root" />
+                    </node>
+                  </node>
+                  <node concept="3y3z36" id="39$mPNRn0Tf" role="3uHU7w">
+                    <node concept="2OqwBi" id="39$mPNRn0VM" role="3uHU7B">
+                      <node concept="37vLTw" id="39$mPNRn0UM" role="2Oq$k0">
+                        <ref role="3cqZAo" node="39$mPNRn0T1" resolve="target" />
+                      </node>
+                      <node concept="liA8E" id="39$mPNRn0VN" role="2OqNvi">
+                        <ref role="37wK5l" to="8ob7:~ElkNode.getParent()" resolve="getParent" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="39$mPNRn0Th" role="3uHU7w">
+                      <ref role="3cqZAo" node="39$mPNRn0SL" resolve="root" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="39$mPNRn0Ti" role="3cqZAp">
+              <node concept="1Wc70l" id="39$mPNRn0Tj" role="3clFbw">
+                <node concept="37vLTw" id="39$mPNRn0Tk" role="3uHU7B">
+                  <ref role="3cqZAo" node="39$mPNRn0T8" resolve="nested" />
+                </node>
+                <node concept="3y3z36" id="39$mPNRn0Tl" role="3uHU7w">
+                  <node concept="1rXfSq" id="39$mPNRn0Tm" role="3uHU7B">
+                    <ref role="37wK5l" node="39$mPNRn0TC" resolve="topAncestor" />
+                    <node concept="37vLTw" id="39$mPNRn0Tn" role="37wK5m">
+                      <ref role="3cqZAo" node="39$mPNRn0SU" resolve="source" />
+                    </node>
+                    <node concept="37vLTw" id="39$mPNRn0To" role="37wK5m">
+                      <ref role="3cqZAo" node="39$mPNRn0SL" resolve="root" />
+                    </node>
+                  </node>
+                  <node concept="1rXfSq" id="39$mPNRn0Tp" role="3uHU7w">
+                    <ref role="37wK5l" node="39$mPNRn0TC" resolve="topAncestor" />
+                    <node concept="37vLTw" id="39$mPNRn0Tq" role="37wK5m">
+                      <ref role="3cqZAo" node="39$mPNRn0T1" resolve="target" />
+                    </node>
+                    <node concept="37vLTw" id="39$mPNRn0Tr" role="37wK5m">
+                      <ref role="3cqZAo" node="39$mPNRn0SL" resolve="root" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="39$mPNRn0Tt" role="3clFbx">
+                <node concept="3clFbF" id="39$mPNRn0Tu" role="3cqZAp">
+                  <node concept="2OqwBi" id="39$mPNRn0VY" role="3clFbG">
+                    <node concept="37vLTw" id="39$mPNRn0UQ" role="2Oq$k0">
+                      <ref role="3cqZAo" node="39$mPNRn0SL" resolve="root" />
+                    </node>
+                    <node concept="liA8E" id="39$mPNRn0VZ" role="2OqNvi">
+                      <ref role="37wK5l" to="voxa:~IPropertyHolder.setProperty(org.eclipse.elk.graph.properties.IProperty,java.lang.Object)" resolve="setProperty" />
+                      <node concept="10M0yZ" id="39$mPNRn0X6" role="37wK5m">
+                        <ref role="1PxDUh" to="gwyy:~CoreOptions" resolve="CoreOptions" />
+                        <ref role="3cqZAo" to="gwyy:~CoreOptions.HIERARCHY_HANDLING" resolve="HIERARCHY_HANDLING" />
+                      </node>
+                      <node concept="Rm8GO" id="39$mPNRn0X9" role="37wK5m">
+                        <ref role="1Px2BO" to="gwyy:~HierarchyHandling" resolve="HierarchyHandling" />
+                        <ref role="Rm8GQ" to="gwyy:~HierarchyHandling.INCLUDE_CHILDREN" resolve="INCLUDE_CHILDREN" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="39$mPNRn0TA" role="1B3o_S" />
+      <node concept="3cqZAl" id="39$mPNRn0TB" role="3clF45" />
+    </node>
+    <node concept="2YIFZL" id="39$mPNRn0TC" role="jymVt">
+      <property role="TrG5h" value="topAncestor" />
+      <node concept="37vLTG" id="39$mPNRn0TD" role="3clF46">
+        <property role="TrG5h" value="node" />
+        <node concept="3uibUv" id="39$mPNRn0TE" role="1tU5fm">
+          <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="39$mPNRn0TF" role="3clF46">
+        <property role="TrG5h" value="root" />
+        <node concept="3uibUv" id="39$mPNRn0TG" role="1tU5fm">
+          <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="39$mPNRn0TH" role="3clF47">
+        <node concept="3cpWs8" id="39$mPNRn0TJ" role="3cqZAp">
+          <node concept="3cpWsn" id="39$mPNRn0TI" role="3cpWs9">
+            <property role="TrG5h" value="current" />
+            <node concept="3uibUv" id="39$mPNRn0TK" role="1tU5fm">
+              <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
+            </node>
+            <node concept="37vLTw" id="39$mPNRn0TL" role="33vP2m">
+              <ref role="3cqZAo" node="39$mPNRn0TD" resolve="node" />
+            </node>
+          </node>
+        </node>
+        <node concept="2$JKZl" id="39$mPNRn0TV" role="3cqZAp">
+          <node concept="3y3z36" id="39$mPNRn0TM" role="2$JKZa">
+            <node concept="2OqwBi" id="39$mPNRn0Wd" role="3uHU7B">
+              <node concept="37vLTw" id="39$mPNRn0UW" role="2Oq$k0">
+                <ref role="3cqZAo" node="39$mPNRn0TI" resolve="current" />
+              </node>
+              <node concept="liA8E" id="39$mPNRn0We" role="2OqNvi">
+                <ref role="37wK5l" to="8ob7:~ElkNode.getParent()" resolve="getParent" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="39$mPNRn0TO" role="3uHU7w">
+              <ref role="3cqZAo" node="39$mPNRn0TF" resolve="root" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="39$mPNRn0TQ" role="2LFqv$">
+            <node concept="3clFbF" id="39$mPNRn0TR" role="3cqZAp">
+              <node concept="37vLTI" id="39$mPNRn0TS" role="3clFbG">
+                <node concept="37vLTw" id="39$mPNRn0TT" role="37vLTJ">
+                  <ref role="3cqZAo" node="39$mPNRn0TI" resolve="current" />
+                </node>
+                <node concept="2OqwBi" id="39$mPNRn0Wq" role="37vLTx">
+                  <node concept="37vLTw" id="39$mPNRn0V0" role="2Oq$k0">
+                    <ref role="3cqZAo" node="39$mPNRn0TI" resolve="current" />
+                  </node>
+                  <node concept="liA8E" id="39$mPNRn0Wr" role="2OqNvi">
+                    <ref role="37wK5l" to="8ob7:~ElkNode.getParent()" resolve="getParent" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="39$mPNRn0TW" role="3cqZAp">
+          <node concept="37vLTw" id="39$mPNRn0TX" role="3cqZAk">
+            <ref role="3cqZAo" node="39$mPNRn0TI" resolve="current" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="39$mPNRn0TY" role="1B3o_S" />
+      <node concept="3uibUv" id="39$mPNRn0TZ" role="3clF45">
+        <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
+      </node>
     </node>
   </node>
   <node concept="312cEu" id="ALyYuEusTx">
