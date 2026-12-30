@@ -205,6 +205,21 @@
       <property role="TrG5h" value="tooltip" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
+    <node concept="1TJgyi" id="39$mPNUmfrK" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654462715632" />
+      <property role="TrG5h" value="dashed" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUmftP" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654462715765" />
+      <property role="TrG5h" value="sourceEnd" />
+      <ref role="AX2Wp" node="39$mPNUmeXx" resolve="SvgEdgeEnd" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUmfvJ" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654462715887" />
+      <property role="TrG5h" value="targetEnd" />
+      <ref role="AX2Wp" node="39$mPNUmeXx" resolve="SvgEdgeEnd" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7JXu42kL_3n">
     <property role="EcuMT" value="8934429454542196951" />
@@ -905,6 +920,46 @@
     <property role="R4oN_" value="An open polyline part, never filled" />
     <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
     <ref role="1TJDcQ" node="39$mPNUh7ig" resolve="SvgFigurePathPartBase" />
+  </node>
+  <node concept="25R3W" id="39$mPNUmeXx">
+    <property role="3F6X1D" value="3631127654462713697" />
+    <property role="TrG5h" value="SvgEdgeEnd" />
+    <property role="3GE5qa" value="svg_baselan" />
+    <node concept="25R33" id="39$mPNUmeXz" role="25R1y">
+      <property role="3tVfz5" value="3958668770345383335" />
+      <property role="TrG5h" value="NONE" />
+      <property role="1L1pqM" value="none" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeX$" role="25R1y">
+      <property role="3tVfz5" value="4535067972468387557" />
+      <property role="TrG5h" value="ARROW" />
+      <property role="1L1pqM" value="arrow" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeX_" role="25R1y">
+      <property role="3tVfz5" value="8370585869314561288" />
+      <property role="TrG5h" value="OPEN_ARROW" />
+      <property role="1L1pqM" value="open-arrow" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXA" role="25R1y">
+      <property role="3tVfz5" value="195348198236805119" />
+      <property role="TrG5h" value="TRIANGLE" />
+      <property role="1L1pqM" value="triangle" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXB" role="25R1y">
+      <property role="3tVfz5" value="6572685495453162854" />
+      <property role="TrG5h" value="DIAMOND" />
+      <property role="1L1pqM" value="diamond" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXC" role="25R1y">
+      <property role="3tVfz5" value="8572177524593206565" />
+      <property role="TrG5h" value="HOLLOW_DIAMOND" />
+      <property role="1L1pqM" value="hollow-diamond" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXD" role="25R1y">
+      <property role="3tVfz5" value="4397964040393612365" />
+      <property role="TrG5h" value="CIRCLE" />
+      <property role="1L1pqM" value="circle" />
+    </node>
   </node>
 </model>
 
