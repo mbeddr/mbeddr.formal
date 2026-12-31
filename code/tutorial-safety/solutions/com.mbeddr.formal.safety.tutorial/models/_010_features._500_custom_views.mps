@@ -41,6 +41,7 @@
         <child id="1068498886297" name="rValue" index="37vLTx" />
         <child id="1068498886295" name="lValue" index="37vLTJ" />
       </concept>
+      <concept id="4836112446988635817" name="jetbrains.mps.baseLanguage.structure.UndefinedType" flags="in" index="2jxLKc" />
       <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
       <concept id="1076505808687" name="jetbrains.mps.baseLanguage.structure.WhileStatement" flags="nn" index="2$JKZl">
         <child id="1076505808688" name="condition" index="2$JKZa" />
@@ -179,6 +180,9 @@
         <child id="1163668922816" name="ifTrue" index="3K4E3e" />
         <child id="1163668934364" name="ifFalse" index="3K4GZi" />
       </concept>
+      <concept id="5497648299878491908" name="jetbrains.mps.baseLanguage.structure.BaseVariableReference" flags="nn" index="1M0zk4">
+        <reference id="5497648299878491909" name="baseVariableDeclaration" index="1M0zk5" />
+      </concept>
       <concept id="1082113931046" name="jetbrains.mps.baseLanguage.structure.ContinueStatement" flags="nn" index="3N13vt" />
       <concept id="1146644602865" name="jetbrains.mps.baseLanguage.structure.PublicVisibility" flags="nn" index="3Tm1VV" />
       <concept id="1146644623116" name="jetbrains.mps.baseLanguage.structure.PrivateVisibility" flags="nn" index="3Tm6S6" />
@@ -245,9 +249,20 @@
       <concept id="1145383075378" name="jetbrains.mps.lang.smodel.structure.SNodeListType" flags="in" index="2I9FWS">
         <reference id="1145383142433" name="elementConcept" index="2I9WkF" />
       </concept>
+      <concept id="1883223317721008708" name="jetbrains.mps.lang.smodel.structure.IfInstanceOfStatement" flags="nn" index="Jncv_">
+        <reference id="1883223317721008712" name="nodeConcept" index="JncvD" />
+        <child id="1883223317721008709" name="body" index="Jncv$" />
+        <child id="1883223317721008711" name="variable" index="JncvA" />
+        <child id="1883223317721008710" name="nodeExpression" index="JncvB" />
+      </concept>
+      <concept id="1883223317721008713" name="jetbrains.mps.lang.smodel.structure.IfInstanceOfVariable" flags="ng" index="JncvC" />
+      <concept id="1883223317721107059" name="jetbrains.mps.lang.smodel.structure.IfInstanceOfVarReference" flags="nn" index="Jnkvi" />
       <concept id="1171305280644" name="jetbrains.mps.lang.smodel.structure.Node_GetDescendantsOperation" flags="nn" index="2Rf3mk" />
       <concept id="1171310072040" name="jetbrains.mps.lang.smodel.structure.Node_GetContainingRootOperation" flags="nn" index="2Rxl7S" />
       <concept id="1171315804604" name="jetbrains.mps.lang.smodel.structure.Model_RootsOperation" flags="nn" index="2RRcyG" />
+      <concept id="1145567426890" name="jetbrains.mps.lang.smodel.structure.SNodeListCreator" flags="nn" index="2T8Vx0">
+        <child id="1145567471833" name="createdType" index="2T96Bj" />
+      </concept>
       <concept id="3648723375513868532" name="jetbrains.mps.lang.smodel.structure.NodePointer_ResolveOperation" flags="ng" index="Vyspw" />
       <concept id="1171407110247" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorOperation" flags="nn" index="2Xjw5R" />
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
@@ -709,31 +724,24 @@
                 </node>
               </node>
               <node concept="3clFbS" id="4bF5GcPJaa1" role="2LFqv$">
-                <node concept="3clFbJ" id="4bF5GcPJaa2" role="3cqZAp">
-                  <node concept="2OqwBi" id="4bF5GcPJaa3" role="3clFbw">
-                    <node concept="2GrUjf" id="4bF5GcPJaa4" role="2Oq$k0">
-                      <ref role="2Gs0qQ" node="4bF5GcPJa9T" resolve="candidate" />
-                    </node>
-                    <node concept="1mIQ4w" id="4bF5GcPJaa5" role="2OqNvi">
-                      <node concept="chp4Y" id="4bF5GcPJaa6" role="cj9EA">
-                        <ref role="cht4Q" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
-                      </node>
-                    </node>
+                <node concept="Jncv_" id="7c_vF20xR15" role="3cqZAp">
+                  <ref role="JncvD" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
+                  <node concept="2GrUjf" id="7c_vF20xR16" role="JncvB">
+                    <ref role="2Gs0qQ" node="4bF5GcPJa9T" resolve="candidate" />
                   </node>
-                  <node concept="3clFbS" id="4bF5GcPJaa7" role="3clFbx">
-                    <node concept="3clFbF" id="4bF5GcPJaa8" role="3cqZAp">
-                      <node concept="2OqwBi" id="4bF5GcPJaa9" role="3clFbG">
-                        <node concept="37vLTw" id="4bF5GcPJaaa" role="2Oq$k0">
+                  <node concept="JncvC" id="7c_vF20xR17" role="JncvA">
+                    <property role="TrG5h" value="element" />
+                    <node concept="2jxLKc" id="7c_vF20xR19" role="1tU5fm" />
+                  </node>
+                  <node concept="3clFbS" id="7c_vF20xR1a" role="Jncv$">
+                    <node concept="3clFbF" id="7c_vF20xR1b" role="3cqZAp">
+                      <node concept="2OqwBi" id="7c_vF20xR1c" role="3clFbG">
+                        <node concept="37vLTw" id="7c_vF20xR1d" role="2Oq$k0">
                           <ref role="3cqZAo" node="4bF5GcPJa8h" resolve="modelOrder" />
                         </node>
-                        <node concept="TSZUe" id="4bF5GcPJaab" role="2OqNvi">
-                          <node concept="1PxgMI" id="4bF5GcPJaac" role="25WWJ7">
-                            <node concept="2GrUjf" id="4bF5GcPJaad" role="1m5AlR">
-                              <ref role="2Gs0qQ" node="4bF5GcPJa9T" resolve="candidate" />
-                            </node>
-                            <node concept="chp4Y" id="4bF5GcPJaae" role="3oSUPX">
-                              <ref role="cht4Q" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
-                            </node>
+                        <node concept="TSZUe" id="7c_vF20xR1e" role="2OqNvi">
+                          <node concept="Jnkvi" id="7c_vF20xR1f" role="25WWJ7">
+                            <ref role="1M0zk5" node="7c_vF20xR17" resolve="element" />
                           </node>
                         </node>
                       </node>
@@ -896,16 +904,14 @@
             <property role="OYnhT" value="local variable" />
             <property role="TrG5h" value="frontier" />
             <node concept="2ShNRf" id="4bF5GcPJabh" role="33vP2m">
-              <node concept="2Jqq0_" id="4bF5GcPJabi" role="2ShVmc">
-                <node concept="3Tqbb2" id="4bF5GcPJabj" role="HW$YZ">
-                  <ref role="ehGHo" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
+              <node concept="2T8Vx0" id="7c_vF20olrr" role="2ShVmc">
+                <node concept="2I9FWS" id="7c_vF20olrs" role="2T96Bj">
+                  <ref role="2I9WkF" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
                 </node>
               </node>
             </node>
-            <node concept="_YKpA" id="4bF5GcPJabk" role="1tU5fm">
-              <node concept="3Tqbb2" id="4bF5GcPJabl" role="_ZDj9">
-                <ref role="ehGHo" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF20olqq" role="1tU5fm">
+              <ref role="2I9WkF" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
             </node>
           </node>
         </node>
@@ -949,16 +955,14 @@
                 <property role="OYnhT" value="local variable" />
                 <property role="TrG5h" value="next" />
                 <node concept="2ShNRf" id="4bF5GcPJabD" role="33vP2m">
-                  <node concept="2Jqq0_" id="4bF5GcPJabE" role="2ShVmc">
-                    <node concept="3Tqbb2" id="4bF5GcPJabF" role="HW$YZ">
-                      <ref role="ehGHo" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
+                  <node concept="2T8Vx0" id="7c_vF20ols4" role="2ShVmc">
+                    <node concept="2I9FWS" id="7c_vF20ols5" role="2T96Bj">
+                      <ref role="2I9WkF" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
                     </node>
                   </node>
                 </node>
-                <node concept="_YKpA" id="4bF5GcPJabG" role="1tU5fm">
-                  <node concept="3Tqbb2" id="4bF5GcPJabH" role="_ZDj9">
-                    <ref role="ehGHo" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
-                  </node>
+                <node concept="2I9FWS" id="7c_vF20olrF" role="1tU5fm">
+                  <ref role="2I9WkF" to="py52:3GRi4m$qS5k" resolve="GoalStructureElementBase" />
                 </node>
               </node>
             </node>
@@ -1533,32 +1537,30 @@
         </node>
       </node>
       <node concept="3clFbS" id="4bF5GcPxODW" role="3clF47">
-        <node concept="3cpWs6" id="4bF5GcPxODX" role="3cqZAp">
-          <node concept="1Wc70l" id="4bF5GcPxODY" role="3cqZAk">
-            <node concept="2OqwBi" id="4bF5GcPxODZ" role="3uHU7B">
-              <node concept="37vLTw" id="4bF5GcPxOE0" role="2Oq$k0">
-                <ref role="3cqZAo" node="4bF5GcPvJUG" resolve="node" />
-              </node>
-              <node concept="1mIQ4w" id="4bF5GcPxOE1" role="2OqNvi">
-                <node concept="chp4Y" id="4bF5GcPxOE2" role="cj9EA">
-                  <ref role="cht4Q" to="py52:3GRi4m$qNtH" resolve="Goal" />
+        <node concept="Jncv_" id="7c_vF20xR0I" role="3cqZAp">
+          <ref role="JncvD" to="py52:3GRi4m$qNtH" resolve="Goal" />
+          <node concept="37vLTw" id="7c_vF20xR0J" role="JncvB">
+            <ref role="3cqZAo" node="4bF5GcPvJUG" resolve="node" />
+          </node>
+          <node concept="JncvC" id="7c_vF20xR0K" role="JncvA">
+            <property role="TrG5h" value="goal" />
+            <node concept="2jxLKc" id="7c_vF20xR0M" role="1tU5fm" />
+          </node>
+          <node concept="3clFbS" id="7c_vF20xR0N" role="Jncv$">
+            <node concept="3cpWs6" id="7c_vF20xR0O" role="3cqZAp">
+              <node concept="2OqwBi" id="7c_vF20xR0P" role="3cqZAk">
+                <node concept="Jnkvi" id="7c_vF20xR0Q" role="2Oq$k0">
+                  <ref role="1M0zk5" node="7c_vF20xR0K" resolve="goal" />
                 </node>
-              </node>
-            </node>
-            <node concept="2OqwBi" id="4bF5GcPxOE3" role="3uHU7w">
-              <node concept="1PxgMI" id="4bF5GcPxOE4" role="2Oq$k0">
-                <node concept="37vLTw" id="4bF5GcPxOE5" role="1m5AlR">
-                  <ref role="3cqZAo" node="4bF5GcPvJUG" resolve="node" />
+                <node concept="3TrcHB" id="7c_vF20xR0R" role="2OqNvi">
+                  <ref role="3TsBF5" to="py52:4q8AAJKJQyk" resolve="away" />
                 </node>
-                <node concept="chp4Y" id="4bF5GcPxOE6" role="3oSUPX">
-                  <ref role="cht4Q" to="py52:3GRi4m$qNtH" resolve="Goal" />
-                </node>
-              </node>
-              <node concept="3TrcHB" id="4bF5GcPxOE7" role="2OqNvi">
-                <ref role="3TsBF5" to="py52:4q8AAJKJQyk" resolve="away" />
               </node>
             </node>
           </node>
+        </node>
+        <node concept="3cpWs6" id="7c_vF20xR13" role="3cqZAp">
+          <node concept="3clFbT" id="7c_vF20xR14" role="3cqZAk" />
         </node>
       </node>
       <node concept="3Tm6S6" id="4bF5GcPvJUO" role="1B3o_S" />
@@ -1637,54 +1639,52 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbJ" id="4bF5GcPxOE$" role="3cqZAp">
-          <node concept="1rXfSq" id="4bF5GcPxOE_" role="3clFbw">
-            <ref role="37wK5l" node="4bF5GcPvJUF" resolve="isAwayGoal" />
-            <node concept="37vLTw" id="4bF5GcPxOEA" role="37wK5m">
-              <ref role="3cqZAo" node="4bF5GcPvJUR" resolve="node" />
-            </node>
+        <node concept="Jncv_" id="7c_vF20olpR" role="3cqZAp">
+          <ref role="JncvD" to="py52:3GRi4m$qNtH" resolve="Goal" />
+          <node concept="37vLTw" id="7c_vF20olpS" role="JncvB">
+            <ref role="3cqZAo" node="4bF5GcPvJUR" resolve="node" />
           </node>
-          <node concept="3clFbS" id="4bF5GcPxOEB" role="3clFbx">
-            <node concept="3cpWs8" id="4bF5GcPxOEC" role="3cqZAp">
-              <node concept="3cpWsn" id="4bF5GcPxOED" role="3cpWs9">
-                <property role="TrG5h" value="awayGoal" />
-                <node concept="3Tqbb2" id="4bF5GcPxOEE" role="1tU5fm">
-                  <ref role="ehGHo" to="py52:3GRi4m$qNtH" resolve="Goal" />
+          <node concept="JncvC" id="7c_vF20olpT" role="JncvA">
+            <property role="TrG5h" value="goal" />
+            <node concept="2jxLKc" id="7c_vF20olpV" role="1tU5fm" />
+          </node>
+          <node concept="3clFbS" id="7c_vF20olpW" role="Jncv$">
+            <node concept="3clFbJ" id="7c_vF20olpX" role="3cqZAp">
+              <node concept="2OqwBi" id="7c_vF20olpY" role="3clFbw">
+                <node concept="Jnkvi" id="7c_vF20olpZ" role="2Oq$k0">
+                  <ref role="1M0zk5" node="7c_vF20olpT" resolve="goal" />
                 </node>
-                <node concept="1PxgMI" id="4bF5GcPxOEF" role="33vP2m">
-                  <node concept="37vLTw" id="4bF5GcPxOEG" role="1m5AlR">
-                    <ref role="3cqZAo" node="4bF5GcPvJUR" resolve="node" />
-                  </node>
-                  <node concept="chp4Y" id="4bF5GcPxOEH" role="3oSUPX">
-                    <ref role="cht4Q" to="py52:3GRi4m$qNtH" resolve="Goal" />
-                  </node>
+                <node concept="3TrcHB" id="7c_vF20olq0" role="2OqNvi">
+                  <ref role="3TsBF5" to="py52:4q8AAJKJQyk" resolve="away" />
                 </node>
               </node>
-            </node>
-            <node concept="3cpWs6" id="4bF5GcPxOEI" role="3cqZAp">
-              <node concept="2ShNRf" id="4bF5GcPxOEJ" role="3cqZAk">
-                <node concept="1pGfFk" id="4bF5GcPxOEK" role="2ShVmc">
-                  <property role="373rjd" value="true" />
-                  <ref role="37wK5l" node="4bF5GcPvJO9" resolve="GsnNeighbourhoodQuery.Relation" />
-                  <node concept="37vLTw" id="4bF5GcPxOEL" role="37wK5m">
-                    <ref role="3cqZAo" node="4bF5GcPxOED" resolve="awayGoal" />
-                  </node>
-                  <node concept="37vLTw" id="4bF5GcPxOEM" role="37wK5m">
-                    <ref role="3cqZAo" node="4bF5GcPxOED" resolve="awayGoal" />
-                  </node>
-                  <node concept="2OqwBi" id="4bF5GcPxOEN" role="37wK5m">
-                    <node concept="37vLTw" id="4bF5GcPxOEO" role="2Oq$k0">
-                      <ref role="3cqZAo" node="4bF5GcPxOED" resolve="awayGoal" />
+              <node concept="3clFbS" id="7c_vF20olq1" role="3clFbx">
+                <node concept="3cpWs6" id="7c_vF20olq2" role="3cqZAp">
+                  <node concept="2ShNRf" id="7c_vF20olq3" role="3cqZAk">
+                    <node concept="1pGfFk" id="7c_vF20olq4" role="2ShVmc">
+                      <property role="373rjd" value="true" />
+                      <ref role="37wK5l" node="4bF5GcPvJO9" resolve="GsnNeighbourhoodQuery.Relation" />
+                      <node concept="Jnkvi" id="7c_vF20olq5" role="37wK5m">
+                        <ref role="1M0zk5" node="7c_vF20olpT" resolve="goal" />
+                      </node>
+                      <node concept="Jnkvi" id="7c_vF20olq6" role="37wK5m">
+                        <ref role="1M0zk5" node="7c_vF20olpT" resolve="goal" />
+                      </node>
+                      <node concept="2OqwBi" id="7c_vF20olq7" role="37wK5m">
+                        <node concept="Jnkvi" id="7c_vF20olq8" role="2Oq$k0">
+                          <ref role="1M0zk5" node="7c_vF20olpT" resolve="goal" />
+                        </node>
+                        <node concept="3TrEf2" id="7c_vF20olq9" role="2OqNvi">
+                          <ref role="3Tt5mk" to="py52:4q8AAJKJQzF" resolve="goalDefinition" />
+                        </node>
+                      </node>
+                      <node concept="Xl_RD" id="7c_vF20olqa" role="37wK5m">
+                        <property role="Xl_RC" value="away goal definition" />
+                      </node>
+                      <node concept="3clFbT" id="7c_vF20olqb" role="37wK5m">
+                        <property role="3clFbU" value="true" />
+                      </node>
                     </node>
-                    <node concept="3TrEf2" id="4bF5GcPxOEP" role="2OqNvi">
-                      <ref role="3Tt5mk" to="py52:4q8AAJKJQzF" resolve="goalDefinition" />
-                    </node>
-                  </node>
-                  <node concept="Xl_RD" id="4bF5GcPxOEQ" role="37wK5m">
-                    <property role="Xl_RC" value="away goal definition" />
-                  </node>
-                  <node concept="3clFbT" id="4bF5GcPxOER" role="37wK5m">
-                    <property role="3clFbU" value="true" />
                   </node>
                 </node>
               </node>
@@ -2646,16 +2646,14 @@
             <property role="OYnhT" value="local variable" />
             <property role="TrG5h" value="pending" />
             <node concept="2ShNRf" id="4bF5GcPJbQ6" role="33vP2m">
-              <node concept="2Jqq0_" id="4bF5GcPJbQ7" role="2ShVmc">
-                <node concept="3Tqbb2" id="4bF5GcPJbQ8" role="HW$YZ">
-                  <ref role="ehGHo" to="py52:3GRi4m$qNsQ" resolve="GoalStructure" />
+              <node concept="2T8Vx0" id="7c_vF20olt_" role="2ShVmc">
+                <node concept="2I9FWS" id="7c_vF20oltA" role="2T96Bj">
+                  <ref role="2I9WkF" to="py52:3GRi4m$qNsQ" resolve="GoalStructure" />
                 </node>
               </node>
             </node>
-            <node concept="_YKpA" id="4bF5GcPJbQ9" role="1tU5fm">
-              <node concept="3Tqbb2" id="4bF5GcPJbQa" role="_ZDj9">
-                <ref role="ehGHo" to="py52:3GRi4m$qNsQ" resolve="GoalStructure" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF20olt6" role="1tU5fm">
+              <ref role="2I9WkF" to="py52:3GRi4m$qNsQ" resolve="GoalStructure" />
             </node>
           </node>
         </node>
