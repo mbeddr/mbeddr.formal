@@ -11,6 +11,7 @@
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.pdfexporter/com.mpsbasics.pdfexporter.mpl" folder="pdfbox" />
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.plaintext.yaml.dsl.base/com.mpsbasics.plaintext.yaml.dsl.base.mpl" folder="plaintext_yaml" />
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.plaintext.yaml/com.mpsbasics.plaintext.yaml.mpl" folder="plaintext_yaml" />
+      <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.structure_view/com.mpsbasics.structure_view.mpl" folder="structure_view" />
       <modulePath path="$PROJECT_DIR$/languages/com.mpsbasics.words.generic/com.mpsbasics.words.generic.mpl" folder="words" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasic.editor.svg_viewer.sandbox/com.mpsbasic.editor.svg_viewer.sandbox.msd" folder="svg_viewer.tests" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.build/com.mpsbasics.build.msd" folder="_001_build" />
@@ -35,6 +36,7 @@
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.plaintext.yaml.sandbox/com.mpsbasics.plaintext.yaml.sandbox.msd" folder="plaintext_yaml" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.project.utils/com.mpsbasics.project.utils.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.snode.utils/com.mpsbasics.snode.utils.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.structure_view.pluginSolution/com.mpsbasics.structure_view.pluginSolution.msd" folder="structure_view" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.test.utils/com.mpsbasics.test.utils.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/com.mpsbasics.tests.build/com.mpsbasics.tests.build.msd" folder="_001_build" />
       <modulePath path="$PROJECT_DIR$/solutions/test.com.mpsbasics.custom_views/test.com.mpsbasics.custom_views.msd" folder="svg_viewer.tests" />
