@@ -253,6 +253,7 @@
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
+      <concept id="6870613620390542976" name="jetbrains.mps.lang.smodel.structure.ConceptAliasOperation" flags="ng" index="3n3YKJ" />
       <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
       <concept id="1172008320231" name="jetbrains.mps.lang.smodel.structure.Node_IsNotNullOperation" flags="nn" index="3x8VRR" />
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
@@ -437,13 +438,11 @@
           </node>
         </node>
         <node concept="3clFbJ" id="4bF5GcPJa86" role="3cqZAp">
-          <node concept="3fqX7Q" id="4bF5GcPJa87" role="3clFbw">
-            <node concept="2OqwBi" id="4bF5GcPJa88" role="3fr31v">
-              <node concept="37vLTw" id="4bF5GcPJa89" role="2Oq$k0">
-                <ref role="3cqZAo" node="4bF5GcPJa7W" resolve="start" />
-              </node>
-              <node concept="3x8VRR" id="4bF5GcPJa8a" role="2OqNvi" />
+          <node concept="2OqwBi" id="7c_vF1ZrYtm" role="3clFbw">
+            <node concept="37vLTw" id="7c_vF1ZrYtn" role="2Oq$k0">
+              <ref role="3cqZAo" node="4bF5GcPJa7W" resolve="start" />
             </node>
+            <node concept="3w_OXm" id="7c_vF1ZrYto" role="2OqNvi" />
           </node>
           <node concept="3clFbS" id="4bF5GcPJa8b" role="3clFbx">
             <node concept="YS8fn" id="4bF5GcPJa8c" role="3cqZAp">
@@ -1630,9 +1629,7 @@
                       </node>
                       <node concept="2yIwOk" id="4bF5GcPxOEx" role="2OqNvi" />
                     </node>
-                    <node concept="liA8E" id="4bF5GcPxOEy" role="2OqNvi">
-                      <ref role="37wK5l" to="c17a:~SAbstractConcept.getConceptAlias()" resolve="getConceptAlias" />
-                    </node>
+                    <node concept="3n3YKJ" id="7c_vF204yrv" role="2OqNvi" />
                   </node>
                   <node concept="3clFbT" id="4bF5GcPxOEz" role="37wK5m" />
                 </node>
