@@ -77,6 +77,10 @@
       <concept id="1197029447546" name="jetbrains.mps.baseLanguage.structure.FieldReferenceOperation" flags="nn" index="2OwXpG">
         <reference id="1197029500499" name="fieldDeclaration" index="2Oxat5" />
       </concept>
+      <concept id="1083260308424" name="jetbrains.mps.baseLanguage.structure.EnumConstantReference" flags="nn" index="Rm8GO">
+        <reference id="1083260308426" name="enumConstantDeclaration" index="Rm8GQ" />
+        <reference id="1144432896254" name="enumClass" index="1Px2BO" />
+      </concept>
       <concept id="1145552977093" name="jetbrains.mps.baseLanguage.structure.GenericNewExpression" flags="nn" index="2ShNRf">
         <child id="1145553007750" name="creator" index="2ShVmc" />
       </concept>
@@ -927,8 +931,9 @@
                       <ref role="37wK5l" node="7JXu42kNoQM" resolve="getRuntimeShapeName" />
                     </node>
                   </node>
-                  <node concept="Xl_RD" id="7JXu42kO2dK" role="3K4GZi">
-                    <property role="Xl_RC" value="rect" />
+                  <node concept="Rm8GO" id="7c_vF1Wo4Sb" role="3K4GZi">
+                    <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ut" resolve="RECT" />
                   </node>
                 </node>
               </node>
@@ -1412,8 +1417,9 @@
                       <ref role="37wK5l" node="7JXu42kNoQM" resolve="getRuntimeShapeName" />
                     </node>
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgKsd0i" role="3K4GZi">
-                    <property role="Xl_RC" value="ellipse" />
+                  <node concept="Rm8GO" id="7c_vF1WoitZ" role="3K4GZi">
+                    <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ux" resolve="ELLIPSE" />
                   </node>
                 </node>
               </node>
@@ -1750,12 +1756,15 @@
       <property role="TrG5h" value="getRuntimeShapeName" />
       <property role="13i0iv" value="true" />
       <property role="13i0it" value="true" />
-      <node concept="17QB3L" id="7JXu42kNoQQ" role="3clF45" />
+      <node concept="3uibUv" id="7c_vF1Wlmkw" role="3clF45">
+        <ref role="3uigEE" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+      </node>
       <node concept="3Tm1VV" id="7JXu42kNoQR" role="1B3o_S" />
       <node concept="3clFbS" id="2W2tyeSmzK$" role="3clF47">
         <node concept="3cpWs6" id="2W2tyeSnMg6" role="3cqZAp">
-          <node concept="Xl_RD" id="2W2tyeSnMg7" role="3cqZAk">
-            <property role="Xl_RC" value="rect" />
+          <node concept="Rm8GO" id="7c_vF1WmGKJ" role="3cqZAk">
+            <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+            <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ut" resolve="RECT" />
           </node>
         </node>
       </node>
@@ -1785,12 +1794,15 @@
       <property role="TrG5h" value="getRuntimeShapeName" />
       <property role="13i0it" value="true" />
       <ref role="13i0hy" node="7JXu42kNoQM" resolve="getRuntimeShapeName" />
-      <node concept="17QB3L" id="7JXu42kNMqj" role="3clF45" />
+      <node concept="3uibUv" id="7c_vF1Wl$oo" role="3clF45">
+        <ref role="3uigEE" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+      </node>
       <node concept="3Tm1VV" id="7JXu42kNMqk" role="1B3o_S" />
       <node concept="3clFbS" id="7JXu42kNMql" role="3clF47">
         <node concept="3cpWs6" id="7JXu42kNMqm" role="3cqZAp">
-          <node concept="Xl_RD" id="7JXu42kNMqn" role="3cqZAk">
-            <property role="Xl_RC" value="rect" />
+          <node concept="Rm8GO" id="7c_vF1WmWyJ" role="3cqZAk">
+            <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+            <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ut" resolve="RECT" />
           </node>
         </node>
       </node>
@@ -1807,12 +1819,15 @@
       <property role="TrG5h" value="getRuntimeShapeName" />
       <property role="13i0it" value="true" />
       <ref role="13i0hy" node="7JXu42kNoQM" resolve="getRuntimeShapeName" />
-      <node concept="17QB3L" id="7JXu42kNRJS" role="3clF45" />
+      <node concept="3uibUv" id="7c_vF1WlObV" role="3clF45">
+        <ref role="3uigEE" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+      </node>
       <node concept="3Tm1VV" id="7JXu42kNRJT" role="1B3o_S" />
       <node concept="3clFbS" id="7JXu42kNRJU" role="3clF47">
         <node concept="3cpWs6" id="7JXu42kNRJV" role="3cqZAp">
-          <node concept="Xl_RD" id="7JXu42kNRJW" role="3cqZAk">
-            <property role="Xl_RC" value="roundedRect" />
+          <node concept="Rm8GO" id="7c_vF1Wna8z" role="3cqZAk">
+            <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+            <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_uv" resolve="ROUNDED_RECT" />
           </node>
         </node>
       </node>
@@ -1829,12 +1844,15 @@
       <property role="TrG5h" value="getRuntimeShapeName" />
       <property role="13i0it" value="true" />
       <ref role="13i0hy" node="7JXu42kNoQM" resolve="getRuntimeShapeName" />
-      <node concept="17QB3L" id="7JXu42kNWYV" role="3clF45" />
+      <node concept="3uibUv" id="7c_vF1Wm1Ni" role="3clF45">
+        <ref role="3uigEE" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+      </node>
       <node concept="3Tm1VV" id="7JXu42kNWYW" role="1B3o_S" />
       <node concept="3clFbS" id="7JXu42kNWYX" role="3clF47">
         <node concept="3cpWs6" id="7JXu42kNWYY" role="3cqZAp">
-          <node concept="Xl_RD" id="7JXu42kNWYZ" role="3cqZAk">
-            <property role="Xl_RC" value="ellipse" />
+          <node concept="Rm8GO" id="7c_vF1WnpUz" role="3cqZAk">
+            <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+            <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ux" resolve="ELLIPSE" />
           </node>
         </node>
       </node>
@@ -2405,12 +2423,15 @@
       <property role="13i0it" value="true" />
       <property role="TrG5h" value="getRuntimeShapeName" />
       <ref role="13i0hy" node="7JXu42kNoQM" resolve="getRuntimeShapeName" />
-      <node concept="17QB3L" id="7IsGrgMJUbh" role="3clF45" />
+      <node concept="3uibUv" id="7c_vF1Wmh_i" role="3clF45">
+        <ref role="3uigEE" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+      </node>
       <node concept="3Tm1VV" id="7IsGrgMJUbi" role="1B3o_S" />
       <node concept="3clFbS" id="7IsGrgMJUbj" role="3clF47">
         <node concept="3cpWs6" id="7IsGrgMJUbk" role="3cqZAp">
-          <node concept="Xl_RD" id="7IsGrgMJUbl" role="3cqZAk">
-            <property role="Xl_RC" value="parallelogram" />
+          <node concept="Rm8GO" id="7c_vF1WnBwn" role="3cqZAk">
+            <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+            <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_uz" resolve="PARALLELOGRAM" />
           </node>
         </node>
       </node>
@@ -3238,11 +3259,14 @@
       <property role="13i0it" value="true" />
       <ref role="13i0hy" node="7JXu42kNoQM" resolve="getRuntimeShapeName" />
       <node concept="3Tm1VV" id="39$mPNUhVjn" role="1B3o_S" />
-      <node concept="17QB3L" id="39$mPNUifym" role="3clF45" />
+      <node concept="3uibUv" id="7c_vF1WmvaV" role="3clF45">
+        <ref role="3uigEE" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+      </node>
       <node concept="3clFbS" id="39$mPNUhVjk" role="3clF47">
         <node concept="3cpWs6" id="39$mPNUhVjl" role="3cqZAp">
-          <node concept="Xl_RD" id="39$mPNUhVjm" role="3cqZAk">
-            <property role="Xl_RC" value="rect" />
+          <node concept="Rm8GO" id="7c_vF1WnP6b" role="3cqZAk">
+            <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+            <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ut" resolve="RECT" />
           </node>
         </node>
       </node>

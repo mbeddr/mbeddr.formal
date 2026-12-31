@@ -29,6 +29,7 @@
     <import index="extx" ref="r:6731df3a-0697-42bd-851e-15c8e9cc608a(com.mpsbasics.editor.svg_viewer.rt.runtime.layout.elk)" />
     <import index="m2dq" ref="r:71969134-b79e-493c-83c4-b334a6985db2(_100_examples._030_adas._020_automated_evasion_maneuver._100_safety_case)" />
     <import index="l920" ref="r:213069bd-fd84-40a4-9b1e-d0c37c47cec2(_200_autonomy_safety_arguments_catalogue._010_oascf)" />
+    <import index="s6nb" ref="r:f80142d0-1750-489d-858a-e9fd8b656217(com.mpsbasics.editor.svg_viewer.rt.runtime)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -56,6 +57,10 @@
       </concept>
       <concept id="1197029447546" name="jetbrains.mps.baseLanguage.structure.FieldReferenceOperation" flags="nn" index="2OwXpG">
         <reference id="1197029500499" name="fieldDeclaration" index="2Oxat5" />
+      </concept>
+      <concept id="1083260308424" name="jetbrains.mps.baseLanguage.structure.EnumConstantReference" flags="nn" index="Rm8GO">
+        <reference id="1083260308426" name="enumConstantDeclaration" index="Rm8GQ" />
+        <reference id="1144432896254" name="enumClass" index="1Px2BO" />
       </concept>
       <concept id="1145552977093" name="jetbrains.mps.baseLanguage.structure.GenericNewExpression" flags="nn" index="2ShNRf">
         <child id="1145553007750" name="creator" index="2ShVmc" />
@@ -1929,7 +1934,7 @@
               <ref role="3cqZAo" node="4bF5GcPA0Ue" resolve="visual" />
             </node>
             <node concept="liA8E" id="4bF5GcPGe0M" role="2OqNvi">
-              <ref role="37wK5l" to="2b9v:4bF5GcPAFI8" resolve="shape" />
+              <ref role="37wK5l" to="2b9v:7c_vF1WoJNq" resolve="shape" />
               <node concept="1rXfSq" id="4bF5GcPGe0N" role="37wK5m">
                 <ref role="37wK5l" node="4bF5GcPGdS8" resolve="shapeFor" />
                 <node concept="37vLTw" id="4bF5GcPGe0O" role="37wK5m">
@@ -2025,7 +2030,9 @@
     <node concept="2YIFZL" id="4bF5GcPGdS8" role="jymVt">
       <property role="TrG5h" value="shapeFor" />
       <node concept="3Tm6S6" id="4bF5GcPGdSb" role="1B3o_S" />
-      <node concept="17QB3L" id="4bF5GcPGdSc" role="3clF45" />
+      <node concept="3uibUv" id="7c_vF1XO9kT" role="3clF45">
+        <ref role="3uigEE" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+      </node>
       <node concept="37vLTG" id="4bF5GcPGdSd" role="3clF46">
         <property role="TrG5h" value="entity" />
         <node concept="3Tqbb2" id="4bF5GcPGdSe" role="1tU5fm">
@@ -2046,8 +2053,9 @@
           </node>
           <node concept="3clFbS" id="4bF5GcPGdSl" role="3clFbx">
             <node concept="3cpWs6" id="4bF5GcPGdSm" role="3cqZAp">
-              <node concept="Xl_RD" id="4bF5GcPGdSn" role="3cqZAk">
-                <property role="Xl_RC" value="parallelogram" />
+              <node concept="Rm8GO" id="7c_vF1XQivA" role="3cqZAk">
+                <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_uz" resolve="PARALLELOGRAM" />
               </node>
             </node>
           </node>
@@ -2065,8 +2073,9 @@
           </node>
           <node concept="3clFbS" id="4bF5GcPGdSt" role="3clFbx">
             <node concept="3cpWs6" id="4bF5GcPGdSu" role="3cqZAp">
-              <node concept="Xl_RD" id="4bF5GcPGdSv" role="3cqZAk">
-                <property role="Xl_RC" value="roundedRect" />
+              <node concept="Rm8GO" id="7c_vF1XRZ8U" role="3cqZAk">
+                <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_uv" resolve="ROUNDED_RECT" />
               </node>
             </node>
           </node>
@@ -2108,15 +2117,17 @@
           </node>
           <node concept="3clFbS" id="4bF5GcPGdSJ" role="3clFbx">
             <node concept="3cpWs6" id="4bF5GcPGdSK" role="3cqZAp">
-              <node concept="Xl_RD" id="4bF5GcPGdSL" role="3cqZAk">
-                <property role="Xl_RC" value="ellipse" />
+              <node concept="Rm8GO" id="7c_vF1XTAmN" role="3cqZAk">
+                <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ux" resolve="ELLIPSE" />
               </node>
             </node>
           </node>
         </node>
         <node concept="3cpWs6" id="4bF5GcPGdSM" role="3cqZAp">
-          <node concept="Xl_RD" id="4bF5GcPGdSN" role="3cqZAk">
-            <property role="Xl_RC" value="rect" />
+          <node concept="Rm8GO" id="7c_vF1XUQpt" role="3cqZAk">
+            <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+            <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ut" resolve="RECT" />
           </node>
         </node>
       </node>

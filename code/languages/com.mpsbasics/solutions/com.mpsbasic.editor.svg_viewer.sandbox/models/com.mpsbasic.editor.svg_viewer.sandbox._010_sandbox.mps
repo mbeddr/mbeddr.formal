@@ -7878,8 +7878,9 @@
                   <node concept="3cmrfG" id="7IsGrgKOWiC" role="37wK5m">
                     <property role="3cmrfH" value="40" />
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgKOWiD" role="37wK5m">
-                    <property role="Xl_RC" value="rect" />
+                  <node concept="Rm8GO" id="7c_vF1WGalK" role="37wK5m">
+                    <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ut" resolve="RECT" />
                   </node>
                 </node>
               </node>
@@ -7913,8 +7914,9 @@
                   <node concept="3cmrfG" id="7IsGrgKOWiU" role="37wK5m">
                     <property role="3cmrfH" value="40" />
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgKOWiV" role="37wK5m">
-                    <property role="Xl_RC" value="rect" />
+                  <node concept="Rm8GO" id="7c_vF1WG$HX" role="37wK5m">
+                    <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ut" resolve="RECT" />
                   </node>
                 </node>
               </node>
@@ -7948,8 +7950,9 @@
                   <node concept="3cmrfG" id="7IsGrgKOWjc" role="37wK5m">
                     <property role="3cmrfH" value="40" />
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgKOWjd" role="37wK5m">
-                    <property role="Xl_RC" value="ellipse" />
+                  <node concept="Rm8GO" id="7c_vF1WGY19" role="37wK5m">
+                    <ref role="1Px2BO" to="s6nb:7c_vF1Vz_uq" resolve="SvgShape" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF1Vz_ux" resolve="ELLIPSE" />
                   </node>
                 </node>
               </node>
