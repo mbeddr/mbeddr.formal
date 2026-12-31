@@ -3796,6 +3796,22 @@
             <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
           </node>
         </node>
+        <node concept="3rtmxn" id="6xzRc7IfHwJ" role="3bR31x">
+          <node concept="3LXTmp" id="6xzRc7IfHwK" role="3rtmxm">
+            <node concept="3qWCbU" id="6xzRc7IfHwL" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+            <node concept="398BVA" id="6xzRc7IfHwM" role="3LXTmr">
+              <ref role="398BVh" node="6mm$FLYQyYs" resolve="mpsbasics.code" />
+              <node concept="2Ry0Ak" id="6xzRc7IfHwN" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6xzRc7IfHwO" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.mpsbasics.custom_views.model_management.lib" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="2G$12M" id="2MrvZqtGQDM" role="3989C9">

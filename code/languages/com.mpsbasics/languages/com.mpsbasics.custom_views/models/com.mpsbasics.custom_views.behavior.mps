@@ -75,16 +75,8 @@
       <concept id="1197029447546" name="jetbrains.mps.baseLanguage.structure.FieldReferenceOperation" flags="nn" index="2OwXpG">
         <reference id="1197029500499" name="fieldDeclaration" index="2Oxat5" />
       </concept>
-      <concept id="1164879751025" name="jetbrains.mps.baseLanguage.structure.TryCatchStatement" flags="nn" index="SfApY">
-        <child id="1164879758292" name="body" index="SfCbr" />
-        <child id="1164903496223" name="catchClause" index="TEbGg" />
-      </concept>
       <concept id="1145552977093" name="jetbrains.mps.baseLanguage.structure.GenericNewExpression" flags="nn" index="2ShNRf">
         <child id="1145553007750" name="creator" index="2ShVmc" />
-      </concept>
-      <concept id="1164903280175" name="jetbrains.mps.baseLanguage.structure.CatchClause" flags="nn" index="TDmWw">
-        <child id="1164903359218" name="catchBody" index="TDEfX" />
-        <child id="1164903359217" name="throwable" index="TDEfY" />
       </concept>
       <concept id="1137021947720" name="jetbrains.mps.baseLanguage.structure.ConceptFunction" flags="in" index="2VMwT0">
         <child id="1137022507850" name="body" index="2VODD2" />
@@ -115,6 +107,7 @@
         <property id="1221565133444" name="isFinal" index="1EXbeo" />
       </concept>
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
+        <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
       <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
@@ -1042,8 +1035,8 @@
             </node>
           </node>
         </node>
-        <node concept="SfApY" id="6ZoYoxDIAk5" role="3cqZAp">
-          <node concept="3clFbS" id="6ZoYoxDIAk6" role="SfCbr">
+        <node concept="3J1_TO" id="6ZoYoxDIAk5" role="3cqZAp">
+          <node concept="3clFbS" id="6ZoYoxDIAk6" role="1zxBo7">
             <node concept="3cpWs8" id="6ZoYoxDIAk7" role="3cqZAp">
               <node concept="3cpWsn" id="6ZoYoxDIAk8" role="3cpWs9">
                 <property role="TrG5h" value="build" />
@@ -1345,14 +1338,17 @@
               </node>
             </node>
           </node>
-          <node concept="TDmWw" id="6ZoYoxDIAky" role="TEbGg">
-            <node concept="3cpWsn" id="6ZoYoxDIAkz" role="TDEfY">
+          <node concept="3uVAMA" id="6ZoYoxDIAky" role="1zxBo5">
+            <node concept="XOnhg" id="6ZoYoxDIAkz" role="1zc67B">
+              <property role="3TUv4t" value="false" />
               <property role="TrG5h" value="exception" />
-              <node concept="3uibUv" id="6ZoYoxDIAk$" role="1tU5fm">
-                <ref role="3uigEE" to="wyt6:~ReflectiveOperationException" resolve="ReflectiveOperationException" />
+              <node concept="nSUau" id="1wls3VU$SK0" role="1tU5fm">
+                <node concept="3uibUv" id="6ZoYoxDIAk$" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~ReflectiveOperationException" resolve="ReflectiveOperationException" />
+                </node>
               </node>
             </node>
-            <node concept="3clFbS" id="6ZoYoxDIAk_" role="TDEfX">
+            <node concept="3clFbS" id="6ZoYoxDIAk_" role="1zc67A">
               <node concept="YS8fn" id="6ZoYoxDIAkA" role="3cqZAp">
                 <node concept="2ShNRf" id="6ZoYoxDIAkB" role="YScLw">
                   <node concept="1pGfFk" id="6ZoYoxDIAkC" role="2ShVmc">
@@ -2080,8 +2076,8 @@
             </node>
           </node>
         </node>
-        <node concept="SfApY" id="6ZoYoxDI_OD" role="3cqZAp">
-          <node concept="3clFbS" id="6ZoYoxDI_OE" role="SfCbr">
+        <node concept="3J1_TO" id="6ZoYoxDI_OD" role="3cqZAp">
+          <node concept="3clFbS" id="6ZoYoxDI_OE" role="1zxBo7">
             <node concept="3cpWs6" id="6ZoYoxDI_OF" role="3cqZAp">
               <node concept="2OqwBi" id="6ZoYoxDI_OG" role="3cqZAk">
                 <node concept="2OqwBi" id="6ZoYoxDI_OH" role="2Oq$k0">
@@ -2113,14 +2109,17 @@
               </node>
             </node>
           </node>
-          <node concept="TDmWw" id="6ZoYoxDI_OR" role="TEbGg">
-            <node concept="3cpWsn" id="6ZoYoxDI_OS" role="TDEfY">
+          <node concept="3uVAMA" id="6ZoYoxDI_OR" role="1zxBo5">
+            <node concept="XOnhg" id="6ZoYoxDI_OS" role="1zc67B">
+              <property role="3TUv4t" value="false" />
               <property role="TrG5h" value="exception" />
-              <node concept="3uibUv" id="6ZoYoxDI_OT" role="1tU5fm">
-                <ref role="3uigEE" to="t6h5:~InvocationTargetException" resolve="InvocationTargetException" />
+              <node concept="nSUau" id="1wls3VU$ZKQ" role="1tU5fm">
+                <node concept="3uibUv" id="6ZoYoxDI_OT" role="nSUat">
+                  <ref role="3uigEE" to="t6h5:~InvocationTargetException" resolve="InvocationTargetException" />
+                </node>
               </node>
             </node>
-            <node concept="3clFbS" id="6ZoYoxDI_OU" role="TDEfX">
+            <node concept="3clFbS" id="6ZoYoxDI_OU" role="1zc67A">
               <node concept="YS8fn" id="6ZoYoxDI_OV" role="3cqZAp">
                 <node concept="2ShNRf" id="6ZoYoxDI_OW" role="YScLw">
                   <node concept="1pGfFk" id="6ZoYoxDI_OX" role="2ShVmc">
@@ -2157,14 +2156,17 @@
               </node>
             </node>
           </node>
-          <node concept="TDmWw" id="6ZoYoxDI_P8" role="TEbGg">
-            <node concept="3cpWsn" id="6ZoYoxDI_P9" role="TDEfY">
+          <node concept="3uVAMA" id="6ZoYoxDI_P8" role="1zxBo5">
+            <node concept="XOnhg" id="6ZoYoxDI_P9" role="1zc67B">
+              <property role="3TUv4t" value="false" />
               <property role="TrG5h" value="exception" />
-              <node concept="3uibUv" id="6ZoYoxDI_Pa" role="1tU5fm">
-                <ref role="3uigEE" to="wyt6:~ReflectiveOperationException" resolve="ReflectiveOperationException" />
+              <node concept="nSUau" id="1wls3VU$ZNk" role="1tU5fm">
+                <node concept="3uibUv" id="6ZoYoxDI_Pa" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~ReflectiveOperationException" resolve="ReflectiveOperationException" />
+                </node>
               </node>
             </node>
-            <node concept="3clFbS" id="6ZoYoxDI_Pb" role="TDEfX">
+            <node concept="3clFbS" id="6ZoYoxDI_Pb" role="1zc67A">
               <node concept="YS8fn" id="6ZoYoxDI_Pc" role="3cqZAp">
                 <node concept="2ShNRf" id="6ZoYoxDI_Pd" role="YScLw">
                   <node concept="1pGfFk" id="6ZoYoxDI_Pe" role="2ShVmc">
