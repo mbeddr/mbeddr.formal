@@ -7,6 +7,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports>
     <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
@@ -26,6 +27,7 @@
       <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
         <reference id="8059465897456545870" name="definition" index="6BkB6" />
         <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
       </concept>
       <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
         <reference id="8059465897456545877" name="parameter" index="6BkBt" />
@@ -328,6 +330,17 @@
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -1055,6 +1068,125 @@
       <ref role="6BkBt" to="ilfp:4bF5GcR7xOS" resolve="depth" />
       <node concept="3cmrfG" id="4bF5GcR82jD" role="6JM34">
         <property role="3cmrfH" value="2" />
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJwhWuQ" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJwhWuR" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJwhWuT" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWuU" role="1PaTwD">
+          <property role="3oM_SC" value="how" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWuV" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWuW" role="1PaTwD">
+          <property role="3oM_SC" value="parts" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWuX" role="1PaTwD">
+          <property role="3oM_SC" value="inside" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWuY" role="1PaTwD">
+          <property role="3oM_SC" value="Drone" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWuZ" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWv0" role="1PaTwD">
+          <property role="3oM_SC" value="wired," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWv1" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWv2" role="1PaTwD">
+          <property role="3oM_SC" value="levels" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWv3" role="1PaTwD">
+          <property role="3oM_SC" value="deep." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJwhWv4" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJwhWv6" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWv7" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWv8" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWv9" role="1PaTwD">
+          <property role="3oM_SC" value="battery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWva" role="1PaTwD">
+          <property role="3oM_SC" value="feeding" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvb" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvc" role="1PaTwD">
+          <property role="3oM_SC" value="flight" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvd" role="1PaTwD">
+          <property role="3oM_SC" value="controller" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWve" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvf" role="1PaTwD">
+          <property role="3oM_SC" value="both" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvg" role="1PaTwD">
+          <property role="3oM_SC" value="motors," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvh" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvi" role="1PaTwD">
+          <property role="3oM_SC" value="flight" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvj" role="1PaTwD">
+          <property role="3oM_SC" value="controller" />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJwhWvk" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJwhWvm" role="1PaTwD">
+          <property role="3oM_SC" value="commanding" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvn" role="1PaTwD">
+          <property role="3oM_SC" value="each" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvo" role="1PaTwD">
+          <property role="3oM_SC" value="motor," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvp" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvq" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvr" role="1PaTwD">
+          <property role="3oM_SC" value="charging" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvs" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvt" role="1PaTwD">
+          <property role="3oM_SC" value="bound" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvu" role="1PaTwD">
+          <property role="3oM_SC" value="through" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvv" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvw" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwhWvx" role="1PaTwD">
+          <property role="3oM_SC" value="battery." />
+        </node>
       </node>
     </node>
   </node>
