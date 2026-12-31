@@ -217,6 +217,7 @@
         <child id="1163668934364" name="ifFalse" index="3K4GZi" />
       </concept>
       <concept id="1146644602865" name="jetbrains.mps.baseLanguage.structure.PublicVisibility" flags="nn" index="3Tm1VV" />
+      <concept id="1146644623116" name="jetbrains.mps.baseLanguage.structure.PrivateVisibility" flags="nn" index="3Tm6S6" />
       <concept id="1080120340718" name="jetbrains.mps.baseLanguage.structure.AndExpression" flags="nn" index="1Wc70l" />
       <concept id="1170345865475" name="jetbrains.mps.baseLanguage.structure.AnonymousClass" flags="ig" index="1Y3b0j">
         <reference id="1170346070688" name="classifier" index="1Y3XeK" />
@@ -266,6 +267,9 @@
       </concept>
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
+      </concept>
+      <concept id="7400021826771268254" name="jetbrains.mps.lang.smodel.structure.SNodePointerType" flags="ig" index="2sp9CU">
+        <reference id="7400021826771268269" name="concept" index="2sp9C9" />
       </concept>
       <concept id="1138661924179" name="jetbrains.mps.lang.smodel.structure.Property_SetOperation" flags="nn" index="tyxLq">
         <child id="1138662048170" name="value" index="tz02z" />
@@ -2743,26 +2747,15 @@
       <node concept="3Tm1VV" id="ALyYuEfhP2" role="1B3o_S" />
       <node concept="3clFbS" id="ALyYuEfhP3" role="3clF47">
         <node concept="3cpWs6" id="ALyYuEfhP4" role="3cqZAp">
-          <node concept="2OqwBi" id="ALyYuEfhP5" role="3cqZAk">
-            <node concept="2tJFMh" id="ALyYuEfhP8" role="2Oq$k0">
-              <node concept="ZC_QK" id="ALyYuEfhPc" role="2tJFKM">
+          <node concept="1rXfSq" id="7c_vF1ZYbma" role="3cqZAk">
+            <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+            <node concept="2tJFMh" id="7c_vF1ZYbmb" role="37wK5m">
+              <node concept="ZC_QK" id="7c_vF1ZYbmc" role="2tJFKM">
                 <ref role="2aWVGs" node="ALyYuEfhC2" resolve="NormalStyle" />
               </node>
             </node>
-            <node concept="Vyspw" id="ALyYuEfhPd" role="2OqNvi">
-              <node concept="2OqwBi" id="ALyYuEfjnX" role="Vysub">
-                <node concept="2JrnkZ" id="ALyYuEfjo0" role="2Oq$k0">
-                  <node concept="2OqwBi" id="ALyYuEfjo2" role="2JrQYb">
-                    <node concept="37vLTw" id="ALyYuEfjo5" role="2Oq$k0">
-                      <ref role="3cqZAo" node="ALyYuEfi4w" resolve="contextNode" />
-                    </node>
-                    <node concept="I4A8Y" id="ALyYuEfjo6" role="2OqNvi" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="ALyYuEfjo7" role="2OqNvi">
-                  <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                </node>
-              </node>
+            <node concept="37vLTw" id="7c_vF1ZYbmd" role="37wK5m">
+              <ref role="3cqZAo" node="ALyYuEfi4w" resolve="contextNode" />
             </node>
           </node>
         </node>
@@ -2780,26 +2773,15 @@
       <node concept="3Tm1VV" id="ALyYuEfhPk" role="1B3o_S" />
       <node concept="3clFbS" id="ALyYuEfhPl" role="3clF47">
         <node concept="3cpWs6" id="ALyYuEfhPm" role="3cqZAp">
-          <node concept="2OqwBi" id="ALyYuEfhPn" role="3cqZAk">
-            <node concept="2tJFMh" id="ALyYuEfhPq" role="2Oq$k0">
-              <node concept="ZC_QK" id="ALyYuEfhPu" role="2tJFKM">
+          <node concept="1rXfSq" id="7c_vF1ZYbmu" role="3cqZAk">
+            <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+            <node concept="2tJFMh" id="7c_vF1ZYbmv" role="37wK5m">
+              <node concept="ZC_QK" id="7c_vF1ZYbmw" role="2tJFKM">
                 <ref role="2aWVGs" node="ALyYuEfhC3" resolve="ErrorStyle" />
               </node>
             </node>
-            <node concept="Vyspw" id="ALyYuEfhPv" role="2OqNvi">
-              <node concept="2OqwBi" id="ALyYuEfj_f" role="Vysub">
-                <node concept="2JrnkZ" id="ALyYuEfj_i" role="2Oq$k0">
-                  <node concept="2OqwBi" id="ALyYuEfj_k" role="2JrQYb">
-                    <node concept="37vLTw" id="ALyYuEfj_n" role="2Oq$k0">
-                      <ref role="3cqZAo" node="ALyYuEfi4X" resolve="contextNode" />
-                    </node>
-                    <node concept="I4A8Y" id="ALyYuEfj_o" role="2OqNvi" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="ALyYuEfj_p" role="2OqNvi">
-                  <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                </node>
-              </node>
+            <node concept="37vLTw" id="7c_vF1ZYbmx" role="37wK5m">
+              <ref role="3cqZAo" node="ALyYuEfi4X" resolve="contextNode" />
             </node>
           </node>
         </node>
@@ -2843,48 +2825,26 @@
               <ref role="1Pybhc" node="ALyYuEfhOU" resolve="DemoStyles" />
               <ref role="37wK5l" node="ALyYuElBAJ" resolve="isDarkTheme" />
             </node>
-            <node concept="2OqwBi" id="ALyYuEmifX" role="3K4E3e">
-              <node concept="2tJFMh" id="ALyYuEmig0" role="2Oq$k0">
-                <node concept="ZC_QK" id="ALyYuEmig4" role="2tJFKM">
+            <node concept="1rXfSq" id="7c_vF1ZYbmM" role="3K4E3e">
+              <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+              <node concept="2tJFMh" id="7c_vF1ZYbmN" role="37wK5m">
+                <node concept="ZC_QK" id="7c_vF1ZYbmO" role="2tJFKM">
                   <ref role="2aWVGs" node="ALyYuEmhCZ" resolve="GoalStyleDark" />
                 </node>
               </node>
-              <node concept="Vyspw" id="ALyYuEmig5" role="2OqNvi">
-                <node concept="2OqwBi" id="ALyYuEmig7" role="Vysub">
-                  <node concept="2JrnkZ" id="ALyYuEmiga" role="2Oq$k0">
-                    <node concept="2OqwBi" id="ALyYuEmigc" role="2JrQYb">
-                      <node concept="37vLTw" id="ALyYuEmigf" role="2Oq$k0">
-                        <ref role="3cqZAo" node="ALyYuEmifM" resolve="contextNode" />
-                      </node>
-                      <node concept="I4A8Y" id="ALyYuEmigg" role="2OqNvi" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="ALyYuEmigh" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                  </node>
-                </node>
+              <node concept="37vLTw" id="7c_vF1ZYbmP" role="37wK5m">
+                <ref role="3cqZAo" node="ALyYuEmifM" resolve="contextNode" />
               </node>
             </node>
-            <node concept="2OqwBi" id="ALyYuEmigi" role="3K4GZi">
-              <node concept="2tJFMh" id="ALyYuEmigl" role="2Oq$k0">
-                <node concept="ZC_QK" id="ALyYuEmigp" role="2tJFKM">
+            <node concept="1rXfSq" id="7c_vF1ZYbnS" role="3K4GZi">
+              <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+              <node concept="2tJFMh" id="7c_vF1ZYbnT" role="37wK5m">
+                <node concept="ZC_QK" id="7c_vF1ZYbnU" role="2tJFKM">
                   <ref role="2aWVGs" node="ALyYuEmhCY" resolve="GoalStyleLight" />
                 </node>
               </node>
-              <node concept="Vyspw" id="ALyYuEmigq" role="2OqNvi">
-                <node concept="2OqwBi" id="ALyYuEmigs" role="Vysub">
-                  <node concept="2JrnkZ" id="ALyYuEmigv" role="2Oq$k0">
-                    <node concept="2OqwBi" id="ALyYuEmigx" role="2JrQYb">
-                      <node concept="37vLTw" id="ALyYuEmig$" role="2Oq$k0">
-                        <ref role="3cqZAo" node="ALyYuEmifM" resolve="contextNode" />
-                      </node>
-                      <node concept="I4A8Y" id="ALyYuEmig_" role="2OqNvi" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="ALyYuEmigA" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                  </node>
-                </node>
+              <node concept="37vLTw" id="7c_vF1ZYbnV" role="37wK5m">
+                <ref role="3cqZAo" node="ALyYuEmifM" resolve="contextNode" />
               </node>
             </node>
           </node>
@@ -2908,48 +2868,26 @@
               <ref role="1Pybhc" node="ALyYuEfhOU" resolve="DemoStyles" />
               <ref role="37wK5l" node="ALyYuElBAJ" resolve="isDarkTheme" />
             </node>
-            <node concept="2OqwBi" id="ALyYuEmiUC" role="3K4E3e">
-              <node concept="2tJFMh" id="ALyYuEmiUF" role="2Oq$k0">
-                <node concept="ZC_QK" id="ALyYuEmiUJ" role="2tJFKM">
+            <node concept="1rXfSq" id="7c_vF1ZYboc" role="3K4E3e">
+              <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+              <node concept="2tJFMh" id="7c_vF1ZYbod" role="37wK5m">
+                <node concept="ZC_QK" id="7c_vF1ZYboe" role="2tJFKM">
                   <ref role="2aWVGs" node="ALyYuEmhD1" resolve="StrategyStyleDark" />
                 </node>
               </node>
-              <node concept="Vyspw" id="ALyYuEmiUK" role="2OqNvi">
-                <node concept="2OqwBi" id="ALyYuEmiUM" role="Vysub">
-                  <node concept="2JrnkZ" id="ALyYuEmiUP" role="2Oq$k0">
-                    <node concept="2OqwBi" id="ALyYuEmiUR" role="2JrQYb">
-                      <node concept="37vLTw" id="ALyYuEmiUU" role="2Oq$k0">
-                        <ref role="3cqZAo" node="ALyYuEmiUt" resolve="contextNode" />
-                      </node>
-                      <node concept="I4A8Y" id="ALyYuEmiUV" role="2OqNvi" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="ALyYuEmiUW" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                  </node>
-                </node>
+              <node concept="37vLTw" id="7c_vF1ZYbof" role="37wK5m">
+                <ref role="3cqZAo" node="ALyYuEmiUt" resolve="contextNode" />
               </node>
             </node>
-            <node concept="2OqwBi" id="ALyYuEmiUX" role="3K4GZi">
-              <node concept="2tJFMh" id="ALyYuEmiV0" role="2Oq$k0">
-                <node concept="ZC_QK" id="ALyYuEmiV4" role="2tJFKM">
+            <node concept="1rXfSq" id="7c_vF1ZYbow" role="3K4GZi">
+              <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+              <node concept="2tJFMh" id="7c_vF1ZYbox" role="37wK5m">
+                <node concept="ZC_QK" id="7c_vF1ZYboy" role="2tJFKM">
                   <ref role="2aWVGs" node="ALyYuEmhD0" resolve="StrategyStyleLight" />
                 </node>
               </node>
-              <node concept="Vyspw" id="ALyYuEmiV5" role="2OqNvi">
-                <node concept="2OqwBi" id="ALyYuEmiV7" role="Vysub">
-                  <node concept="2JrnkZ" id="ALyYuEmiVa" role="2Oq$k0">
-                    <node concept="2OqwBi" id="ALyYuEmiVc" role="2JrQYb">
-                      <node concept="37vLTw" id="ALyYuEmiVf" role="2Oq$k0">
-                        <ref role="3cqZAo" node="ALyYuEmiUt" resolve="contextNode" />
-                      </node>
-                      <node concept="I4A8Y" id="ALyYuEmiVg" role="2OqNvi" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="ALyYuEmiVh" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                  </node>
-                </node>
+              <node concept="37vLTw" id="7c_vF1ZYboz" role="37wK5m">
+                <ref role="3cqZAo" node="ALyYuEmiUt" resolve="contextNode" />
               </node>
             </node>
           </node>
@@ -2973,47 +2911,66 @@
               <ref role="1Pybhc" node="ALyYuEfhOU" resolve="DemoStyles" />
               <ref role="37wK5l" node="ALyYuElBAJ" resolve="isDarkTheme" />
             </node>
-            <node concept="2OqwBi" id="ALyYuEmjsY" role="3K4E3e">
-              <node concept="2tJFMh" id="ALyYuEmjt1" role="2Oq$k0">
-                <node concept="ZC_QK" id="ALyYuEmjt5" role="2tJFKM">
+            <node concept="1rXfSq" id="7c_vF1ZYboO" role="3K4E3e">
+              <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+              <node concept="2tJFMh" id="7c_vF1ZYboP" role="37wK5m">
+                <node concept="ZC_QK" id="7c_vF1ZYboQ" role="2tJFKM">
                   <ref role="2aWVGs" node="ALyYuEmhD3" resolve="SolutionStyleDark" />
                 </node>
               </node>
-              <node concept="Vyspw" id="ALyYuEmjt6" role="2OqNvi">
-                <node concept="2OqwBi" id="ALyYuEmjt8" role="Vysub">
-                  <node concept="2JrnkZ" id="ALyYuEmjtb" role="2Oq$k0">
-                    <node concept="2OqwBi" id="ALyYuEmjtd" role="2JrQYb">
-                      <node concept="37vLTw" id="ALyYuEmjtg" role="2Oq$k0">
-                        <ref role="3cqZAo" node="ALyYuEmjsN" resolve="contextNode" />
-                      </node>
-                      <node concept="I4A8Y" id="ALyYuEmjth" role="2OqNvi" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="ALyYuEmjti" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                  </node>
-                </node>
+              <node concept="37vLTw" id="7c_vF1ZYboR" role="37wK5m">
+                <ref role="3cqZAo" node="ALyYuEmjsN" resolve="contextNode" />
               </node>
             </node>
-            <node concept="2OqwBi" id="ALyYuEmjtj" role="3K4GZi">
-              <node concept="2tJFMh" id="ALyYuEmjtm" role="2Oq$k0">
-                <node concept="ZC_QK" id="ALyYuEmjtq" role="2tJFKM">
+            <node concept="1rXfSq" id="7c_vF1ZYbpU" role="3K4GZi">
+              <ref role="37wK5l" node="7c_vF1ZYbhU" resolve="resolve" />
+              <node concept="2tJFMh" id="7c_vF1ZYbpV" role="37wK5m">
+                <node concept="ZC_QK" id="7c_vF1ZYbpW" role="2tJFKM">
                   <ref role="2aWVGs" node="ALyYuEmhD2" resolve="SolutionStyleLight" />
                 </node>
               </node>
-              <node concept="Vyspw" id="ALyYuEmjtr" role="2OqNvi">
-                <node concept="2OqwBi" id="ALyYuEmjtt" role="Vysub">
-                  <node concept="2JrnkZ" id="ALyYuEmjtw" role="2Oq$k0">
-                    <node concept="2OqwBi" id="ALyYuEmjty" role="2JrQYb">
-                      <node concept="37vLTw" id="ALyYuEmjt_" role="2Oq$k0">
-                        <ref role="3cqZAo" node="ALyYuEmjsN" resolve="contextNode" />
-                      </node>
-                      <node concept="I4A8Y" id="ALyYuEmjtA" role="2OqNvi" />
+              <node concept="37vLTw" id="7c_vF1ZYbpX" role="37wK5m">
+                <ref role="3cqZAo" node="ALyYuEmjsN" resolve="contextNode" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2YIFZL" id="7c_vF1ZYbhU" role="jymVt">
+      <property role="TrG5h" value="resolve" />
+      <node concept="3Tqbb2" id="7c_vF1ZYbhX" role="3clF45">
+        <ref role="ehGHo" to="g2od:ALyYuEe7H2" resolve="SvgStyleClass" />
+      </node>
+      <node concept="37vLTG" id="7c_vF1ZYbhY" role="3clF46">
+        <property role="TrG5h" value="style" />
+        <node concept="2sp9CU" id="7c_vF1ZYbhZ" role="1tU5fm">
+          <ref role="2sp9C9" to="g2od:ALyYuEe7H2" resolve="SvgStyleClass" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="7c_vF1ZYbi0" role="3clF46">
+        <property role="TrG5h" value="contextNode" />
+        <node concept="3Tqbb2" id="7c_vF1ZYbi1" role="1tU5fm" />
+      </node>
+      <node concept="3Tm6S6" id="7c_vF1ZYbi2" role="1B3o_S" />
+      <node concept="3clFbS" id="7c_vF1ZYbi3" role="3clF47">
+        <node concept="3cpWs6" id="7c_vF1ZYbi4" role="3cqZAp">
+          <node concept="2OqwBi" id="7c_vF1ZYbi5" role="3cqZAk">
+            <node concept="37vLTw" id="7c_vF1ZYbi6" role="2Oq$k0">
+              <ref role="3cqZAo" node="7c_vF1ZYbhY" resolve="style" />
+            </node>
+            <node concept="Vyspw" id="7c_vF1ZYbi7" role="2OqNvi">
+              <node concept="2OqwBi" id="7c_vF1ZYbi8" role="Vysub">
+                <node concept="2JrnkZ" id="7c_vF1ZYbi9" role="2Oq$k0">
+                  <node concept="2OqwBi" id="7c_vF1ZYbia" role="2JrQYb">
+                    <node concept="37vLTw" id="7c_vF1ZYbib" role="2Oq$k0">
+                      <ref role="3cqZAo" node="7c_vF1ZYbi0" resolve="contextNode" />
                     </node>
+                    <node concept="I4A8Y" id="7c_vF1ZYbic" role="2OqNvi" />
                   </node>
-                  <node concept="liA8E" id="ALyYuEmjtB" role="2OqNvi">
-                    <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
-                  </node>
+                </node>
+                <node concept="liA8E" id="7c_vF1ZYbid" role="2OqNvi">
+                  <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
                 </node>
               </node>
             </node>
