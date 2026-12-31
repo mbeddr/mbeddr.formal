@@ -11,6 +11,7 @@
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <use id="602c36ad-cc55-47ff-8c40-73d7f12f035c" name="jetbrains.mps.lang.editor.forms" version="0" />
     <use id="120e1c9d-4e27-4478-b2af-b2c3bd3850b0" name="com.mbeddr.mpsutil.editor.querylist" version="0" />
+    <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -232,6 +233,14 @@
       <concept id="1170345865475" name="jetbrains.mps.baseLanguage.structure.AnonymousClass" flags="ig" index="1Y3b0j">
         <reference id="1170346070688" name="classifier" index="1Y3XeK" />
       </concept>
+    </language>
+    <language id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access">
+      <concept id="8974276187400348173" name="jetbrains.mps.lang.access.structure.CommandClosureLiteral" flags="nn" index="1QHqEC" />
+      <concept id="8974276187400348170" name="jetbrains.mps.lang.access.structure.BaseExecuteCommandStatement" flags="nn" index="1QHqEJ">
+        <child id="1423104411234567454" name="repo" index="ukAjM" />
+        <child id="8974276187400348171" name="commandClosureLiteral" index="1QHqEI" />
+      </concept>
+      <concept id="8974276187400348177" name="jetbrains.mps.lang.access.structure.ExecuteCommandStatement" flags="nn" index="1QHqEO" />
     </language>
     <language id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures">
       <concept id="1199569711397" name="jetbrains.mps.baseLanguage.closures.structure.ClosureLiteral" flags="nn" index="1bVj0M">
@@ -642,52 +651,42 @@
                         </node>
                       </node>
                       <node concept="3clFbS" id="7Nmygpl54wN" role="1bW5cS">
-                        <node concept="3clFbF" id="7Nmygpl54wC" role="3cqZAp">
-                          <node concept="2OqwBi" id="7Nmygpl54$C" role="3clFbG">
-                            <node concept="2OqwBi" id="7Nmygpl54zE" role="2Oq$k0">
-                              <node concept="2OqwBi" id="7Nmygpl54z6" role="2Oq$k0">
-                                <node concept="1Q80Hx" id="7Nmygpl54wQ" role="2Oq$k0" />
-                                <node concept="liA8E" id="7Nmygpl54z7" role="2OqNvi">
-                                  <ref role="37wK5l" to="cj4x:~EditorContext.getRepository()" resolve="getRepository" />
-                                </node>
-                              </node>
-                              <node concept="liA8E" id="7Nmygpl54zF" role="2OqNvi">
-                                <ref role="37wK5l" to="lui2:~SRepository.getModelAccess()" resolve="getModelAccess" />
-                              </node>
-                            </node>
-                            <node concept="liA8E" id="7Nmygpl54$D" role="2OqNvi">
-                              <ref role="37wK5l" to="lui2:~ModelAccess.executeCommand(java.lang.Runnable)" resolve="executeCommand" />
-                              <node concept="1bVj0M" id="7Nmygpl54$E" role="37wK5m">
-                                <node concept="3clFbS" id="7Nmygpl54$F" role="1bW5cS">
-                                  <node concept="3clFbF" id="7Nmygpl54$G" role="3cqZAp">
-                                    <node concept="37vLTI" id="7Nmygpl56Tq" role="3clFbG">
-                                      <node concept="2OqwBi" id="7Nmygpl56Tr" role="37vLTJ">
-                                        <node concept="2OqwBi" id="7Nmygpl56Ts" role="2Oq$k0">
-                                          <node concept="37vLTw" id="7Nmygpl56Tt" role="2Oq$k0">
-                                            <ref role="3cqZAo" node="6ZoYoxDJ_Y2" resolve="instance" />
-                                          </node>
-                                          <node concept="Vyspw" id="7Nmygpl56Tu" role="2OqNvi">
-                                            <node concept="2OqwBi" id="7Nmygpl56Tv" role="Vysub">
-                                              <node concept="37vLTw" id="7Nmygpl56Tw" role="2Oq$k0">
-                                                <ref role="3cqZAo" node="6ZoYoxDJ_Y8" resolve="project" />
-                                              </node>
-                                              <node concept="liA8E" id="7Nmygpl56Tx" role="2OqNvi">
-                                                <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
-                                              </node>
-                                            </node>
-                                          </node>
-                                        </node>
-                                        <node concept="3TrcHB" id="7Nmygpl56Ty" role="2OqNvi">
-                                          <ref role="3TsBF5" to="dg8j:6ZoYoxDhr1c" resolve="manualRefresh" />
-                                        </node>
+                        <node concept="1QHqEO" id="7c_vF20oBE4" role="3cqZAp">
+                          <node concept="1QHqEC" id="7c_vF20oBE5" role="1QHqEI">
+                            <node concept="3clFbS" id="7Nmygpl54$F" role="1bW5cS">
+                              <node concept="3clFbF" id="7Nmygpl54$G" role="3cqZAp">
+                                <node concept="37vLTI" id="7Nmygpl56Tq" role="3clFbG">
+                                  <node concept="2OqwBi" id="7Nmygpl56Tr" role="37vLTJ">
+                                    <node concept="2OqwBi" id="7Nmygpl56Ts" role="2Oq$k0">
+                                      <node concept="37vLTw" id="7Nmygpl56Tt" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="6ZoYoxDJ_Y2" resolve="instance" />
                                       </node>
-                                      <node concept="37vLTw" id="7Nmygpl56Tz" role="37vLTx">
-                                        <ref role="3cqZAo" node="7Nmygpl54wA" resolve="useManual" />
+                                      <node concept="Vyspw" id="7Nmygpl56Tu" role="2OqNvi">
+                                        <node concept="2OqwBi" id="7Nmygpl56Tv" role="Vysub">
+                                          <node concept="37vLTw" id="7Nmygpl56Tw" role="2Oq$k0">
+                                            <ref role="3cqZAo" node="6ZoYoxDJ_Y8" resolve="project" />
+                                          </node>
+                                          <node concept="liA8E" id="7Nmygpl56Tx" role="2OqNvi">
+                                            <ref role="37wK5l" to="z1c3:~Project.getRepository()" resolve="getRepository" />
+                                          </node>
+                                        </node>
                                       </node>
                                     </node>
+                                    <node concept="3TrcHB" id="7Nmygpl56Ty" role="2OqNvi">
+                                      <ref role="3TsBF5" to="dg8j:6ZoYoxDhr1c" resolve="manualRefresh" />
+                                    </node>
+                                  </node>
+                                  <node concept="37vLTw" id="7Nmygpl56Tz" role="37vLTx">
+                                    <ref role="3cqZAo" node="7Nmygpl54wA" resolve="useManual" />
                                   </node>
                                 </node>
                               </node>
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="7Nmygpl54z6" role="ukAjM">
+                            <node concept="1Q80Hx" id="7Nmygpl54wQ" role="2Oq$k0" />
+                            <node concept="liA8E" id="7Nmygpl54z7" role="2OqNvi">
+                              <ref role="37wK5l" to="cj4x:~EditorContext.getRepository()" resolve="getRepository" />
                             </node>
                           </node>
                         </node>
