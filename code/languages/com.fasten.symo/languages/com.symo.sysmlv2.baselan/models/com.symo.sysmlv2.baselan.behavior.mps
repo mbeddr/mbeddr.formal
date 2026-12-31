@@ -81854,6 +81854,31 @@
             <node concept="2jxLKc" id="4bF5GcRlfDj" role="1tU5fm" />
           </node>
         </node>
+        <node concept="Jncv_" id="4bF5GcRlfV7" role="3cqZAp">
+          <ref role="JncvD" to="5rf1:VFfRM1OWLl" resolve="SysMLv2MeasurementReferenceExpression" />
+          <node concept="37vLTw" id="4bF5GcRlfV8" role="JncvB">
+            <ref role="3cqZAo" node="4bF5GcRlfD5" resolve="reference" />
+          </node>
+          <node concept="3clFbS" id="4bF5GcRlfV9" role="Jncv$">
+            <node concept="3cpWs6" id="4bF5GcRlfVa" role="3cqZAp">
+              <node concept="1rXfSq" id="4bF5GcRlfVb" role="3cqZAk">
+                <ref role="37wK5l" node="4bF5GcRlfTo" resolve="expressionText" />
+                <node concept="2OqwBi" id="4bF5GcRlfVc" role="37wK5m">
+                  <node concept="Jnkvi" id="4bF5GcRlfVd" role="2Oq$k0">
+                    <ref role="1M0zk5" node="4bF5GcRlfVf" resolve="unit" />
+                  </node>
+                  <node concept="3TrEf2" id="4bF5GcRlfVe" role="2OqNvi">
+                    <ref role="3Tt5mk" to="5rf1:VFfRM1OWMi" resolve="expression" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="JncvC" id="4bF5GcRlfVf" role="JncvA">
+            <property role="TrG5h" value="unit" />
+            <node concept="2jxLKc" id="4bF5GcRlfVh" role="1tU5fm" />
+          </node>
+        </node>
         <node concept="Jncv_" id="4bF5GcRlfDk" role="3cqZAp">
           <ref role="JncvD" to="5rf1:3MUZSeG_f$B" resolve="ISysMLv2Expression" />
           <node concept="37vLTw" id="4bF5GcRlfDl" role="JncvB">
@@ -82312,31 +82337,6 @@
           <node concept="JncvC" id="4bF5GcRlfV4" role="JncvA">
             <property role="TrG5h" value="quantity" />
             <node concept="2jxLKc" id="4bF5GcRlfV6" role="1tU5fm" />
-          </node>
-        </node>
-        <node concept="Jncv_" id="4bF5GcRlfV7" role="3cqZAp">
-          <ref role="JncvD" to="5rf1:VFfRM1OWLl" resolve="SysMLv2MeasurementReferenceExpression" />
-          <node concept="37vLTw" id="4bF5GcRlfV8" role="JncvB">
-            <ref role="3cqZAo" node="4bF5GcRlfTs" resolve="expression" />
-          </node>
-          <node concept="3clFbS" id="4bF5GcRlfV9" role="Jncv$">
-            <node concept="3cpWs6" id="4bF5GcRlfVa" role="3cqZAp">
-              <node concept="1rXfSq" id="4bF5GcRlfVb" role="3cqZAk">
-                <ref role="37wK5l" node="4bF5GcRlfTo" resolve="expressionText" />
-                <node concept="2OqwBi" id="4bF5GcRlfVc" role="37wK5m">
-                  <node concept="Jnkvi" id="4bF5GcRlfVd" role="2Oq$k0">
-                    <ref role="1M0zk5" node="4bF5GcRlfVf" resolve="unit" />
-                  </node>
-                  <node concept="3TrEf2" id="4bF5GcRlfVe" role="2OqNvi">
-                    <ref role="3Tt5mk" to="5rf1:VFfRM1OWMi" resolve="expression" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="JncvC" id="4bF5GcRlfVf" role="JncvA">
-            <property role="TrG5h" value="unit" />
-            <node concept="2jxLKc" id="4bF5GcRlfVh" role="1tU5fm" />
           </node>
         </node>
         <node concept="Jncv_" id="4bF5GcRlfVi" role="3cqZAp">
