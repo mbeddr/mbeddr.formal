@@ -3093,7 +3093,7 @@
                 </node>
               </node>
               <node concept="Xl_RD" id="7IsGrgNav89" role="37vLTx">
-                <property role="Xl_RC" value="This is a long goal statement that should wrap across several lines inside the box" />
+                <property role="Xl_RC" value="This is a long goal statement that should wrap across several lines inside the box, so that the box has to grow taller than its original height to show all of the wrapped lines" />
               </node>
             </node>
           </node>

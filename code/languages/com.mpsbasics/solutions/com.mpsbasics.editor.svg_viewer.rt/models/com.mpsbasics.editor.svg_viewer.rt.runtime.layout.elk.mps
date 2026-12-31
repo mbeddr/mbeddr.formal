@@ -110,6 +110,7 @@
       </concept>
       <concept id="1068498886292" name="jetbrains.mps.baseLanguage.structure.ParameterDeclaration" flags="ir" index="37vLTG" />
       <concept id="1068498886294" name="jetbrains.mps.baseLanguage.structure.AssignmentExpression" flags="nn" index="37vLTI" />
+      <concept id="1225271177708" name="jetbrains.mps.baseLanguage.structure.StringType" flags="in" index="17QB3L" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
@@ -396,9 +397,7 @@
       <node concept="37vLTG" id="7JXu42kONNC" role="3clF46">
         <property role="TrG5h" value="side" />
         <property role="2Lvdk3" value="side" />
-        <node concept="3uibUv" id="7JXu42kONNE" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
+        <node concept="17QB3L" id="7c_vF1VbPDG" role="1tU5fm" />
       </node>
       <node concept="3clFbS" id="7JXu42kONNF" role="3clF47">
         <node concept="3clFbJ" id="7JXu42kONNG" role="3cqZAp">
@@ -1431,9 +1430,7 @@
             <property role="TrG5h" value="hasChildren" />
             <node concept="3uibUv" id="7IsGrgNbN4d" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="7IsGrgNbN4e" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPDO" role="11_B2D" />
               <node concept="3uibUv" id="7IsGrgNbN4f" role="11_B2D">
                 <ref role="3uigEE" to="wyt6:~Boolean" resolve="Boolean" />
               </node>
@@ -1442,9 +1439,7 @@
               <node concept="1pGfFk" id="7IsGrgNbNjb" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="7IsGrgNbNjc" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPDK" role="1pMfVU" />
                 <node concept="3uibUv" id="7IsGrgNbNjd" role="1pMfVU">
                   <ref role="3uigEE" to="wyt6:~Boolean" resolve="Boolean" />
                 </node>
@@ -1511,9 +1506,7 @@
             <property role="TrG5h" value="nodeById" />
             <node concept="3uibUv" id="7IsGrgNbN4A" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="7IsGrgNbN4B" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPDW" role="11_B2D" />
               <node concept="3uibUv" id="7IsGrgNbN4C" role="11_B2D">
                 <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
               </node>
@@ -1522,9 +1515,7 @@
               <node concept="1pGfFk" id="7IsGrgNbNjy" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="7IsGrgNbNjz" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPDS" role="1pMfVU" />
                 <node concept="3uibUv" id="7IsGrgNbNj$" role="1pMfVU">
                   <ref role="3uigEE" to="8ob7:~ElkNode" resolve="ElkNode" />
                 </node>
@@ -1732,12 +1723,11 @@
                                       <ref role="2Oxat5" to="s6nb:7JXu42kierk" resolve="width" />
                                     </node>
                                   </node>
-                                  <node concept="2OqwBi" id="4bF5GcPB5yM" role="37wK5m">
-                                    <node concept="37vLTw" id="4bF5GcPB5yL" role="2Oq$k0">
+                                  <node concept="2YIFZM" id="7c_vF1V2iep" role="37wK5m">
+                                    <ref role="1Pybhc" to="s6nb:7JXu42ki_zC" resolve="SvgWriter" />
+                                    <ref role="37wK5l" to="s6nb:7c_vF1USgwR" resolve="labelHeight" />
+                                    <node concept="37vLTw" id="7c_vF1V2ieq" role="37wK5m">
                                       <ref role="3cqZAo" node="7IsGrgNbN7o" resolve="n" />
-                                    </node>
-                                    <node concept="2OwXpG" id="4bF5GcPB5yN" role="2OqNvi">
-                                      <ref role="2Oxat5" to="s6nb:7JXu42kiero" resolve="height" />
                                     </node>
                                   </node>
                                 </node>
@@ -2530,9 +2520,7 @@
             <property role="TrG5h" value="shapeById" />
             <node concept="3uibUv" id="7IsGrgNbN7u" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="7IsGrgNbN7v" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPE4" role="11_B2D" />
               <node concept="3uibUv" id="7IsGrgNbN7w" role="11_B2D">
                 <ref role="3uigEE" to="8ob7:~ElkConnectableShape" resolve="ElkConnectableShape" />
               </node>
@@ -2541,9 +2529,7 @@
               <node concept="1pGfFk" id="7IsGrgNbNmk" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="7IsGrgNbNml" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPE0" role="1pMfVU" />
                 <node concept="3uibUv" id="7IsGrgNbNmm" role="1pMfVU">
                   <ref role="3uigEE" to="8ob7:~ElkConnectableShape" resolve="ElkConnectableShape" />
                 </node>
@@ -2569,9 +2555,7 @@
             <property role="TrG5h" value="portById" />
             <node concept="3uibUv" id="7IsGrgNbN7D" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="7IsGrgNbN7E" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPEc" role="11_B2D" />
               <node concept="3uibUv" id="7IsGrgNbN7F" role="11_B2D">
                 <ref role="3uigEE" to="8ob7:~ElkPort" resolve="ElkPort" />
               </node>
@@ -2580,9 +2564,7 @@
               <node concept="1pGfFk" id="7IsGrgNbNmw" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="7IsGrgNbNmx" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPE8" role="1pMfVU" />
                 <node concept="3uibUv" id="7IsGrgNbNmy" role="1pMfVU">
                   <ref role="3uigEE" to="8ob7:~ElkPort" resolve="ElkPort" />
                 </node>
@@ -2898,9 +2880,7 @@
             <property role="TrG5h" value="edgeById" />
             <node concept="3uibUv" id="7IsGrgNbN8Y" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="7IsGrgNbN8Z" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPEk" role="11_B2D" />
               <node concept="3uibUv" id="7IsGrgNbN90" role="11_B2D">
                 <ref role="3uigEE" to="8ob7:~ElkEdge" resolve="ElkEdge" />
               </node>
@@ -2909,9 +2889,7 @@
               <node concept="1pGfFk" id="7IsGrgNbNnU" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="7IsGrgNbNnV" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPEg" role="1pMfVU" />
                 <node concept="3uibUv" id="7IsGrgNbNnW" role="1pMfVU">
                   <ref role="3uigEE" to="8ob7:~ElkEdge" resolve="ElkEdge" />
                 </node>
@@ -3735,24 +3713,22 @@
               <node concept="3cpWsn" id="7IsGrgNbNcu" role="3cpWs9">
                 <property role="TrG5h" value="offX" />
                 <node concept="10P55v" id="7IsGrgNbNcw" role="1tU5fm" />
-                <node concept="1eOMI4" id="7IsGrgNbNcD" role="33vP2m">
-                  <node concept="1eOMI4" id="7IsGrgNbNcC" role="1eOMHV">
-                    <node concept="3K4zz7" id="7IsGrgNbNcB" role="1eOMHV">
-                      <node concept="3y3z36" id="7IsGrgNbNcx" role="3K4Cdx">
-                        <node concept="37vLTw" id="7IsGrgNbNcy" role="3uHU7B">
-                          <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
-                        </node>
-                        <node concept="10Nm6u" id="7IsGrgNbNcz" role="3uHU7w" />
+                <node concept="1eOMI4" id="7IsGrgNbNcC" role="33vP2m">
+                  <node concept="3K4zz7" id="7IsGrgNbNcB" role="1eOMHV">
+                    <node concept="3y3z36" id="7IsGrgNbNcx" role="3K4Cdx">
+                      <node concept="37vLTw" id="7IsGrgNbNcy" role="3uHU7B">
+                        <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
                       </node>
-                      <node concept="1rXfSq" id="7IsGrgNbNc$" role="3K4E3e">
-                        <ref role="37wK5l" node="7IsGrgJwshF" resolve="absoluteX" />
-                        <node concept="37vLTw" id="7IsGrgNbNc_" role="37wK5m">
-                          <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
-                        </node>
+                      <node concept="10Nm6u" id="7IsGrgNbNcz" role="3uHU7w" />
+                    </node>
+                    <node concept="1rXfSq" id="7IsGrgNbNc$" role="3K4E3e">
+                      <ref role="37wK5l" node="7IsGrgJwshF" resolve="absoluteX" />
+                      <node concept="37vLTw" id="7IsGrgNbNc_" role="37wK5m">
+                        <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
                       </node>
-                      <node concept="3cmrfG" id="7IsGrgNbNcA" role="3K4GZi">
-                        <property role="3cmrfH" value="0" />
-                      </node>
+                    </node>
+                    <node concept="3cmrfG" id="7IsGrgNbNcA" role="3K4GZi">
+                      <property role="3cmrfH" value="0" />
                     </node>
                   </node>
                 </node>
@@ -3762,24 +3738,22 @@
               <node concept="3cpWsn" id="7IsGrgNbNcE" role="3cpWs9">
                 <property role="TrG5h" value="offY" />
                 <node concept="10P55v" id="7IsGrgNbNcG" role="1tU5fm" />
-                <node concept="1eOMI4" id="7IsGrgNbNcP" role="33vP2m">
-                  <node concept="1eOMI4" id="7IsGrgNbNcO" role="1eOMHV">
-                    <node concept="3K4zz7" id="7IsGrgNbNcN" role="1eOMHV">
-                      <node concept="3y3z36" id="7IsGrgNbNcH" role="3K4Cdx">
-                        <node concept="37vLTw" id="7IsGrgNbNcI" role="3uHU7B">
-                          <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
-                        </node>
-                        <node concept="10Nm6u" id="7IsGrgNbNcJ" role="3uHU7w" />
+                <node concept="1eOMI4" id="7IsGrgNbNcO" role="33vP2m">
+                  <node concept="3K4zz7" id="7IsGrgNbNcN" role="1eOMHV">
+                    <node concept="3y3z36" id="7IsGrgNbNcH" role="3K4Cdx">
+                      <node concept="37vLTw" id="7IsGrgNbNcI" role="3uHU7B">
+                        <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
                       </node>
-                      <node concept="1rXfSq" id="7IsGrgNbNcK" role="3K4E3e">
-                        <ref role="37wK5l" node="7IsGrgJwIE4" resolve="absoluteY" />
-                        <node concept="37vLTw" id="7IsGrgNbNcL" role="37wK5m">
-                          <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
-                        </node>
+                      <node concept="10Nm6u" id="7IsGrgNbNcJ" role="3uHU7w" />
+                    </node>
+                    <node concept="1rXfSq" id="7IsGrgNbNcK" role="3K4E3e">
+                      <ref role="37wK5l" node="7IsGrgJwIE4" resolve="absoluteY" />
+                      <node concept="37vLTw" id="7IsGrgNbNcL" role="37wK5m">
+                        <ref role="3cqZAo" node="7IsGrgNbNcq" resolve="container" />
                       </node>
-                      <node concept="3cmrfG" id="7IsGrgNbNcM" role="3K4GZi">
-                        <property role="3cmrfH" value="0" />
-                      </node>
+                    </node>
+                    <node concept="3cmrfG" id="7IsGrgNbNcM" role="3K4GZi">
+                      <property role="3cmrfH" value="0" />
                     </node>
                   </node>
                 </node>
@@ -5299,9 +5273,7 @@
             <property role="TrG5h" value="bboxById" />
             <node concept="3uibUv" id="7IsGrgL7wBL" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="7IsGrgL7wBM" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPFe" role="11_B2D" />
               <node concept="10Q1$e" id="7IsGrgL7wBO" role="11_B2D">
                 <node concept="10P55v" id="7IsGrgL7wBN" role="10Q1$1" />
               </node>
@@ -5310,9 +5282,7 @@
               <node concept="1pGfFk" id="7IsGrgL7wMf" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="7IsGrgL7wMg" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPEo" role="1pMfVU" />
                 <node concept="10Q1$e" id="7IsGrgL7wMh" role="1pMfVU">
                   <node concept="10P55v" id="7IsGrgL7wMi" role="10Q1$1" />
                 </node>
@@ -5389,9 +5359,7 @@
             <property role="TrG5h" value="hopsByEdgeId" />
             <node concept="3uibUv" id="7IsGrgL7wCd" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="7IsGrgL7wCe" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPFm" role="11_B2D" />
               <node concept="3uibUv" id="7IsGrgL7wCf" role="11_B2D">
                 <ref role="3uigEE" to="33ny:~List" resolve="List" />
                 <node concept="3uibUv" id="7IsGrgL7wCg" role="11_B2D">
@@ -5403,9 +5371,7 @@
               <node concept="1pGfFk" id="7IsGrgL7wM$" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="7IsGrgL7wM_" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPFi" role="1pMfVU" />
                 <node concept="3uibUv" id="7IsGrgL7wMA" role="1pMfVU">
                   <ref role="3uigEE" to="33ny:~List" resolve="List" />
                   <node concept="3uibUv" id="7IsGrgL7wMB" role="11_B2D">
@@ -7191,9 +7157,7 @@
             <property role="TrG5h" value="diamonds" />
             <node concept="3uibUv" id="4bF5GcRAMj9" role="1tU5fm">
               <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="4bF5GcRAMja" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1VbPFu" role="11_B2D" />
               <node concept="3uibUv" id="4bF5GcRAMjb" role="11_B2D">
                 <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
               </node>
@@ -7202,9 +7166,7 @@
               <node concept="1pGfFk" id="4bF5GcRAMml" role="2ShVmc">
                 <property role="373rjd" value="true" />
                 <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="4bF5GcRAMmm" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
+                <node concept="17QB3L" id="7c_vF1VbPFq" role="1pMfVU" />
                 <node concept="3uibUv" id="4bF5GcRAMmn" role="1pMfVU">
                   <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                 </node>
