@@ -1976,9 +1976,7 @@
           <node concept="3cpWs8" id="4bF5GcQMmUN" role="3cqZAp">
             <node concept="3cpWsn" id="4bF5GcQMmUM" role="3cpWs9">
               <property role="TrG5h" value="svg" />
-              <node concept="3uibUv" id="4bF5GcQMmUO" role="1tU5fm">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1ZJenO" role="1tU5fm" />
               <node concept="2YIFZM" id="4bF5GcQMrLE" role="33vP2m">
                 <ref role="1Pybhc" to="s6nb:7JXu42kkzH6" resolve="SvgViewerRuntime" />
                 <ref role="37wK5l" to="s6nb:7JXu42kkzHp" resolve="renderToSvgString" />
@@ -2281,9 +2279,7 @@
           <node concept="3cpWs8" id="4bF5GcRgdeK" role="3cqZAp">
             <node concept="3cpWsn" id="4bF5GcRgdeJ" role="3cpWs9">
               <property role="TrG5h" value="svg" />
-              <node concept="3uibUv" id="4bF5GcRgdeL" role="1tU5fm">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1ZJIIi" role="1tU5fm" />
               <node concept="2YIFZM" id="4bF5GcRgdhp" role="33vP2m">
                 <ref role="1Pybhc" to="s6nb:7JXu42kkzH6" resolve="SvgViewerRuntime" />
                 <ref role="37wK5l" to="s6nb:7JXu42kkzHp" resolve="renderToSvgString" />
@@ -2644,9 +2640,7 @@
           <node concept="3cpWs8" id="4bF5GcRzXBJ" role="3cqZAp">
             <node concept="3cpWsn" id="4bF5GcRzXBI" role="3cpWs9">
               <property role="TrG5h" value="svg" />
-              <node concept="3uibUv" id="4bF5GcRzXBK" role="1tU5fm">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1ZKhWO" role="1tU5fm" />
               <node concept="2YIFZM" id="4bF5GcRzXEV" role="33vP2m">
                 <ref role="1Pybhc" to="s6nb:7JXu42kkzH6" resolve="SvgViewerRuntime" />
                 <ref role="37wK5l" to="s6nb:7JXu42kkzHp" resolve="renderToSvgString" />
@@ -3210,9 +3204,7 @@
           <node concept="3cpWs8" id="39$mPNR1Wnx" role="3cqZAp">
             <node concept="3cpWsn" id="39$mPNR1Wnw" role="3cpWs9">
               <property role="TrG5h" value="svg" />
-              <node concept="3uibUv" id="39$mPNR1Wny" role="1tU5fm">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1ZKNmX" role="1tU5fm" />
               <node concept="2YIFZM" id="39$mPNR1Wpg" role="33vP2m">
                 <ref role="1Pybhc" to="s6nb:7JXu42kkzH6" resolve="SvgViewerRuntime" />
                 <ref role="37wK5l" to="s6nb:7JXu42kkzHp" resolve="renderToSvgString" />
@@ -4984,9 +4976,7 @@
           <node concept="3cpWs8" id="4bF5GcRTtKZ" role="3cqZAp">
             <node concept="3cpWsn" id="4bF5GcRTtKY" role="3cpWs9">
               <property role="TrG5h" value="svg" />
-              <node concept="3uibUv" id="4bF5GcRTtL0" role="1tU5fm">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
+              <node concept="17QB3L" id="7c_vF1ZLlge" role="1tU5fm" />
               <node concept="2YIFZM" id="4bF5GcRTtSb" role="33vP2m">
                 <ref role="1Pybhc" to="s6nb:7JXu42kkzH6" resolve="SvgViewerRuntime" />
                 <ref role="37wK5l" to="s6nb:7JXu42kkzHp" resolve="renderToSvgString" />
