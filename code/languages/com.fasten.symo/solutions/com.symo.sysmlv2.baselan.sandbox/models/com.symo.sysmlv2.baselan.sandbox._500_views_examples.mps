@@ -101,6 +101,7 @@
       <concept id="513536879153478586" name="com.symo.sysmlv2.baselan.structure.SysMLv2PayloadFeature" flags="ng" index="q8gyC" />
       <concept id="513536879153478585" name="com.symo.sysmlv2.baselan.structure.SysMLv2SuccessionFlowUsage" flags="ng" index="q8gyF" />
       <concept id="513536879129408047" name="com.symo.sysmlv2.baselan.structure.SysMLv2PrefixMetadataUsage" flags="ng" index="sG$4X" />
+      <concept id="6910484702563321696" name="com.symo.sysmlv2.baselan.structure.SysMLv2RecursiveImportSuffix" flags="ng" index="tU3Tp" />
       <concept id="6910484702563321695" name="com.symo.sysmlv2.baselan.structure.SysMLv2NamespaceImportSuffix" flags="ng" index="tU3TA" />
       <concept id="717440187291777381" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectorEnd" flags="ng" index="2uUmlD" />
       <concept id="717440187291777382" name="com.symo.sysmlv2.baselan.structure.SysMLv2ConnectionUsage" flags="ng" index="2uUmlE">
@@ -5400,6 +5401,88 @@
               <ref role="2aWVGs" node="39$mPNTw0R7" resolve="Drone" />
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2h0jOr" id="39$mPNUz6R8">
+    <property role="TrG5h" value="DronePackages" />
+    <property role="3GE5qa" value="package" />
+    <node concept="3Z9vzX" id="39$mPNUz6R9" role="2h0jOs">
+      <property role="TrG5h" value="DroneSystem" />
+      <node concept="3Z9vzX" id="39$mPNUz6Ra" role="3Z9vGx">
+        <property role="TrG5h" value="Structure" />
+        <node concept="3ZUotO" id="39$mPNUz6Rb" role="3Z9vGx">
+          <property role="TrG5h" value="Drone" />
+        </node>
+        <node concept="3ZUotO" id="39$mPNUz6Rc" role="3Z9vGx">
+          <property role="TrG5h" value="Battery" />
+        </node>
+        <node concept="8GF0z" id="39$mPNUz6Rd" role="3Z9vGx">
+          <property role="TrG5h" value="drone" />
+          <node concept="35c6Ng" id="39$mPNUz6Re" role="SPUDp">
+            <node concept="AsIwX" id="39$mPNUz6Rg" role="2_tBl3">
+              <node concept="AsIwU" id="39$mPNUz6Rh" role="AsIwY">
+                <ref role="AsIwW" node="39$mPNUz6Rb" resolve="Drone" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Z9vzX" id="39$mPNUz6Ri" role="3Z9vGx">
+        <property role="TrG5h" value="Behavior" />
+        <node concept="3Z0THl" id="39$mPNUz6Rj" role="3Z9vGx">
+          <property role="3815tZ" value="6jJ9KHVIUlW/private" />
+          <node concept="AsIwX" id="39$mPNUz6Rk" role="AsIwy">
+            <node concept="AsIwU" id="39$mPNUz6Rl" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNUz6Ra" resolve="Structure" />
+            </node>
+            <node concept="tU3TA" id="39$mPNUz6Rm" role="AsIwY" />
+          </node>
+        </node>
+        <node concept="66U8D" id="39$mPNUz6Rn" role="3Z9vGx">
+          <property role="TrG5h" value="Deliver" />
+        </node>
+        <node concept="66U8D" id="39$mPNUz6Ro" role="3Z9vGx">
+          <property role="TrG5h" value="ReturnHome" />
+        </node>
+      </node>
+      <node concept="3Z9vzX" id="39$mPNUz6Rp" role="3Z9vGx">
+        <property role="TrG5h" value="Requirements" />
+        <node concept="3Z0THl" id="39$mPNUz6Rq" role="3Z9vGx">
+          <node concept="AsIwX" id="39$mPNUz6Rr" role="AsIwy">
+            <node concept="AsIwU" id="39$mPNUz6Rs" role="AsIwY">
+              <ref role="AsIwW" node="39$mPNUz6Ri" resolve="Behavior" />
+            </node>
+            <node concept="tU3Tp" id="39$mPNUz6Rt" role="AsIwY" />
+          </node>
+        </node>
+        <node concept="3Z0THl" id="39$mPNUz6Ru" role="3Z9vGx">
+          <node concept="AsIwX" id="39$mPNUz6Rv" role="AsIwy">
+            <node concept="AsIwU" id="39$mPNUz6Rw" role="AsIwY">
+              <ref role="AsIwW" to="l681:44cY$cuHoAg" resolve="ScalarValues" />
+            </node>
+            <node concept="tU3TA" id="39$mPNUz6Rx" role="AsIwY" />
+          </node>
+        </node>
+        <node concept="66VRr" id="39$mPNUz6Ry" role="3Z9vGx">
+          <property role="TrG5h" value="MaxTakeOffMass" />
+        </node>
+      </node>
+      <node concept="3Z9vzX" id="39$mPNUz6Rz" role="3Z9vGx">
+        <property role="TrG5h" value="Archive" />
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="39$mPNUz71x">
+    <property role="TrG5h" value="Drone packages" />
+    <property role="3GE5qa" value="package" />
+    <ref role="6BkB6" to="ilfp:39$mPNUqXSj" resolve="Package View" />
+    <node concept="6BkBb" id="39$mPNUz71y" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNUqXSk" resolve="root" />
+      <node concept="2tJFMh" id="39$mPNUz71z" role="6JM34">
+        <node concept="ZC_QK" id="39$mPNUz71$" role="2tJFKM">
+          <ref role="2aWVGs" node="39$mPNUz6R8" resolve="DronePackages" />
         </node>
       </node>
     </node>
