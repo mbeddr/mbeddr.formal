@@ -277,6 +277,9 @@
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
       <concept id="1143234257716" name="jetbrains.mps.lang.smodel.structure.Node_GetModelOperation" flags="nn" index="I4A8Y" />
+      <concept id="1145383075378" name="jetbrains.mps.lang.smodel.structure.SNodeListType" flags="in" index="2I9FWS">
+        <reference id="1145383142433" name="elementConcept" index="2I9WkF" />
+      </concept>
       <concept id="1883223317721008708" name="jetbrains.mps.lang.smodel.structure.IfInstanceOfStatement" flags="nn" index="Jncv_">
         <reference id="1883223317721008712" name="nodeConcept" index="JncvD" />
         <child id="1883223317721008709" name="body" index="Jncv$" />
@@ -289,7 +292,11 @@
         <child id="1145404616321" name="leftExpression" index="2JrQYb" />
       </concept>
       <concept id="1171310072040" name="jetbrains.mps.lang.smodel.structure.Node_GetContainingRootOperation" flags="nn" index="2Rxl7S" />
+      <concept id="1145567426890" name="jetbrains.mps.lang.smodel.structure.SNodeListCreator" flags="nn" index="2T8Vx0">
+        <child id="1145567471833" name="createdType" index="2T96Bj" />
+      </concept>
       <concept id="1171407110247" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorOperation" flags="nn" index="2Xjw5R" />
+      <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
       <concept id="1144100932627" name="jetbrains.mps.lang.smodel.structure.OperationParm_Inclusion" flags="ng" index="1xIGOp" />
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
         <child id="1207343664468" name="conceptArgument" index="ri$Ld" />
@@ -2118,11 +2125,11 @@
           </node>
         </node>
         <node concept="3clFbJ" id="1rVG7RqOmD2" role="3cqZAp">
-          <node concept="3clFbC" id="1rVG7RqOmD3" role="3clFbw">
-            <node concept="37vLTw" id="1rVG7RqOmD4" role="3uHU7B">
+          <node concept="2OqwBi" id="7c_vF1ZrYt$" role="3clFbw">
+            <node concept="37vLTw" id="7c_vF1ZrYt_" role="2Oq$k0">
               <ref role="3cqZAo" node="1rVG7RqOmCS" resolve="structureRoot" />
             </node>
-            <node concept="10Nm6u" id="1rVG7RqOmD5" role="3uHU7w" />
+            <node concept="3w_OXm" id="7c_vF1ZrYtA" role="2OqNvi" />
           </node>
           <node concept="3clFbS" id="1rVG7RqOmD6" role="3clFbx">
             <node concept="3cpWs6" id="1rVG7RqOmD7" role="3cqZAp">
@@ -2703,9 +2710,12 @@
           </node>
         </node>
         <node concept="3cpWs6" id="1rVG7Rr1lgS" role="3cqZAp">
-          <node concept="2YIFZM" id="1rVG7Rr1lhw" role="3cqZAk">
-            <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
-            <ref role="37wK5l" to="33ny:~Collections.emptyList()" resolve="emptyList" />
+          <node concept="2ShNRf" id="7c_vF204g_K" role="3cqZAk">
+            <node concept="2T8Vx0" id="7c_vF204g_L" role="2ShVmc">
+              <node concept="2I9FWS" id="7c_vF204g_M" role="2T96Bj">
+                <ref role="2I9WkF" to="tpck:gw2VY9q" resolve="BaseConcept" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
