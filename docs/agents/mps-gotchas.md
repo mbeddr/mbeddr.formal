@@ -10,6 +10,17 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## `FIND_USAGES` does not see usages in another open MPS project (2026-12-31)
+
+`mps_mcp_query_nodes FIND_USAGES` with `scope: "all"`, called with one project's `projectPath`,
+returned no usages for a method in `com.mpsbasics.custom_views.rt`. The tutorial-safety project,
+open at the same time, still called that method. Deleting the method left an unresolved
+reference there, and only a check of the tutorial model found it.
+
+Before deleting or renaming a node that other open projects may use, run `FIND_USAGES` once per
+open project, each time with that project's `projectPath`. You can also check the consumer models
+of those projects after the change.
+
 ## Structure View listener errors can interrupt MCP writes (2026-12-31)
 
 If an MCP write fails with `NoClassDefFoundError` for `SNodeAddEvent` or
