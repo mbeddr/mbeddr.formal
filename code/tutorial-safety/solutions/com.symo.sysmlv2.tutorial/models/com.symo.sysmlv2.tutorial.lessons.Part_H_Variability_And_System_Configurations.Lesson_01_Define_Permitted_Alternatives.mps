@@ -817,56 +817,77 @@
           <property role="3oM_SC" value="parcel." />
         </node>
       </node>
-      <node concept="1PaTwC" id="3a1oTJxIOH0" role="1PaQFQ">
-        <node concept="3oM_SD" id="3a1oTJxIOH2" role="1PaTwD">
+      <node concept="1PaTwC" id="7c_vF1ULLp5" role="1PaQFQ">
+        <node concept="3oM_SD" id="7c_vF1ULLp7" role="1PaTwD">
           <property role="3oM_SC" value="Look" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOH3" role="1PaTwD">
+        <node concept="3oM_SD" id="7c_vF1ULLp8" role="1PaTwD">
           <property role="3oM_SC" value="for" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOH4" role="1PaTwD">
+        <node concept="3oM_SD" id="7c_vF1ULLp9" role="1PaTwD">
           <property role="3oM_SC" value="the" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOH5" role="1PaTwD">
-          <property role="3oM_SC" value="part" />
+        <node concept="3oM_SD" id="7c_vF1ULLpa" role="1PaTwD">
+          <property role="3oM_SC" value="variants" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOH6" role="1PaTwD">
-          <property role="3oM_SC" value="definitions" />
+        <node concept="3oM_SD" id="7c_vF1ULLpb" role="1PaTwD">
+          <property role="3oM_SC" value="compartment" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOH7" role="1PaTwD">
-          <property role="3oM_SC" value="CameraPayload" />
+        <node concept="3oM_SD" id="7c_vF1ULLpc" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOH8" role="1PaTwD">
+        <node concept="3oM_SD" id="7c_vF1ULLpd" role="1PaTwD">
+          <property role="3oM_SC" value="PayloadChoices:" />
+        </node>
+        <node concept="3oM_SD" id="7c_vF1ULLpe" role="1PaTwD">
+          <property role="3oM_SC" value="it" />
+        </node>
+        <node concept="3oM_SD" id="7c_vF1ULLpf" role="1PaTwD">
+          <property role="3oM_SC" value="lists" />
+        </node>
+        <node concept="3oM_SD" id="7c_vF1ULLpg" role="1PaTwD">
+          <property role="3oM_SC" value="camera," />
+        </node>
+        <node concept="3oM_SD" id="7c_vF1ULLph" role="1PaTwD">
+          <property role="3oM_SC" value="typed" />
+        </node>
+        <node concept="3oM_SD" id="7c_vF1ULLpi" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="7c_vF1ULLpj" role="1PaTwD">
+          <property role="3oM_SC" value="CameraPayload," />
+        </node>
+        <node concept="3oM_SD" id="7c_vF1ULLpk" role="1PaTwD">
           <property role="3oM_SC" value="and" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOH9" role="1PaTwD">
-          <property role="3oM_SC" value="ParcelPayload" />
+        <node concept="3oM_SD" id="7c_vF1ULLpl" role="1PaTwD">
+          <property role="3oM_SC" value="parcel," />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHa" role="1PaTwD">
-          <property role="3oM_SC" value="that" />
+        <node concept="3oM_SD" id="7c_vF1ULLpm" role="1PaTwD">
+          <property role="3oM_SC" value="typed" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHb" role="1PaTwD">
-          <property role="3oM_SC" value="type" />
+        <node concept="3oM_SD" id="7c_vF1ULLpn" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHc" role="1PaTwD">
-          <property role="3oM_SC" value="the" />
+        <node concept="3oM_SD" id="7c_vF1ULLpo" role="1PaTwD">
+          <property role="3oM_SC" value="ParcelPayload." />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHd" role="1PaTwD">
-          <property role="3oM_SC" value="variants," />
+        <node concept="3oM_SD" id="7c_vF1ULLpp" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHe" role="1PaTwD">
-          <property role="3oM_SC" value="and" />
+        <node concept="3oM_SD" id="7c_vF1ULLpq" role="1PaTwD">
+          <property role="3oM_SC" value="also" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHf" role="1PaTwD">
+        <node concept="3oM_SD" id="7c_vF1ULLpr" role="1PaTwD">
           <property role="3oM_SC" value="for" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHg" role="1PaTwD">
+        <node concept="3oM_SD" id="7c_vF1ULLps" role="1PaTwD">
           <property role="3oM_SC" value="PayloadChoices" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHh" role="1PaTwD">
+        <node concept="3oM_SD" id="7c_vF1ULLpt" role="1PaTwD">
           <property role="3oM_SC" value="specializing" />
         </node>
-        <node concept="3oM_SD" id="3a1oTJxIOHi" role="1PaTwD">
+        <node concept="3oM_SD" id="7c_vF1ULLpu" role="1PaTwD">
           <property role="3oM_SC" value="Payload." />
         </node>
       </node>
