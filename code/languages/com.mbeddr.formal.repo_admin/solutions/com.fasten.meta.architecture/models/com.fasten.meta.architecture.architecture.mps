@@ -4,6 +4,7 @@
   <languages>
     <use id="6c101563-ba1f-458d-b298-a75634941e0c" name="org.mpsqa.arch" version="1" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
   </languages>
   <imports />
   <registry>
@@ -1259,6 +1260,29 @@
           </node>
         </node>
       </node>
+      <node concept="mXAGQ" id="1rVG7RqhfWO" role="mXAiC">
+        <property role="TrG5h" value="sysmlv2_views_lancomp" />
+        <node concept="mXA1B" id="1rVG7RqhfWP" role="mXAiC">
+          <node concept="mXAj4" id="1rVG7RqhfWQ" role="mXvOw">
+            <ref role="mXAj7" node="3MUZSeJsNdQ" resolve="sysmlv2_lancomp" />
+          </node>
+          <node concept="mXAj4" id="1rVG7RqhfWR" role="mXvOw">
+            <ref role="mXAj7" node="1rVG7RqhfNf" resolve="custom_views_lancomp" />
+          </node>
+          <node concept="mXAj4" id="1rVG7RqhfWS" role="mXvOw">
+            <ref role="mXAj7" node="1rVG7RqhfCk" resolve="svg_viewer_lancomp" />
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfWT" role="mXAiC">
+          <property role="Z2I3b" value="sysmlv2.baselan.views.lib" />
+          <node concept="37shsh" id="1rVG7RqhfWU" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfWV" role="37shsm">
+              <property role="1XxBO9" value="com.symo.sysmlv2.baselan.views.lib" />
+              <property role="1XweGW" value="7b67f16d-6cdb-4993-890b-b8e486018a32" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="mXAGQ" id="7k4FpArLGGj" role="mXAGU">
       <property role="TrG5h" value="fasten_base_languages" />
@@ -1562,6 +1586,89 @@
             <node concept="1dCxOk" id="7k4FpArLHde" role="37shsm">
               <property role="1XweGW" value="5f04c496-eb21-4501-981b-4e5fc2ab46ec" />
               <property role="1XxBO9" value="com.mpsbasics.docx4j.testutils" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="mXAGQ" id="1rVG7RqhfCk" role="mXAiC">
+        <property role="TrG5h" value="svg_viewer_lancomp" />
+        <node concept="mXxR0" id="1rVG7RqhfCl" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.svg_viewer" />
+          <node concept="37shsh" id="1rVG7RqhfCm" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfCn" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.editor.svg_viewer" />
+              <property role="1XweGW" value="d65295a5-39df-4441-9b2d-26081bdc4b4f" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfCo" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.svg_viewer.rt" />
+          <node concept="37shsh" id="1rVG7RqhfCp" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfCq" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.editor.svg_viewer.rt" />
+              <property role="1XweGW" value="6e7a3b37-cbf2-4ae5-ac73-9ba530ddca94" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfCr" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.svg_viewer.demolan" />
+          <node concept="37shsh" id="1rVG7RqhfCs" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfCt" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.editor.svg_viewer.demolan" />
+              <property role="1XweGW" value="1d5b3929-98e5-452c-837b-51a176dab9f8" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfCu" role="mXAiC">
+          <property role="Z2I3b" value="test.mpsbasics.svg_viewer" />
+          <node concept="37shsh" id="1rVG7RqhfCv" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfCw" role="37shsm">
+              <property role="1XxBO9" value="test.com.mpsbasics.editor.svg_viewer" />
+              <property role="1XweGW" value="21cbd107-a91a-4288-8206-ea83fa64bc75" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="mXAGQ" id="1rVG7RqhfNf" role="mXAiC">
+        <property role="TrG5h" value="custom_views_lancomp" />
+        <node concept="mXA1B" id="1rVG7RqhfNg" role="mXAiC">
+          <node concept="mXAj4" id="1rVG7RqhfNh" role="mXvOw">
+            <ref role="mXAj7" node="1rVG7RqhfCk" resolve="svg_viewer_lancomp" />
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfNi" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.custom_views" />
+          <node concept="37shsh" id="1rVG7RqhfNj" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfNk" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.custom_views" />
+              <property role="1XweGW" value="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfNl" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.custom_views.rt" />
+          <node concept="37shsh" id="1rVG7RqhfNm" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfNn" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.custom_views.rt" />
+              <property role="1XweGW" value="4e6dce2e-ca2a-461c-8f14-ff22fd05abff" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfNo" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.custom_views.model_management.lib" />
+          <node concept="37shsh" id="1rVG7RqhfNp" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfNq" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.custom_views.model_management.lib" />
+              <property role="1XweGW" value="2650deec-af1d-4efa-8e5a-4099b8e35a89" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7RqhfNr" role="mXAiC">
+          <property role="Z2I3b" value="test.mpsbasics.custom_views" />
+          <node concept="37shsh" id="1rVG7RqhfNs" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7RqhfNt" role="37shsm">
+              <property role="1XxBO9" value="test.com.mpsbasics.custom_views" />
+              <property role="1XweGW" value="8f2d6ff3-8fa3-491f-aea4-b60763b8263b" />
             </node>
           </node>
         </node>
