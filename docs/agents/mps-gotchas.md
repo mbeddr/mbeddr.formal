@@ -10,6 +10,18 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Structure View listener errors can interrupt MCP writes (2026-12-31)
+
+If an MCP write fails with `NoClassDefFoundError` for `SNodeAddEvent` or
+`SPropertyChangeEvent`, check the IDE log for `StructureViewTreeModel`. Its listener can
+throw while MPS is dispatching an event after the model has already changed. In one batch,
+the first new root was present but its model import and the remaining root were missing.
+A property batch that reported the error had already stored every requested value.
+
+Read the affected roots, properties and imports through MCP before retrying. Add only the
+missing edits or imports, then validate the model. Replaying a whole insertion can duplicate
+roots that were already saved or that remain attached in the IDE.
+
 ## `update_node` may not resolve a local variable inside a Console command (2026-12-30)
 
 In the Console input, `SET REFERENCE` / blueprint references given by node reference to a local
