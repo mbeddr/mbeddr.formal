@@ -3,9 +3,26 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
-  <imports />
+  <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
+  </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
         <child id="7743382020315497707" name="upperBound" index="2MuO00" />
@@ -60,9 +77,30 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -70,7 +108,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="6p3MfvrijfS" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 8 - Organize a larger model: packages and libraries (about 30 minutes)&#10;Goal: split the drone model so that several teams can work on it at the same time, and use a catalogue of standard parts that many projects share.&#10;You will learn:&#10;- packages: package Power { ... } groups the elements one team owns; a package can contain packages, and each file can hold its own packages&#10;- three ways to use a name from another package: import Power::Battery; brings in one element, import Propulsion::*; brings in every public member, import Avionics::*::**; also brings in the members of all sub-packages&#10;- a qualified name: part board : Power::PowerBoard; needs no import at all&#10;- visibility: a private member stays inside its package; an import without keyword is private, so it does not hand its names on; public import re-exports them (a facade package)&#10;- library packages: library package DronePartsCatalog { ... } holds standard parts that projects use but do not change - ISQ and SI from the standard library are library packages too, used the same way (private import ISQ::*;)&#10;- short names and aliases: part def &lt;M2207&gt; Brushless2207 gives a part its order number as a second name; alias StandardMotor for Motors::Brushless2207; gives an element another name in another place&#10;Common mistakes:&#10;- a missing import and a private member used from outside look the same: the name does not resolve&#10;- the same name imported from two packages is reported as &quot;[ambiguous-name] 'Camera' is ambiguous: it names ... and also ...; write the qualified name or import only one of them&quot;&#10;- two members with the same name (or short name) in one package are reported as &quot;[duplicate-name] 'Battery' is already used in this namespace by ...&quot;&#10;- import Avionics::*; does not reach Avionics::Sensors::Camera - only the members of Avionics itself; use ::** or import the sub-package&#10;Roots in this model:&#10;_020_propulsion, _021_power, _022_avionics - one package per subsystem team, each in its own file&#10;_030_imports - the drone architecture, put together from the three packages&#10;_040_visibility - a facade package that re-exports the subsystems, and a team that only uses the facade&#10;_050_parts_catalog - a library package with short names and aliases&#10;_051_racing_drone - a project that uses the catalogue&#10;_060_exercise - your turn: split a flat survey drone model into packages&#10;_070_exercise_solution_payload, _071_exercise_solution_energy, _072_exercise_solution_mission - one possible solution&#10;Next lesson: C9, connect the system boundary to its internals." />
+      <property role="1_pRss" value="Lesson 8 - Organize a larger model: packages and libraries (about 30 minutes)&#10;Goal: split the drone model so that several teams can work on it at the same time, and use a catalogue of standard parts that many projects share.&#10;You will learn:&#10;- packages: package Power { ... } groups the elements one team owns; a package can contain packages, and each file can hold its own packages&#10;- three ways to use a name from another package: import Power::Battery; brings in one element, import Propulsion::*; brings in every public member, import Avionics::*::**; also brings in the members of all sub-packages&#10;- a qualified name: part board : Power::PowerBoard; needs no import at all&#10;- visibility: a private member stays inside its package; an import without keyword is private, so it does not hand its names on; public import re-exports them (a facade package)&#10;- library packages: library package DronePartsCatalog { ... } holds standard parts that projects use but do not change - ISQ and SI from the standard library are library packages too, used the same way (private import ISQ::*;)&#10;- short names and aliases: part def &lt;M2207&gt; Brushless2207 gives a part its order number as a second name; alias StandardMotor for Motors::Brushless2207; gives an element another name in another place&#10;Common mistakes:&#10;- a missing import and a private member used from outside look the same: the name does not resolve&#10;- the same name imported from two packages is reported as &quot;[ambiguous-name] 'Camera' is ambiguous: it names ... and also ...; write the qualified name or import only one of them&quot;&#10;- two members with the same name (or short name) in one package are reported as &quot;[duplicate-name] 'Battery' is already used in this namespace by ...&quot;&#10;- import Avionics::*; does not reach Avionics::Sensors::Camera - only the members of Avionics itself; use ::** or import the sub-package&#10;Roots in this model:&#10;_020_propulsion, _021_power, _022_avionics - one package per subsystem team, each in its own file&#10;_030_imports - the drone architecture, put together from the three packages&#10;_035_view_architecture_imports - package view of the imports&#10;_040_visibility - a facade package that re-exports the subsystems, and a team that only uses the facade&#10;_045_view_subsystem_facade - package view of the facade&#10;_050_parts_catalog - a library package with short names and aliases&#10;_051_racing_drone - a project that uses the catalogue&#10;_054_view_parts_catalog_packages - package view of the parts catalog&#10;_060_exercise - your turn: split a flat survey drone model into packages&#10;_070_exercise_solution_payload, _071_exercise_solution_energy, _072_exercise_solution_mission - one possible solution&#10;Next lesson: C9, connect the system boundary to its internals." />
     </node>
   </node>
   <node concept="2h0jOr" id="6p3MfvrijfT">
@@ -779,6 +817,393 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjj7">
+    <property role="TrG5h" value="_035_view_architecture_imports" />
+    <ref role="6BkB6" to="ilfp:39$mPNUqXSj" resolve="Package View" />
+    <node concept="6BkBb" id="3a1oTJwfjj8" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNUqXSk" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjj9" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjja" role="2tJFKM">
+          <ref role="2aWVGs" node="6p3MfvrijhC" resolve="_030_imports" />
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJxwNv0" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJxwNv1" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxwNv3" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv4" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv5" role="1PaTwD">
+          <property role="3oM_SC" value="package" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv6" role="1PaTwD">
+          <property role="3oM_SC" value="DroneArchitecture" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv7" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv8" role="1PaTwD">
+          <property role="3oM_SC" value="_030_imports" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv9" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNva" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvb" role="1PaTwD">
+          <property role="3oM_SC" value="packages" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvc" role="1PaTwD">
+          <property role="3oM_SC" value="it" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvd" role="1PaTwD">
+          <property role="3oM_SC" value="imports." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJxwNve" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxwNvg" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvh" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvi" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvj" role="1PaTwD">
+          <property role="3oM_SC" value="imports" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvk" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvl" role="1PaTwD">
+          <property role="3oM_SC" value="Propulsion," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvm" role="1PaTwD">
+          <property role="3oM_SC" value="Power" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvn" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvo" role="1PaTwD">
+          <property role="3oM_SC" value="Avionics." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvp" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvq" role="1PaTwD">
+          <property role="3oM_SC" value="text" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvr" role="1PaTwD">
+          <property role="3oM_SC" value="says" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvs" role="1PaTwD">
+          <property role="3oM_SC" value="which" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvt" role="1PaTwD">
+          <property role="3oM_SC" value="kind" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvu" role="1PaTwD">
+          <property role="3oM_SC" value="each" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvv" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvw" role="1PaTwD">
+          <property role="3oM_SC" value="is:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvx" role="1PaTwD">
+          <property role="3oM_SC" value="all" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvy" role="1PaTwD">
+          <property role="3oM_SC" value="members" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvz" role="1PaTwD">
+          <property role="3oM_SC" value="(Propulsion::*)," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv$" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNv_" role="1PaTwD">
+          <property role="3oM_SC" value="member" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvA" role="1PaTwD">
+          <property role="3oM_SC" value="(Power::Battery)," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvB" role="1PaTwD">
+          <property role="3oM_SC" value="or" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvC" role="1PaTwD">
+          <property role="3oM_SC" value="recursive" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxwNvD" role="1PaTwD">
+          <property role="3oM_SC" value="(Avionics::*::**)." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjjb">
+    <property role="TrG5h" value="_045_view_subsystem_facade" />
+    <ref role="6BkB6" to="ilfp:39$mPNUqXSj" resolve="Package View" />
+    <node concept="6BkBb" id="3a1oTJwfjjc" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNUqXSk" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjjd" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjje" role="2tJFKM">
+          <ref role="2aWVGs" node="6p3Mfvrijih" resolve="_040_visibility" />
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJz$gSW" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJz$gSX" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz$gSZ" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT0" role="1PaTwD">
+          <property role="3oM_SC" value="DroneSubsystems" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT1" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT2" role="1PaTwD">
+          <property role="3oM_SC" value="Maintenance" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT3" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT4" role="1PaTwD">
+          <property role="3oM_SC" value="_040_visibility" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT5" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT6" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT7" role="1PaTwD">
+          <property role="3oM_SC" value="imports." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJz$gT8" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz$gTa" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTb" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTc" role="1PaTwD">
+          <property role="3oM_SC" value="DroneSubsystems" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTd" role="1PaTwD">
+          <property role="3oM_SC" value="re-exporting" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTe" role="1PaTwD">
+          <property role="3oM_SC" value="Propulsion" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTf" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTg" role="1PaTwD">
+          <property role="3oM_SC" value="Power" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTh" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTi" role="1PaTwD">
+          <property role="3oM_SC" value="public" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTj" role="1PaTwD">
+          <property role="3oM_SC" value="imports," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTk" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTl" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTm" role="1PaTwD">
+          <property role="3oM_SC" value="Maintenance," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTn" role="1PaTwD">
+          <property role="3oM_SC" value="which" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTo" role="1PaTwD">
+          <property role="3oM_SC" value="imports" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTp" role="1PaTwD">
+          <property role="3oM_SC" value="only" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTq" role="1PaTwD">
+          <property role="3oM_SC" value="DroneSubsystems." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTr" role="1PaTwD">
+          <property role="3oM_SC" value="That" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTs" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTt" role="1PaTwD">
+          <property role="3oM_SC" value="SpareKit" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTu" role="1PaTwD">
+          <property role="3oM_SC" value="still" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTv" role="1PaTwD">
+          <property role="3oM_SC" value="uses" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTw" role="1PaTwD">
+          <property role="3oM_SC" value="Motor," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTx" role="1PaTwD">
+          <property role="3oM_SC" value="Battery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTy" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTz" role="1PaTwD">
+          <property role="3oM_SC" value="Cell" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT$" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gT_" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$gTA" role="1PaTwD">
+          <property role="3oM_SC" value="_040_visibility." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjjf">
+    <property role="TrG5h" value="_054_view_parts_catalog_packages" />
+    <ref role="6BkB6" to="ilfp:39$mPNUqXSj" resolve="Package View" />
+    <node concept="6BkBb" id="3a1oTJwfjjg" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNUqXSk" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjjh" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjji" role="2tJFKM">
+          <ref role="2aWVGs" node="6p3Mfvrijje" resolve="_050_parts_catalog" />
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJxAqAq" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJxAqAr" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxAqAt" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAu" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAv" role="1PaTwD">
+          <property role="3oM_SC" value="library" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAw" role="1PaTwD">
+          <property role="3oM_SC" value="package" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAx" role="1PaTwD">
+          <property role="3oM_SC" value="DronePartsCatalog" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAy" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAz" role="1PaTwD">
+          <property role="3oM_SC" value="_050_parts_catalog" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqA$" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqA_" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAA" role="1PaTwD">
+          <property role="3oM_SC" value="nested" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAB" role="1PaTwD">
+          <property role="3oM_SC" value="packages" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAC" role="1PaTwD">
+          <property role="3oM_SC" value="Motors" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAD" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAE" role="1PaTwD">
+          <property role="3oM_SC" value="Batteries." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJxAqAF" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxAqAH" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAI" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAJ" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAK" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAL" role="1PaTwD">
+          <property role="3oM_SC" value="motor" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAM" role="1PaTwD">
+          <property role="3oM_SC" value="definitions" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAN" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAO" role="1PaTwD">
+          <property role="3oM_SC" value="Motors" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAP" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAQ" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAR" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAS" role="1PaTwD">
+          <property role="3oM_SC" value="battery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAT" role="1PaTwD">
+          <property role="3oM_SC" value="definitions" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAU" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAV" role="1PaTwD">
+          <property role="3oM_SC" value="Batteries:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAW" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAX" role="1PaTwD">
+          <property role="3oM_SC" value="library," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAY" role="1PaTwD">
+          <property role="3oM_SC" value="organized" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqAZ" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqB0" role="1PaTwD">
+          <property role="3oM_SC" value="kind" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqB1" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxAqB2" role="1PaTwD">
+          <property role="3oM_SC" value="part." />
         </node>
       </node>
     </node>

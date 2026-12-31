@@ -3,11 +3,27 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
   </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
@@ -91,9 +107,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -101,7 +139,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfWH3g" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 9 - Update properties during behavior (about 30 minutes)&#10;&#10;Goal: give a property an initial value and explicitly change it during an ordered action.&#10;&#10;Before you start: A3 properties, D4 control flow and D8 command/response actions. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- an initial value uses := and applies at the start of its owning occurrence&#10;- a value bound with =, including a default binding, is different from initialization&#10;- an assign action changes a target feature to its assigned value&#10;- order the assignment after the event-driven operation it records&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_initial_and_bound_values - compare an initial value with a bound value and a default binding&#10;_030_update_after_a_release - receive a command, release one parcel and change the count&#10;_040_exercise - your turn: increment an image counter&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: D10, structured loops." />
+      <property role="1_pRss" value="Lesson 9 - Update properties during behavior (about 30 minutes)&#10;&#10;Goal: give a property an initial value and explicitly change it during an ordered action.&#10;&#10;Before you start: A3 properties, D4 control flow and D8 command/response actions. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- an initial value uses := and applies at the start of its owning occurrence&#10;- a value bound with =, including a default binding, is different from initialization&#10;- an assign action changes a target feature to its assigned value&#10;- order the assignment after the event-driven operation it records&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_initial_and_bound_values - compare an initial value with a bound value and a default binding&#10;_030_update_after_a_release - receive a command, release one parcel and change the count&#10;_035_view_parcel_release_actions - action flow view of the update&#10;_040_exercise - your turn: increment an image counter&#10;_050_exercise_solution - one possible solution&#10;&#10;Next lesson: D10, structured loops." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfWH3h">
@@ -809,6 +847,117 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjlh">
+    <property role="TrG5h" value="_035_view_parcel_release_actions" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRNheK" resolve="Action Flow View" />
+    <node concept="6BkBb" id="3a1oTJwfjli" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRNheL" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjlj" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjlk" role="2tJFKM">
+          <ref role="2aWVGs" node="4WRUqFfWH3H" resolve="_030_update_after_a_release" />
+          <node concept="ZC_QK" id="3a1oTJwfjll" role="2aWVGa">
+            <ref role="2aWVGs" node="4WRUqFfWH3I" resolve="ReleaseCounter" />
+            <node concept="ZC_QK" id="3a1oTJwfjlm" role="2aWVGa">
+              <ref role="2aWVGs" node="4WRUqFfWH3S" resolve="PayloadBay" />
+              <node concept="ZC_QK" id="3a1oTJwfjln" role="2aWVGa">
+                <ref role="2aWVGs" node="4WRUqFfWH45" resolve="releaseOnce" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJyITui" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJyITuj" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyITul" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITum" role="1PaTwD">
+          <property role="3oM_SC" value="releaseOnce," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITun" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuo" role="1PaTwD">
+          <property role="3oM_SC" value="action" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITup" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuq" role="1PaTwD">
+          <property role="3oM_SC" value="PayloadBay" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITur" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITus" role="1PaTwD">
+          <property role="3oM_SC" value="_030_update_after_a_release" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITut" role="1PaTwD">
+          <property role="3oM_SC" value="performs." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJyITuu" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyITuw" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITux" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuy" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuz" role="1PaTwD">
+          <property role="3oM_SC" value="order" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITu$" role="1PaTwD">
+          <property role="3oM_SC" value="receiveCommand," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITu_" role="1PaTwD">
+          <property role="3oM_SC" value="releaseParcel," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuA" role="1PaTwD">
+          <property role="3oM_SC" value="decrement," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuB" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuC" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuD" role="1PaTwD">
+          <property role="3oM_SC" value="decrement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuE" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuF" role="1PaTwD">
+          <property role="3oM_SC" value="an" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuG" role="1PaTwD">
+          <property role="3oM_SC" value="assign" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuH" role="1PaTwD">
+          <property role="3oM_SC" value="action:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuI" role="1PaTwD">
+          <property role="3oM_SC" value="remainingParcels" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuJ" role="1PaTwD">
+          <property role="3oM_SC" value=":=" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuK" role="1PaTwD">
+          <property role="3oM_SC" value="remainingParcels" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuL" role="1PaTwD">
+          <property role="3oM_SC" value="-" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyITuM" role="1PaTwD">
+          <property role="3oM_SC" value="1." />
         </node>
       </node>
     </node>

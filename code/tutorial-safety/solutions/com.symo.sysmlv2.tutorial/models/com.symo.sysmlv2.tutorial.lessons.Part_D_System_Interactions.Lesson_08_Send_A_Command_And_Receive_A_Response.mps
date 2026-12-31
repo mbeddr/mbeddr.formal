@@ -3,11 +3,27 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
   </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
@@ -106,9 +122,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -116,7 +154,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="4WRUqFfVGaA" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 8 - Send a command and receive a response (about 30 minutes)&#10;&#10;Goal: connect structural interfaces to the actions that exchange commands and acknowledgements.&#10;&#10;Before you start: C4 interfaces, D4 control flow and D7 triggers. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- send an existing payload via a connected port&#10;- construct a command directly in a send action with new&#10;- accept a typed payload via a port as a step in an action&#10;- order each participant separately with first/then&#10;- relate the exchange to conjugated ports and two-way interfaces&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_and_response - a complete release-command exchange over a two-way interface&#10;_030_read_the_exchange - follow the two independently ordered behaviors&#10;_040_exercise - your turn: command the camera and receive its acknowledgement&#10;_050_exercise_solution - one possible solution&#10;_060_construct_a_command - construct the payload directly in a send action&#10;&#10;Next lesson: D9, update properties during behavior." />
+      <property role="1_pRss" value="Lesson 8 - Send a command and receive a response (about 30 minutes)&#10;&#10;Goal: connect structural interfaces to the actions that exchange commands and acknowledgements.&#10;&#10;Before you start: C4 interfaces, D4 control flow and D7 triggers. This model is self-contained; earlier definitions are repeated where needed.&#10;&#10;You will learn:&#10;- send an existing payload via a connected port&#10;- construct a command directly in a send action with new&#10;- accept a typed payload via a port as a step in an action&#10;- order each participant separately with first/then&#10;- relate the exchange to conjugated ports and two-way interfaces&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the exercise and 5 minutes to compare and explain your answer.&#10;&#10;Roots in this model:&#10;_020_command_and_response - a complete release-command exchange over a two-way interface&#10;_024_view_release_exchange_interface - interconnection view of the two-way interface&#10;_026_view_station_request_actions - action flow view of the sender side&#10;_028_view_payload_response_actions - action flow view of the receiver side&#10;_030_read_the_exchange - follow the two independently ordered behaviors&#10;_040_exercise - your turn: command the camera and receive its acknowledgement&#10;_050_exercise_solution - one possible solution&#10;_060_construct_a_command - construct the payload directly in a send action&#10;&#10;Next lesson: D9, update properties during behavior." />
     </node>
   </node>
   <node concept="2h0jOr" id="4WRUqFfVGaB">
@@ -1647,6 +1685,429 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjkX">
+    <property role="TrG5h" value="_024_view_release_exchange_interface" />
+    <ref role="6BkB6" to="ilfp:4bF5GcR7xOP" resolve="Interconnection View" />
+    <node concept="6BkBb" id="3a1oTJwfjkY" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcR7xOQ" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjkZ" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjl0" role="2tJFKM">
+          <ref role="2aWVGs" node="4WRUqFfVGaB" resolve="_020_command_and_response" />
+          <node concept="ZC_QK" id="3a1oTJwfjl1" role="2aWVGa">
+            <ref role="2aWVGs" node="4WRUqFfVGaC" resolve="ReleaseCommandExchange" />
+            <node concept="ZC_QK" id="3a1oTJwfjl2" role="2aWVGa">
+              <ref role="2aWVGs" node="4WRUqFfVGd0" resolve="ExchangeContext" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJzzd5u" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJzzd5v" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzzd5x" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5y" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5z" role="1PaTwD">
+          <property role="3oM_SC" value="ExchangeContext" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5$" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5_" role="1PaTwD">
+          <property role="3oM_SC" value="_020_command_and_response:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5A" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5B" role="1PaTwD">
+          <property role="3oM_SC" value="ground" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5C" role="1PaTwD">
+          <property role="3oM_SC" value="station" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5D" role="1PaTwD">
+          <property role="3oM_SC" value="senderPart" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5E" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5F" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5G" role="1PaTwD">
+          <property role="3oM_SC" value="payload" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5H" role="1PaTwD">
+          <property role="3oM_SC" value="bay" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5I" role="1PaTwD">
+          <property role="3oM_SC" value="receiverPart," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5J" role="1PaTwD">
+          <property role="3oM_SC" value="joined" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5K" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5L" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5M" role="1PaTwD">
+          <property role="3oM_SC" value="interface" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5N" role="1PaTwD">
+          <property role="3oM_SC" value="exchange" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5O" role="1PaTwD">
+          <property role="3oM_SC" value=":" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5P" role="1PaTwD">
+          <property role="3oM_SC" value="ReleaseExchange." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJzzd5Q" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzzd5S" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5T" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5U" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5V" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5W" role="1PaTwD">
+          <property role="3oM_SC" value="ends," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5X" role="1PaTwD">
+          <property role="3oM_SC" value="exchangePort" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5Y" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd5Z" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd60" role="1PaTwD">
+          <property role="3oM_SC" value="conjugated" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd61" role="1PaTwD">
+          <property role="3oM_SC" value="~ReleaseExchangePort:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd62" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd63" role="1PaTwD">
+          <property role="3oM_SC" value="interface" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd64" role="1PaTwD">
+          <property role="3oM_SC" value="covers" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd65" role="1PaTwD">
+          <property role="3oM_SC" value="both" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd66" role="1PaTwD">
+          <property role="3oM_SC" value="directions." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd67" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd68" role="1PaTwD">
+          <property role="3oM_SC" value="items" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd69" role="1PaTwD">
+          <property role="3oM_SC" value="it" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6a" role="1PaTwD">
+          <property role="3oM_SC" value="carries," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6b" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6c" role="1PaTwD">
+          <property role="3oM_SC" value="ReleaseCommand" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6d" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6e" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6f" role="1PaTwD">
+          <property role="3oM_SC" value="payload" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6g" role="1PaTwD">
+          <property role="3oM_SC" value="bay" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6h" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6i" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6j" role="1PaTwD">
+          <property role="3oM_SC" value="ReleaseAcknowledgement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6k" role="1PaTwD">
+          <property role="3oM_SC" value="back," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6l" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6m" role="1PaTwD">
+          <property role="3oM_SC" value="declared" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6n" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6o" role="1PaTwD">
+          <property role="3oM_SC" value="ReleaseExchange" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6p" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzd6q" role="1PaTwD">
+          <property role="3oM_SC" value="_020_command_and_response." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjl3">
+    <property role="TrG5h" value="_026_view_station_request_actions" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRNheK" resolve="Action Flow View" />
+    <node concept="6BkBb" id="3a1oTJwfjl4" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRNheL" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjl5" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjl6" role="2tJFKM">
+          <ref role="2aWVGs" node="4WRUqFfVGaB" resolve="_020_command_and_response" />
+          <node concept="ZC_QK" id="3a1oTJwfjl7" role="2aWVGa">
+            <ref role="2aWVGs" node="4WRUqFfVGaC" resolve="ReleaseCommandExchange" />
+            <node concept="ZC_QK" id="3a1oTJwfjl8" role="2aWVGa">
+              <ref role="2aWVGs" node="4WRUqFfVGbu" resolve="GroundStation" />
+              <node concept="ZC_QK" id="3a1oTJwfjl9" role="2aWVGa">
+                <ref role="2aWVGs" node="4WRUqFfVGb$" resolve="requestAndWait" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJx4JnO" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJx4JnP" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJx4JnR" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnS" role="1PaTwD">
+          <property role="3oM_SC" value="requestAndWait," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnT" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnU" role="1PaTwD">
+          <property role="3oM_SC" value="action" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnV" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnW" role="1PaTwD">
+          <property role="3oM_SC" value="GroundStation" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnX" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnY" role="1PaTwD">
+          <property role="3oM_SC" value="_020_command_and_response" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4JnZ" role="1PaTwD">
+          <property role="3oM_SC" value="performs." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJx4Jo0" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJx4Jo2" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jo3" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jo4" role="1PaTwD">
+          <property role="3oM_SC" value="sendCommand," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jo5" role="1PaTwD">
+          <property role="3oM_SC" value="which" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jo6" role="1PaTwD">
+          <property role="3oM_SC" value="sends" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jo7" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jo8" role="1PaTwD">
+          <property role="3oM_SC" value="request" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jo9" role="1PaTwD">
+          <property role="3oM_SC" value="via" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Joa" role="1PaTwD">
+          <property role="3oM_SC" value="exchangePort," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Job" role="1PaTwD">
+          <property role="3oM_SC" value="followed" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Joc" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jod" role="1PaTwD">
+          <property role="3oM_SC" value="waitForAck," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Joe" role="1PaTwD">
+          <property role="3oM_SC" value="which" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jof" role="1PaTwD">
+          <property role="3oM_SC" value="accepts" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jog" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Joh" role="1PaTwD">
+          <property role="3oM_SC" value="acknowledgement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Joi" role="1PaTwD">
+          <property role="3oM_SC" value="via" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Joj" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jok" role="1PaTwD">
+          <property role="3oM_SC" value="same" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx4Jol" role="1PaTwD">
+          <property role="3oM_SC" value="port." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjla">
+    <property role="TrG5h" value="_028_view_payload_response_actions" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRNheK" resolve="Action Flow View" />
+    <node concept="6BkBb" id="3a1oTJwfjlb" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRNheL" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjlc" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjld" role="2tJFKM">
+          <ref role="2aWVGs" node="4WRUqFfVGaB" resolve="_020_command_and_response" />
+          <node concept="ZC_QK" id="3a1oTJwfjle" role="2aWVGa">
+            <ref role="2aWVGs" node="4WRUqFfVGaC" resolve="ReleaseCommandExchange" />
+            <node concept="ZC_QK" id="3a1oTJwfjlf" role="2aWVGa">
+              <ref role="2aWVGs" node="4WRUqFfVGcb" resolve="PayloadBay" />
+              <node concept="ZC_QK" id="3a1oTJwfjlg" role="2aWVGa">
+                <ref role="2aWVGs" node="4WRUqFfVGch" resolve="handleRequest" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJx7yRK" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJx7yRL" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJx7yRN" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRO" role="1PaTwD">
+          <property role="3oM_SC" value="handleRequest," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRP" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRQ" role="1PaTwD">
+          <property role="3oM_SC" value="action" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRR" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRS" role="1PaTwD">
+          <property role="3oM_SC" value="PayloadBay" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRT" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRU" role="1PaTwD">
+          <property role="3oM_SC" value="_020_command_and_response" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRV" role="1PaTwD">
+          <property role="3oM_SC" value="performs." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJx7yRW" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJx7yRY" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yRZ" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS0" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS1" role="1PaTwD">
+          <property role="3oM_SC" value="three" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS2" role="1PaTwD">
+          <property role="3oM_SC" value="steps" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS3" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS4" role="1PaTwD">
+          <property role="3oM_SC" value="order:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS5" role="1PaTwD">
+          <property role="3oM_SC" value="receiveCommand" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS6" role="1PaTwD">
+          <property role="3oM_SC" value="accepts" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS7" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS8" role="1PaTwD">
+          <property role="3oM_SC" value="command," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7yS9" role="1PaTwD">
+          <property role="3oM_SC" value="openLatch" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySa" role="1PaTwD">
+          <property role="3oM_SC" value="produces" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySb" role="1PaTwD">
+          <property role="3oM_SC" value="ack," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySc" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySd" role="1PaTwD">
+          <property role="3oM_SC" value="sendAcknowledgement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySe" role="1PaTwD">
+          <property role="3oM_SC" value="sends" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySf" role="1PaTwD">
+          <property role="3oM_SC" value="openLatch.ack" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySg" role="1PaTwD">
+          <property role="3oM_SC" value="back" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySh" role="1PaTwD">
+          <property role="3oM_SC" value="via" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJx7ySi" role="1PaTwD">
+          <property role="3oM_SC" value="exchangePort." />
         </node>
       </node>
     </node>

@@ -3,9 +3,26 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
-  <imports />
+  <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
+  </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="8930763252717678342" name="com.symo.sysmlv2.baselan.structure.SysMLv2Multiplicity" flags="ng" index="8EhVq">
         <child id="7743382020315497707" name="upperBound" index="2MuO00" />
@@ -50,9 +67,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -60,7 +99,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="dFZSseEfYQ" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 2 - Give parts ports (about 30 minutes)&#10;Goal: say where a part exchanges something with its surroundings, without yet saying with whom.&#10;You will learn:&#10;- port def: the kind of exchange point, with the items that may pass through it and their direction (in or out)&#10;- port usage: a part owns a port, typed by a port def&#10;- direction: a port def is written from the point of view of the part that receives; in means the part takes the item in, out means it gives the item out&#10;- conjugated port: the same port def seen from the other side, written with ~; every direction is reversed. A flight controller that sends commands uses the conjugate of the port that a motor offers to receive them&#10;- conjugation does not connect: two ports, one plain and one conjugated, are only compatible. Nothing links them until a connection is written - that is the next lesson&#10;- several ports of one kind: a multiplicity on the port usage&#10;Roots in this model:&#10;_020_drone_ports - the items and port defs of the drone, and the ports of its parts&#10;_030_conjugation - the two ends of one exchange, side by side, still unconnected&#10;_040_exercise - your turn: ports for the payload bay&#10;_050_exercise_solution - one possible solution&#10;Next lesson: connecting the ports." />
+      <property role="1_pRss" value="Lesson 2 - Give parts ports (about 30 minutes)&#10;Goal: say where a part exchanges something with its surroundings, without yet saying with whom.&#10;You will learn:&#10;- port def: the kind of exchange point, with the items that may pass through it and their direction (in or out)&#10;- port usage: a part owns a port, typed by a port def&#10;- direction: a port def is written from the point of view of the part that receives; in means the part takes the item in, out means it gives the item out&#10;- conjugated port: the same port def seen from the other side, written with ~; every direction is reversed. A flight controller that sends commands uses the conjugate of the port that a motor offers to receive them&#10;- conjugation does not connect: two ports, one plain and one conjugated, are only compatible. Nothing links them until a connection is written - that is the next lesson&#10;- several ports of one kind: a multiplicity on the port usage&#10;Roots in this model:&#10;_020_drone_ports - the items and port defs of the drone, and the ports of its parts&#10;_024_view_motor_ports - interconnection view of the Motor and its port&#10;_030_conjugation - the two ends of one exchange, side by side, still unconnected&#10;_034_view_conjugated_sender_port - interconnection view of the conjugated port&#10;_040_exercise - your turn: ports for the payload bay&#10;_050_exercise_solution - one possible solution&#10;Next lesson: connecting the ports." />
     </node>
   </node>
   <node concept="2h0jOr" id="dFZSseEfYR">
@@ -353,6 +392,309 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjil">
+    <property role="TrG5h" value="_024_view_motor_ports" />
+    <ref role="6BkB6" to="ilfp:4bF5GcR7xOP" resolve="Interconnection View" />
+    <node concept="6BkBb" id="3a1oTJwfjim" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcR7xOQ" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjin" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjio" role="2tJFKM">
+          <ref role="2aWVGs" node="dFZSseEfYR" resolve="_020_drone_ports" />
+          <node concept="ZC_QK" id="3a1oTJwfjip" role="2aWVGa">
+            <ref role="2aWVGs" node="dFZSseEfYS" resolve="DronePorts" />
+            <node concept="ZC_QK" id="3a1oTJwfjiq" role="2aWVGa">
+              <ref role="2aWVGs" node="dFZSseEfZe" resolve="Motor" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJz_mui" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJz_muj" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz_mul" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mum" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mun" role="1PaTwD">
+          <property role="3oM_SC" value="Motor" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muo" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mup" role="1PaTwD">
+          <property role="3oM_SC" value="_020_drone_ports" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muq" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mur" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mus" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mut" role="1PaTwD">
+          <property role="3oM_SC" value="commandIn," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muu" role="1PaTwD">
+          <property role="3oM_SC" value="typed" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muv" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muw" role="1PaTwD">
+          <property role="3oM_SC" value="MotorCommandPort." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJz_mux" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz_muz" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mu$" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_mu_" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muA" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muB" role="1PaTwD">
+          <property role="3oM_SC" value="on" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muC" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muD" role="1PaTwD">
+          <property role="3oM_SC" value="boundary" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muE" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muF" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muG" role="1PaTwD">
+          <property role="3oM_SC" value="part." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muH" role="1PaTwD">
+          <property role="3oM_SC" value="MotorCommandPort" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muI" role="1PaTwD">
+          <property role="3oM_SC" value="declares" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muJ" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muK" role="1PaTwD">
+          <property role="3oM_SC" value="item" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muL" role="1PaTwD">
+          <property role="3oM_SC" value="command," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muM" role="1PaTwD">
+          <property role="3oM_SC" value="so" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muN" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muO" role="1PaTwD">
+          <property role="3oM_SC" value="motor" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muP" role="1PaTwD">
+          <property role="3oM_SC" value="takes" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muQ" role="1PaTwD">
+          <property role="3oM_SC" value="commands" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muR" role="1PaTwD">
+          <property role="3oM_SC" value="in;" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muS" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muT" role="1PaTwD">
+          <property role="3oM_SC" value="declaration" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muU" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muV" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_muW" role="1PaTwD">
+          <property role="3oM_SC" value="_020_drone_ports." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjir">
+    <property role="TrG5h" value="_034_view_conjugated_sender_port" />
+    <ref role="6BkB6" to="ilfp:4bF5GcR7xOP" resolve="Interconnection View" />
+    <node concept="6BkBb" id="3a1oTJwfjis" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcR7xOQ" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjit" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjiu" role="2tJFKM">
+          <ref role="2aWVGs" node="dFZSseEfZy" resolve="_030_conjugation" />
+          <node concept="ZC_QK" id="3a1oTJwfjiv" role="2aWVGa">
+            <ref role="2aWVGs" node="dFZSseEfZz" resolve="Conjugation" />
+            <node concept="ZC_QK" id="3a1oTJwfjiw" role="2aWVGa">
+              <ref role="2aWVGs" node="dFZSseEfZP" resolve="Sender" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJz_yeM" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJz_yeN" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz_yeP" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeQ" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeR" role="1PaTwD">
+          <property role="3oM_SC" value="Sender" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeS" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeT" role="1PaTwD">
+          <property role="3oM_SC" value="_030_conjugation" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeU" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeV" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeW" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeX" role="1PaTwD">
+          <property role="3oM_SC" value="tx," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeY" role="1PaTwD">
+          <property role="3oM_SC" value="typed" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yeZ" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf0" role="1PaTwD">
+          <property role="3oM_SC" value="~MotorCommandPort." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJz_yf1" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz_yf3" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf4" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf5" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf6" role="1PaTwD">
+          <property role="3oM_SC" value="~" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf7" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf8" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf9" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfa" role="1PaTwD">
+          <property role="3oM_SC" value="type:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfb" role="1PaTwD">
+          <property role="3oM_SC" value="tx" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfc" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfd" role="1PaTwD">
+          <property role="3oM_SC" value="conjugated," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfe" role="1PaTwD">
+          <property role="3oM_SC" value="so" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yff" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfg" role="1PaTwD">
+          <property role="3oM_SC" value="directions" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfh" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfi" role="1PaTwD">
+          <property role="3oM_SC" value="reversed" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfj" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfk" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfl" role="1PaTwD">
+          <property role="3oM_SC" value="Sender" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfm" role="1PaTwD">
+          <property role="3oM_SC" value="gives" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfn" role="1PaTwD">
+          <property role="3oM_SC" value="out" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfo" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfp" role="1PaTwD">
+          <property role="3oM_SC" value="command." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfq" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfr" role="1PaTwD">
+          <property role="3oM_SC" value="Receiver," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfs" role="1PaTwD">
+          <property role="3oM_SC" value="whose" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yft" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfu" role="1PaTwD">
+          <property role="3oM_SC" value="rx" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfv" role="1PaTwD">
+          <property role="3oM_SC" value="takes" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfw" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfx" role="1PaTwD">
+          <property role="3oM_SC" value="command" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfy" role="1PaTwD">
+          <property role="3oM_SC" value="in," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yfz" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf$" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_yf_" role="1PaTwD">
+          <property role="3oM_SC" value="_030_conjugation." />
         </node>
       </node>
     </node>

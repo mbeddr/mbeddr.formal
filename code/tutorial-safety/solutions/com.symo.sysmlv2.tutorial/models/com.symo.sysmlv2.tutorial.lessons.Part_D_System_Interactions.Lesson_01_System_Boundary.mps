@@ -3,9 +3,26 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
-  <imports />
+  <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
+  </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="7270937308072120588" name="com.symo.sysmlv2.baselan.structure.SysMLv2ActorUsage" flags="ng" index="38pZT" />
       <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
@@ -67,9 +84,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -77,7 +116,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="5Y_BWoWFqWY" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 1 - The system boundary: context and actors (about 30 minutes)&#10;Goal: before describing what the system does, draw the line between the system you build and the world it works in, and name everyone and everything on the other side.&#10;You will learn:&#10;- the system of interest as a black box: a part def that shows only its ports, not its inner parts&#10;- the context: a part def that holds the system and its surroundings side by side, as parts&#10;- the boundary: the connections between the system's ports and the parts outside it; whatever crosses the boundary crosses it through a port&#10;- external parts: people (customer, operator), other systems (air traffic service), and the environment (weather)&#10;- subject, actor and stakeholder in a requirement: the system the requirement is about, who takes part, and who has a concern&#10;Roots in this model:&#10;_020_black_box - the delivery system seen from outside: only its ports&#10;_030_context - the delivery system in its context, connected to the parts around it&#10;_040_actors - requirements that name their subject, actors and stakeholders&#10;_050_exercise - your turn: the context of the inspection service&#10;_060_exercise_solution - one possible solution&#10;Next lesson: what the system is used for: use cases." />
+      <property role="1_pRss" value="Lesson 1 - The system boundary: context and actors (about 30 minutes)&#10;Goal: before describing what the system does, draw the line between the system you build and the world it works in, and name everyone and everything on the other side.&#10;You will learn:&#10;- the system of interest as a black box: a part def that shows only its ports, not its inner parts&#10;- the context: a part def that holds the system and its surroundings side by side, as parts&#10;- the boundary: the connections between the system's ports and the parts outside it; whatever crosses the boundary crosses it through a port&#10;- external parts: people (customer, operator), other systems (air traffic service), and the environment (weather)&#10;- subject, actor and stakeholder in a requirement: the system the requirement is about, who takes part, and who has a concern&#10;Roots in this model:&#10;_020_black_box - the delivery system seen from outside: only its ports&#10;_030_context - the delivery system in its context, connected to the parts around it&#10;_035_view_delivery_context - interconnection view of the delivery context&#10;_040_actors - requirements that name their subject, actors and stakeholders&#10;_050_exercise - your turn: the context of the inspection service&#10;_060_exercise_solution - one possible solution&#10;Next lesson: what the system is used for: use cases." />
     </node>
   </node>
   <node concept="2h0jOr" id="5Y_BWoWFqWZ">
@@ -1001,6 +1040,180 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjjp">
+    <property role="TrG5h" value="_035_view_delivery_context" />
+    <ref role="6BkB6" to="ilfp:4bF5GcR7xOP" resolve="Interconnection View" />
+    <node concept="6BkBb" id="3a1oTJwfjjq" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcR7xOQ" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjjr" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjjs" role="2tJFKM">
+          <ref role="2aWVGs" node="5Y_BWoWFqXF" resolve="_030_context" />
+          <node concept="ZC_QK" id="3a1oTJwfjjt" role="2aWVGa">
+            <ref role="2aWVGs" node="5Y_BWoWFqXG" resolve="OperationalContext" />
+            <node concept="ZC_QK" id="3a1oTJwfjju" role="2aWVGa">
+              <ref role="2aWVGs" node="5Y_BWoWFqY4" resolve="DeliveryContext" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJyDjdd" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJyDjde" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyDjdg" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdh" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdi" role="1PaTwD">
+          <property role="3oM_SC" value="DeliveryContext" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdj" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdk" role="1PaTwD">
+          <property role="3oM_SC" value="_030_context:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdl" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdm" role="1PaTwD">
+          <property role="3oM_SC" value="delivery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdn" role="1PaTwD">
+          <property role="3oM_SC" value="system" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdo" role="1PaTwD">
+          <property role="3oM_SC" value="and," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdp" role="1PaTwD">
+          <property role="3oM_SC" value="around" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdq" role="1PaTwD">
+          <property role="3oM_SC" value="it," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdr" role="1PaTwD">
+          <property role="3oM_SC" value="customer," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjds" role="1PaTwD">
+          <property role="3oM_SC" value="operator," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdt" role="1PaTwD">
+          <property role="3oM_SC" value="air" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdu" role="1PaTwD">
+          <property role="3oM_SC" value="traffic" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdv" role="1PaTwD">
+          <property role="3oM_SC" value="service" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdw" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdx" role="1PaTwD">
+          <property role="3oM_SC" value="weather." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJyDjdy" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyDjd$" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjd_" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdA" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdB" role="1PaTwD">
+          <property role="3oM_SC" value="four" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdC" role="1PaTwD">
+          <property role="3oM_SC" value="connections" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdD" role="1PaTwD">
+          <property role="3oM_SC" value="across" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdE" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdF" role="1PaTwD">
+          <property role="3oM_SC" value="system" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdG" role="1PaTwD">
+          <property role="3oM_SC" value="boundary:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdH" role="1PaTwD">
+          <property role="3oM_SC" value="order" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdI" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdJ" role="1PaTwD">
+          <property role="3oM_SC" value="handover" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdK" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdL" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdM" role="1PaTwD">
+          <property role="3oM_SC" value="customer," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdN" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdO" role="1PaTwD">
+          <property role="3oM_SC" value="flight" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdP" role="1PaTwD">
+          <property role="3oM_SC" value="plan" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdQ" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdR" role="1PaTwD">
+          <property role="3oM_SC" value="air" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdS" role="1PaTwD">
+          <property role="3oM_SC" value="traffic," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdT" role="1PaTwD">
+          <property role="3oM_SC" value="telemetry" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdU" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdV" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdW" role="1PaTwD">
+          <property role="3oM_SC" value="operator." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdX" role="1PaTwD">
+          <property role="3oM_SC" value="Weather" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdY" role="1PaTwD">
+          <property role="3oM_SC" value="has" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDjdZ" role="1PaTwD">
+          <property role="3oM_SC" value="no" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDje0" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDje1" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDje2" role="1PaTwD">
+          <property role="3oM_SC" value="no" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyDje3" role="1PaTwD">
+          <property role="3oM_SC" value="connection." />
         </node>
       </node>
     </node>

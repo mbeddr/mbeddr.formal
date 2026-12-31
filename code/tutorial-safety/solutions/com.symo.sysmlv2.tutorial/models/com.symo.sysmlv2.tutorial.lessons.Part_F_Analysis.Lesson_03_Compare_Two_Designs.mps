@@ -3,11 +3,27 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
   </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
       <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
@@ -96,9 +112,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -108,7 +146,7 @@
       <property role="TrG5h" value="LessonScope" />
       <node concept="3HG_t4" id="QOfrkkvYd" role="3Z9vGx">
         <property role="TrG5h" value="scope" />
-        <property role="1_pRss" value="Lesson 3 of Part F: comparing two designs. Lesson 1 computed a value and Lesson 2 checked it against a budget. A real decision compares alternatives: which of two drone designs is better for the mission? In SysML v2 this is an analysis case. An analysis case definition says what is analysed (its subject), why (its objective) and what it produces (its result), and an analysis case usage runs it for concrete designs. In this lesson you describe two designs, define a MassComparison analysis, and run it for the two designs. Then you write a range comparison on your own. Roots: _020_two_designs, _030_analysis_def, _040_analysis_usage, _050_second_analysis, _060_exercise and _070_exercise_solution. Time: about 30 minutes.&#10;&#10;Next: F4 selects available motors, checks all/any conditions, maps power samples and totals the result." />
+        <property role="1_pRss" value="Lesson 3 of Part F: comparing two designs. Lesson 1 computed a value and Lesson 2 checked it against a budget. A real decision compares alternatives: which of two drone designs is better for the mission? In SysML v2 this is an analysis case. An analysis case definition says what is analysed (its subject), why (its objective) and what it produces (its result), and an analysis case usage runs it for concrete designs. In this lesson you describe two designs, define a MassComparison analysis, and run it for the two designs. Then you write a range comparison on your own. Roots: _020_two_designs, _030_analysis_def, _040_analysis_usage, _045_view_design_comparison_case (case view of the comparison), _050_second_analysis, _060_exercise and _070_exercise_solution. Time: about 30 minutes.&#10;&#10;Next: F4 selects available motors, checks all/any conditions, maps power samples and totals the result." />
       </node>
     </node>
   </node>
@@ -1187,6 +1225,159 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjlS">
+    <property role="TrG5h" value="_045_view_design_comparison_case" />
+    <ref role="6BkB6" to="ilfp:39$mPNT1OQI" resolve="Case View" />
+    <node concept="6BkBb" id="3a1oTJwfjlT" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNT1OQJ" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjlU" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjlV" role="2tJFKM">
+          <ref role="2aWVGs" node="QOfrkkvZ5" resolve="_040_analysis_usage" />
+          <node concept="ZC_QK" id="3a1oTJwfjlW" role="2aWVGa">
+            <ref role="2aWVGs" node="QOfrkkvZ6" resolve="AnalysisUsage" />
+            <node concept="ZC_QK" id="3a1oTJwfPwn" role="2aWVGa">
+              <ref role="2aWVGs" node="QOfrkkvZg" resolve="DesignStudy" />
+              <node concept="ZC_QK" id="3a1oTJwfPwo" role="2aWVGa">
+                <ref role="2aWVGs" node="QOfrkkvZn" resolve="massStudy" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJzB4f1" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJzB4f2" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzB4f4" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4f5" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4f6" role="1PaTwD">
+          <property role="3oM_SC" value="analysis" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4f7" role="1PaTwD">
+          <property role="3oM_SC" value="case" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4f8" role="1PaTwD">
+          <property role="3oM_SC" value="massStudy" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4f9" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fa" role="1PaTwD">
+          <property role="3oM_SC" value="_040_analysis_usage," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fb" role="1PaTwD">
+          <property role="3oM_SC" value="typed" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fc" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fd" role="1PaTwD">
+          <property role="3oM_SC" value="MassComparison." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJzB4fe" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzB4fg" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fh" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fi" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fj" role="1PaTwD">
+          <property role="3oM_SC" value="subject" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fk" role="1PaTwD">
+          <property role="3oM_SC" value="candidate," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fl" role="1PaTwD">
+          <property role="3oM_SC" value="bound" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fm" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fn" role="1PaTwD">
+          <property role="3oM_SC" value="survey," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fo" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fp" role="1PaTwD">
+          <property role="3oM_SC" value="input" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fq" role="1PaTwD">
+          <property role="3oM_SC" value="reference," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fr" role="1PaTwD">
+          <property role="3oM_SC" value="bound" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fs" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4ft" role="1PaTwD">
+          <property role="3oM_SC" value="heavyLift," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fu" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fv" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fw" role="1PaTwD">
+          <property role="3oM_SC" value="result" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fx" role="1PaTwD">
+          <property role="3oM_SC" value="massSaving" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fy" role="1PaTwD">
+          <property role="3oM_SC" value="=" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fz" role="1PaTwD">
+          <property role="3oM_SC" value="reference.takeOffMass" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4f$" role="1PaTwD">
+          <property role="3oM_SC" value="-" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4f_" role="1PaTwD">
+          <property role="3oM_SC" value="candidate.takeOffMass." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fA" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fB" role="1PaTwD">
+          <property role="3oM_SC" value="attribute" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fC" role="1PaTwD">
+          <property role="3oM_SC" value="reportedSaving" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fD" role="1PaTwD">
+          <property role="3oM_SC" value="that" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fE" role="1PaTwD">
+          <property role="3oM_SC" value="reads" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fF" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fG" role="1PaTwD">
+          <property role="3oM_SC" value="result" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fH" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fI" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzB4fJ" role="1PaTwD">
+          <property role="3oM_SC" value="_040_analysis_usage." />
         </node>
       </node>
     </node>

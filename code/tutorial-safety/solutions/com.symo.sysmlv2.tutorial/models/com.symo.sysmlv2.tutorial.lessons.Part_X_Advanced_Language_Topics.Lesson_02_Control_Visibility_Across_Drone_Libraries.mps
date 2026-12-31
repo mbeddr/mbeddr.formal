@@ -3,11 +3,27 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
   </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
@@ -69,9 +85,30 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -79,7 +116,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="2XaKQ3VrnKl" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson X2 - Control visibility across drone libraries (about 30 minutes)&#10;&#10;Goal: publish a small energy-model interface for delivery planning while keeping estimator details out of the dispatch namespace.&#10;&#10;Before you start: X1 name resolution, C5 specialization, and C8 packages and libraries. Definitions are supplied in this model; no metadata lessons are required.&#10;&#10;You will learn:&#10;- distinguish public, private and protected memberships&#10;- compare a member import, a namespace import and a recursive import&#10;- distinguish a private dependency from a public re-export&#10;- use aliases to give two battery definitions unambiguous domain names&#10;- check the names available to a downstream client&#10;&#10;Time box: 2 minutes for the goal, 5 for the library, 5 for import choices, 5 for the dispatch interface, 10 for the exercise and 3 to compare your solution. Every step is required.&#10;&#10;Roots:&#10;_020_publish_a_drone_library - public definitions, private calibration, protected battery parameters&#10;_030_import_only_what_you_need - three import forms&#10;_040_build_a_dispatch_facade - a published interface and its delivery-operations client&#10;_050_exercise - complete another dispatch interface&#10;_060_exercise_solution - the finished interface and a client check&#10;&#10;Method: predict available names before using completion. To test type completion, add a temporary part usage or attribute, open completion after its colon, then remove it. Part usages need part types; attributes need attribute types, so inspect both when checking the library. Do not leave incomplete temporary nodes behind.&#10;&#10;Scope: this lesson concerns model namespaces. Imports do not instantiate batteries or connect a drone to its depot. Numeric percentage defaults are teaching data on a 0-100 scale. No flight simulation is run. Filters, import cycles and larger re-export chains are outside X2.&#10;&#10;Next: X3 - Model one drone across its lifetime. Distinguish an individual aircraft from its flight interval and snapshots. X3 lists its own prerequisites and does not require the library exercise from X2." />
+      <property role="1_pRss" value="Lesson X2 - Control visibility across drone libraries (about 30 minutes)&#10;&#10;Goal: publish a small energy-model interface for delivery planning while keeping estimator details out of the dispatch namespace.&#10;&#10;Before you start: X1 name resolution, C5 specialization, and C8 packages and libraries. Definitions are supplied in this model; no metadata lessons are required.&#10;&#10;You will learn:&#10;- distinguish public, private and protected memberships&#10;- compare a member import, a namespace import and a recursive import&#10;- distinguish a private dependency from a public re-export&#10;- use aliases to give two battery definitions unambiguous domain names&#10;- check the names available to a downstream client&#10;&#10;Time box: 2 minutes for the goal, 5 for the library, 5 for import choices, 5 for the dispatch interface, 10 for the exercise and 3 to compare your solution. Every step is required.&#10;&#10;Roots:&#10;_020_publish_a_drone_library - public definitions, private calibration, protected battery parameters&#10;_030_import_only_what_you_need - three import forms&#10;_040_build_a_dispatch_facade - a published interface and its delivery-operations client&#10;_045_view_dispatch_facade_imports - package view of the facade&#10;_050_exercise - complete another dispatch interface&#10;_060_exercise_solution - the finished interface and a client check&#10;&#10;Method: predict available names before using completion. To test type completion, add a temporary part usage or attribute, open completion after its colon, then remove it. Part usages need part types; attributes need attribute types, so inspect both when checking the library. Do not leave incomplete temporary nodes behind.&#10;&#10;Scope: this lesson concerns model namespaces. Imports do not instantiate batteries or connect a drone to its depot. Numeric percentage defaults are teaching data on a 0-100 scale. No flight simulation is run. Filters, import cycles and larger re-export chains are outside X2.&#10;&#10;Next: X3 - Model one drone across its lifetime. Distinguish an individual aircraft from its flight interval and snapshots. X3 lists its own prerequisites and does not require the library exercise from X2." />
     </node>
   </node>
   <node concept="2h0jOr" id="2XaKQ3VrnKm">
@@ -881,6 +918,129 @@
               <ref role="AsIwW" node="2XaKQ3VrnL5" resolve="RecoveryPolicy" />
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfEgM">
+    <property role="TrG5h" value="_045_view_dispatch_facade_imports" />
+    <ref role="6BkB6" to="ilfp:39$mPNUqXSj" resolve="Package View" />
+    <node concept="6BkBb" id="3a1oTJwfEgN" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNUqXSk" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfEgO" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfEgP" role="2tJFKM">
+          <ref role="2aWVGs" node="2XaKQ3VrnLI" resolve="_040_build_a_dispatch_facade" />
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJxd9$F" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJxd9$G" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxd9$I" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$J" role="1PaTwD">
+          <property role="3oM_SC" value="X2DispatchLibrary" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$K" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$L" role="1PaTwD">
+          <property role="3oM_SC" value="X2DeliveryOperations" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$M" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$N" role="1PaTwD">
+          <property role="3oM_SC" value="_040_build_a_dispatch_facade" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$O" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$P" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$Q" role="1PaTwD">
+          <property role="3oM_SC" value="imports." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJxd9$R" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxd9$T" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$U" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$V" role="1PaTwD">
+          <property role="3oM_SC" value="X2DeliveryOperations" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$W" role="1PaTwD">
+          <property role="3oM_SC" value="importing" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$X" role="1PaTwD">
+          <property role="3oM_SC" value="only" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$Y" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9$Z" role="1PaTwD">
+          <property role="3oM_SC" value="facade" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_0" role="1PaTwD">
+          <property role="3oM_SC" value="X2DispatchLibrary," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_1" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_2" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_3" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_4" role="1PaTwD">
+          <property role="3oM_SC" value="facade" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_5" role="1PaTwD">
+          <property role="3oM_SC" value="importing" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_6" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_7" role="1PaTwD">
+          <property role="3oM_SC" value="X2DroneEnergyLibrary." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_8" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_9" role="1PaTwD">
+          <property role="3oM_SC" value="aliases" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_a" role="1PaTwD">
+          <property role="3oM_SC" value="DroneBattery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_b" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_c" role="1PaTwD">
+          <property role="3oM_SC" value="StationBattery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_d" role="1PaTwD">
+          <property role="3oM_SC" value="tell" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_e" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_f" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_g" role="1PaTwD">
+          <property role="3oM_SC" value="Battery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_h" role="1PaTwD">
+          <property role="3oM_SC" value="definitions" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxd9_i" role="1PaTwD">
+          <property role="3oM_SC" value="apart." />
         </node>
       </node>
     </node>

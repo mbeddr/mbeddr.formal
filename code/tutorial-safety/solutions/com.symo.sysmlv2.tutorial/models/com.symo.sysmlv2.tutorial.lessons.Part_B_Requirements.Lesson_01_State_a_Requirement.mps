@@ -3,9 +3,26 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
-  <imports />
+  <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
+  </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="7270937308072120587" name="com.symo.sysmlv2.baselan.structure.SysMLv2SubjectUsage" flags="ng" index="38pZY" />
       <concept id="6353433212885159939" name="com.symo.sysmlv2.baselan.structure.SysMLv2RequirementDefinition" flags="ng" index="66VRr" />
@@ -45,9 +62,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -55,7 +94,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="1GUTkSmK2um" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 1 - State a requirement (about 30 minutes)&#10;Goal: write down what the drone shall do as requirements that can be identified, read and referred to.&#10;You will learn:&#10;- requirement def: one requirement, written as a named element of the model&#10;- the requirement text: written with doc, so that anybody can read it&#10;- the identifier: a short name such as &lt;'R1'&gt; that is stable even if the name changes&#10;- subject: the thing the requirement is about, for example the drone&#10;- requirement usage: a requirement of a given kind that is part of the project&#10;Roots in this model:&#10;_020_requirement_anatomy - one requirement, taken apart&#10;_030_drone_requirements - three drone requirements and the requirements of the project&#10;_040_exercise - your turn: requirements for the cargo delivery&#10;_050_exercise_solution - one possible solution&#10;Next lesson: making a requirement measurable." />
+      <property role="1_pRss" value="Lesson 1 - State a requirement (about 30 minutes)&#10;Goal: write down what the drone shall do as requirements that can be identified, read and referred to.&#10;You will learn:&#10;- requirement def: one requirement, written as a named element of the model&#10;- the requirement text: written with doc, so that anybody can read it&#10;- the identifier: a short name such as &lt;'R1'&gt; that is stable even if the name changes&#10;- subject: the thing the requirement is about, for example the drone&#10;- requirement usage: a requirement of a given kind that is part of the project&#10;Roots in this model:&#10;_020_requirement_anatomy - one requirement, taken apart&#10;_030_drone_requirements - three drone requirements and the requirements of the project&#10;_035_view_drone_requirements - requirement view of the three drone requirements&#10;_040_exercise - your turn: requirements for the cargo delivery&#10;_050_exercise_solution - one possible solution&#10;Next lesson: making a requirement measurable." />
     </node>
   </node>
   <node concept="2h0jOr" id="1GUTkSmK2un">
@@ -277,6 +316,162 @@
               <ref role="AsIwW" node="1GUTkSmK2wp" resolve="ParcelRelease" />
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="1rVG7RrA81w">
+    <property role="TrG5h" value="_035_view_drone_requirements" />
+    <ref role="6BkB6" to="ilfp:39$mPNRbjcu" resolve="Requirement View" />
+    <node concept="6BkBb" id="1rVG7RrA81x" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNRbjcv" resolve="root" />
+      <node concept="2tJFMh" id="1rVG7RrA81y" role="6JM34">
+        <node concept="ZC_QK" id="1rVG7RrA81z" role="2tJFKM">
+          <ref role="2aWVGs" node="1GUTkSmK2uZ" resolve="_030_drone_requirements" />
+          <node concept="ZC_QK" id="1rVG7RrA81$" role="2aWVGa">
+            <ref role="2aWVGs" node="1GUTkSmK2v0" resolve="DroneRequirements" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJzzo1f" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJzzo1g" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzzo1i" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1j" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1k" role="1PaTwD">
+          <property role="3oM_SC" value="requirement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1l" role="1PaTwD">
+          <property role="3oM_SC" value="defs" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1m" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1n" role="1PaTwD">
+          <property role="3oM_SC" value="_030_drone_requirements," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1o" role="1PaTwD">
+          <property role="3oM_SC" value="MaxTakeOffMass," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1p" role="1PaTwD">
+          <property role="3oM_SC" value="MinFlightTime" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1q" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1r" role="1PaTwD">
+          <property role="3oM_SC" value="SafeLanding," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1s" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1t" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1u" role="1PaTwD">
+          <property role="3oM_SC" value="usages." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJzzo1v" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzzo1x" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1y" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1z" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1$" role="1PaTwD">
+          <property role="3oM_SC" value="doc" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1_" role="1PaTwD">
+          <property role="3oM_SC" value="text" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1A" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1B" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1C" role="1PaTwD">
+          <property role="3oM_SC" value="subject" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1D" role="1PaTwD">
+          <property role="3oM_SC" value="drone" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1E" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1F" role="1PaTwD">
+          <property role="3oM_SC" value="each." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1G" role="1PaTwD">
+          <property role="3oM_SC" value="None" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1H" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1I" role="1PaTwD">
+          <property role="3oM_SC" value="them" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1J" role="1PaTwD">
+          <property role="3oM_SC" value="has" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1K" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1L" role="1PaTwD">
+          <property role="3oM_SC" value="constraint" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1M" role="1PaTwD">
+          <property role="3oM_SC" value="yet:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1N" role="1PaTwD">
+          <property role="3oM_SC" value="B2" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1O" role="1PaTwD">
+          <property role="3oM_SC" value="makes" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1P" role="1PaTwD">
+          <property role="3oM_SC" value="them" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1Q" role="1PaTwD">
+          <property role="3oM_SC" value="measurable." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1R" role="1PaTwD">
+          <property role="3oM_SC" value="Their" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1S" role="1PaTwD">
+          <property role="3oM_SC" value="short" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1T" role="1PaTwD">
+          <property role="3oM_SC" value="ids" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1U" role="1PaTwD">
+          <property role="3oM_SC" value="&lt;R1&gt;," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1V" role="1PaTwD">
+          <property role="3oM_SC" value="&lt;R2&gt;" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1W" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1X" role="1PaTwD">
+          <property role="3oM_SC" value="&lt;R3&gt;" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1Y" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo1Z" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzo20" role="1PaTwD">
+          <property role="3oM_SC" value="_030_drone_requirements." />
         </node>
       </node>
     </node>
