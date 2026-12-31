@@ -25,6 +25,7 @@
     <import index="87nw" ref="r:ca2ab6bb-f6e7-4c0f-a88c-b78b9b31fff3(de.slisson.mps.richtext.structure)" />
     <import index="nkm5" ref="r:095345ad-6627-42ca-9d3f-fc1b2d9fbd61(de.itemis.mps.editor.diagram.runtime.model)" />
     <import index="g35p" ref="r:53f7c624-e35c-46e0-a6cd-4bcccc2b91f5(com.mbeddr.formal.safety.gsn.editor)" />
+    <import index="q45o" ref="r:0afdd509-476d-43c4-9fa1-c1af7da5a4ee(com.mpsbasics.structure_view.behavior)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -2079,7 +2080,7 @@
     </node>
     <node concept="13i0hz" id="5mW_a0OE8ca" role="13h7CS">
       <property role="TrG5h" value="structure" />
-      <ref role="13i0hy" to="w873:60zS9AZgLAV" resolve="structure" />
+      <ref role="13i0hy" to="q45o:1rVG7RqNeAx" resolve="structure" />
       <node concept="3Tm1VV" id="5mW_a0OE8cb" role="1B3o_S" />
       <node concept="3clFbS" id="5mW_a0OE8cf" role="3clF47">
         <node concept="3clFbF" id="5mW_a0OE9pK" role="3cqZAp">
@@ -2091,9 +2092,9 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="5mW_a0OE8cg" role="3clF45">
-        <node concept="3Tqbb2" id="5mW_a0OE8ch" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:h0TrEE$" resolve="INamedConcept" />
+      <node concept="A3Dl8" id="1rVG7Rr7BmS" role="3clF45">
+        <node concept="3Tqbb2" id="1rVG7Rr7BmT" role="A3Ik2">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
     </node>
@@ -2368,7 +2369,7 @@
     </node>
     <node concept="13i0hz" id="5mW_a0OFpvV" role="13h7CS">
       <property role="TrG5h" value="subStructure" />
-      <ref role="13i0hy" to="w873:4_dTlOOCDAW" resolve="subStructure" />
+      <ref role="13i0hy" to="q45o:1rVG7RqNeAF" resolve="subStructure" />
       <node concept="3Tm1VV" id="5mW_a0OFpvW" role="1B3o_S" />
       <node concept="3clFbS" id="5mW_a0OFpw0" role="3clF47">
         <node concept="3clFbJ" id="5mW_a0OFpwg" role="3cqZAp">
@@ -2408,7 +2409,7 @@
                   </node>
                 </node>
                 <node concept="3zqWPK" id="4oGkhCURGFH" role="2OqNvi">
-                  <ref role="37wK5l" to="w873:60zS9AZgLAV" resolve="structure" />
+                  <ref role="37wK5l" to="q45o:1rVG7RqNeAx" resolve="structure" />
                 </node>
               </node>
             </node>
@@ -2424,9 +2425,9 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="5mW_a0OFpw1" role="3clF45">
-        <node concept="3Tqbb2" id="5mW_a0OFpw2" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:h0TrEE$" resolve="INamedConcept" />
+      <node concept="A3Dl8" id="1rVG7Rr7BoZ" role="3clF45">
+        <node concept="3Tqbb2" id="1rVG7Rr7Bp0" role="A3Ik2">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
     </node>

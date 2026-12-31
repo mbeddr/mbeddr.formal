@@ -1904,6 +1904,11 @@
             <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7RrqZKj" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZKk" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="84ljAGyXk7" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -2442,6 +2447,16 @@
         <node concept="1SiIV0" id="6r9ErzLlH4f" role="3bR37C">
           <node concept="3bR9La" id="6r9ErzLlH4g" role="1SiIV1">
             <ref role="3bR37D" to="k3fp:2u7UHDCnRuK" resolve="com.mpsbasics.editor.utils" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZLc" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZLd" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZLp" role="3bR37C">
+          <node concept="1Busua" id="1rVG7RrqZLq" role="1SiIV1">
+            <ref role="1Busuk" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>
@@ -3552,6 +3567,11 @@
             <ref role="3bR37D" to="90a9:4be$WTb1CbJ" resolve="de.itemis.mps.editor.diagram" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7RrqZNm" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZNn" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="6hyv0iVPlGu" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -3798,6 +3818,11 @@
         <node concept="1SiIV0" id="5U_9MCNd6MB" role="3bR37C">
           <node concept="3bR9La" id="5U_9MCNd6MC" role="1SiIV1">
             <ref role="3bR37D" to="k3fp:2u7UHDCnPLY" resolve="com.mpsbasics.project.utils" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZNI" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZNJ" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>

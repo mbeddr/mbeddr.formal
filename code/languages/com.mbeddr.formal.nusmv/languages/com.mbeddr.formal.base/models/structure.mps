@@ -9,6 +9,7 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="68mc" ref="r:2a10821d-612f-4a73-b7b0-ed6b57106321(com.mbeddr.mpsutil.filepicker.structure)" />
     <import index="zqge" ref="r:59e90602-6655-4552-86eb-441a42a9a0e4(jetbrains.mps.lang.text.structure)" />
+    <import index="hopd" ref="r:df023004-153f-4097-80ee-ab7306db35b1(com.mpsbasics.structure_view.structure)" />
   </imports>
   <registry>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
@@ -219,11 +220,17 @@
     <node concept="PrWs8" id="60zS9AZgKE4" role="PrDN$">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
+    <node concept="PrWs8" id="1rVG7Rr77sa" role="PrDN$">
+      <ref role="PrY4T" to="hopd:1rVG7RqN2OU" resolve="IStructureViewRoot" />
+    </node>
   </node>
   <node concept="PlHQZ" id="5mW_a0OEuea">
     <property role="EcuMT" value="6177976204644705162" />
     <property role="3GE5qa" value="structure_view" />
     <property role="TrG5h" value="IFASTENHierarchicalStructure" />
+    <node concept="PrWs8" id="1rVG7Rr7b3y" role="PrDN$">
+      <ref role="PrY4T" to="hopd:1rVG7RqN2OV" resolve="IHierarchicalStructure" />
+    </node>
   </node>
   <node concept="PlHQZ" id="6qVhvNsGwB7">
     <property role="EcuMT" value="7402587364850272711" />

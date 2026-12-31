@@ -10,7 +10,7 @@
     <import index="tpcu" ref="r:00000000-0000-4000-0000-011c89590282(jetbrains.mps.lang.core.behavior)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="tbr6" ref="r:6a005c26-87c0-43c4-8cf3-49ffba1099df(de.slisson.mps.richtext.behavior)" />
-    <import index="w873" ref="r:0de03bcd-6ad8-423c-b85e-ae3dd18ed2b3(com.mbeddr.formal.base.behavior)" implicit="true" />
+    <import index="q45o" ref="r:0afdd509-476d-43c4-9fa1-c1af7da5a4ee(com.mpsbasics.structure_view.behavior)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
     <import index="vdrq" ref="r:85354f47-14fd-40e6-a7cc-2d1aa842c4cd(jetbrains.mps.lang.text.behavior)" implicit="true" />
   </imports>
@@ -232,7 +232,7 @@
     </node>
     <node concept="13i0hz" id="5qXR41W7L1l" role="13h7CS">
       <property role="TrG5h" value="subStructure" />
-      <ref role="13i0hy" to="w873:4_dTlOOCDAW" resolve="subStructure" />
+      <ref role="13i0hy" to="q45o:1rVG7RqNeAF" resolve="subStructure" />
       <node concept="3Tm1VV" id="5qXR41W7L1m" role="1B3o_S" />
       <node concept="3clFbS" id="5qXR41W7L1q" role="3clF47">
         <node concept="3clFbF" id="5qXR41W7LaV" role="3cqZAp">
@@ -244,9 +244,9 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="5qXR41W7L1r" role="3clF45">
-        <node concept="3Tqbb2" id="5qXR41W7L1s" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:h0TrEE$" resolve="INamedConcept" />
+      <node concept="A3Dl8" id="1rVG7Rr7Bya" role="3clF45">
+        <node concept="3Tqbb2" id="1rVG7Rr7Byb" role="A3Ik2">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
     </node>
@@ -423,7 +423,7 @@
     </node>
     <node concept="13i0hz" id="5qXR41W7w1D" role="13h7CS">
       <property role="TrG5h" value="structure" />
-      <ref role="13i0hy" to="w873:60zS9AZgLAV" resolve="structure" />
+      <ref role="13i0hy" to="q45o:1rVG7RqNeAx" resolve="structure" />
       <node concept="3Tm1VV" id="5qXR41W7w1E" role="1B3o_S" />
       <node concept="3clFbS" id="5qXR41W7w1I" role="3clF47">
         <node concept="3clFbF" id="5qXR41W7wqN" role="3cqZAp">
@@ -442,9 +442,9 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="5qXR41W7w1J" role="3clF45">
-        <node concept="3Tqbb2" id="5qXR41W7w1K" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:h0TrEE$" resolve="INamedConcept" />
+      <node concept="A3Dl8" id="1rVG7Rr7Btd" role="3clF45">
+        <node concept="3Tqbb2" id="1rVG7Rr7Bte" role="A3Ik2">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
     </node>
