@@ -155,9 +155,6 @@
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
-      <concept id="1145404486709" name="jetbrains.mps.lang.smodel.structure.SemanticDowncastExpression" flags="nn" index="2JrnkZ">
-        <child id="1145404616321" name="leftExpression" index="2JrQYb" />
-      </concept>
       <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
       <concept id="1172008320231" name="jetbrains.mps.lang.smodel.structure.Node_IsNotNullOperation" flags="nn" index="3x8VRR" />
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI">
@@ -411,22 +408,15 @@
                         <node concept="3zFVjK" id="6ZoYoxDGH$x" role="3zH0cK">
                           <node concept="3clFbS" id="6ZoYoxDGH$y" role="2VODD2">
                             <node concept="3cpWs6" id="6ZoYoxDGH$z" role="3cqZAp">
-                              <node concept="2OqwBi" id="6ZoYoxDGH$$" role="3cqZAk">
-                                <node concept="2OqwBi" id="6ZoYoxDGH$_" role="2Oq$k0">
-                                  <node concept="2JrnkZ" id="6ZoYoxDGH$A" role="2Oq$k0">
-                                    <node concept="2OqwBi" id="6ZoYoxDGH$B" role="2JrQYb">
-                                      <node concept="30H73N" id="6ZoYoxDGH$C" role="2Oq$k0" />
-                                      <node concept="3TrEf2" id="6ZoYoxDGH$D" role="2OqNvi">
-                                        <ref role="3Tt5mk" to="dg8j:6ZoYoxDwdBL" resolve="parameter" />
-                                      </node>
-                                    </node>
-                                  </node>
-                                  <node concept="liA8E" id="6ZoYoxDGH$E" role="2OqNvi">
-                                    <ref role="37wK5l" to="mhbf:~SNode.getNodeId()" resolve="getNodeId" />
+                              <node concept="2OqwBi" id="7c_vF20olrL" role="3cqZAk">
+                                <node concept="2OqwBi" id="7c_vF20olrM" role="2Oq$k0">
+                                  <node concept="30H73N" id="7c_vF20olrN" role="2Oq$k0" />
+                                  <node concept="3TrEf2" id="7c_vF20olrO" role="2OqNvi">
+                                    <ref role="3Tt5mk" to="dg8j:6ZoYoxDwdBL" resolve="parameter" />
                                   </node>
                                 </node>
-                                <node concept="liA8E" id="6ZoYoxDGH$F" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
+                                <node concept="3zqWPK" id="7c_vF20olrP" role="2OqNvi">
+                                  <ref role="37wK5l" to="7egx:7c_vF20oloD" resolve="argumentKey" />
                                 </node>
                               </node>
                             </node>
