@@ -1673,6 +1673,27 @@
           </node>
         </node>
       </node>
+      <node concept="mXAGQ" id="1rVG7Rr$QOA" role="mXAiC">
+        <property role="TrG5h" value="structure_view_lancomp" />
+        <node concept="mXxR0" id="1rVG7Rr$QOF" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.structure_view" />
+          <node concept="37shsh" id="1rVG7Rr$QOG" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7Rr$QOH" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.structure_view" />
+              <property role="1XweGW" value="29be07f4-8483-43fb-b3ca-4d80d3b01f84" />
+            </node>
+          </node>
+        </node>
+        <node concept="mXxR0" id="1rVG7Rr__xE" role="mXAiC">
+          <property role="Z2I3b" value="mpsbasics.structure_view.pluginSolution" />
+          <node concept="37shsh" id="1rVG7Rr__xF" role="mXxR3">
+            <node concept="1dCxOk" id="1rVG7Rr__xG" role="37shsm">
+              <property role="1XxBO9" value="com.mpsbasics.structure_view.pluginSolution" />
+              <property role="1XweGW" value="ca01a7c2-fcb9-4670-9d94-85c680e88924" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="Z9REq" id="7k4FpArLGQL" role="mXAGU" />
     <node concept="mXAGQ" id="7k4FpArLGQN" role="mXAGU">

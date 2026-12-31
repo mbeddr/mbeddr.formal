@@ -1754,6 +1754,16 @@
             <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7Rsex5J" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7Rsex5K" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7Rsex5W" role="3bR37C">
+          <node concept="1Busua" id="1rVG7Rsex5X" role="1SiIV1">
+            <ref role="1Busuk" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="6ZoYoxAzsbf" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -2394,6 +2404,11 @@
         <node concept="1SiIV0" id="1ppJrCAlPJf" role="3bR37C">
           <node concept="3bR9La" id="1ppJrCAlPJg" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZi3" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZi4" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>
@@ -5063,6 +5078,16 @@
             <ref role="3bR37D" to="k3fp:2u7UHDCnRuK" resolve="com.mpsbasics.editor.utils" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7RrqZng" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZnh" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZnt" role="3bR37C">
+          <node concept="1Busua" id="1rVG7RrqZnu" role="1SiIV1">
+            <ref role="1Busuk" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="42jqVeFkUub" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -6474,6 +6499,11 @@
         <node concept="1SiIV0" id="2dsc7GnBXb" role="3bR37C">
           <node concept="3bR9La" id="2dsc7GnBXc" role="1SiIV1">
             <ref role="3bR37D" to="k3fp:4lJSf3LkfPw" resolve="com.mpsbasics.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZqj" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZqk" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>
@@ -8943,6 +8973,11 @@
             <ref role="3bR37D" to="90a9:4be$WTb1CbJ" resolve="de.itemis.mps.editor.diagram" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7RrqZx1" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZx2" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="5uFV_KLFgnB" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -9189,6 +9224,11 @@
         <node concept="1SiIV0" id="5U_9MCNdVJ7" role="3bR37C">
           <node concept="3bR9La" id="5U_9MCNdVJ8" role="1SiIV1">
             <ref role="3bR37D" to="k3fp:2u7UHDCnPLY" resolve="com.mpsbasics.project.utils" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZxp" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZxq" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>

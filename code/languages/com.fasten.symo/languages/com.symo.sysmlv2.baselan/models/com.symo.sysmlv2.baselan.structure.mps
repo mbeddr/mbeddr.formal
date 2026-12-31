@@ -8,6 +8,7 @@
   </languages>
   <imports>
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
+    <import index="hopd" ref="r:df023004-153f-4097-80ee-ab7306db35b1(com.mpsbasics.structure_view.structure)" />
   </imports>
   <registry>
     <language id="982eb8df-2c96-4bd7-9963-11712ea622e5" name="jetbrains.mps.lang.resources">
@@ -151,6 +152,9 @@
         </node>
         <node concept="1NSlv1" id="6ZoYoxCWNoE" role="1kOsQW" />
       </node>
+    </node>
+    <node concept="PrWs8" id="1rVG7RrBtZV" role="PzmwI">
+      <ref role="PrY4T" to="hopd:1rVG7RqN2OU" resolve="IStructureViewRoot" />
     </node>
   </node>
   <node concept="1TIwiD" id="3DMRBeFsYdF">
@@ -622,6 +626,9 @@
     </node>
     <node concept="PrWs8" id="7Sln6Ho3Ca0" role="PrDN$">
       <ref role="PrY4T" node="7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+    </node>
+    <node concept="PrWs8" id="1rVG7RrBu9p" role="PrDN$">
+      <ref role="PrY4T" to="hopd:1rVG7RqN2OV" resolve="IHierarchicalStructure" />
     </node>
   </node>
   <node concept="PlHQZ" id="4N4m7hrYNgR">
