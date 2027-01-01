@@ -3,9 +3,26 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
-  <imports />
+  <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
+  </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
       <concept id="7270937308072120588" name="com.symo.sysmlv2.baselan.structure.SysMLv2ActorUsage" flags="ng" index="38pZT" />
@@ -79,9 +96,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -89,7 +128,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="6wXJlaqE8tX" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 3 - Describe the mission as actions (about 30 minutes)&#10;Goal: say what the delivery system does to deliver a parcel, as actions with inputs and outputs, and which part of the system does which action.&#10;You will learn:&#10;- an action def: something the system does, written once and reused, with in and out parameters for the things it uses and produces&#10;- decomposition: a big action is made of smaller actions, each typed by its own action def&#10;- untyped sub-actions and a multiplicity on a sub-action, for a quick first sketch&#10;- specialization: an action def that does everything another one does, plus one more step&#10;- actions as the steps of a use case: the use case from Lesson 2 gets its steps&#10;- perform: a part says which action it carries out, down to a single sub-action of the mission&#10;Not in this lesson: the order of the actions (Lesson 4) and the things passed from one action to the next (Lesson 5). In this lesson the sub-actions are only listed; nothing says which one comes first.&#10;Roots in this model:&#10;_020_items - the things the actions use and produce, and the parts of the system&#10;_030_action_defs - four action defs with their in and out parameters&#10;_040_decomposition - the delivery mission made of the four actions, an inspection sketch and an express delivery&#10;_050_use_case_steps - the use case DeliverParcel gets the mission as its step&#10;_060_perform - the system performs the mission, the drone and the ground station perform its sub-actions&#10;_070_exercise - your turn: the actions of the inspection service&#10;_080_exercise_solution - one possible solution&#10;Next lesson: order the actions with control flow." />
+      <property role="1_pRss" value="Lesson 3 - Describe the mission as actions (about 30 minutes)&#10;Goal: say what the delivery system does to deliver a parcel, as actions with inputs and outputs, and which part of the system does which action.&#10;You will learn:&#10;- an action def: something the system does, written once and reused, with in and out parameters for the things it uses and produces&#10;- decomposition: a big action is made of smaller actions, each typed by its own action def&#10;- untyped sub-actions and a multiplicity on a sub-action, for a quick first sketch&#10;- specialization: an action def that does everything another one does, plus one more step&#10;- actions as the steps of a use case: the use case from Lesson 2 gets its steps&#10;- perform: a part says which action it carries out, down to a single sub-action of the mission&#10;Not in this lesson: the order of the actions (Lesson 4) and the things passed from one action to the next (Lesson 5). In this lesson the sub-actions are only listed; nothing says which one comes first.&#10;Roots in this model:&#10;_020_items - the things the actions use and produce, and the parts of the system&#10;_030_action_defs - four action defs with their in and out parameters&#10;_040_decomposition - the delivery mission made of the four actions, an inspection sketch and an express delivery&#10;_045_view_delivery_action_decomposition - action flow view of the mission steps&#10;_050_use_case_steps - the use case DeliverParcel gets the mission as its step&#10;_060_perform - the system performs the mission, the drone and the ground station perform its sub-actions&#10;_070_exercise - your turn: the actions of the inspection service&#10;_080_exercise_solution - one possible solution&#10;Next lesson: order the actions with control flow." />
     </node>
   </node>
   <node concept="2h0jOr" id="6wXJlaqE8tY">
@@ -899,6 +938,150 @@
               <ref role="AsIwW" node="6wXJlaqE8wD" resolve="InspectionSystem" />
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjjO">
+    <property role="TrG5h" value="_045_view_delivery_action_decomposition" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRNheK" resolve="Action Flow View" />
+    <node concept="6BkBb" id="3a1oTJwfjjP" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRNheL" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjjQ" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjjR" role="2tJFKM">
+          <ref role="2aWVGs" node="6wXJlaqE8uS" resolve="_040_decomposition" />
+          <node concept="ZC_QK" id="3a1oTJwfjjS" role="2aWVGa">
+            <ref role="2aWVGs" node="6wXJlaqE8uT" resolve="Missions" />
+            <node concept="ZC_QK" id="3a1oTJwfjjT" role="2aWVGa">
+              <ref role="2aWVGs" node="6wXJlaqE8uZ" resolve="DeliveryMission" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJwIjU1" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJwIjU2" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJwIjU4" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjU5" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjU6" role="1PaTwD">
+          <property role="3oM_SC" value="action" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjU7" role="1PaTwD">
+          <property role="3oM_SC" value="def" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjU8" role="1PaTwD">
+          <property role="3oM_SC" value="DeliveryMission" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjU9" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUa" role="1PaTwD">
+          <property role="3oM_SC" value="_040_decomposition" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUb" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUc" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUd" role="1PaTwD">
+          <property role="3oM_SC" value="input" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUe" role="1PaTwD">
+          <property role="3oM_SC" value="order" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUf" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUg" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUh" role="1PaTwD">
+          <property role="3oM_SC" value="four" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUi" role="1PaTwD">
+          <property role="3oM_SC" value="steps" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUj" role="1PaTwD">
+          <property role="3oM_SC" value="planFlight," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUk" role="1PaTwD">
+          <property role="3oM_SC" value="pickUp," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUl" role="1PaTwD">
+          <property role="3oM_SC" value="fly" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUm" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUn" role="1PaTwD">
+          <property role="3oM_SC" value="handOver." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJwIjUo" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJwIjUq" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUr" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUs" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUt" role="1PaTwD">
+          <property role="3oM_SC" value="steps" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUu" role="1PaTwD">
+          <property role="3oM_SC" value="without" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUv" role="1PaTwD">
+          <property role="3oM_SC" value="arrows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUw" role="1PaTwD">
+          <property role="3oM_SC" value="between" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUx" role="1PaTwD">
+          <property role="3oM_SC" value="them:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUy" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUz" role="1PaTwD">
+          <property role="3oM_SC" value="this" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjU$" role="1PaTwD">
+          <property role="3oM_SC" value="lesson" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjU_" role="1PaTwD">
+          <property role="3oM_SC" value="they" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUA" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUB" role="1PaTwD">
+          <property role="3oM_SC" value="only" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUC" role="1PaTwD">
+          <property role="3oM_SC" value="listed." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUD" role="1PaTwD">
+          <property role="3oM_SC" value="D4" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUE" role="1PaTwD">
+          <property role="3oM_SC" value="puts" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUF" role="1PaTwD">
+          <property role="3oM_SC" value="them" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUG" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJwIjUH" role="1PaTwD">
+          <property role="3oM_SC" value="order." />
         </node>
       </node>
     </node>

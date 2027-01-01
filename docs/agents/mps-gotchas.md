@@ -10,6 +10,242 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Models that use a language CI does not build lose `resolve=` info in CI (2027-01-01)
+
+CI runs `./gradlew migrate remigrate` and then fails on "Check for dirty files". Languages that are
+not in the build scripts are not deployed there, on purpose: `com.mpsbasics.editor.svg_viewer.demolan`
+and the sandboxes. If remigrate resaves a model whose references point at nodes of such a language
+(the demolan sandbox, the svg_viewer layout test, the custom_views sandbox examples), MPS cannot
+compute the target names. It writes those references without their `resolve="…"` attribute. A local
+MPS, where the language is deployed, saves the same references with `resolve=`. So every local save
+of such a model makes the next CI run fail with a diff that only drops `resolve=` attributes.
+
+Do not add the language to the build. Commit the CI form instead: take the `git diff` group from
+the failing job log (`gh api repos/<owner>/<repo>/actions/jobs/<jobId>/logs`), strip the timestamp
+prefix of each line, and apply it with `git apply`. Check first that the diff holds nothing but
+`resolve=` removals.
+
+## Long test runs outlast the `execute_run_configuration` call (2027-01-01)
+
+A JUnit run configuration that takes several minutes (in symo, "SysML v2 release candidate
+verification", about 1750 tests) makes the `execute_run_configuration` call time out after about
+90 s. The run keeps going in MPS. Starting the same configuration again while it runs fails with
+"Process not started". One such run logged exit code 137 although all its tests finished; the
+rerun ended with exit code 0.
+
+Start the run once, then follow it in the IDE log (`mps_mcp_read_ide_log`) until it logs
+"finished with exit code", and count the started and finished tests there. Do not start the run
+again while it is still running.
+
+## `FIND_USAGES` does not see usages in another open MPS project (2026-12-31)
+
+`mps_mcp_query_nodes FIND_USAGES` with `scope: "all"`, called with one project's `projectPath`,
+returned no usages for a method in `com.mpsbasics.custom_views.rt`. The tutorial-safety project,
+open at the same time, still called that method. Deleting the method left an unresolved
+reference there, and only a check of the tutorial model found it.
+
+Before deleting or renaming a node that other open projects may use, run `FIND_USAGES` once per
+open project, each time with that project's `projectPath`. You can also check the consumer models
+of those projects after the change.
+
+## Structure View listener errors can interrupt MCP writes (2026-12-31)
+
+If an MCP write fails with `NoClassDefFoundError` for `SNodeAddEvent` or
+`SPropertyChangeEvent`, check the IDE log for `StructureViewTreeModel`. Its listener can
+throw while MPS is dispatching an event after the model has already changed. In one batch,
+the first new root was present but its model import and the remaining root were missing.
+A property batch that reported the error had already stored every requested value.
+
+Read the affected roots, properties and imports through MCP before retrying. Add only the
+missing edits or imports, then validate the model. Replaying a whole insertion can duplicate
+roots that were already saved or that remain attached in the IDE.
+
+## `update_node` may not resolve a local variable inside a Console command (2026-12-30)
+
+In the Console input, `SET REFERENCE` / blueprint references given by node reference to a local
+variable of the command (for example a `foreach` variable) can fail to resolve. The variable's
+plain name works: create the `VariableReference` without a target, then `SET REFERENCE` with the
+name.
+
+## ELK grows nodes that were given a fixed size (2026-12-30)
+
+ELK layered can enlarge a node whose width and height were set by hand (an 80x8 fork bar came back
+40 high) when the node has ports or several edges. Pin it with the node size constraint option set
+to `MINIMUM_SIZE` and the minimum set to the wanted size. See `ElkLayoutEngine` in
+`com.mpsbasics.editor.svg_viewer.rt`.
+
+## Negations built from JSON blueprints need the parentheses node (2026-12-30)
+
+A `NotExpression` whose operand is not a variable reference or a local method call is reported as
+"Parentheses needed around the negated expression". Put a `ParenthesizedExpression` in between
+when writing the blueprint. The quick fix is not auto-applicable, so `autoApplyQuickFixes` leaves
+it; apply `AddMissingParensToNotExpression_QuickFix` with `apply_intention` per node.
+
+## Use BaseLanguage `continue` in a collections `foreach` (2026-12-30)
+
+A collections `SkipStatement` inside `ForEachStatement` can pass model checks and then generate
+an undefined `__skip__` label. Use BaseLanguage `ContinueStatement` in the loop body. The
+collections `SkipStatement` is for enumerating closures such as a `translate` closure.
+
+## Console Java generation reserves `context` (2026-12-30)
+
+A local named `context` in a BaseLanguage console command can pass model checks and then fail
+compilation. The generator creates an `execute` method with a `ConsoleContext context` parameter.
+Rename the local to avoid the collision. If the run tool reports `finished:true` but the response
+says make failed, the IDE log entry from `jetbrains.mps.make.ModuleMaker` gives the compiler error.
+
+## Parsed Java: imported short names stay unresolved; quick fixes pick the wrong overload (2026-12-29)
+
+- In some models (seen in `com.mpsbasics.custom_views.rt`, which imports JDK, MPS.OpenAPI, MPS.Editor
+  and IntelliJ platform stubs) `parse_java_and_insert` leaves the short names `List`, `SNode`,
+  `SModel`, `SModelReference` and `EditorContext` unresolved, although their stub models are
+  imported. The likely cause is that more than one visible stub model declares the name. Write the
+  fully qualified name in the parsed code (`java.util.List`), which resolves. Or repair the reference
+  afterwards with `mps_mcp_update_node SET REFERENCE classifier` to the stub node, e.g.
+  `6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)/~List`,
+  `8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)/~SNode`,
+  `1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor(MPS.Editor/)/~EditorContext`.
+- `check_root_node_problems autoApplyQuickFixes=true` resolves an `UnknownInstanceMethodCall` one
+  call-chain level per pass, so run it again until no such error is left. It can also bind an
+  overloaded name to the wrong overload, for example the setter `visibleRows(int)` where the getter
+  `visibleRows()` was meant. Read the resolved calls, and fix a wrong one with `SET REFERENCE
+  baseMethodDeclaration`.
+- `parse_java_and_insert` in `replace` mode gives the new node a new id, so references to the replaced
+  node break. Run `mps_mcp_alter_nodes FIX_REFERENCES` on the root afterwards.
+
+## Parsed Java: `String.format` overload, method references; custom views print as "Preparing view…" (2026-12-29)
+
+- `parse_java_and_insert` binds `String.format("%.1f %s", value, text)` (mixed argument types) to the
+  `format(Locale, String, Object...)` overload, so the type check fails. Use string concatenation, or
+  pass the arguments as a typed array or of a single type.
+- An array-constructor method reference (`.toArray(File[]::new)`) stays unresolved after parsing.
+  Write the loop or `toArray(new File[0])` instead.
+- `mps_mcp_print_node` `IMAGE` / `PLAIN TEXT` of a custom_views `ViewDefinition` (or a view use) with
+  the diagram on shows only "Preparing view…": the printer paints a fresh editor and does not wait for
+  the asynchronous query. Look at the diagram in the open editor (`mps_mcp_open_node`), and read the
+  IDE log for exceptions from the query.
+
+## Parsed JDK type before its model import: "Make reference static" unresolves it (2026-12-29)
+
+`mps_mcp_parse_java_and_insert` of code naming a JDK class whose stub model the target model does not
+import yet (e.g. `Dimension`, `java.awt`) leaves a dynamic, unresolved `ClassifierType`. Adding the
+import afterwards turns that into "Error: Dynamic reference", whose auto-applicable quick fix "Make
+reference static" (run by `check_root_node_problems autoApplyQuickFixes=true`) leaves the reference
+**unresolved**: `?no classifier?`. Fix: `mps_mcp_update_node SET REFERENCE classifier` to the stub
+node (`6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt(JDK/)/~Dimension`). Better, add the model import
+with `mps_mcp_model_dependency` **before** parsing.
+
+## `SModule.getDeclaredDependencies()` can list the same target more than once (2026-12-29)
+
+A language that both depends on another language and extends it (`<dependency>` plus
+`<extendedLanguage>` in the `.mpl`) gets one `SDependency` entry per relation. Both entries resolve
+to the same `SModule`. Code that turns dependencies into graph edges or other keyed elements must
+deduplicate the targets, for example with a `set<SModule>` per source module. Otherwise it gets
+duplicate keys, such as the custom_views error `Graph element keys must be distinct and non-null`.
+
+## `parse_java_and_insert` in behavior: `this.prop` needs METHOD mode; no `ParameterReference` (2026-12-29)
+
+- `featureKind: "STATEMENTS"` into a `ConceptBehavior` method body leaves `this` as a BaseLanguage
+  `ThisExpression` and `this.prop` as a field access, so you get errors. Parse the whole method with
+  `featureKind: "METHOD"` and `contextNodeRef` = the `ConceptBehavior`. That mode rewrites them to
+  `ThisNodeExpression` and smodel access.
+- BaseLanguage has no `ParameterReference` concept. A reference to a method parameter is a
+  `VariableReference` whose `variableDeclaration` is the `ParameterDeclaration`.
+
+## "Superfluous typecast" on `(double) (a * b)` hides an int overflow (2026-12-29)
+
+`RemoveExcessTypeCast` removes the cast from `(double) (intA * intB)` passed to a `double`
+parameter. That is safe there, because the product was already computed in `int` before the cast.
+Once the cast is gone, the overflow is easy to miss. To get a `double` product, make one operand
+`double`, for example `Math.max(1.0, roots) * Math.max(1, nodes)`. A cast on the first operand,
+`(double) Math.max(1, roots) * …`, is also reported as superfluous, wrongly, but the `double`
+overload of `Math.max` is not.
+
+## Opening an editor inside a model read action freezes the IDE (2026-12-28)
+
+`NavigationSupport.openNode(project, node, …)` called inside `runReadAction` on the EDT (for
+example from a Swing mouse listener) hangs MPS 2026.1 for good. `FileEditorManagerImpl.openFile`
+waits for the editor to open and pumps the EDT. The editor cannot open while the read lock is held,
+and the log shows `WriteIntentReadAction can not be called from ReadAction`. Call
+`new EditorNavigator(project).shallFocus(true).selectIfChild().open(nodeReference)`
+(`jetbrains.mps.openapi.navigation`, MPS.Editor) from the EDT with no lock held: it takes the
+`SNodeReference` and does its own locking. Resolve only what else you need in a short read action,
+then leave the read action before opening.
+
+## Behavior calls: use `lang.behavior`'s `Node_ConceptMethodCall`, not smodel's (2026-12-28)
+
+A blueprint that calls a behavior method as `node.m()` through
+`jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall` gets through the write, MAKE and
+generation, but the checker reports an info "obsolete concept method call" on every call. The
+current concept is `jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall`; it has the same
+`baseMethodDeclaration` reference and `actualArgument` children. Write that one in blueprints. For
+existing calls, run `mps_mcp_check_root_node_problems` with `autoApplyQuickFixes=true` on each root
+(a node reference: the option is ignored for a model reference). The quick fix is "Update obsolete
+concept method call".
+
+## Moving a class to another model can hide its callers' package-private members (2026-12-28)
+
+When a class moves to a model with another name, it lands in another Java package. Calls from it to
+members of its old neighbours that have no visibility (package-private) now fail the check. The
+check reports `reference ... is out of search scope`, which reads like a missing import, and javac
+reports `... is not public`. Make those members `public` (or move them along). The model import
+alone does not help.
+
+## smodel `model.module` is a `node<Module>`, not an `SModule` (2026-12-28)
+
+The smodel operation `Model_GetModule` (`node.model.module`) returns a `jetbrains.mps.lang.project`
+`node<Module>`, so assigning it to an `SModule` fails with `type node<Module> is not a subtype of
+SModule`. Calling `getModule()` directly on the `model<>` value fails too: `model` is not a strong
+subtype of `SModel`. When Java module API such as `Project.isProjectModule` or
+`getModuleReference()` comes next, write `node.model/.getModule()` (the semantic downcast `/`).
+
+## The model-query generator introduces a local named `context` (2026-12-28)
+
+A `jetbrains.mps.lang.smodel.query` `WithStatement` can introduce a `QueryExecutionContext` local
+named `context`. When generating a method that receives a different context object and also embeds a
+`with` block, give the generated parameter a distinct name. The editor can still present its
+implicit parameter as `context`. Verify the Java output with a use of the parameter inside the block.
+
+## Put an ordinary helper class in a regular model of the generator module (2026-12-28)
+
+A call from a macro to a plain BaseLanguage helper root in the same `@generator` templates model
+failed text generation with `Unknown target for role baseMethodDeclaration` in `QueriesGenerated`.
+Moving the helper class to a regular model of the generator module and importing that model from
+the templates let the generated queries link to it. Moving a root through MCP preserves its ID, so
+the call's classifier and method references only need the new model reference.
+
+## Use the original input model when a generated method name must match the editor model (2026-12-28)
+
+A macro's `node` can come from an intermediate generation model. Its references may differ from
+those of the corresponding live source node, even when both hold the same node ID. Computing an
+expression fingerprint from that intermediate node produced a method name the editor could not
+look up. Use `genContext.originalModel` and the input ID to retrieve the source node for the
+fingerprint. Continue copying the expression from the current input so it participates in generation.
+
+## A `node-ptr` to a nested named node follows a reference path (2026-12-28)
+
+The first `NamedNodeReference.target` in `NodePointerExpression.ref` is scoped to named roots.
+Setting it directly to a named child through MCP can produce valid generated Java while the model
+checker reports an out-of-scope reference. Point the first reference at the named root and add a
+`NamedNodeReference` in its `child` role for each nested named target. The generated pointer resolves
+to the final target, and MPS can check every segment of the path.
+
+## Scaffolding a reference to an unnamed concept can generate an uninitialized property (2026-12-28)
+
+`mps_mcp_scaffold_editor` can report success for a reference targeting `BaseConcept` while its
+`CellModel_RefCell` contains an inline `CellModel_Property` with an unset `relationDeclaration`.
+Make then fails in the generated editor builder with `variable property might not have been
+initialized`. Inspect the inline editor and choose a cell that presents the reference target. If
+the DSL genuinely requires named targets, use `INamedConcept` as the link target and explicitly
+bind the read-only inline property cell to `INamedConcept.name`.
+
+## Creating a module or model can leave MPS waiting to add files to Git (2026-12-28)
+
+After creating a module, model, or generated build script, MPS can show an **Add File to Git** or
+**Add Files to Git** dialog after the MCP call has already returned success. The next tool then
+reports `MODAL_BLOCKED`. Dismiss the dialog to continue without staging, and check if the requested
+module or model already exists before retrying its creation.
+
 ## Every `@tests` model needs a `TestInfo` root, or its tests fail headless with "The project path is not specified." (2026-12-28)
 
 The generator of `jetbrains.mps.lang.test` writes the project path of each test class
@@ -1375,6 +1611,9 @@ general just work. Embedded quotes are the exception.
 output, write the JSON value as `\\\"` for each embedded quote. Validate by rebuilding and checking. If
 already inserted wrong, delete the broken root and re-insert the corrected blueprint rather than trying
 to patch the single property in place.
+
+The same holds for backslashes (2026-12-30): the stored value is the escaped source form, so a regex
+`\s+` needs the value `\\s+` (two backslashes in the node).
 
 ## A ternary used as a binary operand needs an explicit `ParenthesizedExpression` (2026-08-24)
 

@@ -42,6 +42,7 @@
     <module reference="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" version="0" />
     <module reference="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" version="0" />
     <module reference="7124e466-fc92-4803-a656-d7a6b7eb3910(MPS.TextGen)" version="0" />
+    <module reference="29be07f4-8483-43fb-b3ca-4d80d3b01f84(com.mpsbasics.structure_view)" version="0" />
     <module reference="df90562e-2282-4284-81c0-42a7e5d43d37(com.symo.sysmlv2.baselan)" version="0" />
     <module reference="e62ef9c8-3912-4804-90f3-0907cb700273(com.symo.sysmlv2.baselan.importer)" version="0" />
     <module reference="7f353a5a-1a6d-48d2-973a-bd5757ae6962(com.symo.sysmlv2.baselan.persistence)" version="0" />

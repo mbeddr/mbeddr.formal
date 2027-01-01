@@ -70,6 +70,7 @@
     <module reference="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" version="0" />
     <module reference="d3a0fd26-445a-466c-900e-10444ddfed52(com.mbeddr.mpsutil.filepicker)" version="0" />
     <module reference="792be022-0a7a-4b28-bfd8-b1b2d347b772(com.mpsbasics.core)" version="0" />
+    <module reference="29be07f4-8483-43fb-b3ca-4d80d3b01f84(com.mpsbasics.structure_view)" version="0" />
     <module reference="df90562e-2282-4284-81c0-42a7e5d43d37(com.symo.sysmlv2.baselan)" version="0" />
     <module reference="11a30c73-56a9-4987-99bd-14fdbe13d0b9(com.symo.sysmlv2.baselan.importconfig)" version="0" />
     <module reference="e62ef9c8-3912-4804-90f3-0907cb700273(com.symo.sysmlv2.baselan.importer)" version="0" />

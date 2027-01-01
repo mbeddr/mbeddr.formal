@@ -151,6 +151,16 @@
       <property role="20kJfa" value="styleClass" />
       <ref role="20lvS9" node="ALyYuEe7H2" resolve="SvgStyleClass" />
     </node>
+    <node concept="1TJgyi" id="7NmygpmOkjr" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966038508763" />
+      <property role="TrG5h" value="tooltip" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7y_" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461372581" />
+      <property role="TrG5h" value="dashed" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7JXu42kL_3m">
     <property role="EcuMT" value="8934429454542196950" />
@@ -190,6 +200,26 @@
       <property role="TrG5h" value="strokeWidth" />
       <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
     </node>
+    <node concept="1TJgyi" id="7NmygpmOl81" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966038512129" />
+      <property role="TrG5h" value="tooltip" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUmfrK" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654462715632" />
+      <property role="TrG5h" value="dashed" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUmftP" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654462715765" />
+      <property role="TrG5h" value="sourceEnd" />
+      <ref role="AX2Wp" node="39$mPNUmeXx" resolve="SvgEdgeEnd" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUmfvJ" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654462715887" />
+      <property role="TrG5h" value="targetEnd" />
+      <ref role="AX2Wp" node="39$mPNUmeXx" resolve="SvgEdgeEnd" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7JXu42kL_3n">
     <property role="EcuMT" value="8934429454542196951" />
@@ -221,6 +251,9 @@
       <property role="20kJfa" value="layout" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    </node>
+    <node concept="PrWs8" id="7NmygpmWDAJ" role="PzmwI">
+      <ref role="PrY4T" node="7NmygpmWD14" resolve="ISvgCanvasSize" />
     </node>
   </node>
   <node concept="1TIwiD" id="7JXu42kMTiR">
@@ -628,7 +661,7 @@
   <node concept="1TIwiD" id="ALyYuE7Ils">
     <property role="EcuMT" value="698493244326995292" />
     <property role="TrG5h" value="SvgDiagramCanvasSize_BLQuery" />
-    <property role="R4oN_" value="Optional per-diagram query returning the embedded viewer's initial on-screen java.awt.Dimension" />
+    <property role="R4oN_" value="Optional per-diagram query returning the canvas size as a java.awt.Dimension: the viewer opens at it, and the tree map and scatter layouts fill it; overrides the diagram's own canvas size" />
     <ref role="1TJDcQ" to="tpee:gyVMwX8" resolve="ConceptFunction" />
   </node>
   <node concept="1TIwiD" id="ALyYuEe7H2">
@@ -655,6 +688,277 @@
     </node>
     <node concept="PrWs8" id="ALyYuEe7H6" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7Nmygplesp7">
+    <property role="EcuMT" value="8995527966011803207" />
+    <property role="TrG5h" value="SvgLayoutTreemap" />
+    <property role="34LRSv" value="tree map layout" />
+    <property role="R4oN_" value="squarified tree map; box areas follow the nodes' tree-map weights" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    <node concept="1TJgyi" id="7Nmygplespc" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803212" />
+      <property role="TrG5h" value="padding" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7Nmygplesp8">
+    <property role="EcuMT" value="8995527966011803208" />
+    <property role="TrG5h" value="SvgLayoutScatter" />
+    <property role="34LRSv" value="scatter layout" />
+    <property role="R4oN_" value="places top-level boxes in rows, children scattered inside their parents" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    <node concept="1TJgyi" id="7Nmygplespe" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803214" />
+      <property role="TrG5h" value="moduleMaxWidth" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7Nmygplespf" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803215" />
+      <property role="TrG5h" value="padding" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7Nmygplesp9">
+    <property role="EcuMT" value="8995527966011803209" />
+    <property role="TrG5h" value="SvgLayoutTree" />
+    <property role="34LRSv" value="tree layout" />
+    <property role="R4oN_" value="ELK tree layout" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+    <node concept="1TJgyi" id="7Nmygplespg" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803216" />
+      <property role="TrG5h" value="direction" />
+      <ref role="AX2Wp" node="7IsGrgMQE2J" resolve="SvgLayoutDirection" />
+    </node>
+    <node concept="1TJgyi" id="7Nmygplesph" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966011803217" />
+      <property role="TrG5h" value="nodeSpacing" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="7NmygpmWD14">
+    <property role="EcuMT" value="8995527966040690756" />
+    <property role="TrG5h" value="ISvgCanvasSize" />
+    <property role="R4oN_" value="a diagram with a canvas size: the viewer opens at it, and the tree map and scatter layouts fill it" />
+    <node concept="1TJgyi" id="7NmygpmWD15" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966040690757" />
+      <property role="TrG5h" value="canvasWidth" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="7NmygpmWD16" role="1TKVEl">
+      <property role="IQ2nx" value="8995527966040690758" />
+      <property role="TrG5h" value="canvasHeight" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="4bF5GcS11Sv">
+    <property role="EcuMT" value="4821972853744475679" />
+    <property role="TrG5h" value="SvgLayoutFixed" />
+    <property role="34LRSv" value="fixed layout" />
+    <property role="R4oN_" value="keeps the positions and sizes that the diagram's query gave its nodes" />
+    <property role="3GE5qa" value="svg_baselan.layout" />
+    <ref role="1TJDcQ" node="7IsGrgMQFvE" resolve="SvgLayoutBase" />
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7ic">
+    <property role="EcuMT" value="3631127654461371532" />
+    <property role="TrG5h" value="SvgShapeFigure" />
+    <property role="34LRSv" value="figure" />
+    <property role="R4oN_" value="A composite shape drawn from parts placed relative to the node's box" />
+    <property role="3GE5qa" value="svg_baselan.figure" />
+    <ref role="1TJDcQ" node="7JXu42kMTiR" resolve="SvgShapeBase" />
+    <node concept="1TJgyi" id="39$mPNUh7il" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371541" />
+      <property role="TrG5h" value="insetTop" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7im" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371542" />
+      <property role="TrG5h" value="insetRight" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7in" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371543" />
+      <property role="TrG5h" value="insetBottom" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7io" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371544" />
+      <property role="TrG5h" value="insetLeft" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyj" id="39$mPNUh7ip" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461371545" />
+      <property role="20kJfa" value="part" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="39$mPNUh7ie" resolve="SvgFigurePartBase" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7id">
+    <property role="EcuMT" value="3631127654461371533" />
+    <property role="TrG5h" value="SvgFigurePoint" />
+    <property role="R4oN_" value="A point given as a percentage of the box plus an offset in pixels, per axis" />
+    <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="39$mPNUh7iq" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371546" />
+      <property role="TrG5h" value="xPercent" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7ir" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371547" />
+      <property role="TrG5h" value="xOffset" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7is" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371548" />
+      <property role="TrG5h" value="yPercent" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7it" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371549" />
+      <property role="TrG5h" value="yOffset" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7ie">
+    <property role="EcuMT" value="3631127654461371534" />
+    <property role="TrG5h" value="SvgFigurePartBase" />
+    <property role="R4oN_" value="One part of a figure; fill and stroke default to the node's own" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="svg_baselan.figure" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="39$mPNUh7iu" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371550" />
+      <property role="TrG5h" value="fill" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7iv" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371551" />
+      <property role="TrG5h" value="stroke" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="1TJgyi" id="39$mPNUh7iw" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371552" />
+      <property role="TrG5h" value="decoration" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7if">
+    <property role="EcuMT" value="3631127654461371535" />
+    <property role="TrG5h" value="SvgFigureBoxPartBase" />
+    <property role="R4oN_" value="A figure part spanned by two corner points" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
+    <ref role="1TJDcQ" node="39$mPNUh7ie" resolve="SvgFigurePartBase" />
+    <node concept="1TJgyj" id="39$mPNUh7ix" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461371553" />
+      <property role="20kJfa" value="from" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="39$mPNUh7id" resolve="SvgFigurePoint" />
+    </node>
+    <node concept="1TJgyj" id="39$mPNUh7iy" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461371554" />
+      <property role="20kJfa" value="to" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="39$mPNUh7id" resolve="SvgFigurePoint" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7ig">
+    <property role="EcuMT" value="3631127654461371536" />
+    <property role="TrG5h" value="SvgFigurePathPartBase" />
+    <property role="R4oN_" value="A figure part through a list of points" />
+    <property role="R5$K7" value="true" />
+    <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
+    <ref role="1TJDcQ" node="39$mPNUh7ie" resolve="SvgFigurePartBase" />
+    <node concept="1TJgyj" id="39$mPNUh7iz" role="1TKVEi">
+      <property role="IQ2ns" value="3631127654461371555" />
+      <property role="20kJfa" value="point" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="39$mPNUh7id" resolve="SvgFigurePoint" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7ih">
+    <property role="EcuMT" value="3631127654461371537" />
+    <property role="TrG5h" value="SvgFigureRect" />
+    <property role="34LRSv" value="rect part" />
+    <property role="R4oN_" value="A rectangle part, optionally with rounded corners" />
+    <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
+    <ref role="1TJDcQ" node="39$mPNUh7if" resolve="SvgFigureBoxPartBase" />
+    <node concept="1TJgyi" id="39$mPNUh7i$" role="1TKVEl">
+      <property role="IQ2nx" value="3631127654461371556" />
+      <property role="TrG5h" value="cornerRadius" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7ii">
+    <property role="EcuMT" value="3631127654461371538" />
+    <property role="TrG5h" value="SvgFigureEllipse" />
+    <property role="34LRSv" value="ellipse part" />
+    <property role="R4oN_" value="An ellipse part inscribed in the box of its two points" />
+    <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
+    <ref role="1TJDcQ" node="39$mPNUh7if" resolve="SvgFigureBoxPartBase" />
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7ij">
+    <property role="EcuMT" value="3631127654461371539" />
+    <property role="TrG5h" value="SvgFigurePolygon" />
+    <property role="34LRSv" value="polygon part" />
+    <property role="R4oN_" value="A closed polygon part" />
+    <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
+    <ref role="1TJDcQ" node="39$mPNUh7ig" resolve="SvgFigurePathPartBase" />
+  </node>
+  <node concept="1TIwiD" id="39$mPNUh7ik">
+    <property role="EcuMT" value="3631127654461371540" />
+    <property role="TrG5h" value="SvgFigurePolyline" />
+    <property role="34LRSv" value="polyline part" />
+    <property role="R4oN_" value="An open polyline part, never filled" />
+    <property role="3GE5qa" value="svg_baselan.figure.parts_kinds" />
+    <ref role="1TJDcQ" node="39$mPNUh7ig" resolve="SvgFigurePathPartBase" />
+  </node>
+  <node concept="25R3W" id="39$mPNUmeXx">
+    <property role="3F6X1D" value="3631127654462713697" />
+    <property role="TrG5h" value="SvgEdgeEnd" />
+    <property role="3GE5qa" value="svg_baselan" />
+    <node concept="25R33" id="39$mPNUmeXz" role="25R1y">
+      <property role="3tVfz5" value="3958668770345383335" />
+      <property role="TrG5h" value="NONE" />
+      <property role="1L1pqM" value="none" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeX$" role="25R1y">
+      <property role="3tVfz5" value="4535067972468387557" />
+      <property role="TrG5h" value="ARROW" />
+      <property role="1L1pqM" value="arrow" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeX_" role="25R1y">
+      <property role="3tVfz5" value="8370585869314561288" />
+      <property role="TrG5h" value="OPEN_ARROW" />
+      <property role="1L1pqM" value="open-arrow" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXA" role="25R1y">
+      <property role="3tVfz5" value="195348198236805119" />
+      <property role="TrG5h" value="TRIANGLE" />
+      <property role="1L1pqM" value="triangle" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXB" role="25R1y">
+      <property role="3tVfz5" value="6572685495453162854" />
+      <property role="TrG5h" value="DIAMOND" />
+      <property role="1L1pqM" value="diamond" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXC" role="25R1y">
+      <property role="3tVfz5" value="8572177524593206565" />
+      <property role="TrG5h" value="HOLLOW_DIAMOND" />
+      <property role="1L1pqM" value="hollow-diamond" />
+    </node>
+    <node concept="25R33" id="39$mPNUmeXD" role="25R1y">
+      <property role="3tVfz5" value="4397964040393612365" />
+      <property role="TrG5h" value="CIRCLE" />
+      <property role="1L1pqM" value="circle" />
     </node>
   </node>
 </model>

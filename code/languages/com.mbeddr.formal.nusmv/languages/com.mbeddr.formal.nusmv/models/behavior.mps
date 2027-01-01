@@ -18,6 +18,7 @@
     <import index="kldk" ref="r:9beacef3-7901-4618-b268-83e1ff474c32(com.mbeddr.formal.nusmv.pluginSolution.utils)" />
     <import index="if8w" ref="r:95397225-9080-48bc-b1aa-0ce7c4f3d2ce(jetbrains.mps.lang.traceable.behavior)" />
     <import index="xlxw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.math(JDK/)" />
+    <import index="q45o" ref="r:0afdd509-476d-43c4-9fa1-c1af7da5a4ee(com.mpsbasics.structure_view.behavior)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -728,7 +729,7 @@
     </node>
     <node concept="13i0hz" id="4w58iiKwu_P" role="13h7CS">
       <property role="TrG5h" value="structure" />
-      <ref role="13i0hy" to="w873:60zS9AZgLAV" resolve="structure" />
+      <ref role="13i0hy" to="q45o:1rVG7RqNeAx" resolve="structure" />
       <node concept="3Tm1VV" id="4w58iiKwu_Q" role="1B3o_S" />
       <node concept="3clFbS" id="4w58iiKwu_U" role="3clF47">
         <node concept="3clFbF" id="4w58iiKwv3j" role="3cqZAp">
@@ -747,9 +748,9 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="4w58iiKwu_V" role="3clF45">
-        <node concept="3Tqbb2" id="4w58iiKwu_W" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:h0TrEE$" resolve="INamedConcept" />
+      <node concept="A3Dl8" id="1rVG7Rr7mP0" role="3clF45">
+        <node concept="3Tqbb2" id="1rVG7Rr7mP1" role="A3Ik2">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
     </node>

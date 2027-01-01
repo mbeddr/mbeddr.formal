@@ -3,11 +3,27 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" implicit="true" />
   </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
@@ -96,9 +112,31 @@
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -106,7 +144,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="44cY$cw6xoh" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 4 - Order the actions: control flow (about 30 minutes)&#10;Goal: say in which order the delivery system does its actions, which actions run at the same time, and where the mission takes one way or another.&#10;You will learn:&#10;- start and done: every action begins at start and ends at done; both come from the standard library, you do not declare them&#10;- a sequence: first start; then action planFlight : PlanFlight; declares a step and says that it comes next&#10;- the long form first a then b; for steps that are already declared&#10;- fork and join: actions that run at the same time, and the point where all of them must be finished&#10;- decide and merge: a decision with a guard (if ... then ...; else ...;), and the point where the ways meet again&#10;Not in this lesson: the things passed from one action to the next (Lesson 5). This lesson repeats steps with control-flow back edges; D10 introduces structured for, while and loop ... until actions.&#10;Roots in this model:&#10;_020_mission_recap - the items and action defs from Lesson 3, plus four new action defs used here&#10;_030_sequence - the delivery mission as a sequence, in the short and in the long form&#10;_040_parallel - charging the battery and picking up the parcel at the same time&#10;_050_decision - fly only if the wind allows it, otherwise postpone; both ways end with a message to the customer&#10;_060_exercise - your turn: the order of the inspection steps&#10;_070_exercise_solution - one possible solution&#10;Next lesson: pass items from one action to the next." />
+      <property role="1_pRss" value="Lesson 4 - Order the actions: control flow (about 30 minutes)&#10;Goal: say in which order the delivery system does its actions, which actions run at the same time, and where the mission takes one way or another.&#10;You will learn:&#10;- start and done: every action begins at start and ends at done; both come from the standard library, you do not declare them&#10;- a sequence: first start; then action planFlight : PlanFlight; declares a step and says that it comes next&#10;- the long form first a then b; for steps that are already declared&#10;- fork and join: actions that run at the same time, and the point where all of them must be finished&#10;- decide and merge: a decision with a guard (if ... then ...; else ...;), and the point where the ways meet again&#10;Not in this lesson: the things passed from one action to the next (Lesson 5). This lesson repeats steps with control-flow back edges; D10 introduces structured for, while and loop ... until actions.&#10;Roots in this model:&#10;_020_mission_recap - the items and action defs from Lesson 3, plus four new action defs used here&#10;_030_sequence - the delivery mission as a sequence, in the short and in the long form&#10;_035_view_delivery_sequence - action flow view of the sequence&#10;_040_parallel - charging the battery and picking up the parcel at the same time&#10;_045_view_parallel_delivery_actions - action flow view of fork and join&#10;_050_decision - fly only if the wind allows it, otherwise postpone; both ways end with a message to the customer&#10;_055_view_wind_decision - action flow view of the decision&#10;_060_exercise - your turn: the order of the inspection steps&#10;_070_exercise_solution - one possible solution&#10;Next lesson: pass items from one action to the next." />
     </node>
   </node>
   <node concept="2h0jOr" id="44cY$cw6xoi">
@@ -1379,6 +1417,432 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjjU">
+    <property role="TrG5h" value="_035_view_delivery_sequence" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRNheK" resolve="Action Flow View" />
+    <node concept="6BkBb" id="3a1oTJwfjjV" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRNheL" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjjW" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjjX" role="2tJFKM">
+          <ref role="2aWVGs" node="44cY$cw6xpb" resolve="_030_sequence" />
+          <node concept="ZC_QK" id="3a1oTJwfjjY" role="2aWVGa">
+            <ref role="2aWVGs" node="44cY$cw6xpc" resolve="MissionSequence" />
+            <node concept="ZC_QK" id="3a1oTJwfjjZ" role="2aWVGa">
+              <ref role="2aWVGs" node="44cY$cw6xpg" resolve="DeliveryMission" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJyOvK_" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJyOvKA" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyOvKC" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKD" role="1PaTwD">
+          <property role="3oM_SC" value="DeliveryMission" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKE" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKF" role="1PaTwD">
+          <property role="3oM_SC" value="_030_sequence" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKG" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKH" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKI" role="1PaTwD">
+          <property role="3oM_SC" value="sequence" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKJ" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKK" role="1PaTwD">
+          <property role="3oM_SC" value="start" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKL" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKM" role="1PaTwD">
+          <property role="3oM_SC" value="done." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJyOvKN" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyOvKP" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKQ" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKR" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKS" role="1PaTwD">
+          <property role="3oM_SC" value="successions" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKT" role="1PaTwD">
+          <property role="3oM_SC" value="planFlight," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKU" role="1PaTwD">
+          <property role="3oM_SC" value="pickUp," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKV" role="1PaTwD">
+          <property role="3oM_SC" value="fly," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKW" role="1PaTwD">
+          <property role="3oM_SC" value="handOver:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKX" role="1PaTwD">
+          <property role="3oM_SC" value="each" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKY" role="1PaTwD">
+          <property role="3oM_SC" value="step" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvKZ" role="1PaTwD">
+          <property role="3oM_SC" value="starts" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvL0" role="1PaTwD">
+          <property role="3oM_SC" value="when" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvL1" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvL2" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvL3" role="1PaTwD">
+          <property role="3oM_SC" value="before" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvL4" role="1PaTwD">
+          <property role="3oM_SC" value="has" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyOvL5" role="1PaTwD">
+          <property role="3oM_SC" value="finished." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjk0">
+    <property role="TrG5h" value="_045_view_parallel_delivery_actions" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRNheK" resolve="Action Flow View" />
+    <node concept="6BkBb" id="3a1oTJwfjk1" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRNheL" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjk2" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjk3" role="2tJFKM">
+          <ref role="2aWVGs" node="44cY$cw6xqn" resolve="_040_parallel" />
+          <node concept="ZC_QK" id="3a1oTJwfjk4" role="2aWVGa">
+            <ref role="2aWVGs" node="44cY$cw6xqo" resolve="MissionParallel" />
+            <node concept="ZC_QK" id="3a1oTJwfjk5" role="2aWVGa">
+              <ref role="2aWVGs" node="44cY$cw6xqs" resolve="DeliveryMission" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJzAJaK" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJzAJaL" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzAJaN" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaO" role="1PaTwD">
+          <property role="3oM_SC" value="DeliveryMission" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaP" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaQ" role="1PaTwD">
+          <property role="3oM_SC" value="_040_parallel" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaR" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaS" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaT" role="1PaTwD">
+          <property role="3oM_SC" value="fork" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaU" role="1PaTwD">
+          <property role="3oM_SC" value="after" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaV" role="1PaTwD">
+          <property role="3oM_SC" value="planFlight" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaW" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaX" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaY" role="1PaTwD">
+          <property role="3oM_SC" value="join" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJaZ" role="1PaTwD">
+          <property role="3oM_SC" value="before" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJb0" role="1PaTwD">
+          <property role="3oM_SC" value="fly." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJzAJb1" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzAJb3" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJb4" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJb5" role="1PaTwD">
+          <property role="3oM_SC" value="chargeBattery" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJb6" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJb7" role="1PaTwD">
+          <property role="3oM_SC" value="pickUp" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJb8" role="1PaTwD">
+          <property role="3oM_SC" value="on" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJb9" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJba" role="1PaTwD">
+          <property role="3oM_SC" value="branches" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbb" role="1PaTwD">
+          <property role="3oM_SC" value="between" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbc" role="1PaTwD">
+          <property role="3oM_SC" value="fork" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbd" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbe" role="1PaTwD">
+          <property role="3oM_SC" value="join:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbf" role="1PaTwD">
+          <property role="3oM_SC" value="both" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbg" role="1PaTwD">
+          <property role="3oM_SC" value="must" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbh" role="1PaTwD">
+          <property role="3oM_SC" value="finish" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbi" role="1PaTwD">
+          <property role="3oM_SC" value="before" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbj" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbk" role="1PaTwD">
+          <property role="3oM_SC" value="drone" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbl" role="1PaTwD">
+          <property role="3oM_SC" value="flies." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbm" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbn" role="1PaTwD">
+          <property role="3oM_SC" value="fork" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbo" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbp" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbq" role="1PaTwD">
+          <property role="3oM_SC" value="join" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbr" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbs" role="1PaTwD">
+          <property role="3oM_SC" value="named" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbt" role="1PaTwD">
+          <property role="3oM_SC" value="prepare" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbu" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbv" role="1PaTwD">
+          <property role="3oM_SC" value="ready" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbw" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzAJbx" role="1PaTwD">
+          <property role="3oM_SC" value="_040_parallel." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjk6">
+    <property role="TrG5h" value="_055_view_wind_decision" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRNheK" resolve="Action Flow View" />
+    <node concept="6BkBb" id="3a1oTJwfjk7" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRNheL" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjk8" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjk9" role="2tJFKM">
+          <ref role="2aWVGs" node="44cY$cw6xr9" resolve="_050_decision" />
+          <node concept="ZC_QK" id="3a1oTJwfjka" role="2aWVGa">
+            <ref role="2aWVGs" node="44cY$cw6xra" resolve="MissionDecision" />
+            <node concept="ZC_QK" id="3a1oTJwfjkb" role="2aWVGa">
+              <ref role="2aWVGs" node="44cY$cw6xre" resolve="DeliveryMission" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJzASyU" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJzASyV" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzASyX" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASyY" role="1PaTwD">
+          <property role="3oM_SC" value="DeliveryMission" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASyZ" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz0" role="1PaTwD">
+          <property role="3oM_SC" value="_050_decision" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz1" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz2" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz3" role="1PaTwD">
+          <property role="3oM_SC" value="decision" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz4" role="1PaTwD">
+          <property role="3oM_SC" value="after" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz5" role="1PaTwD">
+          <property role="3oM_SC" value="checkWind." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJzASz6" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzASz8" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz9" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASza" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzb" role="1PaTwD">
+          <property role="3oM_SC" value="guard" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzc" role="1PaTwD">
+          <property role="3oM_SC" value="[checkWind.calm]" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzd" role="1PaTwD">
+          <property role="3oM_SC" value="on" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASze" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzf" role="1PaTwD">
+          <property role="3oM_SC" value="branch" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzg" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzh" role="1PaTwD">
+          <property role="3oM_SC" value="fly," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzi" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzj" role="1PaTwD">
+          <property role="3oM_SC" value="[else]" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzk" role="1PaTwD">
+          <property role="3oM_SC" value="branch" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzl" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzm" role="1PaTwD">
+          <property role="3oM_SC" value="postpone," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzn" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzo" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzp" role="1PaTwD">
+          <property role="3oM_SC" value="merge" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzq" role="1PaTwD">
+          <property role="3oM_SC" value="where" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzr" role="1PaTwD">
+          <property role="3oM_SC" value="both" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzs" role="1PaTwD">
+          <property role="3oM_SC" value="branches" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzt" role="1PaTwD">
+          <property role="3oM_SC" value="meet" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzu" role="1PaTwD">
+          <property role="3oM_SC" value="before" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzv" role="1PaTwD">
+          <property role="3oM_SC" value="notify." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzw" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzx" role="1PaTwD">
+          <property role="3oM_SC" value="decision" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzy" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzz" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz$" role="1PaTwD">
+          <property role="3oM_SC" value="merge" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASz_" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzA" role="1PaTwD">
+          <property role="3oM_SC" value="named" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzB" role="1PaTwD">
+          <property role="3oM_SC" value="windCheck" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzC" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzD" role="1PaTwD">
+          <property role="3oM_SC" value="finish" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzE" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzASzF" role="1PaTwD">
+          <property role="3oM_SC" value="_050_decision." />
         </node>
       </node>
     </node>

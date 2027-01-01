@@ -1608,6 +1608,16 @@
             <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7Rsex5J" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7Rsex5K" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7Rsex5W" role="3bR37C">
+          <node concept="1Busua" id="1rVG7Rsex5X" role="1SiIV1">
+            <ref role="1Busuk" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="6ZoYoxAzsbf" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -1947,6 +1957,91 @@
           </node>
         </node>
       </node>
+      <node concept="1E1JtA" id="7TagjgDXsZL" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="3LESm3" value="7b67f16d-6cdb-4993-890b-b8e486018a32" />
+        <property role="TrG5h" value="com.symo.sysmlv2.baselan.views.lib" />
+        <node concept="1BupzO" id="7TagjgDXsZN" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="7TagjgDXsZO" role="1HemKq">
+            <node concept="398BVA" id="7TagjgDXsZP" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="7TagjgDXsZQ" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7TagjgDXsZR" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.views.lib" />
+                  <node concept="2Ry0Ak" id="7TagjgDXsZS" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7TagjgDXsZT" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="7TagjgDXsZU" role="3bR31x">
+          <node concept="3LXTmp" id="7TagjgDXsZV" role="3rtmxm">
+            <node concept="398BVA" id="7TagjgDXsZW" role="3LXTmr">
+              <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+              <node concept="2Ry0Ak" id="7TagjgDXsZX" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7TagjgDXsZY" role="2Ry0An">
+                  <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.views.lib" />
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7TagjgDXsZZ" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7TagjgDXt00" role="3bR37C">
+          <node concept="3bR9La" id="7TagjgDXt01" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7TagjgDXt02" role="3bR37C">
+          <node concept="3bR9La" id="7TagjgDXt03" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7TagjgDXt04" role="3bR37C">
+          <node concept="3bR9La" id="7TagjgDXt05" role="1SiIV1">
+            <ref role="3bR37D" node="7Sln6H8MNYi" resolve="com.symo.sysmlv2.baselan" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7TagjgDXt06" role="3bR37C">
+          <node concept="3bR9La" id="7TagjgDXt07" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7TagjgDXt08" role="3bR37C">
+          <node concept="3bR9La" id="7TagjgDXt09" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:7kO3aTg2qaN" resolve="com.mpsbasics.editor.svg_viewer.rt" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7TagjgDXt0a" role="3bR37C">
+          <node concept="3bR9La" id="7TagjgDXt0b" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:6ZoYoxDkpTC" resolve="com.mpsbasics.custom_views.rt" />
+          </node>
+        </node>
+        <node concept="398BVA" id="7TagjgDXt0c" role="3LF7KH">
+          <ref role="398BVh" node="1k6eCQnEQWe" resolve="fasten.symo.code" />
+          <node concept="2Ry0Ak" id="7TagjgDXt0d" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="7TagjgDXt0e" role="2Ry0An">
+              <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.views.lib" />
+              <node concept="2Ry0Ak" id="7TagjgDXt0f" role="2Ry0An">
+                <property role="2Ry0Am" value="com.symo.sysmlv2.baselan.views.lib.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="2G$12M" id="7he_lUumCVe" role="3989C9">
       <property role="TrG5h" value="com.mbeddr.formal.req" />
@@ -2248,6 +2343,11 @@
         <node concept="1SiIV0" id="1ppJrCAlPJf" role="3bR37C">
           <node concept="3bR9La" id="1ppJrCAlPJg" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZi3" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZi4" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>
@@ -4917,6 +5017,16 @@
             <ref role="3bR37D" to="k3fp:2u7UHDCnRuK" resolve="com.mpsbasics.editor.utils" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7RrqZng" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZnh" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZnt" role="3bR37C">
+          <node concept="1Busua" id="1rVG7RrqZnu" role="1SiIV1">
+            <ref role="1Busuk" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="42jqVeFkUub" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -6328,6 +6438,11 @@
         <node concept="1SiIV0" id="2dsc7GnBXb" role="3bR37C">
           <node concept="3bR9La" id="2dsc7GnBXc" role="1SiIV1">
             <ref role="3bR37D" to="k3fp:4lJSf3LkfPw" resolve="com.mpsbasics.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZqj" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZqk" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>
@@ -8797,6 +8912,11 @@
             <ref role="3bR37D" to="90a9:4be$WTb1CbJ" resolve="de.itemis.mps.editor.diagram" />
           </node>
         </node>
+        <node concept="1SiIV0" id="1rVG7RrqZx1" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZx2" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="5uFV_KLFgnB" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -9043,6 +9163,11 @@
         <node concept="1SiIV0" id="5U_9MCNdVJ7" role="3bR37C">
           <node concept="3bR9La" id="5U_9MCNdVJ8" role="1SiIV1">
             <ref role="3bR37D" to="k3fp:2u7UHDCnPLY" resolve="com.mpsbasics.project.utils" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1rVG7RrqZxp" role="3bR37C">
+          <node concept="3bR9La" id="1rVG7RrqZxq" role="1SiIV1">
+            <ref role="3bR37D" to="k3fp:1rVG7RrkdXE" resolve="com.mpsbasics.structure_view" />
           </node>
         </node>
       </node>

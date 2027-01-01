@@ -66,6 +66,7 @@
     <module reference="ab56bf34-b9de-44be-bf0c-7b5847766e98(com.mbeddr.formal.safety.gsn.modularization.claim_points)" version="0" />
     <module reference="fb9af7fb-3816-4066-99c4-a12adf147a7b(com.mbeddr.formal.safety.gsn.operational.ocp)" version="0" />
     <module reference="792be022-0a7a-4b28-bfd8-b1b2d347b772(com.mpsbasics.core)" version="0" />
+    <module reference="29be07f4-8483-43fb-b3ca-4d80d3b01f84(com.mpsbasics.structure_view)" version="0" />
     <module reference="e4b230e7-8e1a-4a05-8148-8713530572c1(com.mpsbasics.words.generic)" version="0" />
     <module reference="848ef45d-e560-4e35-853c-f35a64cc135c(de.itemis.mps.editor.celllayout.runtime)" version="0" />
     <module reference="24c96a96-b7a1-4f30-82da-0f8e279a2661(de.itemis.mps.editor.celllayout.styles)" version="0" />

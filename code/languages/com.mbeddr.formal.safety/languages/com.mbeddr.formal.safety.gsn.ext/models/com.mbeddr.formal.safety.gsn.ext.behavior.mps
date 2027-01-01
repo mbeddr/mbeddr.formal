@@ -13,6 +13,7 @@
     <import index="tbr6" ref="r:6a005c26-87c0-43c4-8cf3-49ffba1099df(de.slisson.mps.richtext.behavior)" />
     <import index="w873" ref="r:0de03bcd-6ad8-423c-b85e-ae3dd18ed2b3(com.mbeddr.formal.base.behavior)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
+    <import index="q45o" ref="r:0afdd509-476d-43c4-9fa1-c1af7da5a4ee(com.mpsbasics.structure_view.behavior)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -209,7 +210,7 @@
     </node>
     <node concept="13i0hz" id="84ljAGF2Za" role="13h7CS">
       <property role="TrG5h" value="subStructure" />
-      <ref role="13i0hy" to="w873:4_dTlOOCDAW" resolve="subStructure" />
+      <ref role="13i0hy" to="q45o:1rVG7RqNeAF" resolve="subStructure" />
       <node concept="3Tm1VV" id="84ljAGF2Zb" role="1B3o_S" />
       <node concept="3clFbS" id="84ljAGF2Zf" role="3clF47">
         <node concept="3clFbF" id="84ljAGDLyh" role="3cqZAp">
@@ -233,9 +234,9 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="84ljAGF2Zg" role="3clF45">
-        <node concept="3Tqbb2" id="84ljAGF2Zh" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:h0TrEE$" resolve="INamedConcept" />
+      <node concept="A3Dl8" id="1rVG7Rr7Bp3" role="3clF45">
+        <node concept="3Tqbb2" id="1rVG7Rr7Bp4" role="A3Ik2">
+          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
         </node>
       </node>
     </node>

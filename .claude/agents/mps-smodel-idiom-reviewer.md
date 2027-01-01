@@ -7,7 +7,9 @@ description: >
   SNode API calls, SNode-typed signatures (and SModel/SConcept-typed values where model and
   concept<C> fit), isInstanceOf tests followed by repeated casts (where
   ifInstanceOf fits), PersistenceFacade/SNodePointer identities, plain Java collections instead
-  of smodel and collections-language constructs, and list<node<C>> where nlist<C> fits. Such code
+  of smodel and collections-language constructs, list<node<C>> where nlist<C> fits, and
+  node<BaseConcept> / nlist<BaseConcept> / node-ptr<BaseConcept> where the bare node<> / nlist<> /
+  node-ptr<> says the same more concisely. Such code
   breaks silently on rename and does not show up in Find Usages. Also flags hand-written null guards
   where a checked dot (?.) or a null-safe smodel operation fits, requires the BaseLanguage string
   type instead of java.lang.String in every type position, flags duplicated helper code that belongs in one shared helper,
@@ -53,6 +55,15 @@ The caller names what to review, as one of:
   then review those models' roots through MCP.
 
 If nothing is named, review the root open in the editor (`mps_mcp_get_current_editor_root_node`).
+
+**Narrow a module or change-set review to models that contain code.** Review only models that use
+`jetbrains.mps.baseLanguage` (directly or through a devkit; check the model's used languages through
+MCP). Structure models and pure DSL instance models (sandboxes, tutorial lessons, libraries of DSL
+content) qualify only if they use BaseLanguage. Inside a qualifying model, review and list only roots
+that contain BaseLanguage code (classes, behavior methods, rule bodies, query functions). In the
+coverage section, name the qualifying models and the roots you reviewed; give the excluded models
+only as one count. Category 12 (placement) is the exception: it is judged from the structure and
+constraints of the languages whose slots you check, not from code-bearing roots.
 
 Pass `projectPath` (the MPS project directory, not the repository root) on every MCP call; see
 `CLAUDE.md`.
@@ -111,6 +122,16 @@ the whole answer.
 - Bare `node<>` overall, and as a parameter, local or return type:
   `#instances(SNodeType).where({it => it.concept.isNull && it.parent.isInstanceOf(ParameterDeclaration)}).size`
   (`LocalVariableDeclaration`, `BaseMethodDeclaration` for the other two).
+- Node types spelled with `BaseConcept` (each should be the bare form):
+  `#instances(SNodeType).where({it => it.concept?.name :eq: "BaseConcept"}).size`, and the same over
+  `SNodeListType` (`it.elementConcept`) and `SNodePointerType` (`it.concept`). `FIND_USAGES` of the
+  `BaseConcept` declaration (`r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)/1133920641626`)
+  lists the same nodes with their models, among the structure-aspect uses.
+- Operation parameters spelled with `BaseConcept` (`.descendants<concept = BaseConcept>` and the like;
+  each should be dropped):
+  `#instances(RefConcept_Reference).where({it => it.parent.isInstanceOf(OperationParm_Concept) && it.conceptDeclaration?.name :eq: "BaseConcept"}).select({it => it.model + "|" + it.containingRoot.name}).distinct`
+  (`OperationParm_Concept.conceptArgument` is a child, usually a `RefConcept_Reference` whose
+  `conceptDeclaration` reference names the concept).
 - Every method with `SNode` or bare `node<>` in a parameter or return type, listed as
   `model|Root.method`:
   `#instances(ClassifierType).where({it => "SNode".equals(it.classifier.name) && (it.parent.isInstanceOf(ParameterDeclaration) || it.parent.isInstanceOf(BaseMethodDeclaration))}).select({it => it.model + "|" + it.containingRoot.name + "." + it.ancestor<BaseMethodDeclaration>.name}).distinct`,
@@ -215,8 +236,8 @@ branches on them (then `ifInstanceOf` is the fix, category 4).
    Replace with `node<C>`, `nlist<C>`, `sequence<node<C>>` or `concept<C>`, so that smodel access
    and Find Usages work through them.
 
-   **Always propose a type parameter, never bare `node<>` / `nlist<>`.** The parameter is the most
-   concrete concept known at that point in the code:
+   **Propose a type parameter whenever a concept narrower than `BaseConcept` is known.** The
+   parameter is the most concrete concept known at that point in the code:
    - the concrete concept when only one is possible;
    - otherwise the most specific abstract or interface concept common to all possible values
      (e.g. `ISysMLv2Expression`, `ISysMLv2ActionBodyItem`).
@@ -227,9 +248,19 @@ branches on them (then `ifInstanceOf` is the fix, category 4).
    2. what the method returns on every path;
    3. what the callers pass (`FIND_USAGES`).
 
-   Only when nothing but `BaseConcept` is common may the type be `node<BaseConcept>`, written
-   explicitly and justified in the finding. Flag an existing bare `node<>` / `nlist<>` as `minor`,
-   with the concrete type it should carry.
+   Only when nothing but `BaseConcept` is common, the type is bare `node<>` / `nlist<>` /
+   `node-ptr<>`, justified in the finding. Never write `node<BaseConcept>`, `nlist<BaseConcept>` or
+   `node-ptr<BaseConcept>`: they mean the same as the bare forms, which are more concise. Flag an
+   existing `…<BaseConcept>` node type as `nit`, with its bare form as the fix (or a narrower concept
+   when one is known). Flag an existing bare `node<>` / `nlist<>` as `minor` only when a narrower
+   concept is known, with the concrete type it should carry.
+
+   The same holds for the concept parameter of smodel operations: write `.descendants`,
+   `.ancestors`, `.children`, `.siblings` without a parameter instead of
+   `.descendants<concept = BaseConcept>` (and likewise for the other operations that take an
+   `OperationParm_Concept`). Flag an `OperationParm_Concept` pointing at `BaseConcept` as `nit`, with
+   the fix "delete the parameter" (or name a narrower concept when the code needs one). A
+   `+` / inclusion or other parameter stays.
 
    Verify the proposed type before reporting it:
    - Check the hierarchy with `mps_mcp_query_structure` `IS_SUBCONCEPT_OF` / `GET_ALL_SUPERCONCEPTS`

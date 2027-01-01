@@ -39,6 +39,7 @@ build.xml
 buildDistribution.xml
 /build-nusmv-languages.xml
 /build-fasten-distribution.xml
+/code/languages/com.mpsbasics/build/
 
 
 # ---------------------------------------
@@ -50,3 +51,7 @@ copilot.data.migration.agent.xml
 copilot.data.migration.ask.xml
 copilot.data.migration.ask2agent.xml
 copilot.data.migration.edit.xml
+
+# python bytecode
+__pycache__/
+*.pyc

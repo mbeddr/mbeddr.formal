@@ -3,11 +3,27 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports>
     <import index="l681" ref="r:ade8f600-3811-4521-b098-3e43daba5da3(com.symo.sysmlv2.baselan.system_model_library)" />
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
   </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="6353433212885159921" name="com.symo.sysmlv2.baselan.structure.SysMLv2PlainActionDefinition" flags="ng" index="66U8D" />
       <concept id="6353433212885159927" name="com.symo.sysmlv2.baselan.structure.SysMLv2StateDefinition" flags="ng" index="66U8J" />
@@ -106,9 +122,31 @@
         <child id="4430087627523173912" name="content" index="3Z9vGx" />
       </concept>
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -116,7 +154,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="cHHaqNGnnE" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 11 - Timing and timeout behavior (about 30 minutes)&#10;&#10;Goal: give a drone behavior a waiting limit and distinguish elapsed time from a scheduled time instant.&#10;&#10;Before you start: A3 quantities and units, D4 action ordering, D6 states, D7 transition triggers, D8 command/response exchanges and D10 structured loops. This model repeats its small definitions and can be read independently of the earlier model files.&#10;&#10;You will learn:&#10;- accept after waits for a duration measured from activation of its time trigger&#10;- accept at waits for a supplied time instant on the accepting context's clock&#10;- DurationValue and TimeInstantValue express different engineering meanings&#10;- acknowledgement and timeout transitions compete to leave one waiting state&#10;- a timeout bounds one wait; a retry budget limits how often that wait is attempted&#10;&#10;Time box: 3 minutes for the problem, 12 minutes for the worked models, 10 minutes for the required exercise and 5 minutes to compare the traces and explain your answer. All three worked roots and the exercise are required.&#10;&#10;Roots in this model:&#10;_020_wait_for_a_duration - let the drone's rotors settle for a fixed duration&#10;_030_wait_until_a_time - start a survey check at a supplied mission time&#10;_040_receive_ack_or_timeout - bound the radio acknowledgement wait&#10;_050_exercise - add a deadline to the camera acknowledgement wait&#10;_060_exercise_solution - one solution and its manual traces&#10;&#10;The traces use one clock and assume the scheduled time is still in the future. Read and trace the behavior by hand; the tutorial does not execute a scheduler or communicate with a physical drone.&#10;&#10;Next lesson: Part E, assign functions to parts." />
+      <property role="1_pRss" value="Lesson 11 - Timing and timeout behavior (about 30 minutes)&#10;&#10;Goal: give a drone behavior a waiting limit and distinguish elapsed time from a scheduled time instant.&#10;&#10;Before you start: A3 quantities and units, D4 action ordering, D6 states, D7 transition triggers, D8 command/response exchanges and D10 structured loops. This model repeats its small definitions and can be read independently of the earlier model files.&#10;&#10;You will learn:&#10;- accept after waits for a duration measured from activation of its time trigger&#10;- accept at waits for a supplied time instant on the accepting context's clock&#10;- DurationValue and TimeInstantValue express different engineering meanings&#10;- acknowledgement and timeout transitions compete to leave one waiting state&#10;- a timeout bounds one wait; a retry budget limits how often that wait is attempted&#10;&#10;Time box: 3 minutes for the problem, 12 minutes for the worked models, 10 minutes for the required exercise and 5 minutes to compare the traces and explain your answer. All three worked roots and the exercise are required.&#10;&#10;Roots in this model:&#10;_020_wait_for_a_duration - let the drone's rotors settle for a fixed duration&#10;_030_wait_until_a_time - start a survey check at a supplied mission time&#10;_040_receive_ack_or_timeout - bound the radio acknowledgement wait&#10;_045_view_radio_acknowledgement_deadline - state transition view of the deadline&#10;_050_exercise - add a deadline to the camera acknowledgement wait&#10;_060_exercise_solution - one solution and its manual traces&#10;&#10;The traces use one clock and assume the scheduled time is still in the future. Read and trace the behavior by hand; the tutorial does not execute a scheduler or communicate with a physical drone.&#10;&#10;Next lesson: Part E, assign functions to parts." />
     </node>
   </node>
   <node concept="2h0jOr" id="cHHaqNGnnF">
@@ -835,6 +873,198 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjlo">
+    <property role="TrG5h" value="_045_view_radio_acknowledgement_deadline" />
+    <ref role="6BkB6" to="ilfp:4bF5GcRmE$T" resolve="State Transition View" />
+    <node concept="6BkBb" id="3a1oTJwfjlp" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcRmE$U" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjlq" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjlr" role="2tJFKM">
+          <ref role="2aWVGs" node="cHHaqNGnpD" resolve="_040_receive_ack_or_timeout" />
+          <node concept="ZC_QK" id="3a1oTJwfjls" role="2aWVGa">
+            <ref role="2aWVGs" node="cHHaqNGnpE" resolve="RadioAcknowledgementDeadline" />
+            <node concept="ZC_QK" id="3a1oTJwfjlt" role="2aWVGa">
+              <ref role="2aWVGs" node="cHHaqNGnpN" resolve="WaitForRadioAcknowledgement" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJzzU8_" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJzzU8A" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzzU8C" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8D" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8E" role="1PaTwD">
+          <property role="3oM_SC" value="state" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8F" role="1PaTwD">
+          <property role="3oM_SC" value="def" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8G" role="1PaTwD">
+          <property role="3oM_SC" value="WaitForRadioAcknowledgement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8H" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8I" role="1PaTwD">
+          <property role="3oM_SC" value="_040_receive_ack_or_timeout:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8J" role="1PaTwD">
+          <property role="3oM_SC" value="waiting," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8K" role="1PaTwD">
+          <property role="3oM_SC" value="acknowledged" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8L" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8M" role="1PaTwD">
+          <property role="3oM_SC" value="timedOut." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJzzU8N" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJzzU8P" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8Q" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8R" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8S" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8T" role="1PaTwD">
+          <property role="3oM_SC" value="transitions" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8U" role="1PaTwD">
+          <property role="3oM_SC" value="out" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8V" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8W" role="1PaTwD">
+          <property role="3oM_SC" value="waiting:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8X" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8Y" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU8Z" role="1PaTwD">
+          <property role="3oM_SC" value="labelled" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU90" role="1PaTwD">
+          <property role="3oM_SC" value="reply" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU91" role="1PaTwD">
+          <property role="3oM_SC" value=":" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU92" role="1PaTwD">
+          <property role="3oM_SC" value="RadioAcknowledgement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU93" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU94" role="1PaTwD">
+          <property role="3oM_SC" value="taken" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU95" role="1PaTwD">
+          <property role="3oM_SC" value="when" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU96" role="1PaTwD">
+          <property role="3oM_SC" value="an" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU97" role="1PaTwD">
+          <property role="3oM_SC" value="acknowledgement" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU98" role="1PaTwD">
+          <property role="3oM_SC" value="arrives," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU99" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9a" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9b" role="1PaTwD">
+          <property role="3oM_SC" value="labelled" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9c" role="1PaTwD">
+          <property role="3oM_SC" value="after" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9d" role="1PaTwD">
+          <property role="3oM_SC" value="acknowledgementLimit" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9e" role="1PaTwD">
+          <property role="3oM_SC" value="when" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9f" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9g" role="1PaTwD">
+          <property role="3oM_SC" value="time" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9h" role="1PaTwD">
+          <property role="3oM_SC" value="runs" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9i" role="1PaTwD">
+          <property role="3oM_SC" value="out" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9j" role="1PaTwD">
+          <property role="3oM_SC" value="first." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9k" role="1PaTwD">
+          <property role="3oM_SC" value="Their" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9l" role="1PaTwD">
+          <property role="3oM_SC" value="names," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9m" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9n" role="1PaTwD">
+          <property role="3oM_SC" value="port" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9o" role="1PaTwD">
+          <property role="3oM_SC" value="responseIn" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9p" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9q" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9r" role="1PaTwD">
+          <property role="3oM_SC" value="limit" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9s" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9t" role="1PaTwD">
+          <property role="3oM_SC" value="2" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9u" role="1PaTwD">
+          <property role="3oM_SC" value="s" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9v" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9w" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJzzU9x" role="1PaTwD">
+          <property role="3oM_SC" value="_040_receive_ack_or_timeout." />
         </node>
       </node>
     </node>

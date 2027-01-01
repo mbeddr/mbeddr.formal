@@ -3,9 +3,26 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
-  <imports />
+  <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
+  </imports>
   <registry>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="7270937308072120589" name="com.symo.sysmlv2.baselan.structure.SysMLv2ObjectiveUsage" flags="ng" index="38pZS" />
       <concept id="7270937308072120588" name="com.symo.sysmlv2.baselan.structure.SysMLv2ActorUsage" flags="ng" index="38pZT" />
@@ -65,9 +82,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -75,7 +114,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="7TWXuyi9eYI" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 2 - What the system is used for: use cases (about 30 minutes)&#10;Goal: say what the delivery system is for, from the point of view of the people and systems around it, before saying how it works inside.&#10;You will learn:&#10;- a use case def: one goal that actors reach with the system, written once and reused&#10;- subject, actor and objective in a use case: the system it is about, who takes part, and what counts as reaching the goal&#10;- include: a step shared by several use cases is written once, as its own use case, and included where it is needed&#10;- use cases in the context: inside the context, a use case usage says which parts of the context play the subject and the actors&#10;Roots in this model:&#10;_020_context_recap - the system and the external parts from Lesson 1, shortened&#10;_030_use_cases - two use case defs with subject, actors and objective&#10;_040_include - a flight approval step, written once and included by two use cases&#10;_050_use_cases_in_context - the context, with the parts that play the roles of the use cases&#10;_060_exercise - your turn: use cases of the inspection service&#10;_070_exercise_solution - one possible solution&#10;Next lesson: describe the mission as actions." />
+      <property role="1_pRss" value="Lesson 2 - What the system is used for: use cases (about 30 minutes)&#10;Goal: say what the delivery system is for, from the point of view of the people and systems around it, before saying how it works inside.&#10;You will learn:&#10;- a use case def: one goal that actors reach with the system, written once and reused&#10;- subject, actor and objective in a use case: the system it is about, who takes part, and what counts as reaching the goal&#10;- include: a step shared by several use cases is written once, as its own use case, and included where it is needed&#10;- use cases in the context: inside the context, a use case usage says which parts of the context play the subject and the actors&#10;Roots in this model:&#10;_020_context_recap - the system and the external parts from Lesson 1, shortened&#10;_030_use_cases - two use case defs with subject, actors and objective&#10;_040_include - a flight approval step, written once and included by two use cases&#10;_045_view_shared_use_cases - use case view of the shared step&#10;_050_use_cases_in_context - the context, with the parts that play the roles of the use cases&#10;_055_view_operational_use_cases - use case view of the delivery context&#10;_060_exercise - your turn: use cases of the inspection service&#10;_070_exercise_solution - one possible solution&#10;Next lesson: describe the mission as actions." />
     </node>
   </node>
   <node concept="2h0jOr" id="7TWXuyi9eYJ">
@@ -953,6 +992,312 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjjE">
+    <property role="TrG5h" value="_045_view_shared_use_cases" />
+    <ref role="6BkB6" to="ilfp:39$mPNRiL$M" resolve="Use Case View" />
+    <node concept="6BkBb" id="3a1oTJwfjjF" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNRiL$N" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjjG" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjjH" role="2tJFKM">
+          <ref role="2aWVGs" node="7TWXuyi9eZj" resolve="_040_include" />
+          <node concept="ZC_QK" id="3a1oTJwfjjI" role="2aWVGa">
+            <ref role="2aWVGs" node="7TWXuyi9eZk" resolve="SharedSteps" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJyaKrW" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJyaKrX" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyaKrZ" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs0" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs1" role="1PaTwD">
+          <property role="3oM_SC" value="use" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs2" role="1PaTwD">
+          <property role="3oM_SC" value="cases" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs3" role="1PaTwD">
+          <property role="3oM_SC" value="DeliverParcel," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs4" role="1PaTwD">
+          <property role="3oM_SC" value="ReturnParcel" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs5" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs6" role="1PaTwD">
+          <property role="3oM_SC" value="ApproveFlight" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs7" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs8" role="1PaTwD">
+          <property role="3oM_SC" value="_040_include" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKs9" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsa" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsb" role="1PaTwD">
+          <property role="3oM_SC" value="subject" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsc" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsd" role="1PaTwD">
+          <property role="3oM_SC" value="actors." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJyaKse" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJyaKsg" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsh" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsi" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsj" role="1PaTwD">
+          <property role="3oM_SC" value="include" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsk" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsl" role="1PaTwD">
+          <property role="3oM_SC" value="DeliverParcel" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsm" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsn" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKso" role="1PaTwD">
+          <property role="3oM_SC" value="ReturnParcel" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsp" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsq" role="1PaTwD">
+          <property role="3oM_SC" value="ApproveFlight:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsr" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKss" role="1PaTwD">
+          <property role="3oM_SC" value="shared" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKst" role="1PaTwD">
+          <property role="3oM_SC" value="step" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsu" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsv" role="1PaTwD">
+          <property role="3oM_SC" value="written" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsw" role="1PaTwD">
+          <property role="3oM_SC" value="once" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsx" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsy" role="1PaTwD">
+          <property role="3oM_SC" value="used" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJyaKsz" role="1PaTwD">
+          <property role="3oM_SC" value="twice." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjjJ">
+    <property role="TrG5h" value="_055_view_operational_use_cases" />
+    <ref role="6BkB6" to="ilfp:39$mPNRiL$M" resolve="Use Case View" />
+    <node concept="6BkBb" id="3a1oTJwfjjK" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:39$mPNRiL$N" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjjL" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjjM" role="2tJFKM">
+          <ref role="2aWVGs" node="7TWXuyi9f02" resolve="_050_use_cases_in_context" />
+          <node concept="ZC_QK" id="3a1oTJwfjjN" role="2aWVGa">
+            <ref role="2aWVGs" node="7TWXuyi9f03" resolve="DeliveryOperations" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJz_HYa" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJz_HYb" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz_HYd" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYe" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYf" role="1PaTwD">
+          <property role="3oM_SC" value="use" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYg" role="1PaTwD">
+          <property role="3oM_SC" value="cases" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYh" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYi" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYj" role="1PaTwD">
+          <property role="3oM_SC" value="DeliveryContext" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYk" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYl" role="1PaTwD">
+          <property role="3oM_SC" value="_050_use_cases_in_context:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYm" role="1PaTwD">
+          <property role="3oM_SC" value="deliver," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYn" role="1PaTwD">
+          <property role="3oM_SC" value="returnParcel," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYo" role="1PaTwD">
+          <property role="3oM_SC" value="track" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYp" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYq" role="1PaTwD">
+          <property role="3oM_SC" value="supervise," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYr" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYs" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYt" role="1PaTwD">
+          <property role="3oM_SC" value="subject" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYu" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYv" role="1PaTwD">
+          <property role="3oM_SC" value="actors." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJz_HYw" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz_HYy" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYz" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HY$" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HY_" role="1PaTwD">
+          <property role="3oM_SC" value="subject" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYA" role="1PaTwD">
+          <property role="3oM_SC" value="system" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYB" role="1PaTwD">
+          <property role="3oM_SC" value=":" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYC" role="1PaTwD">
+          <property role="3oM_SC" value="DeliverySystem," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYD" role="1PaTwD">
+          <property role="3oM_SC" value="shared" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYE" role="1PaTwD">
+          <property role="3oM_SC" value="by" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYF" role="1PaTwD">
+          <property role="3oM_SC" value="all" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYG" role="1PaTwD">
+          <property role="3oM_SC" value="four," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYH" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYI" role="1PaTwD">
+          <property role="3oM_SC" value="actors" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYJ" role="1PaTwD">
+          <property role="3oM_SC" value="at" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYK" role="1PaTwD">
+          <property role="3oM_SC" value="each" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYL" role="1PaTwD">
+          <property role="3oM_SC" value="use" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYM" role="1PaTwD">
+          <property role="3oM_SC" value="case," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYN" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYO" role="1PaTwD">
+          <property role="3oM_SC" value="approve" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYP" role="1PaTwD">
+          <property role="3oM_SC" value=":" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYQ" role="1PaTwD">
+          <property role="3oM_SC" value="ApproveFlight," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYR" role="1PaTwD">
+          <property role="3oM_SC" value="included" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYS" role="1PaTwD">
+          <property role="3oM_SC" value="twice." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYT" role="1PaTwD">
+          <property role="3oM_SC" value="Which" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYU" role="1PaTwD">
+          <property role="3oM_SC" value="part" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYV" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYW" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYX" role="1PaTwD">
+          <property role="3oM_SC" value="context" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYY" role="1PaTwD">
+          <property role="3oM_SC" value="plays" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HYZ" role="1PaTwD">
+          <property role="3oM_SC" value="each" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HZ0" role="1PaTwD">
+          <property role="3oM_SC" value="actor" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HZ1" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HZ2" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz_HZ3" role="1PaTwD">
+          <property role="3oM_SC" value="_050_use_cases_in_context." />
         </node>
       </node>
     </node>

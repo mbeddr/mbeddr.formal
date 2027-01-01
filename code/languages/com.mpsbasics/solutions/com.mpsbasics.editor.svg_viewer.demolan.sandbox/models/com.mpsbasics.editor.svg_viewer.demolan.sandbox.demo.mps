@@ -24,6 +24,22 @@
       </concept>
     </language>
     <language id="1d5b3929-98e5-452c-837b-51a176dab9f8" name="com.mpsbasics.editor.svg_viewer.demolan">
+      <concept id="3631127654461803870" name="com.mpsbasics.editor.svg_viewer.demolan.structure.Package" flags="ng" index="38bPo2">
+        <property id="3631127654461803878" name="external" index="38bPoU" />
+        <child id="3631127654461803879" name="members" index="38bPoV" />
+      </concept>
+      <concept id="3631127654461803871" name="com.mpsbasics.editor.svg_viewer.demolan.structure.PackageElement" flags="ng" index="38bPo3" />
+      <concept id="3631127654461803867" name="com.mpsbasics.editor.svg_viewer.demolan.structure.PackageDiagram" flags="ng" index="38bPo7">
+        <child id="3631127654461803874" name="members" index="38bPoY" />
+        <child id="3631127654461803875" name="dependencies" index="38bPoZ" />
+      </concept>
+      <concept id="3631127654461803872" name="com.mpsbasics.editor.svg_viewer.demolan.structure.PackageNote" flags="ng" index="38bPoW">
+        <property id="3631127654461803880" name="text" index="38bPoO" />
+      </concept>
+      <concept id="3631127654461803873" name="com.mpsbasics.editor.svg_viewer.demolan.structure.PackageDependency" flags="ng" index="38bPoX">
+        <reference id="3631127654461803881" name="source" index="38bPoP" />
+        <reference id="3631127654461803882" name="target" index="38bPoQ" />
+      </concept>
       <concept id="8907189550535448465" name="com.mpsbasics.editor.svg_viewer.demolan.structure.Goal" flags="ng" index="1982o_" />
       <concept id="8907189550535443600" name="com.mpsbasics.editor.svg_viewer.demolan.structure.GoalStructure" flags="ng" index="1983k$">
         <child id="8907189550535447330" name="entities" index="1982am" />
@@ -10793,6 +10809,64 @@
   <node concept="1H_PNx" id="5qYffcVhd4r">
     <property role="TrG5h" value="Demo_ModelsOfProjectTreeMap" />
     <property role="1EFiAC" value="true" />
+  </node>
+  <node concept="38bPo7" id="39$mPNUkbIt">
+    <property role="TrG5h" value="Demo_PackageDiagram" />
+    <node concept="38bPo2" id="39$mPNUkbIu" role="38bPoY">
+      <property role="TrG5h" value="app" />
+      <node concept="38bPo3" id="39$mPNUkbIv" role="38bPoV">
+        <property role="TrG5h" value="Main" />
+      </node>
+      <node concept="38bPo3" id="39$mPNUkbIw" role="38bPoV">
+        <property role="TrG5h" value="CommandLine" />
+      </node>
+      <node concept="38bPoW" id="39$mPNUkbIx" role="38bPoV">
+        <property role="38bPoO" value="entry points only" />
+      </node>
+    </node>
+    <node concept="38bPo2" id="39$mPNUkbIy" role="38bPoY">
+      <property role="TrG5h" value="domain" />
+      <node concept="38bPo2" id="39$mPNUkbIz" role="38bPoV">
+        <property role="TrG5h" value="model" />
+        <node concept="38bPo3" id="39$mPNUkbI$" role="38bPoV">
+          <property role="TrG5h" value="Order" />
+        </node>
+        <node concept="38bPo3" id="39$mPNUkbI_" role="38bPoV">
+          <property role="TrG5h" value="Customer" />
+        </node>
+      </node>
+      <node concept="38bPo2" id="39$mPNUkbIA" role="38bPoV">
+        <property role="TrG5h" value="services" />
+        <node concept="38bPo3" id="39$mPNUkbIB" role="38bPoV">
+          <property role="TrG5h" value="Billing" />
+        </node>
+        <node concept="38bPo3" id="39$mPNUkbIC" role="38bPoV">
+          <property role="TrG5h" value="Shipping" />
+        </node>
+      </node>
+    </node>
+    <node concept="38bPo2" id="39$mPNUkbID" role="38bPoY">
+      <property role="TrG5h" value="logging" />
+      <property role="38bPoU" value="true" />
+      <node concept="38bPo3" id="39$mPNUkbIE" role="38bPoV">
+        <property role="TrG5h" value="Logger" />
+      </node>
+    </node>
+    <node concept="38bPoW" id="39$mPNUkbIF" role="38bPoY">
+      <property role="38bPoO" value="dashed = external package" />
+    </node>
+    <node concept="38bPoX" id="39$mPNUkbIG" role="38bPoZ">
+      <ref role="38bPoP" node="39$mPNUkbIu" />
+      <ref role="38bPoQ" node="39$mPNUkbIy" />
+    </node>
+    <node concept="38bPoX" id="39$mPNUkbIH" role="38bPoZ">
+      <ref role="38bPoP" node="39$mPNUkbIA" />
+      <ref role="38bPoQ" node="39$mPNUkbIz" />
+    </node>
+    <node concept="38bPoX" id="39$mPNUkbII" role="38bPoZ">
+      <ref role="38bPoP" node="39$mPNUkbIy" />
+      <ref role="38bPoQ" node="39$mPNUkbID" />
+    </node>
   </node>
 </model>
 

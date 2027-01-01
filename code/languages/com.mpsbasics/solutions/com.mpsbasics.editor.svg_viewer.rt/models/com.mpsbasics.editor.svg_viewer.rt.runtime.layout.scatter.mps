@@ -3,11 +3,13 @@
   <persistence version="9" />
   <languages>
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
   </languages>
   <imports>
     <import index="s6nb" ref="r:f80142d0-1750-489d-858a-e9fd8b656217(com.mpsbasics.editor.svg_viewer.rt.runtime)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
+    <import index="z60i" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt(JDK/)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -20,7 +22,6 @@
       </concept>
       <concept id="1153417849900" name="jetbrains.mps.baseLanguage.structure.GreaterThanOrEqualsExpression" flags="nn" index="2d3UOw" />
       <concept id="1215695189714" name="jetbrains.mps.baseLanguage.structure.PlusAssignmentExpression" flags="nn" index="d57v9" />
-      <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
       <concept id="1239714755177" name="jetbrains.mps.baseLanguage.structure.AbstractUnaryNumberOperation" flags="nn" index="2$Kvd9">
         <child id="1239714902950" name="expression" index="2$L3a6" />
       </concept>
@@ -60,15 +61,13 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
-        <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
-      </concept>
       <concept id="1092119917967" name="jetbrains.mps.baseLanguage.structure.MulExpression" flags="nn" index="17qRlL" />
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
       <concept id="1068498886292" name="jetbrains.mps.baseLanguage.structure.ParameterDeclaration" flags="ir" index="37vLTG" />
       <concept id="1068498886294" name="jetbrains.mps.baseLanguage.structure.AssignmentExpression" flags="nn" index="37vLTI" />
+      <concept id="1225271177708" name="jetbrains.mps.baseLanguage.structure.StringType" flags="in" index="17QB3L" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
@@ -115,21 +114,18 @@
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
-      <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk">
-        <child id="1212687122400" name="typeParameter" index="1pMfVU" />
-      </concept>
       <concept id="1107461130800" name="jetbrains.mps.baseLanguage.structure.Classifier" flags="ng" index="3pOWGL">
         <child id="5375687026011219971" name="member" index="jymVt" unordered="true" />
       </concept>
       <concept id="7812454656619025412" name="jetbrains.mps.baseLanguage.structure.LocalMethodCall" flags="nn" index="1rXfSq" />
       <concept id="1107535904670" name="jetbrains.mps.baseLanguage.structure.ClassifierType" flags="in" index="3uibUv">
         <reference id="1107535924139" name="classifier" index="3uigEE" />
-        <child id="1109201940907" name="parameter" index="11_B2D" />
       </concept>
       <concept id="1081773326031" name="jetbrains.mps.baseLanguage.structure.BinaryOperation" flags="nn" index="3uHJSO">
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
+      <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
       <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
@@ -155,22 +151,37 @@
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
+    <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
+      <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
+        <child id="540871147943773366" name="argument" index="25WWJ7" />
+      </concept>
+      <concept id="1151688443754" name="jetbrains.mps.baseLanguage.collections.structure.ListType" flags="in" index="_YKpA">
+        <child id="1151688676805" name="elementType" index="_ZDj9" />
+      </concept>
+      <concept id="1237721394592" name="jetbrains.mps.baseLanguage.collections.structure.AbstractContainerCreator" flags="nn" index="HWqM0">
+        <child id="1237721435807" name="elementType" index="HW$YZ" />
+      </concept>
+      <concept id="1160600644654" name="jetbrains.mps.baseLanguage.collections.structure.ListCreatorWithInit" flags="nn" index="Tc6Ow" />
+      <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
+      <concept id="1197683403723" name="jetbrains.mps.baseLanguage.collections.structure.MapType" flags="in" index="3rvAFt">
+        <child id="1197683466920" name="keyType" index="3rvQeY" />
+        <child id="1197683475734" name="valueType" index="3rvSg0" />
+      </concept>
+      <concept id="1197686869805" name="jetbrains.mps.baseLanguage.collections.structure.HashMapCreator" flags="nn" index="3rGOSV">
+        <child id="1197687026896" name="keyType" index="3rHrn6" />
+        <child id="1197687035757" name="valueType" index="3rHtpV" />
+      </concept>
+      <concept id="1197932370469" name="jetbrains.mps.baseLanguage.collections.structure.MapElement" flags="nn" index="3EllGN">
+        <child id="1197932505799" name="map" index="3ElQJh" />
+        <child id="1197932525128" name="key" index="3ElVtu" />
+      </concept>
+    </language>
   </registry>
   <node concept="312cEu" id="5qYffcW0hYV">
     <property role="TrG5h" value="GraphLayoutScatter" />
     <node concept="3Tm1VV" id="5qYffcW0hYW" role="1B3o_S" />
     <node concept="3uibUv" id="5qYffcW0j_Q" role="1zkMxy">
       <ref role="3uigEE" to="s6nb:7IsGrgMWT2k" resolve="GraphLayoutBase" />
-    </node>
-    <node concept="312cEg" id="5qYffcW0pBd" role="jymVt">
-      <property role="TrG5h" value="canvasWidth" />
-      <node concept="10P55v" id="5qYffcW0pBf" role="1tU5fm" />
-      <node concept="1ZRNhn" id="5qYffcW0pBg" role="33vP2m">
-        <node concept="3cmrfG" id="5qYffcW0pBh" role="2$L3a6">
-          <property role="3cmrfH" value="1" />
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="5qYffcW0pBi" role="1B3o_S" />
     </node>
     <node concept="312cEg" id="5qYffcW0pBj" role="jymVt">
       <property role="TrG5h" value="moduleMaxWidth" />
@@ -243,34 +254,59 @@
         </node>
       </node>
       <node concept="3clFbS" id="5qYffcW0vt1" role="3clF47">
-        <node concept="3cpWs8" id="5qYffcW0vt3" role="3cqZAp">
-          <node concept="3cpWsn" id="5qYffcW0vt2" role="3cpWs9">
+        <node concept="3cpWs8" id="7NmygpmTiv3" role="3cqZAp">
+          <node concept="3cpWsn" id="7NmygpmTiv2" role="3cpWs9">
             <property role="TrG5h" value="canvasWidth" />
-            <node concept="10P55v" id="5qYffcW0vt4" role="1tU5fm" />
-            <node concept="3K4zz7" id="5qYffcW0vta" role="33vP2m">
-              <node concept="3eOSWO" id="5qYffcW0vt5" role="3K4Cdx">
-                <node concept="2OqwBi" id="5qYffcW0vx2" role="3uHU7B">
-                  <node concept="37vLTw" id="5qYffcW0vx1" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5qYffcW0vsZ" resolve="options" />
+            <node concept="10P55v" id="7NmygpmTiv4" role="1tU5fm" />
+            <node concept="1eOMI4" id="7NmygpmTivf" role="33vP2m">
+              <node concept="3K4zz7" id="7NmygpmTive" role="1eOMHV">
+                <node concept="1Wc70l" id="7NmygpmTiv5" role="3K4Cdx">
+                  <node concept="3y3z36" id="7NmygpmTiv6" role="3uHU7B">
+                    <node concept="2OqwBi" id="7NmygpmTivj" role="3uHU7B">
+                      <node concept="37vLTw" id="7NmygpmTivi" role="2Oq$k0">
+                        <ref role="3cqZAo" node="5qYffcW0vsX" resolve="graph" />
+                      </node>
+                      <node concept="2OwXpG" id="7NmygpmTivk" role="2OqNvi">
+                        <ref role="2Oxat5" to="s6nb:7NmygpmS6ud" resolve="canvasSize" />
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="7NmygpmTiv8" role="3uHU7w" />
                   </node>
-                  <node concept="2OwXpG" id="5qYffcW0vx3" role="2OqNvi">
-                    <ref role="2Oxat5" node="5qYffcW0pBd" resolve="canvasWidth" />
+                  <node concept="3eOSWO" id="7NmygpmTiv9" role="3uHU7w">
+                    <node concept="2OqwBi" id="7NmygpmTivq" role="3uHU7B">
+                      <node concept="2OqwBi" id="7NmygpmTivo" role="2Oq$k0">
+                        <node concept="37vLTw" id="7NmygpmTivn" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5qYffcW0vsX" resolve="graph" />
+                        </node>
+                        <node concept="2OwXpG" id="7NmygpmTivp" role="2OqNvi">
+                          <ref role="2Oxat5" to="s6nb:7NmygpmS6ud" resolve="canvasSize" />
+                        </node>
+                      </node>
+                      <node concept="2OwXpG" id="7NmygpmTivr" role="2OqNvi">
+                        <ref role="2Oxat5" to="z60i:~Dimension.width" resolve="width" />
+                      </node>
+                    </node>
+                    <node concept="3cmrfG" id="7NmygpmTivb" role="3uHU7w">
+                      <property role="3cmrfH" value="0" />
+                    </node>
                   </node>
                 </node>
-                <node concept="3cmrfG" id="5qYffcW0vt7" role="3uHU7w">
-                  <property role="3cmrfH" value="0" />
+                <node concept="2OqwBi" id="7NmygpmTivx" role="3K4E3e">
+                  <node concept="2OqwBi" id="7NmygpmTivv" role="2Oq$k0">
+                    <node concept="37vLTw" id="7NmygpmTivu" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5qYffcW0vsX" resolve="graph" />
+                    </node>
+                    <node concept="2OwXpG" id="7NmygpmTivw" role="2OqNvi">
+                      <ref role="2Oxat5" to="s6nb:7NmygpmS6ud" resolve="canvasSize" />
+                    </node>
+                  </node>
+                  <node concept="2OwXpG" id="7NmygpmTivy" role="2OqNvi">
+                    <ref role="2Oxat5" to="z60i:~Dimension.width" resolve="width" />
+                  </node>
                 </node>
-              </node>
-              <node concept="2OqwBi" id="5qYffcW0vx7" role="3K4E3e">
-                <node concept="37vLTw" id="5qYffcW0vx6" role="2Oq$k0">
-                  <ref role="3cqZAo" node="5qYffcW0vsZ" resolve="options" />
+                <node concept="3cmrfG" id="7NmygpmTivd" role="3K4GZi">
+                  <property role="3cmrfH" value="1400" />
                 </node>
-                <node concept="2OwXpG" id="5qYffcW0vx8" role="2OqNvi">
-                  <ref role="2Oxat5" node="5qYffcW0pBd" resolve="canvasWidth" />
-                </node>
-              </node>
-              <node concept="3cmrfG" id="5qYffcW0vt9" role="3K4GZi">
-                <property role="3cmrfH" value="1400" />
               </node>
             </node>
           </node>
@@ -342,28 +378,19 @@
         <node concept="3cpWs8" id="5qYffcW0vtu" role="3cqZAp">
           <node concept="3cpWsn" id="5qYffcW0vtt" role="3cpWs9">
             <property role="TrG5h" value="childrenByParent" />
-            <node concept="3uibUv" id="5qYffcW0vtv" role="1tU5fm">
-              <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-              <node concept="3uibUv" id="5qYffcW0vtw" role="11_B2D">
-                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-              </node>
-              <node concept="3uibUv" id="5qYffcW0vtx" role="11_B2D">
-                <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                <node concept="3uibUv" id="5qYffcW0vty" role="11_B2D">
+            <node concept="3rvAFt" id="7c_vF1ZVR4K" role="1tU5fm">
+              <node concept="17QB3L" id="7c_vF1ZVR4L" role="3rvQeY" />
+              <node concept="_YKpA" id="7c_vF1ZVR4M" role="3rvSg0">
+                <node concept="3uibUv" id="7c_vF1ZVR4N" role="_ZDj9">
                   <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                 </node>
               </node>
             </node>
-            <node concept="2ShNRf" id="5qYffcW0vxt" role="33vP2m">
-              <node concept="1pGfFk" id="5qYffcW0vxx" role="2ShVmc">
-                <property role="373rjd" value="true" />
-                <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
-                <node concept="3uibUv" id="5qYffcW0vxy" role="1pMfVU">
-                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-                </node>
-                <node concept="3uibUv" id="5qYffcW0vxz" role="1pMfVU">
-                  <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                  <node concept="3uibUv" id="5qYffcW0vx$" role="11_B2D">
+            <node concept="2ShNRf" id="7c_vF1ZVR53" role="33vP2m">
+              <node concept="3rGOSV" id="7c_vF1ZVR54" role="2ShVmc">
+                <node concept="17QB3L" id="7c_vF1ZVR55" role="3rHrn6" />
+                <node concept="_YKpA" id="7c_vF1ZVR56" role="3rHtpV">
+                  <node concept="3uibUv" id="7c_vF1ZVR57" role="_ZDj9">
                     <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                   </node>
                 </node>
@@ -374,17 +401,14 @@
         <node concept="3cpWs8" id="5qYffcW0vtC" role="3cqZAp">
           <node concept="3cpWsn" id="5qYffcW0vtB" role="3cpWs9">
             <property role="TrG5h" value="topLevel" />
-            <node concept="3uibUv" id="5qYffcW0vtD" role="1tU5fm">
-              <ref role="3uigEE" to="33ny:~List" resolve="List" />
-              <node concept="3uibUv" id="5qYffcW0vtE" role="11_B2D">
+            <node concept="_YKpA" id="7TagjgFv6kP" role="1tU5fm">
+              <node concept="3uibUv" id="7TagjgFv6kQ" role="_ZDj9">
                 <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
               </node>
             </node>
             <node concept="2ShNRf" id="5qYffcW0vx_" role="33vP2m">
-              <node concept="1pGfFk" id="5qYffcW0vxE" role="2ShVmc">
-                <property role="373rjd" value="true" />
-                <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
-                <node concept="3uibUv" id="5qYffcW0vxF" role="1pMfVU">
+              <node concept="Tc6Ow" id="7TagjgFv6kV" role="2ShVmc">
+                <node concept="3uibUv" id="7TagjgFv6kW" role="HW$YZ">
                   <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                 </node>
               </node>
@@ -424,25 +448,21 @@
                   <node concept="3cpWs8" id="5qYffcW0vtW" role="3cqZAp">
                     <node concept="3cpWsn" id="5qYffcW0vtV" role="3cpWs9">
                       <property role="TrG5h" value="list" />
-                      <node concept="3uibUv" id="5qYffcW0vtX" role="1tU5fm">
-                        <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                        <node concept="3uibUv" id="5qYffcW0vtY" role="11_B2D">
+                      <node concept="_YKpA" id="7c_vF1ZVR5n" role="1tU5fm">
+                        <node concept="3uibUv" id="7c_vF1ZVR5o" role="_ZDj9">
                           <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                         </node>
                       </node>
-                      <node concept="2OqwBi" id="5qYffcW0vB_" role="33vP2m">
-                        <node concept="37vLTw" id="5qYffcW0vxS" role="2Oq$k0">
+                      <node concept="3EllGN" id="7c_vF1ZVR5C" role="33vP2m">
+                        <node concept="37vLTw" id="7c_vF1ZVR5D" role="3ElQJh">
                           <ref role="3cqZAo" node="5qYffcW0vtt" resolve="childrenByParent" />
                         </node>
-                        <node concept="liA8E" id="5qYffcW0vBA" role="2OqNvi">
-                          <ref role="37wK5l" to="33ny:~Map.get(java.lang.Object)" resolve="get" />
-                          <node concept="2OqwBi" id="5qYffcW0vTE" role="37wK5m">
-                            <node concept="37vLTw" id="5qYffcW0vTD" role="2Oq$k0">
-                              <ref role="3cqZAo" node="5qYffcW0vuj" resolve="n" />
-                            </node>
-                            <node concept="2OwXpG" id="5qYffcW0vTF" role="2OqNvi">
-                              <ref role="2Oxat5" to="s6nb:7IsGrgJuq5K" resolve="parentId" />
-                            </node>
+                        <node concept="2OqwBi" id="7c_vF1ZVR5E" role="3ElVtu">
+                          <node concept="37vLTw" id="7c_vF1ZVR5F" role="2Oq$k0">
+                            <ref role="3cqZAo" node="5qYffcW0vuj" resolve="n" />
+                          </node>
+                          <node concept="2OwXpG" id="7c_vF1ZVR5G" role="2OqNvi">
+                            <ref role="2Oxat5" to="s6nb:7IsGrgJuq5K" resolve="parentId" />
                           </node>
                         </node>
                       </node>
@@ -461,11 +481,9 @@
                           <node concept="37vLTw" id="5qYffcW0vu9" role="37vLTJ">
                             <ref role="3cqZAo" node="5qYffcW0vtV" resolve="list" />
                           </node>
-                          <node concept="2ShNRf" id="5qYffcW0vxV" role="37vLTx">
-                            <node concept="1pGfFk" id="5qYffcW0vy0" role="2ShVmc">
-                              <property role="373rjd" value="true" />
-                              <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
-                              <node concept="3uibUv" id="5qYffcW0vy1" role="1pMfVU">
+                          <node concept="2ShNRf" id="7c_vF1ZVR6q" role="37vLTx">
+                            <node concept="Tc6Ow" id="7c_vF1ZVR6r" role="2ShVmc">
+                              <node concept="3uibUv" id="7c_vF1ZVR6s" role="HW$YZ">
                                 <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                               </node>
                             </node>
@@ -473,23 +491,22 @@
                         </node>
                       </node>
                       <node concept="3clFbF" id="5qYffcW0vuc" role="3cqZAp">
-                        <node concept="2OqwBi" id="5qYffcW0vG1" role="3clFbG">
-                          <node concept="37vLTw" id="5qYffcW0vy4" role="2Oq$k0">
-                            <ref role="3cqZAo" node="5qYffcW0vtt" resolve="childrenByParent" />
-                          </node>
-                          <node concept="liA8E" id="5qYffcW0vG2" role="2OqNvi">
-                            <ref role="37wK5l" to="33ny:~Map.put(java.lang.Object,java.lang.Object)" resolve="put" />
-                            <node concept="2OqwBi" id="5qYffcW0vTJ" role="37wK5m">
-                              <node concept="37vLTw" id="5qYffcW0vTI" role="2Oq$k0">
+                        <node concept="37vLTI" id="7c_vF1ZVR6A" role="3clFbG">
+                          <node concept="3EllGN" id="7c_vF1ZVR6B" role="37vLTJ">
+                            <node concept="37vLTw" id="7c_vF1ZVR6C" role="3ElQJh">
+                              <ref role="3cqZAo" node="5qYffcW0vtt" resolve="childrenByParent" />
+                            </node>
+                            <node concept="2OqwBi" id="7c_vF1ZVR6D" role="3ElVtu">
+                              <node concept="37vLTw" id="7c_vF1ZVR6E" role="2Oq$k0">
                                 <ref role="3cqZAo" node="5qYffcW0vuj" resolve="n" />
                               </node>
-                              <node concept="2OwXpG" id="5qYffcW0vTK" role="2OqNvi">
+                              <node concept="2OwXpG" id="7c_vF1ZVR6F" role="2OqNvi">
                                 <ref role="2Oxat5" to="s6nb:7IsGrgJuq5K" resolve="parentId" />
                               </node>
                             </node>
-                            <node concept="37vLTw" id="5qYffcW0vG4" role="37wK5m">
-                              <ref role="3cqZAo" node="5qYffcW0vtV" resolve="list" />
-                            </node>
+                          </node>
+                          <node concept="37vLTw" id="7c_vF1ZVR6G" role="37vLTx">
+                            <ref role="3cqZAo" node="5qYffcW0vtV" resolve="list" />
                           </node>
                         </node>
                       </node>
@@ -500,9 +517,8 @@
                       <node concept="37vLTw" id="5qYffcW0vya" role="2Oq$k0">
                         <ref role="3cqZAo" node="5qYffcW0vtV" resolve="list" />
                       </node>
-                      <node concept="liA8E" id="5qYffcW0vIo" role="2OqNvi">
-                        <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                        <node concept="37vLTw" id="5qYffcW0vIp" role="37wK5m">
+                      <node concept="TSZUe" id="7c_vF1ZVR76" role="2OqNvi">
+                        <node concept="37vLTw" id="7c_vF1ZVR77" role="25WWJ7">
                           <ref role="3cqZAo" node="5qYffcW0vuj" resolve="n" />
                         </node>
                       </node>
@@ -516,9 +532,8 @@
                     <node concept="37vLTw" id="5qYffcW0vyf" role="2Oq$k0">
                       <ref role="3cqZAo" node="5qYffcW0vtB" resolve="topLevel" />
                     </node>
-                    <node concept="liA8E" id="5qYffcW0vKH" role="2OqNvi">
-                      <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                      <node concept="37vLTw" id="5qYffcW0vKI" role="37wK5m">
+                    <node concept="TSZUe" id="7TagjgFv6kY" role="2OqNvi">
+                      <node concept="37vLTw" id="7TagjgFv6kZ" role="25WWJ7">
                         <ref role="3cqZAo" node="5qYffcW0vuj" resolve="n" />
                       </node>
                     </node>
@@ -542,25 +557,21 @@
             <node concept="3cpWs8" id="5qYffcW0vur" role="3cqZAp">
               <node concept="3cpWsn" id="5qYffcW0vuq" role="3cpWs9">
                 <property role="TrG5h" value="children" />
-                <node concept="3uibUv" id="5qYffcW0vus" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                  <node concept="3uibUv" id="5qYffcW0vut" role="11_B2D">
+                <node concept="_YKpA" id="7c_vF1ZVR7B" role="1tU5fm">
+                  <node concept="3uibUv" id="7c_vF1ZVR7C" role="_ZDj9">
                     <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                   </node>
                 </node>
-                <node concept="2OqwBi" id="5qYffcW0vP8" role="33vP2m">
-                  <node concept="37vLTw" id="5qYffcW0vyk" role="2Oq$k0">
+                <node concept="3EllGN" id="7c_vF1ZVR88" role="33vP2m">
+                  <node concept="37vLTw" id="7c_vF1ZVR89" role="3ElQJh">
                     <ref role="3cqZAo" node="5qYffcW0vtt" resolve="childrenByParent" />
                   </node>
-                  <node concept="liA8E" id="5qYffcW0vP9" role="2OqNvi">
-                    <ref role="37wK5l" to="33ny:~Map.get(java.lang.Object)" resolve="get" />
-                    <node concept="2OqwBi" id="5qYffcW0vTO" role="37wK5m">
-                      <node concept="37vLTw" id="5qYffcW0vTN" role="2Oq$k0">
-                        <ref role="3cqZAo" node="5qYffcW0vvf" resolve="module" />
-                      </node>
-                      <node concept="2OwXpG" id="5qYffcW0vTP" role="2OqNvi">
-                        <ref role="2Oxat5" to="s6nb:7JXu42kierc" resolve="id" />
-                      </node>
+                  <node concept="2OqwBi" id="7c_vF1ZVR8a" role="3ElVtu">
+                    <node concept="37vLTw" id="7c_vF1ZVR8b" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5qYffcW0vvf" resolve="module" />
+                    </node>
+                    <node concept="2OwXpG" id="7c_vF1ZVR8c" role="2OqNvi">
+                      <ref role="2Oxat5" to="s6nb:7JXu42kierc" resolve="id" />
                     </node>
                   </node>
                 </node>
@@ -579,11 +590,9 @@
                     <node concept="37vLTw" id="5qYffcW0vuC" role="37vLTJ">
                       <ref role="3cqZAo" node="5qYffcW0vuq" resolve="children" />
                     </node>
-                    <node concept="2ShNRf" id="5qYffcW0vyn" role="37vLTx">
-                      <node concept="1pGfFk" id="5qYffcW0vys" role="2ShVmc">
-                        <property role="373rjd" value="true" />
-                        <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
-                        <node concept="3uibUv" id="5qYffcW0vyt" role="1pMfVU">
+                    <node concept="2ShNRf" id="7c_vF1ZWzaI" role="37vLTx">
+                      <node concept="Tc6Ow" id="7c_vF1ZWzaJ" role="2ShVmc">
+                        <node concept="3uibUv" id="7c_vF1ZWzaK" role="HW$YZ">
                           <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                         </node>
                       </node>
@@ -703,7 +712,7 @@
               <ref role="3cqZAo" node="5qYffcW0vtB" resolve="topLevel" />
             </node>
             <node concept="37vLTw" id="5qYffcW0vvm" role="37wK5m">
-              <ref role="3cqZAo" node="5qYffcW0vt2" resolve="canvasWidth" />
+              <ref role="3cqZAo" node="7NmygpmTiv2" resolve="canvasWidth" />
             </node>
             <node concept="37vLTw" id="5qYffcW0vvn" role="37wK5m">
               <ref role="3cqZAo" node="5qYffcW0vtk" resolve="padding" />
@@ -724,25 +733,21 @@
             <node concept="3cpWs8" id="5qYffcW0vvs" role="3cqZAp">
               <node concept="3cpWsn" id="5qYffcW0vvr" role="3cpWs9">
                 <property role="TrG5h" value="children" />
-                <node concept="3uibUv" id="5qYffcW0vvt" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~List" resolve="List" />
-                  <node concept="3uibUv" id="5qYffcW0vvu" role="11_B2D">
+                <node concept="_YKpA" id="7c_vF1ZWzb0" role="1tU5fm">
+                  <node concept="3uibUv" id="7c_vF1ZWzb1" role="_ZDj9">
                     <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                   </node>
                 </node>
-                <node concept="2OqwBi" id="5qYffcW0vT$" role="33vP2m">
-                  <node concept="37vLTw" id="5qYffcW0vyP" role="2Oq$k0">
+                <node concept="3EllGN" id="7c_vF1ZWzbh" role="33vP2m">
+                  <node concept="37vLTw" id="7c_vF1ZWzbi" role="3ElQJh">
                     <ref role="3cqZAo" node="5qYffcW0vtt" resolve="childrenByParent" />
                   </node>
-                  <node concept="liA8E" id="5qYffcW0vT_" role="2OqNvi">
-                    <ref role="37wK5l" to="33ny:~Map.get(java.lang.Object)" resolve="get" />
-                    <node concept="2OqwBi" id="5qYffcW0vTT" role="37wK5m">
-                      <node concept="37vLTw" id="5qYffcW0vTS" role="2Oq$k0">
-                        <ref role="3cqZAo" node="5qYffcW0vw5" resolve="module" />
-                      </node>
-                      <node concept="2OwXpG" id="5qYffcW0vTU" role="2OqNvi">
-                        <ref role="2Oxat5" to="s6nb:7JXu42kierc" resolve="id" />
-                      </node>
+                  <node concept="2OqwBi" id="7c_vF1ZWzbj" role="3ElVtu">
+                    <node concept="37vLTw" id="7c_vF1ZWzbk" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5qYffcW0vw5" resolve="module" />
+                    </node>
+                    <node concept="2OwXpG" id="7c_vF1ZWzbl" role="2OqNvi">
+                      <ref role="2Oxat5" to="s6nb:7JXu42kierc" resolve="id" />
                     </node>
                   </node>
                 </node>
@@ -855,9 +860,8 @@
       <property role="TrG5h" value="packShelves" />
       <node concept="37vLTG" id="5qYffcW0HI$" role="3clF46">
         <property role="TrG5h" value="items" />
-        <node concept="3uibUv" id="5qYffcW0HI_" role="1tU5fm">
-          <ref role="3uigEE" to="33ny:~List" resolve="List" />
-          <node concept="3uibUv" id="5qYffcW0HIA" role="11_B2D">
+        <node concept="_YKpA" id="7TagjgFv6kS" role="1tU5fm">
+          <node concept="3uibUv" id="7TagjgFv6kT" role="_ZDj9">
             <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
           </node>
         </node>

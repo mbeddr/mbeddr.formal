@@ -15,6 +15,7 @@
       <modulePath path="$PROJECT_DIR$/solutions/com.symo.sysmlv2.baselan.importer/com.symo.sysmlv2.baselan.importer.msd" folder="sysmlv2" />
       <modulePath path="$PROJECT_DIR$/solutions/com.symo.sysmlv2.baselan.persistence/com.symo.sysmlv2.baselan.persistence.msd" folder="sysmlv2.persistence" />
       <modulePath path="$PROJECT_DIR$/solutions/com.symo.sysmlv2.baselan.sandbox/com.symo.sysmlv2.baselan.sandbox.msd" folder="sysmlv2" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.symo.sysmlv2.baselan.views.lib/com.symo.sysmlv2.baselan.views.lib.msd" folder="sysmlv2" />
       <modulePath path="$PROJECT_DIR$/solutions/test.com.symo.plantuml/test.com.symo.plantuml.msd" folder="plantuml" />
       <modulePath path="$PROJECT_DIR$/solutions/test.com.symo.sysmlv2.baselan.importer/test.com.symo.sysmlv2.baselan.importer.msd" folder="sysmlv2" />
       <modulePath path="$PROJECT_DIR$/solutions/test.com.symo.sysmlv2.baselan/test.com.symo.sysmlv2.baselan.msd" folder="sysmlv2" />

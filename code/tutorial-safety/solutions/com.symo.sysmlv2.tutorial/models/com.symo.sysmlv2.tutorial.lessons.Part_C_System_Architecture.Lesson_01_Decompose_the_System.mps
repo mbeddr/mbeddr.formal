@@ -3,9 +3,32 @@
   <persistence version="9" />
   <languages>
     <use id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan" version="1" />
+    <use id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views" version="0" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
+    <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
-  <imports />
+  <imports>
+    <import index="ilfp" ref="r:25264a3c-e5c8-4eea-8b7f-734a54bea399(com.symo.sysmlv2.baselan.views.lib.standard_views)" />
+  </imports>
   <registry>
+    <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
+      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT">
+        <property id="1068580123138" name="value" index="3clFbU" />
+      </concept>
+    </language>
+    <language id="f8d6ede2-108c-428f-9cb1-dc98e56e52cc" name="com.mpsbasics.custom_views">
+      <concept id="8059465897456545857" name="com.mpsbasics.custom_views.structure.ViewInstance" flags="ng" index="6BkB9">
+        <reference id="8059465897456545870" name="definition" index="6BkB6" />
+        <child id="8059465897456545869" name="bindings" index="6BkB5" />
+        <child id="3639299495025592557" name="documentation" index="3iKMHQ" />
+      </concept>
+      <concept id="8059465897456545859" name="com.mpsbasics.custom_views.structure.ViewBinding" flags="ng" index="6BkBb">
+        <reference id="8059465897456545877" name="parameter" index="6BkBt" />
+        <child id="8059465897458784588" name="expression" index="6JM34" />
+      </concept>
+    </language>
     <language id="df90562e-2282-4284-81c0-42a7e5d43d37" name="com.symo.sysmlv2.baselan">
       <concept id="1962132711163231518" name="com.symo.sysmlv2.baselan.structure.SysMLv2FeatureReferenceExpression" flags="ng" index="8d1xg">
         <child id="5832150571255009917" name="referent" index="OOehQ" />
@@ -65,9 +88,31 @@
       </concept>
       <concept id="4430087627526591053" name="com.symo.sysmlv2.baselan.structure.SysMLv2PartDefinition" flags="ng" index="3ZUotO" />
     </language>
+    <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
+      <concept id="4733039728785194814" name="jetbrains.mps.lang.modelapi.structure.NamedNodeReference" flags="ng" index="ZC_QK">
+        <reference id="7256306938026143658" name="target" index="2aWVGs" />
+        <child id="7256306938026143676" name="child" index="2aWVGa" />
+      </concept>
+    </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
+        <child id="7400021826774799510" name="ref" index="2tJFKM" />
+      </concept>
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -75,7 +120,7 @@
     <property role="TrG5h" value="_010_lesson_scope" />
     <node concept="3HG_t4" id="dFZSseEfO2" role="2h0jOs">
       <property role="TrG5h" value="scope" />
-      <property role="1_pRss" value="Lesson 1 - Decompose the system: owned parts and references (about 30 minutes)&#10;&#10;Goal: describe what a system contains and distinguish those owned components from existing things it refers to.&#10;&#10;You will learn:&#10;- decomposition: part usages describe owned components, with another level inside a propulsion unit&#10;- inline parts: a component used only here can be declared directly inside its owner&#10;- ref part: a non-composite reference to an existing part&#10;- identity: the ground station and two pilots can refer to one aircraft, and two aircraft can refer to one charger; using the same type alone does not establish identity&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the combined exercise and 5 minutes for review. Multiplicity is recalled from A2. Some starter components are supplied to keep the exercise focused.&#10;&#10;Roots in this model:&#10;_020_drone_structure - the drone and its subsystems, including motor and propeller inside a propulsion unit&#10;_030_inline_parts - a payload bay with inline components&#10;_030_reference_an_existing_drone - the ground station, primary pilot and backup pilot all reference one aircraft&#10;_040_exercise - decompose the ground station, assign both pilots to the active drone and let two drones reference one depot-owned charger&#10;_050_exercise_solution - one possible solution&#10;&#10;Adding storage to the computer and antennas to the radio is optional, outside the core time box.&#10;&#10;Review: what does the system contain, what does it refer to, and why does sharing a type not imply sharing the same thing?&#10;&#10;Next lesson: C2, give parts ports." />
+      <property role="1_pRss" value="Lesson 1 - Decompose the system: owned parts and references (about 30 minutes)&#10;&#10;Goal: describe what a system contains and distinguish those owned components from existing things it refers to.&#10;&#10;You will learn:&#10;- decomposition: part usages describe owned components, with another level inside a propulsion unit&#10;- inline parts: a component used only here can be declared directly inside its owner&#10;- ref part: a non-composite reference to an existing part&#10;- identity: the ground station and two pilots can refer to one aircraft, and two aircraft can refer to one charger; using the same type alone does not establish identity&#10;&#10;Time box: 5 minutes for the problem, 10 minutes for the worked models, 10 minutes for the combined exercise and 5 minutes for review. Multiplicity is recalled from A2. Some starter components are supplied to keep the exercise focused.&#10;&#10;Roots in this model:&#10;_020_drone_structure - the drone and its subsystems, including motor and propeller inside a propulsion unit&#10;_025_view_drone_decomposition - general view of the drone decomposition&#10;_030_inline_parts - a payload bay with inline components&#10;_030_reference_an_existing_drone - the ground station, primary pilot and backup pilot all reference one aircraft&#10;_035_view_operating_context_references - general view of the owned and referenced parts&#10;_040_exercise - decompose the ground station, assign both pilots to the active drone and let two drones reference one depot-owned charger&#10;_050_exercise_solution - one possible solution&#10;&#10;Adding storage to the computer and antennas to the radio is optional, outside the core time box.&#10;&#10;Review: what does the system contain, what does it refer to, and why does sharing a type not imply sharing the same thing?&#10;&#10;Next lesson: C2, give parts ports." />
     </node>
   </node>
   <node concept="2h0jOr" id="dFZSseEfOv">
@@ -889,6 +934,315 @@
       <node concept="3HG_t4" id="4WRUqFfVGXI" role="3Z9vGx">
         <property role="TrG5h" value="review" />
         <property role="1_pRss" value="drone, station.supervisedDrone, primaryPilot.assignedDrone and backupPilot.assignedDrone all denote the same aircraft, with the same battery and propulsion units. DroneStructure::Drone specifies the kind; = drone identifies the existing aircraft. Using the same type alone does not establish identity. The context composes the drone, station and operators; the reference roles identify things outside their containing parts. A reference alone does not create a communication link or send commands; ports and connections follow in the next lessons." />
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfji7">
+    <property role="TrG5h" value="_025_view_drone_decomposition" />
+    <ref role="6BkB6" to="ilfp:4bF5GcPLkHZ" resolve="General View (Decomposition)" />
+    <node concept="6BkBb" id="3a1oTJwfji8" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcPLkI0" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfji9" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjia" role="2tJFKM">
+          <ref role="2aWVGs" node="dFZSseEfOv" resolve="_020_drone_structure" />
+          <node concept="ZC_QK" id="3a1oTJwfjib" role="2aWVGa">
+            <ref role="2aWVGs" node="dFZSseEfOw" resolve="DroneStructure" />
+            <node concept="ZC_QK" id="3a1oTJwfjic" role="2aWVGa">
+              <ref role="2aWVGs" node="dFZSseEfOU" resolve="Drone" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="6BkBb" id="3a1oTJwfjid" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcPLkI5" resolve="showDefinitions" />
+      <node concept="3clFbT" id="3a1oTJwfjie" role="6JM34">
+        <property role="3clFbU" value="true" />
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJxLC6p" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJxLC6q" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxLC6s" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6t" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6u" role="1PaTwD">
+          <property role="3oM_SC" value="Drone" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6v" role="1PaTwD">
+          <property role="3oM_SC" value="decomposition" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6w" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6x" role="1PaTwD">
+          <property role="3oM_SC" value="_020_drone_structure:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6y" role="1PaTwD">
+          <property role="3oM_SC" value="airframe," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6z" role="1PaTwD">
+          <property role="3oM_SC" value="battery," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6$" role="1PaTwD">
+          <property role="3oM_SC" value="flightController," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6_" role="1PaTwD">
+          <property role="3oM_SC" value="payloadBay" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6A" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6B" role="1PaTwD">
+          <property role="3oM_SC" value="propulsion." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJxLC6C" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJxLC6E" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6F" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6G" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6H" role="1PaTwD">
+          <property role="3oM_SC" value="multiplicity" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6I" role="1PaTwD">
+          <property role="3oM_SC" value="[6]" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6J" role="1PaTwD">
+          <property role="3oM_SC" value="on" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6K" role="1PaTwD">
+          <property role="3oM_SC" value="propulsion," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6L" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6M" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6N" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6O" role="1PaTwD">
+          <property role="3oM_SC" value="motor" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6P" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6Q" role="1PaTwD">
+          <property role="3oM_SC" value="propeller" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6R" role="1PaTwD">
+          <property role="3oM_SC" value="that" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6S" role="1PaTwD">
+          <property role="3oM_SC" value="each" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6T" role="1PaTwD">
+          <property role="3oM_SC" value="PropulsionUnit" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJxLC6U" role="1PaTwD">
+          <property role="3oM_SC" value="contains." />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="6BkB9" id="3a1oTJwfjif">
+    <property role="TrG5h" value="_035_view_operating_context_references" />
+    <ref role="6BkB6" to="ilfp:4bF5GcPLkHZ" resolve="General View (Decomposition)" />
+    <node concept="6BkBb" id="3a1oTJwfjig" role="6BkB5">
+      <ref role="6BkBt" to="ilfp:4bF5GcPLkI0" resolve="root" />
+      <node concept="2tJFMh" id="3a1oTJwfjih" role="6JM34">
+        <node concept="ZC_QK" id="3a1oTJwfjii" role="2tJFKM">
+          <ref role="2aWVGs" node="4WRUqFfVGXp" resolve="_030_reference_an_existing_drone" />
+          <node concept="ZC_QK" id="3a1oTJwfjij" role="2aWVGa">
+            <ref role="2aWVGs" node="4WRUqFfVGXq" resolve="DroneReferences" />
+            <node concept="ZC_QK" id="3a1oTJwfjik" role="2aWVGa">
+              <ref role="2aWVGs" node="4WRUqFfVGXt" resolve="OperatingContext" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="3a1oTJz$BzJ" role="3iKMHQ">
+      <node concept="1PaTwC" id="3a1oTJz$BzK" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz$BzM" role="1PaTwD">
+          <property role="3oM_SC" value="Shows" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzN" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzO" role="1PaTwD">
+          <property role="3oM_SC" value="OperatingContext" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzP" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzQ" role="1PaTwD">
+          <property role="3oM_SC" value="_030_reference_an_existing_drone:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzR" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzS" role="1PaTwD">
+          <property role="3oM_SC" value="owned" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzT" role="1PaTwD">
+          <property role="3oM_SC" value="parts" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzU" role="1PaTwD">
+          <property role="3oM_SC" value="drone," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzV" role="1PaTwD">
+          <property role="3oM_SC" value="station," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzW" role="1PaTwD">
+          <property role="3oM_SC" value="primaryPilot" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzX" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzY" role="1PaTwD">
+          <property role="3oM_SC" value="backupPilot," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$BzZ" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$0" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$1" role="1PaTwD">
+          <property role="3oM_SC" value="reference" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$2" role="1PaTwD">
+          <property role="3oM_SC" value="parts" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$3" role="1PaTwD">
+          <property role="3oM_SC" value="inside" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$4" role="1PaTwD">
+          <property role="3oM_SC" value="them." />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="3a1oTJz$B$5" role="1PaQFQ">
+        <node concept="3oM_SD" id="3a1oTJz$B$7" role="1PaTwD">
+          <property role="3oM_SC" value="Look" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$8" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$9" role="1PaTwD">
+          <property role="3oM_SC" value="supervisedDrone" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$a" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$b" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$c" role="1PaTwD">
+          <property role="3oM_SC" value="two" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$d" role="1PaTwD">
+          <property role="3oM_SC" value="assignedDrone" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$e" role="1PaTwD">
+          <property role="3oM_SC" value="parts," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$f" role="1PaTwD">
+          <property role="3oM_SC" value="marked" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$g" role="1PaTwD">
+          <property role="3oM_SC" value="ref:" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$h" role="1PaTwD">
+          <property role="3oM_SC" value="they" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$i" role="1PaTwD">
+          <property role="3oM_SC" value="refer" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$j" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$k" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$l" role="1PaTwD">
+          <property role="3oM_SC" value="drone" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$m" role="1PaTwD">
+          <property role="3oM_SC" value="instead" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$n" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$o" role="1PaTwD">
+          <property role="3oM_SC" value="owning" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$p" role="1PaTwD">
+          <property role="3oM_SC" value="one." />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$q" role="1PaTwD">
+          <property role="3oM_SC" value="That" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$r" role="1PaTwD">
+          <property role="3oM_SC" value="all" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$s" role="1PaTwD">
+          <property role="3oM_SC" value="three" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$t" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$u" role="1PaTwD">
+          <property role="3oM_SC" value="bound" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$v" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$w" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$x" role="1PaTwD">
+          <property role="3oM_SC" value="same" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$y" role="1PaTwD">
+          <property role="3oM_SC" value="drone," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$z" role="1PaTwD">
+          <property role="3oM_SC" value="which" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$$" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$_" role="1PaTwD">
+          <property role="3oM_SC" value="context" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$A" role="1PaTwD">
+          <property role="3oM_SC" value="owns" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$B" role="1PaTwD">
+          <property role="3oM_SC" value="only" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$C" role="1PaTwD">
+          <property role="3oM_SC" value="once," />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$D" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$E" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="3a1oTJz$B$F" role="1PaTwD">
+          <property role="3oM_SC" value="_030_reference_an_existing_drone." />
+        </node>
       </node>
     </node>
   </node>
