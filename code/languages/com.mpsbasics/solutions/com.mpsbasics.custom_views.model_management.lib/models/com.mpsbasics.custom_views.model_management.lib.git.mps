@@ -57,10 +57,11 @@
       <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
         <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
-      <concept id="8327533136638022871" name="com.mpsbasics.custom_views.structure.ViewTableOutput" flags="ng" index="N2Wej">
+      <concept id="8327533136638022871" name="com.mpsbasics.custom_views.structure.ViewTableOutput" flags="ng" index="N2Wej" />
+      <concept id="8327533136638022872" name="com.mpsbasics.custom_views.structure.ViewTableParameter" flags="ng" index="N2Wes" />
+      <concept id="9100157689340696062" name="com.mpsbasics.custom_views.structure.ViewGridOutput" flags="ng" index="1nuPja">
         <property id="8327533136638022875" name="visibleRows" index="N2Wev" />
       </concept>
-      <concept id="8327533136638022872" name="com.mpsbasics.custom_views.structure.ViewTableParameter" flags="ng" index="N2Wes" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">

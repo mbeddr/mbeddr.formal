@@ -216,17 +216,16 @@
         <child id="8059465897458784591" name="defaultExpression" index="6JM37" />
         <child id="8059465897458784594" name="type" index="6JM3q" />
       </concept>
-      <concept id="8327533136654597884" name="com.mpsbasics.custom_views.structure.ViewMatrixOutput" flags="ng" index="M1yAS">
-        <property id="8327533136654597886" name="visibleRows" index="M1yAU" />
-      </concept>
+      <concept id="8327533136654597884" name="com.mpsbasics.custom_views.structure.ViewMatrixOutput" flags="ng" index="M1yAS" />
       <concept id="8327533136654597885" name="com.mpsbasics.custom_views.structure.ViewMatrixParameter" flags="ng" index="M1yAT" />
       <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
         <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
-      <concept id="8327533136638022871" name="com.mpsbasics.custom_views.structure.ViewTableOutput" flags="ng" index="N2Wej">
+      <concept id="8327533136638022871" name="com.mpsbasics.custom_views.structure.ViewTableOutput" flags="ng" index="N2Wej" />
+      <concept id="8327533136638022872" name="com.mpsbasics.custom_views.structure.ViewTableParameter" flags="ng" index="N2Wes" />
+      <concept id="9100157689340696062" name="com.mpsbasics.custom_views.structure.ViewGridOutput" flags="ng" index="1nuPja">
         <property id="8327533136638022875" name="visibleRows" index="N2Wev" />
       </concept>
-      <concept id="8327533136638022872" name="com.mpsbasics.custom_views.structure.ViewTableParameter" flags="ng" index="N2Wes" />
     </language>
     <language id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures">
       <concept id="2524418899405758586" name="jetbrains.mps.baseLanguage.closures.structure.InferredClosureParameterDeclaration" flags="ig" index="gl6BB" />
@@ -28209,7 +28208,7 @@
       </node>
     </node>
     <node concept="M1yAS" id="4bF5GcSfw$L" role="N2Weq">
-      <property role="M1yAU" value="20" />
+      <property role="N2Wev" value="20" />
     </node>
   </node>
   <node concept="6BkB8" id="4bF5GcSfwrC">
@@ -28420,7 +28419,7 @@
       </node>
     </node>
     <node concept="M1yAS" id="4bF5GcSfwsM" role="N2Weq">
-      <property role="M1yAU" value="20" />
+      <property role="N2Wev" value="20" />
     </node>
   </node>
   <node concept="6BkB8" id="4bF5GcSfwsN">
@@ -28758,7 +28757,7 @@
       </node>
     </node>
     <node concept="M1yAS" id="4bF5GcSfwuG" role="N2Weq">
-      <property role="M1yAU" value="20" />
+      <property role="N2Wev" value="20" />
     </node>
   </node>
   <node concept="6BkB8" id="4bF5GcSfwuH">

@@ -123,17 +123,16 @@
         <child id="8059465897458784591" name="defaultExpression" index="6JM37" />
         <child id="8059465897458784594" name="type" index="6JM3q" />
       </concept>
-      <concept id="8327533136654597884" name="com.mpsbasics.custom_views.structure.ViewMatrixOutput" flags="ng" index="M1yAS">
-        <property id="8327533136654597886" name="visibleRows" index="M1yAU" />
-      </concept>
+      <concept id="8327533136654597884" name="com.mpsbasics.custom_views.structure.ViewMatrixOutput" flags="ng" index="M1yAS" />
       <concept id="8327533136654597885" name="com.mpsbasics.custom_views.structure.ViewMatrixParameter" flags="ng" index="M1yAT" />
       <concept id="8327533136638022870" name="com.mpsbasics.custom_views.structure.ViewDiagramOutput" flags="ng" index="N2Wei">
         <child id="8327533136638022873" name="layout" index="N2Wet" />
       </concept>
-      <concept id="8327533136638022871" name="com.mpsbasics.custom_views.structure.ViewTableOutput" flags="ng" index="N2Wej">
+      <concept id="8327533136638022871" name="com.mpsbasics.custom_views.structure.ViewTableOutput" flags="ng" index="N2Wej" />
+      <concept id="8327533136638022872" name="com.mpsbasics.custom_views.structure.ViewTableParameter" flags="ng" index="N2Wes" />
+      <concept id="9100157689340696062" name="com.mpsbasics.custom_views.structure.ViewGridOutput" flags="ng" index="1nuPja">
         <property id="8327533136638022875" name="visibleRows" index="N2Wev" />
       </concept>
-      <concept id="8327533136638022872" name="com.mpsbasics.custom_views.structure.ViewTableParameter" flags="ng" index="N2Wes" />
     </language>
     <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
       <concept id="361130699826193249" name="jetbrains.mps.lang.modelapi.structure.ModulePointer" flags="ng" index="1dCxOk">
@@ -1533,7 +1532,7 @@
       </node>
     </node>
     <node concept="M1yAS" id="7ehlOh1ECZJ" role="N2Weq">
-      <property role="M1yAU" value="15" />
+      <property role="N2Wev" value="15" />
     </node>
     <node concept="6BkBa" id="7ehlOh1ECYd" role="6BkB1">
       <property role="TrG5h" value="moduleFilter" />
