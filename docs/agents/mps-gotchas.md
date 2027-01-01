@@ -10,6 +10,21 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Models that use a language CI does not build lose `resolve=` info in CI (2027-01-01)
+
+CI runs `./gradlew migrate remigrate` and then fails on "Check for dirty files". Languages that are
+not in the build scripts are not deployed there, on purpose: `com.mpsbasics.editor.svg_viewer.demolan`
+and the sandboxes. If remigrate resaves a model whose references point at nodes of such a language
+(the demolan sandbox, the svg_viewer layout test, the custom_views sandbox examples), MPS cannot
+compute the target names. It writes those references without their `resolve="…"` attribute. A local
+MPS, where the language is deployed, saves the same references with `resolve=`. So every local save
+of such a model makes the next CI run fail with a diff that only drops `resolve=` attributes.
+
+Do not add the language to the build. Commit the CI form instead: take the `git diff` group from
+the failing job log (`gh api repos/<owner>/<repo>/actions/jobs/<jobId>/logs`), strip the timestamp
+prefix of each line, and apply it with `git apply`. Check first that the diff holds nothing but
+`resolve=` removals.
+
 ## Long test runs outlast the `execute_run_configuration` call (2027-01-01)
 
 A JUnit run configuration that takes several minutes (in symo, "SysML v2 release candidate
