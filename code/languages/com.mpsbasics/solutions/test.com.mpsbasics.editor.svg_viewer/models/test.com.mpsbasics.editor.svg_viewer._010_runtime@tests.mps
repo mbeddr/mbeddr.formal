@@ -692,7 +692,7 @@
                   </node>
                   <node concept="2ShNRf" id="7c_vF21a3Wp" role="33vP2m">
                     <node concept="1pGfFk" id="7c_vF21a3Xc" role="2ShVmc">
-                      <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                      <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                       <node concept="Xl_RD" id="7c_vF21a3Xd" role="37wK5m">
                         <property role="Xl_RC" value="p" />
                       </node>
@@ -702,18 +702,8 @@
                       <node concept="Xl_RD" id="7c_vF21a3Xf" role="37wK5m">
                         <property role="Xl_RC" value="P" />
                       </node>
-                      <node concept="2OqwBi" id="7c_vF21a47V" role="37wK5m">
-                        <node concept="2OqwBi" id="7c_vF21a47z" role="2Oq$k0">
-                          <node concept="37vLTw" id="7c_vF21a40o" role="2Oq$k0">
-                            <ref role="3cqZAo" node="7c_vF21a3Vx" resolve="side" />
-                          </node>
-                          <node concept="liA8E" id="7c_vF21a47$" role="2OqNvi">
-                            <ref role="37wK5l" to="wyt6:~Enum.name()" resolve="name" />
-                          </node>
-                        </node>
-                        <node concept="liA8E" id="7c_vF21a47W" role="2OqNvi">
-                          <ref role="37wK5l" to="wyt6:~String.toLowerCase()" resolve="toLowerCase" />
-                        </node>
+                      <node concept="37vLTw" id="7TagjgEf4Ew" role="37wK5m">
+                        <ref role="3cqZAo" node="7c_vF21a3Vx" resolve="side" />
                       </node>
                     </node>
                   </node>
@@ -6566,7 +6556,7 @@
               <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
               <node concept="2ShNRf" id="7IsGrgJGEoe" role="37wK5m">
                 <node concept="1pGfFk" id="7IsGrgJGEoq" role="2ShVmc">
-                  <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                  <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                   <node concept="Xl_RD" id="7IsGrgJGEor" role="37wK5m">
                     <property role="Xl_RC" value="doer_out" />
                   </node>
@@ -6576,8 +6566,9 @@
                   <node concept="Xl_RD" id="7IsGrgJGEot" role="37wK5m">
                     <property role="Xl_RC" value="out" />
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgJGEou" role="37wK5m">
-                    <property role="Xl_RC" value="east" />
+                  <node concept="Rm8GO" id="7TagjgEffqX" role="37wK5m">
+                    <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF20BHJp" resolve="EAST" />
                   </node>
                 </node>
               </node>
@@ -6598,7 +6589,7 @@
               <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
               <node concept="2ShNRf" id="7IsGrgJGEov" role="37wK5m">
                 <node concept="1pGfFk" id="7IsGrgJGEoF" role="2ShVmc">
-                  <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                  <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                   <node concept="Xl_RD" id="7IsGrgJGEoG" role="37wK5m">
                     <property role="Xl_RC" value="checker_in" />
                   </node>
@@ -6608,8 +6599,9 @@
                   <node concept="Xl_RD" id="7IsGrgJGEoI" role="37wK5m">
                     <property role="Xl_RC" value="in" />
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgJGEoJ" role="37wK5m">
-                    <property role="Xl_RC" value="west" />
+                  <node concept="Rm8GO" id="7TagjgEf8na" role="37wK5m">
+                    <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF20BHJt" resolve="WEST" />
                   </node>
                 </node>
               </node>
@@ -6630,7 +6622,7 @@
               <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
               <node concept="2ShNRf" id="7IsGrgJGEoK" role="37wK5m">
                 <node concept="1pGfFk" id="7IsGrgJGEoW" role="2ShVmc">
-                  <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                  <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                   <node concept="Xl_RD" id="7IsGrgJGEoX" role="37wK5m">
                     <property role="Xl_RC" value="checker_out" />
                   </node>
@@ -6640,8 +6632,9 @@
                   <node concept="Xl_RD" id="7IsGrgJGEoZ" role="37wK5m">
                     <property role="Xl_RC" value="out" />
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgJGEp0" role="37wK5m">
-                    <property role="Xl_RC" value="east" />
+                  <node concept="Rm8GO" id="7TagjgEfiLk" role="37wK5m">
+                    <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF20BHJp" resolve="EAST" />
                   </node>
                 </node>
               </node>
@@ -6662,7 +6655,7 @@
               <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
               <node concept="2ShNRf" id="7IsGrgJGEp1" role="37wK5m">
                 <node concept="1pGfFk" id="7IsGrgJGEpd" role="2ShVmc">
-                  <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                  <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                   <node concept="Xl_RD" id="7IsGrgJGEpe" role="37wK5m">
                     <property role="Xl_RC" value="producer_out" />
                   </node>
@@ -6672,8 +6665,9 @@
                   <node concept="Xl_RD" id="7IsGrgJGEpg" role="37wK5m">
                     <property role="Xl_RC" value="out" />
                   </node>
-                  <node concept="Xl_RD" id="7IsGrgJGEph" role="37wK5m">
-                    <property role="Xl_RC" value="east" />
+                  <node concept="Rm8GO" id="7TagjgEfmuK" role="37wK5m">
+                    <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                    <ref role="Rm8GQ" to="s6nb:7c_vF20BHJp" resolve="EAST" />
                   </node>
                 </node>
               </node>
@@ -6867,7 +6861,7 @@
             </node>
             <node concept="2ShNRf" id="7IsGrgJMOoy" role="33vP2m">
               <node concept="1pGfFk" id="7IsGrgJMOoI" role="2ShVmc">
-                <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                 <node concept="Xl_RD" id="7IsGrgJMOoJ" role="37wK5m">
                   <property role="Xl_RC" value="p1" />
                 </node>
@@ -6877,8 +6871,9 @@
                 <node concept="Xl_RD" id="7IsGrgJMOoL" role="37wK5m">
                   <property role="Xl_RC" value="P1" />
                 </node>
-                <node concept="Xl_RD" id="7IsGrgJMOoM" role="37wK5m">
-                  <property role="Xl_RC" value="east" />
+                <node concept="Rm8GO" id="7TagjgEfqbk" role="37wK5m">
+                  <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                  <ref role="Rm8GQ" to="s6nb:7c_vF20BHJp" resolve="EAST" />
                 </node>
               </node>
             </node>
@@ -7100,7 +7095,7 @@
             </node>
             <node concept="2ShNRf" id="7IsGrgJSRZX" role="33vP2m">
               <node concept="1pGfFk" id="7IsGrgJSS09" role="2ShVmc">
-                <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                 <node concept="Xl_RD" id="7IsGrgJSS0a" role="37wK5m">
                   <property role="Xl_RC" value="west1" />
                 </node>
@@ -7110,8 +7105,9 @@
                 <node concept="Xl_RD" id="7IsGrgJSS0c" role="37wK5m">
                   <property role="Xl_RC" value="LongWestLabel" />
                 </node>
-                <node concept="Xl_RD" id="7IsGrgJSS0d" role="37wK5m">
-                  <property role="Xl_RC" value="west" />
+                <node concept="Rm8GO" id="7TagjgEfbIj" role="37wK5m">
+                  <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                  <ref role="Rm8GQ" to="s6nb:7c_vF20BHJt" resolve="WEST" />
                 </node>
               </node>
             </node>
@@ -7143,7 +7139,7 @@
             </node>
             <node concept="2ShNRf" id="7IsGrgJSS0l" role="33vP2m">
               <node concept="1pGfFk" id="7IsGrgJSS0x" role="2ShVmc">
-                <ref role="37wK5l" to="s6nb:7JXu42kOktP" resolve="SvgPortModel" />
+                <ref role="37wK5l" to="s6nb:7c_vF20C78t" resolve="SvgPortModel" />
                 <node concept="Xl_RD" id="7IsGrgJSS0y" role="37wK5m">
                   <property role="Xl_RC" value="east1" />
                 </node>
@@ -7153,8 +7149,9 @@
                 <node concept="Xl_RD" id="7IsGrgJSS0$" role="37wK5m">
                   <property role="Xl_RC" value="LongEastLabel" />
                 </node>
-                <node concept="Xl_RD" id="7IsGrgJSS0_" role="37wK5m">
-                  <property role="Xl_RC" value="east" />
+                <node concept="Rm8GO" id="7TagjgEftSK" role="37wK5m">
+                  <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                  <ref role="Rm8GQ" to="s6nb:7c_vF20BHJp" resolve="EAST" />
                 </node>
               </node>
             </node>

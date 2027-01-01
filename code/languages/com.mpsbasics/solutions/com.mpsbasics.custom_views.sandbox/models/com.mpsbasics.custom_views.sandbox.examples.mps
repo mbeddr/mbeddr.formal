@@ -2366,8 +2366,9 @@
                 <node concept="2GrUjf" id="6ZoYoxDDCuP" role="37wK5m">
                   <ref role="2Gs0qQ" node="6ZoYoxDDCuF" resolve="inPort" />
                 </node>
-                <node concept="Xl_RD" id="6ZoYoxDDCuQ" role="37wK5m">
-                  <property role="Xl_RC" value="west" />
+                <node concept="Rm8GO" id="7TagjgEfFfC" role="37wK5m">
+                  <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                  <ref role="Rm8GQ" to="s6nb:7c_vF20BHJt" resolve="WEST" />
                 </node>
               </node>
             </node>
@@ -2401,8 +2402,9 @@
                 <node concept="2GrUjf" id="6ZoYoxDDCv2" role="37wK5m">
                   <ref role="2Gs0qQ" node="6ZoYoxDDCuS" resolve="outPort" />
                 </node>
-                <node concept="Xl_RD" id="6ZoYoxDDCv3" role="37wK5m">
-                  <property role="Xl_RC" value="east" />
+                <node concept="Rm8GO" id="7TagjgEfMiS" role="37wK5m">
+                  <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                  <ref role="Rm8GQ" to="s6nb:7c_vF20BHJp" resolve="EAST" />
                 </node>
               </node>
             </node>
@@ -2529,8 +2531,9 @@
                     <node concept="37vLTw" id="6ZoYoxDDCvS" role="37wK5m">
                       <ref role="3cqZAo" node="6ZoYoxDDCvi" resolve="from" />
                     </node>
-                    <node concept="Xl_RD" id="6ZoYoxDDCvT" role="37wK5m">
-                      <property role="Xl_RC" value="east" />
+                    <node concept="Rm8GO" id="7TagjgEfPDX" role="37wK5m">
+                      <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                      <ref role="Rm8GQ" to="s6nb:7c_vF20BHJp" resolve="EAST" />
                     </node>
                   </node>
                 </node>
@@ -2549,8 +2552,9 @@
                     <node concept="37vLTw" id="6ZoYoxDDCvZ" role="37wK5m">
                       <ref role="3cqZAo" node="6ZoYoxDDCvo" resolve="to" />
                     </node>
-                    <node concept="Xl_RD" id="6ZoYoxDDCw0" role="37wK5m">
-                      <property role="Xl_RC" value="west" />
+                    <node concept="Rm8GO" id="7TagjgEfIAQ" role="37wK5m">
+                      <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+                      <ref role="Rm8GQ" to="s6nb:7c_vF20BHJt" resolve="WEST" />
                     </node>
                   </node>
                 </node>
@@ -2658,7 +2662,9 @@
       </node>
       <node concept="37vLTG" id="6ZoYoxDzfDO" role="3clF46">
         <property role="TrG5h" value="side" />
-        <node concept="17QB3L" id="6ZoYoxDD_NE" role="1tU5fm" />
+        <node concept="3uibUv" id="7TagjgEf$a9" role="1tU5fm">
+          <ref role="3uigEE" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+        </node>
       </node>
       <node concept="3clFbS" id="6ZoYoxDDCbA" role="3clF47">
         <node concept="3clFbJ" id="6ZoYoxDDCbB" role="3cqZAp">
@@ -2745,12 +2751,8 @@
                     </node>
                     <node concept="2Iv5rx" id="6ZoYoxDDCcc" role="2OqNvi" />
                   </node>
-                  <node concept="2YIFZM" id="7TagjgDyNAC" role="37wK5m">
-                    <ref role="1Pybhc" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
-                    <ref role="37wK5l" to="s6nb:7c_vF20BHJu" resolve="of" />
-                    <node concept="37vLTw" id="7TagjgDyNAD" role="37wK5m">
-                      <ref role="3cqZAo" node="6ZoYoxDzfDO" resolve="side" />
-                    </node>
+                  <node concept="37vLTw" id="7TagjgEfByx" role="37wK5m">
+                    <ref role="3cqZAo" node="6ZoYoxDzfDO" resolve="side" />
                   </node>
                   <node concept="2OqwBi" id="6ZoYoxDDCce" role="37wK5m">
                     <node concept="37vLTw" id="6ZoYoxDDCcf" role="2Oq$k0">

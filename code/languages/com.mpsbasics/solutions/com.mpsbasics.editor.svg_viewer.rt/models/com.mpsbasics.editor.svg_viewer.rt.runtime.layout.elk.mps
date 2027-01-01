@@ -252,9 +252,7 @@
     </node>
     <node concept="312cEg" id="7IsGrgMX3HM" role="jymVt">
       <property role="TrG5h" value="direction" />
-      <node concept="3uibUv" id="7IsGrgMX3HO" role="1tU5fm">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7TagjgEm9L$" role="1tU5fm" />
       <node concept="3Tm1VV" id="7IsGrgMX3HP" role="1B3o_S" />
     </node>
     <node concept="312cEg" id="7IsGrgMX3HQ" role="jymVt">
@@ -8000,9 +7998,7 @@
     </node>
     <node concept="312cEg" id="ALyYuEusTG" role="jymVt">
       <property role="TrG5h" value="direction" />
-      <node concept="3uibUv" id="ALyYuEusTJ" role="1tU5fm">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
+      <node concept="17QB3L" id="7TagjgEm9L_" role="1tU5fm" />
       <node concept="3Tm1VV" id="ALyYuEusTK" role="1B3o_S" />
     </node>
     <node concept="312cEg" id="ALyYuEusTL" role="jymVt">
