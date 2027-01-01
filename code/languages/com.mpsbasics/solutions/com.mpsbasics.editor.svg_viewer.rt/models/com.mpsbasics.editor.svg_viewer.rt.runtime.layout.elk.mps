@@ -397,19 +397,19 @@
       <node concept="37vLTG" id="7JXu42kONNC" role="3clF46">
         <property role="TrG5h" value="side" />
         <property role="2Lvdk3" value="side" />
-        <node concept="17QB3L" id="7c_vF1VbPDG" role="1tU5fm" />
+        <node concept="3uibUv" id="7c_vF20Wqxa" role="1tU5fm">
+          <ref role="3uigEE" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+        </node>
       </node>
       <node concept="3clFbS" id="7JXu42kONNF" role="3clF47">
         <node concept="3clFbJ" id="7JXu42kONNG" role="3cqZAp">
-          <node concept="2OqwBi" id="7JXu42kONNJ" role="3clFbw">
-            <node concept="Xl_RD" id="7JXu42kONNM" role="2Oq$k0">
-              <property role="Xl_RC" value="north" />
+          <node concept="3clFbC" id="7c_vF20Wqxu" role="3clFbw">
+            <node concept="37vLTw" id="7c_vF20Wqxv" role="3uHU7B">
+              <ref role="3cqZAo" node="7JXu42kONNC" resolve="side" />
             </node>
-            <node concept="liA8E" id="7JXu42kONNN" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-              <node concept="37vLTw" id="7JXu42kONNO" role="37wK5m">
-                <ref role="3cqZAo" node="7JXu42kONNC" resolve="side" />
-              </node>
+            <node concept="Rm8GO" id="7c_vF20Wqxz" role="3uHU7w">
+              <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+              <ref role="Rm8GQ" to="s6nb:7c_vF20BHJn" resolve="NORTH" />
             </node>
           </node>
           <node concept="3clFbS" id="7JXu42kONNP" role="3clFbx">
@@ -422,15 +422,13 @@
           </node>
         </node>
         <node concept="3clFbJ" id="7JXu42kONNS" role="3cqZAp">
-          <node concept="2OqwBi" id="7JXu42kONNV" role="3clFbw">
-            <node concept="Xl_RD" id="7JXu42kONNY" role="2Oq$k0">
-              <property role="Xl_RC" value="south" />
+          <node concept="3clFbC" id="7c_vF20X8g$" role="3clFbw">
+            <node concept="37vLTw" id="7c_vF20X8g_" role="3uHU7B">
+              <ref role="3cqZAo" node="7JXu42kONNC" resolve="side" />
             </node>
-            <node concept="liA8E" id="7JXu42kONNZ" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-              <node concept="37vLTw" id="7JXu42kONO0" role="37wK5m">
-                <ref role="3cqZAo" node="7JXu42kONNC" resolve="side" />
-              </node>
+            <node concept="Rm8GO" id="7c_vF20X8gD" role="3uHU7w">
+              <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+              <ref role="Rm8GQ" to="s6nb:7c_vF20BHJr" resolve="SOUTH" />
             </node>
           </node>
           <node concept="3clFbS" id="7JXu42kONO1" role="3clFbx">
@@ -443,15 +441,13 @@
           </node>
         </node>
         <node concept="3clFbJ" id="7JXu42kONO4" role="3cqZAp">
-          <node concept="2OqwBi" id="7JXu42kONO7" role="3clFbw">
-            <node concept="Xl_RD" id="7JXu42kONOa" role="2Oq$k0">
-              <property role="Xl_RC" value="west" />
+          <node concept="3clFbC" id="7c_vF20XPY6" role="3clFbw">
+            <node concept="37vLTw" id="7c_vF20XPY7" role="3uHU7B">
+              <ref role="3cqZAo" node="7JXu42kONNC" resolve="side" />
             </node>
-            <node concept="liA8E" id="7JXu42kONOb" role="2OqNvi">
-              <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-              <node concept="37vLTw" id="7JXu42kONOc" role="37wK5m">
-                <ref role="3cqZAo" node="7JXu42kONNC" resolve="side" />
-              </node>
+            <node concept="Rm8GO" id="7c_vF20XPYb" role="3uHU7w">
+              <ref role="1Px2BO" to="s6nb:7c_vF20BHJk" resolve="SvgPortSide" />
+              <ref role="Rm8GQ" to="s6nb:7c_vF20BHJt" resolve="WEST" />
             </node>
           </node>
           <node concept="3clFbS" id="7JXu42kONOd" role="3clFbx">
