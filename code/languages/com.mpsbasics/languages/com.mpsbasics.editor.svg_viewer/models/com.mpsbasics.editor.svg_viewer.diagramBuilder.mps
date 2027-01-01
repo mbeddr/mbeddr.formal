@@ -173,9 +173,6 @@
       <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
         <child id="540871147943773366" name="argument" index="25WWJ7" />
       </concept>
-      <concept id="1151688443754" name="jetbrains.mps.baseLanguage.collections.structure.ListType" flags="in" index="_YKpA">
-        <child id="1151688676805" name="elementType" index="_ZDj9" />
-      </concept>
       <concept id="1151689724996" name="jetbrains.mps.baseLanguage.collections.structure.SequenceType" flags="in" index="A3Dl8">
         <child id="1151689745422" name="elementType" index="A3Ik2" />
       </concept>
@@ -243,10 +240,8 @@
           </node>
           <node concept="3rvAFt" id="3MSqLL2OKpA" role="3rvSg0">
             <node concept="17QB3L" id="3MSqLL2OKpD" role="3rvQeY" />
-            <node concept="_YKpA" id="7c_vF1ZXjUr" role="3rvSg0">
-              <node concept="3Tqbb2" id="7c_vF1ZXjUs" role="_ZDj9">
-                <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF214gi$" role="3rvSg0">
+              <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
             </node>
           </node>
         </node>
@@ -280,10 +275,8 @@
           </node>
           <node concept="3rvAFt" id="3MSqLL2S2BX" role="3rvSg0">
             <node concept="17QB3L" id="3MSqLL2S2C0" role="3rvQeY" />
-            <node concept="_YKpA" id="7c_vF1ZXjVw" role="3rvSg0">
-              <node concept="3Tqbb2" id="7c_vF1ZXjVx" role="_ZDj9">
-                <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF214giQ" role="3rvSg0">
+              <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
             </node>
           </node>
         </node>
@@ -312,10 +305,8 @@
         </node>
         <node concept="3rvAFt" id="3MSqLL32fSw" role="3rvSg0">
           <node concept="17QB3L" id="3MSqLL32fSz" role="3rvQeY" />
-          <node concept="_YKpA" id="7c_vF1ZXjVN" role="3rvSg0">
-            <node concept="3Tqbb2" id="7c_vF1ZXjVO" role="_ZDj9">
-              <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-            </node>
+          <node concept="2I9FWS" id="7c_vF214gj8" role="3rvSg0">
+            <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
           </node>
         </node>
       </node>
@@ -369,10 +360,8 @@
           </node>
           <node concept="3rvAFt" id="3MSqLL32lOZ" role="3rvSg0">
             <node concept="17QB3L" id="3MSqLL32lP2" role="3rvQeY" />
-            <node concept="_YKpA" id="7c_vF1ZXjWS" role="3rvSg0">
-              <node concept="3Tqbb2" id="7c_vF1ZXjWT" role="_ZDj9">
-                <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF214gkc" role="3rvSg0">
+              <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
             </node>
           </node>
         </node>
@@ -522,10 +511,8 @@
           </node>
           <node concept="3rvAFt" id="3MSqLL2OMsA" role="3rvSg0">
             <node concept="17QB3L" id="3MSqLL2OMsD" role="3rvQeY" />
-            <node concept="_YKpA" id="7c_vF1ZXjXb" role="3rvSg0">
-              <node concept="3Tqbb2" id="7c_vF1ZXjXc" role="_ZDj9">
-                <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF214gku" role="3rvSg0">
+              <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
             </node>
           </node>
         </node>
@@ -556,10 +543,8 @@
             <property role="2Lvdk3" value="byKey" />
             <node concept="3rvAFt" id="3MSqLL2OMsW" role="1tU5fm">
               <node concept="17QB3L" id="3MSqLL2OMsZ" role="3rvQeY" />
-              <node concept="_YKpA" id="7c_vF1ZXjYg" role="3rvSg0">
-                <node concept="3Tqbb2" id="7c_vF1ZXjYh" role="_ZDj9">
-                  <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-                </node>
+              <node concept="2I9FWS" id="7c_vF214gkK" role="3rvSg0">
+                <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
               </node>
             </node>
             <node concept="3EllGN" id="3MSqLL2OMt3" role="33vP2m">
@@ -588,10 +573,8 @@
                 <node concept="2ShNRf" id="3MSqLL2OMtn" role="37vLTx">
                   <node concept="3rGOSV" id="3MSqLL2OMtp" role="2ShVmc">
                     <node concept="17QB3L" id="3MSqLL2OMtq" role="3rHrn6" />
-                    <node concept="_YKpA" id="7c_vF1ZXjZl" role="3rHtpV">
-                      <node concept="3Tqbb2" id="7c_vF1ZXjZm" role="_ZDj9">
-                        <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-                      </node>
+                    <node concept="2I9FWS" id="7c_vF214glO" role="3rHtpV">
+                      <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
                     </node>
                   </node>
                 </node>
@@ -618,10 +601,8 @@
           <node concept="3cpWsn" id="3MSqLL2OMtG" role="3cpWs9">
             <property role="TrG5h" value="existing" />
             <property role="2Lvdk3" value="existing" />
-            <node concept="_YKpA" id="7c_vF1ZXk0q" role="1tU5fm">
-              <node concept="3Tqbb2" id="7c_vF1ZXk0r" role="_ZDj9">
-                <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF214gm6" role="1tU5fm">
+              <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
             </node>
             <node concept="3EllGN" id="3MSqLL2OMtL" role="33vP2m">
               <node concept="37vLTw" id="3MSqLL2OMtO" role="3ElQJh">
@@ -705,10 +686,8 @@
           </node>
           <node concept="3rvAFt" id="3MSqLL2OSDK" role="3rvSg0">
             <node concept="17QB3L" id="3MSqLL2OSDN" role="3rvQeY" />
-            <node concept="_YKpA" id="7c_vF1ZXk0H" role="3rvSg0">
-              <node concept="3Tqbb2" id="7c_vF1ZXk0I" role="_ZDj9">
-                <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF214gmo" role="3rvSg0">
+              <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
             </node>
           </node>
         </node>
@@ -732,10 +711,8 @@
             <property role="2Lvdk3" value="byKey" />
             <node concept="3rvAFt" id="3MSqLL2OSE3" role="1tU5fm">
               <node concept="17QB3L" id="3MSqLL2OSE6" role="3rvQeY" />
-              <node concept="_YKpA" id="7c_vF1ZXk10" role="3rvSg0">
-                <node concept="3Tqbb2" id="7c_vF1ZXk11" role="_ZDj9">
-                  <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-                </node>
+              <node concept="2I9FWS" id="7c_vF214gns" role="3rvSg0">
+                <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
               </node>
             </node>
             <node concept="3EllGN" id="3MSqLL2OSEa" role="33vP2m">
@@ -771,10 +748,8 @@
           <node concept="3cpWsn" id="3MSqLL2OSEw" role="3cpWs9">
             <property role="TrG5h" value="found" />
             <property role="2Lvdk3" value="found" />
-            <node concept="_YKpA" id="7c_vF1ZXk25" role="1tU5fm">
-              <node concept="3Tqbb2" id="7c_vF1ZXk26" role="_ZDj9">
-                <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF214gnI" role="1tU5fm">
+              <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
             </node>
             <node concept="3EllGN" id="3MSqLL2OSE_" role="33vP2m">
               <node concept="37vLTw" id="3MSqLL2OSEC" role="3ElQJh">
@@ -1425,10 +1400,8 @@
               </node>
               <node concept="3rvAFt" id="3MSqLL2OLyW" role="3rvSg0">
                 <node concept="17QB3L" id="3MSqLL2OLyZ" role="3rvQeY" />
-                <node concept="_YKpA" id="7c_vF1ZXk2o" role="3rvSg0">
-                  <node concept="3Tqbb2" id="7c_vF1ZXk2p" role="_ZDj9">
-                    <ref role="ehGHo" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
-                  </node>
+                <node concept="2I9FWS" id="7c_vF214go0" role="3rvSg0">
+                  <ref role="2I9WkF" to="g2od:7JXu42kShmF" resolve="ISvgConnectable" />
                 </node>
               </node>
             </node>
