@@ -69300,10 +69300,8 @@
         <node concept="3cpWs8" id="2XaKQ3QJLlS" role="3cqZAp">
           <node concept="3cpWsn" id="2XaKQ3QJLlR" role="3cpWs9">
             <property role="TrG5h" value="targets" />
-            <node concept="_YKpA" id="7Sln6HsklQv" role="1tU5fm">
-              <node concept="3uibUv" id="2XaKQ3QJLlU" role="_ZDj9">
-                <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-              </node>
+            <node concept="2I9FWS" id="7c_vF23BRpu" role="1tU5fm">
+              <ref role="2I9WkF" to="5rf1:7Sln6Ho3C6O" resolve="ISysMLv2Element" />
             </node>
             <node concept="2YIFZM" id="2XaKQ3QJNBy" role="33vP2m">
               <ref role="1Pybhc" to="5wt7:5LhAU6C8Tbg" resolve="FeatureRefPolicy" />
