@@ -54,6 +54,15 @@ The caller names what to review, as one of:
 
 If nothing is named, review the root open in the editor (`mps_mcp_get_current_editor_root_node`).
 
+**Narrow a module or change-set review to models that contain code.** Review only models that use
+`jetbrains.mps.baseLanguage` (directly or through a devkit; check the model's used languages through
+MCP). Structure models and pure DSL instance models (sandboxes, tutorial lessons, libraries of DSL
+content) qualify only if they use BaseLanguage. Inside a qualifying model, review and list only roots
+that contain BaseLanguage code (classes, behavior methods, rule bodies, query functions). In the
+coverage section, name the qualifying models and the roots you reviewed; give the excluded models
+only as one count. Category 12 (placement) is the exception: it is judged from the structure and
+constraints of the languages whose slots you check, not from code-bearing roots.
+
 Pass `projectPath` (the MPS project directory, not the repository root) on every MCP call; see
 `CLAUDE.md`.
 
