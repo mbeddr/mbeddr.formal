@@ -51,6 +51,7 @@
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <property id="1156234966388" name="shortDescription" index="OYnhT" />
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -233,6 +234,7 @@
     <property role="TrG5h" value="ViewGraphParameter" />
     <property role="34LRSv" value="graph" />
     <property role="3GE5qa" value="view_definition.special_params" />
+    <property role="OYnhT" value="the graph builder of a view with a diagram output" />
     <ref role="1TJDcQ" to="tpee:g76ryKb" resolve="ConceptFunctionParameter" />
   </node>
   <node concept="1TIwiD" id="6ZoYoxDwdBJ">
@@ -317,6 +319,7 @@
     <property role="34LRSv" value="table" />
     <property role="R4oN_" value="the table builder of a view with a table output" />
     <property role="3GE5qa" value="view_definition.special_params" />
+    <property role="OYnhT" value="the table builder of a view with a table output" />
     <ref role="1TJDcQ" to="tpee:g76ryKb" resolve="ConceptFunctionParameter" />
   </node>
   <node concept="1TIwiD" id="7ehlOh1_RVW">
@@ -333,6 +336,7 @@
     <property role="34LRSv" value="matrix" />
     <property role="R4oN_" value="the builder of the matrix that the view shows" />
     <property role="3GE5qa" value="view_definition.special_params" />
+    <property role="OYnhT" value="the matrix builder of a view with a matrix output" />
     <ref role="1TJDcQ" to="tpee:g76ryKb" resolve="ConceptFunctionParameter" />
   </node>
   <node concept="1TIwiD" id="7TagjgDchnY">
