@@ -23565,7 +23565,9 @@
       </node>
       <node concept="37vLTG" id="4bF5GcSeRQO" role="3clF46">
         <property role="TrG5h" value="relationship" />
-        <node concept="3Tqbb2" id="4bF5GcSeRQP" role="1tU5fm" />
+        <node concept="3Tqbb2" id="4bF5GcSeRQP" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+        </node>
       </node>
       <node concept="3clFbS" id="4bF5GcSiC1E" role="3clF47">
         <node concept="3cpWs8" id="4bF5GcSiC1F" role="3cqZAp">
@@ -31160,7 +31162,9 @@
       </node>
       <node concept="37vLTG" id="39$mPNR279c" role="3clF46">
         <property role="TrG5h" value="relationship" />
-        <node concept="3Tqbb2" id="39$mPNR279d" role="1tU5fm" />
+        <node concept="3Tqbb2" id="39$mPNR279d" role="1tU5fm">
+          <ref role="ehGHo" to="5rf1:7Sln6Ho3C6O" resolve="ISysMLv2Element" />
+        </node>
       </node>
       <node concept="37vLTG" id="39$mPNR279e" role="3clF46">
         <property role="TrG5h" value="hint" />

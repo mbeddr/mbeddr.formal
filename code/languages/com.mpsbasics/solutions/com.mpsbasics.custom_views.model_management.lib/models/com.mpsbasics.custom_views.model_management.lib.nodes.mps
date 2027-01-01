@@ -13,6 +13,7 @@
     <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
     <import index="pdcq" ref="r:a0b8e94f-cc20-4d8d-baf1-7263c523197b(com.mpsbasics.custom_views.model_management.lib.support)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
+    <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -91,6 +92,7 @@
       </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="7400021826771268254" name="jetbrains.mps.lang.smodel.structure.SNodePointerType" flags="ig" index="2sp9CU" />
       <concept id="7400021826774799413" name="jetbrains.mps.lang.smodel.structure.NodePointerExpression" flags="ng" index="2tJFMh">
         <child id="7400021826774799510" name="ref" index="2tJFKM" />
       </concept>
@@ -319,9 +321,7 @@
     <property role="DNeCb" value="true" />
     <node concept="6BkBa" id="7ehlOgZX0ZO" role="6BkB1">
       <property role="TrG5h" value="root" />
-      <node concept="3uibUv" id="7ehlOgZX0ZP" role="6JM3q">
-        <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
-      </node>
+      <node concept="2sp9CU" id="7TagjgF8CTK" role="6JM3q" />
       <node concept="2tJFMh" id="7ehlOgZX0ZQ" role="6JM37">
         <node concept="1dCxOE" id="7ehlOgZX0ZR" role="2tJFKM">
           <property role="2OI7jA" value="8995527966026754557" />

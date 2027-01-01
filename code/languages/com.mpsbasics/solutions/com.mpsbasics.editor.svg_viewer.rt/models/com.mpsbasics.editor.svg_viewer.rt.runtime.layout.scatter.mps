@@ -22,7 +22,6 @@
       </concept>
       <concept id="1153417849900" name="jetbrains.mps.baseLanguage.structure.GreaterThanOrEqualsExpression" flags="nn" index="2d3UOw" />
       <concept id="1215695189714" name="jetbrains.mps.baseLanguage.structure.PlusAssignmentExpression" flags="nn" index="d57v9" />
-      <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
       <concept id="1239714755177" name="jetbrains.mps.baseLanguage.structure.AbstractUnaryNumberOperation" flags="nn" index="2$Kvd9">
         <child id="1239714902950" name="expression" index="2$L3a6" />
       </concept>
@@ -61,9 +60,6 @@
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
-      </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
-        <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1092119917967" name="jetbrains.mps.baseLanguage.structure.MulExpression" flags="nn" index="17qRlL" />
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
@@ -118,16 +114,12 @@
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
-      <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk">
-        <child id="1212687122400" name="typeParameter" index="1pMfVU" />
-      </concept>
       <concept id="1107461130800" name="jetbrains.mps.baseLanguage.structure.Classifier" flags="ng" index="3pOWGL">
         <child id="5375687026011219971" name="member" index="jymVt" unordered="true" />
       </concept>
       <concept id="7812454656619025412" name="jetbrains.mps.baseLanguage.structure.LocalMethodCall" flags="nn" index="1rXfSq" />
       <concept id="1107535904670" name="jetbrains.mps.baseLanguage.structure.ClassifierType" flags="in" index="3uibUv">
         <reference id="1107535924139" name="classifier" index="3uigEE" />
-        <child id="1109201940907" name="parameter" index="11_B2D" />
       </concept>
       <concept id="1081773326031" name="jetbrains.mps.baseLanguage.structure.BinaryOperation" flags="nn" index="3uHJSO">
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
@@ -409,17 +401,14 @@
         <node concept="3cpWs8" id="5qYffcW0vtC" role="3cqZAp">
           <node concept="3cpWsn" id="5qYffcW0vtB" role="3cpWs9">
             <property role="TrG5h" value="topLevel" />
-            <node concept="3uibUv" id="5qYffcW0vtD" role="1tU5fm">
-              <ref role="3uigEE" to="33ny:~List" resolve="List" />
-              <node concept="3uibUv" id="5qYffcW0vtE" role="11_B2D">
+            <node concept="_YKpA" id="7TagjgFv6kP" role="1tU5fm">
+              <node concept="3uibUv" id="7TagjgFv6kQ" role="_ZDj9">
                 <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
               </node>
             </node>
             <node concept="2ShNRf" id="5qYffcW0vx_" role="33vP2m">
-              <node concept="1pGfFk" id="5qYffcW0vxE" role="2ShVmc">
-                <property role="373rjd" value="true" />
-                <ref role="37wK5l" to="33ny:~ArrayList.&lt;init&gt;()" resolve="ArrayList" />
-                <node concept="3uibUv" id="5qYffcW0vxF" role="1pMfVU">
+              <node concept="Tc6Ow" id="7TagjgFv6kV" role="2ShVmc">
+                <node concept="3uibUv" id="7TagjgFv6kW" role="HW$YZ">
                   <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
                 </node>
               </node>
@@ -543,9 +532,8 @@
                     <node concept="37vLTw" id="5qYffcW0vyf" role="2Oq$k0">
                       <ref role="3cqZAo" node="5qYffcW0vtB" resolve="topLevel" />
                     </node>
-                    <node concept="liA8E" id="5qYffcW0vKH" role="2OqNvi">
-                      <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                      <node concept="37vLTw" id="5qYffcW0vKI" role="37wK5m">
+                    <node concept="TSZUe" id="7TagjgFv6kY" role="2OqNvi">
+                      <node concept="37vLTw" id="7TagjgFv6kZ" role="25WWJ7">
                         <ref role="3cqZAo" node="5qYffcW0vuj" resolve="n" />
                       </node>
                     </node>
@@ -872,9 +860,8 @@
       <property role="TrG5h" value="packShelves" />
       <node concept="37vLTG" id="5qYffcW0HI$" role="3clF46">
         <property role="TrG5h" value="items" />
-        <node concept="3uibUv" id="5qYffcW0HI_" role="1tU5fm">
-          <ref role="3uigEE" to="33ny:~List" resolve="List" />
-          <node concept="3uibUv" id="5qYffcW0HIA" role="11_B2D">
+        <node concept="_YKpA" id="7TagjgFv6kS" role="1tU5fm">
+          <node concept="3uibUv" id="7TagjgFv6kT" role="_ZDj9">
             <ref role="3uigEE" to="s6nb:7JXu42kiera" resolve="SvgNodeModel" />
           </node>
         </node>

@@ -56,9 +56,7 @@
       <concept id="1146644602865" name="jetbrains.mps.baseLanguage.structure.PublicVisibility" flags="nn" index="3Tm1VV" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
-      <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
-        <reference id="1138405853777" name="concept" index="ehGHo" />
-      </concept>
+      <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -82,9 +80,7 @@
       <property role="TrG5h" value="structure" />
       <node concept="3Tm1VV" id="1rVG7RqNeAz" role="1B3o_S" />
       <node concept="A3Dl8" id="1rVG7RqNeA$" role="3clF45">
-        <node concept="3Tqbb2" id="1rVG7RqNeAA" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
-        </node>
+        <node concept="3Tqbb2" id="1rVG7RqNeAA" role="A3Ik2" />
       </node>
       <node concept="3clFbS" id="1rVG7RqNeAB" role="3clF47" />
     </node>
@@ -100,9 +96,7 @@
       <property role="TrG5h" value="subStructure" />
       <node concept="3Tm1VV" id="1rVG7RqNeAH" role="1B3o_S" />
       <node concept="A3Dl8" id="1rVG7RqNeAI" role="3clF45">
-        <node concept="3Tqbb2" id="1rVG7RqNeAK" role="A3Ik2">
-          <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
-        </node>
+        <node concept="3Tqbb2" id="1rVG7RqNeAK" role="A3Ik2" />
       </node>
       <node concept="3clFbS" id="1rVG7RqNeAL" role="3clF47" />
     </node>
