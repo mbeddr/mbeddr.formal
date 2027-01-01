@@ -51,7 +51,6 @@
       <concept id="1081236700937" name="jetbrains.mps.baseLanguage.structure.StaticMethodCall" flags="nn" index="2YIFZM">
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
       </concept>
-      <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
       <concept id="1068390468198" name="jetbrains.mps.baseLanguage.structure.ClassConcept" flags="ig" index="312cEu" />
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
         <child id="1068431790190" name="initializer" index="33vP2m" />
@@ -75,10 +74,6 @@
       </concept>
       <concept id="1068580123155" name="jetbrains.mps.baseLanguage.structure.ExpressionStatement" flags="nn" index="3clFbF">
         <child id="1068580123156" name="expression" index="3clFbG" />
-      </concept>
-      <concept id="1068580123159" name="jetbrains.mps.baseLanguage.structure.IfStatement" flags="nn" index="3clFbJ">
-        <child id="1068580123160" name="condition" index="3clFbw" />
-        <child id="1068580123161" name="ifTrue" index="3clFbx" />
       </concept>
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
@@ -122,7 +117,6 @@
         <child id="8276990574886367508" name="body" index="1zxBo7" />
       </concept>
       <concept id="1146644602865" name="jetbrains.mps.baseLanguage.structure.PublicVisibility" flags="nn" index="3Tm1VV" />
-      <concept id="1146644623116" name="jetbrains.mps.baseLanguage.structure.PrivateVisibility" flags="nn" index="3Tm6S6" />
       <concept id="1116615150612" name="jetbrains.mps.baseLanguage.structure.ClassifierClassExpression" flags="nn" index="3VsKOn">
         <reference id="1116615189566" name="classifier" index="3VsUkX" />
       </concept>
@@ -158,21 +152,11 @@
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
-      <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
-        <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
-      </concept>
       <concept id="1196978630214" name="jetbrains.mps.lang.core.structure.IResolveInfo" flags="ngI" index="2Lv6Xg">
         <property id="1196978656277" name="resolveInfo" index="2Lvdk3" />
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
-      </concept>
-      <concept id="709746936026466394" name="jetbrains.mps.lang.core.structure.ChildAttribute" flags="ng" index="3VBwX9">
-        <property id="709746936026609031" name="linkId" index="3V$3ak" />
-        <property id="709746936026609029" name="role_DebugInfo" index="3V$3am" />
-      </concept>
-      <concept id="4452961908202556907" name="jetbrains.mps.lang.core.structure.BaseCommentAttribute" flags="ng" index="1X3_iC">
-        <child id="3078666699043039389" name="commentedNode" index="8Wnug" />
       </concept>
     </language>
     <language id="1a8554c4-eb84-43ba-8c34-6f0d90c6e75a" name="jetbrains.mps.lang.smodel.query">
@@ -296,43 +280,9 @@
       </node>
     </node>
     <node concept="2tJIrI" id="2W2tyeSVVIg" role="jymVt" />
-    <node concept="Wx3nA" id="2W2tyeSVWJM" role="jymVt">
-      <property role="TrG5h" value="initialized" />
-      <node concept="3Tm6S6" id="2W2tyeSVVVB" role="1B3o_S" />
-      <node concept="10P_77" id="2W2tyeSVWma" role="1tU5fm" />
-      <node concept="3clFbT" id="2W2tyeSVWYG" role="33vP2m" />
-    </node>
     <node concept="2YIFZL" id="2W2tyeSVY1v" role="jymVt">
       <property role="TrG5h" value="initialize" />
       <node concept="3clFbS" id="2W2tyeSVY1y" role="3clF47">
-        <node concept="2xdQw9" id="7kZm0Up3JjI" role="3cqZAp">
-          <property role="2xdLsb" value="gZ5fh_4/error" />
-          <node concept="Xl_RD" id="7kZm0Up3JjK" role="9lYJi">
-            <property role="Xl_RC" value="initialize called" />
-          </node>
-        </node>
-        <node concept="1X3_iC" id="7kZm0Up3WkC" role="lGtFl">
-          <property role="3V$3am" value="statement" />
-          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
-          <node concept="3clFbJ" id="2W2tyeSWBrr" role="8Wnug">
-            <node concept="3clFbS" id="2W2tyeSWBrt" role="3clFbx">
-              <node concept="3cpWs6" id="2W2tyeSWCv8" role="3cqZAp" />
-            </node>
-            <node concept="37vLTw" id="2W2tyeSWC3K" role="3clFbw">
-              <ref role="3cqZAo" node="2W2tyeSVWJM" resolve="initialized" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="2W2tyeSWDuW" role="3cqZAp">
-          <node concept="37vLTI" id="2W2tyeSWEl7" role="3clFbG">
-            <node concept="3clFbT" id="2W2tyeSWEzO" role="37vLTx">
-              <property role="3clFbU" value="true" />
-            </node>
-            <node concept="37vLTw" id="2W2tyeSWDuU" role="37vLTJ">
-              <ref role="3cqZAo" node="2W2tyeSVWJM" resolve="initialized" />
-            </node>
-          </node>
-        </node>
         <node concept="L3pyB" id="2W2tyeSWawU" role="3cqZAp">
           <node concept="3clFbS" id="2W2tyeSWawW" role="L3pyw">
             <node concept="3cpWs8" id="2W2tyeSYSMd" role="3cqZAp">

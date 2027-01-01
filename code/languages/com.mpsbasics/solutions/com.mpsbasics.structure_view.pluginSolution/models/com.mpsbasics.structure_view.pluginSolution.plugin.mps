@@ -42,6 +42,7 @@
     <import index="q45o" ref="r:0afdd509-476d-43c4-9fa1-c1af7da5a4ee(com.mpsbasics.structure_view.behavior)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="tpcu" ref="r:00000000-0000-4000-0000-011c89590282(jetbrains.mps.lang.core.behavior)" />
+    <import index="zn9m" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.util(MPS.IDEA/)" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -179,7 +180,6 @@
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
-      <concept id="1073063089578" name="jetbrains.mps.baseLanguage.structure.SuperMethodCall" flags="nn" index="3nyPlj" />
       <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk" />
       <concept id="1107461130800" name="jetbrains.mps.baseLanguage.structure.Classifier" flags="ng" index="3pOWGL">
         <property id="521412098689998745" name="nonStatic" index="2bfB8j" />
@@ -488,8 +488,8 @@
                           <property role="2bfB8j" value="true" />
                           <property role="jj94n" value="Anonymous in FASTENStructureViewModel() in FASTENStructureViewModel" />
                           <property role="TrG5h" value="SNodeChangeListenerAdapter$anonymous" />
-                          <ref role="1Y3XeK" to="mhbf:~SNodeChangeListenerAdapter" resolve="SNodeChangeListenerAdapter" />
-                          <ref role="37wK5l" to="mhbf:~SNodeChangeListenerAdapter.&lt;init&gt;()" resolve="SNodeChangeListenerAdapter" />
+                          <ref role="1Y3XeK" to="mhbf:~SNodeChangeListener" resolve="SNodeChangeListener" />
+                          <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
                           <node concept="3clFb_" id="1rVG7RqOmuc" role="jymVt">
                             <property role="TrG5h" value="propertyChanged" />
                             <node concept="3cqZAl" id="1rVG7RqOmuf" role="3clF45" />
@@ -518,14 +518,6 @@
                                     <node concept="liA8E" id="1rVG7RqOmuq" role="2OqNvi">
                                       <ref role="37wK5l" to="mhbf:~SNode.getContainingRoot()" resolve="getContainingRoot" />
                                     </node>
-                                  </node>
-                                </node>
-                              </node>
-                              <node concept="3clFbF" id="1rVG7RqOmur" role="3cqZAp">
-                                <node concept="3nyPlj" id="1rVG7RqOmus" role="3clFbG">
-                                  <ref role="37wK5l" to="mhbf:~SNodeChangeListenerAdapter.propertyChanged(org.jetbrains.mps.openapi.event.SPropertyChangeEvent)" resolve="propertyChanged" />
-                                  <node concept="37vLTw" id="1rVG7RqOmut" role="37wK5m">
-                                    <ref role="3cqZAo" node="1rVG7RqOmug" resolve="event" />
                                   </node>
                                 </node>
                               </node>
@@ -566,14 +558,6 @@
                                   </node>
                                 </node>
                               </node>
-                              <node concept="3clFbF" id="1rVG7RqOmuJ" role="3cqZAp">
-                                <node concept="3nyPlj" id="1rVG7RqOmuK" role="3clFbG">
-                                  <ref role="37wK5l" to="mhbf:~SNodeChangeListenerAdapter.nodeAdded(org.jetbrains.mps.openapi.event.SNodeAddEvent)" resolve="nodeAdded" />
-                                  <node concept="37vLTw" id="1rVG7RqOmuL" role="37wK5m">
-                                    <ref role="3cqZAo" node="1rVG7RqOmu$" resolve="event" />
-                                  </node>
-                                </node>
-                              </node>
                             </node>
                             <node concept="2AHcQZ" id="1rVG7RqOmuM" role="2AJF6D">
                               <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
@@ -608,14 +592,6 @@
                                     <node concept="liA8E" id="1rVG7RqOmv2" role="2OqNvi">
                                       <ref role="37wK5l" to="mhbf:~SNode.getContainingRoot()" resolve="getContainingRoot" />
                                     </node>
-                                  </node>
-                                </node>
-                              </node>
-                              <node concept="3clFbF" id="1rVG7RqOmv3" role="3cqZAp">
-                                <node concept="3nyPlj" id="1rVG7RqOmv4" role="3clFbG">
-                                  <ref role="37wK5l" to="mhbf:~SNodeChangeListenerAdapter.nodeRemoved(org.jetbrains.mps.openapi.event.SNodeRemoveEvent)" resolve="nodeRemoved" />
-                                  <node concept="37vLTw" id="1rVG7RqOmv5" role="37wK5m">
-                                    <ref role="3cqZAo" node="1rVG7RqOmuS" resolve="event" />
                                   </node>
                                 </node>
                               </node>
@@ -1789,6 +1765,13 @@
       </node>
       <node concept="3Tm6S6" id="1rVG7RqZYVZ" role="1B3o_S" />
     </node>
+    <node concept="312cEg" id="WQpJp84x2O" role="jymVt">
+      <property role="TrG5h" value="myRegistration" />
+      <node concept="3uibUv" id="WQpJp84x2Q" role="1tU5fm">
+        <ref role="3uigEE" to="v23q:~Disposable" resolve="Disposable" />
+      </node>
+      <node concept="3Tm6S6" id="WQpJp84x2R" role="1B3o_S" />
+    </node>
     <node concept="3clFbW" id="1rVG7RqZYW0" role="jymVt">
       <node concept="3cqZAl" id="1rVG7RqZYW1" role="3clF45" />
       <node concept="37vLTG" id="1rVG7RqZYW2" role="3clF46">
@@ -1814,36 +1797,37 @@
     <node concept="3clFb_" id="1rVG7RqZYWa" role="jymVt">
       <property role="TrG5h" value="register" />
       <node concept="3clFbS" id="1rVG7RqZYWb" role="3clF47">
-        <node concept="3clFbF" id="1rVG7RqZYWc" role="3cqZAp">
-          <node concept="2OqwBi" id="1rVG7RqZZ0Y" role="3clFbG">
-            <node concept="2OqwBi" id="1rVG7RqZYYF" role="2Oq$k0">
-              <node concept="2YIFZM" id="1rVG7RqZYXM" role="2Oq$k0">
-                <ref role="1Pybhc" to="9ti4:~Extensions" resolve="Extensions" />
-                <ref role="37wK5l" to="9ti4:~Extensions.getArea(com.intellij.openapi.extensions.AreaInstance)" resolve="getArea" />
-                <node concept="10Nm6u" id="1rVG7RqZYXN" role="37wK5m" />
+        <node concept="3clFbF" id="WQpJp84Ye9" role="3cqZAp">
+          <node concept="37vLTI" id="WQpJp84Yea" role="3clFbG">
+            <node concept="37vLTw" id="WQpJp84Yeb" role="37vLTJ">
+              <ref role="3cqZAo" node="WQpJp84x2O" resolve="myRegistration" />
+            </node>
+            <node concept="2YIFZM" id="WQpJp84Yeh" role="37vLTx">
+              <ref role="1Pybhc" to="zn9m:~Disposer" resolve="Disposer" />
+              <ref role="37wK5l" to="zn9m:~Disposer.newDisposable()" resolve="newDisposable" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="WQpJp84CHm" role="3cqZAp">
+          <node concept="2OqwBi" id="WQpJp84CLp" role="3clFbG">
+            <node concept="2OqwBi" id="WQpJp84CJS" role="2Oq$k0">
+              <node concept="10M0yZ" id="WQpJp84CHK" role="2Oq$k0">
+                <ref role="1PxDUh" to="k3nr:~NodeStructureViewProvider" resolve="NodeStructureViewProvider" />
+                <ref role="3cqZAo" to="k3nr:~NodeStructureViewProvider.EP_NODE_STRUCTURE_VIEW_PROVIDER" resolve="EP_NODE_STRUCTURE_VIEW_PROVIDER" />
               </node>
-              <node concept="liA8E" id="1rVG7RqZYYG" role="2OqNvi">
-                <ref role="37wK5l" to="9ti4:~ExtensionsArea.getExtensionPoint(com.intellij.openapi.extensions.ExtensionPointName)" resolve="getExtensionPoint" />
-                <node concept="10M0yZ" id="1rVG7RqZYYH" role="37wK5m">
-                  <ref role="1PxDUh" to="k3nr:~NodeStructureViewProvider" resolve="NodeStructureViewProvider" />
-                  <ref role="3cqZAo" to="k3nr:~NodeStructureViewProvider.EP_NODE_STRUCTURE_VIEW_PROVIDER" resolve="EP_NODE_STRUCTURE_VIEW_PROVIDER" />
-                </node>
+              <node concept="liA8E" id="WQpJp84CJT" role="2OqNvi">
+                <ref role="37wK5l" to="9ti4:~ExtensionPointName.getPoint()" resolve="getPoint" />
               </node>
             </node>
-            <node concept="liA8E" id="1rVG7RqZZ0Z" role="2OqNvi">
+            <node concept="liA8E" id="WQpJp84CLq" role="2OqNvi">
               <ref role="37wK5l" to="9ti4:~ExtensionPoint.registerExtension(java.lang.Object,com.intellij.openapi.extensions.LoadingOrder,com.intellij.openapi.Disposable)" resolve="registerExtension" />
-              <node concept="Xjq3P" id="1rVG7RqZZ10" role="37wK5m" />
-              <node concept="10M0yZ" id="1rVG7RqZZ11" role="37wK5m">
+              <node concept="Xjq3P" id="WQpJp84CLr" role="37wK5m" />
+              <node concept="10M0yZ" id="WQpJp84CLs" role="37wK5m">
                 <ref role="1PxDUh" to="9ti4:~LoadingOrder" resolve="LoadingOrder" />
                 <ref role="3cqZAo" to="9ti4:~LoadingOrder.FIRST" resolve="FIRST" />
               </node>
-              <node concept="2ShNRf" id="1rVG7RqZZ13" role="37wK5m">
-                <node concept="YeOm9" id="1rVG7RqZZ14" role="2ShVmc">
-                  <node concept="1Y3b0j" id="1rVG7RqZZ15" role="YeSDq">
-                    <ref role="1Y3XeK" to="v23q:~Disposable$Default" resolve="Disposable.Default" />
-                    <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
-                  </node>
-                </node>
+              <node concept="37vLTw" id="WQpJp84CLu" role="37wK5m">
+                <ref role="3cqZAo" node="WQpJp84x2O" resolve="myRegistration" />
               </node>
             </node>
           </node>
@@ -1906,25 +1890,12 @@
     <node concept="3clFb_" id="1rVG7RqZYWs" role="jymVt">
       <property role="TrG5h" value="unregister" />
       <node concept="3clFbS" id="1rVG7RqZYWt" role="3clF47">
-        <node concept="3clFbF" id="1rVG7RqZYWu" role="3cqZAp">
-          <node concept="2OqwBi" id="1rVG7RqZZ2P" role="3clFbG">
-            <node concept="2OqwBi" id="1rVG7RqZYZa" role="2Oq$k0">
-              <node concept="2YIFZM" id="1rVG7RqZYYc" role="2Oq$k0">
-                <ref role="1Pybhc" to="9ti4:~Extensions" resolve="Extensions" />
-                <ref role="37wK5l" to="9ti4:~Extensions.getArea(com.intellij.openapi.extensions.AreaInstance)" resolve="getArea" />
-                <node concept="10Nm6u" id="1rVG7RqZYYd" role="37wK5m" />
-              </node>
-              <node concept="liA8E" id="1rVG7RqZYZb" role="2OqNvi">
-                <ref role="37wK5l" to="9ti4:~ExtensionsArea.getExtensionPoint(com.intellij.openapi.extensions.ExtensionPointName)" resolve="getExtensionPoint" />
-                <node concept="10M0yZ" id="1rVG7RqZYZc" role="37wK5m">
-                  <ref role="1PxDUh" to="k3nr:~NodeStructureViewProvider" resolve="NodeStructureViewProvider" />
-                  <ref role="3cqZAo" to="k3nr:~NodeStructureViewProvider.EP_NODE_STRUCTURE_VIEW_PROVIDER" resolve="EP_NODE_STRUCTURE_VIEW_PROVIDER" />
-                </node>
-              </node>
-            </node>
-            <node concept="liA8E" id="1rVG7RqZZ2Q" role="2OqNvi">
-              <ref role="37wK5l" to="9ti4:~ExtensionPoint.unregisterExtension(java.lang.Object)" resolve="unregisterExtension" />
-              <node concept="Xjq3P" id="1rVG7RqZZ2R" role="37wK5m" />
+        <node concept="3clFbF" id="WQpJp855mO" role="3cqZAp">
+          <node concept="2YIFZM" id="WQpJp855mV" role="3clFbG">
+            <ref role="1Pybhc" to="zn9m:~Disposer" resolve="Disposer" />
+            <ref role="37wK5l" to="zn9m:~Disposer.dispose(com.intellij.openapi.Disposable)" resolve="dispose" />
+            <node concept="37vLTw" id="WQpJp855mW" role="37wK5m">
+              <ref role="3cqZAo" node="WQpJp84x2O" resolve="myRegistration" />
             </node>
           </node>
         </node>
@@ -2002,7 +1973,7 @@
                 <ref role="3cqZAo" node="1rVG7RqOmC9" resolve="project" />
               </node>
               <node concept="liA8E" id="1rVG7RqOmCn" role="2OqNvi">
-                <ref role="37wK5l" to="1m72:~ComponentManager.getComponent(java.lang.Class)" resolve="getComponent" />
+                <ref role="37wK5l" to="1m72:~ComponentManager.getService(java.lang.Class)" resolve="getService" />
                 <node concept="3VsKOn" id="1rVG7RqOmCo" role="37wK5m">
                   <ref role="3VsUkX" to="z1c3:~MPSProject" resolve="MPSProject" />
                 </node>
