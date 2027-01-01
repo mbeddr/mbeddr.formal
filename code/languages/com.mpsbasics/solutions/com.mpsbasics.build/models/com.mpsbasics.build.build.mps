@@ -407,6 +407,9 @@
       <node concept="m$_yC" id="5xR2VPu2qTq" role="m$_yJ">
         <ref role="m$_y1" to="ffeo:6Hpa5co69BH" resolve="jetbrains.mps.editor.tooltips" />
       </node>
+      <node concept="m$_yC" id="7TagjgE4h62" role="m$_yJ">
+        <ref role="m$_y1" to="90a9:F1NWDqr5lJ" resolve="de.itemis.mps.grammarcells" />
+      </node>
     </node>
     <node concept="m$_wf" id="2MrvZqtDklV" role="3989C9">
       <property role="m$_wk" value="com.mpsbasics.testutils" />
@@ -3815,6 +3818,11 @@
         <node concept="1SiIV0" id="7TagjgBPtUe" role="3bR37C">
           <node concept="3bR9La" id="7TagjgBPtUf" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7TagjgE4guh" role="3bR37C">
+          <node concept="3bR9La" id="7TagjgE4gui" role="1SiIV1">
+            <ref role="3bR37D" node="7kO3aTg2qaN" resolve="com.mpsbasics.editor.svg_viewer.rt" />
           </node>
         </node>
       </node>
