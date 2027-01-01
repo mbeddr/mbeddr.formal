@@ -832,7 +832,7 @@
       <ref role="6BkBt" node="6ZoYoxDifnM" resolve="system" />
       <node concept="2tJFMh" id="6ZoYoxDq_9D" role="6JM34">
         <node concept="ZC_QK" id="6ZoYoxDq_9E" role="2tJFKM">
-          <ref role="2aWVGs" to="gzrr:7IsGrgLipo$" resolve="Demo_ComponentArchitecture_Simple" />
+          <ref role="2aWVGs" to="gzrr:7IsGrgLipo$" />
         </node>
       </node>
     </node>
@@ -840,9 +840,9 @@
       <ref role="6BkBt" node="6ZoYoxDifnN" resolve="component" />
       <node concept="2tJFMh" id="6ZoYoxDq_9F" role="6JM34">
         <node concept="ZC_QK" id="6ZoYoxDuygE" role="2tJFKM">
-          <ref role="2aWVGs" to="gzrr:7IsGrgLipo$" resolve="Demo_ComponentArchitecture_Simple" />
+          <ref role="2aWVGs" to="gzrr:7IsGrgLipo$" />
           <node concept="ZC_QK" id="6ZoYoxDuygF" role="2aWVGa">
-            <ref role="2aWVGs" to="gzrr:7IsGrgLirUk" resolve="Src1" />
+            <ref role="2aWVGs" to="gzrr:7IsGrgLirUk" />
           </node>
         </node>
       </node>
@@ -6258,7 +6258,7 @@
       <ref role="6BkBt" node="7ehlOh1PkDV" resolve="system" />
       <node concept="2tJFMh" id="7ehlOh1PkHx" role="6JM34">
         <node concept="ZC_QK" id="7ehlOh1PkHy" role="2tJFKM">
-          <ref role="2aWVGs" to="gzrr:7IsGrgKXXKz" resolve="Demo_ComponentArchitecture_Large" />
+          <ref role="2aWVGs" to="gzrr:7IsGrgKXXKz" />
         </node>
       </node>
     </node>
@@ -6271,7 +6271,7 @@
       <ref role="6BkBt" node="7ehlOh1PkFe" resolve="machine" />
       <node concept="2tJFMh" id="7ehlOh1PkH_" role="6JM34">
         <node concept="ZC_QK" id="7ehlOh1PkHA" role="2tJFKM">
-          <ref role="2aWVGs" to="gzrr:7IsGrgKhopg" resolve="Demo_Statemachine" />
+          <ref role="2aWVGs" to="gzrr:7IsGrgKhopg" />
         </node>
       </node>
     </node>
@@ -6770,7 +6770,7 @@
       <ref role="6BkBt" node="7ehlOh1R3YN" resolve="system" />
       <node concept="2tJFMh" id="7ehlOh1R4Au" role="6JM34">
         <node concept="ZC_QK" id="7ehlOh1R4Av" role="2tJFKM">
-          <ref role="2aWVGs" to="gzrr:7IsGrgKXXKz" resolve="Demo_ComponentArchitecture_Large" />
+          <ref role="2aWVGs" to="gzrr:7IsGrgKXXKz" />
         </node>
       </node>
     </node>
@@ -6783,7 +6783,7 @@
       <ref role="6BkBt" node="7ehlOh1R4dB" resolve="machine" />
       <node concept="2tJFMh" id="7ehlOh1R4O7" role="6JM34">
         <node concept="ZC_QK" id="7ehlOh1R4O8" role="2tJFKM">
-          <ref role="2aWVGs" to="gzrr:7IsGrgKhopg" resolve="Demo_Statemachine" />
+          <ref role="2aWVGs" to="gzrr:7IsGrgKhopg" />
         </node>
       </node>
     </node>
