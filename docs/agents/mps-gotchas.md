@@ -10,6 +10,18 @@ knowledge that *is* project-specific. See [ADR 0005](../adr/0005-localize-projec
 for the full rationale. Newest entries at the top. See also `docs/agents/TODO.md` (root, or a
 project's own) for open investigations.
 
+## Long test runs outlast the `execute_run_configuration` call (2027-01-01)
+
+A JUnit run configuration that takes several minutes (in symo, "SysML v2 release candidate
+verification", about 1750 tests) makes the `execute_run_configuration` call time out after about
+90 s. The run keeps going in MPS. Starting the same configuration again while it runs fails with
+"Process not started". One such run logged exit code 137 although all its tests finished; the
+rerun ended with exit code 0.
+
+Start the run once, then follow it in the IDE log (`mps_mcp_read_ide_log`) until it logs
+"finished with exit code", and count the started and finished tests there. Do not start the run
+again while it is still running.
+
 ## `FIND_USAGES` does not see usages in another open MPS project (2026-12-31)
 
 `mps_mcp_query_nodes FIND_USAGES` with `scope: "all"`, called with one project's `projectPath`,
