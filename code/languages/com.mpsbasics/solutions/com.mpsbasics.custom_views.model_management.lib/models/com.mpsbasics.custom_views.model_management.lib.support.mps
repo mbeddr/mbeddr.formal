@@ -27,6 +27,7 @@
     <import index="eoo2" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.nio.file(JDK/)" />
     <import index="28m1" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.time(JDK/)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
+    <import index="s6nb" ref="r:f80142d0-1750-489d-858a-e9fd8b656217(com.mpsbasics.editor.svg_viewer.rt.runtime)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -16059,12 +16060,25 @@
                       </node>
                       <node concept="3clFbS" id="7ehlOh0krMZ" role="3clFbx">
                         <node concept="3clFbF" id="7ehlOh0krN0" role="3cqZAp">
-                          <node concept="2OqwBi" id="7ehlOh0krNg" role="3clFbG">
-                            <node concept="37vLTw" id="7ehlOh0krN4" role="2Oq$k0">
-                              <ref role="3cqZAo" node="7ehlOh0glB5" resolve="edge" />
+                          <node concept="2OqwBi" id="7TagjgDMH3M" role="3clFbG">
+                            <node concept="2OqwBi" id="7TagjgDMH3N" role="2Oq$k0">
+                              <node concept="37vLTw" id="7TagjgDMH3O" role="2Oq$k0">
+                                <ref role="3cqZAo" node="7ehlOh0glB5" resolve="edge" />
+                              </node>
+                              <node concept="liA8E" id="7TagjgDMH3P" role="2OqNvi">
+                                <ref role="37wK5l" to="2b9v:7TagjgDmRvm" resolve="sourceEnd" />
+                                <node concept="Rm8GO" id="7TagjgDMH3Q" role="37wK5m">
+                                  <ref role="1Px2BO" to="s6nb:7c_vF2232Rb" resolve="SvgEdgeEnd" />
+                                  <ref role="Rm8GQ" to="s6nb:7c_vF2232Rg" resolve="ARROW" />
+                                </node>
+                              </node>
                             </node>
-                            <node concept="liA8E" id="7ehlOh0krNh" role="2OqNvi">
-                              <ref role="37wK5l" to="2b9v:7ehlOh0keum" resolve="arrowAtSource" />
+                            <node concept="liA8E" id="7TagjgDMH3R" role="2OqNvi">
+                              <ref role="37wK5l" to="2b9v:7TagjgDmRv$" resolve="targetEnd" />
+                              <node concept="Rm8GO" id="7TagjgDMH3S" role="37wK5m">
+                                <ref role="1Px2BO" to="s6nb:7c_vF2232Rb" resolve="SvgEdgeEnd" />
+                                <ref role="Rm8GQ" to="s6nb:7c_vF2232Re" resolve="NONE" />
+                              </node>
                             </node>
                           </node>
                         </node>
